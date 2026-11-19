@@ -7,7 +7,7 @@ import ThemeProvider from '@/components/layout/ThemeProvider';
 import AuthProvider from '@/components/layout/AuthProvider';
 import { Analytics } from '@vercel/analytics/react';
 import RotatingTagline from '@/components/layout/RotatingTagline';
-import { BookOpen } from 'lucide-react';
+import BrandMark, { BrandWordmark } from '@/components/layout/BrandMark';
 
 const sansFont = Plus_Jakarta_Sans({
   subsets: ['latin'],
@@ -39,22 +39,23 @@ const kannadaFont = Noto_Sans_Kannada({
 
 export const metadata: Metadata = {
   title: {
-    default: 'UPSC AI · 30-Year PYQ Archive & CBT Mock Engine',
-    template: '%s | UPSC AI'
+    default: 'ExamNation · 30-Year PYQ Archive & CBT Mock Engine',
+    template: '%s | ExamNation'
   },
   description: 'Official 30-year previous year question archive and authentic computer-based test simulation for UPSC Civil Services Prelims, CSAT, and State PSC examinations.',
   icons: {
     icon: [
+      { url: '/logo-mark.svg', type: 'image/svg+xml' },
       { url: '/favicon.ico' },
       { url: '/favicon.png', type: 'image/png' }
     ],
     shortcut: '/favicon.ico',
     apple: '/favicon.png'
   },
-  keywords: ['UPSC', 'KPSC', 'KAS', 'PSI', 'PC', 'Mock Test', 'Kannada', 'Hindi', 'Civil Services', 'Exam Prep', 'UPSC AI', 'PYQ Archive'],
-  authors: [{ name: 'UPSC AI Team' }],
-  creator: 'UPSC AI',
-  publisher: 'UPSC AI',
+  keywords: ['UPSC', 'KPSC', 'KAS', 'PSI', 'PC', 'Mock Test', 'Kannada', 'Hindi', 'Civil Services', 'Exam Prep', 'ExamNation', 'PYQ Archive'],
+  authors: [{ name: 'ExamNation Team' }],
+  creator: 'ExamNation',
+  publisher: 'ExamNation',
   formatDetection: {
     email: false,
     address: false,
@@ -63,25 +64,24 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: 'https://upsc-ai.vercel.app',
-    siteName: 'UPSC AI',
-    title: 'UPSC AI · 30-Year PYQ Archive & CBT Mock Engine',
+    url: 'https://examnation.in',
+    siteName: 'ExamNation',
+    title: 'ExamNation · 30-Year PYQ Archive & CBT Mock Engine',
     description: 'Official 30-year previous year question archive and authentic computer-based test simulation for UPSC Civil Services Prelims, CSAT, and State PSC examinations.',
     images: [
       {
-        url: 'https://upsc-ai.vercel.app/og-image.png',
+        url: 'https://examnation.in/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'UPSC AI Portal',
+        alt: 'ExamNation',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'UPSC AI · 30-Year PYQ Archive & CBT Mock Engine',
+    title: 'ExamNation · 30-Year PYQ Archive & CBT Mock Engine',
     description: 'Official 30-year previous year question archive and authentic computer-based test simulation for UPSC Civil Services Prelims, CSAT, and State PSC examinations.',
-    creator: '@upsc_ai',
-    images: ['https://upsc-ai.vercel.app/og-image.png'],
+    images: ['https://examnation.in/og-image.png'],
   },
   robots: {
     index: true,
@@ -121,26 +121,16 @@ export default function RootLayout({
             }}>
               <div style={{ maxWidth: '1080px', margin: '0 auto', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '16px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                  <div style={{
-                    width: '34px', height: '34px', overflow: 'hidden',
-                    display: 'flex', alignItems: 'center', justifyContent: 'center',
-                    borderRadius: '8px', background: '#1E1B4B',
-                    padding: '2px', flexShrink: 0, lineHeight: 0,
-                    border: '1px solid #312E81',
-                    boxShadow: '0 2px 6px rgba(30, 27, 75, 0.25)',
-                  }}>
-                    <BookOpen size={18} color="#FFFFFF" strokeWidth={2.5} />
-                  </div>
+                  <span style={{ lineHeight: 0, borderRadius: '8px', boxShadow: '0 2px 6px rgba(30, 27, 75, 0.25)' }}>
+                    <BrandMark size={34} />
+                  </span>
                   <div style={{ display: 'flex', flexDirection: 'column', textAlign: 'left', lineHeight: 1.15 }}>
-                    <div style={{ fontSize: '18px', fontWeight: 900, letterSpacing: '-0.5px' }}>
-                      <span style={{ color: 'var(--text-primary)' }}>UPSC </span>
-                      <span style={{ color: 'var(--brand-orange)' }}>AI</span>
-                    </div>
+                    <BrandWordmark fontSize={18} />
                     <RotatingTagline />
                   </div>
                 </div>
                 <div style={{ fontSize: '13px', color: 'var(--text-muted)', textAlign: 'center' }}>
-                  © 2026 UPSC AI · Previous-year papers for UPSC, KPSC, KEA and KSP exams.
+                  © 2026 ExamNation · Previous-year papers for UPSC, KPSC, KEA and KSP exams.
                 </div>
                 <div style={{ display: 'flex', gap: '24px', flexWrap: 'wrap', justifyContent: 'center' }}>
                   {[

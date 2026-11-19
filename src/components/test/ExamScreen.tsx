@@ -1,8 +1,9 @@
 'use client';
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
-import { BookOpen, Flag, X, ZoomIn, Grid3X3, FileText, HelpCircle, Volume2, VolumeX, Star, SkipForward, Info } from 'lucide-react';
+import { Flag, X, ZoomIn, Grid3X3, FileText, HelpCircle, Volume2, VolumeX, Star, SkipForward, Info } from 'lucide-react';
 import QuestionFormatter, { OptionFormatter } from '@/components/ui/QuestionFormatter';
 import PassageCard from '@/components/ui/PassageCard';
+import BrandMark from '@/components/layout/BrandMark';
 import { isValidImageUrl } from '@/lib/imageUtils';
 
 export type QuestionState = 'not_visited' | 'unanswered' | 'answered' | 'marked' | 'ans_and_marked';
@@ -72,9 +73,9 @@ export function ExamTopBar({ examTitle, paperTitle, timeLeft, lang, langs, onLan
     const level = timeLeft <= 300 ? 'urgent' : timeLeft <= 900 ? 'warn' : undefined;
     return (
         <header className="es-header">
-            <button type="button" className="es-logo" onClick={onLeave} aria-label="UPSC AI — leave this test">
-                <span className="es-logo-mark"><BookOpen size={16} aria-hidden="true" /></span>
-                <span className="es-logo-text">UPSC AI</span>
+            <button type="button" className="es-logo" onClick={onLeave} aria-label="ExamNation — leave this test">
+                <span className="es-logo-mark" style={{ background: "none", border: "none" }}><BrandMark size={30} /></span>
+                <span className="es-logo-text">ExamNation</span>
             </button>
             <div className="es-title">
                 <strong>{examTitle}</strong>

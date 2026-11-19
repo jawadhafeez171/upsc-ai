@@ -8,6 +8,7 @@ import { Language } from '@/types';
 import { t } from '@/lib/i18n';
 import { useTheme } from '@/components/layout/ThemeProvider';
 import RotatingTagline from './RotatingTagline';
+import BrandMark, { BrandWordmark } from './BrandMark';
 
 const NAV_LINKS = [
     { href: '/', labelKey: 'home', icon: BookOpen },
@@ -48,22 +49,11 @@ export default function Navbar() {
             >
                 {/* Logo */}
                 <Link href="/" className="navbar-logo-link">
-                    <div style={{
-                        width: '34px', height: '34px', overflow: 'hidden',
-                        display: 'flex', alignItems: 'center', justifyContent: 'center',
-                        borderRadius: '8px',
-                        background: '#1E1B4B',
-                        padding: '2px', flexShrink: 0, lineHeight: 0,
-                        border: '1px solid #312E81',
-                        boxShadow: '0 2px 6px rgba(30, 27, 75, 0.25)',
-                    }}>
-                        <BookOpen size={18} color="#FFFFFF" strokeWidth={2.5} />
-                    </div>
+                    <span style={{ lineHeight: 0, borderRadius: '8px', boxShadow: '0 2px 6px rgba(30, 27, 75, 0.25)' }}>
+                        <BrandMark size={34} />
+                    </span>
                     <div className="navbar-logo-text">
-                        <div style={{ fontSize: '18px', fontWeight: 900, letterSpacing: '-0.5px', fontFamily: 'var(--font-sans), inherit' }}>
-                            <span style={{ color: 'var(--text-primary)' }}>UPSC </span>
-                            <span style={{ color: 'var(--brand-orange)' }}>AI</span>
-                        </div>
+                        <BrandWordmark fontSize={18} />
                         <div className="navbar-tagline-wrapper">
                             <RotatingTagline />
                         </div>

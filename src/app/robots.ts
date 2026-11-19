@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
             allow: '/',
             disallow: ['/api/', '/test/'],
         },
-        sitemap: 'https://upsc-ai.vercel.app/sitemap.xml',
+        sitemap: 'https://examnation.in/sitemap.xml',
     };
 }

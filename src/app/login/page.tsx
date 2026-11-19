@@ -73,7 +73,7 @@ export default function LoginPage() {
                         <span style={{ color: '#38BDF8' }}>Elevated.</span>
                     </h2>
                     <p style={{ color: '#94A3B8', fontSize: '15px', lineHeight: 1.7 }}>
-                        Join thousands of aspirants who trust UPSC AI for their civil services and state examination preparation.
+                        Join thousands of aspirants who trust ExamNation for their civil services and state examination preparation.
                     </p>
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', marginTop: '40px', textAlign: 'left' }}>
                         {['8+ exam formats covered', 'Subject-wise analytics', 'Multilingual support', 'Instant result feedback'].map((item) => (
