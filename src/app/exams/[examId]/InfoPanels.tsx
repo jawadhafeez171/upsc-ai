@@ -1,20 +1,14 @@
 'use client';
 import { ChevronRight, ArrowRight } from 'lucide-react';
 import type { ExamInfo } from '@/data/examDetails';
-import { KEA_FAMILIES, KEA_PAPERS, keaPaperTime, keaFamilyName, keaPaperName, keaDate, type KeaFamily } from '@/lib/keaPapers';
+import { KEA_FAMILIES, KEA_PAPERS, keaFamilyMinutes, keaFamilyPaperQs, type KeaFamily } from '@/lib/keaPapers';
 
 type Lang = 'en' | 'hi' | 'kn';
-export type KeaInfo = {
-    family: string;
-    onFamily: (f: KeaFamily | 'all') => void;
-    /** count = all questions; gen / lng = in general papers / in language papers */
-    subjects: { label: string; kn: string; count: number; gen: number; lng: number }[] | null;
-    onSit: (code: string) => void;
-};
+
 
 const pick = (lang: Lang, en: string, kn?: string) => (lang === 'kn' && kn ? kn : en);
 
-function Faqs({ info, lang }: { info: ExamInfo; lang: Lang }) {
+export function Faqs({ info, lang }: { info: ExamInfo; lang: Lang }) {
     if (!info.faqs?.length) return null;
     return (
         <section className="xd-info-sec" aria-labelledby="xd-faq-h">
@@ -98,92 +92,41 @@ function SubjectTable({ rows, title, lang }: { rows: { label: string; kn: string
     );
 }
 
-function KeaPattern({ kea, lang }: { kea: KeaInfo; lang: Lang }) {
-    const t = kt(lang);
-    const family: KeaFamily | 'all' = FAMILY_KEYS.includes(kea.family as KeaFamily) ? (kea.family as KeaFamily | 'all') : 'fda-sda';
+/** Under the post choice on Practice: the post's pattern in one line, and what its papers ask. */
+export function KeaPostBrief({ family, subjects, untagged, lang }: {
+    family: string;
+    subjects: { label: string; kn: string; count: number; gen: number; lng: number }[] | null;
+    untagged: number;
+    lang: Lang;
+}) {
+    const kn = lang === 'kn';
+    if (!FAMILY_KEYS.includes(family as KeaFamily | 'all')) return null;
     const isAll = family === 'all';
-    const postName = keaFamilyName(family, lang);
-    const meta = KEA_FAMILIES.find(f => f.key === family);
-    const papers = KEA_PAPERS.filter(p => p.family === family).sort((a, b) => keaPaperTime(b) - keaPaperTime(a));
-    const subjects = kea.family === family ? kea.subjects : null;
-    const gen = (subjects ?? []).filter(s => s.gen > 0).map(s => ({ label: s.label, kn: s.kn, n: s.gen })).sort((a, b) => b.n - a.n);
-    const lng = (subjects ?? []).filter(s => s.lng > 0).map(s => ({ label: s.label, kn: s.kn, n: s.lng })).sort((a, b) => b.n - a.n);
+    const papers = KEA_PAPERS.filter(p => (isAll ? p.family !== 'kset' : p.family === family));
+    const qs = papers.reduce((n, p) => n + p.qs, 0);
+    const standard = keaFamilyPaperQs(family);
+    const odd = papers.filter(p => p.qs !== standard).length;
+    const minutes = keaFamilyMinutes(isAll ? 'fda-sda' : family);
+    const kset = family === 'kset';
+    const line = kn
+        ? `${papers.length} ${papers.length === 1 ? 'ಪತ್ರಿಕೆ' : 'ಪತ್ರಿಕೆಗಳು'}, ${qs.toLocaleString('en-IN')} ಪ್ರಶ್ನೆಗಳು · ಪ್ರತಿ ಪತ್ರಿಕೆ ${standard} ಪ್ರಶ್ನೆಗಳು${odd ? ` (${odd} ಹೊರತು)` : ''}, ${isAll ? 'ಹುದ್ದೆಗೆ ಅನುಗುಣವಾಗಿ ಅವಧಿ' : `${minutes} ನಿಮಿಷ`} · ${kset ? 'ಪ್ರತಿ ಪ್ರಶ್ನೆಗೆ 2 ಅಂಕ, ಋಣಾತ್ಮಕ ಅಂಕಗಳಿಲ್ಲ' : 'ಪ್ರತಿ ಪ್ರಶ್ನೆಗೆ 1 ಅಂಕ, ತಪ್ಪಿಗೆ 0.25 ಕಳೆತ'}`
+        : `${papers.length} ${papers.length === 1 ? 'paper' : 'papers'}, ${qs.toLocaleString('en-IN')} questions · ${standard} questions a paper${odd ? ` (${odd} differ)` : ''}, ${isAll ? 'time set by post' : `${minutes} minutes`} · ${kset ? '2 marks a question, no negative marking' : '1 mark a question, −0.25 for a wrong answer'}`;
+    const gen = (subjects ?? []).filter(s => s.gen > 0).map(s => ({ label: s.label, kn: s.kn, n: s.gen })).sort((x, y) => y.n - x.n);
+    const lng = (subjects ?? []).filter(s => s.lng > 0).map(s => ({ label: s.label, kn: s.kn, n: s.lng })).sort((x, y) => y.n - x.n);
+    const t = kt(lang);
     return (
-        <>
-            <section className="xd-info-sec" aria-labelledby="xd-pat-h">
-                <h2 id="xd-pat-h" className="xd-info-h">{t.papersByPost}</h2>
-                <p className="xd-info-p">{t.intro(family === 'kset')}</p>
-                <div className="xd-chips" role="group" aria-label={t.post}>
-                    {FAMILY_KEYS.map(k => (
-                        <button key={k} type="button" className="xd-chip" aria-pressed={family === k} onClick={() => kea.onFamily(k)}>
-                            <span>{keaFamilyName(k, lang)}</span>
-                        </button>
-                    ))}
-                </div>
-                <div className="xd-table-wrap">
-                    {isAll ? (
-                        <table className="xd-table">
-                            <caption>{t.allCaption}</caption>
-                            <thead><tr><th scope="col">{t.post}</th><th scope="col" className="xd-num">{t.papers}</th><th scope="col" className="xd-num">{t.questions}</th><th scope="col"><span className="sr-only">{t.view}</span></th></tr></thead>
-                            <tbody>
-                                {KEA_FAMILIES.map(f => {
-                                    const ps = KEA_PAPERS.filter(p => p.family === f.key);
-                                    return (
-                                        <tr key={f.key}>
-                                            <td>{keaFamilyName(f.key, lang)}</td>
-                                            <td className="xd-num">{ps.length}</td>
-                                            <td className="xd-num">{ps.reduce((n, p) => n + p.qs, 0).toLocaleString('en-IN')}</td>
-                                            <td className="xd-act">
-                                                <button type="button" className="xd-text-link" onClick={() => kea.onFamily(f.key)}>{t.view} <ArrowRight size={15} /></button>
-                                            </td>
-                                        </tr>
-                                    );
-                                })}
-                            </tbody>
-                        </table>
-                    ) : (
-                        <table className="xd-table">
-                            <caption>{t.caption(postName, meta?.hint ?? '', papers.length)}</caption>
-                            <thead><tr><th scope="col" className="xd-wide">{t.date}</th><th scope="col">{t.paper}</th><th scope="col"><span className="sr-only">{t.practise}</span></th></tr></thead>
-                            <tbody>
-                                {papers.map(p => {
-                                    const name = keaPaperName(p.label, lang);
-                                    const date = keaDate(p.date, lang);
-                                    return (
-                                        <tr key={p.code}>
-                                            <td className="xd-nowrap xd-wide">{date}</td>
-                                            <td>
-                                                {name}
-                                                <span className="xd-cell-sub xd-narrow-block">{date}</span>
-                                                {p.qs !== 100 && <span className="xd-cell-sub">{t.qs(p.qs)}</span>}
-                                            </td>
-                                            <td className="xd-act">
-                                                <button type="button" className="xd-text-link" onClick={() => kea.onSit(p.code)} aria-label={`${t.sit}: ${name}, ${date}`}>
-                                                    <span className="xd-wide-inline">{t.sit}</span><span className="xd-narrow-inline">{t.sitShort}</span> <ArrowRight size={15} />
-                                                </button>
-                                            </td>
-                                        </tr>
-                                    );
-                                })}
-                            </tbody>
-                        </table>
-                    )}
-                </div>
-            </section>
-
-            <section className="xd-info-sec" aria-labelledby="xd-sub-h">
-                <h2 id="xd-sub-h" className="xd-info-h">{t.ask}</h2>
-                {!subjects ? (
-                    <p className="xd-info-p xd-muted">{t.counting}</p>
-                ) : (
-                    <>
-                        <p className="xd-info-p">{t.askIntro(postName)}</p>
-                        {gen.length > 0 && <SubjectTable rows={gen} title={t.general} lang={lang} />}
-                        {lng.length > 0 && <SubjectTable rows={lng} title={t.language} lang={lang} />}
-                    </>
-                )}
-            </section>
-        </>
+        <div className="xd-brief">
+            <p className="xd-brief-line">{line}</p>
+            <details className="xd-brief-more">
+                <summary>{t.ask}<ChevronRight size={16} /></summary>
+                {!subjects ? <p className="xd-info-p xd-muted">{t.counting}</p> : <>
+                    <p className="xd-info-p">{kn ? 'ಸಾಮಾನ್ಯ ಪತ್ರಿಕೆಗಳು ಮತ್ತು ಭಾಷಾ ಪತ್ರಿಕೆಗಳನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಎಣಿಸಲಾಗಿದೆ.' : 'General papers and language papers are counted separately, as a post usually sits one of each.'}
+                        {untagged > 0 && ` ${kn ? `${untagged} ಪ್ರಶ್ನೆಗಳಿಗೆ ವಿಷಯ ಗುರುತಿಸಿಲ್ಲ.` : `${untagged} ${untagged === 1 ? 'question has' : 'questions have'} no subject.`}`}</p>
+                    {gen.length > 0 && <SubjectTable rows={gen} title={t.general} lang={lang} />}
+                    {lng.length > 0 && <SubjectTable rows={lng} title={t.language} lang={lang} />}
+                </>}
+            </details>
+        </div>
     );
 }
 
@@ -268,15 +211,13 @@ function SyllabusFocus({ info, onOpenMap }: { info: ExamInfo; onOpenMap?: () => 
     );
 }
 
-export function AboutPanel({ info, lang, kea, onOpenMap }: { info: ExamInfo; lang: Lang; kea?: KeaInfo; onOpenMap?: () => void }) {
+export function AboutPanel({ info, lang, onOpenMap }: { info: ExamInfo; lang: Lang; onOpenMap?: () => void }) {
     return (
         <div id="xd-panel-about" role="tabpanel" aria-labelledby="xd-tab-about" className="xd-panel xd-info">
             <Overview info={info} lang={lang} />
-            {kea ? <KeaPattern kea={kea} lang={lang} /> : <>
-                <Pattern info={info} />
-                <Eligibility info={info} />
-                <SyllabusFocus info={info} onOpenMap={onOpenMap} />
-            </>}
+            <Pattern info={info} />
+            <Eligibility info={info} />
+            <SyllabusFocus info={info} onOpenMap={onOpenMap} />
             <Faqs info={info} lang={lang} />
         </div>
     );

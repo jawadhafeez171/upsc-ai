@@ -8,14 +8,14 @@ export type KeaFamily = 'fda-sda' | 'group-posts' | 'leg-council' | 'police' | '
 export type KeaPaper = { code: string; family: KeaFamily; label: string; date: string; year: number; qs: number };
 
 export const KEA_FAMILIES: { key: KeaFamily; label: string; kn: string; hint: string }[] = [
-    { key: 'fda-sda', label: 'FDA & SDA', kn: 'ಪ್ರಥಮ ಮತ್ತು ದ್ವಿತೀಯ ದರ್ಜೆ ಸಹಾಯಕ', hint: 'First and Second Division Assistant' },
+    { key: 'fda-sda', label: 'FDA & SDA', kn: 'ಎಫ್‌ಡಿಎ ಮತ್ತು ಎಸ್‌ಡಿಎ', hint: 'First and Second Division Assistant' },
     { key: 'group-posts', label: 'Other departments & corporations', kn: 'ಇತರ ಇಲಾಖೆಗಳು ಮತ್ತು ನಿಗಮಗಳು', hint: 'Group A, B and C posts in departments, boards and corporations' },
     { key: 'police', label: 'Police', kn: 'ಪೊಲೀಸ್', hint: 'Civil PC, KSRP/KSISF/IRB PC and PSI' },
     { key: 'vao', label: 'VAO & Compulsory Kannada', kn: 'ಗ್ರಾಮ ಆಡಳಿತಾಧಿಕಾರಿ ಮತ್ತು ಕಡ್ಡಾಯ ಕನ್ನಡ', hint: 'Village Administrative Officer' },
     { key: 'leg-council', label: 'Legislative Council', kn: 'ವಿಧಾನ ಪರಿಷತ್ತು', hint: 'Council Secretariat posts' },
     { key: 'engineering', label: 'Engineering', kn: 'ಎಂಜಿನಿಯರಿಂಗ್', hint: 'AE and JE posts' },
     { key: 'coaching', label: 'Free coaching entrance', kn: 'ಉಚಿತ ತರಬೇತಿ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ', hint: 'SWD, BCWD, minority and KEA coaching' },
-    { key: 'kset', label: 'KSET', kn: 'ಕೆ-ಸೆಟ್', hint: 'State Eligibility Test, Paper 1' },
+    { key: 'kset', label: 'KSET (eligibility test)', kn: 'ಕೆ-ಸೆಟ್ (ಅರ್ಹತಾ ಪರೀಕ್ಷೆ)', hint: 'State Eligibility Test for lecturers, Paper 1; not a recruitment' },
 ];
 
 /** Post name in the reader's language. */
@@ -109,9 +109,58 @@ export const KEA_PAPERS: KeaPaper[] = [
 
 export const isKeaFamily = (key: string): key is KeaFamily => KEA_FAMILIES.some((f) => f.key === key);
 
-/** Exact paper codes behind a family key ("all" = every recruitment paper) or a single paper code. */
+/** The post a key refers to: a family, "family:type", or a single paper's family. */
+export function keaFamilyOf(key: string | undefined): string | undefined {
+    if (!key) return undefined;
+    const base = key.split(':')[0];
+    if (isKeaFamily(base) || base === 'all') return base;
+    return KEA_PAPERS.find((p) => p.code === key)?.family;
+}
+
+/**
+ * Language papers (Kannada, English and computer knowledge), decided by their questions: more than half are
+ * tagged Communication or Language. Every other paper is a general paper. Built from kea_questions, 14 Nov 2026.
+ */
+export const KEA_LANGUAGE_PAPERS = new Set<string>([
+    "R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2",
+    "R01-S2_LegCouncil-23Mar25__LegCouncil_Asst_JrAsst_23-03-2025_P2",
+    "R01-S3_LegCouncil-24Mar25__LegCouncil_SrJrProgrammer_24-03-2025_P2",
+    "R02-S1_FDA-SDA-HK-21Dec25__KEC1_HK_21-12-2025_P2",
+    "R02-S2_FDA-SDA-RPC-11Jan26__FDA_NHK_11-01-2026_P2",
+    "R02-S3_FDA-SDA-RPC-25Jan26__SDA_NHK_25-01-2026_P2",
+    "R02-S4_FDA-SDA-HK-22Feb26__SDA_HK_22-02-2026_P2",
+    "R03-S1_GroupAB-26Apr26__GroupAB_NHK_26-04-2026_P2",
+    "R17-S1_KUWSDB-KKRTC-13Jul24__kuwsdb_kkrtc_2024_kec1",
+    "R17-S2_BMTC-KKRTC-14Jul24__bmtc_kkrtc_2024_kec2_d1",
+    "R17-S3_CompKannada-KU-20Jul24__compulsory_kannada_2024_20jul_b",
+    "R18-S1_BMTC-Conductor-RPC-01Sep24__bmtc_conductor_2024_paper2_a3",
+    "R19-S1_VAO-GTTC-CompKannada-29Sep24__vao_gttc_compulsory_kannada_2024_29sep_c1",
+    "R19-S2_VAO-GTTC-CompKannada-26Oct24__vao_gttc_compulsory_kannada_2024_26oct_c1",
+    "R19-S3_VAO-27Oct24__vao_2024_paper2",
+    "R22-S2_GTTC-OffGr2-AsstGr2-14Dec24__gttc_2024_communication2_a1",
+    "R24-S1_KSSCL-SJA-P2-01Feb23__KSSCL_JA_P2_KanEng",
+    "R27-S1_KEA-FDA-28Oct23__KEA_FDA_Communication_2023",
+    "R27-S2_KEA-SDA-29Oct23__KEA_SDA_Communication_2023"
+]);
+export type KeaPaperType = 'gen' | 'lng';
+export const keaPaperType = (code: string): KeaPaperType => (KEA_LANGUAGE_PAPERS.has(code) ? 'lng' : 'gen');
+
+/** Official time for a paper of this post: KSET Paper 1 60 minutes, police papers 90, every other KEA paper 120. */
+export const keaFamilyMinutes = (family: string | undefined) => (family === 'kset' ? 60 : family === 'police' ? 90 : 120);
+/** Questions in a standard paper of this post (KSET Paper 1 has 50). */
+export const keaFamilyPaperQs = (family: string | undefined) => (family === 'kset' ? 50 : 100);
+
+/**
+ * Exact paper codes behind a key: a family ("fda-sda"), a family with a paper type ("fda-sda:gen" = its general
+ * papers, "fda-sda:lng" = its language papers), "all" (every recruitment paper), or a single paper code.
+ */
 export function keaPaperCodes(key: string | undefined): string[] | null {
     if (!key) return null;
+    const typed = key.match(/^([a-z-]+):(gen|lng)$/);
+    if (typed) {
+        const base = keaPaperCodes(typed[1]) ?? KEA_PAPERS.map((p) => p.code);
+        return base.filter((c) => keaPaperType(c) === typed[2]);
+    }
     // "All posts" is every recruitment paper; KSET is an eligibility test with its own marking (+2, no negative).
     if (key === 'all') return KEA_PAPERS.filter((p) => p.family !== 'kset').map((p) => p.code);
     if (key === 'tech-eng') key = 'engineering';   // key used before 13 Nov 2026
@@ -142,7 +191,7 @@ export function keaPaperTime(p: KeaPaper) {
 export const KEA_SUBJECTS: { label: string; kn: string; names: string[] }[] = [
     { label: 'Communication: Kannada, English & Computer', kn: 'ಸಂವಹನ: ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್ ಮತ್ತು ಗಣಕಯಂತ್ರ', names: ['Communication Paper', 'Communication Paper (General Kannada, General English & Computer Knowledge)'] },
     { label: 'Language, grammar & comprehension', kn: 'ಭಾಷೆ, ವ್ಯಾಕರಣ ಮತ್ತು ಗ್ರಹಿಕೆ', names: ['Language Proficiency, Grammar & Communication (General Kannada & General English)', 'Language Proficiency, Grammar & Communication'] },
-    { label: 'Mental ability & quantitative aptitude', kn: 'ಮಾನಸಿಕ ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಪರಿಮಾಣಾತ್ಮಕ ಅಭಿರುಚಿ', names: ['General Mental Ability, Quantitative Aptitude & Comprehension'] },
+    { label: 'Mental ability & quantitative aptitude', kn: 'ಮಾನಸಿಕ ಮತ್ತು ಪರಿಮಾಣಾತ್ಮಕ ಸಾಮರ್ಥ್ಯ', names: ['General Mental Ability, Quantitative Aptitude & Comprehension'] },
     { label: 'History', kn: 'ಇತಿಹಾಸ', names: ['History'] },
     { label: 'Science, technology & defence', kn: 'ವಿಜ್ಞಾನ, ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ರಕ್ಷಣೆ', names: ['Science, Technology & Defence'] },
     { label: 'Polity, Constitution & governance', kn: 'ರಾಜ್ಯವ್ಯವಸ್ಥೆ, ಸಂವಿಧಾನ ಮತ್ತು ಆಡಳಿತ', names: ['Indian Polity, Constitution & Governance'] },
@@ -181,7 +230,7 @@ const KN_TERMS: [RegExp, string][] = [
     [/Paper 2 Kannada, English & Computer/g, 'ಪತ್ರಿಕೆ 2 ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್ ಮತ್ತು ಗಣಕಯಂತ್ರ'],
     [/Kannada, English & Computer/g, 'ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್ ಮತ್ತು ಗಣಕಯಂತ್ರ'],
     [/Kannada & English/g, 'ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್'],
-    [/General Knowledge & Aptitude/g, 'ಸಾಮಾನ್ಯ ಜ್ಞಾನ ಮತ್ತು ಅಭಿರುಚಿ'],
+    [/General Knowledge & Aptitude/g, 'ಸಾಮಾನ್ಯ ಜ್ಞಾನ ಮತ್ತು ಸಾಮರ್ಥ್ಯ'],
     [/General Knowledge/g, 'ಸಾಮಾನ್ಯ ಜ್ಞಾನ'],
     [/General Studies/g, 'ಸಾಮಾನ್ಯ ಅಧ್ಯಯನ'],
     [/General Paper/g, 'ಸಾಮಾನ್ಯ ಪತ್ರಿಕೆ'],
@@ -192,10 +241,10 @@ const KN_TERMS: [RegExp, string][] = [
     [/Specific/g, 'ನಿರ್ದಿಷ್ಟ'],
     [/\(Kalyana Karnataka\)/g, '(ಕಲ್ಯಾಣ ಕರ್ನಾಟಕ)'],
     [/\(Non-HK\)/g, '(ಉಳಿಕೆ ಮೂಲ ವೃಂದ)'],
-    [/\(2nd sitting\)/g, '(ಎರಡನೇ ಬಾರಿ)'],
+    [/\(2nd sitting\)/g, '(ಎರಡನೇ ಸುತ್ತು)'],
     [/\(post not stated\)/g, '(ಹುದ್ದೆ ತಿಳಿಸಿಲ್ಲ)'],
-    [/\bFDA\b/g, 'ಪ್ರಥಮ ದರ್ಜೆ ಸಹಾಯಕ'],
-    [/\bSDA\b/g, 'ದ್ವಿತೀಯ ದರ್ಜೆ ಸಹಾಯಕ'],
+    [/\bFDA\b/g, 'ಎಫ್‌ಡಿಎ'],
+    [/\bSDA\b/g, 'ಎಸ್‌ಡಿಎ'],
     [/Civil Police Constable/g, 'ಸಿವಿಲ್ ಪೊಲೀಸ್ ಕಾನ್‌ಸ್ಟೇಬಲ್'],
     [/Police Constable/g, 'ಪೊಲೀಸ್ ಕಾನ್‌ಸ್ಟೇಬಲ್'],
     [/Police Sub-Inspector/g, 'ಪೊಲೀಸ್ ಸಬ್-ಇನ್‌ಸ್ಪೆಕ್ಟರ್'],

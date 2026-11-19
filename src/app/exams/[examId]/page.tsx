@@ -6,14 +6,14 @@ import Link from 'next/link';
 import { supabase } from '@/lib/supabase';
 import { useAppStore } from '@/lib/store';
 import { EXAMS } from '@/lib/mockData';
-import { getMarkingScheme, formatMarks, testDurationSeconds } from '@/lib/marking';
+import { getMarkingScheme, formatMarks, testDurationSeconds, secondsLeft } from '@/lib/marking';
 import { hasExamMindMap } from '@/lib/mindMapIds';
-import { KEA_FAMILIES, KEA_PAPERS, keaPaperCodes, keaFamilyStats, keaPaperTime, keaSubjectNames, keaSubjectOf, keaFamilyName, isKeaFamily, keaPaperName, keaDate, type KeaPaper } from '@/lib/keaPapers';
+import { KEA_FAMILIES, KEA_PAPERS, keaPaperCodes, keaFamilyStats, keaPaperTime, keaSubjectNames, keaSubjectOf, keaFamilyName, isKeaFamily, keaPaperName, keaDate, keaPaperType, keaFamilyMinutes, keaFamilyPaperQs, keaPaper, type KeaPaper } from '@/lib/keaPapers';
 import { setupStrings } from './setupStrings';
 import { getExamInfo, ExamInfo } from '@/data/examDetails';
 import { TestConfig, Language, TestMode } from '@/types';
 import { 
-    ArrowRight, AlertTriangle, Info, BookOpen, Zap, 
+    ArrowRight, AlertTriangle, Info, Languages, BookOpen, Zap, 
     Briefcase,
     Compass, ArrowLeft, Check, CalendarDays, Target, Shuffle
 } from 'lucide-react';
@@ -22,7 +22,7 @@ import dynamic from 'next/dynamic';
 // The syllabus data is large; load it only when the Syllabus map tab opens.
 const ExamMindMapVisualizer = dynamic(() => import('@/components/graph/ExamMindMapVisualizer'), { ssr: false });
 import './exam-detail.css';
-import { AboutPanel, ServicesPanel } from './InfoPanels';
+import { AboutPanel, ServicesPanel, KeaPostBrief, Faqs } from './InfoPanels';
 
 const QUESTION_COUNTS = [10, 25, 50, 100];
 const yearsDown = (from: number, to: number) => Array.from({ length: from - to + 1 }, (_, i) => from - i);
@@ -85,11 +85,11 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
     const { examId } = use(params);
     const searchParams = useSearchParams();
     const router = useRouter();
-    const { user, language, setActiveSession } = useAppStore();
+    const { user, language, setActiveSession, activeSession } = useAppStore();
 
     // Determine initial tab from query parameter: ?tab=about | ?tab=services | ?tab=mindmap | default practice
     const tabParam = searchParams.get('tab');
-    const initialTab: ActiveTab = tabParam === 'about' ? 'about' : tabParam === 'services' ? 'services' : tabParam === 'mindmap' && hasExamMindMap(examId) ? 'mindmap' : 'practice';
+    const initialTab: ActiveTab = tabParam === 'about' && examId !== 'kea' ? 'about' : tabParam === 'services' && examId !== 'kea' ? 'services' : tabParam === 'mindmap' && hasExamMindMap(examId) ? 'mindmap' : 'practice';
     const [activeTab, setActiveTab] = useState<ActiveTab>(initialTab);
 
     const [exam, setExam] = useState<any>(null);
@@ -122,12 +122,18 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
             : examId === 'kea' ? (isKeaFamily(presetPost) || presetPost === 'all' ? presetPost : KEA_PAPERS.find(p => p.code === presetSit)?.family ?? 'fda-sda')
             : 'none'); // 'none': no papers for this post yet (e.g. PDO)
     const [keaPaperSel, setKeaPaperSel] = useState(presetSit);
-    const keaFamilyPapers = KEA_PAPERS.filter(p => keaFamily === 'all' || p.family === keaFamily);
+    const keaFamilyPapers = KEA_PAPERS.filter(p => keaFamily === 'all' ? p.family !== 'kset' : p.family === keaFamily);
+    // KEA mocks are built from one kind of paper, as the exam is: general (Paper 1-style) or language (Paper 2-style).
+    const presetType = searchParams.get('type');
+    const [keaMockType, setKeaMockType] = useState<'gen' | 'lng'>(presetType === 'lng' ? 'lng' : 'gen');
+    const keaHasLanguage = keaFamilyPapers.some(p => keaPaperType(p.code) === 'lng');
+    const keaMockKind: 'gen' | 'lng' = keaMockType === 'lng' && keaHasLanguage ? 'lng' : 'gen';
     const keaVisiblePapers = keaFamilyPapers.filter(p => mode === 'yearwise' || year === 'all' || p.year === year).sort((x, y) => keaPaperTime(y) - keaPaperTime(x));
     const keaSinglePaper = mode === 'yearwise' ? (keaVisiblePapers.find(p => p.code === keaPaperSel) ?? keaVisiblePapers[0]) : undefined;
-    const keaCode = mode === 'yearwise' ? (keaSinglePaper?.code ?? 'none') : keaFamily;
+    const keaCode = mode === 'yearwise' ? (keaSinglePaper?.code ?? 'none') : mode === 'full' ? `${keaFamily}:${keaMockKind}` : keaFamily;
     // Subjects as tagged in the chosen post's papers (the exam's hand-written subject list missed ~40% of FDA & SDA).
     const [keaSubjects, setKeaSubjects] = useState<{ label: string; kn: string; count: number; gen: number; lng: number }[] | null>(null);
+    const [keaUntagged, setKeaUntagged] = useState(0);
     useEffect(() => {
         if (!(examId === 'kea' || examId.startsWith('kea-'))) return;
         let live = true;
@@ -137,6 +143,7 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
             // questions are communication/language questions (paper names alone miss e.g. "VAO · Paper 2").
             const LANG_GROUPS = new Set(['Communication: Kannada, English & Computer', 'Language, grammar & comprehension']);
             const rows: { group: { label: string; kn: string }; code: string }[] = [];
+            let untagged = 0;
             for (let from = 0; ; from += 1000) {
                 let q = supabase.from('kea_questions').select('subject, paper_code');
                 if (codes) q = q.in('paper_code', codes);
@@ -144,7 +151,7 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                 if (error || !data) break;
                 for (const row of data as { subject: string | null; paper_code: string }[]) {
                     const g = keaSubjectOf(row.subject);
-                    if (g) rows.push({ group: g, code: row.paper_code });
+                    if (g) rows.push({ group: g, code: row.paper_code }); else untagged += 1;
                 }
                 if (data.length < 1000) break;
             }
@@ -162,11 +169,12 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                 if (c.lang / c.all > 0.5) t.lng += 1; else t.gen += 1;
                 tally.set(r.group.label, t);
             }
+            if (live) setKeaUntagged(untagged);
             if (live) setKeaSubjects([...tally.values()].sort((a, b) => b.count - a.count));
         })();
         return () => { live = false; };
     }, [examId, keaFamily]);
-    const [count, setCount] = useState(validPreset && QUESTION_COUNTS.includes(validPreset) ? validPreset : 25);
+    const [count, setCount] = useState(validPreset && QUESTION_COUNTS.includes(validPreset) ? validPreset : examId === 'kea' || examId.startsWith('kea-') ? 100 : 25);
     const [customCount, setCustomCount] = useState(validPreset && !QUESTION_COUNTS.includes(validPreset) ? String(validPreset) : '');
     const [testLang, setTestLang] = useState<Language>(language);
     const [langPicked, setLangPicked] = useState(false);
@@ -392,7 +400,10 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
     const keaWholePaper = (examId === 'kea' || examId.startsWith('kea-')) && mode === 'yearwise';
     const finalCount = countLoading ? 0 : keaWholePaper ? availableQs : Math.min(Number(customCount) || count, availableQs);
 
+    const running = activeSession && activeSession.status !== 'completed' && activeSession.questions?.length > 0 ? activeSession : null;
+    const runningLeft = running ? secondsLeft(running, running.questions.length) : 0;
     const handleStart = () => {
+        if (running && runningLeft > 1 && !window.confirm(L.replaceConfirm)) return;
         if (!user) { router.push('/login'); return; }
         if (finalCount === 0) return;
 
@@ -472,19 +483,6 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
         if (examId === 'kea') writeUrl({ post: f === 'fda-sda' ? null : f, sit: null });
     };
     const selectKeaPaper = (code: string) => { setKeaPaperSel(code); writeUrl({ sit: code }); };
-    /** From the Exam pattern tab: open Practice with this paper ready to sit. */
-    const sitKeaPaper = (code: string) => {
-        const p = KEA_PAPERS.find(x => x.code === code);
-        if (!p) return;
-        setKeaFamily(p.family); setKeaPaperSel(code); setMode('yearwise'); setSubject(''); setActiveTab('practice');
-        writeUrl({ tab: null, post: p.family === 'fda-sda' ? null : p.family, mode: null, sit: code });
-        // After the Practice tab renders: bring the chosen paper into view and give it focus.
-        requestAnimationFrame(() => requestAnimationFrame(() => {
-            const el = document.querySelector<HTMLElement>('.xd-paper[aria-pressed="true"]');
-            el?.scrollIntoView({ block: 'center' });
-            el?.focus({ preventScroll: true });
-        }));
-    };
     const keaYears = [...new Set(keaFamilyPapers.map(p => p.year))].sort((x, y) => y - x);
     const showPaperYear = examId !== 'ksp-pc' && !(isKea && keaYears.length === 0) && (mode === 'yearwise' || ['upsc-cse', 'kpsc-kas', 'upsc-capf', 'upsc-epfo', 'ksp-psi'].includes(examId) || isKea);
 
@@ -579,18 +577,30 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
         }
     };
 
-    const pickMode = (m: TestMode) => { setMode(m); if (isKea) writeUrl({ mode: m === defaultMode ? null : m, subject: null }); };
-    const modes = [
-        { id: 'full' as TestMode, title: L.modes.full[0], desc: L.modes.full[1], Icon: Shuffle, onSelect: () => { pickMode('full'); setSubject(''); } },
-        { id: 'yearwise' as TestMode, title: L.modes.yearwise[0], desc: L.modes.yearwise[1], Icon: CalendarDays, onSelect: () => { pickMode('yearwise'); setSubject(''); if (examId === 'kpsc-kas' && year === 'all') setYear(2024); } },
-        { id: 'subject' as TestMode, title: L.modes.subject[0], desc: L.modes.subject[1], Icon: Target, onSelect: () => { pickMode('subject'); setSubject(subject || examTopics[0]?.value || ''); } },
+    const pickMode = (m: TestMode, type?: 'gen' | 'lng') => {
+        setMode(m);
+        if (type) setKeaMockType(type);
+        if (isKea && m === 'full') { setCount(keaFamilyPaperQs(keaFamily)); setCustomCount(''); }
+        if (isKea) writeUrl({ mode: m === defaultMode ? null : m, type: type === 'lng' ? 'lng' : null, subject: null });
+    };
+    type ModeCard = { key: string; title: string; desc: string; Icon: typeof Shuffle; selected: boolean; onSelect: () => void };
+    const modes: ModeCard[] = isKea ? [
+        { key: 'yearwise', title: L.keaModes.paper[0], desc: L.keaModes.paper[1], Icon: CalendarDays, selected: mode === 'yearwise', onSelect: () => { pickMode('yearwise'); setSubject(''); } },
+        { key: 'gen', title: L.keaModes.gen[0], desc: L.keaModes.gen[1], Icon: Shuffle, selected: mode === 'full' && keaMockKind === 'gen', onSelect: () => { pickMode('full', 'gen'); setSubject(''); } },
+        ...(keaHasLanguage ? [{ key: 'lng', title: L.keaModes.lng[0], desc: L.keaModes.lng[1], Icon: Languages, selected: mode === 'full' && keaMockKind === 'lng', onSelect: () => { pickMode('full', 'lng'); setSubject(''); } }] : []),
+        { key: 'subject', title: L.keaModes.subject[0], desc: L.keaModes.subject[1], Icon: Target, selected: mode === 'subject', onSelect: () => { pickMode('subject'); setSubject(subject || examTopics[0]?.value || ''); } },
+    ] : [
+        { key: 'full', title: L.modes.full[0], desc: L.modes.full[1], Icon: Shuffle, selected: mode === 'full', onSelect: () => { pickMode('full'); setSubject(''); } },
+        { key: 'yearwise', title: L.modes.yearwise[0], desc: L.modes.yearwise[1], Icon: CalendarDays, selected: mode === 'yearwise', onSelect: () => { pickMode('yearwise'); setSubject(''); if (examId === 'kpsc-kas' && year === 'all') setYear(2024); } },
+        { key: 'subject', title: L.modes.subject[0], desc: L.modes.subject[1], Icon: Target, selected: mode === 'subject', onSelect: () => { pickMode('subject'); setSubject(subject || examTopics[0]?.value || ''); } },
     ];
 
-    const countOptions = examId === 'upsc-capf' ? [...QUESTION_COUNTS, 125]
+    const countOptions = isKea ? (keaFamily === 'kset' ? [10, 25, 50] : QUESTION_COUNTS)
+        : examId === 'upsc-capf' ? [...QUESTION_COUNTS, 125]
         : examId === 'upsc-epfo' ? [...QUESTION_COUNTS, 120]
             : availableQs >= 200 ? [...QUESTION_COUNTS, 200] : QUESTION_COUNTS;
     const countMeta = (c: number) =>
-        (c === 125 && examId === 'upsc-capf') || (c === 120 && examId === 'upsc-epfo') || (c === 100 && availableQs === 100)
+        (isKea && mode === 'full' && c === keaFamilyPaperQs(keaFamily)) || (c === 125 && examId === 'upsc-capf') || (c === 120 && examId === 'upsc-epfo') || (c === 100 && availableQs === 100)
             || (c === 100 && examId === 'upsc-cse' && paper === 1) ? L.fullPaper
             // Only Police Constable's two papers add up to 200; UPSC GS 1 + CSAT is 180.
             : c === 200 && examId === 'ksp-pc' ? L.fullExam : undefined;
@@ -604,7 +614,7 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
     const langNames: Record<string, string> = { en: 'English', hi: 'हिन्दी (Hindi)', kn: 'ಕನ್ನಡ (Kannada)' };
 
     const summaryRows: [string, string][] = [
-        ['Mode', modes.find(m => m.id === mode)?.title || ''],
+        ['Mode', modes.find(m => m.selected)?.title || ''],
     ];
     // Summary keys stay English internally; the label shown is translated at render.
     if (examId === 'kea') summaryRows.push(['Post', paperOptions.find(o => o.selected)?.label || '—']);
@@ -631,8 +641,10 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
     const tabs = [
         { id: 'practice' as ActiveTab, label: L.tabs.practice, Icon: Zap },
         ...(examInfo ? [
-            { id: 'about' as ActiveTab, label: L.tabs.about, Icon: BookOpen },
-            ...(examId === 'kea' ? [] : [{ id: 'services' as ActiveTab, label: L.tabs.services, Icon: Briefcase }]),
+            ...(examId === 'kea' ? [] : [
+                { id: 'about' as ActiveTab, label: L.tabs.about, Icon: BookOpen },
+                { id: 'services' as ActiveTab, label: L.tabs.services, Icon: Briefcase },
+            ]),
         ] : []),
         ...(hasExamMindMap(examId) ? [{ id: 'mindmap' as ActiveTab, label: L.tabs.mindmap, Icon: Compass }] : []),
     ];
@@ -664,7 +676,7 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                     {examInfo?.jobRole && <span className="xd-badge">{examInfo.jobRole.cadre}</span>}
                 </header>
 
-                <div className="xd-tabs" role="tablist" aria-label="Exam sections" onKeyDown={onTabKey}>
+                {tabs.length > 1 && <div className="xd-tabs" role="tablist" aria-label="Exam sections" onKeyDown={onTabKey}>
                     {tabs.map(({ id, label, Icon }) => (
                         <button
                             key={id}
@@ -680,14 +692,24 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                             <Icon size={16} /> {label}
                         </button>
                     ))}
-                </div>
+                </div>}
 
                 {/* ═══════════════════════════════════════════════════════════════
                     TAB 1: PRACTICE TEST SETUP
                 ═══════════════════════════════════════════════════════════════ */}
                 {activeTab === 'practice' && (
-                    <div id="xd-panel-practice" role="tabpanel" aria-labelledby="xd-tab-practice" className="xd-practice">
+                    <div id="xd-panel-practice" role={tabs.length > 1 ? 'tabpanel' : undefined} aria-labelledby={tabs.length > 1 ? 'xd-tab-practice' : undefined} className="xd-practice">
                         <div className="xd-panel xd-form">
+
+                            {running && runningLeft > 1 && (
+                                <section className="xd-section xd-resume" aria-label={L.resumeTitle}>
+                                    <p className="xd-resume-text">
+                                        <strong>{L.resumeTitle}</strong>
+                                        <span>{keaPaper(running.config?.paper_code) ? keaPaperName(keaPaper(running.config?.paper_code)!.label, language) : (EXAMS.find(e => e.id === running.exam_id)?.name ?? running.exam_id)} · {L.left(Math.ceil(runningLeft / 60))}</span>
+                                    </p>
+                                    <Link href={`/test/${running.id}`} className="xd-resume-btn">{L.resume} <ArrowRight size={16} /></Link>
+                                </section>
+                            )}
 
                             {/* Post: the choice that defines every other one */}
                             {examId === 'kea' && (
@@ -699,6 +721,7 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                                             <Chip key={o.key} selected={o.selected} onSelect={o.onSelect} meta={o.meta}>{o.label}</Chip>
                                         ))}
                                     </div>
+                                    <KeaPostBrief family={keaFamily} subjects={keaSubjects} untagged={keaUntagged} lang={language} />
                                 </section>
                             )}
 
@@ -706,9 +729,9 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                             <section className="xd-section" aria-labelledby="xd-mode-h">
                                 <h2 id="xd-mode-h" className="xd-section-title">{L.modeTitle}</h2>
                                 <p className="xd-section-sub">{L.modeSub}</p>
-                                <div className="xd-modes" role="group" aria-labelledby="xd-mode-h">
-                                    {modes.map(({ id, title, desc, Icon, onSelect }) => (
-                                        <button key={id} type="button" className="xd-mode" aria-pressed={mode === id} onClick={onSelect}>
+                                <div className="xd-modes" data-count={modes.length} role="group" aria-labelledby="xd-mode-h">
+                                    {modes.map(({ key, title, desc, Icon, selected, onSelect }) => (
+                                        <button key={key} type="button" className="xd-mode" aria-pressed={selected} onClick={onSelect}>
                                             <span className="xd-mode-icon"><Icon size={18} /></span>
                                             <span className="xd-mode-title">{title}</span>
                                             <span className="xd-mode-desc">{desc}</span>
@@ -717,6 +740,17 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                                     ))}
                                 </div>
                             </section>
+
+                            {isKea && (
+                                <section className="xd-section" aria-labelledby="xd-lang-h">
+                                    <h2 id="xd-lang-h" className="xd-section-title">{L.questionLanguage}</h2>
+                                    <div className="xd-chips" role="group" aria-labelledby="xd-lang-h">
+                                        {(['en', 'hi', 'kn'] as Language[]).filter(l => l === 'en' || exam.languages.includes(l)).map(l => (
+                                            <Chip key={l} selected={testLang === l} onSelect={() => { setTestLang(l); setLangPicked(true); }}>{langNames[l]}</Chip>
+                                        ))}
+                                    </div>
+                                </section>
+                            )}
 
                             {/* Paper & year */}
                             {(showPaperYear || examId === 'ksp-pc') && !(isKea && mode !== 'yearwise' && keaYears.length < 2) && (
@@ -727,7 +761,7 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                                     <p className="xd-section-sub">
                                         {examId === 'ksp-pc'
                                             ? 'September 2026 session, checked against the official answer key.'
-                                            : isKea && mode === 'yearwise' ? L.pickPaper
+                                            : isKea && mode === 'yearwise' ? L.pickPaper(keaFamilyMinutes(keaFamily === 'all' ? 'fda-sda' : keaFamily))
                                             : mode === 'yearwise' ? 'Pick the paper you want to sit.'
                                             : isKea ? L.narrowYear : L.narrowPool}
                                     </p>
@@ -768,7 +802,7 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                                                         {g.papers.map(({ paper: p, name }) => (
                                                             <button key={p.code} type="button" className="xd-paper" aria-pressed={keaSinglePaper?.code === p.code} onClick={() => selectKeaPaper(p.code)}>
                                                                 <span className="xd-paper-name">{keaPaperName(name, language)}</span>
-                                                                <span className="xd-paper-meta">{L.questions(p.qs)}</span>
+                                                                {p.qs !== keaFamilyPaperQs(p.family) && <span className="xd-paper-meta">{L.questions(p.qs)}</span>}
                                                             </button>
                                                         ))}
                                                     </div>
@@ -791,7 +825,7 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                             {mode === 'subject' && (
                                 <section className="xd-section" aria-labelledby="xd-subject-h">
                                     <h2 id="xd-subject-h" className="xd-section-title">{L.subject}</h2>
-                                    <p className="xd-section-sub">{isKea ? L.subjectSubKea : L.subjectSub}</p>
+                                    <p className="xd-section-sub">{isKea ? L.subjectSubKea : L.subjectSub}{isKea && keaUntagged > 0 && ` ${L.untagged(keaUntagged)}`}</p>
                                     <div className="xd-chips" role="group" aria-labelledby="xd-subject-h">
                                         {isKea && !keaSubjects && <p className="xd-section-sub">{L.loadingSubjects}</p>}
                                         {examTopics.map(({ value, label, meta }) => (
@@ -802,7 +836,7 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                             )}
 
                             {/* Difficulty & language */}
-                            <section className="xd-section" aria-label="Difficulty and language">
+                            {!(isKea && keaWholePaper) && <section className="xd-section" aria-label="Difficulty and language">
                                 <div className="xd-two">
                                     {!keaWholePaper && <div className="xd-field">
                                         <span id="xd-diff-l" className="xd-label">{L.difficulty}</span>
@@ -812,13 +846,13 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                                             ))}
                                         </div>
                                     </div>}
-                                    <OptionGroup label={L.questionLanguage}>
+                                    {!isKea && <OptionGroup label={L.questionLanguage}>
                                         {(['en', 'hi', 'kn'] as Language[]).filter(l => l === 'en' || exam.languages.includes(l)).map(l => (
                                             <Chip key={l} selected={testLang === l} onSelect={() => { setTestLang(l); setLangPicked(true); }}>{langNames[l]}</Chip>
                                         ))}
-                                    </OptionGroup>
+                                    </OptionGroup>}
                                 </div>
-                            </section>
+                            </section>}
 
                             {/* Question count */}
                             {!keaWholePaper && (
@@ -866,7 +900,7 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                                     ? <><span className="xd-skel" aria-hidden="true" /><span>{L.checking}</span></>
                                     : countError
                                         ? <span className="xd-pool-error">{L.countFailed}</span>
-                                        : <><strong>{availableQs.toLocaleString('en-IN')}</strong><span>{L.match(availableQs)}</span></>}
+                                        : <><strong>{availableQs.toLocaleString('en-IN')}</strong><span>{keaWholePaper ? L.inThisPaper : L.match(availableQs)}</span></>}
                             </div>
                             <dl className="xd-summary-list">
                                 {summaryRows.map(([k, v]) => (
@@ -876,7 +910,7 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                             <p className="xd-rules">
                                 {marking.negative > 0 ? <AlertTriangle size={15} /> : <Info size={15} className="xd-rules-info" />}
                                 <span>
-                                    {markingText}
+                                    {markingText} {L.clockNote}
                                 </span>
                             </p>
                             <button type="button" className="xd-start" onClick={countError ? () => setCountNonce(n => n + 1) : handleStart} disabled={!countError && finalCount === 0}>
@@ -888,8 +922,8 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                         {/* Mobile action bar */}
                         <div className="xd-bar">
                             <div className="xd-bar-info">
-                                <strong>{countLoading ? L.checking : countError ? L.countFailed : keaSinglePaper ? barPaper.name : L.questions(finalCount)}</strong>
-                                {!countLoading && !countError && keaSinglePaper && <span className="xd-bar-line">{keaDate(keaSinglePaper.date, language)}{barPaper.post && ` · ${barPaper.post}`}</span>}
+                                <strong>{countLoading ? L.checking : countError ? L.countFailed : keaSinglePaper ? (barPaper.post ? `${barPaper.post} · ${barPaper.name}` : barPaper.name) : L.questions(finalCount)}</strong>
+                                {!countLoading && !countError && keaSinglePaper && <span className="xd-bar-line">{keaDate(keaSinglePaper.date, language)}</span>}
                                 {!countLoading && !countError && finalCount > 0 && <span className="xd-bar-line">{L.min(durationMin, keaWholePaper)} · {markingShort}</span>}
                                 {!countLoading && !countError && finalCount === 0 && L.changeFilters}
                             </div>
@@ -900,11 +934,16 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
                     </div>
                 )}
 
+                {activeTab === 'practice' && examId === 'kea' && examInfo && (
+                    <div className="xd-panel xd-info xd-after">
+                        <Faqs info={examInfo} lang={language} />
+                    </div>
+                )}
+
                 {activeTab === 'about' && examInfo && (
                     <AboutPanel
                         info={examInfo}
                         lang={language}
-                        kea={examId === 'kea' ? { family: keaFamily, onFamily: selectKeaFamily, subjects: keaSubjects, onSit: sitKeaPaper } : undefined}
                         onOpenMap={hasExamMindMap(examId) ? () => selectTab('mindmap') : undefined}
                     />
                 )}

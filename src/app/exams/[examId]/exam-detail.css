@@ -187,6 +187,8 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
 }
+.xd-modes[data-count="4"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.xd-modes[data-count="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .xd-mode {
   position: relative;
   display: flex;
@@ -336,6 +338,54 @@
   font-variant-numeric: tabular-nums;
 }
 .xd-paper[aria-pressed="true"] .xd-paper-meta { color: var(--xd-accent-strong); }
+
+/* Test in progress */
+.xd-resume {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  flex-wrap: wrap;
+}
+.xd-resume-text { margin: 0; display: grid; gap: 2px; font-size: 14px; line-height: 1.45; color: var(--text-secondary); }
+.xd-resume-text strong { font-size: 15px; color: var(--text-primary); }
+.xd-resume-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--xd-accent-strong);
+  background: var(--xd-accent-tint);
+  border: 1px solid var(--xd-accent);
+  border-radius: var(--radius);
+}
+.xd-resume-btn:hover { background: color-mix(in srgb, var(--xd-accent) 16%, transparent); }
+
+/* The chosen post's pattern, under the post choice */
+.xd-brief { margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--border); }
+.xd-brief-line { margin: 0; font-size: 14px; line-height: 1.55; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+.xd-brief-more { margin-top: 8px; }
+.xd-brief-more summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--xd-accent-strong);
+  cursor: pointer;
+  list-style: none;
+}
+.xd-brief-more summary::-webkit-details-marker { display: none; }
+.xd-brief-more summary svg { transition: transform 200ms var(--xd-ease); }
+.xd-brief-more[open] summary svg { transform: rotate(90deg); }
+.xd-brief-more .xd-table-wrap { margin-bottom: 14px; }
+
+.xd-after { margin-top: 24px; }
 
 /* Segmented control (difficulty) */
 .xd-seg {
@@ -686,7 +736,7 @@
   .xd-form { padding: 4px 18px; }
   .xd-info { padding: 0 18px; }
   .xd-info-sec { padding: 22px 0; }
-  .xd-modes { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .xd-modes, .xd-modes[data-count] { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .xd-mode {
     display: grid;
     grid-template-columns: 34px minmax(0, 1fr);
@@ -723,7 +773,7 @@
     color: var(--text-secondary);
     font-variant-numeric: tabular-nums;
   }
-  .xd-bar-info strong { display: block; font-size: 14.5px; color: var(--text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .xd-bar-info strong { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 14.5px; line-height: 1.3; color: var(--text-primary); }
   .xd-bar-line { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .xd-bar .xd-start { width: auto; flex: 0 0 auto; min-height: 44px; padding: 10px 18px; }
 }
@@ -734,3 +784,14 @@
     animation: none !important;
   }
 }
+
+/* ── Kannada ─────────────────────────────────────────
+   Kannada glyphs need their own face and more room: Noto Sans Kannada first, ~6% larger, taller lines,
+   and no text under 13px. */
+html[lang="kn"] .xd-page {
+  font-family: var(--font-kannada), 'Noto Sans Kannada', var(--font-sans), sans-serif;
+}
+html[lang="kn"] .xd-page :is(.xd-section-sub, .xd-info-p, .xd-brief-line, .xd-mode-desc, .xd-faq p) { font-size: 15.5px; line-height: 1.75; }
+html[lang="kn"] .xd-page :is(.xd-chip, .xd-paper, .xd-label, .xd-summary-list) { font-size: 14.5px; line-height: 1.5; }
+html[lang="kn"] .xd-page :is(.xd-chip-meta, .xd-paper-meta, .xd-cell-sub, .xd-table caption, .xd-sitting-h) { font-size: 13px; }
+html[lang="kn"] .xd-page .xd-title { line-height: 1.3; }

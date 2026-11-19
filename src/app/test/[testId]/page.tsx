@@ -6,7 +6,7 @@ import { supabase } from '@/lib/supabase';
 import { Loader2 } from 'lucide-react';
 import { Question } from '@/types';
 import { QUESTIONS } from '@/lib/mockData';
-import { testDurationSeconds, getMarkingScheme } from '@/lib/marking';
+import { testDurationSeconds, secondsLeft, getMarkingScheme } from '@/lib/marking';
 import { keaPaperCodes, keaPaper, KEA_FAMILIES, keaSubjectNames } from '@/lib/keaPapers';
 import { isValidImageUrl } from '@/lib/imageUtils';
 import '@/app/test/cbt-terminal.css';
@@ -104,14 +104,6 @@ function cleanPassageKey(rawPassage: string): string {
 }
 
 // Helper functions for question grouping and shuffle preservation
-/** Seconds left on a test, counted from when it started (at least 1, so the clock can expire normally). */
-function secondsLeft(session: { config?: any; started_at?: string }, questionCount: number) {
-    const total = testDurationSeconds(session.config, questionCount);
-    const started = session.started_at ? Date.parse(session.started_at) : NaN;
-    if (Number.isNaN(started)) return total;
-    return Math.max(1, Math.min(total, total - Math.floor((Date.now() - started) / 1000)));
-}
-
 function assignQuestionGroups(rawQuestions: any[]): any[] {
     const passageMap = new Map<string, { groupId: string; count: number; firstQNum: number }>();
 
@@ -840,8 +832,10 @@ export default function TestPage({ params }: { params: Promise<{ testId: string 
         const timer = setInterval(() => {
             setTimeLeft((t) => {
                 if (t <= 1) { clearInterval(timer); setTimeUp(true); return 0; }
-                if (t === 301) setTimeNotice('5 minutes left.');
-                if (t === 61) setTimeNotice('1 minute left. Your answers will be submitted when time runs out.');
+                // In the reader's language (read at the moment, not captured when the timer started).
+                const kn = useAppStore.getState().language === 'kn';
+                if (t === 301) setTimeNotice(kn ? '5 ನಿಮಿಷ ಉಳಿದಿದೆ.' : '5 minutes left.');
+                if (t === 61) setTimeNotice(kn ? '1 ನಿಮಿಷ ಉಳಿದಿದೆ. ಸಮಯ ಮುಗಿದಾಗ ನಿಮ್ಮ ಉತ್ತರಗಳನ್ನು ಸಲ್ಲಿಸಲಾಗುತ್ತದೆ.' : '1 minute left. Your answers will be submitted when time runs out.');
                 return t - 1;
             });
         }, 1000);
