@@ -12,7 +12,7 @@ export default function LeaderboardPage() {
     useEffect(() => {
         async function fetchLeaderboard() {
             setLoading(true);
-            const { data } = await supabase.from('profiles').select('id, name, xp, level_name').order('xp', { ascending: false }).limit(50);
+            const { data } = await supabase.from('leaderboard').select('id, name, xp, level_name').order('xp', { ascending: false }).limit(50);
             if (data) {
                 let rank = 1;
                 const formatted = data.map((d) => ({ user_id: d.id, name: d.name || 'Aspirant', xp: d.xp || 0, level: d.level_name || 'Aspirant', rank: rank++ }));
