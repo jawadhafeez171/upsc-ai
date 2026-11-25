@@ -1,0 +1,28 @@
+# Entities for Science & Technology – Science & Technology in Karnataka. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.ins.6201, level: 5, entity_type: institution, home: gsp.sci.0083, label: "Indian Institute of Science", aliases: ["IISc"], description: "Research university in Bengaluru founded in 1909 with support from Jamsetji Tata."}
+- {id: ent.ins.6202, level: 5, entity_type: institution, home: gsp.sci.0083, label: "Raman Research Institute", aliases: ["RRI"], description: "Bengaluru institute founded by C.V. Raman in 1948."}
+- {id: ent.ins.6203, level: 5, entity_type: institution, home: gsp.sci.0083, label: "JNCASR", description: "Jawaharlal Nehru Centre for Advanced Scientific Research, Bengaluru (1989)."}
+- {id: ent.ins.6204, level: 5, entity_type: institution, home: gsp.sci.0083, label: "National Centre for Biological Sciences", aliases: ["NCBS"], description: "TIFR centre in Bengaluru."}
+- {id: ent.ins.6205, level: 5, entity_type: institution, home: gsp.sci.0083, label: "CFTRI", aliases: ["Central Food Technological Research Institute"], description: "Central Food Technological Research Institute, Mysuru (1950)."}
+- {id: ent.ins.6206, level: 5, entity_type: institution, home: gsp.sci.0083, label: "Indian Institute of Astrophysics", aliases: ["Vainu Bappu Observatory", "Kavalur"], description: "Bengaluru institute that runs the Hanle and Kavalur observatories."}
+- {id: ent.ins.6207, level: 5, entity_type: institution, home: gsp.sci.0083, label: "NIMHANS", description: "National Institute of Mental Health and Neuro-Sciences, Bengaluru."}
+- {id: ent.ins.6208, level: 5, entity_type: institution, home: gsp.sci.0083, label: "Other Institutes in Karnataka", aliases: ["NAL", "IIHR", "DFRL"], description: "NAL, NIAS, IIHR, ISEC and DFRL."}
+- {id: ent.ins.6209, level: 5, entity_type: institution, home: gsp.sci.0084, label: "ISRO Facilities in Karnataka", aliases: ["URSC", "ISTRAC", "Master Control Facility", "Byalalu"], description: "ISRO headquarters, URSC, ISTRAC, Master Control Facility (Hassan) and IDSN (Byalalu)."}
+- {id: ent.ins.6210, level: 5, entity_type: institution, home: gsp.sci.0084, label: "HAL Bengaluru", aliases: ["Hindustan Aeronautics Limited"], description: "Hindustan Aeronautics Limited, set up in Bengaluru in 1940 by Walchand Hirachand."}
+- {id: ent.ins.6211, level: 5, entity_type: institution, home: gsp.sci.0084, label: "Defence Firms in Karnataka", aliases: ["ADE", "LRDE"], description: "BEL, BEML and DRDO labs such as ADE, CAIR and LRDE."}
+- {id: ent.con.6201, level: 5, entity_type: concept, home: gsp.sci.0084, label: "Aero India", description: "Biennial air show at Yelahanka, Bengaluru."}
+- {id: ent.con.6202, level: 5, entity_type: concept, home: gsp.sci.0084, label: "Chitradurga Aeronautical Test Range", aliases: ["Challakere"], description: "DRDO test range at Challakere."}
+- {id: ent.con.6203, level: 5, entity_type: concept, home: gsp.sci.0084, label: "HAL Helicopter Factory, Tumakuru", description: "Helicopter plant opened in 2023."}
+- {id: ent.ins.6212, level: 5, entity_type: institution, home: gsp.sci.0085, label: "Karnataka Science and Technology Promotion Society", aliases: ["KSTePS"], description: "State body for S&T promotion."}
+- {id: ent.ins.6213, level: 5, entity_type: institution, home: gsp.sci.0085, label: "Karnataka State Council for Science and Technology", aliases: ["KSCST"], description: "State council set up in 1975 at IISc."}
+- {id: ent.con.6204, level: 5, entity_type: concept, home: gsp.sci.0085, label: "Bengaluru Biotech Cluster", aliases: ["Biocon", "Bangalore Bioinnovation Centre"], description: "Karnataka leads India in biotech firms; Biocon and Bangalore Bioinnovation Centre."}
+- {id: ent.con.6205, level: 5, entity_type: concept, home: gsp.sci.0085, label: "Bengaluru Tech Summit", description: "Annual technology summit of the state government."}
+- {id: ent.con.6206, level: 5, entity_type: concept, home: gsp.sci.0085, label: "Karnataka Innovation and Technology Society", aliases: ["KITS"], description: "State body that runs startup and innovation programmes."}
+- {id: ent.con.6207, level: 5, entity_type: concept, home: gsp.sci.0085, label: "Visvesvaraya Industrial and Technological Museum", description: "Science museum in Bengaluru."}
+- {id: ent.ins.6214, level: 5, entity_type: institution, home: gsp.sci.0086, label: "Karnataka Milk Federation", aliases: ["KMF", "Nandini"], description: "Cooperative federation; Nandini brand; second-largest dairy cooperative in India."}
+- {id: ent.con.6208, level: 5, entity_type: concept, home: gsp.sci.0086, label: "Sericulture in Karnataka", aliases: ["Ramanagara Silk Market"], description: "Karnataka produces the most mulberry silk in India; Ramanagara has a big cocoon market."}
+- {id: ent.ins.6215, level: 5, entity_type: institution, home: gsp.sci.0086, label: "Agricultural Universities of Karnataka", aliases: ["UAS Bengaluru", "UAS Dharwad"], description: "UAS Bengaluru, UAS Dharwad, UAS Raichur, Shivamogga and the horticulture and veterinary universities."}
+- {id: ent.con.6209, level: 5, entity_type: concept, home: gsp.sci.0086, label: "Karnataka Horticulture", aliases: ["Lalbagh"], description: "Coffee, arecanut, coconut, mango, grapes and flowers; Lalbagh flower show."}

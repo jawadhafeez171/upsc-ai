@@ -1,0 +1,237 @@
+# GS Prelims map: History (subject code: his)
+# Schema: kg/SCHEMA.md. IDs are permanent. Edit labels freely, never IDs.
+# Art & architecture live in Art & Culture (art); contemporary politics, UN and treaties live in IR/Environment.
+
+map: gsp
+subject: his
+nodes:
+
+- id: gsp.his.0001
+  level: 1
+  label: "History"
+  aliases: [Indian History, History of India]
+  description: "Indian history from prehistory to 1991, the national movement, world history, and the history of Karnataka."
+  exam_tags: {set: [all_gs_objective]}
+  sources: ["upsc-cse-syllabus: Prelims Paper I – History of India and Indian National Movement", "kpsc-kas-mains: GS1 Section I"]
+
+# ═════════════ ANCIENT INDIA ═════════════
+- {id: gsp.his.0002, level: 2, home: gsp.his.0001, label: "Ancient India", description: "From prehistory to about 750 CE: Harappan, Vedic, Mauryan, post-Mauryan, Gupta and early South Indian history."}
+- {id: gsp.his.0003, level: 3, home: gsp.his.0002, label: "Sources of Ancient History", description: "Archaeological, literary and foreign sources for reconstructing ancient India."}
+- {id: gsp.his.0004, level: 4, home: gsp.his.0003, label: "Archaeological Sources", aliases: [Inscriptions, Coins], description: "Inscriptions, coins, monuments and excavations."}
+- {id: gsp.his.0005, level: 4, home: gsp.his.0003, label: "Literary Sources", aliases: [Religious Texts, Secular Literature], description: "Religious and secular texts such as the Vedas, Puranas, Jatakas and Arthashastra."}
+- {id: gsp.his.0006, level: 4, home: gsp.his.0003, label: "Foreign Accounts", aliases: [Foreign Travellers], description: "Accounts of Greek, Chinese and Arab writers and travellers."}
+- {id: gsp.his.0007, level: 3, home: gsp.his.0002, label: "Prehistoric India", aliases: [Stone Age], description: "Stone Age and Chalcolithic cultures of the subcontinent."}
+- {id: gsp.his.0008, level: 4, home: gsp.his.0007, label: "Palaeolithic Age", aliases: [Old Stone Age], description: "Hunter-gatherer cultures using core and flake tools."}
+- {id: gsp.his.0009, level: 4, home: gsp.his.0007, label: "Mesolithic Age", aliases: [Middle Stone Age], description: "Microlithic tools, early animal domestication and rock art."}
+- {id: gsp.his.0010, level: 4, home: gsp.his.0007, label: "Neolithic Age", aliases: [New Stone Age], description: "Beginning of agriculture, settled life and polished stone tools."}
+- {id: gsp.his.0011, level: 4, home: gsp.his.0007, label: "Chalcolithic Cultures", aliases: [Copper Age], description: "Copper-and-stone using village cultures such as Ahar, Kayatha, Malwa and Jorwe."}
+- {id: gsp.his.0012, level: 3, home: gsp.his.0002, label: "Indus Valley Civilisation", aliases: [Harappan Civilisation, IVC], description: "Bronze Age urban civilisation of the north-west, c. 2600–1900 BCE in its mature phase."}
+- {id: gsp.his.0013, level: 4, home: gsp.his.0012, label: "Extent & Chronology", aliases: [Early Harappan, Mature Harappan, Late Harappan], description: "Geographical spread and phases of the Harappan civilisation."}
+- {id: gsp.his.0014, level: 4, home: gsp.his.0012, label: "Major Harappan Sites & Findings", aliases: [Harappan Sites], description: "Key sites and what was found at each."}
+- {id: gsp.his.0015, level: 4, home: gsp.his.0012, label: "Town Planning", aliases: [Citadel, Drainage System, Grid Pattern], description: "Planned cities, citadels, drainage and burnt-brick architecture."}
+- {id: gsp.his.0016, level: 4, home: gsp.his.0012, label: "Harappan Economy, Trade & Crafts", aliases: [Harappan Trade], description: "Agriculture, crafts, standard weights and trade with Mesopotamia."}
+- {id: gsp.his.0017, level: 4, home: gsp.his.0012, label: "Harappan Society, Religion & Script", description: "Religious beliefs, seals and the undeciphered script."}
+- {id: gsp.his.0018, level: 4, home: gsp.his.0012, label: "Decline of the Harappan Civilisation", description: "Theories explaining the decline of the urban phase."}
+- {id: gsp.his.0019, level: 3, home: gsp.his.0002, label: "Megalithic Cultures", aliases: [Iron Age South India], description: "Iron Age burial cultures, mainly in peninsular India."}
+- {id: gsp.his.0020, level: 3, home: gsp.his.0002, label: "Vedic Age", aliases: [Vedic Period, Aryans], description: "Society, economy, polity and religion of the Vedic period (c. 1500–600 BCE)."}
+- {id: gsp.his.0021, level: 4, home: gsp.his.0020, label: "Early Vedic (Rigvedic) Period", aliases: [Rigvedic Period, Sapta Sindhu], description: "Pastoral society, tribal polity and Rigvedic gods."}
+- {id: gsp.his.0022, level: 4, home: gsp.his.0020, label: "Later Vedic Period", description: "Expansion into the Ganga plains, iron, territorial kingdoms and a rigid varna order."}
+- {id: gsp.his.0023, level: 4, home: gsp.his.0020, label: "Vedic Literature", aliases: [Vedas, Brahmanas, Aranyakas], description: "The Vedas and associated texts."}
+- {id: gsp.his.0024, level: 3, home: gsp.his.0002, label: "Mahajanapadas & Rise of Magadha", description: "Sixteen states of the 6th century BCE and Magadha's rise to dominance."}
+- {id: gsp.his.0025, level: 4, home: gsp.his.0024, label: "Sixteen Mahajanapadas & Republics", aliases: [Mahajanapadas, Vajji], description: "Monarchies and republics of the second urbanisation."}
+- {id: gsp.his.0026, level: 4, home: gsp.his.0024, label: "Haryanka, Shishunaga & Nanda Dynasties", aliases: [Rise of Magadha], description: "Dynasties that built Magadha's power."}
+- {id: gsp.his.0027, level: 3, home: gsp.his.0002, label: "Buddhism", description: "Life and teachings of the Buddha, councils and sects."}
+- {id: gsp.his.0028, level: 4, home: gsp.his.0027, label: "Life of the Buddha", description: "Key events and places in the Buddha's life."}
+- {id: gsp.his.0029, level: 4, home: gsp.his.0027, label: "Teachings of the Buddha", aliases: [Buddhist Doctrine], description: "Core doctrines and the Buddhist canon."}
+- {id: gsp.his.0030, level: 4, home: gsp.his.0027, label: "Buddhist Councils", description: "The four Buddhist councils and their outcomes."}
+- {id: gsp.his.0031, level: 4, home: gsp.his.0027, label: "Buddhist Sects", description: "Schools of Buddhism and the Bodhisattva ideal."}
+- {id: gsp.his.0032, level: 3, home: gsp.his.0002, label: "Jainism", description: "Tirthankaras, doctrines, councils and sects of Jainism."}
+- {id: gsp.his.0033, level: 4, home: gsp.his.0032, label: "Mahavira & the Tirthankaras", aliases: [Vardhamana Mahavira, Tirthankara], description: "The 24 Tirthankaras and the life of Mahavira."}
+- {id: gsp.his.0034, level: 4, home: gsp.his.0032, label: "Jain Doctrines", aliases: [Triratna, Mahavratas], description: "Three jewels, five vows and Jain philosophy."}
+- {id: gsp.his.0035, level: 4, home: gsp.his.0032, label: "Jain Councils & Sects", description: "Jain councils and the split into Digambara and Shvetambara."}
+- {id: gsp.his.0036, level: 3, home: gsp.his.0002, label: "Other Heterodox Sects", aliases: [Ajivikas], description: "Non-Vedic schools such as the Ajivikas and Charvaka."}
+- {id: gsp.his.0037, level: 3, home: gsp.his.0002, label: "Persian & Macedonian Invasions", aliases: [Achaemenid Invasion, Alexander's Invasion], description: "Achaemenid and Macedonian incursions into the north-west and their impact."}
+- {id: gsp.his.0038, level: 3, home: gsp.his.0002, label: "Mauryan Empire", aliases: [Mauryas], description: "India's first large empire (c. 322–185 BCE)."}
+- {id: gsp.his.0039, level: 4, home: gsp.his.0038, label: "Chandragupta Maurya & Bindusara", description: "Foundation and expansion of the Mauryan empire."}
+- {id: gsp.his.0040, level: 4, home: gsp.his.0038, label: "Ashoka & his Dhamma", aliases: [Dhamma], description: "Ashoka's reign, the Kalinga war and the policy of Dhamma."}
+- {id: gsp.his.0041, level: 4, home: gsp.his.0038, label: "Ashokan Edicts & Inscriptions", aliases: [Rock Edicts], description: "Major and minor rock edicts, pillar edicts, their scripts and locations."}
+- {id: gsp.his.0042, level: 4, home: gsp.his.0038, label: "Mauryan Administration & Economy", aliases: [Mauryan Administration], description: "Central, provincial and city administration; revenue and economy."}
+- {id: gsp.his.0043, level: 4, home: gsp.his.0038, label: "Decline of the Mauryas", description: "Causes of the Mauryan decline and Pushyamitra Shunga's takeover."}
+- {id: gsp.his.0044, level: 3, home: gsp.his.0002, label: "Post-Mauryan Period", aliases: [Post-Mauryan Kingdoms], description: "Indigenous and foreign dynasties between the Mauryas and the Guptas (c. 200 BCE–300 CE)."}
+- {id: gsp.his.0045, level: 4, home: gsp.his.0044, label: "Shungas, Kanvas & Kharavela", aliases: [Shunga Dynasty, Kanva Dynasty, Chedi Dynasty], description: "Successor dynasties in the Ganga valley and Kharavela of Kalinga."}
+- {id: gsp.his.0046, level: 4, home: gsp.his.0044, label: "Satavahanas", description: "Dynasty of the Deccan known for land grants and trade."}
+- {id: gsp.his.0047, level: 4, home: gsp.his.0044, label: "Indo-Greeks, Shakas & Parthians", aliases: [Indo-Greeks, Shakas, Western Kshatrapas, Pahlavas], description: "Foreign ruling groups of the north-west and western India."}
+- {id: gsp.his.0048, level: 4, home: gsp.his.0044, label: "Kushanas", description: "Central Asian dynasty that controlled the Silk Route; patrons of Buddhism."}
+- {id: gsp.his.0049, level: 3, home: gsp.his.0002, label: "Sangam Age", aliases: [Sangam Period], description: "Early Tamil kingdoms and literature (c. 300 BCE–300 CE)."}
+- {id: gsp.his.0050, level: 4, home: gsp.his.0049, label: "Cheras, Cholas & Pandyas of the Sangam Age", aliases: [Muvendar], description: "The three crowned kingdoms of the Sangam period."}
+- {id: gsp.his.0051, level: 4, home: gsp.his.0049, label: "Sangam Literature & Society", description: "Sangam texts and what they reveal about society and economy."}
+- {id: gsp.his.0052, level: 3, home: gsp.his.0002, label: "Gupta Empire", aliases: [Guptas, Classical Age], description: "Gupta rule (c. 320–550 CE), often called the classical age."}
+- {id: gsp.his.0053, level: 4, home: gsp.his.0052, label: "Gupta Rulers", description: "From Chandragupta I to Skandagupta."}
+- {id: gsp.his.0054, level: 4, home: gsp.his.0052, label: "Gupta Administration, Society & Economy", description: "Administration, land grants, caste and the position of women."}
+- {id: gsp.his.0055, level: 4, home: gsp.his.0052, label: "Literature & Science in the Gupta Age", description: "Sanskrit literature, mathematics, astronomy and medicine."}
+- {id: gsp.his.0056, level: 3, home: gsp.his.0002, label: "Post-Gupta Period & Harsha", aliases: [Pushyabhutis, Maukharis], description: "Successor kingdoms in the north and the reign of Harsha."}
+- {id: gsp.his.0057, level: 3, home: gsp.his.0002, label: "South Indian Kingdoms (c. 550–1200)", description: "Pallavas, Chalukyas, Rashtrakutas and Cholas."}
+- {id: gsp.his.0058, level: 4, home: gsp.his.0057, label: "Pallavas", description: "Dynasty of Kanchi; rivals of the Badami Chalukyas."}
+- {id: gsp.his.0059, level: 4, home: gsp.his.0057, label: "Chalukyas of Badami", aliases: [Early Western Chalukyas, Badami Chalukyas], description: "Dynasty of Vatapi (Badami), c. 543–753 CE.", also_in: [gsp.his.0182]}
+- {id: gsp.his.0060, level: 4, home: gsp.his.0057, label: "Rashtrakutas", aliases: [Rashtrakutas of Manyakheta], description: "Dynasty of Manyakheta, c. 753–973 CE; party to the tripartite struggle.", also_in: [gsp.his.0182]}
+- {id: gsp.his.0061, level: 4, home: gsp.his.0057, label: "Chalukyas of Kalyana", aliases: [Western Chalukyas, Later Chalukyas, Kalyani Chalukyas], description: "Dynasty of Kalyana, c. 973–1189 CE.", also_in: [gsp.his.0182]}
+- {id: gsp.his.0062, level: 4, home: gsp.his.0057, label: "Imperial Cholas", aliases: [Cholas, Chola Empire], description: "Chola empire from Vijayalaya; local self-government and naval expeditions."}
+- {id: gsp.his.0063, level: 3, home: gsp.his.0002, label: "Indian Influence in South-East Asia", aliases: [Greater India, Indianisation], description: "Spread of Indian religions, scripts and culture to South-East Asia."}
+
+# ═════════════ MEDIEVAL INDIA ═════════════
+- {id: gsp.his.0064, level: 2, home: gsp.his.0001, label: "Medieval India", description: "From about 750 CE to the mid-18th century: Rajputs, Sultanate, Vijayanagara, Bhakti-Sufi, Mughals and Marathas."}
+- {id: gsp.his.0065, level: 3, home: gsp.his.0064, label: "Early Medieval India (c. 750–1200)", description: "Regional kingdoms, the tripartite struggle and early Turkish invasions."}
+- {id: gsp.his.0066, level: 4, home: gsp.his.0065, label: "Tripartite Struggle", aliases: [Struggle for Kannauj], description: "Contest between the Palas, Pratiharas and Rashtrakutas for Kannauj."}
+- {id: gsp.his.0067, level: 4, home: gsp.his.0065, label: "Rajput Kingdoms", aliases: [Rajputs, Chauhans, Paramaras, Chandelas], description: "Origin and major Rajput dynasties."}
+- {id: gsp.his.0068, level: 4, home: gsp.his.0065, label: "Arab & Turkish Invasions", description: "From the Arab conquest of Sind to the Ghurid conquest of north India."}
+- {id: gsp.his.0069, level: 3, home: gsp.his.0064, label: "Delhi Sultanate", aliases: [Sultanate Period], description: "Five dynasties that ruled from Delhi, 1206–1526."}
+- {id: gsp.his.0070, level: 4, home: gsp.his.0069, label: "Mamluk (Slave) Dynasty", aliases: [Slave Dynasty, Ilbari Dynasty], description: "Qutbuddin Aibak, Iltutmish, Razia and Balban."}
+- {id: gsp.his.0071, level: 4, home: gsp.his.0069, label: "Khalji Dynasty", description: "Khalji rule, Alauddin's conquests and market reforms."}
+- {id: gsp.his.0072, level: 4, home: gsp.his.0069, label: "Tughlaq Dynasty", description: "Experiments of Muhammad bin Tughlaq and the reign of Firuz Shah."}
+- {id: gsp.his.0073, level: 4, home: gsp.his.0069, label: "Sayyid & Lodi Dynasties", aliases: [Lodis], description: "Last dynasties of the Sultanate, ending at Panipat in 1526."}
+- {id: gsp.his.0074, level: 4, home: gsp.his.0069, label: "Sultanate Administration & Economy", description: "Iqta system, revenue, coinage and central administration."}
+- {id: gsp.his.0075, level: 3, home: gsp.his.0064, label: "Vijayanagara Empire", aliases: [Vijayanagar], description: "South Indian empire founded in 1336 by Harihara and Bukka.", also_in: [gsp.his.0187]}
+- {id: gsp.his.0076, level: 4, home: gsp.his.0075, label: "Vijayanagara Dynasties", aliases: [Sangama, Saluva, Tuluva, Aravidu], description: "The four ruling dynasties of Vijayanagara."}
+- {id: gsp.his.0077, level: 4, home: gsp.his.0075, label: "Krishnadevaraya", description: "Most celebrated Vijayanagara ruler (r. 1509–1529)."}
+- {id: gsp.his.0078, level: 4, home: gsp.his.0075, label: "Vijayanagara Administration & Society", description: "Nayankara and Ayagar systems, economy and foreign accounts."}
+- {id: gsp.his.0079, level: 4, home: gsp.his.0075, label: "Battle of Talikota & Decline", description: "Defeat by the Deccan Sultanates in 1565 and the decline that followed."}
+- {id: gsp.his.0080, level: 3, home: gsp.his.0064, label: "Bahmani & Deccan Sultanates", aliases: [Bahmani Kingdom, Adil Shahis, Qutb Shahis, Nizam Shahis], description: "The Bahmani kingdom and the five Deccan Sultanates that succeeded it.", also_in: [gsp.his.0187]}
+- {id: gsp.his.0081, level: 3, home: gsp.his.0064, label: "Bhakti & Sufi Movements", description: "Devotional movements in Hinduism and mystic orders in Islam."}
+- {id: gsp.his.0082, level: 4, home: gsp.his.0081, label: "Bhakti in South India", description: "Tamil devotional saints and early Bhakti philosophers."}
+- {id: gsp.his.0083, level: 4, home: gsp.his.0081, label: "Bhakti in North & West India", aliases: [Nirguna Bhakti, Saguna Bhakti, Sant Tradition], description: "Saints such as Ramananda, Kabir, Nanak, Mirabai, Tulsidas, Chaitanya and the Marathi saints."}
+- {id: gsp.his.0084, level: 4, home: gsp.his.0081, label: "Sufism & Silsilas", aliases: [Sufi Orders, Chishti, Suhrawardi], description: "Sufi orders in India and their teachings."}
+- {id: gsp.his.0085, level: 3, home: gsp.his.0064, label: "Mughal Empire", aliases: [Mughals], description: "Mughal rule from 1526 to the empire's decline in the 18th century."}
+- {id: gsp.his.0086, level: 4, home: gsp.his.0085, label: "Babur & Humayun", description: "Founding of the Mughal empire and Humayun's exile."}
+- {id: gsp.his.0087, level: 4, home: gsp.his.0085, label: "Sher Shah & the Sur Empire", aliases: [Sur Dynasty], description: "Sur interregnum and Sher Shah's administrative reforms."}
+- {id: gsp.his.0088, level: 4, home: gsp.his.0085, label: "Akbar", description: "Conquests, Rajput policy, religious policy and administration of Akbar."}
+- {id: gsp.his.0089, level: 4, home: gsp.his.0085, label: "Jahangir & Shah Jahan", description: "Mughal rule under Jahangir and Shah Jahan."}
+- {id: gsp.his.0090, level: 4, home: gsp.his.0085, label: "Aurangzeb & Mughal Decline", aliases: [Later Mughals], description: "Aurangzeb's reign and the causes of Mughal decline."}
+- {id: gsp.his.0091, level: 4, home: gsp.his.0085, label: "Mughal Administration & Economy", aliases: [Mansabdari, Jagirdari, Zabti], description: "Mansabdari and jagirdari systems, land revenue and trade."}
+- {id: gsp.his.0092, level: 3, home: gsp.his.0064, label: "Marathas", aliases: [Maratha Empire], description: "Rise of the Maratha state and its expansion under the Peshwas."}
+- {id: gsp.his.0093, level: 4, home: gsp.his.0092, label: "Shivaji & the Maratha State", description: "Shivaji's conquests and administration."}
+- {id: gsp.his.0094, level: 4, home: gsp.his.0092, label: "Peshwas & Maratha Expansion", description: "Peshwa rule, the Maratha confederacy and Panipat (1761)."}
+- {id: gsp.his.0095, level: 3, home: gsp.his.0064, label: "Regional States of the 18th Century", aliases: [Successor States], description: "Bengal, Awadh, Hyderabad, the Sikhs and other states that emerged as the Mughals declined."}
+
+# ═════════════ MODERN INDIA (to 1857) ═════════════
+- {id: gsp.his.0096, level: 2, home: gsp.his.0001, label: "Modern India (to 1857)", aliases: [Modern Indian History, British Rule], description: "European arrival, British conquest, colonial administration and economy, and social reform up to 1857."}
+- {id: gsp.his.0097, level: 3, home: gsp.his.0096, label: "Advent of the Europeans", description: "European trading companies and their rivalry in India."}
+- {id: gsp.his.0098, level: 4, home: gsp.his.0097, label: "European Trading Companies", aliases: [Portuguese, Dutch], description: "Arrival and settlements of the Portuguese, Dutch, English, Danes and French."}
+- {id: gsp.his.0099, level: 4, home: gsp.his.0097, label: "Carnatic Wars", aliases: [Anglo-French Rivalry], description: "Three wars between the English and French in south India (1746–1763)."}
+- {id: gsp.his.0100, level: 3, home: gsp.his.0096, label: "British Conquest of India", description: "Wars through which the British gained control over India."}
+- {id: gsp.his.0101, level: 4, home: gsp.his.0100, label: "Conquest of Bengal", aliases: [Dual Government], description: "Plassey (1757), Buxar (1764) and the diwani of Bengal."}
+- {id: gsp.his.0102, level: 4, home: gsp.his.0100, label: "Anglo-Mysore Wars", description: "Four wars against Hyder Ali and Tipu Sultan (1767–1799).", also_in: [gsp.his.0190]}
+- {id: gsp.his.0103, level: 4, home: gsp.his.0100, label: "Anglo-Maratha Wars", description: "Three wars ending Maratha power (1775–1818)."}
+- {id: gsp.his.0104, level: 4, home: gsp.his.0100, label: "Annexation of Sindh & Punjab", aliases: [Anglo-Sikh Wars], description: "Conquest of Sindh (1843) and the Anglo-Sikh wars."}
+- {id: gsp.his.0105, level: 3, home: gsp.his.0096, label: "Expansionist Policies", aliases: [Ring Fence], description: "Policies used to extend British control over Indian states."}
+- {id: gsp.his.0106, level: 3, home: gsp.his.0096, label: "British Administration", description: "Governors-General and the colonial civil service, judiciary and police."}
+- {id: gsp.his.0107, level: 4, home: gsp.his.0106, label: "Governors-General & Viceroys", description: "Heads of British India and the measures associated with each."}
+- {id: gsp.his.0108, level: 4, home: gsp.his.0106, label: "Civil Services, Judiciary & Police", description: "Organisation of the colonial civil service, courts and police."}
+- {id: gsp.his.0109, level: 3, home: gsp.his.0096, label: "Economic Impact of British Rule", description: "Land revenue systems, deindustrialisation, drain of wealth and famines."}
+- {id: gsp.his.0110, level: 4, home: gsp.his.0109, label: "Land Revenue Systems", aliases: [Ryotwari, Mahalwari], description: "Permanent, Ryotwari and Mahalwari settlements and their effects."}
+- {id: gsp.his.0111, level: 4, home: gsp.his.0109, label: "Deindustrialisation & Commercialisation of Agriculture", description: "Decline of handicrafts and the shift to cash crops."}
+- {id: gsp.his.0112, level: 4, home: gsp.his.0109, label: "Drain of Wealth & Famines", aliases: [Drain Theory, Economic Drain], description: "The drain theory and colonial famines."}
+- {id: gsp.his.0113, level: 3, home: gsp.his.0096, label: "Education & Press under British Rule", aliases: [Vernacular Press Act], description: "Development of modern education and the press, and laws regulating them."}
+- {id: gsp.his.0114, level: 3, home: gsp.his.0096, label: "Socio-Religious Reform Movements", aliases: [Indian Renaissance, Social Reform Movements], description: "Nineteenth- and early twentieth-century reform movements."}
+- {id: gsp.his.0115, level: 4, home: gsp.his.0114, label: "Reform in Bengal", aliases: [Bengal Renaissance], description: "Brahmo Samaj, Young Bengal, Vidyasagar and the Ramakrishna Mission."}
+- {id: gsp.his.0116, level: 4, home: gsp.his.0114, label: "Reform in Western & Northern India", description: "Prarthana Samaj, Arya Samaj, Satyashodhak Samaj and others."}
+- {id: gsp.his.0117, level: 4, home: gsp.his.0114, label: "Reform in South India", description: "Sree Narayana Guru, Self-Respect Movement and Theosophical Society."}
+- {id: gsp.his.0118, level: 4, home: gsp.his.0114, label: "Muslim, Sikh & Parsi Reform Movements", aliases: [Aligarh Movement, Deoband], description: "Reform within the Muslim, Sikh and Parsi communities."}
+- {id: gsp.his.0119, level: 3, home: gsp.his.0096, label: "Early Uprisings against British Rule", description: "Civil, tribal and peasant revolts before and after 1857."}
+- {id: gsp.his.0120, level: 4, home: gsp.his.0119, label: "Civil Rebellions", aliases: [Sanyasi Revolt, Polygar Rebellion], description: "Revolts led by displaced rulers, zamindars and religious groups."}
+- {id: gsp.his.0121, level: 4, home: gsp.his.0119, label: "Tribal Revolts", aliases: [Santhal Rebellion, Kol Rebellion], description: "Tribal uprisings against colonial land and forest policies."}
+- {id: gsp.his.0122, level: 4, home: gsp.his.0119, label: "Peasant Movements", description: "Peasant protests against planters, moneylenders and zamindars."}
+
+# ═════════════ FREEDOM STRUGGLE ═════════════
+- {id: gsp.his.0123, level: 2, home: gsp.his.0001, label: "Freedom Struggle (1857–1947)", aliases: [Indian National Movement, Freedom Movement, National Movement], description: "From the Revolt of 1857 to Independence and Partition."}
+- {id: gsp.his.0124, level: 3, home: gsp.his.0123, label: "Revolt of 1857", aliases: [First War of Independence, Sepoy Mutiny], description: "Causes, centres, leaders, nature and consequences of the 1857 revolt."}
+- {id: gsp.his.0125, level: 4, home: gsp.his.0124, label: "Causes of the Revolt", description: "Political, economic, socio-religious and military causes."}
+- {id: gsp.his.0126, level: 4, home: gsp.his.0124, label: "Centres & Leaders of the Revolt", description: "Main centres and the leaders associated with each."}
+- {id: gsp.his.0127, level: 4, home: gsp.his.0124, label: "Nature, Failure & Consequences", description: "Character of the revolt, reasons for failure and changes after 1858."}
+- {id: gsp.his.0128, level: 3, home: gsp.his.0123, label: "Rise of Nationalism & Early Associations", aliases: [Pre-Congress Associations], description: "Factors behind Indian nationalism and political associations before 1885."}
+- {id: gsp.his.0129, level: 3, home: gsp.his.0123, label: "Indian National Congress: Moderate Phase", aliases: [Moderates, Early Nationalists, Foundation of INC], description: "Founding of the Congress (1885) and the Moderates' methods and achievements."}
+- {id: gsp.his.0130, level: 3, home: gsp.his.0123, label: "Partition of Bengal & Swadeshi Movement", aliases: [Swadeshi Movement, Boycott Movement], description: "Partition of 1905 and the Swadeshi and Boycott movement."}
+- {id: gsp.his.0131, level: 3, home: gsp.his.0123, label: "Extremists & the Surat Split", aliases: [Extremists, Lal-Bal-Pal], description: "Rise of the Extremists and the 1907 Congress split."}
+- {id: gsp.his.0132, level: 3, home: gsp.his.0123, label: "Revolutionary Nationalism", aliases: [Revolutionary Movement], description: "Revolutionary activity in India and abroad."}
+- {id: gsp.his.0133, level: 4, home: gsp.his.0132, label: "Revolutionaries: First Phase", description: "Revolutionary groups up to the end of the First World War."}
+- {id: gsp.his.0134, level: 4, home: gsp.his.0132, label: "Revolutionaries: Second Phase", description: "HRA/HSRA, Bhagat Singh and revolutionaries of the 1920s–30s."}
+- {id: gsp.his.0135, level: 3, home: gsp.his.0123, label: "Home Rule Movement & Lucknow Pact", aliases: [Home Rule League], description: "Home Rule Leagues of Tilak and Besant, and the 1916 Lucknow Pact."}
+- {id: gsp.his.0136, level: 3, home: gsp.his.0123, label: "Gandhi's Early Satyagrahas", aliases: [Champaran, Kheda], description: "Gandhi in South Africa and his first satyagrahas in India."}
+- {id: gsp.his.0137, level: 3, home: gsp.his.0123, label: "Rowlatt Act & Jallianwala Bagh", aliases: [Rowlatt Satyagraha], description: "Protest against the Rowlatt Act and the 1919 massacre at Amritsar."}
+- {id: gsp.his.0138, level: 3, home: gsp.his.0123, label: "Khilafat & Non-Cooperation Movement", aliases: [Non-Cooperation Movement, Chauri Chaura], description: "Mass movement of 1920–22 and its withdrawal after Chauri Chaura."}
+- {id: gsp.his.0139, level: 3, home: gsp.his.0123, label: "Swarajists & No-Changers", description: "Council-entry debate of the 1920s and the constructive programme."}
+- {id: gsp.his.0140, level: 3, home: gsp.his.0123, label: "Simon Commission & Nehru Report", description: "All-white commission of 1927, its boycott and the Nehru Report."}
+- {id: gsp.his.0141, level: 3, home: gsp.his.0123, label: "Civil Disobedience Movement", description: "Purna Swaraj, the Salt Satyagraha and the negotiations of 1930–34."}
+- {id: gsp.his.0142, level: 4, home: gsp.his.0141, label: "Purna Swaraj & Dandi March", aliases: [Lahore Session 1929, Salt Satyagraha], description: "Complete independence resolution and the Salt March."}
+- {id: gsp.his.0143, level: 4, home: gsp.his.0141, label: "Round Table Conferences & Gandhi–Irwin Pact", aliases: [RTC], description: "Three conferences in London and the 1931 pact."}
+- {id: gsp.his.0144, level: 4, home: gsp.his.0141, label: "Communal Award & Poona Pact", description: "Separate electorates for depressed classes and the Gandhi–Ambedkar agreement of 1932."}
+- {id: gsp.his.0145, level: 3, home: gsp.his.0123, label: "1937 Elections & Congress Ministries", aliases: [Provincial Elections 1937], description: "Elections under the 1935 Act and Congress rule in the provinces."}
+- {id: gsp.his.0146, level: 3, home: gsp.his.0123, label: "Left Movements, Peasants & Workers", aliases: [Kisan Sabha], description: "Socialist and communist groups, kisan sabhas and trade unions."}
+- {id: gsp.his.0147, level: 3, home: gsp.his.0123, label: "Depressed Classes Movement", aliases: [Dalit Movement, Ambedkar], description: "Movements for the rights of the depressed classes, led by Ambedkar and others."}
+- {id: gsp.his.0148, level: 3, home: gsp.his.0123, label: "Cripps Mission & Quit India Movement", aliases: [August Kranti, Quit India], description: "Wartime offers and the 1942 Quit India Movement."}
+- {id: gsp.his.0149, level: 3, home: gsp.his.0123, label: "Subhas Chandra Bose & the INA", description: "Bose, the Forward Bloc, the INA and its trials."}
+- {id: gsp.his.0150, level: 3, home: gsp.his.0123, label: "Muslim League & Communal Politics", description: "Communal politics and the demand for Pakistan."}
+- {id: gsp.his.0151, level: 3, home: gsp.his.0123, label: "Cabinet Mission to Independence", aliases: [Transfer of Power, Partition of India], description: "Post-war negotiations, the Interim Government, Partition and Independence."}
+
+# ═════════════ POST-INDEPENDENCE INDIA ═════════════
+- {id: gsp.his.0152, level: 2, home: gsp.his.0001, label: "Post-Independence India (1947–1991)", aliases: [India after Independence, Post-Independence Consolidation], description: "Consolidation, reorganisation, planning, wars, the Emergency and the road to 1991."}
+- {id: gsp.his.0153, level: 3, home: gsp.his.0152, label: "Partition & Integration of Princely States", aliases: [Integration of Princely States], description: "Refugee rehabilitation and integration of the princely states."}
+- {id: gsp.his.0154, level: 3, home: gsp.his.0152, label: "Linguistic Reorganisation of States", aliases: [Linguistic States], description: "Linguistic demands, commissions and the reorganisation of 1956 and after."}
+- {id: gsp.his.0155, level: 3, home: gsp.his.0152, label: "Nehruvian Era: Planning & Non-Alignment", aliases: [Nehruvian Era], description: "Planned development and non-aligned foreign policy under Nehru."}
+- {id: gsp.his.0156, level: 3, home: gsp.his.0152, label: "Wars of 1962, 1965 & 1971", aliases: [Indo-Pak Wars], description: "India's wars with China and Pakistan."}
+- {id: gsp.his.0157, level: 3, home: gsp.his.0152, label: "Emergency & the Janata Government", aliases: [Emergency 1975], description: "The 1975–77 Emergency and the first non-Congress government."}
+- {id: gsp.his.0158, level: 3, home: gsp.his.0152, label: "Land Reforms & Green Revolution", description: "Agrarian change after Independence."}
+- {id: gsp.his.0159, level: 3, home: gsp.his.0152, label: "Regional Movements & Insurgencies", aliases: [Punjab Crisis, Naxalbari], description: "Regional and separatist movements and insurgencies."}
+- {id: gsp.his.0160, level: 3, home: gsp.his.0152, label: "Social Movements after Independence", description: "Environmental, women's, Dalit and peasant movements."}
+- {id: gsp.his.0161, level: 3, home: gsp.his.0152, label: "1991 Crisis & Economic Reforms", aliases: [1991 Reforms], description: "The balance-of-payments crisis and the liberalisation that followed."}
+
+# ═════════════ WORLD HISTORY ═════════════
+- {id: gsp.his.0162, level: 2, home: gsp.his.0001, label: "World History", description: "World history from the Renaissance to the end of the Cold War."}
+- {id: gsp.his.0163, level: 3, home: gsp.his.0162, label: "Renaissance, Reformation & Enlightenment", description: "Rebirth of learning, religious reform and Enlightenment thought."}
+- {id: gsp.his.0164, level: 3, home: gsp.his.0162, label: "Geographical Discoveries", aliases: [Age of Discovery], description: "European voyages of exploration and their consequences."}
+- {id: gsp.his.0165, level: 3, home: gsp.his.0162, label: "American Revolution", aliases: [American War of Independence], description: "Causes, course and significance of American independence."}
+- {id: gsp.his.0166, level: 3, home: gsp.his.0162, label: "French Revolution & Napoleon", description: "The Revolution of 1789, the Napoleonic era and the Congress of Vienna."}
+- {id: gsp.his.0167, level: 3, home: gsp.his.0162, label: "Industrial Revolution", description: "Origins and social consequences of industrialisation."}
+- {id: gsp.his.0168, level: 3, home: gsp.his.0162, label: "Political Ideologies", aliases: [Capitalism, Socialism, Communism, Liberalism], description: "Liberalism, capitalism, socialism and communism."}
+- {id: gsp.his.0169, level: 3, home: gsp.his.0162, label: "Unification of Italy & Germany", aliases: [Risorgimento, Bismarck], description: "Nineteenth-century nationalism and the unification of Italy and Germany."}
+- {id: gsp.his.0170, level: 3, home: gsp.his.0162, label: "Imperialism & Colonialism", aliases: [Scramble for Africa, New Imperialism], description: "European colonial expansion in Asia and Africa."}
+- {id: gsp.his.0171, level: 3, home: gsp.his.0162, label: "World War I", aliases: [First World War], description: "Causes, course and peace settlement of the First World War."}
+- {id: gsp.his.0172, level: 3, home: gsp.his.0162, label: "Russian Revolution", aliases: [October Revolution], description: "Revolutions of 1917 and the Soviet state."}
+- {id: gsp.his.0173, level: 3, home: gsp.his.0162, label: "Inter-War Period", aliases: [Fascism, Nazism], description: "Depression, fascism, Nazism and the failure of collective security."}
+- {id: gsp.his.0174, level: 3, home: gsp.his.0162, label: "World War II", aliases: [Second World War], description: "Causes, course and consequences of the Second World War."}
+- {id: gsp.his.0175, level: 3, home: gsp.his.0162, label: "Cold War", description: "US–Soviet rivalry, blocs and crises."}
+- {id: gsp.his.0176, level: 3, home: gsp.his.0162, label: "Decolonisation in Asia & Africa", aliases: [Decolonisation], description: "End of colonial empires after the Second World War."}
+- {id: gsp.his.0177, level: 3, home: gsp.his.0162, label: "Chinese Revolution", aliases: [Communist Revolution in China], description: "From the 1911 revolution to Mao's China."}
+- {id: gsp.his.0178, level: 3, home: gsp.his.0162, label: "Collapse of the Soviet Union", aliases: [Disintegration of USSR, End of Cold War, Glasnost, Perestroika], description: "Gorbachev's reforms and the end of the USSR in 1991."}
+- {id: gsp.his.0179, level: 3, home: gsp.his.0162, label: "American Civil War & Civil Rights", aliases: [Abolition of Slavery, Civil Rights Movement], description: "The Civil War, the end of slavery and the civil rights movement."}
+
+# ═════════════ HISTORY OF KARNATAKA ═════════════
+- id: gsp.his.0180
+  level: 2
+  home: gsp.his.0001
+  label: "History of Karnataka"
+  aliases: [Karnataka History]
+  description: "Karnataka's dynasties, movements, freedom struggle and unification."
+  exam_tags: {remove: [national_only]}
+- {id: gsp.his.0181, level: 3, home: gsp.his.0180, label: "Prehistoric & Early Karnataka", aliases: [Maski], description: "Prehistoric sites and early historic Karnataka, including Mauryan and Satavahana links."}
+- {id: gsp.his.0182, level: 3, home: gsp.his.0180, label: "Dynasties of Karnataka", description: "Dynasties that ruled from Karnataka; Chalukyas and Rashtrakutas are linked from South Indian Kingdoms."}
+- {id: gsp.his.0183, level: 4, home: gsp.his.0182, label: "Kadambas of Banavasi", aliases: [Kadambas], description: "Earliest native dynasty of Karnataka."}
+- {id: gsp.his.0184, level: 4, home: gsp.his.0182, label: "Western Gangas of Talakad", aliases: [Gangas, Talakad Gangas], description: "Ganga dynasty of southern Karnataka."}
+- {id: gsp.his.0185, level: 4, home: gsp.his.0182, label: "Hoysalas", aliases: [Hoysalas of Dwarasamudra], description: "Dynasty of Dwarasamudra (Halebidu)."}
+- {id: gsp.his.0186, level: 4, home: gsp.his.0182, label: "Kalachuris of Kalyana & Sevunas", aliases: [Kalachuris, Seunas, Yadavas of Devagiri], description: "Kalachuri rule at Kalyana and the Sevunas of Devagiri."}
+- {id: gsp.his.0187, level: 3, home: gsp.his.0180, label: "Vijayanagara, Bahmanis & Nayakas in Karnataka", description: "Vijayanagara and the Deccan Sultanates in Karnataka, and the Nayaka successor states."}
+- {id: gsp.his.0188, level: 4, home: gsp.his.0187, label: "Nayakas of Keladi & Chitradurga", aliases: [Keladi Nayakas, Chitradurga Nayakas], description: "Successor states after Vijayanagara."}
+- {id: gsp.his.0189, level: 4, home: gsp.his.0187, label: "Adil Shahis of Bijapur", aliases: [Bijapur Sultanate], description: "Bijapur sultanate and its contributions."}
+- {id: gsp.his.0190, level: 3, home: gsp.his.0180, label: "Mysore: Wodeyars, Hyder Ali & Tipu", aliases: [Mysore Kingdom], description: "The Mysore kingdom from the early Wodeyars to the princely state."}
+- {id: gsp.his.0191, level: 4, home: gsp.his.0190, label: "Early Wodeyars", aliases: [Raja Wodeyar], description: "Wodeyar rulers before Hyder Ali."}
+- {id: gsp.his.0192, level: 4, home: gsp.his.0190, label: "Hyder Ali & Tipu Sultan", description: "Rule of Hyder Ali and Tipu Sultan (1761–1799) and their reforms."}
+- {id: gsp.his.0193, level: 4, home: gsp.his.0190, label: "Mysore under British Paramountcy", aliases: [Dewans of Mysore], description: "Krishnaraja Wodeyar III, Commissioners' rule (1831–1881), rendition and the Dewans."}
+- {id: gsp.his.0194, level: 4, home: gsp.his.0190, label: "Krishnaraja Wodeyar IV & Model Mysore", aliases: [Visvesvaraya, Model State], description: "Modernisation of Mysore in the early 20th century."}
+- {id: gsp.his.0195, level: 3, home: gsp.his.0180, label: "Vachana & Haridasa Movements", aliases: [Karnataka Bhakti], description: "Karnataka's devotional and social reform movements.", also_in: [gsp.his.0081]}
+- {id: gsp.his.0196, level: 4, home: gsp.his.0195, label: "Vachana Movement", aliases: [Sharana Movement, Veerashaivism, Lingayat Movement], description: "Twelfth-century movement led by Basavanna and the Sharanas."}
+- {id: gsp.his.0197, level: 4, home: gsp.his.0195, label: "Haridasa Movement", aliases: [Dasa Sahitya, Dasa Movement], description: "Devotional movement of Purandaradasa, Kanakadasa and others."}
+- {id: gsp.his.0198, level: 3, home: gsp.his.0180, label: "Freedom Movement in Karnataka", description: "Resistance to British rule and the national movement in Karnataka."}
+- {id: gsp.his.0199, level: 4, home: gsp.his.0198, label: "Early Resistance in Karnataka", aliases: [Kittur Rebellion, Kittur Chennamma, Halagali Bedas], description: "Armed resistance to the British in the 19th century."}
+- {id: gsp.his.0200, level: 4, home: gsp.his.0198, label: "National Movement in Karnataka", aliases: [Belgaum Congress 1924], description: "Congress activity and Gandhian movements in Karnataka."}
+- {id: gsp.his.0201, level: 4, home: gsp.his.0198, label: "Freedom Struggle in Hyderabad-Karnataka", aliases: [Hyderabad Liberation, Kalyana Karnataka Liberation], description: "Struggle against the Nizam and integration with India in 1948."}
+- {id: gsp.his.0202, level: 3, home: gsp.his.0180, label: "Unification of Karnataka", aliases: [Karnataka Ekikarana, Mysore State 1956], description: "Movement to unite Kannada-speaking regions, achieved in 1956; renamed Karnataka in 1973.", also_in: [gsp.his.0154]}
+- {id: gsp.his.0203, level: 3, home: gsp.his.0180, label: "Karnataka after Unification", aliases: [Devaraj Urs, Land Reforms Karnataka], description: "Political and social change after 1956, including the land reforms under Devaraj Urs."}

@@ -1,0 +1,41 @@
+# Entities for Quantitative Aptitude – Arithmetic. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.6401, level: 5, entity_type: concept, home: gsp.qnt.0008, label: "Percentage Basics", description: "Converting fractions to percentages and finding a percentage of a number."}
+- {id: ent.con.6402, level: 5, entity_type: concept, home: gsp.qnt.0008, label: "Percentage Change", aliases: ["Percentage Increase"], description: "Increase and decrease, and percentage points."}
+- {id: ent.con.6403, level: 5, entity_type: concept, home: gsp.qnt.0008, label: "Successive Percentage Change", aliases: ["Net Percentage Change"], description: "Net effect of two or more changes."}
+- {id: ent.con.6404, level: 5, entity_type: concept, home: gsp.qnt.0008, label: "Population and Depreciation", description: "Growth and decline at a fixed percentage each year."}
+- {id: ent.con.6405, level: 5, entity_type: concept, home: gsp.qnt.0008, label: "Price and Consumption", description: "Change in consumption to keep spending fixed when price changes."}
+- {id: ent.con.6406, level: 5, entity_type: concept, home: gsp.qnt.0008, label: "Elections and Examinations", description: "Percentage problems on votes, marks and pass rates."}
+- {id: ent.con.6407, level: 5, entity_type: concept, home: gsp.qnt.0009, label: "Ratio and Proportion Basics", aliases: ["Direct Proportion", "Inverse Proportion"], description: "Ratios, compound ratios, and direct and inverse proportion."}
+- {id: ent.con.6408, level: 5, entity_type: concept, home: gsp.qnt.0009, label: "Mean, Third and Fourth Proportional", description: "Proportion terms between numbers."}
+- {id: ent.con.6409, level: 5, entity_type: concept, home: gsp.qnt.0009, label: "Coins and Income Ratios", description: "Ratio problems on coins, incomes and expenditure."}
+- {id: ent.con.6437, level: 5, entity_type: concept, home: gsp.qnt.0009, label: "Unitary Method", description: "Finding the value of one unit first, then of the required number of units."}
+- {id: ent.con.6410, level: 5, entity_type: concept, home: gsp.qnt.0009, label: "Partnership", aliases: ["Simple Partnership", "Compound Partnership"], description: "Sharing profit in proportion to capital and time; simple and compound partnership."}
+- {id: ent.con.6411, level: 5, entity_type: concept, home: gsp.qnt.0010, label: "Average Basics", description: "Average as sum divided by number; average of consecutive numbers."}
+- {id: ent.con.6412, level: 5, entity_type: concept, home: gsp.qnt.0010, label: "Weighted Average", description: "Average of groups of different sizes."}
+- {id: ent.con.6413, level: 5, entity_type: concept, home: gsp.qnt.0010, label: "Replacement and Inclusion Averages", description: "Change in average when a member is added, removed or replaced."}
+- {id: ent.con.6414, level: 5, entity_type: concept, home: gsp.qnt.0010, label: "Average Speed", description: "Average speed for equal distances is the harmonic mean of speeds."}
+- {id: ent.con.6415, level: 5, entity_type: concept, home: gsp.qnt.0010, label: "Problems on Ages", description: "Present, past and future ages in ratios and sums."}
+- {id: ent.con.6416, level: 5, entity_type: concept, home: gsp.qnt.0011, label: "Cost Price and Selling Price", aliases: ["Cost Price", "Selling Price"], description: "Profit and loss as a percentage of cost price."}
+- {id: ent.con.6417, level: 5, entity_type: concept, home: gsp.qnt.0011, label: "Marked Price and Discount", aliases: ["Successive Discount", "Marked Price"], description: "Discount on marked price; successive discounts."}
+- {id: ent.con.6418, level: 5, entity_type: concept, home: gsp.qnt.0011, label: "Dishonest Dealer", aliases: ["False Weights"], description: "Profit from false weights or measures."}
+- {id: ent.con.6419, level: 5, entity_type: concept, home: gsp.qnt.0011, label: "Profit and Loss on Two Articles", description: "Overall result when two items are sold at the same price."}
+- {id: ent.con.6420, level: 5, entity_type: concept, home: gsp.qnt.0012, label: "Simple Interest", description: "Interest on principal only: SI = P × R × T ÷ 100."}
+- {id: ent.con.6421, level: 5, entity_type: concept, home: gsp.qnt.0012, label: "Compound Interest", aliases: ["Half-Yearly Compounding"], description: "Interest on principal and earlier interest; yearly, half-yearly and quarterly compounding."}
+- {id: ent.con.6422, level: 5, entity_type: concept, home: gsp.qnt.0012, label: "Difference between CI and SI", description: "Difference for two and three years at the same rate."}
+- {id: ent.con.6423, level: 5, entity_type: concept, home: gsp.qnt.0012, label: "Instalments", description: "Equal yearly instalments under simple and compound interest."}
+- {id: ent.con.6424, level: 5, entity_type: concept, home: gsp.qnt.0013, label: "Work and Efficiency", aliases: ["Efficiency"], description: "Work done per day and efficiency of workers."}
+- {id: ent.con.6425, level: 5, entity_type: concept, home: gsp.qnt.0013, label: "Group Work", description: "People working together or leaving mid-way."}
+- {id: ent.con.6426, level: 5, entity_type: concept, home: gsp.qnt.0013, label: "Work and Wages", description: "Sharing wages in proportion to work done."}
+- {id: ent.con.6427, level: 5, entity_type: concept, home: gsp.qnt.0013, label: "Man-Days", aliases: ["Man Days"], description: "Work as men × days × hours."}
+- {id: ent.con.6428, level: 5, entity_type: concept, home: gsp.qnt.0013, label: "Pipes and Cisterns", aliases: ["Pipes and Cisterns Problems"], description: "Inlet and outlet pipes filling and emptying tanks."}
+- {id: ent.con.6429, level: 5, entity_type: concept, home: gsp.qnt.0014, label: "Speed, Distance and Time Basics", description: "Distance = speed × time; km/h and m/s conversion (multiply by 5/18)."}
+- {id: ent.con.6430, level: 5, entity_type: concept, home: gsp.qnt.0014, label: "Relative Speed", description: "Speeds add in opposite directions and subtract in the same direction."}
+- {id: ent.con.6431, level: 5, entity_type: concept, home: gsp.qnt.0014, label: "Problems on Trains", aliases: ["Trains Problems"], description: "Trains crossing poles, platforms and other trains."}
+- {id: ent.con.6432, level: 5, entity_type: concept, home: gsp.qnt.0014, label: "Boats and Streams", aliases: ["Upstream", "Downstream"], description: "Upstream and downstream speeds."}
+- {id: ent.con.6433, level: 5, entity_type: concept, home: gsp.qnt.0014, label: "Races and Circular Tracks", aliases: ["Races"], description: "Head starts, dead heats and meeting on circular tracks."}
+- {id: ent.con.6434, level: 5, entity_type: concept, home: gsp.qnt.0015, label: "Rule of Alligation", description: "Finding the ratio in which two items at different prices are mixed."}
+- {id: ent.con.6435, level: 5, entity_type: concept, home: gsp.qnt.0015, label: "Replacement of Mixture", description: "Repeated removal and replacement of liquid."}
+- {id: ent.con.6436, level: 5, entity_type: concept, home: gsp.qnt.0015, label: "Milk and Water Problems", description: "Ratio of milk and water after mixing."}

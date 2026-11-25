@@ -1,0 +1,187 @@
+# GS Prelims map: Polity & Governance (subject code: pol)
+# Schema: kg/SCHEMA.md. IDs are permanent. Edit labels freely, never IDs.
+# Levels here: 1 Subject · 2 Area · 3 Topic · 4 Subtopic. Level-5 entities live in kg/ent/ (next pass).
+
+map: gsp
+subject: pol
+nodes:
+
+# ── L1 ─────────────────────────────────────────────────────────────
+- id: gsp.pol.0001
+  level: 1
+  label: "Polity & Governance"
+  aliases: [Polity, Indian Polity, Indian Constitution, Constitution, GS2 Polity]
+  description: "The Indian Constitution, the political system, Panchayati Raj, public policy, rights issues and governance."
+  exam_tags: {set: [all_gs_objective]}
+  sources: ["upsc-cse-syllabus: Prelims Paper I – Indian Polity and Governance", "kpsc-kas-mains: GS2 Section II"]
+
+# ── Making of the Constitution ────────────────────────────────────
+- {id: gsp.pol.0002, level: 2, home: gsp.pol.0001, label: "Making of the Constitution", aliases: [Historical Background, Constitutional History], description: "Constitutional evolution under Company and Crown rule, and the Constituent Assembly."}
+- {id: gsp.pol.0003, level: 3, home: gsp.pol.0002, label: "Regulating & Charter Acts (1773–1853)", aliases: [Company Rule Acts, Regulating Act 1773, "Pitt's India Act", Charter Act 1813, Charter Act 1833, Charter Act 1853], description: "Acts of 1773–1853 regulating East India Company rule and centralising administration."}
+- {id: gsp.pol.0004, level: 3, home: gsp.pol.0002, label: "Government of India Acts (1858–1947)", aliases: [Crown Rule Acts], description: "Acts under Crown rule that gradually introduced representative and responsible government."}
+- {id: gsp.pol.0005, level: 4, home: gsp.pol.0004, label: "Indian Councils Acts (1861, 1892, 1909)", aliases: [Indian Councils Act 1909], description: "Acts that associated Indians with legislative councils and introduced separate electorates."}
+- {id: gsp.pol.0006, level: 4, home: gsp.pol.0004, label: "Government of India Act 1919", aliases: [Montford Reforms, Montagu-Chelmsford Reforms], description: "Introduced dyarchy in the provinces and a bicameral central legislature."}
+- {id: gsp.pol.0007, level: 4, home: gsp.pol.0004, label: "Government of India Act 1935", aliases: [GoI Act 1935], description: "Provincial autonomy, a proposed All-India Federation, the Federal Court; a major source of the Constitution."}
+- {id: gsp.pol.0008, level: 4, home: gsp.pol.0004, label: "Indian Independence Act 1947", description: "Ended British rule and created the dominions of India and Pakistan."}
+- {id: gsp.pol.0009, level: 3, home: gsp.pol.0002, label: "Constituent Assembly", aliases: [CA Debates], description: "Body that framed the Constitution between 1946 and 1949."}
+- {id: gsp.pol.0010, level: 4, home: gsp.pol.0009, label: "Composition & Committees", aliases: [Cabinet Mission Plan, Drafting Committee], description: "Membership under the Cabinet Mission Plan, and the major committees including the Drafting Committee."}
+- {id: gsp.pol.0011, level: 4, home: gsp.pol.0009, label: "Objectives Resolution & Adoption", aliases: [Objectives Resolution, 26 November 1949], description: "The Objectives Resolution and the adoption and commencement of the Constitution."}
+# ── Salient Features & Preamble ───────────────────────────────────
+- {id: gsp.pol.0012, level: 2, home: gsp.pol.0001, label: "Salient Features & Preamble", description: "Defining features of the Constitution, its sources, the Preamble, Parts and Schedules."}
+- {id: gsp.pol.0013, level: 3, home: gsp.pol.0012, label: "Salient Features of the Constitution", aliases: [Features of the Constitution], description: "Defining features of the Constitution: written, federal with a unitary bias, parliamentary, rigid-cum-flexible."}
+- {id: gsp.pol.0014, level: 4, home: gsp.pol.0013, label: "Sources of the Constitution", aliases: [Borrowed Features, Sources of the Constitution], description: "Features borrowed from the 1935 Act and from foreign constitutions."}
+- {id: gsp.pol.0015, level: 4, home: gsp.pol.0013, label: "Federal & Unitary Features", aliases: [Federal with Unitary Bias, Quasi-federal], description: "Federal features alongside unitary features such as single citizenship and an integrated judiciary."}
+- {id: gsp.pol.0016, level: 4, home: gsp.pol.0013, label: "Parliamentary System", aliases: [Parliamentary vs Presidential System, Westminster Model], description: "Westminster-style parliamentary government compared with the presidential system."}
+- {id: gsp.pol.0017, level: 3, home: gsp.pol.0012, label: "Preamble", aliases: [Preamble of India], description: "Introductory statement of the Constitution's source, objectives and ideals."}
+- {id: gsp.pol.0018, level: 4, home: gsp.pol.0017, label: "Key Words of the Preamble", aliases: [Justice], description: "The terms of the Preamble and what each means."}
+- {id: gsp.pol.0019, level: 4, home: gsp.pol.0017, label: "Preamble: Amendment & Case Law", description: "Whether the Preamble is part of the Constitution and amendable; its 1976 amendment."}
+- {id: gsp.pol.0020, level: 3, home: gsp.pol.0012, label: "Parts & Schedules of the Constitution", aliases: [Schedules, Parts of the Constitution, Twelve Schedules], description: "The Parts of the Constitution and its twelve Schedules."}
+# ── Union, Territory & Citizenship ────────────────────────────────
+- {id: gsp.pol.0021, level: 2, home: gsp.pol.0001, label: "Union, Territory & Citizenship", description: "Parts I and II: formation of states and citizenship."}
+- {id: gsp.pol.0022, level: 3, home: gsp.pol.0021, label: "Union & its Territory (Arts 1–4)", aliases: [Reorganisation of States, States Reorganisation Commission], description: "Formation of new States and alteration of boundaries and names (Articles 1–4)."}
+- {id: gsp.pol.0023, level: 3, home: gsp.pol.0021, label: "Citizenship (Arts 5–11)", aliases: [Citizenship Act 1955, CAA 2019, OCI, NRC], description: "Constitutional provisions on citizenship and the Citizenship Act."}
+# ── Fundamental Rights ────────────────────────────────────────────
+- {id: gsp.pol.0024, level: 2, home: gsp.pol.0001, label: "Fundamental Rights", aliases: [FRs, Part III, Articles 12–35], description: "Part III rights, their limits, remedies and safeguards for SCs, STs and minorities."}
+- {id: gsp.pol.0025, level: 3, home: gsp.pol.0024, label: "Definition of State & Article 13", description: "Meaning of 'State' and the voidness of laws that violate Fundamental Rights."}
+- {id: gsp.pol.0026, level: 3, home: gsp.pol.0024, label: "Right to Equality (Arts 14–18)", aliases: [Untouchability, Abolition of Titles], description: "Equality before law, non-discrimination, equal opportunity, abolition of untouchability and titles."}
+- {id: gsp.pol.0027, level: 3, home: gsp.pol.0024, label: "Right to Freedom (Arts 19–22)", description: "Six freedoms, protection of life and liberty, education, and safeguards against arrest."}
+- {id: gsp.pol.0028, level: 4, home: gsp.pol.0027, label: "Article 19: Six Freedoms", aliases: [Freedom of Speech, Reasonable Restrictions], description: "The six freedoms and the grounds for reasonable restrictions."}
+- {id: gsp.pol.0029, level: 4, home: gsp.pol.0027, label: "Articles 20–21: Life & Personal Liberty", aliases: [Right to Privacy, Maneka Gandhi case, Double Jeopardy], description: "Protection in respect of conviction and the expanding scope of the right to life and personal liberty."}
+- {id: gsp.pol.0030, level: 4, home: gsp.pol.0027, label: "Article 21A: Right to Education", aliases: [86th Amendment, RTE], description: "Fundamental right to free and compulsory education for children aged 6–14."}
+- {id: gsp.pol.0031, level: 4, home: gsp.pol.0027, label: "Article 22: Arrest & Preventive Detention", aliases: [Preventive Detention, NSA], description: "Rights of arrested persons and the law on preventive detention."}
+- {id: gsp.pol.0032, level: 3, home: gsp.pol.0024, label: "Right against Exploitation (Arts 23–24)", aliases: [Begar, Child Labour], description: "Prohibition of human trafficking, forced labour and hazardous child labour."}
+- {id: gsp.pol.0033, level: 3, home: gsp.pol.0024, label: "Freedom of Religion (Arts 25–28)", aliases: [Essential Religious Practices], description: "Freedom of conscience and religion, subject to public order, morality and health."}
+- {id: gsp.pol.0034, level: 3, home: gsp.pol.0024, label: "Cultural & Educational Rights (Arts 29–30)", aliases: [Minority Institutions], description: "Rights of minorities to conserve culture and run educational institutions."}
+- {id: gsp.pol.0035, level: 3, home: gsp.pol.0024, label: "Constitutional Remedies & Writs (Art 32)", aliases: [Writs], description: "Right to move the Supreme Court and the five writs."}
+- {id: gsp.pol.0036, level: 3, home: gsp.pol.0024, label: "Safeguards for SCs, STs & Minorities", aliases: [Reservations, Article 15(4), Article 16(4), SC/ST Atrocities Act, Prevention of Atrocities Act], description: "Reservations, anti-atrocity laws and other protections for SCs, STs, OBCs and minorities."}
+- {id: gsp.pol.0037, level: 3, home: gsp.pol.0024, label: "Saving Clauses & Limits on FRs (Arts 31A–31C, 33–35)", aliases: [Martial Law], description: "Provisions saving certain laws from Fundamental Rights challenges, and limits for armed forces."}
+- {id: gsp.pol.0038, level: 3, home: gsp.pol.0024, label: "Right to Property (Art 300A)", aliases: [Article 31], description: "Property as a constitutional right after its removal from Part III."}
+# ── DPSP & Fundamental Duties ─────────────────────────────────────
+- {id: gsp.pol.0039, level: 2, home: gsp.pol.0001, label: "DPSP & Fundamental Duties", description: "Part IV directives, their relation with Fundamental Rights, and Part IV-A duties."}
+- {id: gsp.pol.0040, level: 3, home: gsp.pol.0039, label: "Directive Principles (Part IV)", aliases: [DPSP, Directive Principles of State Policy, Articles 36–51], description: "Non-justiciable principles to guide the State in law-making and governance."}
+- {id: gsp.pol.0041, level: 4, home: gsp.pol.0040, label: "Classification of DPSPs", aliases: [Socialistic Principles, Gandhian Principles, Liberal-Intellectual Principles], description: "Socialistic, Gandhian and liberal-intellectual directives."}
+- {id: gsp.pol.0042, level: 4, home: gsp.pol.0040, label: "FR vs DPSP: Conflict & Case Law", aliases: [Champakam Dorairajan, Golaknath], description: "The relationship between Fundamental Rights and DPSPs as shaped by the courts."}
+- {id: gsp.pol.0043, level: 3, home: gsp.pol.0039, label: "Fundamental Duties (Part IV-A)", aliases: [FDs, Swaran Singh Committee], description: "Duties of citizens added by the 42nd and 86th Amendments."}
+# ── Amendment & Basic Structure ───────────────────────────────────
+- {id: gsp.pol.0044, level: 2, home: gsp.pol.0001, label: "Amendment & Basic Structure", description: "How the Constitution is amended, key amendments, and the basic structure doctrine."}
+- {id: gsp.pol.0045, level: 3, home: gsp.pol.0044, label: "Amendment Procedure (Art 368)", aliases: [Special Majority, Ratification by States], description: "Types of majority required to amend the Constitution and the role of States."}
+- {id: gsp.pol.0046, level: 3, home: gsp.pol.0044, label: "Important Amendments", aliases: [Constitutional Amendments, Amendment Acts], description: "Landmark amendments to the Constitution."}
+- {id: gsp.pol.0047, level: 4, home: gsp.pol.0046, label: "42nd & 44th Amendments", aliases: [42nd Amendment, 44th Amendment], description: "The two most sweeping amendments of the Emergency and post-Emergency period."}
+- {id: gsp.pol.0048, level: 4, home: gsp.pol.0046, label: "Recent Amendments (101st onwards)", aliases: [101st Amendment GST, 103rd Amendment EWS, 104th Amendment, 105th Amendment, 106th Amendment], description: "Amendments from 2016 onwards: GST, NCBC, EWS, women's reservation."}
+- {id: gsp.pol.0049, level: 3, home: gsp.pol.0044, label: "Basic Structure Doctrine", aliases: [Basic Structure, Kesavananda Bharati, Minerva Mills], description: "Judicial doctrine limiting Parliament's amending power."}
+# ── Union Executive ───────────────────────────────────────────────
+- {id: gsp.pol.0050, level: 2, home: gsp.pol.0001, label: "Union Executive", description: "President, Vice-President, Prime Minister, Council of Ministers and the Attorney General."}
+- {id: gsp.pol.0051, level: 3, home: gsp.pol.0050, label: "President", aliases: [President of India], description: "Head of the State: election, powers, privileges and removal."}
+- {id: gsp.pol.0052, level: 4, home: gsp.pol.0051, label: "Election & Impeachment of the President", aliases: [Electoral College], description: "Electoral college, eligibility, term and impeachment of the President."}
+- {id: gsp.pol.0053, level: 4, home: gsp.pol.0051, label: "Powers of the President", aliases: [Veto Power, Ordinance, Pardoning Power], description: "Executive, legislative, veto, ordinance, pardoning and emergency powers."}
+- {id: gsp.pol.0054, level: 3, home: gsp.pol.0050, label: "Vice-President", aliases: [Vice-President of India, Chairman of Rajya Sabha], description: "Election, term, removal and role of the Vice-President as Rajya Sabha Chairman."}
+- {id: gsp.pol.0055, level: 3, home: gsp.pol.0050, label: "Prime Minister & Council of Ministers", aliases: [PM, Cabinet, Cabinet Committees], description: "Appointment, role and collective responsibility of the PM and Council of Ministers."}
+- {id: gsp.pol.0056, level: 3, home: gsp.pol.0050, label: "Attorney General & Solicitor General", aliases: [Attorney General of India], description: "The Union's chief law officers."}
+# ── Parliament ────────────────────────────────────────────────────
+- {id: gsp.pol.0057, level: 2, home: gsp.pol.0001, label: "Parliament", aliases: [Legislature], description: "Composition, membership, procedure, finance, committees and privileges of Parliament."}
+- {id: gsp.pol.0058, level: 3, home: gsp.pol.0057, label: "Lok Sabha & Rajya Sabha: Composition", aliases: [Lok Sabha, Rajya Sabha], description: "Composition, election and term of the two Houses of Parliament."}
+- {id: gsp.pol.0059, level: 3, home: gsp.pol.0057, label: "Membership: Qualifications & Disqualifications", aliases: [Vacation of Seats], description: "Eligibility for membership and grounds for disqualification."}
+- {id: gsp.pol.0060, level: 3, home: gsp.pol.0057, label: "Presiding Officers", aliases: [Speaker, Deputy Speaker, Chairman], description: "Speaker, Deputy Speaker, Chairman and Deputy Chairman."}
+- {id: gsp.pol.0061, level: 3, home: gsp.pol.0057, label: "Sessions & Parliamentary Devices", aliases: [Summoning, Prorogation, Dissolution, Motions, Adjournment Motion], description: "Sessions and devices such as Question Hour, Zero Hour and motions."}
+- {id: gsp.pol.0062, level: 3, home: gsp.pol.0057, label: "Bills & Legislative Procedure", aliases: [Ordinary Bill, Constitution Amendment Bill], description: "Types of Bills and how they become law."}
+- {id: gsp.pol.0063, level: 4, home: gsp.pol.0062, label: "Money Bill & Financial Bills", aliases: [Money Bill, Finance Bill], description: "Money Bills, Financial Bills and the Speaker's certification."}
+- {id: gsp.pol.0064, level: 4, home: gsp.pol.0062, label: "Joint Sitting", description: "Joint sitting of both Houses to resolve a deadlock on ordinary Bills."}
+- {id: gsp.pol.0065, level: 3, home: gsp.pol.0057, label: "Budget in Parliament", aliases: [Annual Financial Statement, Appropriation Bill, Consolidated Fund, Contingency Fund], description: "Stages of the Union budget in Parliament and the funds of the Union."}
+- {id: gsp.pol.0066, level: 3, home: gsp.pol.0057, label: "Parliamentary Committees", aliases: [DRSC, Standing Committees], description: "Financial and standing committees of Parliament."}
+- {id: gsp.pol.0067, level: 3, home: gsp.pol.0057, label: "Parliamentary Privileges", aliases: [Breach of Privilege], description: "Privileges of Parliament and its members, and breach of privilege."}
+- {id: gsp.pol.0068, level: 3, home: gsp.pol.0057, label: "Delegated Legislation & Parliamentary Control", aliases: [Subordinate Legislation], description: "Rule-making delegated to the executive and Parliament's oversight of it."}
+# ── Judiciary ─────────────────────────────────────────────────────
+- {id: gsp.pol.0069, level: 2, home: gsp.pol.0001, label: "Judiciary", aliases: [Indian Judiciary, Courts], description: "Supreme Court, High Courts, subordinate courts, judicial review, tribunals and reforms."}
+- {id: gsp.pol.0070, level: 3, home: gsp.pol.0069, label: "Supreme Court", aliases: [SC], description: "The apex court: composition, appointments, independence and jurisdiction."}
+- {id: gsp.pol.0071, level: 4, home: gsp.pol.0070, label: "Appointment of Judges: Collegium & NJAC", aliases: [Collegium, NJAC, Second Judges Case, Removal of Judges], description: "Appointment and removal of judges; the collegium and the NJAC."}
+- {id: gsp.pol.0072, level: 4, home: gsp.pol.0070, label: "Jurisdiction of the Supreme Court", aliases: [Original Jurisdiction, Appellate Jurisdiction, Advisory Jurisdiction, Court of Record], description: "Original, appellate, advisory and writ jurisdiction; court of record."}
+- {id: gsp.pol.0073, level: 3, home: gsp.pol.0069, label: "High Courts", aliases: [HC], description: "Composition, jurisdiction and writ powers of High Courts."}
+- {id: gsp.pol.0074, level: 3, home: gsp.pol.0069, label: "Subordinate Courts", aliases: [District Courts, Subordinate Judiciary], description: "District and lower courts and their control by High Courts."}
+- {id: gsp.pol.0075, level: 3, home: gsp.pol.0069, label: "Judicial Review, Activism & PIL", aliases: [Judicial Review, Judicial Activism, Judicial Overreach, PIL, Public Interest Litigation], description: "Judicial review, judicial activism and public interest litigation."}
+- {id: gsp.pol.0076, level: 3, home: gsp.pol.0069, label: "Tribunals (Arts 323A–323B)", aliases: [Administrative Tribunals, CAT], description: "Administrative and other tribunals under Articles 323A and 323B."}
+- {id: gsp.pol.0077, level: 3, home: gsp.pol.0069, label: "Judicial Reforms & ADR", aliases: [Alternative Dispute Resolution, Lok Adalat, Gram Nyayalaya, e-Courts, Pendency of Cases, Arbitration, Mediation], description: "Pendency, legal aid, Lok Adalats, Gram Nyayalayas, e-Courts, arbitration and mediation."}
+# ── State Government ──────────────────────────────────────────────
+- {id: gsp.pol.0078, level: 2, home: gsp.pol.0001, label: "State Government", aliases: [State Executive], description: "Governor, Chief Minister, Council of Ministers, State Legislature and Advocate General."}
+- {id: gsp.pol.0079, level: 3, home: gsp.pol.0078, label: "Governor", aliases: [Discretionary Powers, Reservation of Bills], description: "Appointment, powers and discretion of the Governor."}
+- {id: gsp.pol.0080, level: 3, home: gsp.pol.0078, label: "Chief Minister & State Council of Ministers", aliases: [CM], description: "Appointment and role of the Chief Minister and State ministers."}
+- {id: gsp.pol.0081, level: 3, home: gsp.pol.0078, label: "State Legislature", aliases: [Vidhan Sabha, Vidhan Parishad, Legislative Council, Bicameral Legislature], description: "Legislative Assemblies and Councils, and the creation or abolition of Councils."}
+- {id: gsp.pol.0082, level: 3, home: gsp.pol.0078, label: "Advocate General", description: "The State's chief law officer."}
+# ── Federalism & Centre–State Relations ───────────────────────────
+- {id: gsp.pol.0083, level: 2, home: gsp.pol.0001, label: "Federalism & Centre–State Relations", aliases: [Federal System, Centre-State Relations, Center State Relations], description: "Legislative, administrative and financial relations, and inter-state relations."}
+- {id: gsp.pol.0084, level: 3, home: gsp.pol.0083, label: "Legislative Relations (Seventh Schedule)", aliases: [Union List, State List, Concurrent List, Residuary Powers], description: "Distribution of legislative powers through the Union, State and Concurrent Lists."}
+- {id: gsp.pol.0085, level: 3, home: gsp.pol.0083, label: "Administrative Relations", aliases: [All-India Services], description: "Union–State administrative relations and the Union's directions to States."}
+- {id: gsp.pol.0086, level: 3, home: gsp.pol.0083, label: "Financial Relations", aliases: [Fiscal Federalism, Tax Devolution], description: "Distribution of taxes, grants-in-aid and fiscal federalism."}
+- {id: gsp.pol.0087, level: 3, home: gsp.pol.0083, label: "Inter-State Relations", aliases: [Inter-State Water Disputes], description: "Inter-State Council, Zonal Councils and inter-State water disputes."}
+- {id: gsp.pol.0088, level: 3, home: gsp.pol.0083, label: "Federalism Debates & Commissions", aliases: [Cooperative Federalism, Competitive Federalism, Sarkaria Commission, Punchhi Commission], description: "Cooperative and competitive federalism and commissions on Centre–State relations."}
+# ── Emergency Provisions ──────────────────────────────────────────
+- {id: gsp.pol.0089, level: 2, home: gsp.pol.0001, label: "Emergency Provisions", aliases: [Part XVIII], description: "National, State and Financial Emergency."}
+- {id: gsp.pol.0090, level: 3, home: gsp.pol.0089, label: "National Emergency (Art 352)", aliases: [Article 358, Article 359], description: "Emergency on grounds of war, external aggression or armed rebellion."}
+- {id: gsp.pol.0091, level: 3, home: gsp.pol.0089, label: "President's Rule (Art 356)", aliases: [State Emergency, S.R. Bommai case], description: "Imposition of President's Rule on failure of constitutional machinery in a State."}
+- {id: gsp.pol.0092, level: 3, home: gsp.pol.0089, label: "Financial Emergency (Art 360)", description: "Emergency when the financial stability of India is threatened."}
+# ── Special Provisions & Territories ──────────────────────────────
+- {id: gsp.pol.0093, level: 2, home: gsp.pol.0001, label: "Special Provisions & Territories", description: "Union Territories, Scheduled and Tribal Areas, and special provisions for states."}
+- {id: gsp.pol.0094, level: 3, home: gsp.pol.0093, label: "Union Territories & Delhi", aliases: [NCT of Delhi], description: "Administration of Union Territories and the special status of Delhi."}
+- {id: gsp.pol.0095, level: 3, home: gsp.pol.0093, label: "Scheduled & Tribal Areas (Fifth & Sixth Schedules)", description: "Fifth and Sixth Schedule administration of Scheduled and Tribal Areas."}
+- {id: gsp.pol.0096, level: 3, home: gsp.pol.0093, label: "Special Provisions for States (Art 371 series)", description: "Special provisions for certain States under Articles 371 to 371J."}
+- {id: gsp.pol.0097, level: 3, home: gsp.pol.0093, label: "Jammu & Kashmir: Article 370 & Reorganisation", aliases: [J&K Reorganisation Act 2019, Article 35A], description: "Article 370 and the 2019 reorganisation of Jammu & Kashmir."}
+# ── Local Government ──────────────────────────────────────────────
+- {id: gsp.pol.0098, level: 2, home: gsp.pol.0001, label: "Local Self-Government", aliases: [Panchayati Raj, PRIs, Local Bodies], description: "Panchayats, municipalities, devolution, PESA and co-operative societies."}
+- {id: gsp.pol.0099, level: 3, home: gsp.pol.0098, label: "Panchayati Raj (73rd Amendment)", aliases: [73rd Amendment, Part IX, Gram Sabha], description: "Three-tier rural local government under the 73rd Amendment."}
+- {id: gsp.pol.0100, level: 4, home: gsp.pol.0099, label: "Evolution & Committees", aliases: [Balwant Rai Mehta Committee, Ashok Mehta Committee, GVK Rao Committee, LM Singhvi Committee], description: "Committees that shaped Panchayati Raj before and after 1992."}
+- {id: gsp.pol.0101, level: 3, home: gsp.pol.0098, label: "Municipalities (74th Amendment)", aliases: [74th Amendment, Part IX-A, Urban Local Bodies, ULBs], description: "Urban local government under the 74th Amendment."}
+- {id: gsp.pol.0102, level: 3, home: gsp.pol.0098, label: "Devolution to Local Bodies & PESA", aliases: [3Fs, Funds Functions Functionaries, PESA Act 1996], also_in: [gsp.pol.0095], description: "Funds, functions and functionaries for local bodies, and PESA for Scheduled Areas."}
+- {id: gsp.pol.0103, level: 3, home: gsp.pol.0098, label: "Co-operative Societies (Part IX-B)", aliases: [97th Amendment], description: "Constitutional provisions for co-operative societies."}
+# ── Elections & Political Parties ─────────────────────────────────
+- {id: gsp.pol.0104, level: 2, home: gsp.pol.0001, label: "Elections & Political Parties", description: "Electoral system, RPA, anti-defection law, parties, pressure groups and electoral reforms."}
+- {id: gsp.pol.0105, level: 3, home: gsp.pol.0104, label: "Electoral System & Delimitation", aliases: [First Past the Post, Proportional Representation], description: "First-past-the-post elections, adult suffrage and delimitation of constituencies."}
+- {id: gsp.pol.0106, level: 3, home: gsp.pol.0104, label: "Representation of the People Acts", aliases: [Representation of the People Act], description: "The two Acts governing elections and electoral rolls."}
+- {id: gsp.pol.0107, level: 3, home: gsp.pol.0104, label: "Anti-Defection Law (Tenth Schedule)", aliases: [52nd Amendment, 91st Amendment, Kihoto Hollohan], also_in: [gsp.pol.0059], description: "Disqualification of legislators for defection under the Tenth Schedule."}
+- {id: gsp.pol.0108, level: 3, home: gsp.pol.0104, label: "Political Parties & Pressure Groups", aliases: [National Parties, State Parties, Recognition of Parties], description: "Recognition of parties, and the role of pressure groups."}
+- {id: gsp.pol.0109, level: 3, home: gsp.pol.0104, label: "Electoral Reforms", aliases: [EVM, Electoral Bonds, Simultaneous Elections], description: "EVMs, VVPAT, NOTA, election funding and the Model Code of Conduct."}
+# ── Constitutional Bodies ─────────────────────────────────────────
+- {id: gsp.pol.0110, level: 2, home: gsp.pol.0001, label: "Constitutional Bodies", description: "Bodies created by the Constitution itself."}
+- {id: gsp.pol.0111, level: 3, home: gsp.pol.0110, label: "Election Commission", aliases: [ECI, Chief Election Commissioner], description: "Constitutional body for elections to Parliament, State legislatures, President and Vice-President."}
+- {id: gsp.pol.0112, level: 3, home: gsp.pol.0110, label: "UPSC & State PSCs", aliases: [UPSC, SPSC, Joint PSC], description: "Recruitment commissions for the Union and the States."}
+- {id: gsp.pol.0113, level: 3, home: gsp.pol.0110, label: "Finance Commission", aliases: [15th Finance Commission, 16th Finance Commission], also_in: [gsp.pol.0086], description: "Constitutional body that recommends distribution of taxes between the Union and States."}
+- {id: gsp.pol.0114, level: 3, home: gsp.pol.0110, label: "Comptroller & Auditor General (CAG)", aliases: [CAG], description: "Auditor of the Union and State governments.", also_in: [epf.aud.0009]}
+- {id: gsp.pol.0115, level: 3, home: gsp.pol.0110, label: "National Commissions for SCs, STs & BCs", aliases: [NCSC, NCST, NCBC], description: "Constitutional commissions for SCs, STs and Backward Classes."}
+- {id: gsp.pol.0116, level: 3, home: gsp.pol.0110, label: "GST Council (Art 279A)", aliases: [GST Council], also_in: [gsp.pol.0086], description: "Constitutional body that recommends on GST rates and rules."}
+# ── Non-Constitutional Bodies ─────────────────────────────────────
+- {id: gsp.pol.0117, level: 2, home: gsp.pol.0001, label: "Non-Constitutional Bodies", aliases: [Statutory, Regulatory and Quasi-Judicial Bodies], description: "Statutory, executive, regulatory and quasi-judicial bodies (UPSC GS2: 'Statutory, regulatory and various quasi-judicial bodies')."}
+- {id: gsp.pol.0118, level: 3, home: gsp.pol.0117, label: "Statutory Bodies", description: "Bodies created by Acts of Parliament, such as NHRC, CIC, CVC and Lokpal."}
+- {id: gsp.pol.0119, level: 3, home: gsp.pol.0117, label: "Executive Bodies", description: "Bodies created by executive resolution, such as NITI Aayog and the CBI."}
+- {id: gsp.pol.0120, level: 3, home: gsp.pol.0117, label: "Regulatory & Quasi-Judicial Bodies", aliases: [Regulatory Bodies, Quasi-judicial Bodies], description: "Sectoral regulators and quasi-judicial bodies such as NGT, CCI and TRAI."}
+# ── Other Constitutional Provisions ───────────────────────────────
+- {id: gsp.pol.0121, level: 2, home: gsp.pol.0001, label: "Other Constitutional Provisions", description: "Services under the Union and States, and Official Language."}
+- {id: gsp.pol.0122, level: 3, home: gsp.pol.0121, label: "Services under the Union & States (Part XIV)", aliases: [All India Services, Public Servants], description: "All-India Services, safeguards for civil servants and Public Service Commissions."}
+- {id: gsp.pol.0123, level: 3, home: gsp.pol.0121, label: "Official Language (Part XVII)", aliases: [Official Languages Act], description: "Official language of the Union and States, and the Eighth Schedule languages."}
+# ── Governance ────────────────────────────────────────────────────
+- {id: gsp.pol.0124, level: 2, home: gsp.pol.0001, label: "Governance", description: "Good governance, transparency and accountability, e-governance, civil services and public policy."}
+- {id: gsp.pol.0125, level: 3, home: gsp.pol.0124, label: "Good Governance & Administrative Reforms", aliases: [Good Governance, Administrative Reforms Commission], description: "Principles of good governance and administrative reform commissions."}
+- {id: gsp.pol.0126, level: 3, home: gsp.pol.0124, label: "Transparency & Accountability", aliases: [Accountability, Lokpal and Lokayuktas Act 2013, Whistle Blowers Protection Act], description: "Mechanisms holding government accountable: RTI, Lokpal, citizen's charters, social audit."}
+- {id: gsp.pol.0127, level: 4, home: gsp.pol.0126, label: "RTI Act 2005", aliases: [Right to Information, RTI, Section 8 Exemptions], description: "Right to Information: coverage, exemptions and Information Commissions."}
+- {id: gsp.pol.0128, level: 4, home: gsp.pol.0126, label: "Citizen's Charter & Social Audit", aliases: ["Citizen's Charter", Social Audit, Grievance Redressal], description: "Service standards, grievance redressal and community audit of public programmes."}
+- {id: gsp.pol.0129, level: 3, home: gsp.pol.0124, label: "E-Governance & Digital India", aliases: [e-Governance], description: "Digital delivery of government services and digital public infrastructure.", also_in: [tch.hed.0024], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.pol.0130, level: 3, home: gsp.pol.0124, label: "Civil Services: Role & Reforms", aliases: [Role of Civil Services, Generalist vs Specialist, Bureaucracy], description: "Role of the civil services in a democracy and reforms to them."}
+- {id: gsp.pol.0131, level: 3, home: gsp.pol.0124, label: "Public Policy & Welfare Delivery", aliases: [Public Policy, Policy Implementation, Welfare Schemes Delivery], description: "How public policy is designed, implemented and evaluated, including welfare delivery."}
+# ── Karnataka Polity & Governance ─────────────────────────────────
+- id: gsp.pol.0132
+  level: 2
+  home: gsp.pol.0001
+  label: "Karnataka Polity & Governance"
+  aliases: [Karnataka Administration, Karnataka Government, KAS Polity]
+  description: "Karnataka's government, legislature, local bodies, state institutions and governance initiatives."
+  exam_tags: {remove: [national_only]}
+- {id: gsp.pol.0133, level: 3, home: gsp.pol.0132, label: "Karnataka Executive & District Administration", aliases: [Governor of Karnataka, Chief Secretary, Vidhana Soudha, Regional Commissioner, Deputy Commissioner], description: "Karnataka's State executive and its field administration, from division to village."}
+- {id: gsp.pol.0134, level: 3, home: gsp.pol.0132, label: "Karnataka Legislature & Article 371J", aliases: [Vidhana Sabha, Vidhana Parishad, Kalyana Karnataka, Hyderabad-Karnataka, 98th Amendment], also_in: [gsp.pol.0096], description: "Karnataka's bicameral legislature and special provisions for Kalyana Karnataka."}
+- {id: gsp.pol.0135, level: 3, home: gsp.pol.0132, label: "Panchayati Raj in Karnataka", aliases: [Karnataka Gram Swaraj and Panchayat Raj Act 1993, Zilla Panchayat, Taluk Panchayat, Grama Panchayat], also_in: [gsp.pol.0099], description: "Karnataka's three-tier Panchayati Raj system and its laws."}
+- {id: gsp.pol.0136, level: 3, home: gsp.pol.0132, label: "Urban Local Bodies & Bengaluru Governance", aliases: [City Corporations], also_in: [gsp.pol.0101], description: "Municipal bodies in Karnataka and the governance of Bengaluru."}
+- {id: gsp.pol.0137, level: 3, home: gsp.pol.0132, label: "KPSC", aliases: [Karnataka Public Service Commission], also_in: [gsp.pol.0112], description: "Karnataka Public Service Commission and recruitment reforms."}
+- {id: gsp.pol.0138, level: 3, home: gsp.pol.0132, label: "Karnataka Lokayukta", aliases: [Lokayukta, Karnataka Lokayukta Act 1984, Upalokayukta], also_in: [gsp.pol.0118], description: "Karnataka's anti-corruption ombudsman."}
+- {id: gsp.pol.0139, level: 3, home: gsp.pol.0132, label: "Karnataka State Commissions", aliases: [Karnataka Backward Classes Commission], description: "Statutory commissions and regulators of the Karnataka government."}
+- {id: gsp.pol.0140, level: 3, home: gsp.pol.0132, label: "Good Governance in Karnataka", also_in: [gsp.pol.0125], description: "Administrative reforms and citizen-service initiatives in Karnataka."}
+- {id: gsp.pol.0141, level: 4, home: gsp.pol.0140, label: "Karnataka Administrative Reforms Commissions", aliases: [KARC], description: "Commissions that reviewed Karnataka's administration."}
+- {id: gsp.pol.0142, level: 4, home: gsp.pol.0140, label: "Sakala & Citizen Services", aliases: [Sakala, Sakala Act 2011, Janaspandana, Bapuji Seva Kendra, Grama One, Bangalore One], description: "Karnataka's guaranteed public-service delivery and grievance platforms."}
+- {id: gsp.pol.0143, level: 3, home: gsp.pol.0132, label: "E-Governance in Karnataka", also_in: [gsp.pol.0129], description: "Karnataka's e-governance platforms."}
+- {id: gsp.pol.0144, level: 4, home: gsp.pol.0143, label: "Bhoomi, Khajane & e-Swathu", aliases: [RTC Pahani, Pahani, e-Aasthi], description: "Land records, treasury and property digitisation in Karnataka."}
+- {id: gsp.pol.0145, level: 4, home: gsp.pol.0143, label: "Seva Sindhu, FRUITS & Kutumba", aliases: [e-Procurement], description: "Karnataka's single-window and beneficiary databases."}

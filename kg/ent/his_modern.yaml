@@ -1,0 +1,109 @@
+# Entities for History – Modern India (to 1857). Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.per.0301, level: 5, entity_type: person, home: gsp.his.0098, label: "Vasco da Gama", description: "Reached Calicut in 1498.", also_in: [gsp.his.0164]}
+- {id: ent.per.0302, level: 5, entity_type: person, home: gsp.his.0098, label: "Francisco de Almeida", description: "First Portuguese viceroy; Blue Water policy."}
+- {id: ent.per.0303, level: 5, entity_type: person, home: gsp.his.0098, label: "Afonso de Albuquerque", description: "Portuguese governor who captured Goa (1510)."}
+- {id: ent.ins.0301, level: 5, entity_type: institution, home: gsp.his.0098, label: "English East India Company", description: "Chartered in 1600."}
+- {id: ent.ins.0302, level: 5, entity_type: institution, home: gsp.his.0098, label: "Dutch East India Company", aliases: ["VOC"], description: "Founded in 1602."}
+- {id: ent.ins.0303, level: 5, entity_type: institution, home: gsp.his.0098, label: "French East India Company", description: "Founded in 1664."}
+- {id: ent.con.0301, level: 5, entity_type: concept, home: gsp.his.0098, label: "Farman of 1717", description: "Mughal emperor Farrukhsiyar's trade privileges to the English Company."}
+- {id: ent.per.0304, level: 5, entity_type: person, home: gsp.his.0099, label: "Dupleix", description: "French governor-general at Pondicherry."}
+- {id: ent.per.0305, level: 5, entity_type: person, home: gsp.his.0099, label: "Robert Clive", description: "English commander; victor at Plassey.", also_in: [gsp.his.0101]}
+- {id: ent.evt.0301, level: 5, entity_type: event, home: gsp.his.0099, label: "Battle of Wandiwash", description: "1760; decisive English victory over the French."}
+- {id: ent.evt.0302, level: 5, entity_type: event, home: gsp.his.0099, label: "Treaty of Paris (1763)", description: "Ended the Third Carnatic War."}
+- {id: ent.evt.0303, level: 5, entity_type: event, home: gsp.his.0101, label: "Battle of Plassey", description: "1757; Clive defeated Siraj-ud-Daulah."}
+- {id: ent.evt.0304, level: 5, entity_type: event, home: gsp.his.0101, label: "Battle of Buxar", description: "1764; English victory over Mir Qasim, Shuja-ud-Daulah and Shah Alam II."}
+- {id: ent.evt.0305, level: 5, entity_type: event, home: gsp.his.0101, label: "Treaty of Allahabad", description: "1765; the Company received the diwani of Bengal, Bihar and Orissa."}
+- {id: ent.per.0306, level: 5, entity_type: person, home: gsp.his.0101, label: "Siraj-ud-Daulah", description: "Nawab of Bengal defeated at Plassey."}
+- {id: ent.per.0307, level: 5, entity_type: person, home: gsp.his.0101, label: "Mir Jafar", description: "Nawab installed by the English after Plassey."}
+- {id: ent.per.0308, level: 5, entity_type: person, home: gsp.his.0101, label: "Mir Qasim", description: "Nawab of Bengal defeated at Buxar."}
+- {id: ent.con.0302, level: 5, entity_type: concept, home: gsp.his.0101, label: "Dual Government of Bengal", description: "Clive's system dividing diwani and nizamat (1765–1772)."}
+- {id: ent.evt.0306, level: 5, entity_type: event, home: gsp.his.0102, label: "First Anglo-Mysore War", description: "1767–69; ended by the Treaty of Madras."}
+- {id: ent.evt.0307, level: 5, entity_type: event, home: gsp.his.0102, label: "Second Anglo-Mysore War", description: "1780–84; ended by the Treaty of Mangalore."}
+- {id: ent.evt.0308, level: 5, entity_type: event, home: gsp.his.0102, label: "Third Anglo-Mysore War", description: "1790–92; ended by the Treaty of Seringapatam."}
+- {id: ent.evt.0309, level: 5, entity_type: event, home: gsp.his.0102, label: "Fourth Anglo-Mysore War", description: "1799; Tipu Sultan killed at Srirangapatna."}
+- {id: ent.evt.0310, level: 5, entity_type: event, home: gsp.his.0103, label: "First Anglo-Maratha War", description: "1775–82; ended by the Treaty of Salbai."}
+- {id: ent.evt.0311, level: 5, entity_type: event, home: gsp.his.0103, label: "Treaty of Bassein", description: "1802; Peshwa Baji Rao II accepted the subsidiary alliance."}
+- {id: ent.evt.0312, level: 5, entity_type: event, home: gsp.his.0103, label: "Second Anglo-Maratha War", description: "1803–05."}
+- {id: ent.evt.0313, level: 5, entity_type: event, home: gsp.his.0103, label: "Third Anglo-Maratha War", description: "1817–18; end of the Peshwaship."}
+- {id: ent.evt.0314, level: 5, entity_type: event, home: gsp.his.0104, label: "Annexation of Sindh", description: "1843."}
+- {id: ent.evt.0315, level: 5, entity_type: event, home: gsp.his.0104, label: "First Anglo-Sikh War", description: "1845–46."}
+- {id: ent.evt.0316, level: 5, entity_type: event, home: gsp.his.0104, label: "Second Anglo-Sikh War", description: "1848–49; Punjab annexed in 1849."}
+- {id: ent.con.0303, level: 5, entity_type: concept, home: gsp.his.0105, label: "Subsidiary Alliance", description: "Lord Wellesley's system (1798); Hyderabad was the first to accept it."}
+- {id: ent.con.0304, level: 5, entity_type: concept, home: gsp.his.0105, label: "Doctrine of Lapse", description: "Dalhousie's annexation of states without a natural heir; Satara was the first."}
+- {id: ent.con.0305, level: 5, entity_type: concept, home: gsp.his.0105, label: "Ring Fence Policy", description: "Policy of protecting the Company's frontiers through buffer states."}
+- {id: ent.per.0309, level: 5, entity_type: person, home: gsp.his.0107, label: "Warren Hastings", description: "First Governor-General of Bengal (1773)."}
+- {id: ent.per.0310, level: 5, entity_type: person, home: gsp.his.0107, label: "Lord Cornwallis", description: "Governor-General; introduced the Permanent Settlement (1793)."}
+- {id: ent.per.0311, level: 5, entity_type: person, home: gsp.his.0107, label: "Lord Wellesley", description: "Governor-General who introduced the Subsidiary Alliance."}
+- {id: ent.per.0312, level: 5, entity_type: person, home: gsp.his.0107, label: "Lord William Bentinck", description: "First Governor-General of India (1833); abolished sati (1829)."}
+- {id: ent.per.0313, level: 5, entity_type: person, home: gsp.his.0107, label: "Lord Dalhousie", description: "Governor-General; Doctrine of Lapse, railways and telegraph."}
+- {id: ent.per.0314, level: 5, entity_type: person, home: gsp.his.0107, label: "Lord Canning", description: "Last Governor-General and first Viceroy (1858)."}
+- {id: ent.per.0315, level: 5, entity_type: person, home: gsp.his.0107, label: "Lord Ripon", description: "Viceroy; local self-government resolution (1882) and the Ilbert Bill."}
+- {id: ent.per.0316, level: 5, entity_type: person, home: gsp.his.0107, label: "Lord Curzon", description: "Viceroy who partitioned Bengal (1905)."}
+- {id: ent.per.0317, level: 5, entity_type: person, home: gsp.his.0107, label: "Lord Mountbatten", description: "Last Viceroy of India."}
+- {id: ent.con.0306, level: 5, entity_type: concept, home: gsp.his.0108, label: "Cornwallis Code", description: "1793 regulations on revenue, judiciary and administration."}
+- {id: ent.ins.0304, level: 5, entity_type: institution, home: gsp.his.0108, label: "Fort William College", description: "Founded by Wellesley in 1800 to train civil servants."}
+- {id: ent.cmt.0301, level: 5, entity_type: committee, home: gsp.his.0108, label: "Aitchison Commission", description: "1886 commission on public services."}
+- {id: ent.con.0307, level: 5, entity_type: concept, home: gsp.his.0110, label: "Permanent Settlement", description: "1793 settlement of land revenue with zamindars, by Cornwallis."}
+- {id: ent.con.0308, level: 5, entity_type: concept, home: gsp.his.0110, label: "Ryotwari System", description: "Settlement directly with cultivators; Thomas Munro, Madras."}
+- {id: ent.con.0309, level: 5, entity_type: concept, home: gsp.his.0110, label: "Mahalwari System", description: "Settlement with village communities; Holt Mackenzie, 1822."}
+- {id: ent.per.0318, level: 5, entity_type: person, home: gsp.his.0110, label: "Thomas Munro", description: "Governor of Madras associated with the Ryotwari system."}
+- {id: ent.con.0310, level: 5, entity_type: concept, home: gsp.his.0111, label: "Deindustrialisation", description: "Decline of Indian handicrafts under colonial rule."}
+- {id: ent.con.0311, level: 5, entity_type: concept, home: gsp.his.0111, label: "Commercialisation of Agriculture", description: "Shift to cash crops such as indigo, cotton, jute and opium."}
+- {id: ent.per.0319, level: 5, entity_type: person, home: gsp.his.0112, label: "Dadabhai Naoroji", aliases: ["Grand Old Man of India"], description: "Propounded the drain theory; wrote Poverty and Un-British Rule in India.", also_in: [gsp.his.0129]}
+- {id: ent.per.0320, level: 5, entity_type: person, home: gsp.his.0112, label: "R.C. Dutt", description: "Economic historian; wrote The Economic History of India."}
+- {id: ent.evt.0317, level: 5, entity_type: event, home: gsp.his.0112, label: "Great Bengal Famine (1770)", description: "Famine after the Company acquired the diwani."}
+- {id: ent.evt.0318, level: 5, entity_type: event, home: gsp.his.0112, label: "Bengal Famine (1943)", description: "Wartime famine in Bengal."}
+- {id: ent.con.0312, level: 5, entity_type: concept, home: gsp.his.0113, label: "Macaulay's Minute", description: "1835 minute favouring English education."}
+- {id: ent.con.0313, level: 5, entity_type: concept, home: gsp.his.0113, label: "Wood's Despatch", description: "1854 plan for education, called the Magna Carta of English education in India."}
+- {id: ent.cmt.0302, level: 5, entity_type: committee, home: gsp.his.0113, label: "Hunter Commission (1882)", description: "Commission on education."}
+- {id: ent.cmt.0303, level: 5, entity_type: committee, home: gsp.his.0113, label: "Sadler Commission (1917)", description: "Commission on Calcutta University."}
+- {id: ent.law.0301, level: 5, entity_type: law, home: gsp.his.0113, label: "Vernacular Press Act, 1878", description: "Lytton's act restricting the Indian-language press; repealed by Ripon."}
+- {id: ent.txt.0301, level: 5, entity_type: text, home: gsp.his.0113, label: "Hicky's Bengal Gazette", description: "First newspaper in India (1780)."}
+- {id: ent.per.0321, level: 5, entity_type: person, home: gsp.his.0115, label: "Raja Ram Mohan Roy", description: "Founded the Brahmo Sabha (1828); campaigned against sati."}
+- {id: ent.ins.0305, level: 5, entity_type: institution, home: gsp.his.0115, label: "Brahmo Samaj", description: "Reform body founded by Raja Ram Mohan Roy."}
+- {id: ent.per.0322, level: 5, entity_type: person, home: gsp.his.0115, label: "Debendranath Tagore", description: "Brahmo leader; founded the Tattvabodhini Sabha."}
+- {id: ent.per.0323, level: 5, entity_type: person, home: gsp.his.0115, label: "Keshab Chandra Sen", description: "Brahmo leader who founded the Brahmo Samaj of India."}
+- {id: ent.per.0324, level: 5, entity_type: person, home: gsp.his.0115, label: "Ishwar Chandra Vidyasagar", description: "Reformer who campaigned for widow remarriage."}
+- {id: ent.law.0302, level: 5, entity_type: law, home: gsp.his.0115, label: "Hindu Widows' Remarriage Act, 1856", description: "Legalised widow remarriage."}
+- {id: ent.law.0303, level: 5, entity_type: law, home: gsp.his.0115, label: "Bengal Sati Regulation, 1829", description: "Abolished sati."}
+- {id: ent.per.0325, level: 5, entity_type: person, home: gsp.his.0115, label: "Henry Vivian Derozio", description: "Teacher who inspired the Young Bengal movement."}
+- {id: ent.per.0326, level: 5, entity_type: person, home: gsp.his.0115, label: "Swami Vivekananda", description: "Founded the Ramakrishna Mission (1897); spoke at Chicago (1893)."}
+- {id: ent.ins.0306, level: 5, entity_type: institution, home: gsp.his.0115, label: "Ramakrishna Mission", description: "Founded by Swami Vivekananda in 1897."}
+- {id: ent.ins.0307, level: 5, entity_type: institution, home: gsp.his.0116, label: "Prarthana Samaj", description: "Founded in Bombay in 1867; M.G. Ranade was a leading member."}
+- {id: ent.per.0327, level: 5, entity_type: person, home: gsp.his.0116, label: "Jyotiba Phule", description: "Founded the Satyashodhak Samaj (1873); wrote Gulamgiri."}
+- {id: ent.ins.0308, level: 5, entity_type: institution, home: gsp.his.0116, label: "Satyashodhak Samaj", description: "Founded by Jyotiba Phule in 1873."}
+- {id: ent.per.0328, level: 5, entity_type: person, home: gsp.his.0116, label: "Savitribai Phule", description: "Pioneer of girls' education."}
+- {id: ent.per.0329, level: 5, entity_type: person, home: gsp.his.0116, label: "Dayananda Saraswati", description: "Founded the Arya Samaj (1875); wrote Satyarth Prakash."}
+- {id: ent.ins.0309, level: 5, entity_type: institution, home: gsp.his.0116, label: "Arya Samaj", description: "Founded by Dayananda Saraswati in 1875."}
+- {id: ent.per.0330, level: 5, entity_type: person, home: gsp.his.0116, label: "Pandita Ramabai", description: "Reformer for women's education; founded Sharada Sadan."}
+- {id: ent.per.0331, level: 5, entity_type: person, home: gsp.his.0117, label: "Sree Narayana Guru", description: "Reformer of Kerala; SNDP Yogam (1903)."}
+- {id: ent.per.0332, level: 5, entity_type: person, home: gsp.his.0117, label: "E.V. Ramasamy", aliases: ["Periyar"], description: "Leader of the Self-Respect Movement (1925)."}
+- {id: ent.ins.0310, level: 5, entity_type: institution, home: gsp.his.0117, label: "Theosophical Society", description: "Founded in New York (1875); headquarters moved to Adyar."}
+- {id: ent.per.0333, level: 5, entity_type: person, home: gsp.his.0117, label: "Annie Besant", description: "Theosophist and Home Rule leader.", also_in: [gsp.his.0135]}
+- {id: ent.per.0334, level: 5, entity_type: person, home: gsp.his.0117, label: "Ayyankali", description: "Reformer for Dalit rights in Kerala."}
+- {id: ent.per.0335, level: 5, entity_type: person, home: gsp.his.0117, label: "Kandukuri Veeresalingam", description: "Telugu reformer who promoted widow remarriage."}
+- {id: ent.per.0336, level: 5, entity_type: person, home: gsp.his.0118, label: "Syed Ahmad Khan", description: "Founded the Muhammadan Anglo-Oriental College at Aligarh (1875)."}
+- {id: ent.ins.0311, level: 5, entity_type: institution, home: gsp.his.0118, label: "Darul Uloom Deoband", description: "Islamic seminary founded in 1866."}
+- {id: ent.con.0314, level: 5, entity_type: concept, home: gsp.his.0118, label: "Wahabi Movement", description: "Revivalist movement led by Syed Ahmad Barelvi."}
+- {id: ent.con.0315, level: 5, entity_type: concept, home: gsp.his.0118, label: "Faraizi Movement", description: "Movement in Bengal founded by Haji Shariatullah."}
+- {id: ent.ins.0312, level: 5, entity_type: institution, home: gsp.his.0118, label: "Singh Sabha", description: "Sikh reform body founded in Amritsar in 1873."}
+- {id: ent.con.0316, level: 5, entity_type: concept, home: gsp.his.0118, label: "Akali Movement", aliases: ["Gurdwara Reform Movement"], description: "Movement to free gurdwaras from mahants in the 1920s."}
+- {id: ent.ins.0313, level: 5, entity_type: institution, home: gsp.his.0118, label: "Rahnumai Mazdayasnan Sabha", description: "Parsi reform association founded in 1851."}
+- {id: ent.evt.0319, level: 5, entity_type: event, home: gsp.his.0120, label: "Sanyasi-Fakir Rebellion", description: "Late 18th-century revolt in Bengal; theme of Anandamath."}
+- {id: ent.evt.0320, level: 5, entity_type: event, home: gsp.his.0120, label: "Paika Rebellion", description: "1817 revolt in Odisha led by Bakshi Jagabandhu."}
+- {id: ent.evt.0321, level: 5, entity_type: event, home: gsp.his.0120, label: "Polygar Rebellions", description: "Revolts by poligars of south India, including Veerapandiya Kattabomman."}
+- {id: ent.evt.0322, level: 5, entity_type: event, home: gsp.his.0120, label: "Velu Thampi's Revolt", description: "1808–09 revolt in Travancore."}
+- {id: ent.evt.0323, level: 5, entity_type: event, home: gsp.his.0121, label: "Santhal Hul", description: "1855–56 rebellion led by Sidhu and Kanhu."}
+- {id: ent.evt.0324, level: 5, entity_type: event, home: gsp.his.0121, label: "Munda Ulgulan", description: "1899–1900 uprising led by Birsa Munda."}
+- {id: ent.per.0337, level: 5, entity_type: person, home: gsp.his.0121, label: "Birsa Munda", description: "Leader of the Munda Ulgulan."}
+- {id: ent.evt.0325, level: 5, entity_type: event, home: gsp.his.0121, label: "Kol Uprising", description: "1831–32 tribal revolt in Chotanagpur."}
+- {id: ent.evt.0326, level: 5, entity_type: event, home: gsp.his.0121, label: "Rampa Rebellion (1922–24)", description: "Tribal revolt in Andhra led by Alluri Sitarama Raju."}
+- {id: ent.evt.0327, level: 5, entity_type: event, home: gsp.his.0121, label: "Khasi Uprising", description: "1829–33 revolt led by U Tirot Singh."}
+- {id: ent.evt.0328, level: 5, entity_type: event, home: gsp.his.0122, label: "Indigo Revolt", description: "1859–60 revolt in Bengal against indigo planters."}
+- {id: ent.txt.0302, level: 5, entity_type: text, home: gsp.his.0122, label: "Nil Darpan", description: "Play by Dinabandhu Mitra on indigo planters' oppression."}
+- {id: ent.evt.0329, level: 5, entity_type: event, home: gsp.his.0122, label: "Pabna Revolt", description: "1873–76 agrarian league against zamindars."}
+- {id: ent.evt.0330, level: 5, entity_type: event, home: gsp.his.0122, label: "Deccan Riots", description: "1875 peasant uprising against moneylenders."}
+- {id: ent.evt.0331, level: 5, entity_type: event, home: gsp.his.0122, label: "Moplah Rebellion (1921)", description: "Peasant uprising in Malabar.", also_in: [gsp.his.0138]}

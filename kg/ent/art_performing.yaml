@@ -1,0 +1,55 @@
+# Entities for Art & Culture – Performing Arts. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.txt.0811, level: 5, entity_type: text, home: gsp.art.0028, label: "Natya Shastra", description: "Treatise on performing arts attributed to Bharata Muni.", also_in: [gsp.art.0033, gsp.art.0034]}
+- {id: ent.con.0861, level: 5, entity_type: concept, home: gsp.art.0028, label: "Bharatanatyam", description: "Classical dance of Tamil Nadu."}
+- {id: ent.con.0862, level: 5, entity_type: concept, home: gsp.art.0028, label: "Kathak", description: "Classical dance of north India."}
+- {id: ent.con.0863, level: 5, entity_type: concept, home: gsp.art.0028, label: "Kathakali", description: "Classical dance-drama of Kerala."}
+- {id: ent.con.0864, level: 5, entity_type: concept, home: gsp.art.0028, label: "Kuchipudi", description: "Classical dance of Andhra Pradesh."}
+- {id: ent.con.0865, level: 5, entity_type: concept, home: gsp.art.0028, label: "Odissi", description: "Classical dance of Odisha."}
+- {id: ent.con.0866, level: 5, entity_type: concept, home: gsp.art.0028, label: "Manipuri", description: "Classical dance of Manipur."}
+- {id: ent.con.0867, level: 5, entity_type: concept, home: gsp.art.0028, label: "Mohiniyattam", description: "Classical dance of Kerala."}
+- {id: ent.con.0868, level: 5, entity_type: concept, home: gsp.art.0028, label: "Sattriya", description: "Classical dance of Assam, from Shankardev's satras."}
+- {id: ent.con.0869, level: 5, entity_type: concept, home: gsp.art.0028, label: "Chhau", description: "Masked dance of Odisha, Jharkhand and West Bengal; on UNESCO's ICH list.", also_in: [gsp.art.0046]}
+- {id: ent.con.0870, level: 5, entity_type: concept, home: gsp.art.0029, label: "Garba", description: "Dance of Gujarat; on UNESCO's ICH list (2023).", also_in: [gsp.art.0046]}
+- {id: ent.con.0871, level: 5, entity_type: concept, home: gsp.art.0029, label: "Bhangra", description: "Folk dance of Punjab."}
+- {id: ent.con.0872, level: 5, entity_type: concept, home: gsp.art.0029, label: "Bihu Dance", description: "Folk dance of Assam."}
+- {id: ent.con.0873, level: 5, entity_type: concept, home: gsp.art.0029, label: "Ghoomar", description: "Folk dance of Rajasthan."}
+- {id: ent.con.0874, level: 5, entity_type: concept, home: gsp.art.0029, label: "Lavani", description: "Folk performance of Maharashtra."}
+- {id: ent.con.0875, level: 5, entity_type: concept, home: gsp.art.0029, label: "Kalbelia", description: "Dance of the Kalbelia community of Rajasthan; on UNESCO's ICH list.", also_in: [gsp.art.0046]}
+- {id: ent.con.0876, level: 5, entity_type: concept, home: gsp.art.0029, label: "Cheraw", description: "Bamboo dance of Mizoram."}
+- {id: ent.con.0877, level: 5, entity_type: concept, home: gsp.art.0029, label: "Theyyam", description: "Ritual dance of north Kerala."}
+- {id: ent.con.0878, level: 5, entity_type: concept, home: gsp.art.0031, label: "Dhrupad", description: "Oldest surviving form of Hindustani vocal music."}
+- {id: ent.con.0879, level: 5, entity_type: concept, home: gsp.art.0031, label: "Khayal", description: "Most popular Hindustani vocal form."}
+- {id: ent.con.0880, level: 5, entity_type: concept, home: gsp.art.0031, label: "Thumri", description: "Light-classical Hindustani form."}
+- {id: ent.con.0881, level: 5, entity_type: concept, home: gsp.art.0031, label: "Gharanas", description: "Stylistic lineages of Hindustani music, such as Gwalior, Kirana and Agra."}
+- {id: ent.per.0831, level: 5, entity_type: person, home: gsp.art.0031, label: "Tansen", description: "Musician at Akbar's court."}
+- {id: ent.per.0832, level: 5, entity_type: person, home: gsp.art.0031, label: "V.N. Bhatkhande", description: "Classified Hindustani ragas into ten thaats."}
+- {id: ent.per.0833, level: 5, entity_type: person, home: gsp.art.0031, label: "Bismillah Khan", description: "Shehnai maestro; Bharat Ratna."}
+- {id: ent.per.0834, level: 5, entity_type: person, home: gsp.art.0032, label: "Tyagaraja", description: "Member of the Carnatic Trinity."}
+- {id: ent.per.0835, level: 5, entity_type: person, home: gsp.art.0032, label: "Muthuswami Dikshitar", description: "Member of the Carnatic Trinity."}
+- {id: ent.per.0836, level: 5, entity_type: person, home: gsp.art.0032, label: "Syama Sastri", description: "Member of the Carnatic Trinity."}
+- {id: ent.con.0882, level: 5, entity_type: concept, home: gsp.art.0032, label: "Melakarta", description: "System of 72 parent ragas in Carnatic music."}
+- {id: ent.con.0883, level: 5, entity_type: concept, home: gsp.art.0032, label: "Kriti", description: "Main compositional form of Carnatic music."}
+- {id: ent.per.0837, level: 5, entity_type: person, home: gsp.art.0032, label: "M.S. Subbulakshmi", description: "Carnatic vocalist; first musician awarded the Bharat Ratna (1998)."}
+- {id: ent.con.0884, level: 5, entity_type: concept, home: gsp.art.0033, label: "Classification of Instruments", description: "Tata (string), sushira (wind), avanaddha (membrane) and ghana (solid)."}
+- {id: ent.con.0885, level: 5, entity_type: concept, home: gsp.art.0033, label: "Veena", description: "String instrument of Carnatic music."}
+- {id: ent.con.0886, level: 5, entity_type: concept, home: gsp.art.0033, label: "Sitar", description: "String instrument of Hindustani music."}
+- {id: ent.con.0887, level: 5, entity_type: concept, home: gsp.art.0033, label: "Sarod", description: "Fretless string instrument of Hindustani music."}
+- {id: ent.con.0888, level: 5, entity_type: concept, home: gsp.art.0033, label: "Shehnai", description: "Wind instrument used in north India."}
+- {id: ent.con.0889, level: 5, entity_type: concept, home: gsp.art.0033, label: "Mridangam", description: "Percussion instrument of Carnatic music."}
+- {id: ent.con.0890, level: 5, entity_type: concept, home: gsp.art.0033, label: "Tabla", description: "Pair of drums used in Hindustani music."}
+- {id: ent.con.0891, level: 5, entity_type: concept, home: gsp.art.0034, label: "Koodiyattam", aliases: ["Kutiyattam"], description: "Sanskrit theatre of Kerala; on UNESCO's ICH list.", also_in: [gsp.art.0046]}
+- {id: ent.con.0892, level: 5, entity_type: concept, home: gsp.art.0034, label: "Ramlila", description: "Enactment of the Ramayana; on UNESCO's ICH list.", also_in: [gsp.art.0046]}
+- {id: ent.con.0893, level: 5, entity_type: concept, home: gsp.art.0034, label: "Mudiyettu", description: "Ritual theatre of Kerala; on UNESCO's ICH list.", also_in: [gsp.art.0046]}
+- {id: ent.con.0894, level: 5, entity_type: concept, home: gsp.art.0034, label: "Ramman", description: "Religious festival and ritual theatre of Garhwal; on UNESCO's ICH list.", also_in: [gsp.art.0046]}
+- {id: ent.con.0895, level: 5, entity_type: concept, home: gsp.art.0034, label: "Tamasha", description: "Folk theatre of Maharashtra."}
+- {id: ent.con.0896, level: 5, entity_type: concept, home: gsp.art.0034, label: "Bhavai", description: "Folk theatre of Gujarat."}
+- {id: ent.con.0897, level: 5, entity_type: concept, home: gsp.art.0034, label: "Jatra", description: "Folk theatre of Bengal."}
+- {id: ent.con.0898, level: 5, entity_type: concept, home: gsp.art.0034, label: "Nautanki", description: "Folk theatre of Uttar Pradesh."}
+- {id: ent.con.0899, level: 5, entity_type: concept, home: gsp.art.0034, label: "Therukoothu", description: "Street theatre of Tamil Nadu."}
+- {id: ent.con.0900, level: 5, entity_type: concept, home: gsp.art.0034, label: "Ankiya Naat", description: "One-act plays of Assam created by Shankardev."}
+- {id: ent.con.0901, level: 5, entity_type: concept, home: gsp.art.0034, label: "Kathputli", description: "String puppetry of Rajasthan."}
+- {id: ent.con.0902, level: 5, entity_type: concept, home: gsp.art.0034, label: "Tholpavakoothu", description: "Shadow puppetry of Kerala."}
+- {id: ent.con.0903, level: 5, entity_type: concept, home: gsp.art.0034, label: "Putul Nach", description: "Rod puppetry of Bengal."}

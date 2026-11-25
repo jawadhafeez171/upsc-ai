@@ -1,0 +1,7 @@
+# Entities for Teaching – Subject Pedagogies. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.7540, level: 5, entity_type: concept, home: tch.ssp.0004, label: "Van Hiele Levels of Geometric Thought", description: "Visualisation, analysis, informal deduction, formal deduction and rigour."}
+- {id: ent.per.7517, level: 5, entity_type: person, home: tch.ssp.0015, label: "Noam Chomsky", description: "Linguist; language acquisition device and universal grammar."}
+- {id: ent.con.7541, level: 5, entity_type: concept, home: tch.ssp.0015, label: "Krashen's Input Hypothesis", aliases: ["Affective Filter"], description: "Comprehensible input (i + 1) and the affective filter."}

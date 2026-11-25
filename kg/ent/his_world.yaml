@@ -1,0 +1,102 @@
+# Entities for History – World History. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.0601, level: 5, entity_type: concept, home: gsp.his.0163, label: "Humanism", description: "Renaissance emphasis on human potential and classical learning."}
+- {id: ent.per.0601, level: 5, entity_type: person, home: gsp.his.0163, label: "Leonardo da Vinci", description: "Renaissance artist and inventor."}
+- {id: ent.per.0602, level: 5, entity_type: person, home: gsp.his.0163, label: "Martin Luther", description: "Began the Protestant Reformation with his 95 Theses (1517)."}
+- {id: ent.con.0602, level: 5, entity_type: concept, home: gsp.his.0163, label: "Counter-Reformation", description: "Catholic response, including the Council of Trent and the Jesuits."}
+- {id: ent.con.0603, level: 5, entity_type: concept, home: gsp.his.0163, label: "Printing Press", description: "Movable-type printing developed by Gutenberg around 1440."}
+- {id: ent.per.0603, level: 5, entity_type: person, home: gsp.his.0163, label: "John Locke", description: "Enlightenment thinker on natural rights."}
+- {id: ent.per.0604, level: 5, entity_type: person, home: gsp.his.0163, label: "Montesquieu", description: "Wrote The Spirit of the Laws (1748); separation of powers."}
+- {id: ent.per.0605, level: 5, entity_type: person, home: gsp.his.0163, label: "Rousseau", description: "Wrote The Social Contract (1762)."}
+- {id: ent.per.0606, level: 5, entity_type: person, home: gsp.his.0163, label: "Voltaire", description: "Enlightenment writer and critic of the Church."}
+- {id: ent.per.0607, level: 5, entity_type: person, home: gsp.his.0164, label: "Christopher Columbus", description: "Reached the Americas in 1492."}
+- {id: ent.per.0608, level: 5, entity_type: person, home: gsp.his.0164, label: "Ferdinand Magellan", description: "Led the expedition (1519–22) that completed the first circumnavigation; he died on the way in 1521."}
+- {id: ent.evt.0601, level: 5, entity_type: event, home: gsp.his.0164, label: "Fall of Constantinople", description: "1453; captured by the Ottomans."}
+- {id: ent.con.0604, level: 5, entity_type: concept, home: gsp.his.0164, label: "Mercantilism", description: "Economic doctrine of accumulating bullion through trade surpluses."}
+- {id: ent.evt.0602, level: 5, entity_type: event, home: gsp.his.0165, label: "Boston Tea Party", description: "1773 protest against British taxation."}
+- {id: ent.evt.0603, level: 5, entity_type: event, home: gsp.his.0165, label: "American Declaration of Independence", description: "4 July 1776; drafted by Thomas Jefferson."}
+- {id: ent.con.0605, level: 5, entity_type: concept, home: gsp.his.0165, label: "No Taxation without Representation", description: "Slogan of the American colonists."}
+- {id: ent.txt.0601, level: 5, entity_type: text, home: gsp.his.0165, label: "US Constitution", description: "Drafted at the Philadelphia Convention (1787)."}
+- {id: ent.per.0609, level: 5, entity_type: person, home: gsp.his.0165, label: "George Washington", description: "Commander of the Continental Army; first US President."}
+- {id: ent.evt.0604, level: 5, entity_type: event, home: gsp.his.0166, label: "Storming of the Bastille", description: "14 July 1789."}
+- {id: ent.txt.0602, level: 5, entity_type: text, home: gsp.his.0166, label: "Declaration of the Rights of Man and of the Citizen", description: "1789."}
+- {id: ent.con.0606, level: 5, entity_type: concept, home: gsp.his.0166, label: "Estates-General", description: "French assembly of the three estates."}
+- {id: ent.con.0607, level: 5, entity_type: concept, home: gsp.his.0166, label: "Reign of Terror", description: "1793–94 under Robespierre and the Jacobins."}
+- {id: ent.per.0610, level: 5, entity_type: person, home: gsp.his.0166, label: "Napoleon Bonaparte", description: "French emperor; introduced the Napoleonic Code."}
+- {id: ent.evt.0605, level: 5, entity_type: event, home: gsp.his.0166, label: "Battle of Waterloo", description: "1815; final defeat of Napoleon."}
+- {id: ent.evt.0606, level: 5, entity_type: event, home: gsp.his.0166, label: "Congress of Vienna", description: "1814–15; restored the European order after Napoleon."}
+- {id: ent.per.0611, level: 5, entity_type: person, home: gsp.his.0167, label: "James Watt", description: "Improved the steam engine."}
+- {id: ent.con.0608, level: 5, entity_type: concept, home: gsp.his.0167, label: "Enclosure Movement", description: "Fencing of common lands in Britain."}
+- {id: ent.con.0609, level: 5, entity_type: concept, home: gsp.his.0167, label: "Luddites", description: "Workers who destroyed machinery in protest."}
+- {id: ent.per.0612, level: 5, entity_type: person, home: gsp.his.0168, label: "Adam Smith", description: "Wrote The Wealth of Nations (1776); laissez-faire economics."}
+- {id: ent.per.0613, level: 5, entity_type: person, home: gsp.his.0168, label: "Karl Marx", description: "Co-wrote the Communist Manifesto (1848); wrote Das Kapital."}
+- {id: ent.txt.0603, level: 5, entity_type: text, home: gsp.his.0168, label: "Communist Manifesto", description: "1848, by Marx and Engels."}
+- {id: ent.con.0610, level: 5, entity_type: concept, home: gsp.his.0168, label: "Utopian Socialism", description: "Early socialism of Robert Owen and Saint-Simon."}
+- {id: ent.per.0614, level: 5, entity_type: person, home: gsp.his.0169, label: "Giuseppe Mazzini", description: "Founded Young Italy."}
+- {id: ent.per.0615, level: 5, entity_type: person, home: gsp.his.0169, label: "Count Cavour", description: "Prime Minister of Piedmont-Sardinia."}
+- {id: ent.per.0616, level: 5, entity_type: person, home: gsp.his.0169, label: "Giuseppe Garibaldi", description: "Led the Red Shirts."}
+- {id: ent.per.0617, level: 5, entity_type: person, home: gsp.his.0169, label: "Otto von Bismarck", description: "Unified Germany by \"blood and iron\" (1871)."}
+- {id: ent.evt.0607, level: 5, entity_type: event, home: gsp.his.0169, label: "Franco-Prussian War", description: "1870–71."}
+- {id: ent.evt.0608, level: 5, entity_type: event, home: gsp.his.0169, label: "Revolutions of 1848", description: "Wave of revolutions across Europe."}
+- {id: ent.evt.0609, level: 5, entity_type: event, home: gsp.his.0170, label: "Berlin Conference", description: "1884–85; regulated the scramble for Africa."}
+- {id: ent.evt.0610, level: 5, entity_type: event, home: gsp.his.0170, label: "Opium Wars", description: "1839–42 and 1856–60, between Britain and China."}
+- {id: ent.con.0611, level: 5, entity_type: concept, home: gsp.his.0170, label: "Open Door Policy", description: "1899 US policy on trade with China."}
+- {id: ent.evt.0611, level: 5, entity_type: event, home: gsp.his.0170, label: "Boxer Rebellion", description: "1899–1901 uprising in China."}
+- {id: ent.evt.0612, level: 5, entity_type: event, home: gsp.his.0170, label: "Meiji Restoration", description: "1868; modernisation of Japan."}
+- {id: ent.evt.0613, level: 5, entity_type: event, home: gsp.his.0171, label: "Assassination of Archduke Franz Ferdinand", description: "28 June 1914, Sarajevo."}
+- {id: ent.con.0612, level: 5, entity_type: concept, home: gsp.his.0171, label: "Triple Alliance and Triple Entente", description: "Rival alliance systems before the First World War."}
+- {id: ent.evt.0614, level: 5, entity_type: event, home: gsp.his.0171, label: "Treaty of Versailles", description: "1919 treaty with Germany."}
+- {id: ent.per.0618, level: 5, entity_type: person, home: gsp.his.0171, label: "Woodrow Wilson", description: "US President; Fourteen Points."}
+- {id: ent.ins.0601, level: 5, entity_type: institution, home: gsp.his.0171, label: "League of Nations", description: "Founded in 1920.", also_in: [gsp.irl.0025]}
+- {id: ent.evt.0615, level: 5, entity_type: event, home: gsp.his.0172, label: "February Revolution (1917)", description: "Overthrew the Tsar."}
+- {id: ent.evt.0616, level: 5, entity_type: event, home: gsp.his.0172, label: "October Revolution (1917)", aliases: ["Bolshevik Revolution"], description: "Bolsheviks seized power."}
+- {id: ent.per.0619, level: 5, entity_type: person, home: gsp.his.0172, label: "Lenin", description: "Leader of the Bolshevik Revolution."}
+- {id: ent.con.0613, level: 5, entity_type: concept, home: gsp.his.0172, label: "New Economic Policy (USSR)", description: "1921 policy allowing limited private trade."}
+- {id: ent.per.0620, level: 5, entity_type: person, home: gsp.his.0172, label: "Joseph Stalin", description: "Soviet leader; Five-Year Plans and collectivisation."}
+- {id: ent.evt.0617, level: 5, entity_type: event, home: gsp.his.0172, label: "Treaty of Brest-Litovsk", description: "1918; Russia left the First World War."}
+- {id: ent.evt.0618, level: 5, entity_type: event, home: gsp.his.0173, label: "Great Depression", description: "Began with the Wall Street crash of 1929."}
+- {id: ent.con.0614, level: 5, entity_type: concept, home: gsp.his.0173, label: "New Deal", description: "Franklin D. Roosevelt's recovery programme."}
+- {id: ent.per.0621, level: 5, entity_type: person, home: gsp.his.0173, label: "Benito Mussolini", description: "Fascist leader of Italy from 1922."}
+- {id: ent.per.0622, level: 5, entity_type: person, home: gsp.his.0173, label: "Adolf Hitler", description: "Nazi leader of Germany from 1933."}
+- {id: ent.con.0615, level: 5, entity_type: concept, home: gsp.his.0173, label: "Weimar Republic", description: "German republic (1919–33)."}
+- {id: ent.evt.0619, level: 5, entity_type: event, home: gsp.his.0173, label: "Munich Agreement", description: "1938; appeasement of Hitler."}
+- {id: ent.evt.0620, level: 5, entity_type: event, home: gsp.his.0174, label: "Invasion of Poland", description: "1 September 1939; start of the Second World War."}
+- {id: ent.evt.0621, level: 5, entity_type: event, home: gsp.his.0174, label: "Attack on Pearl Harbor", description: "7 December 1941."}
+- {id: ent.evt.0622, level: 5, entity_type: event, home: gsp.his.0174, label: "Battle of Stalingrad", description: "1942–43."}
+- {id: ent.evt.0623, level: 5, entity_type: event, home: gsp.his.0174, label: "D-Day", description: "6 June 1944; Allied landings in Normandy."}
+- {id: ent.evt.0624, level: 5, entity_type: event, home: gsp.his.0174, label: "Atomic Bombings of Hiroshima and Nagasaki", description: "6 and 9 August 1945."}
+- {id: ent.con.0616, level: 5, entity_type: concept, home: gsp.his.0174, label: "Holocaust", description: "Nazi genocide of the Jews."}
+- {id: ent.txt.0604, level: 5, entity_type: text, home: gsp.his.0174, label: "Atlantic Charter", description: "1941 statement of Allied war aims."}
+- {id: ent.con.0617, level: 5, entity_type: concept, home: gsp.his.0175, label: "Truman Doctrine", description: "1947 US policy of containment."}
+- {id: ent.con.0618, level: 5, entity_type: concept, home: gsp.his.0175, label: "Marshall Plan", description: "1948 US aid for European recovery."}
+- {id: ent.ins.0602, level: 5, entity_type: institution, home: gsp.his.0175, label: "NATO", description: "Founded in 1949.", also_in: [gsp.irl.0033]}
+- {id: ent.ins.0603, level: 5, entity_type: institution, home: gsp.his.0175, label: "Warsaw Pact", description: "Founded in 1955."}
+- {id: ent.evt.0625, level: 5, entity_type: event, home: gsp.his.0175, label: "Berlin Blockade", description: "1948–49."}
+- {id: ent.evt.0626, level: 5, entity_type: event, home: gsp.his.0175, label: "Korean War", description: "1950–53."}
+- {id: ent.evt.0627, level: 5, entity_type: event, home: gsp.his.0175, label: "Cuban Missile Crisis", description: "1962."}
+- {id: ent.evt.0628, level: 5, entity_type: event, home: gsp.his.0175, label: "Vietnam War", description: "Ended in 1975."}
+- {id: ent.con.0619, level: 5, entity_type: concept, home: gsp.his.0175, label: "Iron Curtain", description: "Phrase used by Churchill in 1946."}
+- {id: ent.con.0620, level: 5, entity_type: concept, home: gsp.his.0176, label: "Apartheid", description: "Racial segregation in South Africa, ended in the early 1990s."}
+- {id: ent.per.0623, level: 5, entity_type: person, home: gsp.his.0176, label: "Nelson Mandela", description: "Anti-apartheid leader; President of South Africa (1994)."}
+- {id: ent.evt.0629, level: 5, entity_type: event, home: gsp.his.0176, label: "Suez Crisis", description: "1956, after Nasser nationalised the canal."}
+- {id: ent.evt.0630, level: 5, entity_type: event, home: gsp.his.0176, label: "Algerian War of Independence", description: "1954–62."}
+- {id: ent.per.0624, level: 5, entity_type: person, home: gsp.his.0176, label: "Ho Chi Minh", description: "Leader of Vietnam's independence movement."}
+- {id: ent.per.0625, level: 5, entity_type: person, home: gsp.his.0176, label: "Kwame Nkrumah", description: "Led Ghana to independence in 1957."}
+- {id: ent.evt.0631, level: 5, entity_type: event, home: gsp.his.0177, label: "Xinhai Revolution", description: "1911; ended imperial rule in China."}
+- {id: ent.per.0626, level: 5, entity_type: person, home: gsp.his.0177, label: "Sun Yat-sen", description: "Founder of the Kuomintang."}
+- {id: ent.evt.0632, level: 5, entity_type: event, home: gsp.his.0177, label: "Long March", description: "1934–35."}
+- {id: ent.per.0627, level: 5, entity_type: person, home: gsp.his.0177, label: "Mao Zedong", description: "Founded the People's Republic of China (1 October 1949)."}
+- {id: ent.con.0621, level: 5, entity_type: concept, home: gsp.his.0177, label: "Great Leap Forward", description: "1958–62."}
+- {id: ent.con.0622, level: 5, entity_type: concept, home: gsp.his.0177, label: "Cultural Revolution", description: "1966–76."}
+- {id: ent.per.0628, level: 5, entity_type: person, home: gsp.his.0177, label: "Deng Xiaoping", description: "Began economic reforms in 1978."}
+- {id: ent.per.0629, level: 5, entity_type: person, home: gsp.his.0178, label: "Mikhail Gorbachev", description: "Last Soviet leader."}
+- {id: ent.con.0623, level: 5, entity_type: concept, home: gsp.his.0178, label: "Glasnost and Perestroika", description: "Gorbachev's policies of openness and restructuring."}
+- {id: ent.evt.0633, level: 5, entity_type: event, home: gsp.his.0178, label: "Fall of the Berlin Wall", description: "9 November 1989."}
+- {id: ent.evt.0634, level: 5, entity_type: event, home: gsp.his.0178, label: "Dissolution of the Soviet Union", description: "December 1991."}
+- {id: ent.evt.0635, level: 5, entity_type: event, home: gsp.his.0179, label: "American Civil War", description: "1861–65."}
+- {id: ent.per.0630, level: 5, entity_type: person, home: gsp.his.0179, label: "Abraham Lincoln", description: "US President during the Civil War."}
+- {id: ent.txt.0605, level: 5, entity_type: text, home: gsp.his.0179, label: "Emancipation Proclamation", description: "1863."}
+- {id: ent.per.0631, level: 5, entity_type: person, home: gsp.his.0179, label: "Martin Luther King Jr.", description: "Civil rights leader; \"I Have a Dream\" (1963)."}
+- {id: ent.law.0601, level: 5, entity_type: law, home: gsp.his.0179, label: "Civil Rights Act, 1964 (USA)", description: "Outlawed discrimination on the basis of race, colour, religion, sex or national origin."}

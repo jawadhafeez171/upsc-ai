@@ -1,0 +1,30 @@
+# Entities for Teaching – Child Development & Educational Psychology. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.7501, level: 5, entity_type: concept, home: tch.cdp.0003, label: "Characteristics of Adolescence", aliases: ["Storm and Stress"], description: "Rapid physical change, identity search and emotional intensity (Stanley Hall's \"storm and stress\")."}
+- {id: ent.con.7502, level: 5, entity_type: concept, home: tch.cdp.0004, label: "Cephalocaudal and Proximodistal Principles", description: "Development proceeds from head to toe and from the centre outward."}
+- {id: ent.con.7503, level: 5, entity_type: concept, home: tch.cdp.0004, label: "Development vs Growth", description: "Growth is quantitative change; development is qualitative and lifelong."}
+- {id: ent.con.7504, level: 5, entity_type: concept, home: tch.cdp.0005, label: "Twin Studies on Heredity", description: "Comparing identical and fraternal twins to separate genetic and environmental effects."}
+- {id: ent.con.7505, level: 5, entity_type: concept, home: tch.cdp.0006, label: "Agents of Socialisation", description: "Family, school, peers and media."}
+- {id: ent.per.7501, level: 5, entity_type: person, home: tch.cdp.0008, label: "Jean Piaget", description: "Swiss psychologist of cognitive development stages."}
+- {id: ent.con.7506, level: 5, entity_type: concept, home: tch.cdp.0008, label: "Schema, Assimilation and Accommodation", aliases: ["Equilibration"], description: "How children build and adjust mental structures; equilibration."}
+- {id: ent.con.7507, level: 5, entity_type: concept, home: tch.cdp.0008, label: "Piagetian Stage Concepts", aliases: ["Object Permanence", "Egocentrism", "Conservation"], description: "Object permanence, egocentrism, conservation, animism and hypothetico-deductive reasoning."}
+- {id: ent.per.7502, level: 5, entity_type: person, home: tch.cdp.0009, label: "Lev Vygotsky", description: "Russian psychologist of socio-cultural development."}
+- {id: ent.con.7508, level: 5, entity_type: concept, home: tch.cdp.0009, label: "Zone of Proximal Development", aliases: ["ZPD", "Scaffolding"], description: "Gap between what a child can do alone and with help; filled by scaffolding."}
+- {id: ent.con.7509, level: 5, entity_type: concept, home: tch.cdp.0009, label: "Private Speech", description: "Self-talk that guides a child's thinking."}
+- {id: ent.per.7503, level: 5, entity_type: person, home: tch.cdp.0010, label: "Lawrence Kohlberg", aliases: ["Heinz Dilemma"], description: "Psychologist of moral development; Heinz dilemma."}
+- {id: ent.con.7510, level: 5, entity_type: concept, home: tch.cdp.0010, label: "Levels of Moral Reasoning", aliases: ["Carol Gilligan"], description: "Three levels and six stages of moral reasoning; Gilligan's critique."}
+- {id: ent.per.7504, level: 5, entity_type: person, home: tch.cdp.0011, label: "Erik Erikson", description: "Psychologist of the eight psychosocial stages."}
+- {id: ent.con.7511, level: 5, entity_type: concept, home: tch.cdp.0011, label: "Eight Psychosocial Crises", aliases: ["Identity vs Role Confusion"], description: "Trust vs mistrust to integrity vs despair; identity vs role confusion in adolescence."}
+- {id: ent.con.7554, level: 5, entity_type: concept, home: tch.cdp.0012, label: "Piaget vs Vygotsky on Language", aliases: ["Inner Speech"], description: "For Piaget thought comes first; for Vygotsky language drives thought through social interaction and inner speech."}
+- {id: ent.per.7505, level: 5, entity_type: person, home: tch.cdp.0013, label: "Sigmund Freud", aliases: ["Id, Ego and Superego"], description: "Founder of psychoanalysis; id, ego, superego and psychosexual stages."}
+- {id: ent.per.7506, level: 5, entity_type: person, home: tch.cdp.0013, label: "Urie Bronfenbrenner", aliases: ["Ecological Systems Theory"], description: "Ecological systems theory: micro-, meso-, exo-, macro- and chronosystem."}
+- {id: ent.per.7507, level: 5, entity_type: person, home: tch.cdp.0015, label: "Howard Gardner", description: "Theory of multiple intelligences (eight, with a proposed ninth)."}
+- {id: ent.con.7512, level: 5, entity_type: concept, home: tch.cdp.0015, label: "Factor Theories of Intelligence", aliases: ["Spearman Two-Factor Theory", "Structure of Intellect"], description: "Spearman (g and s), Thurstone (primary mental abilities) and Guilford (structure of intellect)."}
+- {id: ent.con.7513, level: 5, entity_type: concept, home: tch.cdp.0015, label: "Sternberg's Triarchic Theory", description: "Analytical, creative and practical intelligence."}
+- {id: ent.con.7514, level: 5, entity_type: concept, home: tch.cdp.0016, label: "Intelligence Quotient", aliases: ["Binet-Simon Scale", "Mental Age"], description: "IQ = mental age ÷ chronological age × 100 (Stern); Binet-Simon scale (1905)."}
+- {id: ent.con.7515, level: 5, entity_type: concept, home: tch.cdp.0016, label: "Types of Intelligence Tests", aliases: ["Wechsler Scales", "Raven's Progressive Matrices"], description: "Verbal and non-verbal, individual and group tests: Wechsler scales and Raven's Progressive Matrices."}
+- {id: ent.per.7508, level: 5, entity_type: person, home: tch.cdp.0017, label: "Daniel Goleman", description: "Popularised emotional intelligence: self-awareness, self-regulation, motivation, empathy and social skills."}
+- {id: ent.con.7516, level: 5, entity_type: concept, home: tch.cdp.0018, label: "Convergent and Divergent Thinking", description: "Finding one right answer versus many possible answers (Guilford)."}
+- {id: ent.con.7517, level: 5, entity_type: concept, home: tch.cdp.0018, label: "Torrance Tests of Creative Thinking", aliases: ["TTCT"], description: "Tests of fluency, flexibility, originality and elaboration."}

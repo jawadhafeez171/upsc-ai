@@ -1,0 +1,8 @@
+# Entities: People (entity_type: person).
+map: ent
+subject: per
+nodes:
+- {id: ent.per.0001, level: 5, entity_type: person, home: gsp.pol.0010, label: "B.R. Ambedkar", aliases: [Babasaheb Ambedkar], description: "Chairman of the Drafting Committee of the Constituent Assembly.", also_in: [gsp.his.0144, gsp.his.0147, gsp.soc.0030]}
+- {id: ent.per.0002, level: 5, entity_type: person, home: gsp.pol.0010, label: "Rajendra Prasad", description: "President of the Constituent Assembly; first President of India."}
+- {id: ent.per.0003, level: 5, entity_type: person, home: gsp.pol.0010, label: "B.N. Rau", aliases: [Benegal Narsing Rau], description: "Constitutional Adviser to the Constituent Assembly."}
+- {id: ent.per.0004, level: 5, entity_type: person, home: gsp.pol.0135, label: "Abdul Nazir Sab", description: "Karnataka Rural Development minister who pioneered Panchayati Raj reforms in the 1980s."}

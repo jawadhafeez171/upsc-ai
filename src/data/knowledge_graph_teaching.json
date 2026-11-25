@@ -1,7 +1,7 @@
 {
-    "version": "2.5.0",
+    "version": "2.6.0",
     "name": "Teaching & Education Examinations Knowledge Graph (KARTET, CTET, GPSTR, HSTR, KSET, UGC-NET)",
-    "generatedAt": "2026-08-22",
+    "generatedAt": "2026-11-22",
     "rootSubjectIds": [
         "child_development_educational_psychology",
         "theories_of_learning_motivation_cognition",
@@ -113,6 +113,34 @@
                 "ROLE OF HEREDITY AND ENVIRONMENT (NATURE VS NURTURE DYNAMICS)"
             ]
         },
+        "child_development_educational_psychology.growth_development_principles.socialization_agents_self_concept": {
+            "id": "child_development_educational_psychology.growth_development_principles.socialization_agents_self_concept",
+            "slug": "socialization_agents_self_concept",
+            "name": "Socialisation: Agents (Family, School, Peers, Media), Self-Concept & Gender Identity",
+            "level": 3,
+            "levelName": "Topic",
+            "subject": "CHILD_DEVELOPMENT_EDUCATIONAL_PSYCHOLOGY",
+            "subjectId": "child_development_educational_psychology",
+            "parentId": "child_development_educational_psychology.growth_development_principles",
+            "childrenIds": [],
+            "ancestorIds": [
+                "child_development_educational_psychology",
+                "child_development_educational_psychology.growth_development_principles"
+            ],
+            "examTags": {
+                "teaching": [
+                    "KARTET",
+                    "GPSTR",
+                    "HSTR",
+                    "CTET"
+                ]
+            },
+            "rawExamTagString": "[Teaching: KARTET, GPSTR, HSTR, CTET]",
+            "entities": [],
+            "keywords": [
+                "SOCIALISATION: AGENTS (FAMILY, SCHOOL, PEERS, MEDIA), SELF-CONCEPT & GENDER IDENTITY"
+            ]
+        },
         "child_development_educational_psychology.growth_development_principles": {
             "id": "child_development_educational_psychology.growth_development_principles",
             "slug": "growth_development_principles",
@@ -125,7 +153,8 @@
             "childrenIds": [
                 "child_development_educational_psychology.growth_development_principles.stages_of_child_development_infancy_childhood_adolescence",
                 "child_development_educational_psychology.growth_development_principles.principles_of_development_cephalocaudal_proximodistal",
-                "child_development_educational_psychology.growth_development_principles.role_of_heredity_and_environment_nature_vs_nurture"
+                "child_development_educational_psychology.growth_development_principles.role_of_heredity_and_environment_nature_vs_nurture",
+                "child_development_educational_psychology.growth_development_principles.socialization_agents_self_concept"
             ],
             "ancestorIds": [
                 "child_development_educational_psychology"
@@ -2723,6 +2752,65 @@
                 "NATIONAL CURRICULUM FRAMEWORKS: NCF 2005 GUIDING PRINCIPLES & NCF-FS / NCF-SE 2023"
             ]
         },
+        "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts.education_commissions_and_earlier_policies": {
+            "id": "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts.education_commissions_and_earlier_policies",
+            "slug": "education_commissions_and_earlier_policies",
+            "name": "Education Commissions & Earlier Policies: Kothari Commission, NPE 1968 & 1986, Three-Language Formula",
+            "level": 3,
+            "levelName": "Topic",
+            "subject": "NATIONAL_POLICIES_AND_HIGHER_EDUCATION_RESEARCH_APTITUDE",
+            "subjectId": "national_policies_and_higher_education_research_aptitude",
+            "parentId": "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts",
+            "childrenIds": [],
+            "ancestorIds": [
+                "national_policies_and_higher_education_research_aptitude",
+                "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts"
+            ],
+            "examTags": {
+                "teaching": [
+                    "KARTET",
+                    "GPSTR",
+                    "HSTR",
+                    "CTET"
+                ],
+                "kset": [
+                    "Paper-1"
+                ],
+                "ugc_net": [
+                    "Paper-1"
+                ]
+            },
+            "rawExamTagString": "[Teaching: KARTET, GPSTR, HSTR, CTET] [KSET: Paper-1] [UGC-NET: Paper-1]",
+            "entities": [],
+            "keywords": [
+                "EDUCATION COMMISSIONS & EARLIER POLICIES: KOTHARI COMMISSION, NPE 1968 & 1986, THREE-LANGUAGE FORMULA"
+            ]
+        },
+        "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts.karnataka_education_act_1983": {
+            "id": "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts.karnataka_education_act_1983",
+            "slug": "karnataka_education_act_1983",
+            "name": "Karnataka Education Act 1983: Classification of Institutions, Managing Committees, Government Directions & Staff Discipline",
+            "level": 3,
+            "levelName": "Topic",
+            "subject": "NATIONAL_POLICIES_AND_HIGHER_EDUCATION_RESEARCH_APTITUDE",
+            "subjectId": "national_policies_and_higher_education_research_aptitude",
+            "parentId": "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts",
+            "childrenIds": [],
+            "ancestorIds": [
+                "national_policies_and_higher_education_research_aptitude",
+                "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts"
+            ],
+            "examTags": {
+                "kea": [
+                    "GFGC-Principal"
+                ]
+            },
+            "rawExamTagString": "[KEA: GFGC-Principal]",
+            "entities": [],
+            "keywords": [
+                "KARNATAKA EDUCATION ACT 1983: CLASSIFICATION OF INSTITUTIONS, MANAGING COMMITTEES, GOVERNMENT DIRECTIONS & STAFF DISCIPLINE"
+            ]
+        },
         "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts": {
             "id": "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts",
             "slug": "national_educational_policies_and_acts",
@@ -2735,7 +2823,9 @@
             "childrenIds": [
                 "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts.national_education_policy_nep_2020_school_higher_education_5_3_3_4",
                 "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts.right_to_education_act_rte_2009_provisions_pupil_teacher_ratio_smc",
-                "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts.national_curriculum_frameworks_ncf_2005_ncf-se_2023_foundational_stage"
+                "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts.national_curriculum_frameworks_ncf_2005_ncf-se_2023_foundational_stage",
+                "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts.education_commissions_and_earlier_policies",
+                "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts.karnataka_education_act_1983"
             ],
             "ancestorIds": [
                 "national_policies_and_higher_education_research_aptitude"
@@ -2758,6 +2848,323 @@
             "entities": [],
             "keywords": [
                 "NATIONAL EDUCATIONAL POLICIES & ACTS"
+            ]
+        },
+        "national_policies_and_higher_education_research_aptitude.teaching_aptitude.teaching_concept_objectives_levels": {
+            "id": "national_policies_and_higher_education_research_aptitude.teaching_aptitude.teaching_concept_objectives_levels",
+            "slug": "teaching_concept_objectives_levels",
+            "name": "Teaching: Concept, Objectives, Levels (Memory, Understanding, Reflective) & Characteristics",
+            "level": 3,
+            "levelName": "Topic",
+            "subject": "NATIONAL_POLICIES_AND_HIGHER_EDUCATION_RESEARCH_APTITUDE",
+            "subjectId": "national_policies_and_higher_education_research_aptitude",
+            "parentId": "national_policies_and_higher_education_research_aptitude.teaching_aptitude",
+            "childrenIds": [],
+            "ancestorIds": [
+                "national_policies_and_higher_education_research_aptitude",
+                "national_policies_and_higher_education_research_aptitude.teaching_aptitude"
+            ],
+            "examTags": {
+                "kset": [
+                    "Paper-1"
+                ],
+                "ugc_net": [
+                    "Paper-1"
+                ]
+            },
+            "rawExamTagString": "[KSET: Paper-1] [UGC-NET: Paper-1]",
+            "entities": [],
+            "keywords": [
+                "TEACHING: CONCEPT, OBJECTIVES, LEVELS (MEMORY, UNDERSTANDING, REFLECTIVE) & CHARACTERISTICS"
+            ]
+        },
+        "national_policies_and_higher_education_research_aptitude.teaching_aptitude.learner_characteristics_adolescent_adult": {
+            "id": "national_policies_and_higher_education_research_aptitude.teaching_aptitude.learner_characteristics_adolescent_adult",
+            "slug": "learner_characteristics_adolescent_adult",
+            "name": "Learner Characteristics: Adolescent & Adult Learners, Individual Differences",
+            "level": 3,
+            "levelName": "Topic",
+            "subject": "NATIONAL_POLICIES_AND_HIGHER_EDUCATION_RESEARCH_APTITUDE",
+            "subjectId": "national_policies_and_higher_education_research_aptitude",
+            "parentId": "national_policies_and_higher_education_research_aptitude.teaching_aptitude",
+            "childrenIds": [],
+            "ancestorIds": [
+                "national_policies_and_higher_education_research_aptitude",
+                "national_policies_and_higher_education_research_aptitude.teaching_aptitude"
+            ],
+            "examTags": {
+                "kset": [
+                    "Paper-1"
+                ],
+                "ugc_net": [
+                    "Paper-1"
+                ]
+            },
+            "rawExamTagString": "[KSET: Paper-1] [UGC-NET: Paper-1]",
+            "entities": [],
+            "keywords": [
+                "LEARNER CHARACTERISTICS: ADOLESCENT & ADULT LEARNERS, INDIVIDUAL DIFFERENCES"
+            ]
+        },
+        "national_policies_and_higher_education_research_aptitude.teaching_aptitude.factors_affecting_teaching": {
+            "id": "national_policies_and_higher_education_research_aptitude.teaching_aptitude.factors_affecting_teaching",
+            "slug": "factors_affecting_teaching",
+            "name": "Factors Affecting Teaching: Teacher, Learner, Support Material, Institutional Facilities & Learning Environment",
+            "level": 3,
+            "levelName": "Topic",
+            "subject": "NATIONAL_POLICIES_AND_HIGHER_EDUCATION_RESEARCH_APTITUDE",
+            "subjectId": "national_policies_and_higher_education_research_aptitude",
+            "parentId": "national_policies_and_higher_education_research_aptitude.teaching_aptitude",
+            "childrenIds": [],
+            "ancestorIds": [
+                "national_policies_and_higher_education_research_aptitude",
+                "national_policies_and_higher_education_research_aptitude.teaching_aptitude"
+            ],
+            "examTags": {
+                "kset": [
+                    "Paper-1"
+                ],
+                "ugc_net": [
+                    "Paper-1"
+                ]
+            },
+            "rawExamTagString": "[KSET: Paper-1] [UGC-NET: Paper-1]",
+            "entities": [],
+            "keywords": [
+                "FACTORS AFFECTING TEACHING: TEACHER, LEARNER, SUPPORT MATERIAL, INSTITUTIONAL FACILITIES & LEARNING ENVIRONMENT"
+            ]
+        },
+        "national_policies_and_higher_education_research_aptitude.teaching_aptitude.methods_of_teaching_higher_education_offline_online": {
+            "id": "national_policies_and_higher_education_research_aptitude.teaching_aptitude.methods_of_teaching_higher_education_offline_online",
+            "slug": "methods_of_teaching_higher_education_offline_online",
+            "name": "Methods of Teaching in Higher Education: Teacher-Centred vs Learner-Centred, Offline vs Online (SWAYAM, MOOCs)",
+            "level": 3,
+            "levelName": "Topic",
+            "subject": "NATIONAL_POLICIES_AND_HIGHER_EDUCATION_RESEARCH_APTITUDE",
+            "subjectId": "national_policies_and_higher_education_research_aptitude",
+            "parentId": "national_policies_and_higher_education_research_aptitude.teaching_aptitude",
+            "childrenIds": [],
+            "ancestorIds": [
+                "national_policies_and_higher_education_research_aptitude",
+                "national_policies_and_higher_education_research_aptitude.teaching_aptitude"
+            ],
+            "examTags": {
+                "kset": [
+                    "Paper-1"
+                ],
+                "ugc_net": [
+                    "Paper-1"
+                ]
+            },
+            "rawExamTagString": "[KSET: Paper-1] [UGC-NET: Paper-1]",
+            "entities": [],
+            "keywords": [
+                "METHODS OF TEACHING IN HIGHER EDUCATION: TEACHER-CENTRED VS LEARNER-CENTRED, OFFLINE VS ONLINE (SWAYAM, MOOCS)"
+            ]
+        },
+        "national_policies_and_higher_education_research_aptitude.teaching_aptitude.teaching_support_systems_and_evaluation_systems": {
+            "id": "national_policies_and_higher_education_research_aptitude.teaching_aptitude.teaching_support_systems_and_evaluation_systems",
+            "slug": "teaching_support_systems_and_evaluation_systems",
+            "name": "Teaching Support Systems & Evaluation Systems: ICT-Based Aids, CBCS & Computer-Based Testing",
+            "level": 3,
+            "levelName": "Topic",
+            "subject": "NATIONAL_POLICIES_AND_HIGHER_EDUCATION_RESEARCH_APTITUDE",
+            "subjectId": "national_policies_and_higher_education_research_aptitude",
+            "parentId": "national_policies_and_higher_education_research_aptitude.teaching_aptitude",
+            "childrenIds": [],
+            "ancestorIds": [
+                "national_policies_and_higher_education_research_aptitude",
+                "national_policies_and_higher_education_research_aptitude.teaching_aptitude"
+            ],
+            "examTags": {
+                "kset": [
+                    "Paper-1"
+                ],
+                "ugc_net": [
+                    "Paper-1"
+                ]
+            },
+            "rawExamTagString": "[KSET: Paper-1] [UGC-NET: Paper-1]",
+            "entities": [],
+            "keywords": [
+                "TEACHING SUPPORT SYSTEMS & EVALUATION SYSTEMS: ICT-BASED AIDS, CBCS & COMPUTER-BASED TESTING"
+            ]
+        },
+        "national_policies_and_higher_education_research_aptitude.teaching_aptitude": {
+            "id": "national_policies_and_higher_education_research_aptitude.teaching_aptitude",
+            "slug": "teaching_aptitude",
+            "name": "Teaching Aptitude (KSET & UGC-NET Paper 1)",
+            "level": 2,
+            "levelName": "Domain",
+            "subject": "NATIONAL_POLICIES_AND_HIGHER_EDUCATION_RESEARCH_APTITUDE",
+            "subjectId": "national_policies_and_higher_education_research_aptitude",
+            "parentId": "national_policies_and_higher_education_research_aptitude",
+            "childrenIds": [
+                "national_policies_and_higher_education_research_aptitude.teaching_aptitude.teaching_concept_objectives_levels",
+                "national_policies_and_higher_education_research_aptitude.teaching_aptitude.learner_characteristics_adolescent_adult",
+                "national_policies_and_higher_education_research_aptitude.teaching_aptitude.factors_affecting_teaching",
+                "national_policies_and_higher_education_research_aptitude.teaching_aptitude.methods_of_teaching_higher_education_offline_online",
+                "national_policies_and_higher_education_research_aptitude.teaching_aptitude.teaching_support_systems_and_evaluation_systems"
+            ],
+            "ancestorIds": [
+                "national_policies_and_higher_education_research_aptitude"
+            ],
+            "examTags": {
+                "kset": [
+                    "Paper-1"
+                ],
+                "ugc_net": [
+                    "Paper-1"
+                ]
+            },
+            "rawExamTagString": "[KSET: Paper-1] [UGC-NET: Paper-1]",
+            "entities": [],
+            "keywords": [
+                "TEACHING APTITUDE (KSET & UGC-NET PAPER 1)"
+            ]
+        },
+        "national_policies_and_higher_education_research_aptitude.communication.communication_meaning_types_characteristics": {
+            "id": "national_policies_and_higher_education_research_aptitude.communication.communication_meaning_types_characteristics",
+            "slug": "communication_meaning_types_characteristics",
+            "name": "Communication: Meaning, Types (Verbal, Non-Verbal, Inter-Cultural, Group) & Characteristics",
+            "level": 3,
+            "levelName": "Topic",
+            "subject": "NATIONAL_POLICIES_AND_HIGHER_EDUCATION_RESEARCH_APTITUDE",
+            "subjectId": "national_policies_and_higher_education_research_aptitude",
+            "parentId": "national_policies_and_higher_education_research_aptitude.communication",
+            "childrenIds": [],
+            "ancestorIds": [
+                "national_policies_and_higher_education_research_aptitude",
+                "national_policies_and_higher_education_research_aptitude.communication"
+            ],
+            "examTags": {
+                "kset": [
+                    "Paper-1"
+                ],
+                "ugc_net": [
+                    "Paper-1"
+                ]
+            },
+            "rawExamTagString": "[KSET: Paper-1] [UGC-NET: Paper-1]",
+            "entities": [],
+            "keywords": [
+                "COMMUNICATION: MEANING, TYPES (VERBAL, NON-VERBAL, INTER-CULTURAL, GROUP) & CHARACTERISTICS"
+            ]
+        },
+        "national_policies_and_higher_education_research_aptitude.communication.models_of_communication_aristotle_shannon_weaver_berlo": {
+            "id": "national_policies_and_higher_education_research_aptitude.communication.models_of_communication_aristotle_shannon_weaver_berlo",
+            "slug": "models_of_communication_aristotle_shannon_weaver_berlo",
+            "name": "Models of Communication: Aristotle, Lasswell, Shannon-Weaver & Berlo's SMCR",
+            "level": 3,
+            "levelName": "Topic",
+            "subject": "NATIONAL_POLICIES_AND_HIGHER_EDUCATION_RESEARCH_APTITUDE",
+            "subjectId": "national_policies_and_higher_education_research_aptitude",
+            "parentId": "national_policies_and_higher_education_research_aptitude.communication",
+            "childrenIds": [],
+            "ancestorIds": [
+                "national_policies_and_higher_education_research_aptitude",
+                "national_policies_and_higher_education_research_aptitude.communication"
+            ],
+            "examTags": {
+                "kset": [
+                    "Paper-1"
+                ],
+                "ugc_net": [
+                    "Paper-1"
+                ]
+            },
+            "rawExamTagString": "[KSET: Paper-1] [UGC-NET: Paper-1]",
+            "entities": [],
+            "keywords": [
+                "MODELS OF COMMUNICATION: ARISTOTLE, LASSWELL, SHANNON-WEAVER & BERLO'S SMCR"
+            ]
+        },
+        "national_policies_and_higher_education_research_aptitude.communication.effective_classroom_communication_barriers_mehrabian": {
+            "id": "national_policies_and_higher_education_research_aptitude.communication.effective_classroom_communication_barriers_mehrabian",
+            "slug": "effective_classroom_communication_barriers_mehrabian",
+            "name": "Effective & Classroom Communication: Barriers, Mehrabian's 7-38-55 Rule",
+            "level": 3,
+            "levelName": "Topic",
+            "subject": "NATIONAL_POLICIES_AND_HIGHER_EDUCATION_RESEARCH_APTITUDE",
+            "subjectId": "national_policies_and_higher_education_research_aptitude",
+            "parentId": "national_policies_and_higher_education_research_aptitude.communication",
+            "childrenIds": [],
+            "ancestorIds": [
+                "national_policies_and_higher_education_research_aptitude",
+                "national_policies_and_higher_education_research_aptitude.communication"
+            ],
+            "examTags": {
+                "kset": [
+                    "Paper-1"
+                ],
+                "ugc_net": [
+                    "Paper-1"
+                ]
+            },
+            "rawExamTagString": "[KSET: Paper-1] [UGC-NET: Paper-1]",
+            "entities": [],
+            "keywords": [
+                "EFFECTIVE & CLASSROOM COMMUNICATION: BARRIERS, MEHRABIAN'S 7-38-55 RULE"
+            ]
+        },
+        "national_policies_and_higher_education_research_aptitude.communication.mass_media_and_society": {
+            "id": "national_policies_and_higher_education_research_aptitude.communication.mass_media_and_society",
+            "slug": "mass_media_and_society",
+            "name": "Mass Media & Society: Functions of Mass Communication; Traditional, Electronic, Outdoor & New Media",
+            "level": 3,
+            "levelName": "Topic",
+            "subject": "NATIONAL_POLICIES_AND_HIGHER_EDUCATION_RESEARCH_APTITUDE",
+            "subjectId": "national_policies_and_higher_education_research_aptitude",
+            "parentId": "national_policies_and_higher_education_research_aptitude.communication",
+            "childrenIds": [],
+            "ancestorIds": [
+                "national_policies_and_higher_education_research_aptitude",
+                "national_policies_and_higher_education_research_aptitude.communication"
+            ],
+            "examTags": {
+                "kset": [
+                    "Paper-1"
+                ],
+                "ugc_net": [
+                    "Paper-1"
+                ]
+            },
+            "rawExamTagString": "[KSET: Paper-1] [UGC-NET: Paper-1]",
+            "entities": [],
+            "keywords": [
+                "MASS MEDIA & SOCIETY: FUNCTIONS OF MASS COMMUNICATION; TRADITIONAL, ELECTRONIC, OUTDOOR & NEW MEDIA"
+            ]
+        },
+        "national_policies_and_higher_education_research_aptitude.communication": {
+            "id": "national_policies_and_higher_education_research_aptitude.communication",
+            "slug": "communication",
+            "name": "Communication (KSET & UGC-NET Paper 1)",
+            "level": 2,
+            "levelName": "Domain",
+            "subject": "NATIONAL_POLICIES_AND_HIGHER_EDUCATION_RESEARCH_APTITUDE",
+            "subjectId": "national_policies_and_higher_education_research_aptitude",
+            "parentId": "national_policies_and_higher_education_research_aptitude",
+            "childrenIds": [
+                "national_policies_and_higher_education_research_aptitude.communication.communication_meaning_types_characteristics",
+                "national_policies_and_higher_education_research_aptitude.communication.models_of_communication_aristotle_shannon_weaver_berlo",
+                "national_policies_and_higher_education_research_aptitude.communication.effective_classroom_communication_barriers_mehrabian",
+                "national_policies_and_higher_education_research_aptitude.communication.mass_media_and_society"
+            ],
+            "ancestorIds": [
+                "national_policies_and_higher_education_research_aptitude"
+            ],
+            "examTags": {
+                "kset": [
+                    "Paper-1"
+                ],
+                "ugc_net": [
+                    "Paper-1"
+                ]
+            },
+            "rawExamTagString": "[KSET: Paper-1] [UGC-NET: Paper-1]",
+            "entities": [],
+            "keywords": [
+                "COMMUNICATION (KSET & UGC-NET PAPER 1)"
             ]
         },
         "national_policies_and_higher_education_research_aptitude.research_methodology_kset_ugc_net_paper1.research_types_fundamental_applied_action_qualitative_quantitative": {
@@ -3119,6 +3526,8 @@
             "parentId": null,
             "childrenIds": [
                 "national_policies_and_higher_education_research_aptitude.national_educational_policies_and_acts",
+                "national_policies_and_higher_education_research_aptitude.teaching_aptitude",
+                "national_policies_and_higher_education_research_aptitude.communication",
                 "national_policies_and_higher_education_research_aptitude.research_methodology_kset_ugc_net_paper1",
                 "national_policies_and_higher_education_research_aptitude.higher_education_system_and_governance"
             ],
@@ -3145,9 +3554,9 @@
         }
     },
     "stats": {
-        "total_nodes": 90,
+        "total_nodes": 104,
         "level_1_subjects": 6,
-        "level_2_domains": 19,
-        "level_3_topics": 65
+        "level_2_domains": 21,
+        "level_3_topics": 77
     }
 }

@@ -1,0 +1,53 @@
+# GS Prelims map: Mapping (subject code: map) — built from the gazetteer.
+# Every place is one entity (kg/ent, entity_type: place) homed here and linked from concept topics elsewhere.
+# Coordinates are added in a separate verified pass (source: Wikidata); until then places carry place_type and country only.
+
+map: gsp
+subject: map
+nodes:
+
+- id: gsp.map.0001
+  level: 1
+  label: "Mapping"
+  aliases: [Map-based Questions, Places, Gazetteer, Location-based Questions]
+  description: "Locations of rivers, mountains, passes, protected areas, coasts, ports, borders and places in news, in India, the world and Karnataka."
+  exam_tags: {set: [all_gs_objective]}
+
+# ═════════════ INDIA ═════════════
+- {id: gsp.map.0002, level: 2, home: gsp.map.0001, label: "India Mapping", description: "Places in India."}
+- {id: gsp.map.0003, level: 3, home: gsp.map.0002, label: "Rivers of India", description: "Rivers and tributaries of India."}
+- {id: gsp.map.0004, level: 4, home: gsp.map.0003, label: "Himalayan Rivers", description: "Rivers of the Indus, Ganga and Brahmaputra systems."}
+- {id: gsp.map.0005, level: 4, home: gsp.map.0003, label: "Peninsular Rivers", description: "East- and west-flowing rivers of the peninsula."}
+- {id: gsp.map.0006, level: 3, home: gsp.map.0002, label: "Dams, Reservoirs & Lakes", description: "Major dams and natural lakes of India."}
+- {id: gsp.map.0007, level: 3, home: gsp.map.0002, label: "Mountains, Peaks & Passes", description: "Ranges, peaks, glaciers and passes of India."}
+- {id: gsp.map.0008, level: 4, home: gsp.map.0007, label: "Himalayan Ranges, Peaks & Glaciers", description: "Ranges, peaks and glaciers of the Himalayas."}
+- {id: gsp.map.0009, level: 4, home: gsp.map.0007, label: "Himalayan Passes", description: "Mountain passes of the Himalayas."}
+- {id: gsp.map.0010, level: 4, home: gsp.map.0007, label: "Peninsular Hills, Peaks & Passes", description: "Hills, peaks and gaps of peninsular India."}
+- {id: gsp.map.0011, level: 3, home: gsp.map.0002, label: "Protected Areas", description: "National parks, tiger reserves, Ramsar sites and biosphere reserves."}
+- {id: gsp.map.0012, level: 4, home: gsp.map.0011, label: "National Parks & Tiger Reserves", description: "Major national parks and tiger reserves.", also_in: [gsp.env.0009]}
+- {id: gsp.map.0013, level: 4, home: gsp.map.0011, label: "Ramsar Sites", aliases: [Wetlands of International Importance], description: "Wetlands designated under the Ramsar Convention.", also_in: [gsp.env.0009]}
+- {id: gsp.map.0014, level: 4, home: gsp.map.0011, label: "Biosphere Reserves", description: "Biosphere reserves of India.", also_in: [gsp.env.0009]}
+- {id: gsp.map.0015, level: 3, home: gsp.map.0002, label: "Coasts, Islands & Channels", description: "Coastal stretches, gulfs, islands and sea channels."}
+- {id: gsp.map.0016, level: 3, home: gsp.map.0002, label: "Ports, Waterways & Corridors", description: "Major ports, national waterways and freight corridors."}
+- {id: gsp.map.0017, level: 3, home: gsp.map.0002, label: "Borders, Lines & Strategic Locations", description: "International boundary lines, corridors and key parallels and meridians."}
+
+# ═════════════ WORLD ═════════════
+- {id: gsp.map.0018, level: 2, home: gsp.map.0001, label: "World Mapping", description: "Places of the world."}
+- {id: gsp.map.0019, level: 3, home: gsp.map.0018, label: "Oceans, Seas & Gulfs", description: "Seas, gulfs and lakes that are asked by bordering countries and features."}
+- {id: gsp.map.0020, level: 3, home: gsp.map.0018, label: "Straits, Canals & Chokepoints", description: "Straits, canals and maritime chokepoints."}
+- {id: gsp.map.0021, level: 3, home: gsp.map.0018, label: "International Boundaries", description: "Named boundary lines and parallels."}
+- {id: gsp.map.0022, level: 3, home: gsp.map.0018, label: "World Rivers, Lakes, Mountains & Deserts", description: "Major physical features of the world."}
+- {id: gsp.map.0023, level: 3, home: gsp.map.0018, label: "Places in News", aliases: [Conflict Zones], description: "Places in the news; reviewed regularly as events change."}
+
+# ═════════════ KARNATAKA ═════════════
+- id: gsp.map.0024
+  level: 2
+  home: gsp.map.0001
+  label: "Karnataka Mapping"
+  description: "Places in Karnataka."
+  exam_tags: {remove: [national_only]}
+- {id: gsp.map.0025, level: 3, home: gsp.map.0024, label: "Districts & Divisions of Karnataka", description: "Districts, revenue divisions and their distinguishing facts."}
+- {id: gsp.map.0026, level: 3, home: gsp.map.0024, label: "Rivers, Dams & Waterfalls of Karnataka", description: "Rivers, reservoirs and waterfalls of Karnataka."}
+- {id: gsp.map.0027, level: 3, home: gsp.map.0024, label: "Peaks, Hills & Ghats of Karnataka", description: "Peaks, hill ranges and ghat roads."}
+- {id: gsp.map.0028, level: 3, home: gsp.map.0024, label: "Protected Areas of Karnataka", description: "National parks, tiger reserves, sanctuaries and Ramsar sites of Karnataka."}
+- {id: gsp.map.0029, level: 3, home: gsp.map.0024, label: "Coast, Ports & Islands of Karnataka", description: "Karnataka's coastline, ports and islands."}

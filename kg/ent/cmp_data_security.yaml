@@ -1,0 +1,18 @@
+# Entities for Computer Knowledge – Databases & Computer Security. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.4991, level: 5, entity_type: concept, home: gsp.cmp.0024, label: "Database and DBMS", aliases: ["RDBMS", "E.F. Codd"], description: "Organised data and the software to manage it; RDBMS based on E.F. Codd's relational model."}
+- {id: ent.con.4992, level: 5, entity_type: concept, home: gsp.cmp.0024, label: "Tables, Records and Fields", aliases: ["Tuple", "Attribute"], description: "Rows (tuples), columns (attributes) and tables (relations)."}
+- {id: ent.con.4993, level: 5, entity_type: concept, home: gsp.cmp.0024, label: "Database Keys", aliases: ["Primary Key", "Foreign Key"], description: "Primary, foreign, candidate and composite keys."}
+- {id: ent.con.4994, level: 5, entity_type: concept, home: gsp.cmp.0024, label: "SQL Commands", aliases: ["DDL", "DML"], description: "DDL (CREATE, ALTER, DROP), DML (SELECT, INSERT, UPDATE, DELETE) and DCL (GRANT, REVOKE)."}
+- {id: ent.con.4995, level: 5, entity_type: concept, home: gsp.cmp.0024, label: "Data Warehouse and Data Mining", aliases: ["Data Mining"], description: "Storing and analysing large historical data."}
+- {id: ent.con.4996, level: 5, entity_type: concept, home: gsp.cmp.0025, label: "Computer Viruses, Worms and Trojans", aliases: ["Computer Virus", "Worm", "Trojan Horse"], description: "Self-copying programs, network-spreading worms and disguised trojans; Brain (1986) was the first PC virus."}
+- {id: ent.con.4997, level: 5, entity_type: concept, home: gsp.cmp.0025, label: "Spyware, Adware and Keyloggers", aliases: ["Spyware", "Keylogger"], description: "Programs that steal data or show unwanted ads."}
+- {id: ent.con.4998, level: 5, entity_type: concept, home: gsp.cmp.0025, label: "Antivirus and Firewall", aliases: ["Antivirus", "Firewall"], description: "Software that detects malware, and systems that filter network traffic."}
+- {id: ent.con.4999, level: 5, entity_type: concept, home: gsp.cmp.0025, label: "Encryption and Digital Signatures", aliases: ["Encryption", "Digital Signature"], description: "Scrambling data with keys and verifying senders."}
+- {id: ent.con.5052, level: 5, entity_type: concept, home: gsp.cmp.0025, label: "Authentication", aliases: ["Two-Factor Authentication", "CAPTCHA", "OTP"], description: "Passwords, OTPs, two-factor authentication, CAPTCHA and biometrics."}
+- {id: ent.con.5053, level: 5, entity_type: concept, home: gsp.cmp.0025, label: "Backup and Safe Computing", description: "Regular backups, updates and safe browsing."}
+- {id: ent.con.5054, level: 5, entity_type: concept, home: gsp.cmp.0026, label: "Hardware Abbreviations", description: "CPU, ALU, RAM, ROM, SSD, HDD, USB, VGA and LED."}
+- {id: ent.con.5055, level: 5, entity_type: concept, home: gsp.cmp.0026, label: "Internet Abbreviations", aliases: ["VoIP"], description: "WWW, URL, HTTP, ISP, IP, LAN, WAN, Wi-Fi and VoIP."}
+- {id: ent.con.5056, level: 5, entity_type: concept, home: gsp.cmp.0026, label: "Software and General Abbreviations", aliases: ["PDF", "JPEG"], description: "OS, GUI, PDF, JPEG, MP3, ASCII, BIOS and DBMS."}

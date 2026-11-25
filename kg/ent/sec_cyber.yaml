@@ -1,0 +1,24 @@
+# Entities for Internal Security – Cyber Security & Communication Networks. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.1401, level: 5, entity_type: concept, home: gsp.sec.0019, label: "Types of Cyber Attacks", aliases: ["Ransomware", "Phishing", "DDoS", "Malware"], description: "Malware, ransomware, phishing, DDoS, spyware and zero-day attacks.", also_in: [gsp.cmp.0025]}
+- {id: ent.con.1402, level: 5, entity_type: concept, home: gsp.sec.0019, label: "Digital Arrest Scams", description: "Frauds in which callers pose as officials to extort money."}
+- {id: ent.con.1403, level: 5, entity_type: concept, home: gsp.sec.0019, label: "Major Cyber Incidents", aliases: ["Pegasus"], description: "AIIMS ransomware attack (2022), Pegasus spyware row (2021) and others."}
+- {id: ent.ins.1401, level: 5, entity_type: institution, home: gsp.sec.0019, label: "CERT-In", description: "Indian Computer Emergency Response Team (2004), the national cyber incident agency.", also_in: [gsp.cmp.0025]}
+- {id: ent.ins.1402, level: 5, entity_type: institution, home: gsp.sec.0019, label: "Indian Cyber Crime Coordination Centre", aliases: ["I4C", "1930 Helpline"], description: "MHA centre (2020) with the cybercrime portal and 1930 helpline."}
+- {id: ent.txt.1401, level: 5, entity_type: text, home: gsp.sec.0019, label: "National Cyber Security Policy, 2013", description: "India's cyber security policy; a new strategy has been drafted."}
+- {id: ent.txt.1402, level: 5, entity_type: text, home: gsp.sec.0019, label: "Budapest Convention", description: "Council of Europe cybercrime treaty (2001); India is not a party."}
+- {id: ent.txt.1403, level: 5, entity_type: text, home: gsp.sec.0019, label: "UN Convention against Cybercrime", description: "First UN cybercrime treaty, adopted in 2024."}
+- {id: ent.scm.1401, level: 5, entity_type: scheme, home: gsp.sec.0019, label: "Cyber Surakshit Bharat", description: "Programme to train government officials in cyber security (2018)."}
+- {id: ent.ins.1404, level: 5, entity_type: institution, home: gsp.sec.0019, label: "Defence Cyber and Space Agencies", aliases: ["Defence Cyber Agency", "Defence Space Agency"], description: "Tri-service Defence Cyber Agency and Defence Space Agency, set up in 2019."}
+- {id: ent.con.1404, level: 5, entity_type: concept, home: gsp.sec.0020, label: "Fake News and Misinformation", description: "False information spread through social media and messaging apps."}
+- {id: ent.law.1401, level: 5, entity_type: law, home: gsp.sec.0020, label: "IT Rules, 2021", description: "Intermediary Guidelines and Digital Media Ethics Code."}
+- {id: ent.con.1405, level: 5, entity_type: concept, home: gsp.sec.0020, label: "Content Blocking under Section 69A", aliases: ["Section 69A"], description: "Government power to block online content, used to ban Chinese apps in 2020."}
+- {id: ent.con.1406, level: 5, entity_type: concept, home: gsp.sec.0020, label: "Internet Shutdowns", aliases: ["Anuradha Bhasin Case"], description: "Suspensions of internet; Anuradha Bhasin case (2020) required them to be proportionate."}
+- {id: ent.con.1407, level: 5, entity_type: concept, home: gsp.sec.0020, label: "Sahyog Portal", description: "Government portal for sending takedown notices to platforms (2024)."}
+- {id: ent.con.1408, level: 5, entity_type: concept, home: gsp.sec.0020, label: "Role of Media in Security", description: "Media coverage of terror operations and its risks; live coverage during 26/11."}
+- {id: ent.ins.1403, level: 5, entity_type: institution, home: gsp.sec.0021, label: "NCIIPC", description: "National Critical Information Infrastructure Protection Centre (2014), under NTRO."}
+- {id: ent.con.1409, level: 5, entity_type: concept, home: gsp.sec.0021, label: "Critical Information Infrastructure", description: "Power, banking, telecom and transport systems whose failure would hurt national security."}
+- {id: ent.con.1410, level: 5, entity_type: concept, home: gsp.sec.0021, label: "Data Localisation", description: "Storing data within the country for security and access."}
+- {id: ent.con.1411, level: 5, entity_type: concept, home: gsp.sec.0021, label: "Trusted Telecom Sources", description: "Rule (2021) that telecom gear must come from trusted sources."}

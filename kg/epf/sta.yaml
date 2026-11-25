@@ -1,0 +1,24 @@
+# EPFO map: Applied Statistics (code sta).
+map: epf
+subject: sta
+nodes:
+
+- id: epf.sta.0001
+  level: 1
+  label: "Applied Statistics"
+  aliases: ["Business Statistics"]
+  description: "Collection and presentation of data, central tendency, dispersion, correlation and regression, index numbers, time series and probability."
+  exam_tags: {set: [epfo_exams]}
+  sources: ["UPSC EPFO EO/AO and APFC syllabus", "old knowledge_graph.json EPFO subjects (converted)"]
+
+- {id: epf.sta.0002, level: 2, home: epf.sta.0001, label: "Data & Central Tendency", description: "Collection, classification, tabulation and averages."}
+- {id: epf.sta.0003, level: 3, home: epf.sta.0002, label: "Collection, Classification & Tabulation", aliases: ["Primary and Secondary Data"], description: "Primary and secondary data, sampling and tabulation."}
+- {id: epf.sta.0004, level: 3, home: epf.sta.0002, label: "Measures of Central Tendency", aliases: ["Geometric Mean", "Harmonic Mean"], description: "Mean, median, mode, geometric and harmonic means."}
+
+- {id: epf.sta.0005, level: 2, home: epf.sta.0001, label: "Dispersion, Correlation & Index Numbers", description: "Spread, skewness, correlation, regression, index numbers and time series."}
+- {id: epf.sta.0006, level: 3, home: epf.sta.0005, label: "Dispersion & Skewness", aliases: ["Coefficient of Variation", "Skewness"], description: "Range, quartile deviation, mean deviation, standard deviation, coefficient of variation and skewness."}
+- {id: epf.sta.0007, level: 3, home: epf.sta.0005, label: "Correlation & Regression", aliases: ["Correlation", "Regression"], description: "Karl Pearson and Spearman correlation and regression lines."}
+- {id: epf.sta.0008, level: 3, home: epf.sta.0005, label: "Index Numbers", aliases: ["Fisher's Ideal Index"], description: "Laspeyres, Paasche and Fisher's ideal index; uses of index numbers."}
+- {id: epf.sta.0009, level: 3, home: epf.sta.0005, label: "Time Series", aliases: ["Moving Averages"], description: "Trend, seasonal, cyclical and irregular components and moving averages."}
+- {id: epf.sta.0010, level: 3, home: epf.sta.0005, label: "Probability & Distributions", aliases: ["Normal Distribution", "Binomial Distribution"], description: "Basic probability and binomial, Poisson and normal distributions."}
+

@@ -1,0 +1,48 @@
+# Current affairs sources. kind: rss | pib_listing | prs_billtrack
+# official: true  -> the text may be summarised in full (government sources)
+# official: false -> discovery only: we keep headline, link and feed summary, never the article text
+# Checked 2026-11-25. PIB's English RSS serves Hindi, so its English release listing page is used instead.
+# The Karnataka govt feed (karnatakavarthe.org/feed) had a single item; The Hindu's Karnataka feed covers the state for now.
+
+sources:
+  - {id: pib, name: Press Information Bureau, kind: pib_listing, official: true,
+     url: "https://pib.gov.in/allRel.aspx?reg=3&lang=1"}
+  - {id: prs, name: PRS Legislative Research, kind: prs_billtrack, official: true,
+     url: "https://prsindia.org/billtrack"}
+
+  - {id: th-national, name: The Hindu, kind: rss, official: false, section: national,
+     url: "https://www.thehindu.com/news/national/feeder/default.rss"}
+  - {id: th-international, name: The Hindu, kind: rss, official: false, section: international,
+     url: "https://www.thehindu.com/news/international/feeder/default.rss"}
+  - {id: th-economy, name: The Hindu, kind: rss, official: false, section: economy,
+     url: "https://www.thehindu.com/business/Economy/feeder/default.rss"}
+  - {id: th-scitech, name: The Hindu, kind: rss, official: false, section: science,
+     url: "https://www.thehindu.com/sci-tech/feeder/default.rss"}
+  - {id: th-environment, name: The Hindu, kind: rss, official: false, section: environment,
+     url: "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss"}
+  - {id: th-karnataka, name: The Hindu, kind: rss, official: false, section: karnataka,
+     url: "https://www.thehindu.com/news/national/karnataka/feeder/default.rss"}
+  - {id: th-editorial, name: The Hindu, kind: rss, official: false, section: editorial,
+     url: "https://www.thehindu.com/opinion/editorial/feeder/default.rss"}
+
+  - {id: ie-explained, name: Indian Express, kind: rss, official: false, section: explained,
+     url: "https://indianexpress.com/section/explained/feed/"}
+  - {id: ie-india, name: Indian Express, kind: rss, official: false, section: national,
+     url: "https://indianexpress.com/section/india/feed/"}
+  - {id: ie-world, name: Indian Express, kind: rss, official: false, section: international,
+     url: "https://indianexpress.com/section/world/feed/"}
+  - {id: ie-economy, name: Indian Express, kind: rss, official: false, section: economy,
+     url: "https://indianexpress.com/section/business/economy/feed/"}
+
+# Skipped before any model sees them. Kept conservative: a wrong skip loses a story silently.
+skip:
+  url_contains: [/sport/, /sports/, /entertainment/, /lifestyle/, /movies/, /cricket/, /football/,
+                 /horoscope/, /photos/, /videos/, /web-stories/, /podcast/]
+  title_contains: [box office, horoscope, ipl auction, live updates, live score, "quiz:", crossword,
+                   wordle, recipe, "in pics", "watch:", "photos:"]
+  pib_ministries: []        # e.g. ["Vice President's Secretariat"] to drop ceremonial releases
+
+# Stories matching these are never sent to a model with known China-related censorship (see PLAN.md, DeepSeek).
+china_sensitive: [china, chinese, beijing, xi jinping, tibet, tibetan, dalai lama, taiwan, arunachal, galwan,
+                  line of actual control, " lac ", doklam, depsang, demchok, aksai chin, xinjiang, uyghur,
+                  hong kong, south china sea, cpec, belt and road, pla ]

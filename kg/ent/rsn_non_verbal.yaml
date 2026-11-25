@@ -1,0 +1,15 @@
+# Entities for Reasoning & Mental Ability – Non-Verbal Reasoning. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.8401, level: 5, entity_type: concept, home: gsp.rsn.0024, label: "Figure Series", description: "Finding the next figure in a sequence."}
+- {id: ent.con.8402, level: 5, entity_type: concept, home: gsp.rsn.0024, label: "Figure Analogy and Classification", description: "Related pairs of figures and odd figures out."}
+- {id: ent.con.8403, level: 5, entity_type: concept, home: gsp.rsn.0024, label: "Figure Matrix", description: "Completing a grid of figures."}
+- {id: ent.con.8404, level: 5, entity_type: concept, home: gsp.rsn.0025, label: "Mirror and Water Images", aliases: ["Water Image"], description: "Reflections of letters, numbers and figures in a mirror or water."}
+- {id: ent.con.8405, level: 5, entity_type: concept, home: gsp.rsn.0025, label: "Paper Folding and Cutting", aliases: ["Paper Cutting"], description: "How a folded and cut paper looks when opened."}
+- {id: ent.con.8406, level: 5, entity_type: concept, home: gsp.rsn.0025, label: "Embedded and Completion Figures", aliases: ["Embedded Figures"], description: "Finding a hidden figure or completing a pattern."}
+- {id: ent.con.8407, level: 5, entity_type: concept, home: gsp.rsn.0026, label: "Dice", aliases: ["Opposite Faces"], description: "Opposite faces of standard and given dice."}
+- {id: ent.con.8408, level: 5, entity_type: concept, home: gsp.rsn.0026, label: "Painted Cubes", aliases: ["Cube Cutting"], description: "Number of small cubes with 0, 1, 2 or 3 painted faces."}
+- {id: ent.con.8409, level: 5, entity_type: concept, home: gsp.rsn.0026, label: "Cube Nets", description: "Which net folds into a given cube."}
+- {id: ent.con.8410, level: 5, entity_type: concept, home: gsp.rsn.0027, label: "Counting Triangles", description: "Counting all triangles in a figure."}
+- {id: ent.con.8411, level: 5, entity_type: concept, home: gsp.rsn.0027, label: "Counting Squares, Rectangles and Lines", description: "Counting other shapes and lines in figures."}

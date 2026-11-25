@@ -1,0 +1,23 @@
+# Entities for Computer Knowledge – Computer Hardware. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.3801, level: 5, entity_type: concept, home: gsp.cmp.0007, label: "Parts of the CPU", aliases: ["ALU", "Control Unit", "Registers"], description: "Arithmetic Logic Unit, Control Unit and registers."}
+- {id: ent.con.3802, level: 5, entity_type: concept, home: gsp.cmp.0007, label: "Processor Speed and Cores", aliases: ["GPU", "Multi-Core Processor"], description: "Clock speed in GHz, multi-core processors and the GPU."}
+- {id: ent.con.3803, level: 5, entity_type: concept, home: gsp.cmp.0007, label: "Motherboard and Buses", aliases: ["Motherboard", "System Bus"], description: "Main circuit board; data, address and control buses."}
+- {id: ent.con.3804, level: 5, entity_type: concept, home: gsp.cmp.0007, label: "Ports and Connectors", aliases: ["USB", "HDMI"], description: "USB, HDMI, Ethernet, VGA and serial and parallel ports."}
+- {id: ent.con.3805, level: 5, entity_type: concept, home: gsp.cmp.0007, label: "BIOS and Booting", aliases: ["BIOS", "POST", "Booting"], description: "BIOS runs the power-on self-test and loads the OS; cold and warm booting."}
+- {id: ent.con.3806, level: 5, entity_type: concept, home: gsp.cmp.0007, label: "Microprocessor", aliases: ["Intel 4004"], description: "CPU on a single chip; Intel 4004 (1971) was the first."}
+- {id: ent.con.3807, level: 5, entity_type: concept, home: gsp.cmp.0008, label: "Primary Memory", aliases: ["RAM", "ROM"], description: "RAM (volatile) and ROM (non-volatile)."}
+- {id: ent.con.3808, level: 5, entity_type: concept, home: gsp.cmp.0008, label: "Types of RAM and ROM", aliases: ["DRAM", "SRAM", "EEPROM"], description: "SRAM and DRAM; PROM, EPROM and EEPROM."}
+- {id: ent.con.3809, level: 5, entity_type: concept, home: gsp.cmp.0008, label: "Cache and Memory Hierarchy", aliases: ["Cache Memory"], description: "Registers, cache, RAM and secondary storage in order of speed."}
+- {id: ent.con.3810, level: 5, entity_type: concept, home: gsp.cmp.0008, label: "Virtual Memory", description: "Using disk space as extra RAM."}
+- {id: ent.con.3811, level: 5, entity_type: concept, home: gsp.cmp.0008, label: "Secondary Storage Devices", aliases: ["Hard Disk", "SSD", "Pen Drive"], description: "Hard disk, SSD, pen drive, memory card and magnetic tape."}
+- {id: ent.con.3812, level: 5, entity_type: concept, home: gsp.cmp.0008, label: "Optical Discs", aliases: ["CD", "DVD", "Blu-ray"], description: "CD (about 700 MB), DVD (4.7 GB) and Blu-ray (25 GB per layer)."}
+- {id: ent.con.3813, level: 5, entity_type: concept, home: gsp.cmp.0008, label: "Units of Memory", aliases: ["Kilobyte", "Gigabyte", "Terabyte"], description: "KB, MB, GB, TB, PB, EB, ZB and YB, each 1,024 times the previous."}
+- {id: ent.con.3814, level: 5, entity_type: concept, home: gsp.cmp.0009, label: "Keyboard", aliases: ["QWERTY"], description: "QWERTY layout by Christopher Sholes; function, navigation and modifier keys."}
+- {id: ent.con.3815, level: 5, entity_type: concept, home: gsp.cmp.0009, label: "Mouse and Pointing Devices", aliases: ["Mouse", "Douglas Engelbart", "Light Pen"], description: "Mouse (Douglas Engelbart), trackball, touchpad, light pen and joystick."}
+- {id: ent.con.3816, level: 5, entity_type: concept, home: gsp.cmp.0009, label: "Scanning and Reading Devices", aliases: ["OCR", "OMR", "MICR"], description: "Scanner, OCR, OMR, MICR (bank cheques), barcode and QR readers, and biometric devices."}
+- {id: ent.con.3817, level: 5, entity_type: concept, home: gsp.cmp.0009, label: "Monitors and Display", aliases: ["Pixel", "LCD", "Monitor"], description: "CRT, LCD, LED and OLED; pixels and resolution."}
+- {id: ent.con.3818, level: 5, entity_type: concept, home: gsp.cmp.0009, label: "Printers and Plotters", aliases: ["Laser Printer", "Dot Matrix Printer", "Plotter"], description: "Impact (dot matrix, daisy wheel) and non-impact (inkjet, laser) printers; plotters; dpi."}
+- {id: ent.con.3819, level: 5, entity_type: concept, home: gsp.cmp.0009, label: "Other Output Devices", aliases: ["Projector"], description: "Speakers, projectors and headphones."}

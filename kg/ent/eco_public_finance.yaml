@@ -1,0 +1,49 @@
+# Entities for Economy – Public Finance & Fiscal Policy. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.4301, level: 5, entity_type: concept, home: gsp.eco.0028, label: "Revenue and Capital Receipts", description: "Receipts that do not create liabilities or reduce assets, versus those that do."}
+- {id: ent.con.4302, level: 5, entity_type: concept, home: gsp.eco.0028, label: "Revenue and Capital Expenditure", aliases: ["Capex"], description: "Spending that does not create assets, versus spending that does."}
+- {id: ent.con.4303, level: 5, entity_type: concept, home: gsp.eco.0028, label: "Plan and Non-Plan Expenditure", description: "Old budget classification, dropped from 2017–18."}
+- {id: ent.con.4304, level: 5, entity_type: concept, home: gsp.eco.0028, label: "Merger of Railway Budget", description: "Railway budget merged with the Union Budget from 2017–18."}
+- {id: ent.con.4305, level: 5, entity_type: concept, home: gsp.eco.0028, label: "Gender Budgeting", description: "Budget statement showing spending for women, started in 2005–06."}
+- {id: ent.con.4306, level: 5, entity_type: concept, home: gsp.eco.0028, label: "Zero-Based Budgeting", description: "Budgeting that justifies every item from zero each year."}
+- {id: ent.con.4308, level: 5, entity_type: concept, home: gsp.eco.0029, label: "Fiscal Deficit", description: "Total expenditure minus revenue receipts and non-debt capital receipts."}
+- {id: ent.con.4309, level: 5, entity_type: concept, home: gsp.eco.0029, label: "Revenue Deficit", aliases: ["Effective Revenue Deficit"], description: "Revenue expenditure minus revenue receipts."}
+- {id: ent.con.4310, level: 5, entity_type: concept, home: gsp.eco.0029, label: "Primary Deficit", description: "Fiscal deficit minus interest payments."}
+- {id: ent.con.4311, level: 5, entity_type: concept, home: gsp.eco.0029, label: "Monetised Deficit", aliases: ["Deficit Financing"], description: "Part of the deficit financed by RBI credit to the government."}
+- {id: ent.law.4301, level: 5, entity_type: law, home: gsp.eco.0029, label: "FRBM Act, 2003", aliases: ["Fiscal Responsibility and Budget Management Act"], description: "Fiscal Responsibility and Budget Management Act; set deficit targets."}
+- {id: ent.cmt.4301, level: 5, entity_type: committee, home: gsp.eco.0029, label: "N.K. Singh Committee (FRBM Review, 2017)", description: "Recommended debt as the main fiscal anchor."}
+- {id: ent.con.4312, level: 5, entity_type: concept, home: gsp.eco.0029, label: "Fiscal Drag and Crowding Out", aliases: ["Crowding Out"], description: "Effects of taxes and government borrowing on private demand and investment."}
+- {id: ent.con.4313, level: 5, entity_type: concept, home: gsp.eco.0029, label: "Laffer Curve", description: "Idea that tax revenue falls when tax rates are too high."}
+- {id: ent.con.4314, level: 5, entity_type: concept, home: gsp.eco.0030, label: "Direct and Indirect Taxes", description: "Taxes paid by the person taxed versus taxes passed on to others."}
+- {id: ent.con.4315, level: 5, entity_type: concept, home: gsp.eco.0030, label: "Progressive, Proportional and Regressive Taxes", description: "Taxes whose rate rises, stays the same or falls with income."}
+- {id: ent.con.4316, level: 5, entity_type: concept, home: gsp.eco.0030, label: "Cess and Surcharge", aliases: ["Cess"], description: "Levies outside the divisible pool shared with states."}
+- {id: ent.con.4317, level: 5, entity_type: concept, home: gsp.eco.0030, label: "Tax Buoyancy and Elasticity", aliases: ["Tax Buoyancy"], description: "Response of tax revenue to growth in GDP."}
+- {id: ent.con.4318, level: 5, entity_type: concept, home: gsp.eco.0030, label: "Tax-to-GDP Ratio", description: "Tax revenue as a share of GDP."}
+- {id: ent.law.4302, level: 5, entity_type: law, home: gsp.eco.0031, label: "Income-tax Act, 2025", aliases: ["Income Tax Act, 1961"], description: "Simplified income-tax law replacing the Act of 1961, in force from 1 April 2026; uses a single \"tax year\"."}
+- {id: ent.con.4319, level: 5, entity_type: concept, home: gsp.eco.0031, label: "Corporate Tax Cut (2019)", description: "Base rate cut to 22%, and 15% for new manufacturing firms."}
+- {id: ent.con.4320, level: 5, entity_type: concept, home: gsp.eco.0031, label: "Capital Gains Tax", description: "Tax on gains from selling assets; short-term and long-term."}
+- {id: ent.con.4321, level: 5, entity_type: concept, home: gsp.eco.0031, label: "Minimum Alternate Tax", aliases: ["MAT"], description: "Minimum tax on companies with book profits."}
+- {id: ent.con.4322, level: 5, entity_type: concept, home: gsp.eco.0031, label: "Global Minimum Tax", aliases: ["BEPS", "Pillar Two"], description: "OECD two-pillar deal setting a 15% minimum corporate tax."}
+- {id: ent.con.4323, level: 5, entity_type: concept, home: gsp.eco.0031, label: "Faceless Assessment", description: "Tax assessment without physical contact, from 2020."}
+- {id: ent.con.4324, level: 5, entity_type: concept, home: gsp.eco.0032, label: "CGST, SGST and IGST", aliases: ["IGST"], description: "Central, state and integrated GST; IGST applies to inter-state supply."}
+- {id: ent.con.4325, level: 5, entity_type: concept, home: gsp.eco.0032, label: "Input Tax Credit", aliases: ["ITC"], description: "Credit for tax paid on inputs, avoiding tax on tax."}
+- {id: ent.con.4326, level: 5, entity_type: concept, home: gsp.eco.0032, label: "Destination-Based Tax", description: "GST accrues to the state where goods are consumed."}
+- {id: ent.con.4327, level: 5, entity_type: concept, home: gsp.eco.0032, label: "GST Compensation Cess", description: "Cess to compensate states for revenue loss in the first years of GST."}
+- {id: ent.con.4328, level: 5, entity_type: concept, home: gsp.eco.0032, label: "GST Rate Rationalisation (2025)", aliases: ["GST 2.0", "Next-Gen GST"], description: "Reform from 22 September 2025 that moved most goods to 5% and 18% slabs, with 40% on sin and luxury goods."}
+- {id: ent.ins.4301, level: 5, entity_type: institution, home: gsp.eco.0032, label: "GSTN", aliases: ["Goods and Services Tax Network"], description: "Goods and Services Tax Network, the IT backbone of GST."}
+- {id: ent.con.4329, level: 5, entity_type: concept, home: gsp.eco.0032, label: "Customs Duty", aliases: ["Basic Customs Duty"], description: "Tax on imports and some exports."}
+- {id: ent.con.4330, level: 5, entity_type: concept, home: gsp.eco.0033, label: "Internal and External Debt", description: "Government borrowing from within the country and from abroad."}
+- {id: ent.con.4331, level: 5, entity_type: concept, home: gsp.eco.0033, label: "Debt-to-GDP Ratio", description: "Government debt as a share of GDP; the FRBM review set 60% for general government."}
+- {id: ent.con.4332, level: 5, entity_type: concept, home: gsp.eco.0033, label: "Government Securities", aliases: ["G-Secs", "Bonds"], description: "Dated securities, treasury bills and state development loans."}
+- {id: ent.con.4333, level: 5, entity_type: concept, home: gsp.eco.0033, label: "Divisible Pool and Tax Devolution", aliases: ["Vertical Devolution"], description: "Share of central taxes given to states; 41% under both the 15th and 16th Finance Commissions."}
+- {id: ent.con.4334, level: 5, entity_type: concept, home: gsp.eco.0033, label: "Horizontal Devolution Criteria", description: "Population, area, income distance, forest cover, demographic performance, and (16th FC) contribution to GDP."}
+- {id: ent.ins.4302, level: 5, entity_type: institution, home: gsp.eco.0033, label: "Fifteenth Finance Commission", description: "Chaired by N.K. Singh; covered 2020–21 to 2025–26."}
+- {id: ent.ins.4303, level: 5, entity_type: institution, home: gsp.eco.0033, label: "Sixteenth Finance Commission", description: "Chaired by Arvind Panagariya; covers 2026–27 to 2030–31; kept devolution at 41% and added contribution to GDP as a criterion."}
+- {id: ent.con.4335, level: 5, entity_type: concept, home: gsp.eco.0033, label: "Grants-in-Aid", aliases: ["Revenue Deficit Grants"], description: "Grants to states under Article 275 and Article 282.", also_in: [gsp.pol.0086]}
+- {id: ent.con.4336, level: 5, entity_type: concept, home: gsp.eco.0034, label: "Fertiliser Subsidy", aliases: ["Nutrient Based Subsidy", "NBS"], description: "Urea subsidy and the Nutrient Based Subsidy for P and K fertilisers (2010)."}
+- {id: ent.con.4337, level: 5, entity_type: concept, home: gsp.eco.0034, label: "Food Subsidy", description: "Cost of supplying subsidised grain under the NFSA."}
+- {id: ent.con.4338, level: 5, entity_type: concept, home: gsp.eco.0034, label: "Fuel Subsidy", aliases: ["LPG Subsidy"], description: "Subsidy on LPG and kerosene; petrol and diesel prices deregulated."}
+- {id: ent.scm.4301, level: 5, entity_type: scheme, home: gsp.eco.0034, label: "PAHAL", aliases: ["DBTL"], description: "Direct benefit transfer of LPG subsidy, from 2015."}
+- {id: ent.con.4339, level: 5, entity_type: concept, home: gsp.eco.0034, label: "Universal Basic Income", aliases: ["UBI"], description: "Idea of unconditional cash to all, discussed in the 2016–17 Economic Survey."}

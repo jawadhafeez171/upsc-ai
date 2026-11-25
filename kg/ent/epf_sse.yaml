@@ -1,0 +1,13 @@
+# Entities for EPFO – Social Security in India. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.7825, level: 5, entity_type: concept, home: epf.sse.0003, label: "ILO Social Security Convention 102", aliases: ["C102"], description: "1952 convention on minimum standards of social security in nine branches."}
+- {id: ent.con.7826, level: 5, entity_type: concept, home: epf.sse.0004, label: "Directive Principles on Social Security", description: "Articles 38, 39, 41, 42 and 43 on welfare, right to work, maternity relief and living wage."}
+- {id: ent.ins.9603, level: 5, entity_type: institution, home: epf.sse.0006, label: "Employees' Provident Fund Organisation", aliases: ["EPFO", "Central Board of Trustees"], description: "Statutory body under the Labour Ministry; run by the Central Board of Trustees."}
+- {id: ent.scm.7601, level: 5, entity_type: scheme, home: epf.sse.0006, label: "Employees' Pension Scheme, 1995", aliases: ["EPS 1995"], description: "Pension from the employer's 8.33% share of contribution."}
+- {id: ent.scm.7602, level: 5, entity_type: scheme, home: epf.sse.0006, label: "EDLI Scheme, 1976", aliases: ["EDLI"], description: "Employees' Deposit Linked Insurance for PF members."}
+- {id: ent.con.7827, level: 5, entity_type: concept, home: epf.sse.0006, label: "EPF Contribution and Wage Ceiling", aliases: ["EPF Interest Rate"], description: "12% of wages by employee and employer; wage ceiling of ₹15,000 a month; interest 8.25% for 2023–24 to 2025–26."}
+- {id: ent.ins.9604, level: 5, entity_type: institution, home: epf.sse.0007, label: "Employees' State Insurance Corporation", aliases: ["ESIC Corporation"], description: "Body running the ESI scheme for workers earning up to ₹21,000 a month."}
+- {id: ent.scm.7603, level: 5, entity_type: scheme, home: epf.sse.0009, label: "PM Shram Yogi Maan-dhan", aliases: ["PM-SYM"], description: "Voluntary pension scheme of ₹3,000 a month after 60 for unorganised workers (2019)."}
+- {id: ent.con.7828, level: 5, entity_type: concept, home: epf.sse.0012, label: "Social Security Agreements of India", aliases: ["Certificate of Coverage"], description: "Bilateral agreements (about 20) that exempt posted workers and allow totalisation of benefits."}

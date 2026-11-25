@@ -1,0 +1,25 @@
+# EPFO map: Insurance (code isr).
+map: epf
+subject: isr
+nodes:
+
+- id: epf.isr.0001
+  level: 1
+  label: "Insurance"
+  aliases: ["Insurance Principles"]
+  description: "Principles of insurance, life, general and health insurance, regulation and government insurance schemes."
+  exam_tags: {set: [epfo_exams]}
+  sources: ["UPSC EPFO EO/AO and APFC syllabus", "old knowledge_graph.json EPFO subjects (converted)"]
+
+- {id: epf.isr.0002, level: 2, home: epf.isr.0001, label: "Principles of Insurance", description: "Concept, history and legal principles of insurance."}
+- {id: epf.isr.0003, level: 3, home: epf.isr.0002, label: "Concept & History of Insurance", aliases: ["History of Insurance in India"], description: "Risk pooling, evolution of insurance in India and its economic role."}
+- {id: epf.isr.0004, level: 3, home: epf.isr.0002, label: "Legal Principles of Insurance", aliases: ["Uberrimae Fidei", "Insurable Interest"], description: "Utmost good faith, insurable interest, indemnity, subrogation, contribution and proximate cause."}
+
+- {id: epf.isr.0005, level: 2, home: epf.isr.0001, label: "Insurance Products", description: "Life, general and health insurance products and actuarial basics."}
+- {id: epf.isr.0006, level: 3, home: epf.isr.0005, label: "Life Insurance Products", aliases: ["Term Insurance", "ULIP"], description: "Term, endowment, whole life, money-back and unit-linked plans; actuarial basics."}
+- {id: epf.isr.0007, level: 3, home: epf.isr.0005, label: "General & Health Insurance", aliases: ["Health Insurance", "Reinsurance"], description: "Fire, marine, motor, property, crop and health insurance; reinsurance."}
+
+- {id: epf.isr.0008, level: 2, home: epf.isr.0001, label: "Insurance Regulation & Schemes", description: "IRDAI, insurance laws and social insurance schemes."}
+- {id: epf.isr.0009, level: 3, home: epf.isr.0008, label: "IRDAI & Insurance Laws", aliases: ["Insurance Act, 1938"], description: "Insurance Act, 1938, IRDA Act, 1999 and the 2025 amendments."}
+- {id: epf.isr.0010, level: 3, home: epf.isr.0008, label: "Social & Micro-Insurance Schemes", aliases: ["Micro-Insurance"], description: "Government insurance schemes and micro-insurance."}
+

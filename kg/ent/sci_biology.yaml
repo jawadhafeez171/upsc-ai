@@ -1,0 +1,42 @@
+# Entities for Science & Technology – Biology. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.5201, level: 5, entity_type: concept, home: gsp.sci.0018, label: "Cell Theory", description: "All living things are made of cells (Schleiden and Schwann)."}
+- {id: ent.con.5202, level: 5, entity_type: concept, home: gsp.sci.0018, label: "Prokaryotic and Eukaryotic Cells", aliases: ["Prokaryotes", "Eukaryotes"], description: "Cells without and with a nucleus."}
+- {id: ent.con.5203, level: 5, entity_type: concept, home: gsp.sci.0018, label: "Cell Organelles", aliases: ["Mitochondria", "Ribosome", "Lysosome"], description: "Nucleus, mitochondria, chloroplasts, ribosomes, Golgi body and lysosomes."}
+- {id: ent.con.5204, level: 5, entity_type: concept, home: gsp.sci.0018, label: "Mitosis and Meiosis", aliases: ["Mitosis", "Meiosis"], description: "Cell division for growth and for forming gametes."}
+- {id: ent.con.5205, level: 5, entity_type: concept, home: gsp.sci.0018, label: "Plant and Animal Cells", description: "Cell wall, plastids and vacuoles distinguish plant cells."}
+- {id: ent.con.5206, level: 5, entity_type: concept, home: gsp.sci.0018, label: "Biomolecules", aliases: ["Proteins", "Carbohydrates"], description: "Carbohydrates, proteins, lipids, nucleic acids and enzymes."}
+- {id: ent.con.5207, level: 5, entity_type: concept, home: gsp.sci.0019, label: "DNA and RNA", aliases: ["DNA", "RNA", "Double Helix"], description: "Nucleic acids carrying genetic information; DNA double helix (Watson and Crick, 1953)."}
+- {id: ent.con.5208, level: 5, entity_type: concept, home: gsp.sci.0019, label: "Genes and Chromosomes", aliases: ["Chromosomes", "Genes"], description: "Humans have 23 pairs of chromosomes."}
+- {id: ent.con.5209, level: 5, entity_type: concept, home: gsp.sci.0019, label: "Mendel's Laws of Inheritance", aliases: ["Gregor Mendel"], description: "Dominance, segregation and independent assortment."}
+- {id: ent.con.5210, level: 5, entity_type: concept, home: gsp.sci.0019, label: "Sex Determination in Humans", description: "XX (female) and XY (male); the father's sperm decides the sex."}
+- {id: ent.con.5211, level: 5, entity_type: concept, home: gsp.sci.0019, label: "Genetic Disorders", aliases: ["Haemophilia", "Down Syndrome", "Sickle Cell Anaemia", "Thalassaemia"], description: "Haemophilia, colour blindness, sickle-cell anaemia, Down syndrome and thalassaemia."}
+- {id: ent.con.5212, level: 5, entity_type: concept, home: gsp.sci.0019, label: "Mutation", description: "Sudden heritable change in genetic material."}
+- {id: ent.con.5213, level: 5, entity_type: concept, home: gsp.sci.0019, label: "Theories of Evolution", aliases: ["Natural Selection", "Darwinism"], description: "Lamarck's and Darwin's theories; natural selection."}
+- {id: ent.con.5214, level: 5, entity_type: concept, home: gsp.sci.0019, label: "Blood Groups", aliases: ["Rh Factor", "Universal Donor"], description: "ABO and Rh systems; O negative is the universal donor and AB positive the universal recipient."}
+- {id: ent.con.5215, level: 5, entity_type: concept, home: gsp.sci.0020, label: "Classification of Plants", aliases: ["Angiosperms", "Gymnosperms"], description: "Thallophyta, bryophyta, pteridophyta, gymnosperms and angiosperms."}
+- {id: ent.con.5216, level: 5, entity_type: concept, home: gsp.sci.0020, label: "Photosynthesis", aliases: ["Chlorophyll"], description: "Making of food by green plants using sunlight, carbon dioxide and water."}
+- {id: ent.con.5217, level: 5, entity_type: concept, home: gsp.sci.0020, label: "Transpiration", aliases: ["Stomata"], description: "Loss of water from leaves through stomata."}
+- {id: ent.con.5218, level: 5, entity_type: concept, home: gsp.sci.0020, label: "Plant Hormones", aliases: ["Auxins", "Gibberellins"], description: "Auxins, gibberellins, cytokinins, abscisic acid and ethylene."}
+- {id: ent.con.5219, level: 5, entity_type: concept, home: gsp.sci.0020, label: "Plant Tissues", aliases: ["Xylem", "Phloem"], description: "Meristematic and permanent tissues; xylem and phloem."}
+- {id: ent.con.5220, level: 5, entity_type: concept, home: gsp.sci.0020, label: "Reproduction in Plants", aliases: ["Pollination"], description: "Pollination, fertilisation, seeds and vegetative propagation."}
+- {id: ent.con.5221, level: 5, entity_type: concept, home: gsp.sci.0020, label: "Medicinal and Aromatic Plants", aliases: ["Neem", "Ashwagandha"], description: "Plants such as neem, tulsi, ashwagandha, sarpagandha and sandalwood."}
+- {id: ent.con.5222, level: 5, entity_type: concept, home: gsp.sci.0020, label: "Harmful and Poisonous Plants", aliases: ["Parthenium"], description: "Weeds such as Parthenium and Lantana, and poisonous plants."}
+- {id: ent.con.5223, level: 5, entity_type: concept, home: gsp.sci.0020, label: "Insectivorous Plants", description: "Plants that trap insects, such as the pitcher plant and Venus flytrap."}
+- {id: ent.con.5224, level: 5, entity_type: concept, home: gsp.sci.0020, label: "Nitrogen-Fixing Plants", aliases: ["Legumes"], description: "Legumes with Rhizobium in root nodules."}
+- {id: ent.con.5238, level: 5, entity_type: concept, home: gsp.sci.0020, label: "Useful Forest Trees", aliases: ["Teak", "Sal", "Bamboo"], description: "Timber and other forest species such as teak, sal, rosewood, deodar and bamboo."}
+- {id: ent.con.5225, level: 5, entity_type: concept, home: gsp.sci.0021, label: "Classification of Animals", aliases: ["Five Kingdom Classification", "Binomial Nomenclature"], description: "Five kingdoms (Whittaker); phyla from Porifera to Chordata."}
+- {id: ent.con.5226, level: 5, entity_type: concept, home: gsp.sci.0021, label: "Vertebrates", aliases: ["Mammals", "Amphibians"], description: "Fishes, amphibians, reptiles, birds and mammals."}
+- {id: ent.con.5227, level: 5, entity_type: concept, home: gsp.sci.0021, label: "Invertebrates", aliases: ["Insects", "Arthropods"], description: "Animals without backbones, such as insects, molluscs and worms."}
+- {id: ent.con.5228, level: 5, entity_type: concept, home: gsp.sci.0021, label: "Domestic and Wild Animals", description: "Animals reared by people and those living in the wild."}
+- {id: ent.con.5229, level: 5, entity_type: concept, home: gsp.sci.0021, label: "Animal Facts", aliases: ["Blue Whale"], description: "Largest, fastest and other notable animals, and unusual adaptations."}
+- {id: ent.con.5230, level: 5, entity_type: concept, home: gsp.sci.0021, label: "Animal Tissues", description: "Epithelial, connective, muscular and nervous tissues."}
+- {id: ent.con.5231, level: 5, entity_type: concept, home: gsp.sci.0022, label: "Bacteria", aliases: ["Lactobacillus"], description: "Single-celled prokaryotes; useful in curd and nitrogen fixation, harmful in disease."}
+- {id: ent.con.5232, level: 5, entity_type: concept, home: gsp.sci.0022, label: "Viruses", aliases: ["Bacteriophage"], description: "Non-cellular agents that multiply only inside living cells."}
+- {id: ent.con.5233, level: 5, entity_type: concept, home: gsp.sci.0022, label: "Fungi", aliases: ["Yeast", "Penicillium"], description: "Yeasts, moulds and mushrooms; used in bread and antibiotics."}
+- {id: ent.con.5234, level: 5, entity_type: concept, home: gsp.sci.0022, label: "Protozoa", aliases: ["Plasmodium"], description: "Single-celled eukaryotes such as Plasmodium and Amoeba."}
+- {id: ent.con.5235, level: 5, entity_type: concept, home: gsp.sci.0022, label: "Fermentation", description: "Breakdown of sugars by microbes to make alcohol, curd and bread."}
+- {id: ent.con.5236, level: 5, entity_type: concept, home: gsp.sci.0022, label: "Antibiotic Resistance", aliases: ["AMR", "Superbugs"], description: "Microbes becoming resistant to drugs; antimicrobial resistance (AMR)."}
+- {id: ent.con.5237, level: 5, entity_type: concept, home: gsp.sci.0022, label: "Prions", description: "Infectious misfolded proteins, such as in mad cow disease."}

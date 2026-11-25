@@ -1,0 +1,20 @@
+# Entities for Reasoning & Mental Ability – Analytical Reasoning & Puzzles. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.8201, level: 5, entity_type: concept, home: gsp.rsn.0012, label: "Linear Seating Arrangement", aliases: ["Double Row Arrangement"], description: "People in one or two rows facing north or south."}
+- {id: ent.con.8202, level: 5, entity_type: concept, home: gsp.rsn.0012, label: "Circular Seating Arrangement", description: "People around a table facing the centre or outward."}
+- {id: ent.con.8203, level: 5, entity_type: concept, home: gsp.rsn.0012, label: "Square and Rectangular Arrangement", description: "People at corners and middles of sides."}
+- {id: ent.con.8204, level: 5, entity_type: concept, home: gsp.rsn.0013, label: "Floor and Building Puzzles", description: "People living on floors of a building."}
+- {id: ent.con.8205, level: 5, entity_type: concept, home: gsp.rsn.0013, label: "Box and Stack Puzzles", description: "Boxes placed one above the other."}
+- {id: ent.con.8206, level: 5, entity_type: concept, home: gsp.rsn.0013, label: "Scheduling Puzzles", aliases: ["Day-Based Puzzles"], description: "Events on days, months or years."}
+- {id: ent.con.8207, level: 5, entity_type: concept, home: gsp.rsn.0013, label: "Grouping and Selection", description: "Choosing members of a team under conditions."}
+- {id: ent.con.8208, level: 5, entity_type: concept, home: gsp.rsn.0013, label: "Comparison and Ordering Puzzles", description: "Arranging people by height, weight or age from clues."}
+- {id: ent.con.8209, level: 5, entity_type: concept, home: gsp.rsn.0013, label: "Truth and Lie Puzzles", description: "Puzzles about who always tells the truth or lies."}
+- {id: ent.con.8210, level: 5, entity_type: concept, home: gsp.rsn.0014, label: "Syllogism Basics", aliases: ["All Some No"], description: "Statements with all, some, no and some-not, and valid conclusions."}
+- {id: ent.con.8211, level: 5, entity_type: concept, home: gsp.rsn.0014, label: "Possibility Cases in Syllogism", description: "Conclusions that are possible though not definite."}
+- {id: ent.con.8212, level: 5, entity_type: concept, home: gsp.rsn.0014, label: "Either-Or Cases", description: "Complementary pairs where one of two conclusions must follow."}
+- {id: ent.con.8213, level: 5, entity_type: concept, home: gsp.rsn.0015, label: "Venn Diagram Relations", description: "Choosing the diagram that fits groups such as doctors, men and women."}
+- {id: ent.con.8214, level: 5, entity_type: concept, home: gsp.rsn.0015, label: "Venn Diagram Counting", description: "Reading numbers from overlapping diagrams."}
+- {id: ent.con.8215, level: 5, entity_type: concept, home: gsp.rsn.0016, label: "Data Sufficiency in Puzzles", description: "Whether statements fix an arrangement, ranking or relation."}
+- {id: ent.con.8216, level: 5, entity_type: concept, home: gsp.rsn.0016, label: "Data Sufficiency in Coding and Directions", description: "Whether statements decide a code or direction."}

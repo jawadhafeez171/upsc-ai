@@ -1,0 +1,18 @@
+# Entities for Quantitative Aptitude – Algebra. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.6501, level: 5, entity_type: concept, home: gsp.qnt.0017, label: "Linear Equations in One Variable", description: "Solving equations such as ax + b = c."}
+- {id: ent.con.6502, level: 5, entity_type: concept, home: gsp.qnt.0017, label: "Linear Equations in Two Variables", aliases: ["Simultaneous Equations"], description: "Simultaneous equations and their solutions."}
+- {id: ent.con.6503, level: 5, entity_type: concept, home: gsp.qnt.0017, label: "Quadratic Equations", aliases: ["Discriminant"], description: "Roots, discriminant, and sum and product of roots."}
+- {id: ent.con.6504, level: 5, entity_type: concept, home: gsp.qnt.0017, label: "Comparison of Roots", description: "Comparing roots of two quadratic equations, common in bank exams."}
+- {id: ent.con.6505, level: 5, entity_type: concept, home: gsp.qnt.0018, label: "Algebraic Identities", description: "Standard identities such as (a + b)², a² − b² and a³ + b³."}
+- {id: ent.con.6506, level: 5, entity_type: concept, home: gsp.qnt.0018, label: "Polynomials", aliases: ["Factorisation"], description: "Degree, factorisation and the remainder theorem for polynomials."}
+- {id: ent.con.6507, level: 5, entity_type: concept, home: gsp.qnt.0018, label: "Inequalities", description: "Rules for solving and comparing inequalities."}
+- {id: ent.con.6508, level: 5, entity_type: concept, home: gsp.qnt.0018, label: "Maximum and Minimum Values", description: "Least and greatest values of expressions."}
+- {id: ent.con.6509, level: 5, entity_type: concept, home: gsp.qnt.0019, label: "Arithmetic Progression", aliases: ["AP"], description: "nth term and sum of an AP."}
+- {id: ent.con.6510, level: 5, entity_type: concept, home: gsp.qnt.0019, label: "Geometric Progression", aliases: ["GP"], description: "nth term and sum of a GP, including infinite GP."}
+- {id: ent.con.6511, level: 5, entity_type: concept, home: gsp.qnt.0019, label: "Harmonic Progression and Means", aliases: ["AM GM HM"], description: "HP and the relation between AM, GM and HM."}
+- {id: ent.con.6512, level: 5, entity_type: concept, home: gsp.qnt.0019, label: "Sums of Natural Numbers", description: "Sums of first n numbers, squares and cubes."}
+- {id: ent.con.6513, level: 5, entity_type: concept, home: gsp.qnt.0020, label: "Laws of Logarithms", description: "Product, quotient, power and base-change rules."}
+- {id: ent.con.6514, level: 5, entity_type: concept, home: gsp.qnt.0020, label: "Common and Natural Logarithms", description: "Logs to base 10 and base e."}

@@ -1,0 +1,225 @@
+# FROZEN 2026-11-24: IDs are permanent. Edit this YAML directly; do not regenerate. New nodes take the next free serial.
+# Anthropology optional: Anthropology Paper I (code pon). Level 2 = official numbered line (verbatim); level 3 = official
+# sub-line (a), (b)… where printed, otherwise a theme; level 4 = dimension. Official typos kept; correct forms in aliases.
+# Extraction artefacts to check against the printed notification: Checked against the printed notification on 2026-11-24: PreDarwinian, HardyWeinberg, magicoreligious and postHarappan are printed typos and are kept, with correct forms in aliases | PDF text-layer split words (cultu re, marriag e, trib al and others) are not in the print and were joined
+map: ant
+subject: pon
+nodes:
+
+- id: ant.pon.0001
+  level: 1
+  kind: paper
+  label: "Anthropology Paper I"
+  aliases: ["Anthropology P1", "Paper-I"]
+  description: "Foundations of anthropology: evolution, social-cultural anthropology, theories, methods, human genetics, growth and applications."
+  exam_tags: {set: [upsc.cse.opt.anthropology.p1]}
+  sources: ["upsc-cse-syllabus: Optional Subject – Anthropology"]
+  status: approved
+
+- {id: ant.pon.0002, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "1.1 Meaning, Scope & Development of Anthropology", official_no: "1.1", syllabus_text: "Meaning, scope and development of Anthropology.", description: "Part of Unit 1. ", status: approved}
+- {id: ant.pon.0003, level: 3, kind: theme, home: ant.pon.0002, label: "Development of Anthropology", description: "Origin of anthropology as a discipline and its growth.", status: approved}
+- {id: ant.pon.0004, level: 4, kind: dimension, home: ant.pon.0003, label: "Holistic and Comparative Approach", status: approved}
+
+- {id: ant.pon.0005, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "1.2 Relationships with Other Disciplines", official_no: "1.2", syllabus_text: "Relationships with other disciplines: Social Sciences, Behavioural Sciences, Life Sciences, Medical Sciences, Earth Sciences and Humanities.", description: "Part of Unit 1. ", status: approved}
+
+- {id: ant.pon.0006, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "1.3 Main Branches of Anthropology", official_no: "1.3", syllabus_text: "Main branches of Anthropology, their scope and relevance: (a) Social- cultural Anthropology. (b) Biological Anthropology. (c) Archaeological Anthropology. (d) Linguistic Anthropology.", description: "Part of Unit 1. ", status: approved}
+- {id: ant.pon.0007, level: 3, kind: sub_line, home: ant.pon.0006, label: "1.3(a) Social-Cultural Anthropology", official_no: "1.3(a)", syllabus_text: "(a) Social- cultural Anthropology.", description: "Official sub-line 1.3(a).", status: approved}
+- {id: ant.pon.0008, level: 3, kind: sub_line, home: ant.pon.0006, label: "1.3(b) Biological Anthropology", official_no: "1.3(b)", syllabus_text: "(b) Biological Anthropology.", description: "Official sub-line 1.3(b).", status: approved}
+- {id: ant.pon.0009, level: 3, kind: sub_line, home: ant.pon.0006, label: "1.3(c) Archaeological Anthropology", official_no: "1.3(c)", syllabus_text: "(c) Archaeological Anthropology.", description: "Official sub-line 1.3(c).", status: approved}
+- {id: ant.pon.0010, level: 3, kind: sub_line, home: ant.pon.0006, label: "1.3(d) Linguistic Anthropology", official_no: "1.3(d)", syllabus_text: "(d) Linguistic Anthropology.", description: "Official sub-line 1.3(d).", status: approved}
+
+- {id: ant.pon.0011, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "1.4 Human Evolution & Emergence of Man", official_no: "1.4", syllabus_text: "Human Evolution and emergence of Man: (a) Biological and Cultural factors in human evolution. (b) Theories of Organic Evolution (PreDarwinian, Darwinian and Post-Darwinian). (c) Synthetic theory of evolution; Brief outline of terms and concepts of evolutionary biology (Doll's rule, Cope's rule, Gause's rule, parallelism, convergence, adaptive radiation, and mosaic evolution).", aliases: ["Pre-Darwinian"], description: "Part of Unit 1. ", status: approved}
+- {id: ant.pon.0012, level: 3, kind: sub_line, home: ant.pon.0011, label: "1.4(a) Biological & Cultural Factors in Evolution", official_no: "1.4(a)", syllabus_text: "(a) Biological and Cultural factors in human evolution.", description: "Official sub-line 1.4(a).", status: approved}
+- {id: ant.pon.0013, level: 3, kind: sub_line, home: ant.pon.0011, label: "1.4(b) Theories of Organic Evolution", official_no: "1.4(b)", syllabus_text: "(b) Theories of Organic Evolution (PreDarwinian, Darwinian and Post-Darwinian).", description: "Official sub-line 1.4(b).", links: [{rel: evidence_for, to: gsp.sci.0019}, {rel: evidence_for, to: ent.con.5213}], status: approved}
+- {id: ant.pon.0014, level: 4, kind: dimension, home: ant.pon.0013, label: "Lamarckism", status: approved}
+- {id: ant.pon.0015, level: 4, kind: dimension, home: ant.pon.0013, label: "Neo-Darwinism", status: approved}
+- {id: ant.pon.0016, level: 3, kind: sub_line, home: ant.pon.0011, label: "1.4(c) Synthetic Theory & Evolutionary Concepts", official_no: "1.4(c)", syllabus_text: "(c) Synthetic theory of evolution; Brief outline of terms and concepts of evolutionary biology (Doll's rule, Cope's rule, Gause's rule, parallelism, convergence, adaptive radiation, and mosaic evolution).", description: "Official sub-line 1.4(c).", status: approved}
+- {id: ant.pon.0017, level: 4, kind: dimension, home: ant.pon.0016, label: "Doll's, Cope's and Gause's Rules", status: approved}
+- {id: ant.pon.0018, level: 4, kind: dimension, home: ant.pon.0016, label: "Parallelism, Convergence and Adaptive Radiation", status: approved}
+- {id: ant.pon.0019, level: 4, kind: dimension, home: ant.pon.0016, label: "Mosaic Evolution", status: approved}
+
+- {id: ant.pon.0020, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "1.5 Primates", official_no: "1.5", syllabus_text: "Characteristics of Primates; Evolutionary Trend and Primate Taxonomy; Primate Adaptations; (Arboreal and Terrestrial) Primate Taxonomy; Primate Behaviour; Tertiary and Quaternary fossil primates; Living Major Primates; Comparative Anatomy of Man and Apes; Skeletal changes due to erect posture and its implications.", description: "Part of Unit 1. ", status: approved}
+- {id: ant.pon.0021, level: 3, kind: theme, home: ant.pon.0020, label: "Primate Characteristics, Taxonomy & Behaviour", description: "Features, classification, adaptations and behaviour of primates.", links: [{rel: evidence_for, to: gsp.sci.0021}], status: approved}
+- {id: ant.pon.0022, level: 3, kind: theme, home: ant.pon.0020, label: "Fossil and Living Primates", description: "Tertiary and Quaternary fossil primates and living major primates.", status: approved}
+- {id: ant.pon.0023, level: 3, kind: theme, home: ant.pon.0020, label: "Man and Apes: Comparative Anatomy", description: "Comparative anatomy and skeletal changes due to erect posture.", status: approved}
+- {id: ant.pon.0024, level: 4, kind: dimension, home: ant.pon.0023, label: "Bipedalism and Erect Posture", status: approved}
+
+- {id: ant.pon.0025, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "1.6 Phylogenetic Status of Fossil Hominids", official_no: "1.6", syllabus_text: "Phylogenetic status, characteristics and geographical distribution of the following: (a) Plio-pleistocene hominids in South and East Africa - Australopithecines. (b) Homo erectus: Africa (Paranthropus), Europe (Homo erectus heidelbergensis), Asia (Homo erectus javanicus, Homo erectus pekinensis). (c) Neanderthal Man- La-Chapelle-auxsaints (Classical type), Mt. Carmel (Progressive type). (d) Rhodesian man. (e) Homo sapiens — Cromagnon, Grimaldi and Chancelede.", description: "Part of Unit 1. ", status: approved}
+- {id: ant.pon.0026, level: 3, kind: sub_line, home: ant.pon.0025, label: "1.6(a) Australopithecines", official_no: "1.6(a)", syllabus_text: "(a) Plio-pleistocene hominids in South and East Africa - Australopithecines.", description: "Official sub-line 1.6(a).", status: approved}
+- {id: ant.pon.0027, level: 3, kind: sub_line, home: ant.pon.0025, label: "1.6(b) Homo erectus", official_no: "1.6(b)", syllabus_text: "(b) Homo erectus: Africa (Paranthropus), Europe (Homo erectus heidelbergensis), Asia (Homo erectus javanicus, Homo erectus pekinensis).", description: "Official sub-line 1.6(b).", status: approved}
+- {id: ant.pon.0028, level: 4, kind: dimension, home: ant.pon.0027, label: "Java Man", status: approved}
+- {id: ant.pon.0029, level: 4, kind: dimension, home: ant.pon.0027, label: "Peking Man", status: approved}
+- {id: ant.pon.0030, level: 3, kind: sub_line, home: ant.pon.0025, label: "1.6(c) Neanderthal Man", official_no: "1.6(c)", syllabus_text: "(c) Neanderthal Man- La-Chapelle-auxsaints (Classical type), Mt. Carmel (Progressive type).", aliases: ["La Chapelle-aux-Saints"], description: "Official sub-line 1.6(c).", status: approved}
+- {id: ant.pon.0031, level: 3, kind: sub_line, home: ant.pon.0025, label: "1.6(d) Rhodesian Man", official_no: "1.6(d)", syllabus_text: "(d) Rhodesian man.", description: "Official sub-line 1.6(d).", status: approved}
+- {id: ant.pon.0032, level: 3, kind: sub_line, home: ant.pon.0025, label: "1.6(e) Homo sapiens", official_no: "1.6(e)", syllabus_text: "(e) Homo sapiens — Cromagnon, Grimaldi and Chancelede.", aliases: ["Cro-Magnon", "Chancelade"], description: "Official sub-line 1.6(e).", status: approved}
+
+- {id: ant.pon.0033, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "1.7 The Biological Basis of Life", official_no: "1.7", syllabus_text: "The biological basis of life: The Cell, DNA structure and replication, Protein Synthesis, Gene, Mutation, Chromosomes, and Cell Division.", description: "Part of Unit 1. ", status: approved}
+- {id: ant.pon.0034, level: 3, kind: theme, home: ant.pon.0033, label: "Cell, DNA, Genes & Cell Division", description: "Cell structure, DNA replication, protein synthesis, mutation and cell division.", links: [{rel: evidence_for, to: gsp.sci.0018}, {rel: evidence_for, to: gsp.sci.0019}], status: approved}
+
+- {id: ant.pon.0035, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "1.8 Prehistoric Archaeology & Cultural Evolution", official_no: "1.8", syllabus_text: "(a) Principles of Prehistoric Archaeology. Chronology: Relative and Absolute Dating methods. (b) Cultural Evolution- Broad Outlines of Prehistoric cultures: (i) Paleolithic (ii) Mesolithic (iii) Neolithic (iv) Chalcolithic (v) Copper-Bronze Age (vi) Iron Age", description: "Part of Unit 1. ", status: approved}
+- {id: ant.pon.0036, level: 3, kind: sub_line, home: ant.pon.0035, label: "1.8(a) Prehistoric Archaeology & Dating Methods", official_no: "1.8(a)", syllabus_text: "(a) Principles of Prehistoric Archaeology. Chronology: Relative and Absolute Dating methods.", description: "Official sub-line 1.8(a).", status: approved}
+- {id: ant.pon.0037, level: 4, kind: dimension, home: ant.pon.0036, label: "Relative Dating Methods", status: approved}
+- {id: ant.pon.0038, level: 4, kind: dimension, home: ant.pon.0036, label: "Absolute Dating Methods", status: approved}
+- {id: ant.pon.0039, level: 3, kind: sub_line, home: ant.pon.0035, label: "1.8(b) Prehistoric Cultures", official_no: "1.8(b)", syllabus_text: "(b) Cultural Evolution- Broad Outlines of Prehistoric cultures: (i) Paleolithic (ii) Mesolithic (iii) Neolithic (iv) Chalcolithic (v) Copper-Bronze Age (vi) Iron Age", description: "Official sub-line 1.8(b).", links: [{rel: evidence_for, to: gsp.his.0007}], status: approved}
+- {id: ant.pon.0040, level: 4, kind: dimension, home: ant.pon.0039, label: "Paleolithic", status: approved}
+- {id: ant.pon.0041, level: 4, kind: dimension, home: ant.pon.0039, label: "Mesolithic", status: approved}
+- {id: ant.pon.0042, level: 4, kind: dimension, home: ant.pon.0039, label: "Neolithic", status: approved}
+- {id: ant.pon.0043, level: 4, kind: dimension, home: ant.pon.0039, label: "Chalcolithic", status: approved}
+- {id: ant.pon.0044, level: 4, kind: dimension, home: ant.pon.0039, label: "Copper-Bronze Age", status: approved}
+- {id: ant.pon.0045, level: 4, kind: dimension, home: ant.pon.0039, label: "Iron Age", status: approved}
+
+- {id: ant.pon.0046, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "2.1 The Nature of Culture", official_no: "2.1", syllabus_text: "The Nature of Culture : The concept and characteristics of culture and civilization; Ethnocentrism vis-à-vis cultural Relativism.", description: "Part of Unit 2. ", status: approved}
+- {id: ant.pon.0047, level: 3, kind: theme, home: ant.pon.0046, label: "Culture and Civilisation", description: "Concept and characteristics of culture and civilisation.", status: approved}
+- {id: ant.pon.0048, level: 4, kind: dimension, home: ant.pon.0047, label: "Ethnocentrism and Cultural Relativism", status: approved}
+
+- {id: ant.pon.0049, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "2.2 The Nature of Society", official_no: "2.2", syllabus_text: "The Nature of Society: Concept of Society; Society and Culture; Social Institutions; Social groups; and Social stratification.", description: "Part of Unit 2. ", status: approved}
+- {id: ant.pon.0050, level: 3, kind: theme, home: ant.pon.0049, label: "Society, Institutions & Stratification", description: "Society, social institutions, groups and stratification.", links: [{rel: evidence_for, to: gsp.soc.0009}], status: approved}
+
+- {id: ant.pon.0051, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "2.3 Marriage", official_no: "2.3", syllabus_text: "Marriage: Definition and universality; Laws of marriage (endogamy, exogamy, hypergamy, hypogamy, incest taboo); Types of marriage (monogamy, polygamy, polyandry, group marriage). Functions of marriage; Marriage regulations (preferential, prescriptive and proscriptive); Marriage payments (bride wealth and dowry).", description: "Part of Unit 2. ", status: approved}
+- {id: ant.pon.0052, level: 3, kind: theme, home: ant.pon.0051, label: "Laws, Types & Regulations of Marriage", description: "Rules, forms, regulations and payments of marriage.", links: [{rel: evidence_for, to: gsp.soc.0004}], status: approved}
+- {id: ant.pon.0053, level: 4, kind: dimension, home: ant.pon.0052, label: "Incest Taboo", status: approved}
+- {id: ant.pon.0054, level: 4, kind: dimension, home: ant.pon.0052, label: "Polyandry", status: approved}
+- {id: ant.pon.0055, level: 4, kind: dimension, home: ant.pon.0052, label: "Bride Wealth and Dowry", status: approved}
+
+- {id: ant.pon.0056, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "2.4 Family", official_no: "2.4", syllabus_text: "Family: Definition and universality; Family, household and domestic groups; functions of family; Types of family (from the perspectives of structure, blood relation, marriage, residence and succession); Impact of urbanization, industrialization and feminist movements on family.", description: "Part of Unit 2. ", status: approved}
+- {id: ant.pon.0057, level: 3, kind: theme, home: ant.pon.0056, label: "Types, Functions & Change in Family", description: "Family types and functions and the effects of urbanisation, industrialisation and feminism.", links: [{rel: evidence_for, to: gsp.soc.0004}], status: approved}
+
+- {id: ant.pon.0058, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "2.5 Kinship", official_no: "2.5", syllabus_text: "Kinship: Consanguinity and Affinity; Principles and types of descent (Unilineal, Double, Bilateral, Ambilineal); Forms of descent groups (lineage, clan, phratry, moiety and kindred); Kinship terminology (descriptive and classificatory); Descent, Filiation and Complimentary Filiation; Descent and Alliance.", aliases: ["Complementary Filiation"], description: "Part of Unit 2. ", status: approved}
+- {id: ant.pon.0059, level: 3, kind: theme, home: ant.pon.0058, label: "Descent, Descent Groups & Kinship Terminology", description: "Types of descent, descent groups and kinship terms.", links: [{rel: evidence_for, to: gsp.soc.0004}], status: approved}
+- {id: ant.pon.0060, level: 4, kind: dimension, home: ant.pon.0059, label: "Lineage, Clan, Phratry and Moiety", status: approved}
+- {id: ant.pon.0061, level: 4, kind: dimension, home: ant.pon.0059, label: "Descent Theory and Alliance Theory", status: approved}
+
+- {id: ant.pon.0062, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "3 Economic Organization", official_no: "3", syllabus_text: "Economic organization: Meaning, scope and relevance of economic anthropology; Formalist and Substantivist debate; Principles governing production, distribution and exchange (reciprocity, redistribution and market), in communities, subsisting on hunting and gathering, fishing, swiddening, pastoralism, horticulture, and agriculture; globalization and indigenous economic systems.", description: "Official syllabus line 3.", status: approved}
+- {id: ant.pon.0063, level: 3, kind: theme, home: ant.pon.0062, label: "Formalist–Substantivist Debate", description: "Debate on applying economic theory to simple societies.", status: approved}
+- {id: ant.pon.0064, level: 4, kind: dimension, home: ant.pon.0063, label: "Polanyi's Forms of Exchange", status: approved}
+- {id: ant.pon.0065, level: 3, kind: theme, home: ant.pon.0062, label: "Production, Distribution & Exchange", description: "Reciprocity, redistribution and market in different subsistence economies.", links: [{rel: evidence_for, to: gsp.geo.0039}], status: approved}
+- {id: ant.pon.0066, level: 4, kind: dimension, home: ant.pon.0065, label: "Kula Ring", status: approved}
+- {id: ant.pon.0067, level: 4, kind: dimension, home: ant.pon.0065, label: "Potlatch", status: approved}
+- {id: ant.pon.0068, level: 3, kind: theme, home: ant.pon.0062, label: "Globalisation & Indigenous Economies", description: "Effects of globalisation on indigenous economic systems.", links: [{rel: evidence_for, to: gsp.soc.0013}], status: approved}
+
+- {id: ant.pon.0069, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "4 Political Organization & Social Control", official_no: "4", syllabus_text: "Political organization and Social Control: Band, tribe, chiefdom, kingdom and state; concepts of power, authority and legitimacy; social control, law and justice in simple societies.", description: "Official syllabus line 4.", status: approved}
+- {id: ant.pon.0070, level: 3, kind: theme, home: ant.pon.0069, label: "Band, Tribe, Chiefdom and State", description: "Forms of political organisation.", status: approved}
+- {id: ant.pon.0071, level: 4, kind: dimension, home: ant.pon.0070, label: "Power, Authority and Legitimacy", status: approved}
+- {id: ant.pon.0072, level: 3, kind: theme, home: ant.pon.0069, label: "Social Control, Law & Justice in Simple Societies", description: "Customary law and social control.", status: approved}
+
+- {id: ant.pon.0073, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "5 Religion", official_no: "5", syllabus_text: "Religion: Anthropological approaches to the study of religion (evolutionary, psychological and functional); monotheism and polytheism; sacred and profane; myths and rituals; forms of religion in tribal and peasant societies (animism, animatism, fetishism, naturism and totemism); religion, magic and science distinguished; magicoreligious functionaries (priest, shaman, medicine man, sorcerer and witch).", aliases: ["Magico-religious"], description: "Official syllabus line 5.", status: approved}
+- {id: ant.pon.0074, level: 3, kind: theme, home: ant.pon.0073, label: "Approaches to the Study of Religion", description: "Evolutionary, psychological and functional approaches.", status: approved}
+- {id: ant.pon.0075, level: 4, kind: dimension, home: ant.pon.0074, label: "Sacred and Profane (Durkheim)", status: approved}
+- {id: ant.pon.0076, level: 3, kind: theme, home: ant.pon.0073, label: "Forms of Religion in Tribal & Peasant Societies", description: "Animism, animatism, fetishism, naturism and totemism.", links: [{rel: evidence_for, to: gsp.art.0041}], status: approved}
+- {id: ant.pon.0077, level: 4, kind: dimension, home: ant.pon.0076, label: "Animism (Tylor)", status: approved}
+- {id: ant.pon.0078, level: 4, kind: dimension, home: ant.pon.0076, label: "Animatism (Marett)", status: approved}
+- {id: ant.pon.0079, level: 4, kind: dimension, home: ant.pon.0076, label: "Totemism", status: approved}
+- {id: ant.pon.0080, level: 3, kind: theme, home: ant.pon.0073, label: "Religion, Magic & Science; Religious Functionaries", description: "Distinctions between religion, magic and science, and religious specialists.", status: approved}
+- {id: ant.pon.0081, level: 4, kind: dimension, home: ant.pon.0080, label: "Shaman, Priest and Sorcerer", status: approved}
+
+- {id: ant.pon.0082, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "6 Anthropological Theories", official_no: "6", syllabus_text: "Anthropological theories: (a) Classical evolutionism (Tylor, Morgan and Frazer) (b) Historical particularism (Boas); Diffusionism (British, German and American) (c) Functionalism (Malinowski); Structural-functionlism (Radcliffe-Brown) (d) Structuralism (L'evi - Strauss and E.Leach) (e) Culture and personality (Benedict, Mead, Linton, Kardiner and Cora – du Bois). (f) Neo - evolutionism (Childe, White, Steward, Sahlins and Service) (g) Cultural materialism (Harris) (h) Symbolic and interpretive theories (Turner, Schneider and Geertz) (i) Cognitive theories (Tyler, Conklin) (j) Post- modernism in anthropology", description: "Official syllabus line 6.", status: approved}
+- {id: ant.pon.0083, level: 3, kind: sub_line, home: ant.pon.0082, label: "6(a) Classical Evolutionism", official_no: "6(a)", syllabus_text: "(a) Classical evolutionism (Tylor, Morgan and Frazer)", description: "Official sub-line 6(a).", status: approved}
+- {id: ant.pon.0084, level: 4, kind: dimension, home: ant.pon.0083, label: "E.B. Tylor", status: approved}
+- {id: ant.pon.0085, level: 4, kind: dimension, home: ant.pon.0083, label: "Lewis Henry Morgan", status: approved}
+- {id: ant.pon.0086, level: 4, kind: dimension, home: ant.pon.0083, label: "James Frazer", status: approved}
+- {id: ant.pon.0087, level: 3, kind: sub_line, home: ant.pon.0082, label: "6(b) Historical Particularism & Diffusionism", official_no: "6(b)", syllabus_text: "(b) Historical particularism (Boas); Diffusionism (British, German and American)", description: "Official sub-line 6(b).", status: approved}
+- {id: ant.pon.0088, level: 4, kind: dimension, home: ant.pon.0087, label: "Franz Boas", status: approved}
+- {id: ant.pon.0089, level: 4, kind: dimension, home: ant.pon.0087, label: "British, German and American Diffusionism", status: approved}
+- {id: ant.pon.0090, level: 3, kind: sub_line, home: ant.pon.0082, label: "6(c) Functionalism & Structural-Functionalism", official_no: "6(c)", syllabus_text: "(c) Functionalism (Malinowski); Structural-functionlism (Radcliffe-Brown)", aliases: ["Structural-functionalism"], description: "Official sub-line 6(c).", status: approved}
+- {id: ant.pon.0091, level: 4, kind: dimension, home: ant.pon.0090, label: "Bronislaw Malinowski", status: approved}
+- {id: ant.pon.0092, level: 4, kind: dimension, home: ant.pon.0090, label: "A.R. Radcliffe-Brown", status: approved}
+- {id: ant.pon.0093, level: 3, kind: sub_line, home: ant.pon.0082, label: "6(d) Structuralism", official_no: "6(d)", syllabus_text: "(d) Structuralism (L'evi - Strauss and E.Leach)", aliases: ["Lévi-Strauss"], description: "Official sub-line 6(d).", status: approved}
+- {id: ant.pon.0094, level: 4, kind: dimension, home: ant.pon.0093, label: "Claude Lévi-Strauss", status: approved}
+- {id: ant.pon.0095, level: 4, kind: dimension, home: ant.pon.0093, label: "Edmund Leach", status: approved}
+- {id: ant.pon.0096, level: 3, kind: sub_line, home: ant.pon.0082, label: "6(e) Culture and Personality", official_no: "6(e)", syllabus_text: "(e) Culture and personality (Benedict, Mead, Linton, Kardiner and Cora – du Bois).", description: "Official sub-line 6(e).", status: approved}
+- {id: ant.pon.0097, level: 4, kind: dimension, home: ant.pon.0096, label: "Ruth Benedict", status: approved}
+- {id: ant.pon.0098, level: 4, kind: dimension, home: ant.pon.0096, label: "Margaret Mead", status: approved}
+- {id: ant.pon.0099, level: 4, kind: dimension, home: ant.pon.0096, label: "Linton, Kardiner and Cora Du Bois", status: approved}
+- {id: ant.pon.0100, level: 3, kind: sub_line, home: ant.pon.0082, label: "6(f) Neo-Evolutionism", official_no: "6(f)", syllabus_text: "(f) Neo - evolutionism (Childe, White, Steward, Sahlins and Service)", description: "Official sub-line 6(f).", status: approved}
+- {id: ant.pon.0101, level: 4, kind: dimension, home: ant.pon.0100, label: "V. Gordon Childe", status: approved}
+- {id: ant.pon.0102, level: 4, kind: dimension, home: ant.pon.0100, label: "Leslie White", status: approved}
+- {id: ant.pon.0103, level: 4, kind: dimension, home: ant.pon.0100, label: "Julian Steward", status: approved}
+- {id: ant.pon.0104, level: 4, kind: dimension, home: ant.pon.0100, label: "Sahlins and Service", status: approved}
+- {id: ant.pon.0105, level: 3, kind: sub_line, home: ant.pon.0082, label: "6(g) Cultural Materialism", official_no: "6(g)", syllabus_text: "(g) Cultural materialism (Harris)", description: "Official sub-line 6(g).", status: approved}
+- {id: ant.pon.0106, level: 4, kind: dimension, home: ant.pon.0105, label: "Marvin Harris", status: approved}
+- {id: ant.pon.0107, level: 3, kind: sub_line, home: ant.pon.0082, label: "6(h) Symbolic & Interpretive Theories", official_no: "6(h)", syllabus_text: "(h) Symbolic and interpretive theories (Turner, Schneider and Geertz)", description: "Official sub-line 6(h).", status: approved}
+- {id: ant.pon.0108, level: 4, kind: dimension, home: ant.pon.0107, label: "Victor Turner", status: approved}
+- {id: ant.pon.0109, level: 4, kind: dimension, home: ant.pon.0107, label: "David Schneider", status: approved}
+- {id: ant.pon.0110, level: 4, kind: dimension, home: ant.pon.0107, label: "Clifford Geertz", status: approved}
+- {id: ant.pon.0111, level: 3, kind: sub_line, home: ant.pon.0082, label: "6(i) Cognitive Theories", official_no: "6(i)", syllabus_text: "(i) Cognitive theories (Tyler, Conklin)", description: "Official sub-line 6(i).", status: approved}
+- {id: ant.pon.0112, level: 4, kind: dimension, home: ant.pon.0111, label: "Stephen Tyler", status: approved}
+- {id: ant.pon.0113, level: 4, kind: dimension, home: ant.pon.0111, label: "Harold Conklin", status: approved}
+- {id: ant.pon.0114, level: 3, kind: sub_line, home: ant.pon.0082, label: "6(j) Post-Modernism in Anthropology", official_no: "6(j)", syllabus_text: "(j) Post- modernism in anthropology", description: "Official sub-line 6(j).", status: approved}
+
+- {id: ant.pon.0115, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "7 Culture, Language & Communication", official_no: "7", syllabus_text: "Culture, language and communication: Nature, origin and characteristics of language; verbal and non-verbal communication; social context of language use.", description: "Official syllabus line 7.", status: approved}
+- {id: ant.pon.0116, level: 3, kind: theme, home: ant.pon.0115, label: "Language and Communication", description: "Nature and origin of language and verbal and non-verbal communication.", links: [{rel: evidence_for, to: gsp.rsn.0031}], status: approved}
+- {id: ant.pon.0117, level: 4, kind: dimension, home: ant.pon.0116, label: "Sapir–Whorf Hypothesis", status: approved}
+
+- {id: ant.pon.0118, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "8 Research Methods in Anthropology", official_no: "8", syllabus_text: "Research methods in anthropology: (a) Fieldwork tradition in anthropology (b) Distinction between technique, method and methodology (c) Tools of data collection: observation, interview, schedules, questionnaire, Case study, genealogy, life-history, oral history, secondary sources of information, participatory methods. (d) Analysis, interpretation and presentation of data.", description: "Official syllabus line 8.", status: approved}
+- {id: ant.pon.0119, level: 3, kind: sub_line, home: ant.pon.0118, label: "8(a) Fieldwork Tradition", official_no: "8(a)", syllabus_text: "(a) Fieldwork tradition in anthropology", description: "Official sub-line 8(a).", status: approved}
+- {id: ant.pon.0120, level: 4, kind: dimension, home: ant.pon.0119, label: "Participant Observation", status: approved}
+- {id: ant.pon.0121, level: 3, kind: sub_line, home: ant.pon.0118, label: "8(b) Technique, Method & Methodology", official_no: "8(b)", syllabus_text: "(b) Distinction between technique, method and methodology", description: "Official sub-line 8(b).", status: approved}
+- {id: ant.pon.0122, level: 3, kind: sub_line, home: ant.pon.0118, label: "8(c) Tools of Data Collection", official_no: "8(c)", syllabus_text: "(c) Tools of data collection: observation, interview, schedules, questionnaire, Case study, genealogy, life-history, oral history, secondary sources of information, participatory methods.", description: "Official sub-line 8(c).", status: approved}
+- {id: ant.pon.0123, level: 4, kind: dimension, home: ant.pon.0122, label: "Genealogical Method", status: approved}
+- {id: ant.pon.0124, level: 4, kind: dimension, home: ant.pon.0122, label: "Participatory Rural Appraisal", status: approved}
+- {id: ant.pon.0125, level: 3, kind: sub_line, home: ant.pon.0118, label: "8(d) Analysis & Presentation of Data", official_no: "8(d)", syllabus_text: "(d) Analysis, interpretation and presentation of data.", description: "Official sub-line 8(d).", links: [{rel: evidence_for, to: gsp.qnt.0034}], status: approved}
+
+- {id: ant.pon.0126, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "9.1 Human Genetics: Methods & Application", official_no: "9.1", syllabus_text: "Human Genetics : Methods and Application: Methods for study of genetic principles in man-family study (pedigree analysis, twin study, foster child, co-twin method, cytogenetic method, chromosomal and karyo-type analysis), biochemical methods, immunological methods, D.N.A. technology and recombinant technologies.", description: "Part of Unit 9. ", status: approved}
+- {id: ant.pon.0127, level: 3, kind: theme, home: ant.pon.0126, label: "Methods of Studying Human Genetics", description: "Pedigree, twin, cytogenetic, biochemical and DNA methods.", links: [{rel: evidence_for, to: gsp.sci.0019}, {rel: evidence_for, to: gsp.sci.0057}], status: approved}
+- {id: ant.pon.0128, level: 4, kind: dimension, home: ant.pon.0127, label: "Pedigree Analysis", status: approved}
+- {id: ant.pon.0129, level: 4, kind: dimension, home: ant.pon.0127, label: "Twin Study Method", status: approved}
+
+- {id: ant.pon.0130, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "9.2 Mendelian Genetics in Man", official_no: "9.2", syllabus_text: "Mendelian genetics in man-family study, single factor, multifactor, lethal, sublethal and polygenic inheritance in man.", description: "Part of Unit 9. ", status: approved}
+- {id: ant.pon.0131, level: 3, kind: theme, home: ant.pon.0130, label: "Patterns of Inheritance in Man", description: "Single-factor, multifactor, lethal and polygenic inheritance.", links: [{rel: evidence_for, to: gsp.sci.0019}], status: approved}
+
+- {id: ant.pon.0132, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "9.3 Genetic Polymorphism & Population Genetics", official_no: "9.3", syllabus_text: "Concept of genetic polymorphism and selection, Mendelian population, HardyWeinberg law; causes and changes which bring down frequency – mutation, isolation, migration, selection, inbreeding and genetic drift. Consanguineous and non-consanguineous mating, genetic load, genetic effect of consanguineous and cousin marriages.", aliases: ["Hardy-Weinberg Law"], description: "Part of Unit 9. ", status: approved}
+- {id: ant.pon.0133, level: 3, kind: theme, home: ant.pon.0132, label: "Hardy-Weinberg Law & Forces of Change", description: "Equilibrium and the forces that change gene frequencies.", status: approved}
+- {id: ant.pon.0134, level: 4, kind: dimension, home: ant.pon.0133, label: "Hardy-Weinberg Equilibrium", status: approved}
+- {id: ant.pon.0135, level: 4, kind: dimension, home: ant.pon.0133, label: "Genetic Drift and Founder Effect", status: approved}
+- {id: ant.pon.0136, level: 3, kind: theme, home: ant.pon.0132, label: "Consanguinity & Genetic Load", description: "Effects of consanguineous and cousin marriages.", status: approved}
+
+- {id: ant.pon.0137, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "9.4 Chromosomal Aberrations in Man", official_no: "9.4", syllabus_text: "Chromosomes and chromosomal aberrations in man, methodology. (a) Numerical and structural aberrations (disorders). (b) Sex chromosomal aberrations – Klinefelter (XXY), Turner (XO), Super female (XXX), intersex and other syndromic disorders. (c) Autosomal aberrations – Down syndrome, Patau, Edward and Cri-du-chat syndromes. (d) Genetic imprints in human disease, genetic screening, genetic counseling, human DNA profiling, gene mapping and genome study.", description: "Part of Unit 9. ", status: approved}
+- {id: ant.pon.0138, level: 3, kind: sub_line, home: ant.pon.0137, label: "9.4(a) Numerical & Structural Aberrations", official_no: "9.4(a)", syllabus_text: "(a) Numerical and structural aberrations (disorders).", description: "Official sub-line 9.4(a).", status: approved}
+- {id: ant.pon.0139, level: 3, kind: sub_line, home: ant.pon.0137, label: "9.4(b) Sex Chromosomal Aberrations", official_no: "9.4(b)", syllabus_text: "(b) Sex chromosomal aberrations – Klinefelter (XXY), Turner (XO), Super female (XXX), intersex and other syndromic disorders.", description: "Official sub-line 9.4(b).", status: approved}
+- {id: ant.pon.0140, level: 4, kind: dimension, home: ant.pon.0139, label: "Klinefelter Syndrome", status: approved}
+- {id: ant.pon.0141, level: 4, kind: dimension, home: ant.pon.0139, label: "Turner Syndrome", status: approved}
+- {id: ant.pon.0142, level: 3, kind: sub_line, home: ant.pon.0137, label: "9.4(c) Autosomal Aberrations", official_no: "9.4(c)", syllabus_text: "(c) Autosomal aberrations – Down syndrome, Patau, Edward and Cri-du-chat syndromes.", description: "Official sub-line 9.4(c).", links: [{rel: evidence_for, to: gsp.sci.0019}], status: approved}
+- {id: ant.pon.0143, level: 3, kind: sub_line, home: ant.pon.0137, label: "9.4(d) Genetic Screening, Counselling & DNA Profiling", official_no: "9.4(d)", syllabus_text: "(d) Genetic imprints in human disease, genetic screening, genetic counseling, human DNA profiling, gene mapping and genome study.", description: "Official sub-line 9.4(d).", links: [{rel: evidence_for, to: gsp.sci.0057}, {rel: evidence_for, to: gsp.sci.0058}], status: approved}
+
+- {id: ant.pon.0144, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "9.5 Race and Racism", official_no: "9.5", syllabus_text: "Race and racism, biological basis of morphological variation of non- metric and metric characters. Racial criteria, racial traits in relation to heredity and environment; biological basis of racial classification, racial differentiation and race crossing in man.", description: "Part of Unit 9. ", status: approved}
+- {id: ant.pon.0145, level: 3, kind: theme, home: ant.pon.0144, label: "Racial Criteria & Classification", description: "Metric and non-metric traits and racial classification.", status: approved}
+- {id: ant.pon.0146, level: 4, kind: dimension, home: ant.pon.0145, label: "Racial Classification of Indian Population", status: approved}
+- {id: ant.pon.0147, level: 3, kind: theme, home: ant.pon.0144, label: "Racism and the Critique of Race", description: "Race as a social construct and racism.", status: approved}
+
+- {id: ant.pon.0148, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "9.6 Genetic Markers & Physiological Variation", official_no: "9.6", syllabus_text: "Age, sex and population variation as genetic marker- ABO, Rh blood groups, HLA Hp, transferring, Gm, blood enzymes. Physiological characteristics-Hb level, body fat, pulse rate, respiratory functions and sensory perceptions in different cultural and socio-economic groups.", aliases: ["transferrin"], description: "Part of Unit 9. ", status: approved}
+- {id: ant.pon.0149, level: 3, kind: theme, home: ant.pon.0148, label: "Blood Groups & Serological Markers", description: "ABO, Rh, HLA and other genetic markers.", links: [{rel: evidence_for, to: gsp.sci.0019}], status: approved}
+- {id: ant.pon.0150, level: 3, kind: theme, home: ant.pon.0148, label: "Physiological Variation across Groups", description: "Haemoglobin, body fat, pulse and other measures in different groups.", links: [{rel: evidence_for, to: gsp.sci.0024}], status: approved}
+
+- {id: ant.pon.0151, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "9.7 Ecological Anthropology", official_no: "9.7", syllabus_text: "Concepts and methods of Ecological Anthropology. Bio-cultural Adaptations – Genetic and Non- genetic factors. Man's physiological responses to environmental stresses: hot desert, cold, high altitude climate.", description: "Part of Unit 9. ", status: approved}
+- {id: ant.pon.0152, level: 3, kind: theme, home: ant.pon.0151, label: "Bio-Cultural Adaptation", description: "Genetic and non-genetic adaptation to environments.", links: [{rel: evidence_for, to: gsp.env.0002}], status: approved}
+- {id: ant.pon.0153, level: 4, kind: dimension, home: ant.pon.0152, label: "Adaptation to Hot Desert", status: approved}
+- {id: ant.pon.0154, level: 4, kind: dimension, home: ant.pon.0152, label: "Adaptation to Cold", status: approved}
+- {id: ant.pon.0155, level: 4, kind: dimension, home: ant.pon.0152, label: "Adaptation to High Altitude", status: approved}
+
+- {id: ant.pon.0156, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "9.8 Epidemiological Anthropology", official_no: "9.8", syllabus_text: "Epidemiological Anthropology: Health and disease. Infectious and non-infectious diseases. Nutritional deficiency related diseases.", description: "Part of Unit 9. ", status: approved}
+- {id: ant.pon.0157, level: 3, kind: theme, home: ant.pon.0156, label: "Health, Disease & Nutrition", description: "Infectious, non-infectious and nutritional diseases.", links: [{rel: evidence_for, to: gsp.sci.0026}, {rel: evidence_for, to: gsp.sci.0025}], status: approved}
+
+- {id: ant.pon.0158, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "10 Human Growth and Development", official_no: "10", syllabus_text: "Concept of human growth and development: stages of growth - pre-natal, natal, infant, childhood, adolescence, maturity, senescence. - Factors affecting growth and development genetic, environmental, biochemical, nutritional, cultural and socio-economic. - Ageing and senescence. Theories and observations - biological and chronological longevity. Human physique and somatotypes. Methodologies for growth studies.", description: "Official syllabus line 10.", status: approved}
+- {id: ant.pon.0159, level: 3, kind: theme, home: ant.pon.0158, label: "Stages of Growth", description: "From pre-natal growth to senescence.", status: approved}
+- {id: ant.pon.0160, level: 3, kind: theme, home: ant.pon.0158, label: "Factors Affecting Growth", description: "Genetic, environmental, nutritional and socio-economic factors.", links: [{rel: evidence_for, to: gsp.sci.0025}], status: approved}
+- {id: ant.pon.0161, level: 3, kind: theme, home: ant.pon.0158, label: "Ageing, Physique & Somatotypes", description: "Ageing, longevity and body types, and growth-study methods.", status: approved}
+- {id: ant.pon.0162, level: 4, kind: dimension, home: ant.pon.0161, label: "Sheldon's Somatotypes", status: approved}
+- {id: ant.pon.0163, level: 4, kind: dimension, home: ant.pon.0161, label: "Longitudinal and Cross-Sectional Growth Studies", status: approved}
+
+- {id: ant.pon.0164, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "11.1 Bio-Events & Fertility", official_no: "11.1", syllabus_text: "Relevance of menarche, menopause and other bioevents to fertility. Fertility patterns and differentials.", description: "Part of Unit 11. ", status: approved}
+- {id: ant.pon.0165, level: 3, kind: theme, home: ant.pon.0164, label: "Fertility Patterns and Differentials", description: "Bio-events and fertility differences.", links: [{rel: evidence_for, to: gsp.soc.0018}], status: approved}
+
+- {id: ant.pon.0166, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "11.2 Demographic Theories", official_no: "11.2", syllabus_text: "Demographic theories- biological, social and cultural.", description: "Part of Unit 11. ", status: approved}
+- {id: ant.pon.0167, level: 3, kind: theme, home: ant.pon.0166, label: "Theories of Population", description: "Biological, social and cultural theories of population.", links: [{rel: evidence_for, to: gsp.soc.0018}], status: approved}
+- {id: ant.pon.0168, level: 4, kind: dimension, home: ant.pon.0167, label: "Malthusian Theory", status: approved}
+- {id: ant.pon.0169, level: 4, kind: dimension, home: ant.pon.0167, label: "Demographic Transition Theory", status: approved}
+
+- {id: ant.pon.0170, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "11.3 Fecundity, Fertility, Natality & Mortality", official_no: "11.3", syllabus_text: "Biological and socio-ecological factors influencing fecundity, fertility, natality and mortality.", description: "Part of Unit 11. ", status: approved}
+- {id: ant.pon.0171, level: 3, kind: theme, home: ant.pon.0170, label: "Factors in Fertility and Mortality", description: "Biological and social factors.", links: [{rel: evidence_for, to: gsp.soc.0040}], status: approved}
+
+- {id: ant.pon.0172, level: 2, kind: syllabus_line, home: ant.pon.0001, label: "12 Applications of Anthropology", official_no: "12", syllabus_text: "Applications of Anthropology: Anthropology of sports, Nutritional anthropology, Anthropology in designing of defence and other equipments, Forensic Anthropology, Methods and principles of personal identification and reconstruction, Applied human genetics – Paternity diagnosis, genetic counseling and eugenics, DNA technology in diseases and medicine, serogenetics and cytogenetics in reproductive biology.", description: "Official syllabus line 12.", status: approved}
+- {id: ant.pon.0173, level: 3, kind: theme, home: ant.pon.0172, label: "Sports, Nutritional & Design Anthropology", description: "Anthropology of sports and nutrition, and anthropometry in equipment design.", status: approved}
+- {id: ant.pon.0174, level: 4, kind: dimension, home: ant.pon.0173, label: "Ergonomics and Anthropometry", status: approved}
+- {id: ant.pon.0175, level: 3, kind: theme, home: ant.pon.0172, label: "Forensic Anthropology & Personal Identification", description: "Identification and reconstruction of individuals.", links: [{rel: evidence_for, to: gsp.sci.0057}], status: approved}
+- {id: ant.pon.0176, level: 3, kind: theme, home: ant.pon.0172, label: "Applied Human Genetics", description: "Paternity diagnosis, genetic counselling, eugenics and DNA technology in medicine.", links: [{rel: evidence_for, to: gsp.sci.0058}, {rel: evidence_for, to: gsp.sci.0060}], status: approved}
+

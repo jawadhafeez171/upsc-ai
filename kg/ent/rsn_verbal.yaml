@@ -1,0 +1,34 @@
+# Entities for Reasoning & Mental Ability – Verbal Reasoning. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.8101, level: 5, entity_type: concept, home: gsp.rsn.0003, label: "Word Analogy", description: "Pairs related by meaning, use, part–whole, worker–tool and similar links."}
+- {id: ent.con.8102, level: 5, entity_type: concept, home: gsp.rsn.0003, label: "Letter and Number Analogy", aliases: ["Number Analogy"], description: "Pairs related by letter positions or number operations."}
+- {id: ent.con.8103, level: 5, entity_type: concept, home: gsp.rsn.0003, label: "Classification (Odd One Out)", description: "Finding the item that does not belong to a group of words, letters or numbers."}
+- {id: ent.con.8104, level: 5, entity_type: concept, home: gsp.rsn.0004, label: "Letter Coding", description: "Words coded by shifting or reversing letters."}
+- {id: ent.con.8105, level: 5, entity_type: concept, home: gsp.rsn.0004, label: "Number and Symbol Coding", aliases: ["Symbol Coding"], description: "Letters or words coded as numbers or symbols."}
+- {id: ent.con.8106, level: 5, entity_type: concept, home: gsp.rsn.0004, label: "Sentence Coding", aliases: ["Word Coding"], description: "Codes for words in sentences, common in bank exams."}
+- {id: ent.con.8107, level: 5, entity_type: concept, home: gsp.rsn.0004, label: "Conditional Coding", description: "Coding with rules that change based on conditions."}
+- {id: ent.con.8108, level: 5, entity_type: concept, home: gsp.rsn.0005, label: "Blood Relation Statements", description: "Finding relations from spoken or written statements."}
+- {id: ent.con.8109, level: 5, entity_type: concept, home: gsp.rsn.0005, label: "Coded Blood Relations", description: "Relations shown with symbols such as A + B meaning A is the father of B."}
+- {id: ent.con.8110, level: 5, entity_type: concept, home: gsp.rsn.0005, label: "Family Tree Puzzles", description: "Puzzles with several generations and conditions."}
+- {id: ent.con.8111, level: 5, entity_type: concept, home: gsp.rsn.0006, label: "Directions and Turns", description: "Final direction after a series of left and right turns."}
+- {id: ent.con.8112, level: 5, entity_type: concept, home: gsp.rsn.0006, label: "Shortest Distance", description: "Distance from the start point, often by Pythagoras theorem.", also_in: [gsp.qnt.0022]}
+- {id: ent.con.8113, level: 5, entity_type: concept, home: gsp.rsn.0006, label: "Shadow-Based Directions", description: "Directions from shadows in the morning (sun in the east) and evening."}
+- {id: ent.con.8114, level: 5, entity_type: concept, home: gsp.rsn.0007, label: "Ranking in a Row", aliases: ["Position in a Row"], description: "Position from left and right; total = left rank + right rank − 1."}
+- {id: ent.con.8115, level: 5, entity_type: concept, home: gsp.rsn.0007, label: "Ranking by Comparison", description: "Ordering people by height, marks or age from clues."}
+- {id: ent.con.8116, level: 5, entity_type: concept, home: gsp.rsn.0007, label: "Alphabet Test", aliases: ["EJOTY"], description: "Positions of letters (A = 1 to Z = 26), letters between, and reverse order (EJOTY)."}
+- {id: ent.con.8117, level: 5, entity_type: concept, home: gsp.rsn.0007, label: "Letter Series", description: "Series of letters or letter groups following a pattern."}
+- {id: ent.con.8118, level: 5, entity_type: concept, home: gsp.rsn.0007, label: "Dictionary Order", aliases: ["Alphabetical Order"], description: "Arranging words as in a dictionary."}
+- {id: ent.con.8129, level: 5, entity_type: concept, home: gsp.rsn.0007, label: "Alphanumeric Symbol Series", aliases: ["Alpha-Numeric Series"], description: "Mixed series of letters, numbers and symbols; counting elements by position and conditions."}
+- {id: ent.con.8130, level: 5, entity_type: concept, home: gsp.rsn.0007, label: "Word Formation", aliases: ["Jumbled Words"], description: "Making words from the letters of a given word, and meaningful words from jumbled letters."}
+- {id: ent.con.8119, level: 5, entity_type: concept, home: gsp.rsn.0008, label: "Angle between Clock Hands", aliases: ["Clock Angle"], description: "Angle = |30H − 5.5M| degrees; hands coincide 11 times in 12 hours."}
+- {id: ent.con.8120, level: 5, entity_type: concept, home: gsp.rsn.0008, label: "Clock Gain and Loss", aliases: ["Mirror Image of Clock"], description: "Clocks running fast or slow, and mirror images of clocks."}
+- {id: ent.con.8121, level: 5, entity_type: concept, home: gsp.rsn.0008, label: "Odd Days", description: "Extra days beyond full weeks used to find the day of the week."}
+- {id: ent.con.8122, level: 5, entity_type: concept, home: gsp.rsn.0008, label: "Leap Years and Calendar Repetition", aliases: ["Leap Year"], description: "Leap year rule (divisible by 4; century years by 400) and when calendars repeat."}
+- {id: ent.con.8123, level: 5, entity_type: concept, home: gsp.rsn.0009, label: "Direct Inequalities", description: "Comparing elements linked by <, >, ≤, ≥ and =."}
+- {id: ent.con.8124, level: 5, entity_type: concept, home: gsp.rsn.0009, label: "Coded Inequalities", description: "Inequalities written with symbols such as @, # and $."}
+- {id: ent.con.8125, level: 5, entity_type: concept, home: gsp.rsn.0009, label: "Mathematical Operations", aliases: ["Symbol Substitution"], description: "Substituting symbols for signs and solving the equation."}
+- {id: ent.con.8126, level: 5, entity_type: concept, home: gsp.rsn.0009, label: "Missing Numbers in Figures", aliases: ["Number Puzzles"], description: "Finding the missing number in a grid or figure."}
+- {id: ent.con.8127, level: 5, entity_type: concept, home: gsp.rsn.0010, label: "Machine Input–Output", description: "Rearrangement of words and numbers step by step."}
+- {id: ent.con.8128, level: 5, entity_type: concept, home: gsp.rsn.0010, label: "Logical Sequence of Words", description: "Putting words in a meaningful order, such as stages of life."}

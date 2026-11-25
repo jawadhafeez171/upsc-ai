@@ -1,0 +1,34 @@
+# Entities for International Relations – Global Issues. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.evt.7901, level: 5, entity_type: event, home: gsp.irl.0036, label: "Russia–Ukraine War", aliases: ["Ukraine War"], description: "Full-scale Russian invasion of Ukraine from February 2022."}
+- {id: ent.evt.7902, level: 5, entity_type: event, home: gsp.irl.0036, label: "Israel–Hamas War", aliases: ["Gaza War"], description: "War in Gaza after the 7 October 2023 attack; ceasefire plan in October 2025."}
+- {id: ent.evt.7903, level: 5, entity_type: event, home: gsp.irl.0036, label: "Israel–Iran War (2025)", description: "Twelve-day war in June 2025, with US strikes on Iranian nuclear sites."}
+- {id: ent.con.7901, level: 5, entity_type: concept, home: gsp.irl.0036, label: "Red Sea Crisis", aliases: ["Houthis"], description: "Houthi attacks on shipping from late 2023."}
+- {id: ent.con.7902, level: 5, entity_type: concept, home: gsp.irl.0036, label: "Taiwan Question", description: "Cross-strait tensions between China and Taiwan."}
+- {id: ent.con.7903, level: 5, entity_type: concept, home: gsp.irl.0036, label: "Sudan Civil War", description: "War between the army and the Rapid Support Forces from 2023."}
+- {id: ent.con.7904, level: 5, entity_type: concept, home: gsp.irl.0036, label: "Myanmar Civil Conflict", description: "Conflict since the 2021 military coup."}
+- {id: ent.con.7905, level: 5, entity_type: concept, home: gsp.irl.0036, label: "Korean Peninsula", description: "North Korea's nuclear programme and tensions with the South."}
+- {id: ent.txt.7901, level: 5, entity_type: text, home: gsp.irl.0037, label: "UNCLOS", aliases: ["Law of the Sea"], description: "UN Convention on the Law of the Sea (1982); India ratified it in 1995."}
+- {id: ent.con.7906, level: 5, entity_type: concept, home: gsp.irl.0037, label: "Maritime Zones", aliases: ["Exclusive Economic Zone", "Territorial Waters"], description: "Territorial sea (12 nm), contiguous zone (24 nm) and EEZ (200 nm)."}
+- {id: ent.txt.7902, level: 5, entity_type: text, home: gsp.irl.0037, label: "High Seas Treaty", aliases: ["BBNJ"], description: "Agreement on Biodiversity Beyond National Jurisdiction (2023)."}
+- {id: ent.ins.7901, level: 5, entity_type: institution, home: gsp.irl.0037, label: "International Seabed Authority", aliases: ["ISBA"], description: "UNCLOS body for deep-sea mining, Kingston, Jamaica."}
+- {id: ent.con.7907, level: 5, entity_type: concept, home: gsp.irl.0037, label: "Freedom of Navigation", aliases: ["FONOP"], description: "Right of ships to pass through international waters."}
+- {id: ent.ins.7902, level: 5, entity_type: institution, home: gsp.irl.0038, label: "FATF", aliases: ["Grey List", "Financial Action Task Force"], description: "Financial Action Task Force (1989), Paris; grey and black lists for terror financing.", also_in: [gsp.sec.0023]}
+- {id: ent.ins.7903, level: 5, entity_type: institution, home: gsp.irl.0038, label: "UNSC 1267 Sanctions Committee", description: "Committee that lists terrorists linked to ISIL and al-Qaeda.", also_in: [gsp.sec.0008]}
+- {id: ent.txt.7903, level: 5, entity_type: text, home: gsp.irl.0038, label: "Comprehensive Convention on International Terrorism", aliases: ["CCIT"], description: "UN convention proposed by India in 1996; not yet agreed.", also_in: [gsp.sec.0008]}
+- {id: ent.evt.7904, level: 5, entity_type: event, home: gsp.irl.0038, label: "No Money for Terror Conference", description: "Ministerial conference on terror financing hosted by India in 2022."}
+- {id: ent.txt.7904, level: 5, entity_type: text, home: gsp.irl.0039, label: "Refugee Convention (1951)", aliases: ["Non-Refoulement"], description: "UN convention and 1967 protocol on refugees; India is not a party."}
+- {id: ent.txt.7905, level: 5, entity_type: text, home: gsp.irl.0039, label: "WHO Pandemic Agreement", description: "Agreement on pandemic preparedness adopted in May 2025."}
+- {id: ent.txt.7906, level: 5, entity_type: text, home: gsp.irl.0039, label: "International Health Regulations", aliases: ["IHR", "PHEIC"], description: "WHO rules for reporting health emergencies."}
+- {id: ent.txt.7907, level: 5, entity_type: text, home: gsp.irl.0039, label: "Global Compact for Migration", description: "Non-binding UN framework of 2018."}
+- {id: ent.con.7908, level: 5, entity_type: concept, home: gsp.irl.0040, label: "New International Economic Order", aliases: ["NIEO"], description: "Demand of developing countries at the UN in 1974."}
+- {id: ent.con.7909, level: 5, entity_type: concept, home: gsp.irl.0040, label: "South–South Cooperation", description: "Cooperation among developing countries."}
+- {id: ent.evt.7905, level: 5, entity_type: event, home: gsp.irl.0040, label: "Voice of Global South Summit", description: "Summits hosted by India from 2023."}
+- {id: ent.con.7910, level: 5, entity_type: concept, home: gsp.irl.0040, label: "North–South Divide", aliases: ["Brandt Report"], description: "Gap between rich and developing countries; Brandt Report (1980)."}
+- {id: ent.txt.7908, level: 5, entity_type: text, home: gsp.irl.0041, label: "Vienna Convention on Diplomatic Relations", aliases: ["Diplomatic Immunity"], description: "1961 treaty on diplomatic immunity."}
+- {id: ent.evt.7906, level: 5, entity_type: event, home: gsp.irl.0041, label: "Kulbhushan Jadhav Case", description: "ICJ ruled in 2019 that Pakistan must review his conviction and give consular access."}
+- {id: ent.evt.7907, level: 5, entity_type: event, home: gsp.irl.0041, label: "Enrica Lexie Case", description: "Italian marines case settled by the Permanent Court of Arbitration in 2020."}
+- {id: ent.con.7911, level: 5, entity_type: concept, home: gsp.irl.0041, label: "Extradition", description: "Return of accused persons under treaties; India has treaties with many countries."}
+- {id: ent.per.7901, level: 5, entity_type: person, home: gsp.irl.0041, label: "Dalveer Bhandari", description: "Indian judge at the ICJ since 2012."}

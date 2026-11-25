@@ -1,0 +1,32 @@
+# Entities for Society & Social Justice – Women & Gender. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.8801, level: 5, entity_type: concept, home: gsp.soc.0022, label: "Female Labour Force Participation", aliases: ["FLFPR"], description: "Low but rising share of women in work (PLFS)."}
+- {id: ent.con.8802, level: 5, entity_type: concept, home: gsp.soc.0022, label: "Violence against Women", aliases: ["Gender-Based Violence"], description: "Domestic violence, sexual violence, dowry deaths and acid attacks."}
+- {id: ent.con.8803, level: 5, entity_type: concept, home: gsp.soc.0022, label: "Women in Politics", aliases: ["Women's Reservation"], description: "Representation of women; 33% reservation in the Lok Sabha and assemblies (2023) takes effect after the next census and delimitation; panchayat quotas since 1993."}
+- {id: ent.con.8804, level: 5, entity_type: concept, home: gsp.soc.0022, label: "Feminisation of Agriculture", description: "Rising share of women in farm work as men migrate."}
+- {id: ent.con.8805, level: 5, entity_type: concept, home: gsp.soc.0022, label: "Gender Pay Gap and Unpaid Work", aliases: ["Care Economy"], description: "Women earn less and do most unpaid care work."}
+- {id: ent.con.8806, level: 5, entity_type: concept, home: gsp.soc.0022, label: "Glass Ceiling", description: "Invisible barriers to women's promotion to top jobs."}
+- {id: ent.con.8807, level: 5, entity_type: concept, home: gsp.soc.0022, label: "Gender Budgeting and Gender Indices", description: "Gender Gap Index and gender budget statements."}
+- {id: ent.law.8801, level: 5, entity_type: law, home: gsp.soc.0023, label: "Dowry Prohibition Act, 1961", description: "Law banning giving and taking of dowry."}
+- {id: ent.law.8802, level: 5, entity_type: law, home: gsp.soc.0023, label: "Protection of Women from Domestic Violence Act, 2005", aliases: ["Domestic Violence Act", "PWDVA"], description: "Civil law covering physical, emotional, sexual and economic abuse."}
+- {id: ent.law.8803, level: 5, entity_type: law, home: gsp.soc.0023, label: "POSH Act, 2013", aliases: ["Sexual Harassment at Workplace Act"], description: "Sexual Harassment of Women at Workplace Act, built on the Vishaka guidelines."}
+- {id: ent.law.8804, level: 5, entity_type: law, home: gsp.soc.0023, label: "Maternity Benefit (Amendment) Act, 2017", description: "Raised paid maternity leave to 26 weeks."}
+- {id: ent.law.8805, level: 5, entity_type: law, home: gsp.soc.0023, label: "Muslim Women (Protection of Rights on Marriage) Act, 2019", aliases: ["Triple Talaq Law"], description: "Made instant triple talaq void and punishable."}
+- {id: ent.law.8806, level: 5, entity_type: law, home: gsp.soc.0023, label: "Prohibition of Child Marriage Act, 2006", aliases: ["PCMA"], description: "Law against child marriage; a 2021 bill to raise the minimum age for women to 21 lapsed in 2024."}
+- {id: ent.law.8807, level: 5, entity_type: law, home: gsp.soc.0023, label: "Criminal Law (Amendment) Act, 2013", aliases: ["Nirbhaya Act", "Justice Verma Committee"], description: "Stricter rape laws after the Nirbhaya case (Verma Committee); now carried into the Bharatiya Nyaya Sanhita, 2023."}
+- {id: ent.law.8808, level: 5, entity_type: law, home: gsp.soc.0023, label: "Hindu Succession (Amendment) Act, 2005", description: "Equal coparcenary rights for daughters."}
+- {id: ent.law.8809, level: 5, entity_type: law, home: gsp.soc.0023, label: "Immoral Traffic (Prevention) Act, 1956", description: "Law against trafficking for sexual exploitation."}
+- {id: ent.scm.8801, level: 5, entity_type: scheme, home: gsp.soc.0024, label: "Beti Bachao Beti Padhao", aliases: ["BBBP"], description: "Scheme from 2015 to improve the child sex ratio and girls' education."}
+- {id: ent.scm.8802, level: 5, entity_type: scheme, home: gsp.soc.0024, label: "PM Matru Vandana Yojana", aliases: ["PMMVY"], description: "Maternity benefit of ₹5,000 for the first child, and ₹6,000 for a second girl child."}
+- {id: ent.scm.8803, level: 5, entity_type: scheme, home: gsp.soc.0024, label: "Mission Shakti", aliases: ["Sambal", "Samarthya", "One Stop Centres"], description: "Umbrella scheme for women's safety (Sambal) and empowerment (Samarthya), from 2022."}
+- {id: ent.scm.8804, level: 5, entity_type: scheme, home: gsp.soc.0024, label: "Sukanya Samriddhi Yojana", description: "Small savings scheme for girl children, from 2015."}
+- {id: ent.scm.8805, level: 5, entity_type: scheme, home: gsp.soc.0024, label: "Nirbhaya Fund", description: "Fund created in 2013 for women's safety projects."}
+- {id: ent.scm.8806, level: 5, entity_type: scheme, home: gsp.soc.0024, label: "Ujjwala and Swadhar Greh", description: "Schemes for trafficking survivors and women in distress."}
+- {id: ent.ins.8801, level: 5, entity_type: institution, home: gsp.soc.0024, label: "Ministry of Women and Child Development", aliases: ["WCD Ministry"], description: "Ministry for women and children, separated in 2006."}
+- {id: ent.con.8808, level: 5, entity_type: concept, home: gsp.soc.0024, label: "Self-Help Groups and Women", description: "SHGs as a route to women's economic power."}
+- {id: ent.con.8809, level: 5, entity_type: concept, home: gsp.soc.0025, label: "Women's Movement in India", description: "From social reform and the freedom struggle to campaigns on dowry, rape and representation."}
+- {id: ent.ins.8802, level: 5, entity_type: institution, home: gsp.soc.0025, label: "All India Women's Conference", aliases: ["AIWC"], description: "Women's organisation founded in 1927."}
+- {id: ent.ins.8803, level: 5, entity_type: institution, home: gsp.soc.0025, label: "SEWA", aliases: ["Ela Bhatt"], description: "Self-Employed Women's Association, founded by Ela Bhatt in 1972."}
+- {id: ent.evt.8801, level: 5, entity_type: event, home: gsp.soc.0025, label: "Towards Equality Report (1974)", description: "Report of the Committee on the Status of Women in India."}

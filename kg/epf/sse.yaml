@@ -1,0 +1,28 @@
+# EPFO map: Social Security in India (code sse).
+map: epf
+subject: sse
+nodes:
+
+- id: epf.sse.0001
+  level: 1
+  label: "Social Security in India"
+  aliases: []
+  description: "Concept and constitutional basis of social security, EPFO and ESIC schemes, schemes for unorganised workers, and international agreements."
+  exam_tags: {set: [epfo_exams, kea.welfare_officer]}
+  sources: ["UPSC EPFO EO/AO and APFC syllabus", "old knowledge_graph.json EPFO subjects (converted)"]
+
+- {id: epf.sse.0002, level: 2, home: epf.sse.0001, label: "Concept & Framework of Social Security", description: "Meaning, evolution and constitutional mandate."}
+- {id: epf.sse.0003, level: 3, home: epf.sse.0002, label: "Concept & Evolution of Social Security", aliases: ["Social Insurance", "Social Assistance"], description: "Social insurance and social assistance; ILO Convention 102 (1952)."}
+- {id: epf.sse.0004, level: 3, home: epf.sse.0002, label: "Constitutional Basis of Social Security", aliases: ["Articles 41 to 43"], description: "Directive principles on work, education, public assistance and living wage."}
+
+- {id: epf.sse.0005, level: 2, home: epf.sse.0001, label: "EPFO & ESIC Schemes", description: "Provident fund, pension, insurance and health schemes for organised workers."}
+- {id: epf.sse.0006, level: 3, home: epf.sse.0005, label: "EPFO & Its Schemes", aliases: ["EPF", "EPS", "UAN"], description: "EPF, EPS 1995 and EDLI 1976; UAN; interest rate set by the CBT."}
+- {id: epf.sse.0007, level: 3, home: epf.sse.0005, label: "ESIC & Its Benefits", aliases: ["ESIC"], description: "Medical, sickness, maternity, disablement and dependants' benefits."}
+
+- {id: epf.sse.0008, level: 2, home: epf.sse.0001, label: "Unorganised Sector & Pensions", description: "Social security for unorganised and gig workers and national pension schemes."}
+- {id: epf.sse.0009, level: 3, home: epf.sse.0008, label: "Social Security for Unorganised Workers", description: "e-Shram, PM-SYM and welfare boards for unorganised workers."}
+- {id: epf.sse.0010, level: 3, home: epf.sse.0008, label: "National Pension Schemes", aliases: ["Pension Schemes"], description: "NPS, UPS, Atal Pension Yojana and social assistance pensions."}
+
+- {id: epf.sse.0011, level: 2, home: epf.sse.0001, label: "International Social Security Agreements", description: "Bilateral agreements to avoid double contribution for workers abroad."}
+- {id: epf.sse.0012, level: 3, home: epf.sse.0011, label: "Social Security Agreements", aliases: ["SSA", "Totalisation"], description: "Agreements with other countries; detachment certificates and totalisation."}
+

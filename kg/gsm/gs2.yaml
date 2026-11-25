@@ -1,0 +1,111 @@
+# FROZEN 2026-11-24: IDs are permanent. Edit this YAML directly; do not regenerate. New nodes take the next free serial.
+# GS Mains map: GS Paper II (code two). Level 2 = official UPSC syllabus line (verbatim; PDF split-word artefacts
+# repaired and to be checked against the printed notification). Themes link to Prelims topics as evidence.
+# KAS Mains tags are added on matching lines; Karnataka-only themes carry KAS tags only.
+map: gsm
+subject: two
+nodes:
+
+- id: gsm.two.0001
+  level: 1
+  kind: paper
+  label: "GS Paper II"
+  aliases: ["GS2", "General Studies II", "Paper-III"]
+  syllabus_text: "General Studies- II: Governance, Constitution, Polity, Social Justice and International relations."
+  description: "Governance, Constitution, Polity, Social Justice and International relations."
+  exam_tags: {set: [upsc.cse.mains.gs2]}
+  sources: ["upsc-cse-syllabus: Civil Services (Main) Examination"]
+  status: approved
+
+- {id: gsm.two.0002, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Constitution: Evolution, Features & Basic Structure", official_no: "GS2.1", syllabus_text: "Indian Constitution- historical underpinnings, evolution, features, amendments, significant provisions and basic structure.", description: "Official syllabus line GS2.1.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0003, level: 3, kind: theme, home: gsm.two.0002, label: "Historical Underpinnings & Making of the Constitution", description: "Colonial acts and the Constituent Assembly.", links: [{rel: evidence_for, to: gsp.pol.0002}], status: approved}
+- {id: gsm.two.0004, level: 3, kind: theme, home: gsm.two.0002, label: "Features & Significant Provisions", description: "Salient features, Preamble, rights, directive principles and duties.", links: [{rel: evidence_for, to: gsp.pol.0012}, {rel: evidence_for, to: gsp.pol.0024}, {rel: evidence_for, to: gsp.pol.0039}], status: approved}
+- {id: gsm.two.0005, level: 3, kind: theme, home: gsm.two.0002, label: "Amendments & Basic Structure", description: "Amendment procedure, key amendments and the basic structure doctrine.", links: [{rel: evidence_for, to: gsp.pol.0044}], status: approved}
+
+- {id: gsm.two.0006, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Federalism, Devolution & Local Government", official_no: "GS2.2", syllabus_text: "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.", description: "Official syllabus line GS2.2.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0007, level: 3, kind: theme, home: gsm.two.0006, label: "Union–State Relations & Federal Challenges", description: "Legislative, administrative and financial relations and federal tensions.", links: [{rel: evidence_for, to: gsp.pol.0083}, {rel: evidence_for, to: gsp.pol.0089}], status: approved}
+- {id: gsm.two.0008, level: 3, kind: theme, home: gsm.two.0006, label: "Fiscal Federalism", description: "Tax devolution, Finance Commission and GST.", links: [{rel: evidence_for, to: gsp.eco.0033}, {rel: evidence_for, to: gsp.pol.0113}, {rel: evidence_for, to: gsp.pol.0116}], status: approved}
+- {id: gsm.two.0009, level: 3, kind: theme, home: gsm.two.0006, label: "Devolution to Local Bodies", description: "Panchayats, municipalities and funds, functions and functionaries.", links: [{rel: evidence_for, to: gsp.pol.0098}], status: approved}
+- {id: gsm.two.0010, level: 3, kind: theme, home: gsm.two.0006, label: "Panchayat Raj & Local Bodies in Karnataka", description: "Panchayats and urban local bodies of Karnataka.", links: [{rel: evidence_for, to: gsp.pol.0135}, {rel: evidence_for, to: gsp.pol.0136}], exam_tags: {set: [kpsc.kas.mains.gs2]}, status: approved}
+
+- {id: gsm.two.0011, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Separation of Powers & Dispute Redressal", official_no: "GS2.3", syllabus_text: "Separation of powers between various organs dispute redressal mechanisms and institutions.", description: "Official syllabus line GS2.3.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0012, level: 3, kind: theme, home: gsm.two.0011, label: "Separation of Powers & Checks and Balances", description: "Relations between legislature, executive and judiciary.", links: [{rel: evidence_for, to: gsp.pol.0075}], status: approved}
+- {id: gsm.two.0013, level: 3, kind: theme, home: gsm.two.0011, label: "Dispute Redressal Mechanisms", description: "Tribunals, ADR, inter-state councils and water tribunals.", links: [{rel: evidence_for, to: gsp.pol.0076}, {rel: evidence_for, to: gsp.pol.0077}, {rel: evidence_for, to: gsp.pol.0087}], status: approved}
+
+- {id: gsm.two.0014, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Comparison with Other Constitutions", official_no: "GS2.4", syllabus_text: "Comparison of the Indian constitutional scheme with that of other countries", description: "Official syllabus line GS2.4.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0015, level: 3, kind: theme, home: gsm.two.0014, label: "Borrowed Features & Comparative Constitutions", description: "Comparison with the UK, USA and other constitutions.", links: [{rel: evidence_for, to: gsp.pol.0013}], status: approved}
+
+- {id: gsm.two.0016, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Parliament & State Legislatures", official_no: "GS2.5", syllabus_text: "Parliament and State Legislatures - structure, functioning, conduct of business, powers & privileges and issues arising out of these.", description: "Official syllabus line GS2.5.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0017, level: 3, kind: theme, home: gsm.two.0016, label: "Structure & Functioning of Parliament", description: "Houses, sessions, legislative procedure and committees.", links: [{rel: evidence_for, to: gsp.pol.0057}], status: approved}
+- {id: gsm.two.0018, level: 3, kind: theme, home: gsm.two.0016, label: "State Legislatures", description: "Composition, functioning and issues of state legislatures.", links: [{rel: evidence_for, to: gsp.pol.0081}, {rel: evidence_for, to: gsp.pol.0134}], status: approved}
+- {id: gsm.two.0019, level: 3, kind: theme, home: gsm.two.0016, label: "Privileges & Issues of Legislatures", description: "Privileges, productivity and decline of deliberation.", links: [{rel: evidence_for, to: gsp.pol.0067}], status: approved}
+
+- {id: gsm.two.0020, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Executive, Judiciary & Pressure Groups", official_no: "GS2.6", syllabus_text: "Structure, organization and functioning of the Executive and the Judiciary-Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.", description: "Official syllabus line GS2.6.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0021, level: 3, kind: theme, home: gsm.two.0020, label: "Union and State Executive", description: "President, Prime Minister, Governor and Chief Minister.", links: [{rel: evidence_for, to: gsp.pol.0050}, {rel: evidence_for, to: gsp.pol.0078}], status: approved}
+- {id: gsm.two.0022, level: 3, kind: theme, home: gsm.two.0020, label: "Judiciary", description: "Supreme Court, High Courts, judicial appointments and reforms.", links: [{rel: evidence_for, to: gsp.pol.0069}], status: approved}
+- {id: gsm.two.0023, level: 3, kind: theme, home: gsm.two.0020, label: "Pressure Groups & Associations", description: "Role of pressure groups and associations in the polity.", links: [{rel: evidence_for, to: gsp.pol.0108}], status: approved}
+
+- {id: gsm.two.0024, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Representation of People's Act", official_no: "GS2.7", syllabus_text: "Salient features of the Representation of People's Act.", description: "Official syllabus line GS2.7.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0025, level: 3, kind: theme, home: gsm.two.0024, label: "Representation of the People Acts & Electoral Reforms", description: "Elections, disqualification and electoral reforms.", links: [{rel: evidence_for, to: gsp.pol.0104}], status: approved}
+
+- {id: gsm.two.0026, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Constitutional Posts & Bodies", official_no: "GS2.8", syllabus_text: "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.", description: "Official syllabus line GS2.8.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0027, level: 3, kind: theme, home: gsm.two.0026, label: "Constitutional Bodies", description: "Election Commission, UPSC, Finance Commission, CAG and national commissions.", links: [{rel: evidence_for, to: gsp.pol.0110}], status: approved}
+
+- {id: gsm.two.0028, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Statutory, Regulatory & Quasi-Judicial Bodies", official_no: "GS2.9", syllabus_text: "Statutory, regulatory and various quasi-judicial bodies", description: "Official syllabus line GS2.9.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0029, level: 3, kind: theme, home: gsm.two.0028, label: "Roles, Autonomy & Reform of Bodies", description: "NHRC, Lokpal, CVC, regulators and tribunals.", links: [{rel: evidence_for, to: gsp.pol.0117}], status: approved}
+- {id: gsm.two.0030, level: 3, kind: theme, home: gsm.two.0028, label: "Karnataka State Bodies", description: "Karnataka Lokayukta, KPSC and state commissions.", links: [{rel: evidence_for, to: gsp.pol.0137}, {rel: evidence_for, to: gsp.pol.0138}, {rel: evidence_for, to: gsp.pol.0139}], exam_tags: {set: [kpsc.kas.mains.gs2]}, status: approved}
+
+- {id: gsm.two.0031, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Government Policies & Interventions", official_no: "GS2.10", syllabus_text: "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.", description: "Official syllabus line GS2.10.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0032, level: 3, kind: theme, home: gsm.two.0031, label: "Policy Design & Implementation Issues", description: "Gaps in design, targeting and delivery of public policy.", links: [{rel: evidence_for, to: gsp.pol.0131}], status: approved}
+
+- {id: gsm.two.0033, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Development Processes: NGOs, SHGs & Stakeholders", official_no: "GS2.11", syllabus_text: "Development processes and the development industry- the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders", description: "Official syllabus line GS2.11.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0034, level: 3, kind: theme, home: gsm.two.0033, label: "NGOs, SHGs & Civil Society", description: "Role of NGOs, self-help groups and civil society in development.", links: [{rel: evidence_for, to: gsp.eco.0072}], status: approved}
+
+- {id: gsm.two.0035, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Welfare Schemes for Vulnerable Sections", official_no: "GS2.12", syllabus_text: "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.", description: "Official syllabus line GS2.12.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0036, level: 3, kind: theme, home: gsm.two.0035, label: "Welfare Schemes & Their Performance", description: "Schemes for SCs, STs, OBCs, minorities, women, children, the disabled and the elderly.", links: [{rel: evidence_for, to: gsp.soc.0029}, {rel: evidence_for, to: gsp.soc.0021}, {rel: evidence_for, to: gsp.soc.0026}], status: approved}
+- {id: gsm.two.0037, level: 3, kind: theme, home: gsm.two.0035, label: "Laws, Institutions & Bodies for Vulnerable Sections", description: "Protective laws and commissions.", links: [{rel: evidence_for, to: gsp.pol.0036}, {rel: evidence_for, to: gsp.pol.0115}], status: approved}
+- {id: gsm.two.0038, level: 3, kind: theme, home: gsm.two.0035, label: "Welfare Schemes of Karnataka", description: "Guarantee schemes and social welfare in Karnataka.", links: [{rel: evidence_for, to: gsp.eco.0083}, {rel: evidence_for, to: gsp.soc.0047}], exam_tags: {set: [kpsc.kas.mains.gs2]}, status: approved}
+
+- {id: gsm.two.0039, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Social Sector: Health, Education & Human Resources", official_no: "GS2.13", syllabus_text: "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.", description: "Official syllabus line GS2.13.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0040, level: 3, kind: theme, home: gsm.two.0039, label: "Health", description: "Health policy, financing and health indicators.", links: [{rel: evidence_for, to: gsp.soc.0040}, {rel: evidence_for, to: gsp.sci.0029}], status: approved}
+- {id: gsm.two.0041, level: 3, kind: theme, home: gsm.two.0039, label: "Education", description: "Education policy, school and higher education.", links: [{rel: evidence_for, to: gsp.soc.0039}], status: approved}
+- {id: gsm.two.0042, level: 3, kind: theme, home: gsm.two.0039, label: "Human Resource Development", description: "Skilling and employment of human resources.", links: [{rel: evidence_for, to: gsp.eco.0008}], status: approved}
+
+- {id: gsm.two.0043, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Poverty & Hunger", official_no: "GS2.14", syllabus_text: "Issues relating to poverty and hunger.", description: "Official syllabus line GS2.14.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0044, level: 3, kind: theme, home: gsm.two.0043, label: "Poverty", description: "Measurement and causes of poverty and anti-poverty programmes.", links: [{rel: evidence_for, to: gsp.eco.0007}, {rel: evidence_for, to: gsp.eco.0070}], status: approved}
+- {id: gsm.two.0045, level: 3, kind: theme, home: gsm.two.0043, label: "Hunger & Malnutrition", description: "Hunger, malnutrition and food security.", links: [{rel: evidence_for, to: gsp.soc.0041}, {rel: evidence_for, to: gsp.eco.0042}], status: approved}
+
+- {id: gsm.two.0046, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Governance, Transparency & E-Governance", official_no: "GS2.15", syllabus_text: "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.", description: "Official syllabus line GS2.15.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0047, level: 3, kind: theme, home: gsm.two.0046, label: "Good Governance", description: "Principles of good governance and administrative reforms.", links: [{rel: evidence_for, to: gsp.pol.0125}], status: approved}
+- {id: gsm.two.0048, level: 3, kind: theme, home: gsm.two.0046, label: "Transparency & Accountability", description: "RTI, citizen's charters and social audit.", links: [{rel: evidence_for, to: gsp.pol.0126}], status: approved}
+- {id: gsm.two.0049, level: 3, kind: theme, home: gsm.two.0046, label: "E-Governance: Models, Successes & Limits", description: "Digital governance, its applications and limits.", links: [{rel: evidence_for, to: gsp.pol.0129}], status: approved}
+- {id: gsm.two.0050, level: 3, kind: theme, home: gsm.two.0046, label: "Governance & E-Governance in Karnataka", description: "Sakala, Bhoomi and other Karnataka initiatives.", links: [{rel: evidence_for, to: gsp.pol.0140}, {rel: evidence_for, to: gsp.pol.0143}], exam_tags: {set: [kpsc.kas.mains.gs2]}, status: approved}
+
+- {id: gsm.two.0051, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Role of Civil Services in a Democracy", official_no: "GS2.16", syllabus_text: "Role of civil services in a democracy.", description: "Official syllabus line GS2.16.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0052, level: 3, kind: theme, home: gsm.two.0051, label: "Civil Services: Role & Reforms", description: "Neutrality, lateral entry and civil service reforms.", links: [{rel: evidence_for, to: gsp.pol.0130}], status: approved}
+- {id: gsm.two.0053, level: 3, kind: theme, home: gsm.two.0051, label: "Public Administration Concepts", description: "Public and private administration, New Public Administration, development administration and welfare administration (KAS GS2 Section III).", links: [{rel: evidence_for, to: gsp.pol.0124}], exam_tags: {set: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0054, level: 4, kind: dimension, home: gsm.two.0053, label: "New Public Administration and New Public Management", status: approved}
+- {id: gsm.two.0055, level: 4, kind: dimension, home: gsm.two.0053, label: "Development Administration", status: approved}
+- {id: gsm.two.0056, level: 4, kind: dimension, home: gsm.two.0053, label: "Formal and Informal Organisation", status: approved}
+- {id: gsm.two.0057, level: 3, kind: theme, home: gsm.two.0051, label: "Management Concepts & Tools", description: "Organisational behaviour, functional management, leadership and management tools (KAS GS2 Section III).", links: [{rel: evidence_for, to: gsp.rsn.0030}], exam_tags: {set: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0058, level: 4, kind: dimension, home: gsm.two.0057, label: "Leadership and Motivation", status: approved}
+- {id: gsm.two.0059, level: 4, kind: dimension, home: gsm.two.0057, label: "PERT and CPM", status: approved}
+- {id: gsm.two.0060, level: 4, kind: dimension, home: gsm.two.0057, label: "SWOT Analysis and PDCA Cycle", status: approved}
+- {id: gsm.two.0061, level: 4, kind: dimension, home: gsm.two.0057, label: "Delegation, Centralisation and Decentralisation", status: approved}
+
+- {id: gsm.two.0062, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "India and its Neighbourhood", official_no: "GS2.17", syllabus_text: "India and its neighborhood- relations.", description: "Official syllabus line GS2.17.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0063, level: 3, kind: theme, home: gsm.two.0062, label: "India and its Neighbours", description: "Relations with Pakistan, China and other neighbours.", links: [{rel: evidence_for, to: gsp.irl.0006}], status: approved}
+
+- {id: gsm.two.0064, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Bilateral, Regional & Global Groupings", official_no: "GS2.18", syllabus_text: "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests", description: "Official syllabus line GS2.18.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0065, level: 3, kind: theme, home: gsm.two.0064, label: "Bilateral Relations with Major Powers & Regions", description: "Ties with the USA, Russia, Europe, Japan and world regions.", links: [{rel: evidence_for, to: gsp.irl.0013}, {rel: evidence_for, to: gsp.irl.0018}], status: approved}
+- {id: gsm.two.0066, level: 3, kind: theme, home: gsm.two.0064, label: "Regional & Global Groupings", description: "G20, BRICS, SCO, Quad, SAARC, BIMSTEC and others.", links: [{rel: evidence_for, to: gsp.irl.0030}], status: approved}
+- {id: gsm.two.0067, level: 3, kind: theme, home: gsm.two.0064, label: "Trade & Strategic Agreements", description: "Trade, defence and connectivity agreements.", links: [{rel: evidence_for, to: gsp.eco.0062}], status: approved}
+
+- {id: gsm.two.0068, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "Policies of Developed & Developing Countries; Diaspora", official_no: "GS2.19", syllabus_text: "Effect of policies and politics of developed and developing countries on India's interests, Indian diaspora.", description: "Official syllabus line GS2.19.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0069, level: 3, kind: theme, home: gsm.two.0068, label: "Effects of Foreign Policies on India", description: "Tariffs, sanctions, migration rules and conflicts affecting India.", links: [{rel: evidence_for, to: gsp.irl.0035}], status: approved}
+- {id: gsm.two.0070, level: 3, kind: theme, home: gsm.two.0068, label: "Indian Diaspora", description: "Diaspora and its role.", links: [{rel: evidence_for, to: gsp.irl.0042}], status: approved}
+
+- {id: gsm.two.0071, level: 2, kind: syllabus_line, home: gsm.two.0001, label: "International Institutions, Agencies & Fora", official_no: "GS2.20", syllabus_text: "Important International institutions, agencies and fora- their structure, mandate.", description: "Official syllabus line GS2.20.", exam_tags: {add: [kpsc.kas.mains.gs2]}, status: approved}
+- {id: gsm.two.0072, level: 3, kind: theme, home: gsm.two.0071, label: "United Nations & Its Agencies", description: "UN organs, reform and specialised agencies.", links: [{rel: evidence_for, to: gsp.irl.0024}], status: approved}
+- {id: gsm.two.0073, level: 3, kind: theme, home: gsm.two.0071, label: "Global Economic Institutions", description: "IMF, World Bank, WTO and development banks.", links: [{rel: evidence_for, to: gsp.eco.0063}], status: approved}
+

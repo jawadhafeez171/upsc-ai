@@ -1,0 +1,51 @@
+{
+  "$comment": "Output format for one current affairs write-up. Passed to the model as a structured-output schema, so the reply always has this shape; pipelines/checks/writeup.py then checks content (quotes, numbers, IDs, lengths). Keep the two in step.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["story_id", "headline", "digest", "why_it_matters", "background", "background_nodes", "claims",
+               "mcqs", "mains_angles", "tags", "exams", "fact_changes"],
+  "properties": {
+    "story_id": {"type": "string"},
+    "headline": {"type": "string", "description": "Our own headline, under 15 words."},
+    "digest": {"type": "string", "description": "120-180 words in our own words: what happened, key numbers, who implements it."},
+    "why_it_matters": {"type": "string", "description": "Up to 80 words: why an aspirant should care, which syllabus area."},
+    "background": {"type": "string", "description": "Up to 100 words, written only from the descriptions of background_nodes. Empty if none fit."},
+    "background_nodes": {"type": "array", "items": {"type": "string"}, "description": "Graph node IDs whose descriptions the background uses."},
+    "claims": {
+      "type": "array",
+      "description": "Each key fact in the digest, with a word-for-word quote from the source that proves it.",
+      "items": {"type": "object", "additionalProperties": false, "required": ["text", "quote"],
+                "properties": {"text": {"type": "string"}, "quote": {"type": "string"}}}
+    },
+    "mcqs": {
+      "type": "array",
+      "description": "0-2 Prelims-style MCQs, only for high-relevance stories. The answer must be provable from proof_quote.",
+      "items": {"type": "object", "additionalProperties": false,
+                "required": ["stem", "options", "answer", "explanation", "proof_quote"],
+                "properties": {"stem": {"type": "string"},
+                               "options": {"type": "array", "items": {"type": "string"}},
+                               "answer": {"type": "integer", "enum": [0, 1, 2, 3]},
+                               "explanation": {"type": "string"},
+                               "proof_quote": {"type": "string"}}}
+    },
+    "mains_angles": {
+      "type": "array",
+      "description": "GS Mains (or Anthropology Paper II) syllabus lines this story is evidence for, each with 2-5 short points.",
+      "items": {"type": "object", "additionalProperties": false, "required": ["line", "points"],
+                "properties": {"line": {"type": "string"}, "points": {"type": "array", "items": {"type": "string"}}}}
+    },
+    "tags": {
+      "type": "object", "additionalProperties": false, "required": ["primary", "secondary"],
+      "properties": {"primary": {"type": "string", "description": "One topic/subtopic node ID (level 3-4)."},
+                     "secondary": {"type": "array", "items": {"type": "string"}, "description": "Up to 4 more node IDs."}}
+    },
+    "exams": {"type": "array", "items": {"type": "string", "enum": ["upsc", "kas", "kpsc_other", "epfo", "capf", "teaching"]}},
+    "fact_changes": {
+      "type": "array",
+      "description": "Key facts this story changes, for the live knowledge base (reviewed before going live).",
+      "items": {"type": "object", "additionalProperties": false, "required": ["node", "fact", "old", "new", "quote"],
+                "properties": {"node": {"type": "string"}, "fact": {"type": "string"}, "old": {"type": "string"},
+                               "new": {"type": "string"}, "quote": {"type": "string"}}}
+    }
+  }
+}

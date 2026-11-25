@@ -1,0 +1,54 @@
+# Entities for International Relations – India & its Neighbours. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.7101, level: 5, entity_type: concept, home: gsp.irl.0007, label: "Kashmir Issue", description: "Dispute since 1947 over Jammu and Kashmir; Article 370 revoked in 2019."}
+- {id: ent.evt.7101, level: 5, entity_type: event, home: gsp.irl.0007, label: "Lahore Declaration (1999)", description: "Agreement signed by Vajpayee and Nawaz Sharif during the Lahore bus diplomacy."}
+- {id: ent.evt.7102, level: 5, entity_type: event, home: gsp.irl.0007, label: "Kargil War (1999)", aliases: ["Operation Vijay"], description: "Conflict after Pakistani intrusion in Kargil; Operation Vijay."}
+- {id: ent.evt.7103, level: 5, entity_type: event, home: gsp.irl.0007, label: "Agra Summit (2001)", description: "Vajpayee–Musharraf summit that ended without agreement."}
+- {id: ent.evt.7104, level: 5, entity_type: event, home: gsp.irl.0007, label: "Mumbai Attacks (2008)", aliases: ["26/11"], description: "26/11 terror attack by Lashkar-e-Taiba.", also_in: [gsp.sec.0008]}
+- {id: ent.evt.7105, level: 5, entity_type: event, home: gsp.irl.0007, label: "Uri and Balakot Strikes", aliases: ["Surgical Strikes", "Balakot Airstrike"], description: "Surgical strikes (2016) after Uri and airstrike on Balakot (2019) after Pulwama.", also_in: [gsp.sec.0012]}
+- {id: ent.evt.7106, level: 5, entity_type: event, home: gsp.irl.0007, label: "Pahalgam Attack and Operation Sindoor (2025)", aliases: ["Operation Sindoor", "Pahalgam Attack"], description: "Terror attack on 22 April 2025 followed by Indian strikes in May; India held the Indus Waters Treaty in abeyance.", also_in: [gsp.sec.0008, gsp.sec.0012]}
+- {id: ent.con.7102, level: 5, entity_type: concept, home: gsp.irl.0007, label: "Kartarpur Corridor", description: "Visa-free corridor to Gurdwara Darbar Sahib in Pakistan, opened in 2019."}
+- {id: ent.con.7103, level: 5, entity_type: concept, home: gsp.irl.0007, label: "Sir Creek Dispute", description: "Disputed estuary on the Gujarat–Sindh border."}
+- {id: ent.con.7104, level: 5, entity_type: concept, home: gsp.irl.0007, label: "Siachen Dispute", aliases: ["Operation Meghdoot"], description: "Dispute over the Siachen Glacier; India took control in 1984 (Operation Meghdoot)."}
+- {id: ent.evt.7201, level: 5, entity_type: event, home: gsp.irl.0008, label: "Sino-Indian War (1962)", aliases: ["1962 War"], description: "Border war with China in Aksai Chin and NEFA."}
+- {id: ent.con.7105, level: 5, entity_type: concept, home: gsp.irl.0008, label: "India–China Boundary Dispute", aliases: ["Aksai Chin"], description: "Disputes in the western (Aksai Chin), middle and eastern (Arunachal) sectors."}
+- {id: ent.evt.7202, level: 5, entity_type: event, home: gsp.irl.0008, label: "Doklam Standoff (2017)", description: "73-day standoff near the Bhutan–China–India trijunction."}
+- {id: ent.evt.7203, level: 5, entity_type: event, home: gsp.irl.0008, label: "Galwan Clash (2020)", description: "Clash in Ladakh in June 2020; first deaths on the border since 1975."}
+- {id: ent.evt.7204, level: 5, entity_type: event, home: gsp.irl.0008, label: "October 2024 Patrolling Agreement", aliases: ["Depsang", "Demchok"], description: "Agreement on patrolling at Depsang and Demchok; ties normalised in steps after it."}
+- {id: ent.con.7106, level: 5, entity_type: concept, home: gsp.irl.0008, label: "Special Representatives Mechanism", description: "Talks on the boundary question between special representatives since 2003."}
+- {id: ent.con.7107, level: 5, entity_type: concept, home: gsp.irl.0008, label: "String of Pearls", description: "Term for China's ports and bases around the Indian Ocean."}
+- {id: ent.con.7108, level: 5, entity_type: concept, home: gsp.irl.0008, label: "Belt and Road Initiative", aliases: ["BRI", "CPEC"], description: "China's connectivity project (2013); India opposes CPEC through Pakistan-occupied Kashmir."}
+- {id: ent.con.7109, level: 5, entity_type: concept, home: gsp.irl.0008, label: "Tibet and the Dalai Lama", description: "Tibetan refugees in India since 1959 and the succession question."}
+- {id: ent.con.7110, level: 5, entity_type: concept, home: gsp.irl.0008, label: "Brahmaputra Dams", aliases: ["Medog Dam"], description: "Chinese dams on the Yarlung Tsangpo, including the Medog project."}
+- {id: ent.con.7111, level: 5, entity_type: concept, home: gsp.irl.0008, label: "India–China Trade Deficit", description: "India's large trade deficit with China."}
+- {id: ent.con.7112, level: 5, entity_type: concept, home: gsp.irl.0009, label: "India–Nepal Treaty of Peace and Friendship (1950)", description: "Treaty allowing open borders and national treatment."}
+- {id: ent.con.7113, level: 5, entity_type: concept, home: gsp.irl.0009, label: "Kalapani–Lipulekh Dispute", aliases: ["Lipulekh", "Kalapani"], description: "Border dispute; Nepal issued a new map in 2020."}
+- {id: ent.con.7114, level: 5, entity_type: concept, home: gsp.irl.0009, label: "Mahakali Treaty (1996)", aliases: ["Pancheshwar"], description: "India–Nepal treaty on the Mahakali river, including the Pancheshwar project."}
+- {id: ent.con.7115, level: 5, entity_type: concept, home: gsp.irl.0009, label: "India–Bhutan Friendship Treaty", description: "Treaty of 1949, revised in 2007."}
+- {id: ent.con.7116, level: 5, entity_type: concept, home: gsp.irl.0009, label: "Bhutan Hydropower Projects", aliases: ["Mangdechhu", "Chukha"], description: "Chukha, Tala, Mangdechhu and Punatsangchhu projects with India."}
+- {id: ent.con.7117, level: 5, entity_type: concept, home: gsp.irl.0009, label: "Gelephu Mindfulness City", description: "Bhutan's planned economic zone on the Assam border."}
+- {id: ent.con.7118, level: 5, entity_type: concept, home: gsp.irl.0009, label: "Gorkha Recruitment", description: "Recruitment of Nepali Gorkhas in the Indian Army under a 1947 agreement; Agnipath dispute."}
+- {id: ent.con.7119, level: 5, entity_type: concept, home: gsp.irl.0010, label: "Land Boundary Agreement (2015)", aliases: ["LBA", "Enclave Exchange"], description: "India–Bangladesh exchange of enclaves under the 1974 agreement."}
+- {id: ent.con.7120, level: 5, entity_type: concept, home: gsp.irl.0010, label: "Ganga Water Treaty (1996)", aliases: ["Farakka"], description: "30-year India–Bangladesh treaty on Farakka water sharing; it expires in December 2026, with Bangladesh seeking a minimum-flow guarantee in any renewal."}
+- {id: ent.con.7121, level: 5, entity_type: concept, home: gsp.irl.0010, label: "Teesta Water Dispute", description: "Unsettled India–Bangladesh water-sharing issue."}
+- {id: ent.con.7122, level: 5, entity_type: concept, home: gsp.irl.0010, label: "India–Bangladesh Maritime Boundary", description: "Settled by the Permanent Court of Arbitration in 2014.", also_in: [gsp.irl.0041]}
+- {id: ent.con.7123, level: 5, entity_type: concept, home: gsp.irl.0010, label: "Rohingya Crisis", aliases: ["Rohingya"], description: "Exodus of Rohingya from Myanmar since 2017."}
+- {id: ent.con.7124, level: 5, entity_type: concept, home: gsp.irl.0010, label: "Kaladan Multimodal Project", aliases: ["Sittwe Port"], description: "Link from Kolkata to Mizoram through Myanmar's Sittwe port."}
+- {id: ent.con.7125, level: 5, entity_type: concept, home: gsp.irl.0010, label: "India–Myanmar–Thailand Trilateral Highway", description: "Highway from Moreh in Manipur to Mae Sot in Thailand."}
+- {id: ent.con.7126, level: 5, entity_type: concept, home: gsp.irl.0010, label: "Free Movement Regime", aliases: ["FMR"], description: "Visa-free movement across the India–Myanmar border; India decided to scrap it in 2024.", also_in: [gsp.sec.0016]}
+- {id: ent.evt.7301, level: 5, entity_type: event, home: gsp.irl.0010, label: "Political Change in Bangladesh (2024)", description: "Sheikh Hasina was removed in August 2024 and took refuge in India."}
+- {id: ent.evt.7302, level: 5, entity_type: event, home: gsp.irl.0011, label: "India–Sri Lanka Accord (1987)", aliases: ["IPKF", "13th Amendment of Sri Lanka"], description: "Rajiv Gandhi–Jayewardene accord; led to the 13th Amendment and the IPKF."}
+- {id: ent.con.7127, level: 5, entity_type: concept, home: gsp.irl.0011, label: "Katchatheevu", description: "Island ceded to Sri Lanka by a 1974 agreement; fishermen's issue."}
+- {id: ent.con.7128, level: 5, entity_type: concept, home: gsp.irl.0011, label: "Sri Lanka Economic Crisis (2022)", description: "Debt crisis in which India gave about $4 billion in aid."}
+- {id: ent.con.7129, level: 5, entity_type: concept, home: gsp.irl.0011, label: "Hambantota Port", description: "Sri Lankan port leased to China in 2017."}
+- {id: ent.evt.7303, level: 5, entity_type: event, home: gsp.irl.0011, label: "Operation Cactus (1988)", description: "Indian military help to stop a coup in the Maldives."}
+- {id: ent.con.7130, level: 5, entity_type: concept, home: gsp.irl.0011, label: "India Out Campaign", description: "Maldivian campaign against Indian military presence; Indian troops replaced by civilians in 2024."}
+- {id: ent.con.7131, level: 5, entity_type: concept, home: gsp.irl.0011, label: "Fishermen Issue", description: "Arrest of Indian fishermen in the Palk Strait; bottom trawling."}
+- {id: ent.con.7132, level: 5, entity_type: concept, home: gsp.irl.0012, label: "Taliban Rule in Afghanistan", description: "Taliban return in August 2021 and India's cautious engagement."}
+- {id: ent.con.7133, level: 5, entity_type: concept, home: gsp.irl.0012, label: "Indian Projects in Afghanistan", aliases: ["Salma Dam", "Afghan-India Friendship Dam"], description: "Salma Dam, Zaranj–Delaram road and the Afghan Parliament building."}
+- {id: ent.evt.7304, level: 5, entity_type: event, home: gsp.irl.0012, label: "India–Central Asia Summit", description: "First summit held virtually in January 2022."}
+- {id: ent.con.7134, level: 5, entity_type: concept, home: gsp.irl.0012, label: "Chabahar Port", description: "Iranian port developed by India; 10-year operating deal signed in 2024; the US withdrew its sanctions waiver in 2025.", also_in: [gsp.irl.0019]}
+- {id: ent.con.7135, level: 5, entity_type: concept, home: gsp.irl.0012, label: "INSTC", aliases: ["International North-South Transport Corridor"], description: "International North–South Transport Corridor linking India, Iran, Russia and Central Asia.", also_in: [gsp.irl.0015]}
+- {id: ent.con.7136, level: 5, entity_type: concept, home: gsp.irl.0012, label: "Ashgabat Agreement", description: "Transit agreement for a corridor between Central Asia and the Gulf; India joined in 2018."}

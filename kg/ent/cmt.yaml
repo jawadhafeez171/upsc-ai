@@ -1,0 +1,28 @@
+# Entities: Committees and commissions (entity_type: committee).
+map: ent
+subject: cmt
+nodes:
+- {id: ent.cmt.0001, level: 5, entity_type: committee, home: gsp.pol.0100, label: "Balwant Rai Mehta Committee (1957)", description: "Recommended three-tier Panchayati Raj ('democratic decentralisation')."}
+- {id: ent.cmt.0002, level: 5, entity_type: committee, home: gsp.pol.0100, label: "Ashok Mehta Committee (1977)", description: "Recommended a two-tier Panchayati Raj system."}
+- {id: ent.cmt.0003, level: 5, entity_type: committee, home: gsp.pol.0100, label: "G.V.K. Rao Committee (1985)", description: "Reviewed rural development and Panchayati Raj administrative arrangements."}
+- {id: ent.cmt.0004, level: 5, entity_type: committee, home: gsp.pol.0100, label: "L.M. Singhvi Committee (1986)", description: "Recommended constitutional recognition for Panchayati Raj institutions."}
+- {id: ent.cmt.0005, level: 5, entity_type: committee, home: gsp.pol.0088, label: "Sarkaria Commission (1983)", description: "Reviewed Centre–State relations; recommended a permanent Inter-State Council."}
+- {id: ent.cmt.0006, level: 5, entity_type: committee, home: gsp.pol.0088, label: "Punchhi Commission (2007)", description: "Second commission on Centre–State relations."}
+- {id: ent.cmt.0007, level: 5, entity_type: committee, home: gsp.pol.0043, label: "Swaran Singh Committee (1976)", description: "Recommended adding Fundamental Duties to the Constitution."}
+- {id: ent.cmt.0008, level: 5, entity_type: committee, home: gsp.pol.0125, label: "Second Administrative Reforms Commission (2005)", aliases: [2nd ARC], description: "Chaired by Veerappa Moily; submitted 15 reports on governance reform."}
+- {id: ent.cmt.0009, level: 5, entity_type: committee, home: gsp.pol.0109, label: "Dinesh Goswami Committee (1990)", description: "Committee on electoral reforms."}
+- {id: ent.cmt.0010, level: 5, entity_type: committee, home: gsp.pol.0109, label: "Indrajit Gupta Committee (1998)", description: "Committee on state funding of elections."}
+- {id: ent.cmt.0011, level: 5, entity_type: committee, home: gsp.pol.0022, label: "States Reorganisation Commission (1953)", aliases: [Fazl Ali Commission], description: "Recommended reorganisation of States, largely on linguistic lines.", also_in: [gsp.his.0154]}
+- {id: ent.cmt.0012, level: 5, entity_type: committee, home: gsp.pol.0135, label: "Ramesh Kumar Committee", description: "Recommended the amendments to Karnataka's Panchayat Raj law."}
+- {id: ent.cmt.0013, level: 5, entity_type: committee, home: gsp.pol.0139, label: "Havanur Commission", aliases: [First Karnataka Backward Classes Commission], description: "First Karnataka Backward Classes Commission, chaired by L.G. Havanur.", also_in: [gsp.his.0203, gsp.soc.0044]}
+- {id: ent.cmt.0014, level: 5, entity_type: committee, home: gsp.pol.0137, label: "P.C. Hota Committee", description: "Recommended reforms to KPSC recruitment."}
+- {id: ent.cmt.0015, level: 5, entity_type: committee, home: gsp.pol.0141, label: "KARC-1", aliases: [Karnataka Administrative Reforms Commission, Harnahalli Ramaswamy Commission], description: "First Karnataka Administrative Reforms Commission, chaired by Harnahalli Ramaswamy."}
+- {id: ent.cmt.0016, level: 5, entity_type: committee, home: gsp.pol.0141, label: "KARC-2", aliases: [Second Karnataka Administrative Reforms Commission, T.M. Vijay Bhaskar Commission], description: "Second Karnataka Administrative Reforms Commission, chaired by T.M. Vijay Bhaskar."}
+# --- added: remaining Polity subtopics ---
+- {id: ent.cmt.0017, level: 5, entity_type: committee, home: gsp.pol.0066, label: "Public Accounts Committee", aliases: [PAC], description: "Examines the CAG's audit reports; 22 members (15 Lok Sabha, 7 Rajya Sabha); chaired by an opposition member by convention."}
+- {id: ent.cmt.0018, level: 5, entity_type: committee, home: gsp.pol.0066, label: "Estimates Committee", description: "Suggests economies in expenditure; 30 members, all from the Lok Sabha."}
+- {id: ent.cmt.0019, level: 5, entity_type: committee, home: gsp.pol.0066, label: "Committee on Public Undertakings", aliases: [COPU], description: "Examines reports and accounts of public sector undertakings; 22 members."}
+- {id: ent.cmt.0020, level: 5, entity_type: committee, home: gsp.pol.0066, label: "Departmentally Related Standing Committees", aliases: [DRSCs], description: "Ministry-wise committees set up in 1993 to scrutinise demands for grants and Bills."}
+- {id: ent.cmt.0021, level: 5, entity_type: committee, home: gsp.pol.0068, label: "Committee on Subordinate Legislation", description: "Examines whether delegated rule-making powers are exercised within limits."}
+- {id: ent.cmt.0022, level: 5, entity_type: committee, home: gsp.pol.0130, label: "Kothari Committee (1976)", description: "Recommended the three-stage Civil Services Examination."}
+- {id: ent.cmt.0023, level: 5, entity_type: committee, home: gsp.pol.0130, label: "Baswan Committee (2016)", description: "Reviewed the scheme of the Civil Services Examination."}

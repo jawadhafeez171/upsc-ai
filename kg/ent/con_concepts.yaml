@@ -1,0 +1,58 @@
+# Entities: Concepts and doctrines (entity_type: concept).
+map: ent
+subject: con
+nodes:
+- {id: ent.con.0001, level: 5, entity_type: concept, home: gsp.pol.0025, label: "Doctrine of Eclipse", description: "A pre-constitutional law inconsistent with a Fundamental Right becomes dormant, not dead."}
+- {id: ent.con.0002, level: 5, entity_type: concept, home: gsp.pol.0025, label: "Doctrine of Severability", description: "Only the part of a law that violates a Fundamental Right is void, if it can be separated."}
+- {id: ent.con.0003, level: 5, entity_type: concept, home: gsp.pol.0035, label: "Habeas Corpus", description: "Writ to produce a detained person before the court."}
+- {id: ent.con.0004, level: 5, entity_type: concept, home: gsp.pol.0035, label: "Mandamus", description: "Writ commanding a public authority to perform its legal duty."}
+- {id: ent.con.0005, level: 5, entity_type: concept, home: gsp.pol.0035, label: "Prohibition", description: "Writ by a higher court forbidding a lower court or tribunal from exceeding its jurisdiction."}
+- {id: ent.con.0006, level: 5, entity_type: concept, home: gsp.pol.0035, label: "Certiorari", description: "Writ to quash an order already passed by a lower court or tribunal."}
+- {id: ent.con.0007, level: 5, entity_type: concept, home: gsp.pol.0035, label: "Quo Warranto", description: "Writ asking by what authority a person holds a public office."}
+- {id: ent.con.0008, level: 5, entity_type: concept, home: gsp.pol.0053, label: "Pocket Veto", description: "The President keeps a Bill pending indefinitely without assent or return."}
+- {id: ent.con.0009, level: 5, entity_type: concept, home: gsp.pol.0059, label: "Office of Profit", description: "Holding a government office of profit disqualifies a legislator unless exempted by law."}
+- {id: ent.con.0010, level: 5, entity_type: concept, home: gsp.pol.0061, label: "Question Hour", description: "First hour of a sitting, for members' questions to ministers."}
+- {id: ent.con.0011, level: 5, entity_type: concept, home: gsp.pol.0061, label: "Zero Hour", description: "Informal device to raise urgent matters, after Question Hour; not in the Rules of Procedure."}
+- {id: ent.con.0012, level: 5, entity_type: concept, home: gsp.pol.0065, label: "Cut Motions", description: "Motions to reduce a demand for grants: policy cut, economy cut, token cut."}
+- {id: ent.con.0013, level: 5, entity_type: concept, home: gsp.pol.0065, label: "Vote on Account", description: "Advance grant for part of the year, pending passage of the full budget."}
+- {id: ent.con.0014, level: 5, entity_type: concept, home: gsp.pol.0055, label: "Collective Responsibility", also_in: [gsp.pol.0016], description: "The Council of Ministers is collectively responsible to the Lok Sabha (Article 75(3))."}
+- {id: ent.con.0015, level: 5, entity_type: concept, home: gsp.pol.0060, label: "Pro tem Speaker", description: "Temporary presiding officer who administers oaths before the Speaker is elected."}
+- {id: ent.con.0016, level: 5, entity_type: concept, home: gsp.pol.0036, label: "Creamy Layer", description: "Better-off members of backward classes excluded from reservation benefits.", also_in: [gsp.soc.0032]}
+- {id: ent.con.0017, level: 5, entity_type: concept, home: gsp.pol.0109, label: "NOTA", aliases: [None of the Above], description: "Ballot option to reject all candidates, introduced following a 2013 Supreme Court judgment."}
+- {id: ent.con.0018, level: 5, entity_type: concept, home: gsp.pol.0109, label: "VVPAT", aliases: [Voter Verifiable Paper Audit Trail], description: "Printer attached to an EVM that lets the voter verify the vote cast."}
+- {id: ent.con.0019, level: 5, entity_type: concept, home: gsp.pol.0109, label: "Model Code of Conduct", description: "Election Commission guidelines for parties and candidates during elections."}
+# --- added: remaining Polity subtopics ---
+- {id: ent.con.0020, level: 5, entity_type: concept, home: gsp.pol.0006, label: "Dyarchy", description: "Division of provincial subjects into 'transferred' and 'reserved' under the 1919 Act."}
+- {id: ent.con.0021, level: 5, entity_type: concept, home: gsp.pol.0007, label: "Provincial Autonomy", description: "The 1935 Act abolished dyarchy in the provinces and gave them autonomy."}
+- {id: ent.con.0022, level: 5, entity_type: concept, home: gsp.pol.0007, label: "All-India Federation (proposed, 1935)", description: "Federation of provinces and princely states proposed by the 1935 Act; never came into being."}
+- {id: ent.con.0023, level: 5, entity_type: concept, home: gsp.pol.0014, label: "Source: British Constitution", description: "Parliamentary government, rule of law, single citizenship, cabinet system, prerogative writs, bicameralism."}
+- {id: ent.con.0024, level: 5, entity_type: concept, home: gsp.pol.0014, label: "Source: US Constitution", description: "Fundamental Rights, judicial review, independent judiciary, impeachment of the President, removal of judges."}
+- {id: ent.con.0025, level: 5, entity_type: concept, home: gsp.pol.0014, label: "Source: Irish Constitution", description: "Directive Principles, nomination to Rajya Sabha, method of electing the President."}
+- {id: ent.con.0026, level: 5, entity_type: concept, home: gsp.pol.0014, label: "Source: Canadian Constitution", description: "Federation with a strong Centre, residuary powers with the Centre, Governors appointed by the Centre."}
+- {id: ent.con.0027, level: 5, entity_type: concept, home: gsp.pol.0014, label: "Source: Australian Constitution", description: "Concurrent List, freedom of trade and commerce, joint sitting of Parliament."}
+- {id: ent.con.0028, level: 5, entity_type: concept, home: gsp.pol.0014, label: "Source: Weimar Constitution (Germany)", description: "Suspension of Fundamental Rights during an emergency."}
+- {id: ent.con.0029, level: 5, entity_type: concept, home: gsp.pol.0014, label: "Source: Soviet Constitution (USSR)", description: "Fundamental Duties; ideal of justice (social, economic, political) in the Preamble."}
+- {id: ent.con.0030, level: 5, entity_type: concept, home: gsp.pol.0014, label: "Source: French Constitution", description: "Republic; ideals of liberty, equality and fraternity in the Preamble."}
+- {id: ent.con.0031, level: 5, entity_type: concept, home: gsp.pol.0015, label: "Single Citizenship", description: "One citizenship for the whole country; a unitary feature."}
+- {id: ent.con.0032, level: 5, entity_type: concept, home: gsp.pol.0015, label: "Integrated Judiciary", description: "A single hierarchy of courts for both Union and State laws; a unitary feature."}
+- {id: ent.con.0033, level: 5, entity_type: concept, home: gsp.pol.0013, label: "Blend of Rigidity and Flexibility", description: "Some provisions amendable by simple majority, others need special majority and State ratification."}
+- {id: ent.con.0034, level: 5, entity_type: concept, home: gsp.pol.0016, label: "Nominal and Real Executive", description: "The President is the nominal head; the Prime Minister and Council of Ministers are the real executive."}
+- {id: ent.con.0035, level: 5, entity_type: concept, home: gsp.pol.0016, label: "Presidential System", description: "Executive separate from and not accountable to the legislature (e.g. USA); contrasted with India's system."}
+- {id: ent.con.0036, level: 5, entity_type: concept, home: gsp.pol.0018, label: "Sovereign", description: "India is neither a dependency nor a dominion of any other nation."}
+- {id: ent.con.0037, level: 5, entity_type: concept, home: gsp.pol.0018, label: "Socialist", description: "Added by the 42nd Amendment; democratic socialism with a mixed economy."}
+- {id: ent.con.0038, level: 5, entity_type: concept, home: gsp.pol.0018, label: "Secular", description: "Added by the 42nd Amendment; equal respect for all religions."}
+- {id: ent.con.0039, level: 5, entity_type: concept, home: gsp.pol.0018, label: "Democratic", description: "Popular sovereignty; political and social-economic democracy."}
+- {id: ent.con.0040, level: 5, entity_type: concept, home: gsp.pol.0018, label: "Republic", description: "Head of State is elected, not hereditary."}
+- {id: ent.con.0041, level: 5, entity_type: concept, home: gsp.pol.0018, label: "Justice (social, economic, political)", description: "Ideal of justice in the Preamble."}
+- {id: ent.con.0042, level: 5, entity_type: concept, home: gsp.pol.0018, label: "Liberty", description: "Liberty of thought, expression, belief, faith and worship."}
+- {id: ent.con.0043, level: 5, entity_type: concept, home: gsp.pol.0018, label: "Equality", description: "Equality of status and of opportunity."}
+- {id: ent.con.0044, level: 5, entity_type: concept, home: gsp.pol.0018, label: "Fraternity", description: "Assuring the dignity of the individual and the unity and integrity of the Nation."}
+- {id: ent.con.0045, level: 5, entity_type: concept, home: gsp.pol.0108, label: "National Party", description: "Party recognised by the Election Commission as national under the Symbols Order criteria."}
+- {id: ent.con.0046, level: 5, entity_type: concept, home: gsp.pol.0108, label: "State Party", description: "Party recognised by the Election Commission in a particular State."}
+- {id: ent.con.0047, level: 5, entity_type: concept, home: gsp.pol.0108, label: "Pressure Groups", description: "Organised groups that influence policy without contesting elections."}
+- {id: ent.con.0048, level: 5, entity_type: concept, home: gsp.pol.0130, label: "Lateral Entry", description: "Recruitment of domain specialists into senior government posts from outside the civil services."}
+- {id: ent.con.0049, level: 5, entity_type: concept, home: gsp.pol.0130, label: "Generalist vs Specialist Debate", description: "Debate on whether senior posts should be held by generalist administrators or domain specialists."}
+- {id: ent.con.0050, level: 5, entity_type: concept, home: gsp.pol.0131, label: "JAM Trinity", aliases: [Jan Dhan-Aadhaar-Mobile], description: "Jan Dhan accounts, Aadhaar and mobile numbers combined for direct benefit delivery.", also_in: [gsp.eco.0023]}
+- {id: ent.con.0051, level: 5, entity_type: concept, home: gsp.pol.0131, label: "Outcome Budget", description: "Links budget allocations to measurable outputs and outcomes.", also_in: [gsp.eco.0028]}
+- {id: ent.con.0052, level: 5, entity_type: concept, home: gsp.pol.0133, also_in: [gsp.map.0025], label: "Revenue Divisions of Karnataka", aliases: [Bengaluru Division, Mysuru Division, Belagavi Division, Kalaburagi Division], description: "Four revenue divisions, each headed by a Regional Commissioner."}
+- {id: ent.con.0053, level: 5, entity_type: concept, home: gsp.pol.0133, label: "Hobli", description: "Revenue unit between the taluk and the village, headed by a Revenue Inspector."}

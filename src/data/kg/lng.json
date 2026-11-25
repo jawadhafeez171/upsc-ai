@@ -1,0 +1,1970 @@
+{
+ "map": "lng",
+ "schema": "kg/SCHEMA.md",
+ "roots": [
+  "lng.eng.0001",
+  "lng.kan.0001"
+ ],
+ "count": 50,
+ "nodes": {
+  "lng.eng.0001": {
+   "id": "lng.eng.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "General English",
+   "aliases": [
+    "English",
+    "English Language"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "English grammar, vocabulary, verbal ability, and comprehension and writing.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "lng.eng.0002",
+    "lng.eng.0011",
+    "lng.eng.0018",
+    "lng.eng.0023"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0002": {
+   "id": "lng.eng.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "English Grammar",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Parts of speech, tenses, agreement, voice, narration and sentence structure.",
+   "home": "lng.eng.0001",
+   "ancestors": [
+    "lng.eng.0001"
+   ],
+   "children": [
+    "lng.eng.0003",
+    "lng.eng.0004",
+    "lng.eng.0005",
+    "lng.eng.0006",
+    "lng.eng.0007",
+    "lng.eng.0008",
+    "lng.eng.0009",
+    "lng.eng.0010"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0003": {
+   "id": "lng.eng.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Parts of Speech",
+   "aliases": [
+    "Parts of Speech in English"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Nouns, pronouns, adjectives, verbs, adverbs, prepositions, conjunctions and interjections.",
+   "home": "lng.eng.0002",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0002"
+   ],
+   "children": [
+    "ent.con.7651",
+    "ent.con.7652",
+    "ent.con.7653",
+    "ent.con.7654",
+    "ent.con.7655"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0004": {
+   "id": "lng.eng.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Tenses",
+   "aliases": [
+    "English Tenses"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Twelve tenses and their uses.",
+   "home": "lng.eng.0002",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0002"
+   ],
+   "children": [
+    "ent.con.7656"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0005": {
+   "id": "lng.eng.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Subject–Verb Agreement",
+   "aliases": [
+    "Concord"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Rules of agreement between subject and verb.",
+   "home": "lng.eng.0002",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0006": {
+   "id": "lng.eng.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "Active & Passive Voice",
+   "aliases": [
+    "Voice"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Changing sentences from active to passive voice.",
+   "home": "lng.eng.0002",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0007": {
+   "id": "lng.eng.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Direct & Indirect Speech",
+   "aliases": [
+    "Narration",
+    "Reported Speech"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Reporting statements, questions and commands.",
+   "home": "lng.eng.0002",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0008": {
+   "id": "lng.eng.0008",
+   "level": 3,
+   "kind": "topic",
+   "label": "Modals, Conditionals & Non-Finites",
+   "aliases": [
+    "Modals",
+    "Conditionals",
+    "Gerund"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Modal verbs, if-clauses, gerunds, infinitives and participles.",
+   "home": "lng.eng.0002",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0002"
+   ],
+   "children": [
+    "ent.con.7657"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0009": {
+   "id": "lng.eng.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Sentences, Clauses & Question Tags",
+   "aliases": [
+    "Question Tags",
+    "Clauses"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Simple, compound and complex sentences; clauses; question tags.",
+   "home": "lng.eng.0002",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0010": {
+   "id": "lng.eng.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Punctuation",
+   "aliases": [
+    "Punctuation Marks"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Use of full stop, comma, apostrophe and other marks.",
+   "home": "lng.eng.0002",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0011": {
+   "id": "lng.eng.0011",
+   "level": 2,
+   "kind": "area",
+   "label": "English Vocabulary",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Synonyms, antonyms, one-word substitutes, idioms, phrasal verbs and spelling.",
+   "home": "lng.eng.0001",
+   "ancestors": [
+    "lng.eng.0001"
+   ],
+   "children": [
+    "lng.eng.0012",
+    "lng.eng.0013",
+    "lng.eng.0014",
+    "lng.eng.0015",
+    "lng.eng.0016",
+    "lng.eng.0017"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0012": {
+   "id": "lng.eng.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Synonyms & Antonyms",
+   "aliases": [
+    "Synonyms",
+    "Antonyms"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Words of similar and opposite meaning.",
+   "home": "lng.eng.0011",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0013": {
+   "id": "lng.eng.0013",
+   "level": 3,
+   "kind": "topic",
+   "label": "One-Word Substitution",
+   "aliases": [
+    "One Word Substitutes"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Single words for phrases, such as philanthropist and omnipotent.",
+   "home": "lng.eng.0011",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0014": {
+   "id": "lng.eng.0014",
+   "level": 3,
+   "kind": "topic",
+   "label": "Idioms & Phrases",
+   "aliases": [
+    "Idioms"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Meanings of common idioms and phrases.",
+   "home": "lng.eng.0011",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0015": {
+   "id": "lng.eng.0015",
+   "level": 3,
+   "kind": "topic",
+   "label": "Phrasal Verbs",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Verb and particle combinations such as give up and look after.",
+   "home": "lng.eng.0011",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0016": {
+   "id": "lng.eng.0016",
+   "level": 3,
+   "kind": "topic",
+   "label": "Spelling & Confusable Words",
+   "aliases": [
+    "Homophones",
+    "Spelling"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Commonly misspelt words, homophones and confusables.",
+   "home": "lng.eng.0011",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0017": {
+   "id": "lng.eng.0017",
+   "level": 3,
+   "kind": "topic",
+   "label": "Foreign Words & Phrases",
+   "aliases": [
+    "Foreign Phrases"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Latin and French phrases used in English, such as ad hoc and bona fide.",
+   "home": "lng.eng.0011",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0018": {
+   "id": "lng.eng.0018",
+   "level": 2,
+   "kind": "area",
+   "label": "Verbal Ability",
+   "aliases": [
+    "Verbal Aptitude"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Error spotting, sentence improvement, cloze tests, para jumbles and sentence completion.",
+   "home": "lng.eng.0001",
+   "ancestors": [
+    "lng.eng.0001"
+   ],
+   "children": [
+    "lng.eng.0019",
+    "lng.eng.0020",
+    "lng.eng.0021",
+    "lng.eng.0022"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0019": {
+   "id": "lng.eng.0019",
+   "level": 3,
+   "kind": "topic",
+   "label": "Error Spotting",
+   "aliases": [
+    "Spotting Errors",
+    "Sentence Correction"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Finding the grammatical error in a sentence.",
+   "home": "lng.eng.0018",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0018"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0020": {
+   "id": "lng.eng.0020",
+   "level": 3,
+   "kind": "topic",
+   "label": "Sentence Improvement",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Replacing a part of a sentence with the correct form.",
+   "home": "lng.eng.0018",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0018"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0021": {
+   "id": "lng.eng.0021",
+   "level": 3,
+   "kind": "topic",
+   "label": "Fill in the Blanks & Cloze Test",
+   "aliases": [
+    "Cloze Test"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Choosing words for blanks in sentences and passages.",
+   "home": "lng.eng.0018",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0018"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0022": {
+   "id": "lng.eng.0022",
+   "level": 3,
+   "kind": "topic",
+   "label": "Para Jumbles & Sentence Arrangement",
+   "aliases": [
+    "Para Jumbles",
+    "Sentence Rearrangement"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Arranging sentences or parts into a meaningful order.",
+   "home": "lng.eng.0018",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0018"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0023": {
+   "id": "lng.eng.0023",
+   "level": 2,
+   "kind": "area",
+   "label": "English Comprehension & Writing",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Comprehension, précis, letters, essays and communication skills.",
+   "home": "lng.eng.0001",
+   "ancestors": [
+    "lng.eng.0001"
+   ],
+   "children": [
+    "lng.eng.0024",
+    "lng.eng.0025",
+    "lng.eng.0026"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "gsp.rsn.0029",
+    "gsp.rsn.0031",
+    "tch.ssp.0014"
+   ],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0024": {
+   "id": "lng.eng.0024",
+   "level": 3,
+   "kind": "topic",
+   "label": "Précis Writing",
+   "aliases": [
+    "Precis"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Summarising a passage in fewer words.",
+   "home": "lng.eng.0023",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0023"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0025": {
+   "id": "lng.eng.0025",
+   "level": 3,
+   "kind": "topic",
+   "label": "Letter, Email & Report Writing",
+   "aliases": [
+    "Letter Writing"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Formal and informal letters, emails and reports.",
+   "home": "lng.eng.0023",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0023"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0026": {
+   "id": "lng.eng.0026",
+   "level": 3,
+   "kind": "topic",
+   "label": "Essay & Paragraph Writing",
+   "aliases": [
+    "Essay Writing"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Structure and style of essays and paragraphs.",
+   "home": "lng.eng.0023",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0023"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0001": {
+   "id": "lng.kan.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "General Kannada",
+   "aliases": [
+    "Kannada",
+    "ಸಾಮಾನ್ಯ ಕನ್ನಡ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Kannada grammar, vocabulary and usage, comprehension and writing, and links to Kannada literature.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "lng.kan.0002",
+    "lng.kan.0011",
+    "lng.kan.0017",
+    "lng.kan.0022"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0002": {
+   "id": "lng.kan.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Kannada Grammar",
+   "aliases": [
+    "ಕನ್ನಡ ವ್ಯಾಕರಣ",
+    "Vyakarana"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Alphabet, sandhi, samasa, vibhakti, parts of speech, tense, voice and prosody.",
+   "home": "lng.kan.0001",
+   "ancestors": [
+    "lng.kan.0001"
+   ],
+   "children": [
+    "lng.kan.0003",
+    "lng.kan.0004",
+    "lng.kan.0005",
+    "lng.kan.0006",
+    "lng.kan.0007",
+    "lng.kan.0008",
+    "lng.kan.0009",
+    "lng.kan.0010"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0003": {
+   "id": "lng.kan.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Kannada Alphabet",
+   "aliases": [
+    "ವರ್ಣಮಾಲೆ",
+    "Varnamale"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Vowels, consonants and yogavahakas of the Kannada script.",
+   "home": "lng.kan.0002",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0002"
+   ],
+   "children": [
+    "ent.con.7601",
+    "ent.con.7602",
+    "ent.con.7603"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0004": {
+   "id": "lng.kan.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Sandhi",
+   "aliases": [
+    "ಸಂಧಿ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Joining of sounds in Kannada and Sanskrit words.",
+   "home": "lng.kan.0002",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0002"
+   ],
+   "children": [
+    "ent.con.7604",
+    "ent.con.7605",
+    "ent.con.7606"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0005": {
+   "id": "lng.kan.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Samasa",
+   "aliases": [
+    "ಸಮಾಸ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Compound words and their types.",
+   "home": "lng.kan.0002",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0002"
+   ],
+   "children": [
+    "ent.con.7607"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0006": {
+   "id": "lng.kan.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "Vibhakti & Pratyaya",
+   "aliases": [
+    "ವಿಭಕ್ತಿ",
+    "ಪ್ರತ್ಯಯ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Case endings and suffixes.",
+   "home": "lng.kan.0002",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0002"
+   ],
+   "children": [
+    "ent.con.7608",
+    "ent.con.7609"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0007": {
+   "id": "lng.kan.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Nouns, Pronouns & Avyayas",
+   "aliases": [
+    "ನಾಮಪದ",
+    "ಸರ್ವನಾಮ",
+    "ಅವ್ಯಯ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Kinds of nouns, pronouns and indeclinables.",
+   "home": "lng.kan.0002",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0002"
+   ],
+   "children": [
+    "ent.con.7610",
+    "ent.con.7611"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0008": {
+   "id": "lng.kan.0008",
+   "level": 3,
+   "kind": "topic",
+   "label": "Verbs, Tense & Voice",
+   "aliases": [
+    "ಕ್ರಿಯಾಪದ",
+    "ಕಾಲ",
+    "ಪ್ರಯೋಗ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Verbs, tenses and active, passive and impersonal voice.",
+   "home": "lng.kan.0002",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0002"
+   ],
+   "children": [
+    "ent.con.7612",
+    "ent.con.7613"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0009": {
+   "id": "lng.kan.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Chandassu & Alankara",
+   "aliases": [
+    "ಛಂದಸ್ಸು",
+    "ಅಲಂಕಾರ",
+    "Prosody"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Prosody and figures of speech.",
+   "home": "lng.kan.0002",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0002"
+   ],
+   "children": [
+    "ent.con.7614",
+    "ent.con.7615",
+    "ent.con.7616"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0010": {
+   "id": "lng.kan.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Punctuation & Sentence Structure",
+   "aliases": [
+    "ಲೇಖನ ಚಿಹ್ನೆಗಳು",
+    "ವಾಕ್ಯ ರಚನೆ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Punctuation marks and kinds of sentences in Kannada.",
+   "home": "lng.kan.0002",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0011": {
+   "id": "lng.kan.0011",
+   "level": 2,
+   "kind": "area",
+   "label": "Kannada Vocabulary & Usage",
+   "aliases": [
+    "ಶಬ್ದಕೋಶ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Word origins, meanings, proverbs, idioms and correct usage.",
+   "home": "lng.kan.0001",
+   "ancestors": [
+    "lng.kan.0001"
+   ],
+   "children": [
+    "lng.kan.0012",
+    "lng.kan.0013",
+    "lng.kan.0014",
+    "lng.kan.0015",
+    "lng.kan.0016"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0012": {
+   "id": "lng.kan.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Tatsama, Tadbhava & Loanwords",
+   "aliases": [
+    "ತತ್ಸಮ",
+    "ತದ್ಭವ",
+    "ಅನ್ಯದೇಶ್ಯ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Sanskrit words, their Kannada forms and words from other languages.",
+   "home": "lng.kan.0011",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0011"
+   ],
+   "children": [
+    "ent.con.7617",
+    "ent.con.7618"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0013": {
+   "id": "lng.kan.0013",
+   "level": 3,
+   "kind": "topic",
+   "label": "Synonyms, Antonyms & Homonyms",
+   "aliases": [
+    "ಸಮಾನಾರ್ಥಕ",
+    "ವಿರುದ್ಧಾರ್ಥಕ",
+    "ನಾನಾರ್ಥಕ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Words of same, opposite and multiple meanings.",
+   "home": "lng.kan.0011",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0014": {
+   "id": "lng.kan.0014",
+   "level": 3,
+   "kind": "topic",
+   "label": "Proverbs & Idioms",
+   "aliases": [
+    "ಗಾದೆಗಳು",
+    "ನುಡಿಗಟ್ಟು"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Gaadegalu and nudigattugalu and their meanings.",
+   "home": "lng.kan.0011",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0015": {
+   "id": "lng.kan.0015",
+   "level": 3,
+   "kind": "topic",
+   "label": "Dvirukti & Jodunudi",
+   "aliases": [
+    "ದ್ವಿರುಕ್ತಿ",
+    "ಜೋಡುನುಡಿ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Repeated words and paired words.",
+   "home": "lng.kan.0011",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0016": {
+   "id": "lng.kan.0016",
+   "level": 3,
+   "kind": "topic",
+   "label": "Correct Usage & Spelling",
+   "aliases": [
+    "ತಪ್ಪು-ಒಪ್ಪು",
+    "Kannada Spelling"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Common spelling errors and correct forms.",
+   "home": "lng.kan.0011",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0017": {
+   "id": "lng.kan.0017",
+   "level": 2,
+   "kind": "area",
+   "label": "Kannada Comprehension & Writing",
+   "aliases": [
+    "ಗ್ರಹಿಕೆ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Comprehension, précis, letters, essays, translation and communication.",
+   "home": "lng.kan.0001",
+   "ancestors": [
+    "lng.kan.0001"
+   ],
+   "children": [
+    "lng.kan.0018",
+    "lng.kan.0019",
+    "lng.kan.0020",
+    "lng.kan.0021"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0018": {
+   "id": "lng.kan.0018",
+   "level": 3,
+   "kind": "topic",
+   "label": "Kannada Comprehension",
+   "aliases": [
+    "ಗದ್ಯ ಗ್ರಹಿಕೆ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Understanding passages in Kannada.",
+   "home": "lng.kan.0017",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0019": {
+   "id": "lng.kan.0019",
+   "level": 3,
+   "kind": "topic",
+   "label": "Precis Writing in Kannada",
+   "aliases": [
+    "ಸಾರಾಂಶ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Summarising a passage.",
+   "home": "lng.kan.0017",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0020": {
+   "id": "lng.kan.0020",
+   "level": 3,
+   "kind": "topic",
+   "label": "Letter & Essay Writing in Kannada",
+   "aliases": [
+    "ಪತ್ರ ಲೇಖನ",
+    "ಪ್ರಬಂಧ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Formal letters and essays.",
+   "home": "lng.kan.0017",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0021": {
+   "id": "lng.kan.0021",
+   "level": 3,
+   "kind": "topic",
+   "label": "Translation: English ↔ Kannada",
+   "aliases": [
+    "ಭಾಷಾಂತರ",
+    "Translation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Principles of translation between Kannada and English.",
+   "home": "lng.kan.0017",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0022": {
+   "id": "lng.kan.0022",
+   "level": 2,
+   "kind": "area",
+   "label": "Kannada Literature for Language Papers",
+   "aliases": [
+    "ಕನ್ನಡ ಸಾಹಿತ್ಯ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Poets, titles, works and awards asked in General Kannada; shared with Art & Culture.",
+   "home": "lng.kan.0001",
+   "ancestors": [
+    "lng.kan.0001"
+   ],
+   "children": [
+    "lng.kan.0023",
+    "lng.kan.0024"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "gsp.art.0067"
+   ],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0023": {
+   "id": "lng.kan.0023",
+   "level": 3,
+   "kind": "topic",
+   "label": "Pen Names & Titles of Kannada Writers",
+   "aliases": [
+    "ಕಾವ್ಯನಾಮ",
+    "ಬಿರುದು"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Kavyanama and birudu of poets and writers.",
+   "home": "lng.kan.0022",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0022"
+   ],
+   "children": [
+    "ent.con.7619",
+    "ent.con.7620"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0024": {
+   "id": "lng.kan.0024",
+   "level": 3,
+   "kind": "topic",
+   "label": "Periods of Kannada Literature",
+   "aliases": [
+    "ಕನ್ನಡ ಸಾಹಿತ್ಯ ಚರಿತ್ರೆ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Pre-Pampa, Pampa, Basava, Kumaravyasa, Navodaya, Navya, Bandaya and Dalita periods.",
+   "home": "lng.kan.0022",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0022"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  }
+ }
+}

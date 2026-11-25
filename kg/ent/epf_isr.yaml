@@ -1,0 +1,7 @@
+# Entities for EPFO – Insurance. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.7823, level: 5, entity_type: concept, home: epf.isr.0003, label: "Nationalisation of Insurance", aliases: ["LIC", "GIC"], description: "Life insurance nationalised in 1956 (LIC) and general insurance in 1972 (GIC)."}
+- {id: ent.con.7824, level: 5, entity_type: concept, home: epf.isr.0004, label: "Principles of Insurance Contracts", aliases: ["Subrogation", "Indemnity"], description: "Utmost good faith, insurable interest, indemnity, subrogation, contribution, proximate cause and loss mitigation."}
+- {id: ent.law.7618, level: 5, entity_type: law, home: epf.isr.0009, label: "Sabka Bima Sabki Raksha Act, 2025", aliases: ["Insurance Laws Amendment 2025", "100% FDI in Insurance"], description: "Amendment of insurance laws that raised the FDI limit in insurance from 74% to 100% and amended the Insurance, LIC and IRDA Acts."}

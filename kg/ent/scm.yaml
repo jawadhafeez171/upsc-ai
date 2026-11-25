@@ -1,0 +1,18 @@
+# Entities: Schemes and government platforms (entity_type: scheme).
+map: ent
+subject: scm
+nodes:
+- {id: ent.scm.0001, level: 5, entity_type: scheme, home: gsp.pol.0144, label: "Bhoomi", description: "Karnataka's computerised land records system (RTC / Pahani)."}
+- {id: ent.scm.0002, level: 5, entity_type: scheme, home: gsp.pol.0144, label: "Khajane II", description: "Karnataka's integrated financial management and treasury system."}
+- {id: ent.scm.0003, level: 5, entity_type: scheme, home: gsp.pol.0144, label: "e-Swathu", description: "Digital property records for rural local bodies in Karnataka."}
+- {id: ent.scm.0004, level: 5, entity_type: scheme, home: gsp.pol.0145, label: "Seva Sindhu", description: "Karnataka's single-window portal for government services."}
+- {id: ent.scm.0005, level: 5, entity_type: scheme, home: gsp.pol.0145, label: "FRUITS", aliases: [Farmer Registration and Unified Beneficiary Information System], description: "Karnataka's unified farmer database for benefits and subsidies."}
+- {id: ent.scm.0006, level: 5, entity_type: scheme, home: gsp.pol.0145, label: "Kutumba", description: "Karnataka's family-level database for welfare entitlements."}
+- {id: ent.scm.0007, level: 5, entity_type: scheme, home: gsp.pol.0129, label: "DigiLocker", description: "Government cloud platform for issuing and storing official documents."}
+- {id: ent.scm.0008, level: 5, entity_type: scheme, home: gsp.pol.0129, label: "UMANG", aliases: [Unified Mobile Application for New-age Governance], description: "Single mobile app for central and state government services."}
+- {id: ent.scm.0009, level: 5, entity_type: scheme, home: gsp.pol.0129, label: "PRAGATI", aliases: [Pro-Active Governance and Timely Implementation], description: "PM-led platform for reviewing projects and grievances."}
+- {id: ent.scm.0010, level: 5, entity_type: scheme, home: gsp.pol.0128, label: "CPGRAMS", aliases: [Centralised Public Grievance Redress and Monitoring System], description: "Online portal for public grievances to central ministries."}
+# --- added: remaining Polity subtopics ---
+- {id: ent.scm.0011, level: 5, entity_type: scheme, home: gsp.pol.0077, label: "e-Courts Project", description: "Mission Mode Project for ICT enablement of courts."}
+- {id: ent.scm.0012, level: 5, entity_type: scheme, home: gsp.pol.0130, label: "Mission Karmayogi", aliases: [National Programme for Civil Services Capacity Building], description: "Capacity-building programme for civil servants launched in 2020."}
+- {id: ent.scm.0013, level: 5, entity_type: scheme, home: gsp.pol.0131, label: "Direct Benefit Transfer", aliases: [DBT], description: "Transfer of subsidies and benefits directly to beneficiaries' bank accounts.", also_in: [gsp.pol.0129]}

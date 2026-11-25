@@ -1,0 +1,55 @@
+# Entities for Economy – Economy of Karnataka. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.rep.4801, level: 5, entity_type: report, home: gsp.eco.0075, label: "Economic Survey of Karnataka", description: "Annual review of the state economy presented with the state budget."}
+- {id: ent.con.4901, level: 5, entity_type: concept, home: gsp.eco.0075, label: "Sectoral Composition of Karnataka GSDP", description: "Services form the largest share of Karnataka's GSDP."}
+- {id: ent.con.4902, level: 5, entity_type: concept, home: gsp.eco.0075, label: "Per Capita Income of Karnataka", description: "Karnataka is among the states with the highest per capita income."}
+- {id: ent.law.4901, level: 5, entity_type: law, home: gsp.eco.0076, label: "Karnataka Fiscal Responsibility Act, 2002", aliases: ["KFRA"], description: "State fiscal rule law; caps the fiscal deficit and debt."}
+- {id: ent.con.4903, level: 5, entity_type: concept, home: gsp.eco.0076, label: "Karnataka State Budget", description: "Annual budget of Karnataka."}
+- {id: ent.con.4904, level: 5, entity_type: concept, home: gsp.eco.0076, label: "Karnataka's Share in Central Taxes", description: "Karnataka's share in devolution and its dispute over lower shares."}
+- {id: ent.ins.4901, level: 5, entity_type: institution, home: gsp.eco.0082, label: "Karnataka State Finance Commission", description: "Body that reviews finances of panchayats and municipalities in Karnataka."}
+- {id: ent.con.4905, level: 5, entity_type: concept, home: gsp.eco.0077, label: "Agricultural Problems in Karnataka", description: "Dry land, drought, small holdings, indebtedness and farmer suicides."}
+- {id: ent.scm.4901, level: 5, entity_type: scheme, home: gsp.eco.0077, label: "Krishi Bhagya", description: "Farm pond scheme for rainfed areas, launched in 2014."}
+- {id: ent.con.4906, level: 5, entity_type: concept, home: gsp.eco.0077, label: "Raitha Samparka Kendras", description: "Farmer contact centres at the hobli level."}
+- {id: ent.con.4907, level: 5, entity_type: concept, home: gsp.eco.0077, label: "Rural Markets of Karnataka", aliases: ["Santhe"], description: "APMCs, rural periodic markets (santhe) and cooperative marketing."}
+- {id: ent.ins.4902, level: 5, entity_type: institution, home: gsp.eco.0077, label: "Karnataka Agricultural Price Commission", description: "State body that recommends prices for farm produce."}
+- {id: ent.con.4908, level: 5, entity_type: concept, home: gsp.eco.0077, label: "Bhoochetana", description: "Soil health and productivity programme for rainfed areas, from 2009."}
+- {id: ent.con.4909, level: 5, entity_type: concept, home: gsp.eco.0078, label: "Karnataka Industrial Policy", description: "State policies for manufacturing, investment and jobs."}
+- {id: ent.ins.4903, level: 5, entity_type: institution, home: gsp.eco.0078, label: "KIADB", description: "Karnataka Industrial Areas Development Board, set up in 1966."}
+- {id: ent.con.4910, level: 5, entity_type: concept, home: gsp.eco.0078, label: "Beyond Bengaluru", aliases: ["Karnataka Digital Economy Mission"], description: "Policy to grow IT and startups in clusters such as Mysuru and Hubballi–Dharwad–Belagavi."}
+- {id: ent.con.4912, level: 5, entity_type: concept, home: gsp.eco.0078, label: "Karnataka Startup Policy", aliases: ["Elevate"], description: "Policy for startups, with the Elevate grant programme."}
+- {id: ent.evt.4901, level: 5, entity_type: event, home: gsp.eco.0078, label: "Invest Karnataka", aliases: ["Global Investors Meet"], description: "Global investors' meet of the state government."}
+- {id: ent.con.4913, level: 5, entity_type: concept, home: gsp.eco.0079, label: "Karnataka's Exports", description: "Software services lead; also electronics, engineering goods, coffee, silk and iron ore."}
+- {id: ent.cmt.4901, level: 5, entity_type: committee, home: gsp.eco.0081, label: "Nanjundappa Committee (2002)", aliases: ["HPCRRI"], description: "High Power Committee for Redressal of Regional Imbalances, led by D.M. Nanjundappa."}
+- {id: ent.con.4920, level: 5, entity_type: concept, home: gsp.eco.0080, label: "Namma Metro", aliases: ["Bengaluru Metro", "BMRCL"], description: "Bengaluru metro rail, run by BMRCL; first line opened in 2011."}
+- {id: ent.con.4921, level: 5, entity_type: concept, home: gsp.eco.0080, label: "Bengaluru Suburban Rail Project", aliases: ["K-RIDE"], description: "Commuter rail project for Bengaluru run by K-RIDE."}
+- {id: ent.con.4922, level: 5, entity_type: concept, home: gsp.eco.0080, label: "Kempegowda International Airport", description: "Bengaluru airport opened in 2008 under a PPP."}
+- {id: ent.con.4915, level: 5, entity_type: concept, home: gsp.eco.0081, label: "Comprehensive Composite Development Index", aliases: ["CCDI"], description: "Nanjundappa index of 35 indicators used to rank 175 taluks."}
+- {id: ent.con.4916, level: 5, entity_type: concept, home: gsp.eco.0081, label: "Backward Taluks of Karnataka", description: "114 of 175 taluks found backward: 39 most backward, 40 more backward and 35 backward."}
+- {id: ent.con.4917, level: 5, entity_type: concept, home: gsp.eco.0081, label: "Special Development Plan", aliases: ["SDP"], description: "Plan of extra spending on backward taluks recommended by the Nanjundappa Committee."}
+- {id: ent.ins.4904, level: 5, entity_type: institution, home: gsp.eco.0081, label: "Kalyana Karnataka Region Development Board", aliases: ["KKRDB", "HKRDB"], description: "Board under Article 371J for the Kalyana Karnataka region.", also_in: [gsp.pol.0134]}
+- {id: ent.ins.4905, level: 5, entity_type: institution, home: gsp.eco.0081, label: "Regional Development Boards of Karnataka", aliases: ["Malnad Area Development Board"], description: "Malnad, Bayaluseeme and Karavali development bodies."}
+- {id: ent.con.4918, level: 5, entity_type: concept, home: gsp.eco.0082, label: "Planning in Karnataka", aliases: ["Karnataka State Planning Board"], description: "Five-year and annual plans of Karnataka and the state planning body."}
+- {id: ent.con.4919, level: 5, entity_type: concept, home: gsp.eco.0082, label: "District Planning in Karnataka", description: "District planning committees and decentralised planning under the Panchayat Raj Act."}
+- {id: ent.scm.4902, level: 5, entity_type: scheme, home: gsp.eco.0084, label: "Shakti", description: "Free travel for women in state-run buses, from June 2023."}
+- {id: ent.scm.4903, level: 5, entity_type: scheme, home: gsp.eco.0084, label: "Gruha Jyothi", description: "Free electricity up to 200 units a month for homes, from 2023."}
+- {id: ent.scm.4904, level: 5, entity_type: scheme, home: gsp.eco.0084, label: "Gruha Lakshmi", description: "₹2,000 a month to women heads of families, from August 2023."}
+- {id: ent.scm.4905, level: 5, entity_type: scheme, home: gsp.eco.0084, label: "Anna Bhagya", description: "10 kg of rice a month to BPL and Antyodaya card holders; part was paid as cash for a time."}
+- {id: ent.scm.4906, level: 5, entity_type: scheme, home: gsp.eco.0084, label: "Yuva Nidhi", description: "₹3,000 a month to unemployed graduates and ₹1,500 to diploma holders, from 2024."}
+- {id: ent.scm.4907, level: 5, entity_type: scheme, home: gsp.eco.0085, label: "Ksheera Bhagya", description: "Milk to schoolchildren and anganwadi children, from 2013.", also_in: [gsp.soc.0047]}
+- {id: ent.scm.4908, level: 5, entity_type: scheme, home: gsp.eco.0085, label: "Mathru Poorna", description: "Hot meals for pregnant and nursing women at anganwadis, from 2017.", also_in: [gsp.soc.0047]}
+- {id: ent.scm.4909, level: 5, entity_type: scheme, home: gsp.eco.0085, label: "Ganga Kalyana", description: "Borewells and lift irrigation for small farmers of weaker sections."}
+- {id: ent.scm.4910, level: 5, entity_type: scheme, home: gsp.eco.0085, label: "Arivu", description: "Education loans for minority students."}
+- {id: ent.scm.4911, level: 5, entity_type: scheme, home: gsp.eco.0085, label: "Bhagyalakshmi", description: "Savings scheme for girl children of poor families, from 2006.", also_in: [gsp.soc.0047]}
+- {id: ent.scm.4912, level: 5, entity_type: scheme, home: gsp.eco.0085, label: "Vidyasiri", description: "Food and accommodation aid for students of backward classes."}
+- {id: ent.scm.4913, level: 5, entity_type: scheme, home: gsp.eco.0085, label: "Indira Canteens", description: "Low-cost meals in cities, from 2017."}
+- {id: ent.scm.4914, level: 5, entity_type: scheme, home: gsp.eco.0085, label: "Yeshasvini", description: "Cooperative health insurance for rural families, from 2003."}
+- {id: ent.scm.4915, level: 5, entity_type: scheme, home: gsp.eco.0086, label: "Stree Shakti", description: "Self-help groups of women, from 2000.", also_in: [gsp.soc.0047]}
+- {id: ent.scm.4916, level: 5, entity_type: scheme, home: gsp.eco.0086, label: "Sanjeevini – KSRLPS", aliases: ["KSRLPS"], description: "Karnataka State Rural Livelihood Promotion Society, which runs NRLM in the state."}
+- {id: ent.scm.4917, level: 5, entity_type: scheme, home: gsp.eco.0086, label: "Basava Vasati Yojana", description: "Rural housing scheme for poor families."}
+- {id: ent.ins.4906, level: 5, entity_type: institution, home: gsp.eco.0086, label: "Jala Samvardhane Yojana Sangha", aliases: ["JSYS"], description: "Society for community tank rejuvenation, with World Bank help, from 2002."}
+- {id: ent.scm.4918, level: 5, entity_type: scheme, home: gsp.eco.0086, label: "Jal Nirmal", description: "World Bank-aided rural drinking water and sanitation project."}
+- {id: ent.ins.4907, level: 5, entity_type: institution, home: gsp.eco.0086, label: "RDPR Department", aliases: ["RDPR"], description: "Rural Development and Panchayat Raj Department of Karnataka."}
+- {id: ent.scm.4919, level: 5, entity_type: scheme, home: gsp.eco.0086, label: "Arogya Karnataka", aliases: ["AB-ArK"], description: "Universal health coverage scheme of 2018, merged with Ayushman Bharat as AB-ArK."}
+- {id: ent.con.4923, level: 5, entity_type: concept, home: gsp.eco.0086, label: "Karnataka Health Systems Development and Reform Project", aliases: ["KHSDRP"], description: "World Bank-aided project to strengthen public health services."}

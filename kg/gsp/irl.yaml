@@ -1,0 +1,77 @@
+# GS Prelims map: International Relations (subject code: irl).
+# Covers UPSC GS2 International Relations and KAS GS2 Section III unit 7 (UN, international organisations, India and her neighbours).
+# Linked, not repeated: NAM, Panchsheel, wars and Cold War alliances (History); IMF, World Bank, WTO, development banks and
+# trade agreements (Economy); nuclear treaties and export-control regimes (Science & Tech); climate and biodiversity
+# conventions (Environment); borders, LoC/LAC and the Indus Waters Treaty (Geography and Mapping).
+# Internal Security keeps domestic terrorism and border management; this subject keeps global cooperation.
+
+map: gsp
+subject: irl
+nodes:
+
+- id: gsp.irl.0001
+  level: 1
+  label: "International Relations"
+  aliases: [IR, Foreign Affairs, India and the World]
+  description: "India's foreign policy, relations with neighbours, major powers and regions, the United Nations, international groupings, global issues and the Indian diaspora."
+  exam_tags: {set: [all_gs_objective]}
+  sources: ["upsc-cse-syllabus: Prelims Paper I – Current events of national and international importance", "upsc-cse-syllabus: Mains GS2 – India and its neighborhood; bilateral, regional and global groupings; effect of policies of developed and developing countries; Indian diaspora; important international institutions", "kpsc-kas-mains-syllabus-2021: GS Paper II Section III unit 7 – United Nations and Specialised Agencies, Other International Organisations, Role of Developing Countries, India and her Neighbours"]
+
+# ═════════════ FOREIGN POLICY ═════════════
+- {id: gsp.irl.0002, level: 2, home: gsp.irl.0001, label: "India's Foreign Policy", aliases: [Foreign Policy of India], description: "Principles and evolution, doctrines and regional policies, and the tools of India's diplomacy."}
+- {id: gsp.irl.0003, level: 3, home: gsp.irl.0002, label: "Principles & Evolution of Foreign Policy", aliases: [Non-Alignment], description: "Non-alignment, Panchsheel, strategic autonomy and multi-alignment.", also_in: [gsp.his.0155]}
+- {id: gsp.irl.0004, level: 3, home: gsp.irl.0002, label: "Foreign Policy Doctrines & Initiatives", aliases: [Act East Policy, Neighbourhood First], description: "Gujral Doctrine, Look East and Act East, Neighbourhood First, SAGAR and other regional policies."}
+- {id: gsp.irl.0005, level: 3, home: gsp.irl.0002, label: "Diplomacy, Soft Power & Development Partnership", aliases: [Soft Power, Development Partnership], description: "Foreign ministry, cultural diplomacy, humanitarian aid and lines of credit."}
+
+# ═════════════ NEIGHBOURS ═════════════
+- {id: gsp.irl.0006, level: 2, home: gsp.irl.0001, label: "India & its Neighbours", aliases: [India's Neighbourhood, Neighbourhood], description: "Relations with Pakistan, China, Nepal, Bhutan, Bangladesh, Myanmar, Sri Lanka, Maldives, Afghanistan and Central Asia."}
+- {id: gsp.irl.0007, level: 3, home: gsp.irl.0006, label: "India–Pakistan Relations", aliases: [India-Pakistan], description: "Partition legacy, Kashmir, wars, agreements, cross-border terrorism and water.", also_in: [gsp.his.0156]}
+- {id: gsp.irl.0008, level: 3, home: gsp.irl.0006, label: "India–China Relations", aliases: [India-China], description: "Boundary dispute, standoffs, trade, Tibet, water and China's regional presence."}
+- {id: gsp.irl.0009, level: 3, home: gsp.irl.0006, label: "India–Nepal & India–Bhutan Relations", aliases: [India-Nepal, India-Bhutan], description: "Friendship treaties, open borders, hydropower and connectivity."}
+- {id: gsp.irl.0010, level: 3, home: gsp.irl.0006, label: "India–Bangladesh & India–Myanmar Relations", aliases: [India-Bangladesh, India-Myanmar], description: "Land and maritime boundaries, rivers, migration and connectivity projects."}
+- {id: gsp.irl.0011, level: 3, home: gsp.irl.0006, label: "India–Sri Lanka & India–Maldives Relations", aliases: [India-Sri Lanka, India-Maldives], description: "Tamil question, fishermen, security, debt crises and island politics."}
+- {id: gsp.irl.0012, level: 3, home: gsp.irl.0006, label: "Afghanistan & Central Asia", aliases: [India-Afghanistan, Central Asia], description: "India's engagement with Afghanistan and the Central Asian republics."}
+
+# ═════════════ MAJOR POWERS ═════════════
+- {id: gsp.irl.0013, level: 2, home: gsp.irl.0001, label: "India & Major Powers", aliases: [Great Powers], description: "Relations with the USA, Russia, Europe, Japan and Australia."}
+- {id: gsp.irl.0014, level: 3, home: gsp.irl.0013, label: "India–USA & Canada Relations", aliases: [India-US, Indo-US Relations, India-Canada], description: "Strategic partnership with the USA (defence, technology, trade and tariffs) and relations with Canada."}
+- {id: gsp.irl.0015, level: 3, home: gsp.irl.0013, label: "India–Russia Relations", aliases: [India-Russia], description: "Special and privileged strategic partnership, defence, energy and connectivity."}
+- {id: gsp.irl.0016, level: 3, home: gsp.irl.0013, label: "India–Europe Relations", aliases: [India-EU, India-UK, India-France], description: "Relations with the European Union, the UK, France, Germany and the Nordic countries."}
+- {id: gsp.irl.0017, level: 3, home: gsp.irl.0013, label: "India–Japan, Australia & East Asia", aliases: [India-Japan, India-Australia], description: "Partnerships with Japan, South Korea, Australia and New Zealand."}
+
+# ═════════════ REGIONS ═════════════
+- {id: gsp.irl.0018, level: 2, home: gsp.irl.0001, label: "India & World Regions", aliases: [Regional Relations], description: "West Asia, Africa, Southeast Asia, Latin America and the Indian Ocean."}
+- {id: gsp.irl.0019, level: 3, home: gsp.irl.0018, label: "West Asia & the Gulf", aliases: [Middle East, India-Gulf], description: "Relations with the Gulf states, Iran and Israel, energy, diaspora and new corridors."}
+- {id: gsp.irl.0020, level: 3, home: gsp.irl.0018, label: "India–Africa Relations", aliases: [India-Africa], description: "India–Africa Forum Summits, development partnership and the African Union."}
+- {id: gsp.irl.0021, level: 3, home: gsp.irl.0018, label: "Southeast Asia & ASEAN Relations", aliases: [India-ASEAN], description: "India's ties with ASEAN and its members."}
+- {id: gsp.irl.0022, level: 3, home: gsp.irl.0018, label: "Latin America & the Caribbean", aliases: [India-Latin America], description: "Trade, minerals and diplomacy with Latin America."}
+- {id: gsp.irl.0023, level: 3, home: gsp.irl.0018, label: "Indian Ocean Region", aliases: [IOR, Indian Ocean], description: "Island states, maritime security and India's Indian Ocean policy."}
+
+# ═════════════ UNITED NATIONS ═════════════
+- {id: gsp.irl.0024, level: 2, home: gsp.irl.0001, label: "United Nations", aliases: [UN, UNO], description: "Origin and organs of the UN, reform, specialised agencies, funds and programmes, peacekeeping and disarmament."}
+- {id: gsp.irl.0025, level: 3, home: gsp.irl.0024, label: "Origin & Organs of the UN", aliases: [UN Organs], description: "UN Charter and the six principal organs."}
+- {id: gsp.irl.0026, level: 3, home: gsp.irl.0024, label: "UNSC Reform & India", aliases: [UN Reform], description: "Security Council reform, India's claim to permanent membership and India's terms."}
+- {id: gsp.irl.0027, level: 3, home: gsp.irl.0024, label: "UN Specialised Agencies", aliases: [Specialised Agencies], description: "Autonomous agencies such as WHO, ILO, FAO and UNESCO."}
+- {id: gsp.irl.0028, level: 3, home: gsp.irl.0024, label: "UN Funds, Programmes & Other Bodies", aliases: [UN Programmes], description: "UNDP, UNICEF, UNHCR, UNEP, WFP and other UN bodies."}
+- {id: gsp.irl.0029, level: 3, home: gsp.irl.0024, label: "UN Peacekeeping & Disarmament", aliases: [Peacekeeping, UN Peacekeeping], description: "Peacekeeping operations, India's contribution and UN disarmament work.", also_in: [gsp.sci.0047]}
+
+# ═════════════ GROUPINGS ═════════════
+- {id: gsp.irl.0030, level: 2, home: gsp.irl.0001, label: "International Groupings & Organisations", aliases: [International Organisations, Multilateral Groupings], description: "Global and regional groupings, security partnerships and other international bodies."}
+- {id: gsp.irl.0031, level: 3, home: gsp.irl.0030, label: "Global Groupings", description: "G20, G7, BRICS, SCO, G77, NAM and the Commonwealth.", also_in: [gsp.eco.0063]}
+- {id: gsp.irl.0032, level: 3, home: gsp.irl.0030, label: "Regional Organisations", aliases: [Regional Groupings], description: "SAARC, BIMSTEC, ASEAN, EU, AU, IORA and other regional bodies."}
+- {id: gsp.irl.0033, level: 3, home: gsp.irl.0030, label: "Security & Strategic Partnerships", aliases: [Minilaterals], description: "Alliances and minilateral groupings such as the Quad, AUKUS and I2U2.", also_in: [gsp.his.0175]}
+- {id: gsp.irl.0034, level: 3, home: gsp.irl.0030, label: "Other International Bodies", aliases: [International Bodies], description: "Interpol, the ICC, the Permanent Court of Arbitration, the Red Cross and others."}
+
+# ═════════════ GLOBAL ISSUES ═════════════
+- {id: gsp.irl.0035, level: 2, home: gsp.irl.0001, label: "Global Issues", aliases: [International Issues, World Affairs], description: "Conflicts, maritime law and the global commons, terrorism, humanitarian issues, the Global South and international law."}
+- {id: gsp.irl.0036, level: 3, home: gsp.irl.0035, label: "Global Conflicts & Hotspots", aliases: [Conflicts, Geopolitics], description: "Ongoing wars and flashpoints and India's position on them."}
+- {id: gsp.irl.0037, level: 3, home: gsp.irl.0035, label: "Law of the Sea & Global Commons", aliases: [Global Commons], description: "UNCLOS, maritime zones, the high seas, the Arctic and Antarctica."}
+- {id: gsp.irl.0038, level: 3, home: gsp.irl.0035, label: "Global Counter-Terrorism Cooperation", aliases: [Counter-Terrorism], description: "UN sanctions regimes, FATF and India's counter-terror diplomacy."}
+- {id: gsp.irl.0039, level: 3, home: gsp.irl.0035, label: "Refugees, Migration & Global Health", aliases: [Refugees, Humanitarian Issues], description: "Refugee law, migration and global health governance."}
+- {id: gsp.irl.0040, level: 3, home: gsp.irl.0035, label: "Developing Countries & the Global South", aliases: [Global South, South-South Cooperation], description: "Role of developing countries, NIEO, South–South cooperation and India's Global South leadership."}
+- {id: gsp.irl.0041, level: 3, home: gsp.irl.0035, label: "International Law & Disputes", aliases: [International Law], description: "Diplomatic law, treaties and cases involving India before international courts."}
+
+# ═════════════ DIASPORA ═════════════
+- {id: gsp.irl.0042, level: 2, home: gsp.irl.0001, label: "Indian Diaspora", aliases: [Diaspora, NRIs, PIOs], description: "The Indian diaspora, policies for overseas Indians, migration and evacuation operations."}
+- {id: gsp.irl.0043, level: 3, home: gsp.irl.0042, label: "Diaspora Policy & Overseas Indians", aliases: [Overseas Indians], description: "NRIs, PIOs, OCI, Pravasi Bharatiya Divas and migration law."}
+- {id: gsp.irl.0044, level: 3, home: gsp.irl.0042, label: "Evacuation Operations", aliases: [Evacuation Missions], description: "Operations to bring Indians home from crisis zones."}

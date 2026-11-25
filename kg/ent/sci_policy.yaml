@@ -1,0 +1,51 @@
+# Entities for Science & Technology – S&T Policy, Institutions & Achievements. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.txt.6101, level: 5, entity_type: text, home: gsp.sci.0076, label: "Scientific Policy Resolution, 1958", description: "India's first S&T policy, under Nehru."}
+- {id: ent.txt.6102, level: 5, entity_type: text, home: gsp.sci.0076, label: "Technology Policy Statement, 1983", description: "Policy on self-reliance in technology."}
+- {id: ent.txt.6103, level: 5, entity_type: text, home: gsp.sci.0076, label: "S&T Policy, 2003", description: "Policy to raise R&D spending."}
+- {id: ent.txt.6104, level: 5, entity_type: text, home: gsp.sci.0076, label: "STI Policy, 2013", aliases: ["STIP 2013"], description: "Science, Technology and Innovation Policy."}
+- {id: ent.con.6101, level: 5, entity_type: concept, home: gsp.sci.0076, label: "Draft STIP 2020", description: "Fifth national science policy draft."}
+- {id: ent.con.6102, level: 5, entity_type: concept, home: gsp.sci.0076, label: "Technology Missions", description: "Missions of the 1980s on drinking water, literacy, oilseeds, immunisation, dairy and telecom (Sam Pitroda)."}
+- {id: ent.ins.6101, level: 5, entity_type: institution, home: gsp.sci.0076, label: "Anusandhan National Research Foundation", aliases: ["ANRF", "NRF"], description: "Research funding body under the ANRF Act, 2023."}
+- {id: ent.con.6103, level: 5, entity_type: concept, home: gsp.sci.0076, label: "Gross Expenditure on R&D", aliases: ["GERD"], description: "India spends about 0.6–0.7% of GDP on R&D."}
+- {id: ent.scm.6101, level: 5, entity_type: scheme, home: gsp.sci.0076, label: "Research Development and Innovation Scheme", aliases: ["RDI Scheme"], description: "₹1 lakh crore fund for private R&D, approved in 2025."}
+- {id: ent.ins.6102, level: 5, entity_type: institution, home: gsp.sci.0077, label: "CSIR", aliases: ["Council of Scientific and Industrial Research"], description: "Council of Scientific and Industrial Research (1942), with about 37 labs."}
+- {id: ent.ins.6103, level: 5, entity_type: institution, home: gsp.sci.0077, label: "Department of Science and Technology", aliases: ["DST"], description: "Set up in 1971."}
+- {id: ent.ins.6104, level: 5, entity_type: institution, home: gsp.sci.0077, label: "Principal Scientific Adviser", aliases: ["PSA"], description: "Adviser to the government on science policy."}
+- {id: ent.ins.6105, level: 5, entity_type: institution, home: gsp.sci.0077, label: "ICMR", description: "Indian Council of Medical Research."}
+- {id: ent.ins.6106, level: 5, entity_type: institution, home: gsp.sci.0077, label: "Ministry of Earth Sciences", aliases: ["MoES", "Deep Ocean Mission", "Samudrayaan"], description: "Ministry for weather, ocean and polar science; Deep Ocean Mission."}
+- {id: ent.ins.6107, level: 5, entity_type: institution, home: gsp.sci.0077, label: "Himadri (Arctic Station)", description: "Indian Arctic research station at Ny-Alesund, Svalbard, from 2008."}
+- {id: ent.ins.6108, level: 5, entity_type: institution, home: gsp.sci.0077, label: "Indian Science Congress", description: "Annual congress of scientists, first held in 1914."}
+- {id: ent.per.6101, level: 5, entity_type: person, home: gsp.sci.0078, label: "C.V. Raman", aliases: ["National Science Day"], description: "Discovered the Raman effect; Nobel Prize in Physics 1930; National Science Day (28 February).", also_in: [gsp.gkn.0021]}
+- {id: ent.per.6102, level: 5, entity_type: person, home: gsp.sci.0078, label: "A.P.J. Abdul Kalam", aliases: ["Missile Man of India"], description: "Missile scientist and President of India (2002–07); Missile Man of India."}
+- {id: ent.per.6103, level: 5, entity_type: person, home: gsp.sci.0078, label: "Srinivasa Ramanujan", aliases: ["National Mathematics Day"], description: "Mathematician; National Mathematics Day (22 December).", also_in: [gsp.gkn.0021]}
+- {id: ent.per.6104, level: 5, entity_type: person, home: gsp.sci.0078, label: "Jagadish Chandra Bose", description: "Pioneer of radio and plant physiology; invented the crescograph."}
+- {id: ent.per.6105, level: 5, entity_type: person, home: gsp.sci.0078, label: "S. Chandrasekhar", aliases: ["Chandrasekhar Limit"], description: "Astrophysicist; Chandrasekhar limit; Nobel Prize in Physics 1983."}
+- {id: ent.per.6106, level: 5, entity_type: person, home: gsp.sci.0078, label: "Har Gobind Khorana", description: "Nobel Prize in Medicine 1968 for work on the genetic code."}
+- {id: ent.per.6107, level: 5, entity_type: person, home: gsp.sci.0078, label: "Satyendra Nath Bose", description: "Physicist; bosons and Bose–Einstein statistics are named after him."}
+- {id: ent.per.6108, level: 5, entity_type: person, home: gsp.sci.0078, label: "Meghnad Saha", description: "Astrophysicist; Saha ionisation equation."}
+- {id: ent.per.6109, level: 5, entity_type: person, home: gsp.sci.0078, label: "Venkatraman Ramakrishnan", description: "Nobel Prize in Chemistry 2009 for ribosome structure."}
+- {id: ent.per.6110, level: 5, entity_type: person, home: gsp.sci.0078, label: "Prafulla Chandra Ray", description: "Father of Indian chemistry; founded Bengal Chemicals."}
+- {id: ent.per.6111, level: 5, entity_type: person, home: gsp.sci.0078, label: "Shanti Swarup Bhatnagar", description: "First Director-General of CSIR."}
+- {id: ent.per.6112, level: 5, entity_type: person, home: gsp.sci.0078, label: "Janaki Ammal", description: "Botanist known for sugarcane breeding."}
+- {id: ent.per.6113, level: 5, entity_type: person, home: gsp.sci.0078, label: "Anna Mani", description: "Meteorologist, pioneer of weather instruments."}
+- {id: ent.per.6114, level: 5, entity_type: person, home: gsp.sci.0078, label: "Tessy Thomas", description: "Missile scientist, called the Missile Woman of India."}
+- {id: ent.per.6115, level: 5, entity_type: person, home: gsp.sci.0078, label: "Sam Pitroda", description: "Led the telecom revolution of the 1980s."}
+- {id: ent.per.6116, level: 5, entity_type: person, home: gsp.sci.0078, label: "Dr. K. Kasturirangan", description: "ISRO chairman (1994–2003) and head of the NEP 2020 drafting committee; died in 2025.", also_in: [gsp.soc.0039]}
+- {id: ent.con.6104, level: 5, entity_type: concept, home: gsp.sci.0078, label: "Rashtriya Vigyan Puraskar", aliases: ["Vigyan Ratna", "Shanti Swarup Bhatnagar Prize"], description: "National science awards started in 2024, replacing the Bhatnagar Prize."}
+- {id: ent.con.6105, level: 5, entity_type: concept, home: gsp.sci.0079, label: "S&T as an Engine of Development", description: "Role of science in growth, industry and urbanisation."}
+- {id: ent.con.6106, level: 5, entity_type: concept, home: gsp.sci.0079, label: "Science Literacy and Scientific Temper", aliases: ["Scientific Temper"], description: "Spreading scientific thinking; Article 51A(h)."}
+- {id: ent.con.6107, level: 5, entity_type: concept, home: gsp.sci.0079, label: "Knowledge Society", aliases: ["Human Capital"], description: "Human capital, education and skills as drivers of growth."}
+- {id: ent.con.6108, level: 5, entity_type: concept, home: gsp.sci.0079, label: "Appropriate Technology", aliases: ["Grassroots Innovation"], description: "Low-cost, local technology suited to rural needs (technology with a human face)."}
+- {id: ent.con.6109, level: 5, entity_type: concept, home: gsp.sci.0079, label: "Indigenous Knowledge", aliases: ["Traditional Knowledge"], description: "Traditional knowledge and its preservation."}
+- {id: ent.con.6110, level: 5, entity_type: concept, home: gsp.sci.0079, label: "Rural Connectivity and Technology", description: "Physical, electronic, knowledge and economic connectivity for villages (PURA idea)."}
+- {id: ent.con.6111, level: 5, entity_type: concept, home: gsp.sci.0080, label: "Traditional Knowledge Digital Library", aliases: ["TKDL"], description: "CSIR database (2001) to prevent biopiracy of Indian knowledge."}
+- {id: ent.con.6112, level: 5, entity_type: concept, home: gsp.sci.0080, label: "Biopiracy Cases", aliases: ["Turmeric Patent", "Basmati Patent"], description: "Turmeric, neem and basmati patents challenged by India."}
+- {id: ent.con.6113, level: 5, entity_type: concept, home: gsp.sci.0080, label: "Patent Basics", aliases: ["Section 3(d)", "Patents Act, 1970"], description: "Patents last 20 years; India's Patents Act, 1970, Section 3(d)."}
+- {id: ent.con.6114, level: 5, entity_type: concept, home: gsp.sci.0080, label: "Compulsory Licensing", description: "Allowing others to make a patented product in the public interest; Natco case (2012)."}
+- {id: ent.con.6115, level: 5, entity_type: concept, home: gsp.sci.0081, label: "Famous Inventions", aliases: ["Telephone", "Electric Bulb"], description: "Telephone (Bell), electric bulb (Edison), radio (Marconi), aeroplane (Wright brothers) and others."}
+- {id: ent.con.6116, level: 5, entity_type: concept, home: gsp.sci.0081, label: "Famous Discoveries", aliases: ["Penicillin"], description: "Penicillin (Fleming), electron (Thomson), gravity (Newton), radium (Curies) and others."}
+- {id: ent.con.6117, level: 5, entity_type: concept, home: gsp.sci.0081, label: "Nobel Prizes in Science", description: "Prizes in physics, chemistry and medicine since 1901.", also_in: [gsp.gkn.0015]}
+- {id: ent.con.6118, level: 5, entity_type: concept, home: gsp.sci.0081, label: "Fathers of Fields", description: "People called the father of a field, such as Hippocrates (medicine)."}

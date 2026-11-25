@@ -1,0 +1,32 @@
+# Teaching map: Subject Pedagogies (code ssp). Converted from the old teaching graph and checked against TET/KSET/UGC-NET syllabi.
+map: tch
+subject: ssp
+nodes:
+
+- id: tch.ssp.0001
+  level: 1
+  label: "Subject Pedagogies"
+  aliases: ["Subject-Specific Pedagogy", "Content Pedagogy"]
+  description: "Pedagogy of mathematics, science and EVS, social science and language."
+  exam_tags: {set: [teaching_school]}
+  sources: ["knowledge_graph_teaching.json v2.6.0 (converted)"]
+
+- {id: tch.ssp.0002, level: 2, home: tch.ssp.0001, label: "Pedagogy of Mathematics", description: "Nature of mathematics, geometric thinking and misconceptions."}
+- {id: tch.ssp.0003, level: 3, home: tch.ssp.0002, label: "Nature & Values of Mathematics", aliases: ["Nature of Mathematics"], description: "Inductive and deductive reasoning in mathematics."}
+- {id: tch.ssp.0004, level: 3, home: tch.ssp.0002, label: "Van Hiele Levels & Number Sense", aliases: ["Van Hiele"], description: "Levels of geometric thinking and development of number sense."}
+- {id: tch.ssp.0005, level: 3, home: tch.ssp.0002, label: "Mathematical Misconceptions & Math Anxiety", aliases: ["Math Anxiety"], description: "Common errors, fear of mathematics and remedies."}
+
+- {id: tch.ssp.0006, level: 2, home: tch.ssp.0001, label: "Pedagogy of Science & EVS", aliases: ["EVS Pedagogy"], description: "Inquiry, EVS themes and practical work."}
+- {id: tch.ssp.0007, level: 3, home: tch.ssp.0006, label: "Scientific Inquiry & Process Skills", aliases: ["Science Process Skills"], description: "Observation, hypothesis and experimentation."}
+- {id: tch.ssp.0008, level: 3, home: tch.ssp.0006, label: "EVS Themes", aliases: ["NCERT EVS Themes"], description: "NCERT EVS themes: family and friends, food, shelter, water, travel and things we make."}
+- {id: tch.ssp.0009, level: 3, home: tch.ssp.0006, label: "Laboratories, Kits & Exhibitions", aliases: ["Science Kits"], description: "Hands-on science through labs, kits and fairs."}
+
+- {id: tch.ssp.0010, level: 2, home: tch.ssp.0001, label: "Pedagogy of Social Science", description: "Nature of social science and use of sources."}
+- {id: tch.ssp.0011, level: 3, home: tch.ssp.0010, label: "Nature of Social Science Teaching", aliases: ["Source Method"], description: "Source method, critical inquiry and role play."}
+- {id: tch.ssp.0012, level: 3, home: tch.ssp.0010, label: "Sources, Maps & Timelines", aliases: ["Primary Sources"], description: "Using primary sources, maps, timelines and artefacts."}
+
+- {id: tch.ssp.0013, level: 2, home: tch.ssp.0001, label: "Pedagogy of Language", description: "Language skills, acquisition and teaching approaches."}
+- {id: tch.ssp.0014, level: 3, home: tch.ssp.0013, label: "LSRW Skills", aliases: ["Four Language Skills"], description: "Listening, speaking, reading and writing.", also_in: [lng.eng.0023]}
+- {id: tch.ssp.0015, level: 3, home: tch.ssp.0013, label: "Language Acquisition Theories", aliases: ["LAD", "Universal Grammar"], description: "Chomsky's LAD and universal grammar, and Krashen's hypotheses."}
+- {id: tch.ssp.0016, level: 3, home: tch.ssp.0013, label: "Language Teaching Approaches", aliases: ["Communicative Language Teaching", "Grammar-Translation Method"], description: "Communicative, structural, grammar-translation and direct methods."}
+

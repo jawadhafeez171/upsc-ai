@@ -1,0 +1,56 @@
+# Entities for Economy – Agriculture & Food Management. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.4401, level: 5, entity_type: concept, home: gsp.eco.0036, label: "Size of Landholdings", aliases: ["Marginal Farmers", "Agricultural Census"], description: "Marginal (below 1 ha), small (1–2 ha) and larger holdings; most Indian holdings are marginal."}
+- {id: ent.con.4402, level: 5, entity_type: concept, home: gsp.eco.0036, label: "Inverse Farm Size–Productivity Relationship", description: "Finding that small farms produce more per hectare."}
+- {id: ent.con.4403, level: 5, entity_type: concept, home: gsp.eco.0036, label: "Doubling Farmers' Income", aliases: ["Dalwai Committee"], description: "Goal announced in 2016; Ashok Dalwai Committee report."}
+- {id: ent.con.4404, level: 5, entity_type: concept, home: gsp.eco.0036, label: "Agricultural Labour", description: "Landless labourers and their wages and conditions."}
+- {id: ent.con.4405, level: 5, entity_type: concept, home: gsp.eco.0037, label: "Tenancy Reforms", description: "Regulation of rent, security of tenure and ownership for tenants."}
+- {id: ent.con.4406, level: 5, entity_type: concept, home: gsp.eco.0037, label: "Consolidation of Landholdings", description: "Merging scattered plots into compact holdings."}
+- {id: ent.scm.4401, level: 5, entity_type: scheme, home: gsp.eco.0037, label: "Digital India Land Records Modernisation Programme", aliases: ["DILRMP"], description: "Digitisation of land records, started in 2008."}
+- {id: ent.scm.4402, level: 5, entity_type: scheme, home: gsp.eco.0037, label: "SVAMITVA", description: "Property cards for rural houses using drone survey, launched in 2020."}
+- {id: ent.con.4407, level: 5, entity_type: concept, home: gsp.eco.0037, label: "Land Leasing Model Act (2016)", description: "NITI Aayog model law on agricultural land leasing."}
+- {id: ent.con.4408, level: 5, entity_type: concept, home: gsp.eco.0038, label: "High-Yielding Varieties", aliases: ["HYV Seeds"], description: "Dwarf wheat and rice varieties behind the Green Revolution.", also_in: [gsp.sci.0069]}
+- {id: ent.per.4402, level: 5, entity_type: person, home: gsp.eco.0038, label: "Norman Borlaug", description: "American agronomist who developed dwarf wheat; Nobel Peace Prize 1970."}
+- {id: ent.con.4409, level: 5, entity_type: concept, home: gsp.eco.0038, label: "Effects of the Green Revolution", description: "Higher output of wheat and rice, regional and crop imbalance, and soil and water damage."}
+- {id: ent.con.4410, level: 5, entity_type: concept, home: gsp.eco.0038, label: "Second Green Revolution", aliases: ["BGREI"], description: "Push for productivity in eastern India and rainfed areas."}
+- {id: ent.con.4411, level: 5, entity_type: concept, home: gsp.eco.0038, label: "Precision and Digital Agriculture", aliases: ["Drone Didi"], description: "Drones, sensors and data in farming; Digital Agriculture Mission (2024).", also_in: [gsp.sci.0073]}
+- {id: ent.con.4412, level: 5, entity_type: concept, home: gsp.eco.0038, label: "Natural and Organic Farming", aliases: ["Zero Budget Natural Farming"], description: "Chemical-free farming; National Mission on Natural Farming (2024).", also_in: [gsp.sci.0069]}
+- {id: ent.con.4413, level: 5, entity_type: concept, home: gsp.eco.0038, label: "GM Crops", aliases: ["Bt Cotton", "GM Mustard"], description: "Genetically modified crops; Bt cotton is the only GM crop approved for farming in India.", also_in: [gsp.sci.0059]}
+- {id: ent.scm.4403, level: 5, entity_type: scheme, home: gsp.eco.0039, label: "PM Krishi Sinchayee Yojana", aliases: ["PMKSY"], description: "Irrigation scheme (Har Khet Ko Pani, Per Drop More Crop), launched in 2015."}
+- {id: ent.con.4415, level: 5, entity_type: concept, home: gsp.eco.0039, label: "Watershed Development", aliases: ["Watershed Management"], description: "Area-based management of soil and water.", also_in: [gsp.sci.0070]}
+- {id: ent.con.4416, level: 5, entity_type: concept, home: gsp.eco.0039, label: "Dryland Farming", description: "Farming in low-rainfall areas without irrigation."}
+- {id: ent.scm.4404, level: 5, entity_type: scheme, home: gsp.eco.0039, label: "Accelerated Irrigation Benefits Programme", aliases: ["AIBP"], description: "Central help to finish big irrigation projects, from 1996."}
+- {id: ent.scm.4405, level: 5, entity_type: scheme, home: gsp.eco.0040, label: "PM-KISAN", aliases: ["PM Kisan Samman Nidhi"], description: "₹6,000 a year to farmer families in three instalments, from 2019."}
+- {id: ent.scm.4406, level: 5, entity_type: scheme, home: gsp.eco.0040, label: "PM Fasal Bima Yojana", aliases: ["PMFBY"], description: "Crop insurance scheme launched in 2016."}
+- {id: ent.scm.4407, level: 5, entity_type: scheme, home: gsp.eco.0040, label: "Kisan Credit Card", aliases: ["KCC"], description: "Short-term farm credit card, from 1998."}
+- {id: ent.scm.4408, level: 5, entity_type: scheme, home: gsp.eco.0040, label: "Soil Health Card Scheme", description: "Soil test reports to farmers, launched in 2015."}
+- {id: ent.con.4417, level: 5, entity_type: concept, home: gsp.eco.0040, label: "Interest Subvention Scheme", description: "Cheap short-term crop loans with extra relief for prompt repayment."}
+- {id: ent.ins.4401, level: 5, entity_type: institution, home: gsp.eco.0040, label: "NABARD", aliases: ["National Bank for Agriculture and Rural Development"], description: "National Bank for Agriculture and Rural Development, set up in 1982.", also_in: [gsp.eco.0072]}
+- {id: ent.con.4418, level: 5, entity_type: concept, home: gsp.eco.0040, label: "Seed and Fertiliser Policy", aliases: ["Neem-Coated Urea"], description: "Seed quality, neem-coated urea and balanced fertiliser use."}
+- {id: ent.con.4419, level: 5, entity_type: concept, home: gsp.eco.0041, label: "Minimum Support Price", aliases: ["FRP"], description: "Price announced for 22 crops plus a fair price for sugarcane."}
+- {id: ent.ins.4402, level: 5, entity_type: institution, home: gsp.eco.0041, label: "CACP", aliases: ["Commission for Agricultural Costs and Prices"], description: "Commission for Agricultural Costs and Prices, set up in 1965; recommends MSPs."}
+- {id: ent.con.4420, level: 5, entity_type: concept, home: gsp.eco.0041, label: "A2, A2+FL and C2 Costs", description: "Cost concepts used to fix MSP; the Swaminathan Commission asked for C2 plus 50%."}
+- {id: ent.con.4421, level: 5, entity_type: concept, home: gsp.eco.0041, label: "APMC Mandis", aliases: ["Mandi"], description: "State-regulated agricultural markets."}
+- {id: ent.scm.4409, level: 5, entity_type: scheme, home: gsp.eco.0041, label: "e-NAM", aliases: ["National Agriculture Market"], description: "Online national agricultural market, launched in 2016."}
+- {id: ent.con.4422, level: 5, entity_type: concept, home: gsp.eco.0041, label: "Farmer Producer Organisations", aliases: ["FPO"], description: "Collectives of farmers; scheme for 10,000 FPOs from 2020."}
+- {id: ent.evt.4401, level: 5, entity_type: event, home: gsp.eco.0041, label: "Farm Laws (2020–21)", aliases: ["Farm Laws Repeal"], description: "Three farm laws passed in 2020 and repealed in 2021 after protests."}
+- {id: ent.con.4423, level: 5, entity_type: concept, home: gsp.eco.0041, label: "PM-AASHA", description: "Price support, price deficiency payments and private procurement for farmers."}
+- {id: ent.ins.4403, level: 5, entity_type: institution, home: gsp.eco.0042, label: "Food Corporation of India", aliases: ["FCI"], description: "Body set up in 1965 for procurement, storage and distribution of grain."}
+- {id: ent.con.4424, level: 5, entity_type: concept, home: gsp.eco.0042, label: "Buffer Stock Norms", description: "Minimum grain stocks the Centre must hold each quarter."}
+- {id: ent.law.4401, level: 5, entity_type: law, home: gsp.eco.0042, label: "National Food Security Act, 2013", aliases: ["NFSA"], description: "Subsidised grain to up to 75% of rural and 50% of urban people."}
+- {id: ent.scm.4410, level: 5, entity_type: scheme, home: gsp.eco.0042, label: "PM Garib Kalyan Anna Yojana", aliases: ["PMGKAY"], description: "Free grain to NFSA beneficiaries; from 2024 extended for five years."}
+- {id: ent.scm.4411, level: 5, entity_type: scheme, home: gsp.eco.0042, label: "One Nation One Ration Card", aliases: ["ONORC"], description: "Portable ration cards usable anywhere in India."}
+- {id: ent.con.4425, level: 5, entity_type: concept, home: gsp.eco.0042, label: "Targeted Public Distribution System", aliases: ["TPDS"], description: "PDS targeted at poor families since 1997."}
+- {id: ent.scm.4412, level: 5, entity_type: scheme, home: gsp.eco.0042, label: "Antyodaya Anna Yojana", aliases: ["AAY"], description: "35 kg of grain a month for the poorest families, from 2000."}
+- {id: ent.con.4426, level: 5, entity_type: concept, home: gsp.eco.0042, label: "Open Market Sale Scheme", aliases: ["OMSS"], description: "FCI sale of surplus grain in the open market."}
+- {id: ent.evt.4402, level: 5, entity_type: event, home: gsp.eco.0043, label: "Operation Flood", aliases: ["White Revolution"], description: "Dairy programme from 1970 led by Verghese Kurien; the White Revolution.", also_in: [gsp.sci.0072]}
+- {id: ent.con.4427, level: 5, entity_type: concept, home: gsp.eco.0043, label: "Colour Revolutions in Agriculture", aliases: ["Blue Revolution", "Yellow Revolution"], description: "Blue (fish), Yellow (oilseeds), Pink (meat), Golden (horticulture) and other revolutions.", also_in: [gsp.sci.0072]}
+- {id: ent.scm.4413, level: 5, entity_type: scheme, home: gsp.eco.0043, label: "PM Matsya Sampada Yojana", aliases: ["PMMSY"], description: "Fisheries scheme launched in 2020."}
+- {id: ent.scm.4414, level: 5, entity_type: scheme, home: gsp.eco.0043, label: "Rashtriya Gokul Mission", description: "Scheme for indigenous cattle breeds, from 2014."}
+- {id: ent.con.4428, level: 5, entity_type: concept, home: gsp.eco.0043, label: "Livestock Census", description: "Census of livestock held every five years."}
+- {id: ent.scm.4415, level: 5, entity_type: scheme, home: gsp.eco.0044, label: "PM Kisan Sampada Yojana", aliases: ["Mega Food Parks"], description: "Umbrella scheme for food processing, from 2017."}
+- {id: ent.scm.4416, level: 5, entity_type: scheme, home: gsp.eco.0044, label: "Operation Greens", description: "Supply chain scheme for tomato, onion and potato (TOP), from 2018."}
+- {id: ent.con.4429, level: 5, entity_type: concept, home: gsp.eco.0044, label: "Warehousing and Cold Chains", aliases: ["WDRA", "Negotiable Warehouse Receipts"], description: "Storage infrastructure; Warehousing Development and Regulatory Authority."}
+- {id: ent.scm.4417, level: 5, entity_type: scheme, home: gsp.eco.0044, label: "Agriculture Infrastructure Fund", aliases: ["AIF"], description: "₹1 lakh crore financing facility for post-harvest infrastructure, from 2020."}

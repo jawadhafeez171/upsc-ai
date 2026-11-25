@@ -1,0 +1,63 @@
+# GS Prelims map: Computer Knowledge (subject code: cmp) — computer awareness for banking, SSC, KPSC/KEA clerical and police exams,
+# and the "ICT: Basics Computers, Communication" line of KAS GS3.
+# Linked, not repeated: AI, cloud, IoT, blockchain and telecom (Science & Tech, ICT & Emerging Technologies);
+# cyber attacks, CERT-In and cyber laws (Internal Security); IT Act and DPDP Act (Science & Tech).
+
+map: gsp
+subject: cmp
+nodes:
+
+- id: gsp.cmp.0001
+  level: 1
+  label: "Computer Knowledge"
+  aliases: [Computer Awareness, Computer Basics]
+  description: "Computer basics, hardware, software and operating systems, data representation, office software, networks and the internet, databases, programming and computer security."
+  exam_tags: {set: [all_gs_objective]}
+  sources: ["Computer awareness sections of banking, SSC, KPSC/KEA clerical and police exams", "kpsc-kas-mains-syllabus-2021: GS Paper IV Section I unit 1 – ICT: Basics Computers, Communication, Telephone and Television, Broadband, Internet & Web"]
+
+# ═════════════ BASICS ═════════════
+- {id: gsp.cmp.0002, level: 2, home: gsp.cmp.0001, label: "Computer Fundamentals", aliases: [Basics of Computers], description: "History and generations, types of computers, and how data is represented."}
+- {id: gsp.cmp.0003, level: 3, home: gsp.cmp.0002, label: "History & Generations of Computers", aliases: [Generations of Computers], description: "Early calculating machines, pioneers and the five generations.", also_in: [tch.hed.0024], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.cmp.0004, level: 3, home: gsp.cmp.0002, label: "Types of Computers", aliases: [Classification of Computers], description: "Analog, digital and hybrid computers; supercomputers to microcomputers."}
+- {id: gsp.cmp.0005, level: 3, home: gsp.cmp.0002, label: "Number Systems & Data Representation", aliases: [Binary, Computer Number Systems], description: "Binary, octal, decimal and hexadecimal; bits, bytes and character codes."}
+
+# ═════════════ HARDWARE ═════════════
+- {id: gsp.cmp.0006, level: 2, home: gsp.cmp.0001, label: "Computer Hardware", aliases: [Hardware], description: "CPU, memory, storage, and input and output devices."}
+- {id: gsp.cmp.0007, level: 3, home: gsp.cmp.0006, label: "CPU & Motherboard", aliases: [CPU, Processor], description: "Parts of the CPU, processors, buses and ports."}
+- {id: gsp.cmp.0008, level: 3, home: gsp.cmp.0006, label: "Memory & Storage", aliases: [Memory, Storage Devices], description: "Primary and secondary memory, storage devices and units of memory."}
+- {id: gsp.cmp.0009, level: 3, home: gsp.cmp.0006, label: "Input & Output Devices", aliases: [Input Devices, Output Devices], description: "Keyboard, mouse, scanners, monitors, printers and other devices."}
+
+# ═════════════ SOFTWARE ═════════════
+- {id: gsp.cmp.0010, level: 2, home: gsp.cmp.0001, label: "Software & Operating Systems", aliases: [Software], description: "Types of software, operating systems, and programming languages and translators."}
+- {id: gsp.cmp.0011, level: 3, home: gsp.cmp.0010, label: "Types of Software", aliases: [System Software, Application Software], description: "System, application and utility software; licences and open source."}
+- {id: gsp.cmp.0012, level: 3, home: gsp.cmp.0010, label: "Operating Systems", aliases: [OS, Windows], description: "Functions and types of operating systems, and common systems."}
+- {id: gsp.cmp.0013, level: 3, home: gsp.cmp.0010, label: "Programming Languages & Translators", aliases: [Programming Languages], description: "Machine, assembly and high-level languages; compilers, interpreters and assemblers."}
+
+# ═════════════ OFFICE ═════════════
+- {id: gsp.cmp.0014, level: 2, home: gsp.cmp.0001, label: "Office Software", aliases: [MS Office, Office Automation], description: "Word processing, spreadsheets, presentations and keyboard shortcuts."}
+- {id: gsp.cmp.0015, level: 3, home: gsp.cmp.0014, label: "Word Processing", aliases: [MS Word], description: "Word processors and their features."}
+- {id: gsp.cmp.0016, level: 3, home: gsp.cmp.0014, label: "Spreadsheets", aliases: [MS Excel, Excel], description: "Spreadsheets, cells, formulas and functions."}
+- {id: gsp.cmp.0017, level: 3, home: gsp.cmp.0014, label: "Presentations & Other Office Tools", aliases: [MS PowerPoint, PowerPoint], description: "Presentation software, email clients and office suites."}
+- {id: gsp.cmp.0018, level: 3, home: gsp.cmp.0014, label: "Keyboard Shortcuts", aliases: [Shortcut Keys], description: "Common shortcut keys in Windows and office software."}
+
+# ═════════════ NETWORKS & INTERNET ═════════════
+- {id: gsp.cmp.0019, level: 2, home: gsp.cmp.0001, label: "Networks & Internet", aliases: [Computer Networks, Networking], description: "Types and topologies of networks, network models and protocols, and internet and email basics."}
+- {id: gsp.cmp.0020, level: 3, home: gsp.cmp.0019, label: "Types & Topologies of Networks", aliases: [LAN, WAN, Network Topology], description: "PAN, LAN, MAN and WAN; bus, star, ring and mesh topologies; network devices."}
+- {id: gsp.cmp.0021, level: 3, home: gsp.cmp.0019, label: "Network Models & Protocols", aliases: [TCP/IP, Protocols], description: "OSI and TCP/IP models and common protocols."}
+- {id: gsp.cmp.0022, level: 3, home: gsp.cmp.0019, label: "Internet, Web & Email", aliases: [Email], description: "Web browsers, URLs, domain names, search engines and email.", also_in: [gsp.sci.0050, tch.hed.0024], exam_tags: {add: [teaching_higher]}}
+
+# ═════════════ DATA & SECURITY ═════════════
+- {id: gsp.cmp.0023, level: 2, home: gsp.cmp.0001, label: "Databases & Computer Security", aliases: [DBMS, Computer Security], description: "Databases and SQL, malware and protection, and computer abbreviations."}
+- {id: gsp.cmp.0024, level: 3, home: gsp.cmp.0023, label: "Databases & DBMS", aliases: [Database, SQL], description: "Database concepts, keys, SQL and data models."}
+- {id: gsp.cmp.0025, level: 3, home: gsp.cmp.0023, label: "Malware & Computer Protection", description: "Viruses, worms and trojans, antivirus, firewalls, encryption and safe practices.", also_in: [gsp.sec.0019]}
+- {id: gsp.cmp.0026, level: 3, home: gsp.cmp.0023, label: "Computer Abbreviations", aliases: [Computer Acronyms], description: "Common computer abbreviations and their full forms.", also_in: [tch.hed.0024], exam_tags: {add: [teaching_higher]}}
+
+# ═════════════ KARNATAKA ═════════════
+- id: gsp.cmp.0027
+  level: 2
+  home: gsp.cmp.0001
+  label: "Kannada Computing"
+  aliases: [Kannada in Computers]
+  description: "Kannada software, keyboards and fonts used in Karnataka government offices; e-governance systems are in Polity."
+  exam_tags: {remove: [national_only]}
+- {id: gsp.cmp.0028, level: 3, home: gsp.cmp.0027, label: "Kannada Software & Fonts", aliases: [Kannada Typing], description: "Kannada keyboards, fonts, Unicode and state software.", also_in: [gsp.pol.0143]}

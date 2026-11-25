@@ -1,0 +1,69 @@
+# Entities for Art & Culture – Art & Culture of Karnataka. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.sit.0901, level: 5, entity_type: site, home: gsp.art.0060, label: "Durga Temple, Aihole", description: "Apsidal Chalukya temple."}
+- {id: ent.sit.0902, level: 5, entity_type: site, home: gsp.art.0060, label: "Lad Khan Temple", description: "Early Chalukya temple at Aihole."}
+- {id: ent.sit.0903, level: 5, entity_type: site, home: gsp.art.0060, label: "Virupaksha Temple, Pattadakal", description: "Built by Queen Lokamahadevi to mark Vikramaditya II's victory over the Pallavas."}
+- {id: ent.sit.0904, level: 5, entity_type: site, home: gsp.art.0060, label: "Badami Cave Temples", description: "Rock-cut Hindu and Jain caves."}
+- {id: ent.sit.0905, level: 5, entity_type: site, home: gsp.art.0060, label: "Papanatha Temple", description: "Temple at Pattadakal combining Nagara and Dravida features."}
+- {id: ent.sit.0906, level: 5, entity_type: site, home: gsp.art.0061, label: "Chennakeshava Temple, Belur", description: "Built by Vishnuvardhana (1117)."}
+- {id: ent.sit.0907, level: 5, entity_type: site, home: gsp.art.0061, label: "Hoysaleswara Temple, Halebidu", description: "Twin-shrine Hoysala temple."}
+- {id: ent.sit.0908, level: 5, entity_type: site, home: gsp.art.0061, label: "Keshava Temple, Somanathapura", description: "Trikuta Hoysala temple of 1268."}
+- {id: ent.con.1001, level: 5, entity_type: concept, home: gsp.art.0061, label: "Hoysala Temple Features", description: "Star-shaped (stellate) plan, raised platform and soapstone carving."}
+- {id: ent.sit.0909, level: 5, entity_type: site, home: gsp.art.0061, label: "Sacred Ensembles of the Hoysalas", description: "Belur, Halebidu and Somanathapura; UNESCO World Heritage Site (2023).", also_in: [gsp.art.0045]}
+- {id: ent.sit.0910, level: 5, entity_type: site, home: gsp.art.0062, label: "Hampi", description: "Group of Monuments at Hampi; UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.sit.0911, level: 5, entity_type: site, home: gsp.art.0062, label: "Vittala Temple", description: "Hampi temple with the stone chariot and musical pillars."}
+- {id: ent.sit.0912, level: 5, entity_type: site, home: gsp.art.0062, label: "Virupaksha Temple, Hampi", description: "Living temple at Hampi."}
+- {id: ent.sit.0913, level: 5, entity_type: site, home: gsp.art.0062, label: "Hazara Rama Temple", description: "Royal temple at Hampi with Ramayana reliefs."}
+- {id: ent.sit.0914, level: 5, entity_type: site, home: gsp.art.0062, label: "Lotus Mahal", description: "Indo-Islamic pavilion in the zenana enclosure at Hampi."}
+- {id: ent.con.1002, level: 5, entity_type: concept, home: gsp.art.0062, label: "Vijayanagara Temple Features", description: "Kalyana mandapas, tall raya gopurams and pillared halls."}
+- {id: ent.sit.0915, level: 5, entity_type: site, home: gsp.art.0063, label: "Gommateshwara Statue", aliases: ["Bahubali Statue"], description: "Monolithic statue of Bahubali at Shravanabelagola."}
+- {id: ent.sit.0916, level: 5, entity_type: site, home: gsp.art.0063, label: "Ibrahim Rauza", description: "Adil Shahi tomb at Vijayapura."}
+- {id: ent.sit.0917, level: 5, entity_type: site, home: gsp.art.0063, label: "Mysore Palace", aliases: ["Amba Vilas Palace"], description: "Indo-Saracenic palace designed by Henry Irwin.", also_in: [gsp.art.0017]}
+- {id: ent.sit.0918, level: 5, entity_type: site, home: gsp.art.0063, label: "Mahmud Gawan Madrasa", description: "Bahmani college at Bidar."}
+- {id: ent.sit.0919, level: 5, entity_type: site, home: gsp.art.0063, label: "Tipu Sultan's Summer Palace", description: "Wooden palace in Bengaluru."}
+- {id: ent.con.1003, level: 5, entity_type: concept, home: gsp.art.0064, label: "Yakshagana", description: "Dance-drama of coastal and Malnad Karnataka, with Tenkutittu and Badagutittu styles."}
+- {id: ent.con.1004, level: 5, entity_type: concept, home: gsp.art.0064, label: "Togalu Gombeyata", description: "Shadow puppetry of Karnataka."}
+- {id: ent.con.1005, level: 5, entity_type: concept, home: gsp.art.0064, label: "Gombeyata", description: "String puppetry of Karnataka."}
+- {id: ent.con.1006, level: 5, entity_type: concept, home: gsp.art.0064, label: "Bayalata", description: "Open-air folk theatre of north Karnataka."}
+- {id: ent.ins.0901, level: 5, entity_type: institution, home: gsp.art.0064, label: "Rangayana", description: "Theatre repertory in Mysuru founded by B.V. Karanth."}
+- {id: ent.con.1007, level: 5, entity_type: concept, home: gsp.art.0065, label: "Dollu Kunitha", description: "Drum dance of the Kuruba community."}
+- {id: ent.con.1008, level: 5, entity_type: concept, home: gsp.art.0065, label: "Veeragase", description: "Dance associated with Veerabhadra."}
+- {id: ent.con.1009, level: 5, entity_type: concept, home: gsp.art.0065, label: "Kamsale", description: "Dance of devotees of Male Mahadeshwara."}
+- {id: ent.con.1010, level: 5, entity_type: concept, home: gsp.art.0065, label: "Pooja Kunitha", description: "Dance carrying a decorated structure on the head."}
+- {id: ent.con.1011, level: 5, entity_type: concept, home: gsp.art.0065, label: "Bhuta Kola", description: "Ritual spirit worship of Tulu Nadu."}
+- {id: ent.con.1012, level: 5, entity_type: concept, home: gsp.art.0065, label: "Huli Vesha", description: "Tiger dance of coastal Karnataka."}
+- {id: ent.con.1013, level: 5, entity_type: concept, home: gsp.art.0065, label: "Kambala", description: "Buffalo race of coastal Karnataka.", also_in: [gsp.art.0047, gsp.gkn.0032]}
+- {id: ent.con.1014, level: 5, entity_type: concept, home: gsp.art.0066, label: "Mysore Painting", description: "Painting style with gesso work, developed under the Wodeyars."}
+- {id: ent.con.1015, level: 5, entity_type: concept, home: gsp.art.0066, label: "Ganjifa Cards", description: "Hand-painted playing cards of Mysore."}
+- {id: ent.con.1016, level: 5, entity_type: concept, home: gsp.art.0066, label: "Channapatna Toys", description: "Lacquered wooden toys; GI product."}
+- {id: ent.con.1017, level: 5, entity_type: concept, home: gsp.art.0066, label: "Bidriware", description: "Metal craft of Bidar with silver inlay; GI product."}
+- {id: ent.con.1018, level: 5, entity_type: concept, home: gsp.art.0066, label: "Mysore Silk", description: "Silk of Mysore; GI product.", also_in: [gsp.sci.0086]}
+- {id: ent.con.1019, level: 5, entity_type: concept, home: gsp.art.0066, label: "Ilkal Saree", description: "Handloom saree of Bagalkot district; GI product."}
+- {id: ent.con.1020, level: 5, entity_type: concept, home: gsp.art.0066, label: "Kasuti Embroidery", description: "Embroidery of north Karnataka; GI product."}
+- {id: ent.con.1021, level: 5, entity_type: concept, home: gsp.art.0066, label: "Navalgund Durries", description: "Handwoven rugs of Dharwad district; GI product."}
+- {id: ent.con.1022, level: 5, entity_type: concept, home: gsp.art.0066, label: "Mysore Sandalwood", description: "Sandalwood oil and soap of Mysore; GI products."}
+- {id: ent.per.0901, level: 5, entity_type: person, home: gsp.art.0067, label: "Pampa", description: "Called Adikavi; wrote Vikramarjuna Vijaya."}
+- {id: ent.per.0902, level: 5, entity_type: person, home: gsp.art.0067, label: "Ponna", description: "One of the three gems of Kannada literature."}
+- {id: ent.per.0903, level: 5, entity_type: person, home: gsp.art.0067, label: "Ranna", description: "One of the three gems of Kannada literature; wrote Gadayuddha."}
+- {id: ent.per.0904, level: 5, entity_type: person, home: gsp.art.0067, label: "Janna", description: "Hoysala-era poet."}
+- {id: ent.per.0905, level: 5, entity_type: person, home: gsp.art.0067, label: "Harihara", description: "Poet who popularised the ragale metre."}
+- {id: ent.per.0906, level: 5, entity_type: person, home: gsp.art.0067, label: "Kumaravyasa", aliases: ["Gadugina Bharata"], description: "Wrote the Karnata Bharata Kathamanjari."}
+- {id: ent.per.0907, level: 5, entity_type: person, home: gsp.art.0067, label: "Kuvempu", aliases: ["Rashtrakavi Kuvempu"], description: "First Kannada Jnanpith awardee (1967); wrote Sri Ramayana Darshanam.", also_in: [gsp.gkn.0033, gsp.gkn.0034]}
+- {id: ent.per.0908, level: 5, entity_type: person, home: gsp.art.0067, label: "D.R. Bendre", description: "Kannada poet; Jnanpith (1973)."}
+- {id: ent.per.0909, level: 5, entity_type: person, home: gsp.art.0067, label: "K. Shivaram Karanth", description: "Kannada novelist; Jnanpith (1977); revived Yakshagana.", also_in: [gsp.art.0064]}
+- {id: ent.per.0910, level: 5, entity_type: person, home: gsp.art.0067, label: "Masti Venkatesha Iyengar", description: "Kannada writer; Jnanpith (1983)."}
+- {id: ent.per.0911, level: 5, entity_type: person, home: gsp.art.0067, label: "V.K. Gokak", description: "Kannada writer; Jnanpith (1990)."}
+- {id: ent.per.0912, level: 5, entity_type: person, home: gsp.art.0067, label: "U.R. Ananthamurthy", description: "Kannada writer; Jnanpith (1994)."}
+- {id: ent.per.0913, level: 5, entity_type: person, home: gsp.art.0067, label: "Girish Karnad", description: "Playwright; Jnanpith (1998)."}
+- {id: ent.per.0914, level: 5, entity_type: person, home: gsp.art.0067, label: "Chandrashekhara Kambara", description: "Kannada writer; Jnanpith (2010)."}
+- {id: ent.evt.0901, level: 5, entity_type: event, home: gsp.art.0068, label: "Mysuru Dasara", aliases: ["Nada Habba"], description: "State festival (Nada Habba) of Karnataka."}
+- {id: ent.evt.0902, level: 5, entity_type: event, home: gsp.art.0068, label: "Hampi Utsav", description: "Cultural festival at Hampi."}
+- {id: ent.evt.0903, level: 5, entity_type: event, home: gsp.art.0068, label: "Bengaluru Karaga", description: "Festival of the Thigala community."}
+- {id: ent.evt.0904, level: 5, entity_type: event, home: gsp.art.0068, label: "Kadalekai Parishe", description: "Groundnut fair at Basavanagudi, Bengaluru."}
+- {id: ent.evt.0905, level: 5, entity_type: event, home: gsp.art.0068, label: "Huttari", aliases: ["Puthari"], description: "Harvest festival of Kodagu."}
+- {id: ent.per.0921, level: 5, entity_type: person, home: gsp.art.0069, label: "Bhimsen Joshi", description: "Hindustani vocalist of the Kirana gharana; Bharat Ratna.", also_in: [gsp.art.0031]}
+- {id: ent.per.0922, level: 5, entity_type: person, home: gsp.art.0069, label: "Gangubai Hangal", description: "Hindustani vocalist of the Kirana gharana.", also_in: [gsp.art.0031]}
+- {id: ent.per.0923, level: 5, entity_type: person, home: gsp.art.0069, label: "Mallikarjun Mansur", description: "Hindustani vocalist of the Jaipur-Atrauli gharana.", also_in: [gsp.art.0031]}
+- {id: ent.per.0924, level: 5, entity_type: person, home: gsp.art.0069, label: "Basavaraj Rajguru", description: "Hindustani vocalist from Dharwad.", also_in: [gsp.art.0031]}

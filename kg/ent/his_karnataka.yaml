@@ -1,0 +1,95 @@
+# Entities for History – History of Karnataka. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.sit.0701, level: 5, entity_type: site, home: gsp.his.0181, label: "Brahmagiri", description: "Neolithic–megalithic site in Chitradurga with an Ashokan minor rock edict."}
+- {id: ent.sit.0702, level: 5, entity_type: site, home: gsp.his.0181, label: "Sanganakallu", description: "Neolithic site near Ballari."}
+- {id: ent.sit.0703, level: 5, entity_type: site, home: gsp.his.0181, label: "Sannati", description: "Buddhist site in Kalaburagi district."}
+- {id: ent.sit.0704, level: 5, entity_type: site, home: gsp.his.0181, label: "Hallur", description: "Site in Haveri district with early iron."}
+- {id: ent.per.0701, level: 5, entity_type: person, home: gsp.his.0183, label: "Mayurasharma", description: "Founder of the Kadamba dynasty."}
+- {id: ent.per.0702, level: 5, entity_type: person, home: gsp.his.0183, label: "Kakusthavarma", description: "Powerful Kadamba king; the Talagunda inscription records his marriage alliances, including with the Guptas."}
+- {id: ent.txt.0701, level: 5, entity_type: text, home: gsp.his.0183, label: "Talagunda Inscription", description: "Pillar inscription of Shantivarma's time describing the origin of the Kadambas and Mayurasharma."}
+- {id: ent.txt.0702, level: 5, entity_type: text, home: gsp.his.0183, label: "Halmidi Inscription", description: "Earliest known Kannada inscription (c. 450 CE).", also_in: [gsp.art.0067, gsp.art.0038]}
+- {id: ent.sit.0705, level: 5, entity_type: site, home: gsp.his.0183, label: "Banavasi", description: "Kadamba capital."}
+- {id: ent.per.0703, level: 5, entity_type: person, home: gsp.his.0184, label: "Durvinita", description: "Ganga king and scholar."}
+- {id: ent.per.0704, level: 5, entity_type: person, home: gsp.his.0184, label: "Chavundaraya", description: "Ganga minister who commissioned the Gommateshwara statue."}
+- {id: ent.sit.0706, level: 5, entity_type: site, home: gsp.his.0184, label: "Talakad", description: "Ganga capital."}
+- {id: ent.sit.0707, level: 5, entity_type: site, home: gsp.his.0184, label: "Shravanabelagola", description: "Jain centre with the Gommateshwara statue.", also_in: [gsp.art.0063]}
+- {id: ent.per.0705, level: 5, entity_type: person, home: gsp.his.0185, label: "Vishnuvardhana", aliases: ["Bittideva"], description: "Hoysala king who built the Chennakeshava temple at Belur."}
+- {id: ent.per.0706, level: 5, entity_type: person, home: gsp.his.0185, label: "Shantala Devi", description: "Hoysala queen of Vishnuvardhana."}
+- {id: ent.per.0707, level: 5, entity_type: person, home: gsp.his.0185, label: "Veera Ballala II", description: "Hoysala king who made the Hoysalas an independent power."}
+- {id: ent.per.0708, level: 5, entity_type: person, home: gsp.his.0185, label: "Veera Ballala III", description: "Last major Hoysala ruler."}
+- {id: ent.sit.0708, level: 5, entity_type: site, home: gsp.his.0185, label: "Belur", description: "Hoysala temple town.", also_in: [gsp.art.0061]}
+- {id: ent.sit.0709, level: 5, entity_type: site, home: gsp.his.0185, label: "Halebidu", aliases: ["Dwarasamudra"], description: "Hoysala capital Dwarasamudra.", also_in: [gsp.art.0061]}
+- {id: ent.sit.0710, level: 5, entity_type: site, home: gsp.his.0185, label: "Somanathapura", description: "Site of the Keshava temple (1268).", also_in: [gsp.art.0061]}
+- {id: ent.per.0709, level: 5, entity_type: person, home: gsp.his.0186, label: "Bijjala II", description: "Kalachuri king of Kalyana; Basavanna served at his court."}
+- {id: ent.per.0710, level: 5, entity_type: person, home: gsp.his.0186, label: "Singhana II", description: "Sevuna (Yadava) king of Devagiri."}
+- {id: ent.sit.0711, level: 5, entity_type: site, home: gsp.his.0186, label: "Devagiri", aliases: ["Daulatabad"], description: "Sevuna capital, later Daulatabad."}
+- {id: ent.per.0711, level: 5, entity_type: person, home: gsp.his.0188, label: "Keladi Chennamma", description: "Keladi queen who sheltered Rajaram against Aurangzeb."}
+- {id: ent.per.0712, level: 5, entity_type: person, home: gsp.his.0188, label: "Shivappa Nayaka", description: "Keladi ruler known for the shist land revenue system."}
+- {id: ent.per.0713, level: 5, entity_type: person, home: gsp.his.0188, label: "Madakari Nayaka", description: "Last Nayaka ruler of Chitradurga."}
+- {id: ent.per.0714, level: 5, entity_type: person, home: gsp.his.0188, label: "Onake Obavva", description: "Defended Chitradurga fort with a pestle (onake)."}
+- {id: ent.sit.0712, level: 5, entity_type: site, home: gsp.his.0188, label: "Chitradurga Fort", description: "Fort of the Chitradurga Nayakas.", also_in: [gsp.art.0063]}
+- {id: ent.per.0715, level: 5, entity_type: person, home: gsp.his.0189, label: "Yusuf Adil Shah", description: "Founder of the Adil Shahi dynasty of Bijapur."}
+- {id: ent.per.0716, level: 5, entity_type: person, home: gsp.his.0189, label: "Ibrahim Adil Shah II", aliases: ["Jagadguru Badshah"], description: "Adil Shahi ruler; wrote the Kitab-e-Nauras."}
+- {id: ent.per.0717, level: 5, entity_type: person, home: gsp.his.0189, label: "Mohammad Adil Shah", description: "Adil Shahi ruler who built the Gol Gumbaz."}
+- {id: ent.sit.0713, level: 5, entity_type: site, home: gsp.his.0189, label: "Gol Gumbaz", description: "Mausoleum of Mohammad Adil Shah at Vijayapura.", also_in: [gsp.art.0015, gsp.art.0063]}
+- {id: ent.sit.0714, level: 5, entity_type: site, home: gsp.his.0189, label: "Vijayapura", aliases: ["Bijapur"], description: "Adil Shahi capital."}
+- {id: ent.per.0718, level: 5, entity_type: person, home: gsp.his.0191, label: "Yaduraya", description: "Founder of the Wodeyar dynasty (1399)."}
+- {id: ent.per.0719, level: 5, entity_type: person, home: gsp.his.0191, label: "Raja Wodeyar I", description: "Took Srirangapatna (1610); began the Mysore Dasara tradition."}
+- {id: ent.per.0720, level: 5, entity_type: person, home: gsp.his.0191, label: "Chikkadevaraja Wodeyar", description: "Organised the administration into 18 departments (Attara Kacheri)."}
+- {id: ent.per.0721, level: 5, entity_type: person, home: gsp.his.0192, label: "Hyder Ali", description: "Ruler of Mysore from 1761."}
+- {id: ent.per.0722, level: 5, entity_type: person, home: gsp.his.0192, label: "Tipu Sultan", aliases: ["Tiger of Mysore"], description: "Ruler of Mysore (1782–99), called the Tiger of Mysore."}
+- {id: ent.sit.0715, level: 5, entity_type: site, home: gsp.his.0192, label: "Srirangapatna", description: "Capital of Hyder Ali and Tipu Sultan."}
+- {id: ent.con.0701, level: 5, entity_type: concept, home: gsp.his.0192, label: "Mysorean Rockets", description: "Iron-cased rockets used by Hyder Ali and Tipu."}
+- {id: ent.per.0723, level: 5, entity_type: person, home: gsp.his.0193, label: "Krishnaraja Wodeyar III", description: "Restored in 1799; deposed in 1831."}
+- {id: ent.evt.0701, level: 5, entity_type: event, home: gsp.his.0193, label: "Nagar Rebellion", description: "1830–31; led to Commissioners' rule."}
+- {id: ent.con.0702, level: 5, entity_type: concept, home: gsp.his.0193, label: "Commissioners' Rule", description: "British administration of Mysore (1831–1881)."}
+- {id: ent.per.0724, level: 5, entity_type: person, home: gsp.his.0193, label: "Mark Cubbon", description: "Commissioner of Mysore."}
+- {id: ent.evt.0702, level: 5, entity_type: event, home: gsp.his.0193, label: "Rendition of Mysore", description: "1881; Mysore restored to the Wodeyars."}
+- {id: ent.per.0725, level: 5, entity_type: person, home: gsp.his.0193, label: "C. Rangacharlu", description: "Dewan who set up the Mysore Representative Assembly (1881)."}
+- {id: ent.per.0726, level: 5, entity_type: person, home: gsp.his.0193, label: "K. Seshadri Iyer", description: "Long-serving Dewan of Mysore."}
+- {id: ent.ins.0701, level: 5, entity_type: institution, home: gsp.his.0193, label: "Mysore Representative Assembly", description: "Founded in 1881."}
+- {id: ent.per.0727, level: 5, entity_type: person, home: gsp.his.0194, label: "Nalwadi Krishnaraja Wodeyar", aliases: ["Krishnaraja Wodeyar IV"], description: "Ruler of Mysore; called Rajarshi by Gandhi."}
+- {id: ent.per.0728, level: 5, entity_type: person, home: gsp.his.0194, label: "M. Visvesvaraya", aliases: ["Sir MV"], description: "Dewan of Mysore (1912–18); engineer; Bharat Ratna (1955).", also_in: [gsp.eco.0075]}
+- {id: ent.per.0729, level: 5, entity_type: person, home: gsp.his.0194, label: "Mirza Ismail", description: "Dewan of Mysore."}
+- {id: ent.ins.0702, level: 5, entity_type: institution, home: gsp.his.0194, label: "University of Mysore", description: "Founded in 1916."}
+- {id: ent.con.0703, level: 5, entity_type: concept, home: gsp.his.0194, label: "Krishnaraja Sagara Dam", aliases: ["KRS Dam"], description: "Dam on the Kaveri."}
+- {id: ent.cmt.0701, level: 5, entity_type: committee, home: gsp.his.0194, label: "Miller Committee", description: "1918 committee on representation of non-Brahmins in Mysore services."}
+- {id: ent.per.0730, level: 5, entity_type: person, home: gsp.his.0196, label: "Basavanna", aliases: ["Basaveshwara"], description: "Twelfth-century reformer and minister of Bijjala II.", also_in: [gsp.art.0067]}
+- {id: ent.per.0731, level: 5, entity_type: person, home: gsp.his.0196, label: "Akka Mahadevi", description: "Vachana poet."}
+- {id: ent.per.0732, level: 5, entity_type: person, home: gsp.his.0196, label: "Allama Prabhu", description: "Vachana saint associated with the Anubhava Mantapa."}
+- {id: ent.con.0704, level: 5, entity_type: concept, home: gsp.his.0196, label: "Anubhava Mantapa", description: "Assembly of Sharanas."}
+- {id: ent.con.0705, level: 5, entity_type: concept, home: gsp.his.0196, label: "Kayaka and Dasoha", aliases: ["Kayakave Kailasa"], description: "Doctrines of work as worship and sharing."}
+- {id: ent.con.0706, level: 5, entity_type: concept, home: gsp.his.0196, label: "Ishtalinga", description: "Personal linga worn by Lingayats."}
+- {id: ent.per.0733, level: 5, entity_type: person, home: gsp.his.0197, label: "Purandara Dasa", description: "Haridasa composer, regarded as the father of Carnatic music.", also_in: [gsp.art.0032, gsp.art.0069]}
+- {id: ent.per.0734, level: 5, entity_type: person, home: gsp.his.0197, label: "Kanaka Dasa", description: "Haridasa poet; wrote Mohanatarangini.", also_in: [gsp.art.0067]}
+- {id: ent.per.0735, level: 5, entity_type: person, home: gsp.his.0197, label: "Vyasatirtha", description: "Madhva saint, guru of Krishnadevaraya."}
+- {id: ent.per.0736, level: 5, entity_type: person, home: gsp.his.0197, label: "Sripadaraja", description: "Early Haridasa saint, regarded as a founder of the movement."}
+- {id: ent.per.0737, level: 5, entity_type: person, home: gsp.his.0199, label: "Kittur Rani Chennamma", description: "Queen of Kittur who resisted the British (1824)."}
+- {id: ent.per.0738, level: 5, entity_type: person, home: gsp.his.0199, label: "Sangolli Rayanna", description: "Kittur warrior executed by the British (1831)."}
+- {id: ent.per.0739, level: 5, entity_type: person, home: gsp.his.0199, label: "Dhondia Wagh", description: "Resisted the British after Tipu's fall; killed in 1800."}
+- {id: ent.evt.0703, level: 5, entity_type: event, home: gsp.his.0199, label: "Halagali Bedas Revolt", description: "1857 revolt against the Disarming Act."}
+- {id: ent.evt.0704, level: 5, entity_type: event, home: gsp.his.0199, label: "Amara Sullia Rebellion", description: "1837 uprising in the Kodagu–Sullia region."}
+- {id: ent.per.0740, level: 5, entity_type: person, home: gsp.his.0199, label: "Raja Venkatappa Nayaka", description: "Ruler of Surapura who resisted the British in 1858."}
+- {id: ent.evt.0705, level: 5, entity_type: event, home: gsp.his.0200, label: "Belgaum Congress Session", description: "1924; the only Congress session presided over by Gandhi."}
+- {id: ent.evt.0706, level: 5, entity_type: event, home: gsp.his.0200, label: "Shivapura Flag Satyagraha", description: "1938, Mandya district."}
+- {id: ent.evt.0707, level: 5, entity_type: event, home: gsp.his.0200, label: "Vidurashwatha Tragedy", description: "1938 police firing, called the Jallianwala Bagh of Karnataka."}
+- {id: ent.evt.0708, level: 5, entity_type: event, home: gsp.his.0200, label: "Mysore Chalo", description: "1947 movement for responsible government in Mysore."}
+- {id: ent.evt.0709, level: 5, entity_type: event, home: gsp.his.0200, label: "Ankola Salt Satyagraha", description: "1930."}
+- {id: ent.per.0741, level: 5, entity_type: person, home: gsp.his.0200, label: "Hardekar Manjappa", description: "Called the Gandhi of Karnataka."}
+- {id: ent.per.0742, level: 5, entity_type: person, home: gsp.his.0200, label: "Gangadhar Rao Deshpande", description: "Called the Lion of Karnataka."}
+- {id: ent.ins.0703, level: 5, entity_type: institution, home: gsp.his.0201, label: "Hyderabad State Congress", description: "Founded in 1938."}
+- {id: ent.per.0743, level: 5, entity_type: person, home: gsp.his.0201, label: "Swami Ramananda Tirtha", description: "Leader of the struggle against the Nizam."}
+- {id: ent.con.0707, level: 5, entity_type: concept, home: gsp.his.0201, label: "Razakars", description: "Militia under Qasim Rizvi in Hyderabad state."}
+- {id: ent.evt.0710, level: 5, entity_type: event, home: gsp.his.0201, label: "Kalyana Karnataka Liberation Day", description: "17 September 1948."}
+- {id: ent.per.0744, level: 5, entity_type: person, home: gsp.his.0202, label: "Aluru Venkata Rao", description: "Leader of the unification movement; wrote Karnataka Gatha Vaibhava."}
+- {id: ent.ins.0704, level: 5, entity_type: institution, home: gsp.his.0202, label: "Karnataka Vidyavardhaka Sangha", description: "Founded at Dharwad in 1890."}
+- {id: ent.ins.0705, level: 5, entity_type: institution, home: gsp.his.0202, label: "Kannada Sahitya Parishat", description: "Founded in 1915."}
+- {id: ent.evt.0711, level: 5, entity_type: event, home: gsp.his.0202, label: "Formation of Mysore State", description: "1 November 1956."}
+- {id: ent.evt.0712, level: 5, entity_type: event, home: gsp.his.0202, label: "Renaming as Karnataka", description: "1 November 1973.", also_in: [gsp.gkn.0034]}
+- {id: ent.per.0745, level: 5, entity_type: person, home: gsp.his.0202, label: "S. Nijalingappa", description: "First Chief Minister of the unified Mysore State."}
+- {id: ent.per.0746, level: 5, entity_type: person, home: gsp.his.0203, label: "D. Devaraj Urs", description: "Chief Minister known for land reforms.", also_in: [gsp.soc.0044]}
+- {id: ent.law.0701, level: 5, entity_type: law, home: gsp.his.0203, label: "Karnataka Land Reforms (Amendment) Act, 1974", description: "\"Land to the tiller\" reform.", also_in: [gsp.eco.0037, gsp.eco.0077]}
+- {id: ent.evt.0713, level: 5, entity_type: event, home: gsp.his.0203, label: "Gokak Agitation", description: "1982 movement for the primacy of Kannada.", also_in: [gsp.soc.0045]}
+- {id: ent.cmt.0702, level: 5, entity_type: committee, home: gsp.his.0203, label: "Gokak Committee", description: "1980 committee on the place of Kannada in education."}

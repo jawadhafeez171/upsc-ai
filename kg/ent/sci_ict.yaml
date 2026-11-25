@@ -1,0 +1,45 @@
+# Entities for Science & Technology – ICT & Emerging Technologies. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.5701, level: 5, entity_type: concept, home: gsp.sci.0050, label: "Mobile Network Generations", aliases: ["5G", "6G"], description: "From 1G to 5G; India launched 5G in October 2022; 6G in research."}
+- {id: ent.scm.5701, level: 5, entity_type: scheme, home: gsp.sci.0050, label: "Bharat 6G Vision", description: "Vision for 6G leadership by 2030, released in 2023."}
+- {id: ent.con.5702, level: 5, entity_type: concept, home: gsp.sci.0050, label: "Spectrum and Bands", aliases: ["Spectrum Auction"], description: "Radio spectrum for telecom; auctions and allocation."}
+- {id: ent.con.5703, level: 5, entity_type: concept, home: gsp.sci.0050, label: "Satellite Internet", aliases: ["Satcom"], description: "Internet through LEO satellite constellations."}
+- {id: ent.con.5704, level: 5, entity_type: concept, home: gsp.sci.0050, label: "Optical Fibre Communication", description: "Data transmission through glass fibres using light.", also_in: [gsp.cmp.0020]}
+- {id: ent.con.5705, level: 5, entity_type: concept, home: gsp.sci.0050, label: "Wi-Fi, Li-Fi and Bluetooth", aliases: ["Li-Fi"], description: "Short-range wireless communication technologies.", also_in: [gsp.cmp.0020]}
+- {id: ent.con.5706, level: 5, entity_type: concept, home: gsp.sci.0050, label: "Internet Basics", aliases: ["Net Neutrality", "World Wide Web"], description: "IP addresses, domain names, the World Wide Web (Tim Berners-Lee, 1989) and net neutrality.", also_in: [gsp.cmp.0022]}
+- {id: ent.law.5701, level: 5, entity_type: law, home: gsp.sci.0050, label: "Telecommunications Act, 2023", description: "New telecom law replacing the Telegraph Act, 1885."}
+- {id: ent.con.5707, level: 5, entity_type: concept, home: gsp.sci.0050, label: "Television and Broadcasting Technology", aliases: ["DTH", "OTT"], description: "Analog, digital, DTH and OTT."}
+- {id: ent.con.5708, level: 5, entity_type: concept, home: gsp.sci.0051, label: "Artificial Intelligence", aliases: ["AGI"], description: "Machines performing tasks that need intelligence; narrow and general AI.", also_in: [gsp.cmp.0003]}
+- {id: ent.con.5709, level: 5, entity_type: concept, home: gsp.sci.0051, label: "Machine Learning and Deep Learning", aliases: ["Neural Networks", "Deep Learning"], description: "Learning from data; neural networks."}
+- {id: ent.con.5710, level: 5, entity_type: concept, home: gsp.sci.0051, label: "Generative AI", aliases: ["LLM", "Large Language Models", "ChatGPT"], description: "AI that creates text, images and code; large language models."}
+- {id: ent.scm.5702, level: 5, entity_type: scheme, home: gsp.sci.0051, label: "IndiaAI Mission", description: "Mission approved in 2024 for computing capacity, foundation models and AI skills."}
+- {id: ent.con.5711, level: 5, entity_type: concept, home: gsp.sci.0051, label: "Robotics and Automation", description: "Robots and automated systems in industry and services."}
+- {id: ent.con.5712, level: 5, entity_type: concept, home: gsp.sci.0051, label: "Deepfakes", description: "AI-made fake audio and video.", also_in: [gsp.sec.0020]}
+- {id: ent.con.5713, level: 5, entity_type: concept, home: gsp.sci.0051, label: "AI Governance", aliases: ["EU AI Act", "Responsible AI"], description: "Rules and ethics for AI; EU AI Act and global AI summits."}
+- {id: ent.con.5714, level: 5, entity_type: concept, home: gsp.sci.0051, label: "Turing Test", description: "Test of whether a machine can imitate a human.", also_in: [gsp.cmp.0003]}
+- {id: ent.scm.5703, level: 5, entity_type: scheme, home: gsp.sci.0052, label: "National Quantum Mission", description: "Mission approved in 2023 for quantum computing, communication and materials."}
+- {id: ent.con.5715, level: 5, entity_type: concept, home: gsp.sci.0052, label: "Qubits and Superposition", aliases: ["Qubit", "Quantum Entanglement"], description: "Quantum bits that can be 0 and 1 at once; entanglement."}
+- {id: ent.con.5716, level: 5, entity_type: concept, home: gsp.sci.0052, label: "Quantum Communication", aliases: ["QKD"], description: "Secure communication using quantum key distribution."}
+- {id: ent.con.5717, level: 5, entity_type: concept, home: gsp.sci.0052, label: "Quantum Supremacy", description: "Quantum computer solving a problem beyond classical computers."}
+- {id: ent.con.5718, level: 5, entity_type: concept, home: gsp.sci.0053, label: "Chip Fabrication", aliases: ["Fab", "Integrated Circuit"], description: "Making integrated circuits on silicon wafers; node size in nanometres."}
+- {id: ent.con.5719, level: 5, entity_type: concept, home: gsp.sci.0053, label: "Semiconductor Supply Chain", aliases: ["OSAT", "ATMP"], description: "Design, fabrication, assembly, testing and packaging (ATMP/OSAT)."}
+- {id: ent.con.5720, level: 5, entity_type: concept, home: gsp.sci.0053, label: "Electronics Manufacturing", description: "Mobile phones and electronics made in India."}
+- {id: ent.con.5721, level: 5, entity_type: concept, home: gsp.sci.0053, label: "Supercomputers", aliases: ["Param", "National Supercomputing Mission"], description: "National Supercomputing Mission (2015) and Param machines.", also_in: [gsp.cmp.0004]}
+- {id: ent.con.5722, level: 5, entity_type: concept, home: gsp.sci.0054, label: "Blockchain", aliases: ["Distributed Ledger"], description: "Distributed ledger technology behind cryptocurrencies."}
+- {id: ent.con.5723, level: 5, entity_type: concept, home: gsp.sci.0054, label: "Internet of Things", description: "Network of connected devices and sensors."}
+- {id: ent.con.5724, level: 5, entity_type: concept, home: gsp.sci.0054, label: "Augmented and Virtual Reality", aliases: ["AR", "VR"], description: "Overlaying or creating digital worlds."}
+- {id: ent.con.5725, level: 5, entity_type: concept, home: gsp.sci.0054, label: "3D Printing", aliases: ["Additive Manufacturing"], description: "Additive manufacturing layer by layer."}
+- {id: ent.con.5726, level: 5, entity_type: concept, home: gsp.sci.0054, label: "Cloud and Edge Computing", aliases: ["Cloud Computing"], description: "Computing resources over the internet and near the data source.", also_in: [gsp.cmp.0011]}
+- {id: ent.con.5727, level: 5, entity_type: concept, home: gsp.sci.0054, label: "Big Data", description: "Very large data sets and their analysis.", also_in: [gsp.cmp.0024]}
+- {id: ent.con.5728, level: 5, entity_type: concept, home: gsp.sci.0054, label: "Non-Fungible Tokens", aliases: ["NFT"], description: "Unique digital tokens on a blockchain."}
+- {id: ent.con.5729, level: 5, entity_type: concept, home: gsp.sci.0055, label: "IT and BPO Industry", aliases: ["BPO"], description: "Growth of India's IT services and BPO and their effect on jobs."}
+- {id: ent.con.5730, level: 5, entity_type: concept, home: gsp.sci.0055, label: "E-Commerce", aliases: ["ONDC"], description: "Online buying and selling; ONDC."}
+- {id: ent.con.5731, level: 5, entity_type: concept, home: gsp.sci.0055, label: "E-Learning", aliases: ["SWAYAM", "DIKSHA"], description: "Online education platforms such as SWAYAM and DIKSHA."}
+- {id: ent.con.5732, level: 5, entity_type: concept, home: gsp.sci.0055, label: "Digital Divide", description: "Gap in access to digital technology between groups."}
+- {id: ent.con.5733, level: 5, entity_type: concept, home: gsp.sci.0055, label: "ICT in Rural Areas", aliases: ["Common Service Centres", "CSC"], description: "Common Service Centres and rural digital services."}
+- {id: ent.con.5734, level: 5, entity_type: concept, home: gsp.sci.0055, label: "Regional Languages in ICT", aliases: ["Bhashini"], description: "Indian language computing and Bhashini.", also_in: [gsp.cmp.0028]}
+- {id: ent.con.5735, level: 5, entity_type: concept, home: gsp.sci.0055, label: "Computers in Mass Media", description: "Digital media, online news and social media."}
+- {id: ent.law.5702, level: 5, entity_type: law, home: gsp.sci.0055, label: "Digital Personal Data Protection Act, 2023", aliases: ["DPDP Act"], description: "Law on processing of personal data; rules notified in 2025.", also_in: [gsp.sec.0021]}
+- {id: ent.law.5703, level: 5, entity_type: law, home: gsp.sci.0055, label: "Information Technology Act, 2000", aliases: ["IT Act"], description: "Law on electronic records, e-signatures and cyber offences.", also_in: [gsp.sec.0019, gsp.cmp.0025]}

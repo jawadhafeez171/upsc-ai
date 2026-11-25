@@ -1,0 +1,33 @@
+# Teaching map: Learning, Cognition & Motivation (code lrn). Converted from the old teaching graph and checked against TET/KSET/UGC-NET syllabi.
+map: tch
+subject: lrn
+nodes:
+
+- id: tch.lrn.0001
+  level: 1
+  label: "Learning, Cognition & Motivation"
+  aliases: ["Theories of Learning", "Learning and Motivation"]
+  description: "Behaviourist, cognitive and social theories of learning, motivation, personality and factors affecting learning."
+  exam_tags: {set: [teaching_school, teaching_higher]}
+  sources: ["knowledge_graph_teaching.json v2.6.0 (converted)"]
+
+- {id: tch.lrn.0002, level: 2, home: tch.lrn.0001, label: "Behaviourist Theories of Learning", description: "Conditioning and connectionist theories."}
+- {id: tch.lrn.0003, level: 3, home: tch.lrn.0002, label: "Classical Conditioning (Pavlov)", aliases: ["Pavlov", "Classical Conditioning"], description: "Learning by association of stimuli."}
+- {id: tch.lrn.0004, level: 3, home: tch.lrn.0002, label: "Operant Conditioning (Skinner)", aliases: ["Skinner", "Operant Conditioning"], description: "Learning by consequences: reinforcement and punishment."}
+- {id: tch.lrn.0005, level: 3, home: tch.lrn.0002, label: "Trial and Error Learning (Thorndike)", aliases: ["Thorndike", "Connectionism"], description: "Connectionism and the laws of learning."}
+
+- {id: tch.lrn.0006, level: 2, home: tch.lrn.0001, label: "Cognitive & Social Learning Theories", description: "Gestalt, social cognitive, discovery, constructivist and information-processing theories."}
+- {id: tch.lrn.0007, level: 3, home: tch.lrn.0006, label: "Insight Learning (Gestalt)", aliases: ["Gestalt", "Insight Learning"], description: "Learning by sudden understanding of the whole."}
+- {id: tch.lrn.0008, level: 3, home: tch.lrn.0006, label: "Social Learning Theory (Bandura)", aliases: ["Bandura", "Observational Learning"], description: "Learning by observation, modelling and self-efficacy."}
+- {id: tch.lrn.0009, level: 3, home: tch.lrn.0006, label: "Discovery Learning (Bruner)", aliases: ["Bruner", "Spiral Curriculum"], description: "Enactive, iconic and symbolic modes and the spiral curriculum."}
+- {id: tch.lrn.0010, level: 3, home: tch.lrn.0006, label: "Constructivism & the 5E Model", aliases: ["Constructivism", "5E Model"], description: "Learners build knowledge; engage, explore, explain, elaborate and evaluate."}
+- {id: tch.lrn.0011, level: 3, home: tch.lrn.0006, label: "Information Processing & Memory", aliases: ["Human Memory", "Forgetting"], description: "Sensory register, working memory and long-term memory; forgetting."}
+- {id: tch.lrn.0012, level: 3, home: tch.lrn.0006, label: "How Children Think & Learn", aliases: ["Alternative Conceptions", "Child as Problem Solver"], description: "Child as problem-solver and young scientist; errors as steps in learning; alternative conceptions."}
+
+- {id: tch.lrn.0013, level: 2, home: tch.lrn.0001, label: "Motivation, Personality & Factors in Learning", description: "Theories of motivation, transfer of learning, personality and factors affecting learning."}
+- {id: tch.lrn.0014, level: 3, home: tch.lrn.0013, label: "Maslow's Hierarchy of Needs", aliases: ["Maslow"], description: "Deficiency and growth needs up to self-actualisation."}
+- {id: tch.lrn.0015, level: 3, home: tch.lrn.0013, label: "Intrinsic & Extrinsic Motivation", description: "Types of motivation and self-determination theory."}
+- {id: tch.lrn.0016, level: 3, home: tch.lrn.0013, label: "Transfer of Learning", aliases: ["Transfer of Training"], description: "Positive, negative, zero, vertical, lateral and bilateral transfer."}
+- {id: tch.lrn.0017, level: 3, home: tch.lrn.0013, label: "Factors Influencing Learning", aliases: ["Attention", "Fatigue"], description: "Maturation, attention, interest, memory, fatigue and environment."}
+- {id: tch.lrn.0018, level: 3, home: tch.lrn.0013, label: "Personality & Adjustment", aliases: ["Personality"], description: "Theories of personality, adjustment and defence mechanisms."}
+

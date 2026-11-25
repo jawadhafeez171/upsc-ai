@@ -1,0 +1,33 @@
+# EPFO map: Industrial Relations & Labour Laws (code lab).
+map: epf
+subject: lab
+nodes:
+
+- id: epf.lab.0001
+  level: 1
+  label: "Industrial Relations & Labour Laws"
+  aliases: ["Labour Laws", "IR & Labour Laws"]
+  description: "Industrial relations, trade unions and disputes, the four labour codes, the laws they replaced, and ILO standards."
+  exam_tags: {set: [epfo_exams, kea.welfare_officer]}
+  sources: ["UPSC EPFO EO/AO and APFC syllabus", "old knowledge_graph.json EPFO subjects (converted)"]
+
+- {id: epf.lab.0002, level: 2, home: epf.lab.0001, label: "Industrial Relations", description: "Approaches, trade unions, collective bargaining, disputes, participation and tripartism."}
+- {id: epf.lab.0003, level: 3, home: epf.lab.0002, label: "Approaches to Industrial Relations", aliases: ["Dunlop Systems Approach"], description: "Unitary, pluralist, Marxist, systems (Dunlop) and Gandhian approaches."}
+- {id: epf.lab.0004, level: 3, home: epf.lab.0002, label: "Trade Unions & Collective Bargaining", aliases: ["Trade Unions", "Collective Bargaining"], description: "Growth of trade unions in India, recognition and collective bargaining."}
+- {id: epf.lab.0005, level: 3, home: epf.lab.0002, label: "Industrial Disputes & Settlement", aliases: ["Industrial Disputes", "Strikes and Lockouts"], description: "Strikes, lockouts, layoff, retrenchment and dispute settlement machinery."}
+- {id: epf.lab.0006, level: 3, home: epf.lab.0002, label: "Workers' Participation in Management", aliases: ["Workers Participation"], description: "Works committees, joint management councils and worker directors."}
+- {id: epf.lab.0007, level: 3, home: epf.lab.0002, label: "Tripartism & ILO Standards", aliases: ["Tripartism"], description: "Indian Labour Conference, Standing Labour Committee and ILO conventions."}
+
+- {id: epf.lab.0008, level: 2, home: epf.lab.0001, label: "The Four Labour Codes", description: "Codes on wages, industrial relations, social security, and safety and working conditions, in force from 21 November 2025."}
+- {id: epf.lab.0009, level: 3, home: epf.lab.0008, label: "Code on Wages, 2019", aliases: ["Code on Wages"], description: "Minimum wages, payment of wages, bonus and equal remuneration in one code."}
+- {id: epf.lab.0010, level: 3, home: epf.lab.0008, label: "Industrial Relations Code, 2020", aliases: ["IR Code"], description: "Trade unions, standing orders and industrial disputes in one code."}
+- {id: epf.lab.0011, level: 3, home: epf.lab.0008, label: "Code on Social Security, 2020", aliases: ["Social Security Code"], description: "EPF, ESI, gratuity, maternity, compensation and unorganised, gig and platform workers."}
+- {id: epf.lab.0012, level: 3, home: epf.lab.0008, label: "OSH & Working Conditions Code, 2020", aliases: ["OSH Code"], description: "Safety, health and working conditions, including factories, mines and contract labour."}
+
+- {id: epf.lab.0013, level: 2, home: epf.lab.0001, label: "Laws Subsumed by the Codes", description: "Older labour Acts, still asked in exams, and the code that replaced each."}
+- {id: epf.lab.0014, level: 3, home: epf.lab.0013, label: "Industrial Relations Acts", description: "Trade Unions Act, 1926, Industrial Employment (Standing Orders) Act, 1946 and Industrial Disputes Act, 1947."}
+- {id: epf.lab.0015, level: 3, home: epf.lab.0013, label: "Wage Acts", aliases: ["Minimum Wages Act"], description: "Payment of Wages Act, 1936, Minimum Wages Act, 1948, Payment of Bonus Act, 1965 and Equal Remuneration Act, 1976."}
+- {id: epf.lab.0016, level: 3, home: epf.lab.0013, label: "Safety & Working Conditions Acts", aliases: ["Factories Act"], description: "Factories Act, 1948, Mines Act, 1952, Contract Labour Act, 1970 and Inter-State Migrant Workmen Act, 1979."}
+- {id: epf.lab.0017, level: 3, home: epf.lab.0013, label: "Social Security Acts", aliases: ["EPF Act"], description: "EPF Act, 1952, ESI Act, 1948, Payment of Gratuity Act, 1972, Maternity Benefit Act, 1961 and Employees' Compensation Act, 1923."}
+- {id: epf.lab.0018, level: 3, home: epf.lab.0013, label: "Child Labour & Special Sector Acts", aliases: ["Building and Other Construction Workers Act"], description: "Child labour law and laws for building, plantation, beedi and other workers."}
+

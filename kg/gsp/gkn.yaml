@@ -1,0 +1,70 @@
+# GS Prelims map: General Knowledge (subject code: gkn) — static GK for state PSC, SSC, banking and police exams.
+# Areas: Sports, Awards & Honours, Books & Authors, Important Days, Firsts & Superlatives, Organisations & Mottos, Karnataka GK.
+# Linked, not repeated: national symbols, literary awards (Jnanpith, Sahitya Akademi) and traditional sports (Art & Culture);
+# UN and international bodies (International Relations); Nobel science prizes and scientists (Science & Tech).
+# Yearly winners and themes change; entities hold stable facts, and current-affairs items link to these topics.
+
+map: gsp
+subject: gkn
+nodes:
+
+- id: gsp.gkn.0001
+  level: 1
+  label: "General Knowledge"
+  aliases: [GK, Static GK, General Awareness]
+  description: "Sports, awards and honours, books and authors, important days, firsts and superlatives, organisations and mottos, and Karnataka GK."
+  exam_tags: {set: [all_gs_objective]}
+  sources: ["Static GK sections of KPSC, SSC, banking, police and state exams; Sports placed here by schema decision"]
+
+# ═════════════ SPORTS ═════════════
+- {id: gsp.gkn.0002, level: 2, home: gsp.gkn.0001, label: "Sports", aliases: [Sports GK], description: "Multi-sport games, cricket, other sports, terms and trophies, and sports administration in India."}
+- {id: gsp.gkn.0003, level: 3, home: gsp.gkn.0002, label: "Olympic & Paralympic Games", aliases: [Olympics, Paralympics], description: "History of the Olympics, hosts, India's medals and the Paralympics."}
+- {id: gsp.gkn.0004, level: 3, home: gsp.gkn.0002, label: "Asian, Commonwealth & Other Games", description: "Asian Games, Commonwealth Games, South Asian Games and national games."}
+- {id: gsp.gkn.0005, level: 3, home: gsp.gkn.0002, label: "Cricket", aliases: [Cricket GK], description: "World Cups, formats, records and Indian cricket."}
+- {id: gsp.gkn.0006, level: 3, home: gsp.gkn.0002, label: "Hockey, Football & Team Sports", aliases: [Hockey, Football], description: "Hockey, football, kabaddi and other team sports."}
+- {id: gsp.gkn.0007, level: 3, home: gsp.gkn.0002, label: "Chess, Tennis, Badminton & Individual Sports", aliases: [Chess, Badminton, Tennis], description: "Chess, racquet sports, athletics, shooting, wrestling, boxing and others."}
+- {id: gsp.gkn.0008, level: 3, home: gsp.gkn.0002, label: "Trophies, Terms & Venues", aliases: [Sports Trophies, Sports Terms, Sports Venues], description: "Cups and trophies, terms used in each sport, and famous stadiums."}
+- {id: gsp.gkn.0009, level: 3, home: gsp.gkn.0002, label: "Sports Administration in India", aliases: [Sports Policy, Khelo India], description: "Sports law, bodies, schemes and anti-doping."}
+
+# ═════════════ AWARDS ═════════════
+- {id: gsp.gkn.0010, level: 2, home: gsp.gkn.0001, label: "Awards & Honours", aliases: [Awards], description: "Civilian, gallantry, sports, film and international awards."}
+- {id: gsp.gkn.0011, level: 3, home: gsp.gkn.0010, label: "National Civilian Awards", description: "Bharat Ratna and the Padma awards."}
+- {id: gsp.gkn.0012, level: 3, home: gsp.gkn.0010, label: "Gallantry Awards", aliases: [Military Awards], description: "Wartime and peacetime gallantry awards."}
+- {id: gsp.gkn.0013, level: 3, home: gsp.gkn.0010, label: "Sports Awards", aliases: [National Sports Awards], description: "Khel Ratna, Arjuna, Dronacharya and other sports awards."}
+- {id: gsp.gkn.0014, level: 3, home: gsp.gkn.0010, label: "Film, Media & Other National Awards", aliases: [Film Awards], description: "Dadasaheb Phalke, National Film Awards, Gandhi Peace Prize and others.", also_in: [gsp.art.0057]}
+- {id: gsp.gkn.0015, level: 3, home: gsp.gkn.0010, label: "International Awards", aliases: [International Prizes], description: "Nobel, Booker, Pulitzer, Magsaysay, Oscars and other world awards."}
+
+# ═════════════ BOOKS ═════════════
+- {id: gsp.gkn.0016, level: 2, home: gsp.gkn.0001, label: "Books & Authors", aliases: [Books and Authors], description: "Indian and world books, and autobiographies."}
+- {id: gsp.gkn.0017, level: 3, home: gsp.gkn.0016, label: "Indian Books & Authors", aliases: [Indian Authors], description: "Important books by Indian authors in English and Indian languages."}
+- {id: gsp.gkn.0018, level: 3, home: gsp.gkn.0016, label: "World Books & Authors", aliases: [World Classics], description: "Classics and important books of world literature and thought."}
+- {id: gsp.gkn.0019, level: 3, home: gsp.gkn.0016, label: "Autobiographies & Biographies", aliases: [Autobiographies], description: "Life stories of leaders, sportspersons and public figures."}
+
+# ═════════════ DAYS ═════════════
+- {id: gsp.gkn.0020, level: 2, home: gsp.gkn.0001, label: "Important Days", aliases: [Days and Dates, Important Dates], description: "National and international days, and UN years and decades."}
+- {id: gsp.gkn.0021, level: 3, home: gsp.gkn.0020, label: "National Days of India", aliases: [National Days], description: "Days observed in India for leaders, forces, causes and history."}
+- {id: gsp.gkn.0022, level: 3, home: gsp.gkn.0020, label: "International Days", aliases: [World Days, UN Days], description: "Days observed worldwide, mostly declared by the UN."}
+
+# ═════════════ FIRSTS & SUPERLATIVES ═════════════
+- {id: gsp.gkn.0023, level: 2, home: gsp.gkn.0001, label: "Firsts, Superlatives & Nicknames", description: "Firsts in India and the world, largest and longest, and nicknames of places and people."}
+- {id: gsp.gkn.0024, level: 3, home: gsp.gkn.0023, label: "Firsts in India", aliases: [First Indians, First Women of India], description: "First Indians and first Indian women in various fields."}
+- {id: gsp.gkn.0025, level: 3, home: gsp.gkn.0023, label: "Largest, Longest & Highest", aliases: [Superlatives], description: "Largest, longest, highest and biggest in India and the world.", also_in: [gsp.geo.0043]}
+- {id: gsp.gkn.0026, level: 3, home: gsp.gkn.0023, label: "Nicknames of Places & People", aliases: [Sobriquets, Nicknames], description: "Popular names of cities, states, countries and persons."}
+
+# ═════════════ ORGANISATIONS ═════════════
+- {id: gsp.gkn.0027, level: 2, home: gsp.gkn.0001, label: "Organisations, Headquarters & Mottos", aliases: [Headquarters, Mottos], description: "Headquarters of world bodies, mottos of Indian institutions, and countries, capitals and currencies."}
+- {id: gsp.gkn.0028, level: 3, home: gsp.gkn.0027, label: "Headquarters of International Organisations", aliases: [International Headquarters], description: "Where world bodies, sports bodies and NGOs are based.", also_in: [gsp.irl.0030]}
+- {id: gsp.gkn.0029, level: 3, home: gsp.gkn.0027, label: "Mottos of Indian Institutions", aliases: [Mottos of India], description: "Mottos of the government, forces and institutions.", also_in: [gsp.art.0054]}
+- {id: gsp.gkn.0030, level: 3, home: gsp.gkn.0027, label: "Countries, Capitals & Currencies", aliases: [Capitals and Currencies], description: "Capitals, currencies and parliaments of countries."}
+
+# ═════════════ KARNATAKA ═════════════
+- id: gsp.gkn.0031
+  level: 2
+  home: gsp.gkn.0001
+  label: "Karnataka GK"
+  aliases: [Karnataka General Knowledge]
+  description: "Sports and sportspersons, awards, state symbols, firsts and important days of Karnataka."
+  exam_tags: {remove: [national_only]}
+- {id: gsp.gkn.0032, level: 3, home: gsp.gkn.0031, label: "Sports & Sportspersons of Karnataka", aliases: [Karnataka Sports], description: "Sportspersons, teams and sports bodies of Karnataka.", also_in: [gsp.art.0065]}
+- {id: gsp.gkn.0033, level: 3, home: gsp.gkn.0031, label: "Awards of Karnataka", aliases: [Karnataka Awards], description: "Karnataka Ratna, Rajyotsava and other state awards."}
+- {id: gsp.gkn.0034, level: 3, home: gsp.gkn.0031, label: "Symbols, Firsts & Days of Karnataka", aliases: [Karnataka State Symbols], description: "State symbols, state firsts and important days of Karnataka."}

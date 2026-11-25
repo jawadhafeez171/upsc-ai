@@ -1,0 +1,40 @@
+# Entities for Art & Culture – Painting. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.0831, level: 5, entity_type: concept, home: gsp.art.0019, label: "Ajanta Murals", description: "Murals depicting Jataka stories, such as the Padmapani in Cave 1."}
+- {id: ent.sit.0851, level: 5, entity_type: site, home: gsp.art.0019, label: "Bagh Caves", description: "Buddhist caves in Madhya Pradesh with murals."}
+- {id: ent.sit.0852, level: 5, entity_type: site, home: gsp.art.0019, label: "Sittanavasal", description: "Jain cave in Tamil Nadu with murals."}
+- {id: ent.sit.0853, level: 5, entity_type: site, home: gsp.art.0019, label: "Lepakshi", description: "Vijayanagara-period temple in Andhra Pradesh with ceiling murals."}
+- {id: ent.con.0832, level: 5, entity_type: concept, home: gsp.art.0019, label: "Fresco and Tempera", description: "Painting on wet plaster versus painting with binder on dry plaster."}
+- {id: ent.txt.0801, level: 5, entity_type: text, home: gsp.art.0021, label: "Hamzanama", description: "Illustrated epic commissioned by Akbar."}
+- {id: ent.per.0811, level: 5, entity_type: person, home: gsp.art.0021, label: "Mir Sayyid Ali", description: "Persian painter who led Akbar's atelier."}
+- {id: ent.per.0812, level: 5, entity_type: person, home: gsp.art.0021, label: "Abd al-Samad", description: "Persian painter at the Mughal court."}
+- {id: ent.per.0813, level: 5, entity_type: person, home: gsp.art.0021, label: "Ustad Mansur", description: "Jahangir's painter of birds and animals."}
+- {id: ent.con.0833, level: 5, entity_type: concept, home: gsp.art.0022, label: "Mewar School", description: "Rajasthani school centred on Udaipur."}
+- {id: ent.con.0834, level: 5, entity_type: concept, home: gsp.art.0022, label: "Bundi and Kota Schools", description: "Rajasthani schools known for hunting scenes."}
+- {id: ent.con.0835, level: 5, entity_type: concept, home: gsp.art.0022, label: "Kishangarh School", aliases: ["Bani Thani"], description: "Known for the Bani Thani painting by Nihal Chand."}
+- {id: ent.con.0836, level: 5, entity_type: concept, home: gsp.art.0022, label: "Ragamala Paintings", description: "Paintings depicting musical modes."}
+- {id: ent.con.0837, level: 5, entity_type: concept, home: gsp.art.0023, label: "Basohli School", description: "Early Pahari school with bold colours."}
+- {id: ent.con.0838, level: 5, entity_type: concept, home: gsp.art.0023, label: "Guler School", description: "Pahari school that led to the Kangra style."}
+- {id: ent.con.0839, level: 5, entity_type: concept, home: gsp.art.0023, label: "Kangra School", description: "Pahari school known for Radha-Krishna themes."}
+- {id: ent.con.0840, level: 5, entity_type: concept, home: gsp.art.0024, label: "Pala Painting", description: "Buddhist palm-leaf manuscript painting of eastern India."}
+- {id: ent.con.0841, level: 5, entity_type: concept, home: gsp.art.0024, label: "Deccani Painting", description: "Court painting of Bijapur, Golconda and Ahmednagar."}
+- {id: ent.con.0842, level: 5, entity_type: concept, home: gsp.art.0025, label: "Madhubani Painting", aliases: ["Mithila Painting"], description: "Mithila painting of Bihar."}
+- {id: ent.con.0843, level: 5, entity_type: concept, home: gsp.art.0025, label: "Warli Painting", description: "Tribal painting of Maharashtra."}
+- {id: ent.con.0844, level: 5, entity_type: concept, home: gsp.art.0025, label: "Pattachitra", description: "Cloth scroll painting of Odisha and Bengal."}
+- {id: ent.con.0845, level: 5, entity_type: concept, home: gsp.art.0025, label: "Kalamkari", description: "Hand-painted or block-printed textile of Andhra Pradesh."}
+- {id: ent.con.0846, level: 5, entity_type: concept, home: gsp.art.0025, label: "Gond Painting", description: "Tribal painting of Madhya Pradesh."}
+- {id: ent.con.0847, level: 5, entity_type: concept, home: gsp.art.0025, label: "Pithora Painting", description: "Ritual wall painting of the Rathwa and Bhil communities."}
+- {id: ent.con.0848, level: 5, entity_type: concept, home: gsp.art.0025, label: "Kalighat Painting", description: "Painting style of 19th-century Calcutta."}
+- {id: ent.con.0849, level: 5, entity_type: concept, home: gsp.art.0025, label: "Phad Painting", description: "Scroll painting of Rajasthan."}
+- {id: ent.con.0850, level: 5, entity_type: concept, home: gsp.art.0025, label: "Cheriyal Scroll Painting", description: "Scroll painting of Telangana."}
+- {id: ent.con.0851, level: 5, entity_type: concept, home: gsp.art.0025, label: "Tanjore Painting", description: "Gold-foil painting of Thanjavur."}
+- {id: ent.con.0852, level: 5, entity_type: concept, home: gsp.art.0025, label: "Thangka", description: "Buddhist scroll painting of the Himalayas."}
+- {id: ent.per.0821, level: 5, entity_type: person, home: gsp.art.0026, label: "Raja Ravi Varma", description: "Painter known for oil paintings of mythological themes."}
+- {id: ent.per.0822, level: 5, entity_type: person, home: gsp.art.0026, label: "Abanindranath Tagore", description: "Founder of the Bengal School; painted Bharat Mata."}
+- {id: ent.per.0823, level: 5, entity_type: person, home: gsp.art.0026, label: "Nandalal Bose", description: "Bengal School painter who illustrated the Constitution."}
+- {id: ent.per.0824, level: 5, entity_type: person, home: gsp.art.0026, label: "Amrita Sher-Gil", description: "Modern painter of Indian themes."}
+- {id: ent.per.0825, level: 5, entity_type: person, home: gsp.art.0026, label: "M.F. Husain", description: "Member of the Progressive Artists' Group."}
+- {id: ent.con.0853, level: 5, entity_type: concept, home: gsp.art.0026, label: "Bengal School", description: "Early 20th-century movement reviving Indian styles."}
+- {id: ent.ins.0801, level: 5, entity_type: institution, home: gsp.art.0026, label: "Progressive Artists' Group", description: "Founded in Bombay in 1947 by F.N. Souza and others."}

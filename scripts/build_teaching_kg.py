@@ -5,7 +5,19 @@ import json
 
 teaching_nodes = {}
 
+DEFAULT_EXAM_TAGS = {"teaching": ["KARTET", "GPSTR", "HSTR", "CTET"], "kset": ["Paper-1"], "ugc_net": ["Paper-1"]}
+TAG_LABELS = {"teaching": "Teaching", "kset": "KSET", "ugc_net": "UGC-NET", "kea": "KEA"}
+
+# Tag presets for nodes that are not tested across every teaching exam.
+TEACHING_TETS_ONLY = {"teaching": ["KARTET", "GPSTR", "HSTR", "CTET"]}
+HIGHER_EDU_PAPER1 = {"kset": ["Paper-1"], "ugc_net": ["Paper-1"]}
+KEA_GFGC_PRINCIPAL = {"kea": ["GFGC-Principal"]}
+
+def raw_tag_string(tags):
+    return " ".join(f"[{TAG_LABELS[k]}: {', '.join(v)}]" for k, v in tags.items())
+
 def add_node(id, name, level, levelName, subject, subjectId, parentId=None, childrenIds=None, ancestorIds=None, examTags=None, entities=None, keywords=None):
+    examTags = examTags or DEFAULT_EXAM_TAGS
     teaching_nodes[id] = {
         "id": id,
         "slug": id.split(".")[-1],
@@ -17,8 +29,8 @@ def add_node(id, name, level, levelName, subject, subjectId, parentId=None, chil
         "parentId": parentId,
         "childrenIds": childrenIds or [],
         "ancestorIds": ancestorIds or [],
-        "examTags": examTags or {"teaching": ["KARTET", "GPSTR", "HSTR", "CTET"], "kset": ["Paper-1"], "ugc_net": ["Paper-1"]},
-        "rawExamTagString": "[Teaching: KARTET, GPSTR, HSTR, CTET] [KSET: Paper-1] [UGC-NET: Paper-1]",
+        "examTags": examTags,
+        "rawExamTagString": raw_tag_string(examTags),
         "entities": entities or [],
         "keywords": keywords or [name.upper()]
     }
@@ -36,7 +48,8 @@ ROOT_SUBJECTS = [
                 "topics": [
                     ("stages_of_child_development_infancy_childhood_adolescence", "Stages of Child Development: Infancy, Early & Late Childhood, Adolescence"),
                     ("principles_of_development_cephalocaudal_proximodistal", "Principles of Development: Cephalocaudal, Proximodistal & Individual Differences"),
-                    ("role_of_heredity_and_environment_nature_vs_nurture", "Role of Heredity and Environment (Nature vs Nurture Dynamics)")
+                    ("role_of_heredity_and_environment_nature_vs_nurture", "Role of Heredity and Environment (Nature vs Nurture Dynamics)"),
+                    ("socialization_agents_self_concept", "Socialisation: Agents (Family, School, Peers, Media), Self-Concept & Gender Identity", TEACHING_TETS_ONLY)
                 ]
             },
             {
@@ -221,7 +234,32 @@ ROOT_SUBJECTS = [
                 "topics": [
                     ("national_education_policy_nep_2020_school_higher_education_5_3_3_4", "National Education Policy (NEP 2020): 5+3+3+4 Curricular Structure, PARAKH, NCF-SE 2023"),
                     ("right_to_education_act_rte_2009_provisions_pupil_teacher_ratio_smc", "Right to Education (RTE) Act 2009: Section Provisions, PTR (1:30, 1:35), SMC Role"),
-                    ("national_curriculum_frameworks_ncf_2005_ncf-se_2023_foundational_stage", "National Curriculum Frameworks: NCF 2005 Guiding Principles & NCF-FS / NCF-SE 2023")
+                    ("national_curriculum_frameworks_ncf_2005_ncf-se_2023_foundational_stage", "National Curriculum Frameworks: NCF 2005 Guiding Principles & NCF-FS / NCF-SE 2023"),
+                    ("education_commissions_and_earlier_policies", "Education Commissions & Earlier Policies: Kothari Commission, NPE 1968 & 1986, Three-Language Formula"),
+                    ("karnataka_education_act_1983", "Karnataka Education Act 1983: Classification of Institutions, Managing Committees, Government Directions & Staff Discipline", KEA_GFGC_PRINCIPAL)
+                ]
+            },
+            {
+                "id": "teaching_aptitude",
+                "name": "Teaching Aptitude (KSET & UGC-NET Paper 1)",
+                "examTags": HIGHER_EDU_PAPER1,
+                "topics": [
+                    ("teaching_concept_objectives_levels", "Teaching: Concept, Objectives, Levels (Memory, Understanding, Reflective) & Characteristics", HIGHER_EDU_PAPER1),
+                    ("learner_characteristics_adolescent_adult", "Learner Characteristics: Adolescent & Adult Learners, Individual Differences", HIGHER_EDU_PAPER1),
+                    ("factors_affecting_teaching", "Factors Affecting Teaching: Teacher, Learner, Support Material, Institutional Facilities & Learning Environment", HIGHER_EDU_PAPER1),
+                    ("methods_of_teaching_higher_education_offline_online", "Methods of Teaching in Higher Education: Teacher-Centred vs Learner-Centred, Offline vs Online (SWAYAM, MOOCs)", HIGHER_EDU_PAPER1),
+                    ("teaching_support_systems_and_evaluation_systems", "Teaching Support Systems & Evaluation Systems: ICT-Based Aids, CBCS & Computer-Based Testing", HIGHER_EDU_PAPER1)
+                ]
+            },
+            {
+                "id": "communication",
+                "name": "Communication (KSET & UGC-NET Paper 1)",
+                "examTags": HIGHER_EDU_PAPER1,
+                "topics": [
+                    ("communication_meaning_types_characteristics", "Communication: Meaning, Types (Verbal, Non-Verbal, Inter-Cultural, Group) & Characteristics", HIGHER_EDU_PAPER1),
+                    ("models_of_communication_aristotle_shannon_weaver_berlo", "Models of Communication: Aristotle, Lasswell, Shannon-Weaver & Berlo's SMCR", HIGHER_EDU_PAPER1),
+                    ("effective_classroom_communication_barriers_mehrabian", "Effective & Classroom Communication: Barriers, Mehrabian's 7-38-55 Rule", HIGHER_EDU_PAPER1),
+                    ("mass_media_and_society", "Mass Media & Society: Functions of Mass Communication; Traditional, Electronic, Outdoor & New Media", HIGHER_EDU_PAPER1)
                 ]
             },
             {
@@ -260,7 +298,9 @@ for sub in ROOT_SUBJECTS:
         domain_ids.append(d_id)
         topic_ids = []
         
-        for t_slug, t_name in dom["topics"]:
+        for topic in dom["topics"]:
+            t_slug, t_name = topic[0], topic[1]
+            t_tags = topic[2] if len(topic) > 2 else None
             t_id = f"{d_id}.{t_slug}"
             topic_ids.append(t_id)
             add_node(
@@ -272,7 +312,8 @@ for sub in ROOT_SUBJECTS:
                 subjectId=s_id,
                 parentId=d_id,
                 childrenIds=[],
-                ancestorIds=[s_id, d_id]
+                ancestorIds=[s_id, d_id],
+                examTags=t_tags
             )
             
         add_node(
@@ -284,7 +325,8 @@ for sub in ROOT_SUBJECTS:
             subjectId=s_id,
             parentId=s_id,
             childrenIds=topic_ids,
-            ancestorIds=[s_id]
+            ancestorIds=[s_id],
+            examTags=dom.get("examTags")
         )
         
     add_node(
@@ -304,9 +346,9 @@ l2 = sum(1 for n in teaching_nodes.values() if n["level"] == 2)
 l3 = sum(1 for n in teaching_nodes.values() if n["level"] == 3)
 
 teaching_kg = {
-    "version": "2.5.0",
+    "version": "2.6.0",
     "name": "Teaching & Education Examinations Knowledge Graph (KARTET, CTET, GPSTR, HSTR, KSET, UGC-NET)",
-    "generatedAt": "2026-08-22",
+    "generatedAt": "2026-11-22",
     "rootSubjectIds": root_ids,
     "nodes": teaching_nodes,
     "stats": {

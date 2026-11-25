@@ -1,0 +1,29 @@
+# FROZEN 2026-11-24: IDs are permanent. Edit this YAML directly; do not regenerate. New nodes take the next free serial.
+# GS Mains map: Essay (code ess). Level 2 = official UPSC syllabus line (verbatim; PDF split-word artefacts
+# repaired and to be checked against the printed notification). Themes link to Prelims topics as evidence.
+# KAS Mains tags are added on matching lines; Karnataka-only themes carry KAS tags only.
+map: gsm
+subject: ess
+nodes:
+
+- id: gsm.ess.0001
+  level: 1
+  kind: paper
+  label: "Essay"
+  aliases: ["Essay Paper", "Paper-I Essay"]
+  syllabus_text: "Essay: Candidates will be required to write an essay on a specific topic. The choice of subjects will be given."
+  description: "Essay paper of the Civil Services Main Examination; KAS Mains Paper I is also an essay paper."
+  exam_tags: {set: [upsc.cse.mains.essay, kpsc.kas.mains.essay]}
+  sources: ["upsc-cse-syllabus: Civil Services (Main) Examination", "kpsc-kas-mains-syllabus-2021"]
+  status: approved
+
+- {id: gsm.ess.0002, level: 2, kind: syllabus_line, home: gsm.ess.0001, label: "Essay: Write on a Specific Topic", official_no: "Essay", syllabus_text: "Essay: Candidates will be required to write an essay on a specific topic. The choice of subjects will be given. They will be expected to keep closely to the subject of the essay to arrange their ideas in orderly fashion, and to write concisely. Credit will be given for effective and exact expression.", description: "Single syllabus line for the essay paper.", status: approved}
+- {id: gsm.ess.0003, level: 3, kind: theme, home: gsm.ess.0002, label: "Philosophical & Abstract Essays", description: "Essays on quotes and abstract ideas such as truth, happiness, time and values.", status: approved}
+- {id: gsm.ess.0004, level: 3, kind: theme, home: gsm.ess.0002, label: "Society, Women & Education Essays", description: "Essays on social change, gender, education and youth.", links: [{rel: evidence_for, to: gsp.soc.0010}, {rel: evidence_for, to: gsp.soc.0021}, {rel: evidence_for, to: gsp.soc.0039}], status: approved}
+- {id: gsm.ess.0005, level: 3, kind: theme, home: gsm.ess.0002, label: "Polity, Governance & Democracy Essays", description: "Essays on democracy, institutions, governance and citizenship.", links: [{rel: evidence_for, to: gsp.pol.0124}], status: approved}
+- {id: gsm.ess.0006, level: 3, kind: theme, home: gsm.ess.0002, label: "Economy & Development Essays", description: "Essays on growth, inequality, employment and development.", links: [{rel: evidence_for, to: gsp.eco.0009}, {rel: evidence_for, to: gsp.eco.0007}], status: approved}
+- {id: gsm.ess.0007, level: 3, kind: theme, home: gsm.ess.0002, label: "Science, Technology & Future Essays", description: "Essays on technology, AI and the future of work.", links: [{rel: evidence_for, to: gsp.sci.0049}], status: approved}
+- {id: gsm.ess.0008, level: 3, kind: theme, home: gsm.ess.0002, label: "Environment & Sustainability Essays", description: "Essays on climate, nature and sustainable living.", links: [{rel: evidence_for, to: gsp.env.0020}], status: approved}
+- {id: gsm.ess.0009, level: 3, kind: theme, home: gsm.ess.0002, label: "India & the World Essays", description: "Essays on India's global role, peace and conflict.", links: [{rel: evidence_for, to: gsp.irl.0002}], status: approved}
+- {id: gsm.ess.0010, level: 3, kind: theme, home: gsm.ess.0002, label: "Essay Writing Skills", description: "Structure, introduction, body, conclusion, use of examples, and multi-dimensional treatment.", status: approved}
+

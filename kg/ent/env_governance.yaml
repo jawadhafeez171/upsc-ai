@@ -1,0 +1,31 @@
+# Entities for Environment – Laws, Institutions & Conventions. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.law.3101, level: 5, entity_type: law, home: gsp.env.0027, label: "Wildlife (Protection) Act, 1972", description: "Protects wildlife through schedules and protected areas; amended in 2022."}
+- {id: ent.law.3102, level: 5, entity_type: law, home: gsp.env.0027, label: "Water (Prevention and Control of Pollution) Act, 1974", description: "Created the pollution control boards."}
+- {id: ent.law.3103, level: 5, entity_type: law, home: gsp.env.0027, label: "Forest (Conservation) Act, 1980", aliases: ["Van Sanrakshan Evam Samvardhan Adhiniyam"], description: "Regulates diversion of forest land; amended in 2023 as the Van (Sanrakshan Evam Samvardhan) Adhiniyam."}
+- {id: ent.law.3104, level: 5, entity_type: law, home: gsp.env.0027, label: "Air (Prevention and Control of Pollution) Act, 1981", description: "Law on air pollution."}
+- {id: ent.law.3105, level: 5, entity_type: law, home: gsp.env.0027, label: "Environment (Protection) Act, 1986", aliases: ["EPA 1986"], description: "Umbrella law enacted after the Bhopal disaster."}
+- {id: ent.law.3106, level: 5, entity_type: law, home: gsp.env.0027, label: "Biological Diversity Act, 2002", description: "Implements the CBD; set up the National Biodiversity Authority."}
+- {id: ent.law.3107, level: 5, entity_type: law, home: gsp.env.0027, label: "Forest Rights Act, 2006", aliases: ["FRA"], description: "Recognises forest rights of Scheduled Tribes and other forest dwellers.", also_in: [gsp.pol.0095, gsp.soc.0031]}
+- {id: ent.law.3108, level: 5, entity_type: law, home: gsp.env.0027, label: "Compensatory Afforestation Fund Act, 2016", aliases: ["CAMPA"], description: "Created CAMPA funds for afforestation."}
+- {id: ent.con.3401, level: 5, entity_type: concept, home: gsp.env.0028, label: "EIA Notification, 2006", description: "Process for prior environmental clearance of projects."}
+- {id: ent.con.3402, level: 5, entity_type: concept, home: gsp.env.0028, label: "Coastal Regulation Zone", aliases: ["CRZ"], description: "Rules regulating activities along the coast."}
+- {id: ent.con.3403, level: 5, entity_type: concept, home: gsp.env.0028, label: "Public Hearing in EIA", description: "Stage for local consultation in clearance."}
+- {id: ent.ins.3101, level: 5, entity_type: institution, home: gsp.env.0029, label: "Central Pollution Control Board", aliases: ["CPCB"], description: "Statutory body under the Water Act."}
+- {id: ent.ins.3102, level: 5, entity_type: institution, home: gsp.env.0029, label: "National Biodiversity Authority", aliases: ["NBA"], description: "Statutory body at Chennai under the Biological Diversity Act."}
+- {id: ent.ins.3103, level: 5, entity_type: institution, home: gsp.env.0029, label: "National Tiger Conservation Authority", aliases: ["NTCA"], description: "Statutory body under the Wildlife Act."}
+- {id: ent.ins.3104, level: 5, entity_type: institution, home: gsp.env.0029, label: "Wildlife Crime Control Bureau", aliases: ["WCCB"], description: "Statutory body to combat wildlife crime."}
+- {id: ent.ins.3105, level: 5, entity_type: institution, home: gsp.env.0029, label: "Genetic Engineering Appraisal Committee", aliases: ["GEAC"], description: "Approves genetically modified organisms.", also_in: [gsp.sci.0062]}
+- {id: ent.ins.3106, level: 5, entity_type: institution, home: gsp.env.0029, label: "Animal Welfare Board of India", aliases: ["AWBI"], description: "Statutory advisory body on animal welfare."}
+- {id: ent.txt.3101, level: 5, entity_type: text, home: gsp.env.0030, label: "Convention on Biological Diversity", aliases: ["CBD"], description: "Opened for signature at the Rio Earth Summit (1992)."}
+- {id: ent.txt.3102, level: 5, entity_type: text, home: gsp.env.0030, label: "Cartagena Protocol", description: "Protocol on biosafety under the CBD."}
+- {id: ent.txt.3103, level: 5, entity_type: text, home: gsp.env.0030, label: "Nagoya Protocol", description: "Protocol on access and benefit sharing under the CBD."}
+- {id: ent.txt.3104, level: 5, entity_type: text, home: gsp.env.0030, label: "Kunming-Montreal Global Biodiversity Framework", aliases: ["30x30"], description: "2022 framework including the 30x30 target."}
+- {id: ent.txt.3105, level: 5, entity_type: text, home: gsp.env.0030, label: "CITES", description: "Convention on international trade in endangered species."}
+- {id: ent.txt.3106, level: 5, entity_type: text, home: gsp.env.0030, label: "Ramsar Convention", description: "1971 convention on wetlands; India joined in 1982.", also_in: [gsp.map.0013]}
+- {id: ent.txt.3107, level: 5, entity_type: text, home: gsp.env.0030, label: "Convention on Migratory Species", aliases: ["CMS", "Bonn Convention"], description: "Bonn Convention; India hosted COP13 in 2020."}
+- {id: ent.txt.3108, level: 5, entity_type: text, home: gsp.env.0030, label: "UNCCD", description: "Convention to combat desertification.", also_in: [gsp.env.0017]}
+- {id: ent.txt.3109, level: 5, entity_type: text, home: gsp.env.0030, label: "Basel, Rotterdam and Stockholm Conventions", description: "Conventions on hazardous waste, chemicals trade and persistent organic pollutants."}
+- {id: ent.txt.3110, level: 5, entity_type: text, home: gsp.env.0030, label: "Minamata Convention", description: "Convention on mercury."}

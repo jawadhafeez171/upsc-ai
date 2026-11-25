@@ -1,0 +1,107 @@
+# GS Prelims map: Art & Culture (subject code: art)
+# Schema: kg/SCHEMA.md. IDs are permanent. Edit labels freely, never IDs.
+# Monuments live under their architectural style and are linked from UNESCO World Heritage Sites.
+
+map: gsp
+subject: art
+nodes:
+
+- id: gsp.art.0001
+  level: 1
+  label: "Art & Culture"
+  aliases: [Indian Culture, Indian Heritage, Art and Culture, Indian Art]
+  description: "Indian architecture, sculpture, painting, performing arts, literature, philosophy, festivals, crafts, knowledge traditions and heritage institutions."
+  exam_tags: {set: [all_gs_objective]}
+  sources: ["upsc-cse-syllabus: Mains GS1 – Indian culture: Art Forms, Literature and Architecture", "kpsc-kas-mains: GS1 Unit 1 – Cultural Heritage of India"]
+
+# ═════════════ ARCHITECTURE & SCULPTURE ═════════════
+- {id: gsp.art.0002, level: 2, home: gsp.art.0001, label: "Architecture & Sculpture", aliases: [Indian Architecture], description: "From Harappan art to colonial and modern architecture."}
+- {id: gsp.art.0003, level: 3, home: gsp.art.0002, label: "Harappan Art", description: "Sculpture, seals and terracotta of the Harappan civilisation."}
+- {id: gsp.art.0004, level: 3, home: gsp.art.0002, label: "Mauryan Art", aliases: [Mauryan Architecture], description: "Court art of the Mauryas: polished pillars, capitals, yaksha figures and the first rock-cut caves."}
+- {id: gsp.art.0005, level: 3, home: gsp.art.0002, label: "Stupas", aliases: [Stupa Architecture], description: "Buddhist relic mounds and their gateways and railings."}
+- {id: gsp.art.0006, level: 3, home: gsp.art.0002, label: "Rock-Cut Caves", aliases: [Cave Architecture, Chaityas, Viharas], description: "Buddhist, Hindu and Jain cave architecture."}
+- {id: gsp.art.0007, level: 3, home: gsp.art.0002, label: "Schools of Sculpture & Bronzes", aliases: [Sculpture], description: "Gandhara, Mathura and Amaravati schools, and bronze casting."}
+- {id: gsp.art.0008, level: 3, home: gsp.art.0002, label: "Temple Architecture", aliases: [Hindu Temple Architecture], description: "Early temples and the Nagara, Dravida and Vesara styles."}
+- {id: gsp.art.0009, level: 4, home: gsp.art.0008, label: "Nagara Style", aliases: [North Indian Temple Style], description: "Northern temple style with a curvilinear shikhara."}
+- {id: gsp.art.0010, level: 4, home: gsp.art.0008, label: "Dravida Style", aliases: [South Indian Temple Style], description: "Southern temple style with a pyramidal vimana and gopurams."}
+- {id: gsp.art.0011, level: 4, home: gsp.art.0008, label: "Vesara & Deccan Styles", aliases: [Vesara, Hybrid Style], description: "Hybrid Deccan styles combining Nagara and Dravida features."}
+- {id: gsp.art.0012, level: 4, home: gsp.art.0008, label: "Gupta & Early Temples", description: "Early structural temples of the Gupta period."}
+- {id: gsp.art.0013, level: 3, home: gsp.art.0002, label: "Indo-Islamic Architecture", description: "Architecture of the Sultanate, provincial kingdoms and the Mughals."}
+- {id: gsp.art.0014, level: 4, home: gsp.art.0013, label: "Sultanate Architecture", description: "Mosques, towers, tombs and forts of the Delhi Sultanate; the true arch and dome."}
+- {id: gsp.art.0015, level: 4, home: gsp.art.0013, label: "Provincial Styles", aliases: [Deccani Architecture, Regional Islamic Architecture], description: "Bengal, Jaunpur, Malwa, Gujarat and Deccan styles."}
+- {id: gsp.art.0016, level: 4, home: gsp.art.0013, label: "Mughal Architecture", description: "Tombs, forts, mosques and gardens of the Mughals."}
+- {id: gsp.art.0017, level: 3, home: gsp.art.0002, label: "Colonial & Modern Architecture", aliases: [Indo-Saracenic, Colonial Architecture], description: "European, Indo-Saracenic and modernist architecture."}
+
+# ═════════════ PAINTING ═════════════
+- {id: gsp.art.0018, level: 2, home: gsp.art.0001, label: "Painting", aliases: [Indian Painting, Visual Arts], description: "Murals, miniatures, folk and tribal painting, and modern art."}
+- {id: gsp.art.0019, level: 3, home: gsp.art.0018, label: "Mural Painting", aliases: [Murals, Wall Paintings], description: "Prehistoric rock art and cave and temple murals."}
+- {id: gsp.art.0020, level: 3, home: gsp.art.0018, label: "Miniature Painting", aliases: [Miniatures], description: "Manuscript and court miniatures from the Palas to the Pahari schools."}
+- {id: gsp.art.0021, level: 4, home: gsp.art.0020, label: "Mughal Painting", description: "Court painting under Akbar, Jahangir and Shah Jahan."}
+- {id: gsp.art.0022, level: 4, home: gsp.art.0020, label: "Rajasthani Painting", aliases: [Rajput Painting], description: "Mewar, Bundi, Kota, Kishangarh and other Rajasthani schools."}
+- {id: gsp.art.0023, level: 4, home: gsp.art.0020, label: "Pahari Painting", description: "Basohli, Guler and Kangra schools of the hills."}
+- {id: gsp.art.0024, level: 4, home: gsp.art.0020, label: "Pala & Deccani Painting", description: "Pala palm-leaf manuscripts and Deccani court painting."}
+- {id: gsp.art.0025, level: 3, home: gsp.art.0018, label: "Folk & Tribal Painting", aliases: [Folk Art], description: "Regional folk, scroll and tribal painting traditions."}
+- {id: gsp.art.0026, level: 3, home: gsp.art.0018, label: "Modern Indian Art", description: "From Raja Ravi Varma and the Bengal School to the Progressive Artists."}
+
+# ═════════════ PERFORMING ARTS ═════════════
+- {id: gsp.art.0027, level: 2, home: gsp.art.0001, label: "Performing Arts", description: "Dance, music, instruments, theatre and puppetry."}
+- {id: gsp.art.0028, level: 3, home: gsp.art.0027, label: "Classical Dances", aliases: [Indian Classical Dance], description: "Dance forms recognised as classical, rooted in the Natya Shastra."}
+- {id: gsp.art.0029, level: 3, home: gsp.art.0027, label: "Folk Dances", description: "Regional folk and ritual dances."}
+- {id: gsp.art.0030, level: 3, home: gsp.art.0027, label: "Classical Music", aliases: [Indian Classical Music], description: "Hindustani and Carnatic traditions."}
+- {id: gsp.art.0031, level: 4, home: gsp.art.0030, label: "Hindustani Music", description: "North Indian classical music: forms, gharanas and musicians."}
+- {id: gsp.art.0032, level: 4, home: gsp.art.0030, label: "Carnatic Music", description: "South Indian classical music: Trinity, kritis and the melakarta system."}
+- {id: gsp.art.0033, level: 3, home: gsp.art.0027, label: "Musical Instruments", description: "Classification of instruments and major instruments."}
+- {id: gsp.art.0034, level: 3, home: gsp.art.0027, label: "Theatre & Puppetry", aliases: [Folk Theatre, Puppetry], description: "Traditional theatre forms and puppetry traditions."}
+
+# ═════════════ LITERATURE & LANGUAGES ═════════════
+- {id: gsp.art.0035, level: 2, home: gsp.art.0001, label: "Literature & Languages", aliases: [Indian Literature], description: "Sanskrit and regional literature, classical languages and scripts."}
+- {id: gsp.art.0036, level: 3, home: gsp.art.0035, label: "Sanskrit Literature", aliases: [Epics, Classical Sanskrit Literature], description: "Epics, classical drama and poetry, and story literature."}
+- {id: gsp.art.0037, level: 3, home: gsp.art.0035, label: "Regional Literature", aliases: [Vernacular Literature], description: "Major works and writers of Indian languages."}
+- {id: gsp.art.0038, level: 3, home: gsp.art.0035, label: "Classical Languages & Scripts", aliases: [Indian Scripts], description: "Languages declared classical and the evolution of scripts."}
+
+# ═════════════ RELIGION & PHILOSOPHY ═════════════
+- {id: gsp.art.0039, level: 2, home: gsp.art.0001, label: "Religion & Philosophy", aliases: [Indian Philosophy], description: "Schools of Indian philosophy and religious traditions."}
+- {id: gsp.art.0040, level: 3, home: gsp.art.0039, label: "Schools of Indian Philosophy", aliases: [Darshanas, Astika Schools, Orthodox Schools], description: "The six orthodox darshanas; heterodox schools are under History."}
+- {id: gsp.art.0041, level: 3, home: gsp.art.0039, label: "Religious Traditions", description: "Shaivism, Vaishnavism, Shaktism, Sikhism and other traditions."}
+
+# ═════════════ FESTIVALS, CRAFTS & HERITAGE ═════════════
+- {id: gsp.art.0042, level: 2, home: gsp.art.0001, label: "Festivals, Crafts & Heritage", description: "Fairs and festivals, crafts and GI products, UNESCO heritage, martial arts and traditional sports."}
+- {id: gsp.art.0043, level: 3, home: gsp.art.0042, label: "Fairs & Festivals", description: "Major religious, harvest and cultural festivals."}
+- {id: gsp.art.0044, level: 3, home: gsp.art.0042, label: "Handicrafts, Textiles & GI Tags", aliases: [Handicrafts, Textiles, GI Tags], description: "Traditional crafts and textiles and Geographical Indications."}
+- {id: gsp.art.0045, level: 3, home: gsp.art.0042, label: "UNESCO World Heritage Sites in India", aliases: [World Heritage Sites, UNESCO Sites], description: "Indian properties on the World Heritage List."}
+- {id: gsp.art.0046, level: 3, home: gsp.art.0042, label: "Intangible Cultural Heritage", aliases: [ICH, UNESCO Intangible Heritage], description: "Indian elements on UNESCO's Representative List of Intangible Cultural Heritage."}
+- {id: gsp.art.0047, level: 3, home: gsp.art.0042, label: "Martial Arts & Traditional Sports", aliases: [Indian Martial Arts, Indigenous Sports], description: "Traditional martial arts and indigenous sports."}
+
+# ═════════════ KNOWLEDGE TRADITIONS ═════════════
+- {id: gsp.art.0048, level: 2, home: gsp.art.0001, label: "Indian Knowledge Traditions", aliases: [Science in Ancient India, Ancient Indian Science], description: "Mathematics, astronomy, medicine, metallurgy and engineering in pre-modern India."}
+- {id: gsp.art.0049, level: 3, home: gsp.art.0048, label: "Mathematics & Astronomy", description: "Contributions to mathematics and astronomy."}
+- {id: gsp.art.0050, level: 3, home: gsp.art.0048, label: "Medicine & Health Systems", description: "Ayurveda, surgery and other traditional systems of medicine."}
+- {id: gsp.art.0051, level: 3, home: gsp.art.0048, label: "Metallurgy & Engineering", description: "Iron and steel, metal casting and water engineering."}
+
+# ═════════════ CALENDARS, SYMBOLS & INSTITUTIONS ═════════════
+- {id: gsp.art.0052, level: 2, home: gsp.art.0001, label: "Calendars, Symbols & Cultural Institutions", description: "Calendars and eras, national symbols, cultural bodies, heritage schemes and cultural awards."}
+- {id: gsp.art.0053, level: 3, home: gsp.art.0052, label: "Calendars & Eras", aliases: [Indian Calendar, Eras], description: "Indian eras and the national calendar."}
+- {id: gsp.art.0054, level: 3, home: gsp.art.0052, label: "National Symbols", description: "The national emblem, flag, anthem, song and other symbols."}
+- {id: gsp.art.0055, level: 3, home: gsp.art.0052, label: "Cultural Institutions", aliases: [Akademis, Cultural Bodies], description: "ASI, the national akademis, museums and other cultural bodies."}
+- {id: gsp.art.0056, level: 3, home: gsp.art.0052, label: "Heritage Conservation & Schemes", aliases: [Heritage Schemes], description: "Laws and government schemes for heritage and pilgrimage sites."}
+- {id: gsp.art.0057, level: 3, home: gsp.art.0052, label: "Cultural & Literary Awards", description: "Major awards for literature and the arts."}
+
+# ═════════════ KARNATAKA ═════════════
+- id: gsp.art.0058
+  level: 2
+  home: gsp.art.0001
+  label: "Art & Culture of Karnataka"
+  aliases: [Karnataka Culture, Karnataka Heritage]
+  description: "Karnataka's architecture, performing and folk arts, crafts, literature, music and festivals."
+  exam_tags: {remove: [national_only]}
+- {id: gsp.art.0059, level: 3, home: gsp.art.0058, label: "Temple & Monument Architecture of Karnataka", description: "Architecture from the Chalukyas to the Wodeyars."}
+- {id: gsp.art.0060, level: 4, home: gsp.art.0059, label: "Chalukya Architecture", aliases: [Badami Chalukya Architecture], description: "Temples of Aihole, Badami and Pattadakal."}
+- {id: gsp.art.0061, level: 4, home: gsp.art.0059, label: "Hoysala Architecture", description: "Star-shaped soapstone temples of Belur, Halebidu and Somanathapura."}
+- {id: gsp.art.0062, level: 4, home: gsp.art.0059, label: "Vijayanagara Architecture", aliases: [Hampi Monuments], description: "Monuments of Hampi and the Vijayanagara style."}
+- {id: gsp.art.0063, level: 4, home: gsp.art.0059, label: "Other Monuments of Karnataka", description: "Jain, Deccan Sultanate and Wodeyar-era monuments."}
+- {id: gsp.art.0064, level: 3, home: gsp.art.0058, label: "Yakshagana, Theatre & Puppetry of Karnataka", description: "Yakshagana, open-air theatre and puppetry."}
+- {id: gsp.art.0065, level: 3, home: gsp.art.0058, label: "Folk Arts & Traditional Sports of Karnataka", aliases: [Karnataka Folk Dances], description: "Folk dances, ritual performances and traditional sports."}
+- {id: gsp.art.0066, level: 3, home: gsp.art.0058, label: "Painting, Crafts & GI Products of Karnataka", aliases: [Karnataka GI Tags, Karnataka Handicrafts], description: "Mysore painting, crafts and Geographical Indications of Karnataka."}
+- {id: gsp.art.0067, level: 3, home: gsp.art.0058, label: "Kannada Literature", aliases: [Kannada Sahitya], description: "Kannada literature from Kavirajamarga to the Jnanpith awardees.", also_in: [gsp.art.0037, lng.kan.0022], exam_tags: {add: [karnataka_language]}}
+- {id: gsp.art.0068, level: 3, home: gsp.art.0058, label: "Festivals of Karnataka", description: "State and regional festivals and fairs."}
+- {id: gsp.art.0069, level: 3, home: gsp.art.0058, label: "Music of Karnataka", description: "Karnataka's place in Carnatic and Hindustani music."}

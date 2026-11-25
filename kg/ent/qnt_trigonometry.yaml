@@ -1,0 +1,10 @@
+# Entities for Quantitative Aptitude – Trigonometry. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.6701, level: 5, entity_type: concept, home: gsp.qnt.0028, label: "Trigonometric Ratios", aliases: ["Sine", "Cosine"], description: "Sine, cosine, tangent and their reciprocals."}
+- {id: ent.con.6702, level: 5, entity_type: concept, home: gsp.qnt.0028, label: "Standard Angle Values", description: "Values at 0°, 30°, 45°, 60° and 90°."}
+- {id: ent.con.6703, level: 5, entity_type: concept, home: gsp.qnt.0028, label: "Trigonometric Identities", description: "sin² θ + cos² θ = 1 and related identities."}
+- {id: ent.con.6704, level: 5, entity_type: concept, home: gsp.qnt.0028, label: "Complementary Angles", description: "Ratios of (90° − θ)."}
+- {id: ent.con.6705, level: 5, entity_type: concept, home: gsp.qnt.0029, label: "Angles of Elevation and Depression", aliases: ["Angle of Depression"], description: "Angles above or below the horizontal line of sight."}
+- {id: ent.con.6706, level: 5, entity_type: concept, home: gsp.qnt.0029, label: "Tower and Shadow Problems", description: "Height of a tower, pole or building from shadows and angles."}

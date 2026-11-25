@@ -1,0 +1,9 @@
+# Entities for Quantitative Aptitude – Number Series. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.6901, level: 5, entity_type: concept, home: gsp.qnt.0036, label: "Difference-Based Series", description: "Series with constant or changing differences."}
+- {id: ent.con.6902, level: 5, entity_type: concept, home: gsp.qnt.0036, label: "Ratio-Based Series", description: "Series formed by multiplying or dividing."}
+- {id: ent.con.6903, level: 5, entity_type: concept, home: gsp.qnt.0036, label: "Square, Cube and Prime Series", description: "Series of squares, cubes, primes and their variations."}
+- {id: ent.con.6904, level: 5, entity_type: concept, home: gsp.qnt.0036, label: "Mixed and Alternate Series", description: "Two series running alternately or combined operations."}
+- {id: ent.con.6905, level: 5, entity_type: concept, home: gsp.qnt.0036, label: "Wrong Number Series", description: "Find the term that breaks the pattern."}

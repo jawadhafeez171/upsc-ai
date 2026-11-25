@@ -1,0 +1,42 @@
+# Entities for Science & Technology – Defence Technology. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.5501, level: 5, entity_type: concept, home: gsp.sci.0039, label: "IGMDP", aliases: ["Integrated Guided Missile Development Programme"], description: "Integrated Guided Missile Development Programme (1983), led by A.P.J. Abdul Kalam."}
+- {id: ent.con.5502, level: 5, entity_type: concept, home: gsp.sci.0039, label: "Agni Missiles", aliases: ["Agni-V", "Mission Divyastra", "MIRV"], description: "Surface-to-surface ballistic missiles; Agni-V has MIRV capability (Mission Divyastra, 2024)."}
+- {id: ent.con.5503, level: 5, entity_type: concept, home: gsp.sci.0039, label: "Prithvi Missile", description: "Short-range surface-to-surface missile, the first from IGMDP."}
+- {id: ent.con.5504, level: 5, entity_type: concept, home: gsp.sci.0039, label: "BrahMos", description: "Supersonic cruise missile built jointly with Russia; named after the Brahmaputra and Moskva.", also_in: [gsp.irl.0015]}
+- {id: ent.con.5505, level: 5, entity_type: concept, home: gsp.sci.0039, label: "Akash Missile", aliases: ["Akash-NG"], description: "Medium-range surface-to-air missile."}
+- {id: ent.con.5506, level: 5, entity_type: concept, home: gsp.sci.0039, label: "Nag and Anti-Tank Missiles", aliases: ["Helina"], description: "Anti-tank guided missiles such as Nag and Helina."}
+- {id: ent.con.5507, level: 5, entity_type: concept, home: gsp.sci.0039, label: "Astra Missile", description: "Beyond-visual-range air-to-air missile."}
+- {id: ent.con.5508, level: 5, entity_type: concept, home: gsp.sci.0039, label: "K-Series Missiles", aliases: ["K-4", "K-15 Sagarika"], description: "Submarine-launched ballistic missiles such as K-4 and K-15."}
+- {id: ent.con.5509, level: 5, entity_type: concept, home: gsp.sci.0039, label: "Ballistic Missile Defence", aliases: ["BMD"], description: "Two-tier interceptor system (Prithvi Air Defence and Advanced Air Defence)."}
+- {id: ent.con.5510, level: 5, entity_type: concept, home: gsp.sci.0039, label: "Hypersonic Missiles", aliases: ["Hypersonic Glide Vehicle"], description: "Missiles faster than Mach 5; India tested a long-range hypersonic missile in 2024."}
+- {id: ent.con.5511, level: 5, entity_type: concept, home: gsp.sci.0039, label: "Cruise and Ballistic Missiles", aliases: ["Cruise Missile"], description: "Cruise missiles fly powered at low altitude; ballistic missiles follow an arc."}
+- {id: ent.con.5512, level: 5, entity_type: concept, home: gsp.sci.0039, label: "Pralay and Nirbhay", aliases: ["Pralay", "Nirbhay"], description: "Quasi-ballistic missile and subsonic cruise missile."}
+- {id: ent.con.5513, level: 5, entity_type: concept, home: gsp.sci.0039, label: "S-400 Triumf", aliases: ["S-400"], description: "Russian long-range air defence system bought by India.", also_in: [gsp.irl.0015]}
+- {id: ent.con.5514, level: 5, entity_type: concept, home: gsp.sci.0040, label: "Tejas", aliases: ["LCA Tejas"], description: "Indigenous light combat aircraft built by HAL.", also_in: [gsp.sci.0084]}
+- {id: ent.con.5515, level: 5, entity_type: concept, home: gsp.sci.0040, label: "Rafale", description: "French multirole fighter bought by India."}
+- {id: ent.con.5516, level: 5, entity_type: concept, home: gsp.sci.0040, label: "AMCA", description: "Advanced Medium Combat Aircraft, a planned fifth-generation fighter."}
+- {id: ent.con.5517, level: 5, entity_type: concept, home: gsp.sci.0040, label: "Indian Helicopters", aliases: ["Prachand", "Dhruv ALH"], description: "Dhruv advanced light helicopter and Prachand light combat helicopter by HAL."}
+- {id: ent.con.5518, level: 5, entity_type: concept, home: gsp.sci.0040, label: "Military Drones", aliases: ["MQ-9B", "Tapas"], description: "Unmanned aerial vehicles such as Rustom, Tapas and MQ-9B."}
+- {id: ent.con.5519, level: 5, entity_type: concept, home: gsp.sci.0040, label: "AEW&C Systems", description: "Airborne early warning and control aircraft such as Netra."}
+- {id: ent.con.5520, level: 5, entity_type: concept, home: gsp.sci.0040, label: "Anti-Drone Systems", aliases: ["Counter-Drone"], description: "Systems to detect and disable drones.", also_in: [gsp.sec.0014]}
+- {id: ent.con.5521, level: 5, entity_type: concept, home: gsp.sci.0041, label: "INS Vikrant", aliases: ["IAC-1"], description: "First indigenous aircraft carrier, commissioned in September 2022."}
+- {id: ent.con.5522, level: 5, entity_type: concept, home: gsp.sci.0041, label: "INS Vikramaditya", description: "Aircraft carrier bought from Russia, commissioned in 2013."}
+- {id: ent.con.5523, level: 5, entity_type: concept, home: gsp.sci.0041, label: "Arihant-Class Submarines", aliases: ["INS Arihant", "INS Arighaat", "SSBN"], description: "Nuclear-powered ballistic missile submarines: INS Arihant (2016) and INS Arighaat (2024)."}
+- {id: ent.con.5524, level: 5, entity_type: concept, home: gsp.sci.0041, label: "Project 75 (Kalvari Class)", aliases: ["Kalvari Class", "Scorpene"], description: "Scorpene-class diesel-electric submarines built at Mazagon Dock."}
+- {id: ent.con.5525, level: 5, entity_type: concept, home: gsp.sci.0041, label: "Destroyers and Frigates", aliases: ["Project 15B", "Project 17A"], description: "Kolkata, Visakhapatnam and Nilgiri-class warships."}
+- {id: ent.con.5526, level: 5, entity_type: concept, home: gsp.sci.0041, label: "Nuclear Triad", description: "Ability to launch nuclear weapons from land, air and sea; India completed it in 2018.", also_in: [gsp.sec.0005]}
+- {id: ent.con.5527, level: 5, entity_type: concept, home: gsp.sci.0042, label: "Arjun Tank", description: "Indigenous main battle tank."}
+- {id: ent.con.5528, level: 5, entity_type: concept, home: gsp.sci.0042, label: "Pinaka", description: "Multi-barrel rocket launcher system."}
+- {id: ent.con.5529, level: 5, entity_type: concept, home: gsp.sci.0042, label: "Artillery Guns", aliases: ["ATAGS", "K9 Vajra", "Dhanush"], description: "Dhanush, ATAGS and K9 Vajra guns."}
+- {id: ent.con.5530, level: 5, entity_type: concept, home: gsp.sci.0042, label: "Small Arms", aliases: ["AK-203", "INSAS"], description: "INSAS and AK-203 rifles."}
+- {id: ent.ins.5501, level: 5, entity_type: institution, home: gsp.sci.0043, label: "DRDO", aliases: ["Defence Research and Development Organisation"], description: "Defence Research and Development Organisation, formed in 1958."}
+- {id: ent.ins.5502, level: 5, entity_type: institution, home: gsp.sci.0043, label: "Defence PSUs", aliases: ["HAL", "BEL"], description: "HAL, BEL, BEML, Mazagon Dock and other defence firms.", also_in: [gsp.sci.0084]}
+- {id: ent.scm.5501, level: 5, entity_type: scheme, home: gsp.sci.0043, label: "iDEX", description: "Innovations for Defence Excellence, from 2018."}
+- {id: ent.con.5531, level: 5, entity_type: concept, home: gsp.sci.0043, label: "Positive Indigenisation Lists", description: "Lists of items the forces must buy from Indian makers."}
+- {id: ent.txt.5501, level: 5, entity_type: text, home: gsp.sci.0043, label: "Defence Acquisition Procedure 2020", aliases: ["DAP 2020"], description: "Rules for defence purchases giving preference to Indian makers."}
+- {id: ent.con.5532, level: 5, entity_type: concept, home: gsp.sci.0043, label: "Defence Industrial Corridors", description: "Corridors in Uttar Pradesh and Tamil Nadu."}
+- {id: ent.con.5533, level: 5, entity_type: concept, home: gsp.sci.0043, label: "Defence Exports", description: "India's growing defence exports, such as BrahMos to the Philippines."}
+- {id: ent.con.5534, level: 5, entity_type: concept, home: gsp.sci.0043, label: "Directed Energy Weapons", aliases: ["Laser Weapons"], description: "Laser and microwave weapons."}

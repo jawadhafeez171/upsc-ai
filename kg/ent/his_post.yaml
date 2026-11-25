@@ -1,0 +1,54 @@
+# Entities for History – Post-Independence India (1947–1991). Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.per.0501, level: 5, entity_type: person, home: gsp.his.0153, label: "Vallabhbhai Patel", aliases: ["Sardar Patel", "Iron Man of India"], description: "Led the integration of princely states.", also_in: [gsp.his.0146]}
+- {id: ent.per.0502, level: 5, entity_type: person, home: gsp.his.0153, label: "V.P. Menon", description: "Secretary who worked with Patel on integration."}
+- {id: ent.con.0501, level: 5, entity_type: concept, home: gsp.his.0153, label: "Instrument of Accession", description: "Document by which princely states acceded to India."}
+- {id: ent.evt.0501, level: 5, entity_type: event, home: gsp.his.0153, label: "Integration of Junagadh", description: "Plebiscite held in 1948."}
+- {id: ent.evt.0502, level: 5, entity_type: event, home: gsp.his.0153, label: "Operation Polo", description: "September 1948; integration of Hyderabad.", also_in: [gsp.his.0201]}
+- {id: ent.evt.0503, level: 5, entity_type: event, home: gsp.his.0153, label: "Accession of Jammu & Kashmir", description: "26 October 1947.", also_in: [gsp.irl.0007]}
+- {id: ent.evt.0504, level: 5, entity_type: event, home: gsp.his.0153, label: "Liberation of Goa", aliases: ["Operation Vijay (1961)"], description: "December 1961."}
+- {id: ent.cmt.0501, level: 5, entity_type: committee, home: gsp.his.0154, label: "Dar Commission", description: "1948 commission on linguistic provinces."}
+- {id: ent.cmt.0502, level: 5, entity_type: committee, home: gsp.his.0154, label: "JVP Committee", description: "1948–49 committee of Nehru, Patel and Pattabhi Sitaramayya."}
+- {id: ent.per.0503, level: 5, entity_type: person, home: gsp.his.0154, label: "Potti Sriramulu", description: "Died after a fast for a separate Andhra state (1952)."}
+- {id: ent.evt.0505, level: 5, entity_type: event, home: gsp.his.0154, label: "Formation of Andhra State", description: "1 October 1953."}
+- {id: ent.law.0501, level: 5, entity_type: law, home: gsp.his.0154, label: "States Reorganisation Act, 1956", description: "Reorganised states largely on linguistic lines.", also_in: [gsp.his.0202]}
+- {id: ent.evt.0506, level: 5, entity_type: event, home: gsp.his.0154, label: "Bifurcation of Bombay State", description: "1960; Maharashtra and Gujarat formed."}
+- {id: ent.per.0504, level: 5, entity_type: person, home: gsp.his.0155, label: "Jawaharlal Nehru", description: "First Prime Minister of India (1947–64).", also_in: [gsp.his.0151]}
+- {id: ent.con.0502, level: 5, entity_type: concept, home: gsp.his.0155, label: "Panchsheel", description: "Five principles of peaceful coexistence agreed with China (1954).", also_in: [gsp.irl.0003]}
+- {id: ent.evt.0507, level: 5, entity_type: event, home: gsp.his.0155, label: "Bandung Conference", description: "1955 Asian–African conference."}
+- {id: ent.ins.0501, level: 5, entity_type: institution, home: gsp.his.0155, label: "Non-Aligned Movement", aliases: ["NAM"], description: "Founded at Belgrade in 1961.", also_in: [gsp.irl.0003, gsp.irl.0031]}
+- {id: ent.con.0503, level: 5, entity_type: concept, home: gsp.his.0155, label: "Mahalanobis Model", description: "Heavy-industry strategy of the Second Five Year Plan.", also_in: [gsp.eco.0011]}
+- {id: ent.evt.0508, level: 5, entity_type: event, home: gsp.his.0156, label: "First Kashmir War", description: "1947–48.", also_in: [gsp.irl.0007]}
+- {id: ent.evt.0509, level: 5, entity_type: event, home: gsp.his.0156, label: "Sino-Indian War", description: "1962."}
+- {id: ent.evt.0510, level: 5, entity_type: event, home: gsp.his.0156, label: "Indo-Pakistan War of 1965", description: "1965.", also_in: [gsp.irl.0007]}
+- {id: ent.evt.0511, level: 5, entity_type: event, home: gsp.his.0156, label: "Tashkent Agreement", description: "1966.", also_in: [gsp.irl.0007]}
+- {id: ent.evt.0512, level: 5, entity_type: event, home: gsp.his.0156, label: "Bangladesh Liberation War", description: "1971.", also_in: [gsp.irl.0007, gsp.irl.0010]}
+- {id: ent.evt.0513, level: 5, entity_type: event, home: gsp.his.0156, label: "Simla Agreement", description: "1972.", also_in: [gsp.irl.0007]}
+- {id: ent.evt.0514, level: 5, entity_type: event, home: gsp.his.0157, label: "National Emergency (1975–77)", description: "Declared on 25 June 1975."}
+- {id: ent.per.0505, level: 5, entity_type: person, home: gsp.his.0157, label: "Indira Gandhi", description: "Prime Minister (1966–77, 1980–84)."}
+- {id: ent.per.0506, level: 5, entity_type: person, home: gsp.his.0157, label: "Jayaprakash Narayan", aliases: ["JP"], description: "Led the 1974 movement for \"Total Revolution\".", also_in: [gsp.his.0146]}
+- {id: ent.ins.0502, level: 5, entity_type: institution, home: gsp.his.0157, label: "Janata Party", description: "Formed the government in 1977."}
+- {id: ent.cmt.0503, level: 5, entity_type: committee, home: gsp.his.0157, label: "Shah Commission", description: "1977 inquiry into Emergency excesses."}
+- {id: ent.con.0504, level: 5, entity_type: concept, home: gsp.his.0158, label: "Zamindari Abolition", description: "First phase of land reform after Independence.", also_in: [gsp.eco.0037]}
+- {id: ent.con.0505, level: 5, entity_type: concept, home: gsp.his.0158, label: "Land Ceiling", description: "Limits on landholding with redistribution of surplus.", also_in: [gsp.eco.0037]}
+- {id: ent.evt.0515, level: 5, entity_type: event, home: gsp.his.0158, label: "Bhoodan Movement", description: "Land-gift movement begun by Vinoba Bhave in 1951.", also_in: [gsp.eco.0037, gsp.soc.0008]}
+- {id: ent.per.0507, level: 5, entity_type: person, home: gsp.his.0158, label: "Vinoba Bhave", description: "Leader of the Bhoodan movement.", also_in: [gsp.his.0148]}
+- {id: ent.per.0508, level: 5, entity_type: person, home: gsp.his.0158, label: "M.S. Swaminathan", description: "Agricultural scientist associated with the Green Revolution.", also_in: [gsp.eco.0038, gsp.sci.0078]}
+- {id: ent.per.0509, level: 5, entity_type: person, home: gsp.his.0158, label: "Verghese Kurien", description: "Architect of Operation Flood.", also_in: [gsp.eco.0043, gsp.sci.0072]}
+- {id: ent.evt.0516, level: 5, entity_type: event, home: gsp.his.0159, label: "Naxalbari Uprising", description: "1967.", also_in: [gsp.sec.0009]}
+- {id: ent.evt.0517, level: 5, entity_type: event, home: gsp.his.0159, label: "Anandpur Sahib Resolution", description: "1973."}
+- {id: ent.evt.0518, level: 5, entity_type: event, home: gsp.his.0159, label: "Operation Blue Star", description: "1984.", also_in: [gsp.sec.0011]}
+- {id: ent.evt.0519, level: 5, entity_type: event, home: gsp.his.0159, label: "Assam Accord", description: "1985.", also_in: [gsp.sec.0010]}
+- {id: ent.evt.0520, level: 5, entity_type: event, home: gsp.his.0159, label: "Rajiv–Longowal Accord", description: "1985 Punjab accord.", also_in: [gsp.sec.0011]}
+- {id: ent.evt.0521, level: 5, entity_type: event, home: gsp.his.0159, label: "Mizo Accord", description: "1986.", also_in: [gsp.sec.0010]}
+- {id: ent.evt.0522, level: 5, entity_type: event, home: gsp.his.0160, label: "Chipko Movement", description: "1973, Chamoli; Sunderlal Bahuguna, Chandi Prasad Bhatt, Gaura Devi.", also_in: [gsp.soc.0015]}
+- {id: ent.evt.0523, level: 5, entity_type: event, home: gsp.his.0160, label: "Appiko Movement", description: "1983, Uttara Kannada, Karnataka.", also_in: [gsp.his.0203, gsp.env.0040, gsp.soc.0015]}
+- {id: ent.evt.0524, level: 5, entity_type: event, home: gsp.his.0160, label: "Silent Valley Movement", description: "Campaign against a hydroelectric project in Kerala."}
+- {id: ent.evt.0525, level: 5, entity_type: event, home: gsp.his.0160, label: "Narmada Bachao Andolan", description: "Movement led by Medha Patkar against large dams on the Narmada.", also_in: [gsp.soc.0015]}
+- {id: ent.ins.0503, level: 5, entity_type: institution, home: gsp.his.0160, label: "Dalit Panthers", description: "Founded in 1972.", also_in: [gsp.soc.0015]}
+- {id: ent.evt.0526, level: 5, entity_type: event, home: gsp.his.0161, label: "1991 Balance of Payments Crisis", description: "Foreign exchange crisis that led to reforms.", also_in: [gsp.eco.0014, gsp.eco.0058]}
+- {id: ent.con.0506, level: 5, entity_type: concept, home: gsp.his.0161, label: "LPG Reforms", description: "Liberalisation, privatisation and globalisation from 1991.", also_in: [gsp.eco.0014]}
+- {id: ent.per.0510, level: 5, entity_type: person, home: gsp.his.0161, label: "P.V. Narasimha Rao", description: "Prime Minister during the 1991 reforms."}
+- {id: ent.per.0511, level: 5, entity_type: person, home: gsp.his.0161, label: "Manmohan Singh", description: "Finance Minister during the 1991 reforms."}

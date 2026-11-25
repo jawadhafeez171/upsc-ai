@@ -1,0 +1,31 @@
+# Entities for Economy – Rural Development. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.4801, level: 5, entity_type: concept, home: gsp.eco.0069, label: "Gandhian Approach to Development", aliases: ["Gram Swaraj", "Trusteeship"], description: "Village self-sufficiency, cottage industries and trusteeship (Gram Swaraj).", also_in: [gsp.soc.0008]}
+- {id: ent.con.4802, level: 5, entity_type: concept, home: gsp.eco.0069, label: "Community Development Programme (1952)", aliases: ["National Extension Service"], description: "First rural development programme, followed by the National Extension Service (1953)."}
+- {id: ent.con.4803, level: 5, entity_type: concept, home: gsp.eco.0069, label: "PURA", description: "Providing Urban Amenities in Rural Areas, proposed by A.P.J. Abdul Kalam."}
+- {id: ent.scm.4801, level: 5, entity_type: scheme, home: gsp.eco.0069, label: "Shyama Prasad Mukherji Rurban Mission", aliases: ["Rurban Mission"], description: "Rural clusters with urban amenities, launched in 2016."}
+- {id: ent.con.4804, level: 5, entity_type: concept, home: gsp.eco.0069, label: "Rural Industries", aliases: ["Cottage Industries"], description: "Khadi, village and cottage industries."}
+- {id: ent.law.4801, level: 5, entity_type: law, home: gsp.eco.0070, label: "MGNREGA, 2005", aliases: ["MGNREGS", "NREGA"], description: "Guaranteed 100 days of wage work to rural households; repealed from 1 July 2026 by the VB-G RAM G Act."}
+- {id: ent.law.4802, level: 5, entity_type: law, home: gsp.eco.0070, label: "VB-G RAM G Act, 2025", aliases: ["Viksit Bharat – G RAM G"], description: "Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin); enacted in December 2025 and in force from 1 July 2026; 125 days of work and state-wise normative allocation."}
+- {id: ent.scm.4802, level: 5, entity_type: scheme, home: gsp.eco.0070, label: "DAY-NRLM", aliases: ["NRLM", "Aajeevika", "Lakhpati Didi"], description: "Deendayal Antyodaya Yojana – National Rural Livelihoods Mission (Aajeevika), from 2011.", also_in: [gsp.soc.0024]}
+- {id: ent.scm.4803, level: 5, entity_type: scheme, home: gsp.eco.0070, label: "IRDP", description: "Integrated Rural Development Programme, from 1978–80."}
+- {id: ent.scm.4804, level: 5, entity_type: scheme, home: gsp.eco.0070, label: "Jawahar Rozgar Yojana", aliases: ["JRY"], description: "Wage employment programme launched in 1989."}
+- {id: ent.scm.4805, level: 5, entity_type: scheme, home: gsp.eco.0070, label: "SGSY", description: "Swarnajayanti Gram Swarozgar Yojana (1999), self-employment scheme later turned into NRLM."}
+- {id: ent.scm.4806, level: 5, entity_type: scheme, home: gsp.eco.0070, label: "PM Awas Yojana (Gramin)", aliases: ["PMAY-G", "Indira Awaas Yojana"], description: "Rural housing scheme from 2016, replacing the Indira Awaas Yojana (1985)."}
+- {id: ent.scm.4807, level: 5, entity_type: scheme, home: gsp.eco.0070, label: "DDU-GKY", description: "Deen Dayal Upadhyaya Grameen Kaushalya Yojana, rural youth skilling, from 2014."}
+- {id: ent.scm.4808, level: 5, entity_type: scheme, home: gsp.eco.0070, label: "Food for Work Programme", description: "Work in return for grain; national programme of 2004."}
+- {id: ent.scm.4809, level: 5, entity_type: scheme, home: gsp.eco.0071, label: "PM Gram Sadak Yojana", aliases: ["PMGSY"], description: "All-weather rural roads scheme launched in 2000."}
+- {id: ent.scm.4810, level: 5, entity_type: scheme, home: gsp.eco.0071, label: "Jal Jeevan Mission", aliases: ["Har Ghar Jal"], description: "Tap water to every rural home, launched in 2019."}
+- {id: ent.scm.4811, level: 5, entity_type: scheme, home: gsp.eco.0071, label: "Swachh Bharat Mission (Gramin)", aliases: ["SBM-G", "ODF"], description: "Rural sanitation mission launched in 2014."}
+- {id: ent.scm.4812, level: 5, entity_type: scheme, home: gsp.eco.0071, label: "Deendayal Upadhyaya Gram Jyoti Yojana", aliases: ["DDUGJY"], description: "Rural electrification scheme, 2014."}
+- {id: ent.con.4805, level: 5, entity_type: concept, home: gsp.eco.0071, label: "Rural Health System", aliases: ["PHC", "ASHA"], description: "Sub-centres, primary and community health centres and ASHA workers."}
+- {id: ent.con.4806, level: 5, entity_type: concept, home: gsp.eco.0072, label: "SHG–Bank Linkage Programme", description: "NABARD programme linking self-help groups to banks, from 1992."}
+- {id: ent.con.4807, level: 5, entity_type: concept, home: gsp.eco.0072, label: "Microfinance Institutions", aliases: ["MFI"], description: "Lenders giving small loans to the poor; RBI rules for NBFC-MFIs."}
+- {id: ent.con.4808, level: 5, entity_type: concept, home: gsp.eco.0072, label: "Primary Agricultural Credit Societies", aliases: ["PACS"], description: "Village-level cooperative credit societies."}
+- {id: ent.con.4809, level: 5, entity_type: concept, home: gsp.eco.0072, label: "Moneylenders and Informal Credit", description: "Informal rural credit and rural indebtedness."}
+- {id: ent.con.4810, level: 5, entity_type: concept, home: gsp.eco.0073, label: "Village Commons", aliases: ["Gomala Land", "Village Grazing Land"], description: "Grazing land, village woods and ponds shared by the community."}
+- {id: ent.con.4811, level: 5, entity_type: concept, home: gsp.eco.0073, label: "Tragedy of the Commons", description: "Overuse of shared resources by individuals."}
+- {id: ent.con.4812, level: 5, entity_type: concept, home: gsp.eco.0073, label: "Joint Forest Management", aliases: ["JFM"], description: "Forest management by forest departments and villages together, from 1990."}
+- {id: ent.scm.4813, level: 5, entity_type: scheme, home: gsp.eco.0073, label: "Amrit Sarovar Mission", description: "Mission to build or revive 75 water bodies in each district, from 2022."}

@@ -1,0 +1,9 @@
+# Entities: Historical and constitutional events (entity_type: event).
+map: ent
+subject: evt
+nodes:
+- {id: ent.evt.0001, level: 5, entity_type: event, home: gsp.pol.0006, label: "August Declaration (1917)", aliases: [Montagu Declaration], description: "British goal declared as gradual development of self-governing institutions in India; led to the 1919 Act."}
+- {id: ent.evt.0002, level: 5, entity_type: event, home: gsp.pol.0008, label: "Mountbatten Plan (3 June 1947)", description: "Plan for partition and transfer of power, given effect by the Indian Independence Act, 1947.", also_in: [gsp.his.0151]}
+- {id: ent.evt.0003, level: 5, entity_type: event, home: gsp.pol.0011, label: "Objectives Resolution (1946)", description: "Moved by Jawaharlal Nehru on 13 December 1946; adopted on 22 January 1947; basis of the Preamble.", also_in: [gsp.pol.0017]}
+- {id: ent.evt.0004, level: 5, entity_type: event, home: gsp.pol.0011, label: "Adoption of the Constitution (26 Nov 1949)", aliases: [Constitution Day, Samvidhan Divas], description: "Constitution adopted; some provisions came into force immediately."}
+- {id: ent.evt.0005, level: 5, entity_type: event, home: gsp.pol.0011, label: "Commencement of the Constitution (26 Jan 1950)", aliases: [Republic Day], description: "Constitution came into full force; India became a Republic."}

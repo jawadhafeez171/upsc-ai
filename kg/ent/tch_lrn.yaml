@@ -1,0 +1,27 @@
+# Entities for Teaching – Learning, Cognition & Motivation. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.per.7509, level: 5, entity_type: person, home: tch.lrn.0003, label: "Ivan Pavlov", description: "Russian physiologist; classical conditioning with dogs."}
+- {id: ent.con.7518, level: 5, entity_type: concept, home: tch.lrn.0003, label: "Terms of Classical Conditioning", aliases: ["Extinction", "Spontaneous Recovery"], description: "UCS, CS, UCR, CR, generalisation, discrimination, extinction and spontaneous recovery."}
+- {id: ent.per.7510, level: 5, entity_type: person, home: tch.lrn.0004, label: "B.F. Skinner", aliases: ["Skinner Box"], description: "American psychologist; operant conditioning and the Skinner box."}
+- {id: ent.con.7519, level: 5, entity_type: concept, home: tch.lrn.0004, label: "Reinforcement and Punishment", aliases: ["Negative Reinforcement"], description: "Positive and negative reinforcement and punishment."}
+- {id: ent.con.7520, level: 5, entity_type: concept, home: tch.lrn.0004, label: "Schedules of Reinforcement", description: "Fixed and variable ratio and interval schedules."}
+- {id: ent.con.7521, level: 5, entity_type: concept, home: tch.lrn.0004, label: "Programmed Instruction", description: "Small steps with immediate feedback, based on Skinner."}
+- {id: ent.per.7511, level: 5, entity_type: person, home: tch.lrn.0005, label: "E.L. Thorndike", description: "American psychologist; puzzle-box experiments with cats."}
+- {id: ent.con.7522, level: 5, entity_type: concept, home: tch.lrn.0005, label: "Thorndike's Laws of Learning", aliases: ["Law of Effect"], description: "Laws of readiness, exercise and effect."}
+- {id: ent.per.7512, level: 5, entity_type: person, home: tch.lrn.0007, label: "Wolfgang Köhler", description: "Gestalt psychologist; insight learning with chimpanzees."}
+- {id: ent.per.7513, level: 5, entity_type: person, home: tch.lrn.0008, label: "Albert Bandura", aliases: ["Bobo Doll Experiment"], description: "Psychologist of social cognitive theory; Bobo doll experiment."}
+- {id: ent.con.7523, level: 5, entity_type: concept, home: tch.lrn.0008, label: "Self-Efficacy", description: "Belief in one's ability to succeed at a task."}
+- {id: ent.per.7514, level: 5, entity_type: person, home: tch.lrn.0009, label: "Jerome Bruner", description: "Psychologist of discovery learning and the spiral curriculum."}
+- {id: ent.con.7524, level: 5, entity_type: concept, home: tch.lrn.0010, label: "Constructivist Classroom", description: "Learner-centred inquiry where the teacher facilitates."}
+- {id: ent.con.7525, level: 5, entity_type: concept, home: tch.lrn.0011, label: "Atkinson–Shiffrin Memory Model", aliases: ["Working Memory"], description: "Sensory, short-term and long-term memory stores."}
+- {id: ent.con.7526, level: 5, entity_type: concept, home: tch.lrn.0011, label: "Forgetting Curve", aliases: ["Ebbinghaus"], description: "Ebbinghaus's curve of memory loss over time."}
+- {id: ent.con.7555, level: 5, entity_type: concept, home: tch.lrn.0012, label: "Misconceptions and Alternative Conceptions", description: "Children's own ideas that differ from accepted ones and how teachers use them."}
+- {id: ent.con.7556, level: 5, entity_type: concept, home: tch.lrn.0012, label: "Why Children Fail", aliases: ["John Holt"], description: "Causes of school failure such as fear, rote learning and unsuitable teaching (John Holt)."}
+- {id: ent.per.7515, level: 5, entity_type: person, home: tch.lrn.0014, label: "Abraham Maslow", description: "Humanistic psychologist; hierarchy of needs."}
+- {id: ent.con.7527, level: 5, entity_type: concept, home: tch.lrn.0015, label: "Self-Determination Theory", description: "Autonomy, competence and relatedness (Deci and Ryan)."}
+- {id: ent.con.7528, level: 5, entity_type: concept, home: tch.lrn.0015, label: "Achievement Motivation", description: "Need for achievement (McClelland)."}
+- {id: ent.con.7529, level: 5, entity_type: concept, home: tch.lrn.0018, label: "Type and Trait Theories of Personality", aliases: ["Big Five", "Introvert and Extrovert"], description: "Sheldon, Jung (introvert–extrovert), Allport, Cattell and the Big Five."}
+- {id: ent.con.7530, level: 5, entity_type: concept, home: tch.lrn.0018, label: "Defence Mechanisms", description: "Repression, projection, rationalisation, regression and sublimation."}
+- {id: ent.con.7531, level: 5, entity_type: concept, home: tch.lrn.0018, label: "Projective Tests", aliases: ["Rorschach Test", "TAT"], description: "Rorschach inkblot and Thematic Apperception Test."}

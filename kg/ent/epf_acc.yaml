@@ -1,0 +1,11 @@
+# Entities for EPFO – General Accounting Principles. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.7816, level: 5, entity_type: concept, home: epf.acc.0004, label: "Accounting Concepts", aliases: ["Going Concern", "Accrual Concept", "Matching Concept"], description: "Business entity, money measurement, going concern, accrual, matching, cost and dual aspect."}
+- {id: ent.con.7817, level: 5, entity_type: concept, home: epf.acc.0004, label: "Accounting Conventions", aliases: ["Conservatism"], description: "Consistency, conservatism (prudence), full disclosure and materiality."}
+- {id: ent.ins.9601, level: 5, entity_type: institution, home: epf.acc.0005, label: "Institute of Chartered Accountants of India", aliases: ["ICAI"], description: "Statutory body (1949) that frames accounting and auditing standards."}
+- {id: ent.con.7818, level: 5, entity_type: concept, home: epf.acc.0005, label: "Ind AS and IFRS", aliases: ["IFRS"], description: "Indian Accounting Standards converged with International Financial Reporting Standards, notified under the Companies Act."}
+- {id: ent.con.7819, level: 5, entity_type: concept, home: epf.acc.0007, label: "Golden Rules of Accounting", description: "Personal: debit receiver, credit giver; real: debit what comes in; nominal: debit expenses and losses."}
+- {id: ent.con.7820, level: 5, entity_type: concept, home: epf.acc.0010, label: "Types of Accounting Errors", aliases: ["Compensating Errors"], description: "Errors of omission, commission, principle and compensating errors."}
+- {id: ent.con.7821, level: 5, entity_type: concept, home: epf.acc.0013, label: "Methods of Depreciation", aliases: ["Straight Line Method", "Written Down Value Method"], description: "Straight-line, written-down value, sum of years' digits and annuity methods."}

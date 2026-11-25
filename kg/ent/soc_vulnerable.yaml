@@ -1,0 +1,41 @@
+# Entities for Society & Social Justice – Vulnerable Sections & Social Justice. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.law.9001, level: 5, entity_type: law, home: gsp.soc.0030, label: "Manual Scavengers Act, 2013", description: "Prohibition of Employment as Manual Scavengers and their Rehabilitation Act."}
+- {id: ent.scm.9001, level: 5, entity_type: scheme, home: gsp.soc.0030, label: "NAMASTE", description: "Scheme for the safety of sanitation workers, from 2023."}
+- {id: ent.scm.9002, level: 5, entity_type: scheme, home: gsp.soc.0030, label: "PM-AJAY", description: "Scheme merging Adarsh Gram, infrastructure and special central assistance for SCs."}
+- {id: ent.scm.9003, level: 5, entity_type: scheme, home: gsp.soc.0030, label: "Post-Matric Scholarship for SCs", description: "Scholarships for SC students after class 10."}
+- {id: ent.con.9001, level: 5, entity_type: concept, home: gsp.soc.0030, label: "Sub-Classification of SCs", aliases: ["Davinder Singh Case", "Internal Reservation"], description: "The Supreme Court allowed states to sub-classify SCs in 2024 (State of Punjab v Davinder Singh)."}
+- {id: ent.scm.9101, level: 5, entity_type: scheme, home: gsp.soc.0031, label: "PM-JANMAN", description: "Mission for PVTG development, from 2023."}
+- {id: ent.scm.9102, level: 5, entity_type: scheme, home: gsp.soc.0031, label: "Dharti Aaba Janjatiya Gram Utkarsh Abhiyan", description: "Scheme for tribal-majority villages, from 2024."}
+- {id: ent.scm.9103, level: 5, entity_type: scheme, home: gsp.soc.0031, label: "Eklavya Model Residential Schools", aliases: ["EMRS"], description: "Residential schools for tribal children."}
+- {id: ent.con.9101, level: 5, entity_type: concept, home: gsp.soc.0031, label: "Janjatiya Gaurav Divas", description: "15 November, Birsa Munda's birth anniversary, from 2021.", also_in: [gsp.gkn.0021]}
+- {id: ent.con.9102, level: 5, entity_type: concept, home: gsp.soc.0031, label: "Fifth and Sixth Schedule Areas", description: "Scheduled and tribal areas with special administration."}
+- {id: ent.cmt.9101, level: 5, entity_type: committee, home: gsp.soc.0031, label: "Xaxa Committee (2014)", description: "High-level committee on the condition of tribal communities."}
+- {id: ent.cmt.9201, level: 5, entity_type: committee, home: gsp.soc.0032, label: "Kaka Kalelkar Commission (1953)", description: "First Backward Classes Commission."}
+- {id: ent.cmt.9202, level: 5, entity_type: committee, home: gsp.soc.0032, label: "Mandal Commission (1979)", aliases: ["Mandal Commission Report"], description: "Second Backward Classes Commission under B.P. Mandal; recommended 27% OBC reservation, announced in 1990."}
+- {id: ent.cmt.9203, level: 5, entity_type: committee, home: gsp.soc.0032, label: "Rohini Commission", description: "Commission on sub-categorisation of OBCs; report submitted in 2023."}
+- {id: ent.con.9201, level: 5, entity_type: concept, home: gsp.soc.0032, label: "EWS Reservation", aliases: ["EWS"], description: "10% reservation for economically weaker sections under the 103rd Amendment (2019)."}
+- {id: ent.con.9202, level: 5, entity_type: concept, home: gsp.soc.0032, label: "50% Ceiling on Reservation", description: "Limit set in Indra Sawhney, breached by EWS quota and some states."}
+- {id: ent.con.9203, level: 5, entity_type: concept, home: gsp.soc.0032, label: "Reservation in Promotions", aliases: ["M. Nagaraj Case"], description: "Allowed for SCs and STs under Article 16(4A); M. Nagaraj and Jarnail Singh cases."}
+- {id: ent.con.9204, level: 5, entity_type: concept, home: gsp.soc.0032, label: "Bihar Caste Survey (2023)", description: "State caste survey whose results, published in October 2023, put backward and extremely backward classes at about 63%."}
+- {id: ent.cmt.9301, level: 5, entity_type: committee, home: gsp.soc.0033, label: "Sachar Committee (2006)", description: "Report on the social and economic status of Muslims."}
+- {id: ent.cmt.9302, level: 5, entity_type: committee, home: gsp.soc.0033, label: "Ranganath Misra Commission (2007)", description: "Commission on religious and linguistic minorities."}
+- {id: ent.scm.9301, level: 5, entity_type: scheme, home: gsp.soc.0033, label: "PM Jan Vikas Karyakram", description: "Infrastructure scheme for minority-concentration areas."}
+- {id: ent.con.9301, level: 5, entity_type: concept, home: gsp.soc.0033, label: "Notified Minorities", description: "Six notified minorities: Muslims, Christians, Sikhs, Buddhists, Parsis and Jains."}
+- {id: ent.law.9401, level: 5, entity_type: law, home: gsp.soc.0034, label: "Rights of Persons with Disabilities Act, 2016", aliases: ["RPwD Act"], description: "Covers 21 disabilities and gives 4% job reservation."}
+- {id: ent.scm.9401, level: 5, entity_type: scheme, home: gsp.soc.0034, label: "Accessible India Campaign", aliases: ["Sugamya Bharat Abhiyan"], description: "Sugamya Bharat Abhiyan for barrier-free access, from 2015."}
+- {id: ent.txt.9401, level: 5, entity_type: text, home: gsp.soc.0034, label: "UN Convention on the Rights of Persons with Disabilities", aliases: ["UNCRPD"], description: "2006 convention; India ratified it in 2007."}
+- {id: ent.scm.9402, level: 5, entity_type: scheme, home: gsp.soc.0034, label: "Unique Disability ID", aliases: ["UDID"], description: "National disability card and database."}
+- {id: ent.cas.9501, level: 5, entity_type: case, home: gsp.soc.0035, label: "NALSA v Union of India (2014)", description: "Recognised transgender persons as the third gender."}
+- {id: ent.law.9501, level: 5, entity_type: law, home: gsp.soc.0035, label: "Transgender Persons (Protection of Rights) Act, 2019", description: "Law on recognition and rights of transgender persons."}
+- {id: ent.scm.9501, level: 5, entity_type: scheme, home: gsp.soc.0035, label: "SMILE Scheme", description: "Support for transgender persons and people engaged in begging."}
+- {id: ent.cas.9502, level: 5, entity_type: case, home: gsp.soc.0035, label: "Supriyo v Union of India (2023)", aliases: ["Same-Sex Marriage Case"], description: "Supreme Court declined to legalise same-sex marriage."}
+- {id: ent.law.9601, level: 5, entity_type: law, home: gsp.soc.0036, label: "Senior Citizens Act, 2007", aliases: ["Maintenance and Welfare of Parents and Senior Citizens Act"], description: "Maintenance and Welfare of Parents and Senior Citizens Act; requires children to maintain parents and sets up tribunals."}
+- {id: ent.scm.9601, level: 5, entity_type: scheme, home: gsp.soc.0036, label: "Atal Vayo Abhyuday Yojana", aliases: ["AVYAY"], description: "Umbrella scheme for senior citizens."}
+- {id: ent.scm.9602, level: 5, entity_type: scheme, home: gsp.soc.0036, label: "National Social Assistance Programme", aliases: ["NSAP", "Old Age Pension"], description: "Pensions for the old, widows and disabled, from 1995.", also_in: [gsp.soc.0042]}
+- {id: ent.law.9701, level: 5, entity_type: law, home: gsp.soc.0037, label: "Bonded Labour System (Abolition) Act, 1976", description: "Law abolishing bonded labour."}
+- {id: ent.con.9701, level: 5, entity_type: concept, home: gsp.soc.0037, label: "Human Trafficking", description: "Trafficking for labour, sex and organ trade.", also_in: [gsp.sec.0025]}
+- {id: ent.con.9702, level: 5, entity_type: concept, home: gsp.soc.0037, label: "Beggary", description: "Begging as a social problem; SMILE scheme for rehabilitation."}
+- {id: ent.con.9703, level: 5, entity_type: concept, home: gsp.soc.0037, label: "Gig and Platform Workers", aliases: ["Platform Workers"], description: "Workers on app platforms; covered by the Code on Social Security, 2020.", also_in: [epf.lab.0011]}

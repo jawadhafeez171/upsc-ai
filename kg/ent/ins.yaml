@@ -1,0 +1,43 @@
+# Entities: Institutions and bodies (entity_type: institution).
+# Constitutional bodies (ECI, UPSC, CAG, FC, NCSC/NCST/NCBC, GST Council) are topics in gsp/pol.yaml, not entities.
+map: ent
+subject: ins
+nodes:
+- {id: ent.ins.0001, level: 5, entity_type: institution, home: gsp.pol.0118, label: "NHRC", aliases: [National Human Rights Commission], description: "Statutory body under the Protection of Human Rights Act, 1993."}
+- {id: ent.ins.0002, level: 5, entity_type: institution, home: gsp.pol.0118, label: "Central Information Commission", aliases: [CIC], description: "Statutory body under the RTI Act, 2005.", also_in: [gsp.pol.0127]}
+- {id: ent.ins.0003, level: 5, entity_type: institution, home: gsp.pol.0118, label: "Central Vigilance Commission", aliases: [CVC], description: "Statutory status under the CVC Act, 2003.", also_in: [gsp.sec.0026]}
+- {id: ent.ins.0004, level: 5, entity_type: institution, home: gsp.pol.0118, label: "Lokpal", description: "Anti-corruption ombudsman under the Lokpal and Lokayuktas Act, 2013.", also_in: [gsp.pol.0126]}
+- {id: ent.ins.0005, level: 5, entity_type: institution, home: gsp.pol.0118, label: "National Commission for Women", aliases: [NCW], description: "Statutory body under the National Commission for Women Act, 1990.", also_in: [gsp.soc.0024]}
+- {id: ent.ins.0006, level: 5, entity_type: institution, home: gsp.pol.0118, label: "National Commission for Minorities", aliases: [NCM], description: "Statutory body under the National Commission for Minorities Act, 1992.", also_in: [gsp.soc.0033]}
+- {id: ent.ins.0007, level: 5, entity_type: institution, home: gsp.pol.0118, label: "NCPCR", aliases: [National Commission for Protection of Child Rights], description: "Statutory body under the Commissions for Protection of Child Rights Act, 2005."}
+- {id: ent.ins.0008, level: 5, entity_type: institution, home: gsp.pol.0119, label: "NITI Aayog", description: "Executive body set up in 2015 by Cabinet resolution, replacing the Planning Commission.", also_in: [gsp.eco.0013]}
+- {id: ent.ins.0009, level: 5, entity_type: institution, home: gsp.pol.0119, label: "Central Bureau of Investigation", aliases: [CBI], description: "Set up in 1963 by executive resolution; draws its powers from the Delhi Special Police Establishment Act, 1946.", also_in: [gsp.sec.0026]}
+- {id: ent.ins.0010, level: 5, entity_type: institution, home: gsp.pol.0119, label: "National Development Council", aliases: [NDC], description: "Executive body set up in 1952.", also_in: [gsp.eco.0010]}
+- {id: ent.ins.0011, level: 5, entity_type: institution, home: gsp.pol.0119, label: "Planning Commission", description: "Executive body set up in 1950; replaced by NITI Aayog in 2015.", also_in: [gsp.his.0155, gsp.eco.0010]}
+- {id: ent.ins.0012, level: 5, entity_type: institution, home: gsp.pol.0120, label: "National Green Tribunal", aliases: [NGT], description: "Set up under the National Green Tribunal Act, 2010.", also_in: [gsp.pol.0076, gsp.env.0029]}
+- {id: ent.ins.0013, level: 5, entity_type: institution, home: gsp.pol.0120, label: "Competition Commission of India", aliases: [CCI], description: "Set up under the Competition Act, 2002.", also_in: [gsp.eco.0051]}
+- {id: ent.ins.0014, level: 5, entity_type: institution, home: gsp.pol.0120, label: "TRAI", aliases: [Telecom Regulatory Authority of India], description: "Set up under the TRAI Act, 1997."}
+- {id: ent.ins.0015, level: 5, entity_type: institution, home: gsp.pol.0087, label: "Inter-State Council", description: "Set up in 1990 under Article 263 on the Sarkaria Commission's recommendation."}
+- {id: ent.ins.0016, level: 5, entity_type: institution, home: gsp.pol.0087, label: "Zonal Councils", description: "Statutory bodies under the States Reorganisation Act, 1956."}
+- {id: ent.ins.0017, level: 5, entity_type: institution, home: gsp.pol.0105, label: "Delimitation Commission", description: "Statutory body that redraws constituency boundaries; its orders cannot be challenged in court."}
+- {id: ent.ins.0018, level: 5, entity_type: institution, home: gsp.pol.0139, label: "Karnataka State Human Rights Commission", aliases: [KSHRC], description: "State human rights commission under the Protection of Human Rights Act, 1993."}
+- {id: ent.ins.0019, level: 5, entity_type: institution, home: gsp.pol.0139, label: "Karnataka Information Commission", aliases: [KSIC, Karnataka State Information Commission], description: "State Information Commission under the RTI Act, 2005."}
+- {id: ent.ins.0020, level: 5, entity_type: institution, home: gsp.pol.0139, label: "Karnataka State Commission for Backward Classes", aliases: [KSCBC], description: "Statutory commission advising on backward classes in Karnataka."}
+- {id: ent.ins.0021, level: 5, entity_type: institution, home: gsp.pol.0139, label: "Karnataka Electricity Regulatory Commission", aliases: [KERC], description: "Regulator of electricity tariffs and the power sector in Karnataka."}
+- {id: ent.ins.0022, level: 5, entity_type: institution, home: gsp.pol.0139, label: "Karnataka RERA", aliases: [K-RERA, Real Estate Regulatory Authority Karnataka], description: "Real estate regulator in Karnataka under the RERA Act, 2016."}
+# --- added: remaining Polity subtopics ---
+- {id: ent.ins.0023, level: 5, entity_type: institution, home: gsp.pol.0077, label: "NALSA", aliases: [National Legal Services Authority], description: "Constituted under the Legal Services Authorities Act, 1987 to provide free legal aid."}
+- {id: ent.ins.0024, level: 5, entity_type: institution, home: gsp.pol.0095, label: "Autonomous District Councils", aliases: [ADCs], description: "Sixth Schedule bodies with legislative, executive and judicial powers in tribal areas."}
+- {id: ent.ins.0025, level: 5, entity_type: institution, home: gsp.pol.0095, label: "Tribes Advisory Council", description: "Fifth Schedule body of up to 20 members, three-fourths of them ST members of the State Assembly."}
+- {id: ent.ins.0026, level: 5, entity_type: institution, home: gsp.pol.0103, label: "Ministry of Cooperation", description: "Union ministry created in 2021 for the co-operative sector."}
+- {id: ent.ins.0027, level: 5, entity_type: institution, home: gsp.pol.0130, label: "LBSNAA", aliases: [Lal Bahadur Shastri National Academy of Administration], description: "Training academy for civil servants at Mussoorie."}
+- {id: ent.ins.0028, level: 5, entity_type: institution, home: gsp.pol.0133, label: "Deputy Commissioner (Karnataka)", aliases: [District Collector, District Magistrate], description: "Head of district administration in Karnataka."}
+- {id: ent.ins.0029, level: 5, entity_type: institution, home: gsp.pol.0133, label: "Chief Secretary (Karnataka)", description: "Head of the State civil service and the Karnataka Government Secretariat."}
+- {id: ent.ins.0030, level: 5, entity_type: institution, home: gsp.pol.0133, label: "Tahsildar", description: "Head of revenue administration at the taluk level."}
+- {id: ent.ins.0031, level: 5, entity_type: institution, home: gsp.pol.0133, label: "Village Administrative Officer", aliases: [VAO], description: "Revenue official at the village level."}
+- {id: ent.ins.0032, level: 5, entity_type: institution, home: gsp.pol.0136, label: "BBMP", aliases: [Bruhat Bengaluru Mahanagara Palike], description: "Bengaluru's former single municipal corporation, restructured under the Greater Bengaluru Authority."}
+- {id: ent.ins.0033, level: 5, entity_type: institution, home: gsp.pol.0136, label: "Greater Bengaluru Authority", aliases: [GBA], description: "Apex body for Bengaluru's governance under the Greater Bengaluru Governance Act."}
+- {id: ent.ins.0034, level: 5, entity_type: institution, home: gsp.pol.0136, label: "Bangalore Development Authority", aliases: [BDA], description: "Planning and development authority for Bengaluru."}
+- {id: ent.ins.0035, level: 5, entity_type: institution, home: gsp.pol.0136, label: "BMRDA", aliases: [Bangalore Metropolitan Region Development Authority], description: "Planning authority for the Bengaluru metropolitan region."}
+- {id: ent.ins.0036, level: 5, entity_type: institution, home: gsp.pol.0136, label: "BWSSB", aliases: [Bangalore Water Supply and Sewerage Board], description: "Water supply and sewerage utility for Bengaluru."}
+- {id: ent.ins.0037, level: 5, entity_type: institution, home: gsp.pol.0007, label: "Federal Court of India", description: "Established in 1937 under the Government of India Act, 1935; replaced by the Supreme Court in 1950."}

@@ -1,0 +1,120 @@
+# Entities for Art & Culture – Literature, Philosophy, Festivals, Knowledge Traditions & Institutions. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.txt.0821, level: 5, entity_type: text, home: gsp.art.0036, label: "Ramayana", description: "Epic attributed to Valmiki."}
+- {id: ent.txt.0822, level: 5, entity_type: text, home: gsp.art.0036, label: "Mahabharata", description: "Epic attributed to Vyasa; includes the Bhagavad Gita."}
+- {id: ent.txt.0823, level: 5, entity_type: text, home: gsp.art.0036, label: "Bhagavad Gita", description: "Philosophical dialogue within the Mahabharata."}
+- {id: ent.txt.0824, level: 5, entity_type: text, home: gsp.art.0036, label: "Panchatantra", description: "Animal fables attributed to Vishnu Sharma."}
+- {id: ent.txt.0825, level: 5, entity_type: text, home: gsp.art.0036, label: "Gita Govinda", description: "Lyrical poem by Jayadeva (12th century)."}
+- {id: ent.txt.0826, level: 5, entity_type: text, home: gsp.art.0036, label: "Kathasaritsagara", description: "Collection of stories by Somadeva."}
+- {id: ent.per.0841, level: 5, entity_type: person, home: gsp.art.0036, label: "Bhasa", description: "Early Sanskrit dramatist; wrote Svapnavasavadattam."}
+- {id: ent.per.0842, level: 5, entity_type: person, home: gsp.art.0037, label: "Nannaya", description: "Telugu poet who began the Andhra Mahabharatam."}
+- {id: ent.per.0843, level: 5, entity_type: person, home: gsp.art.0037, label: "Bankim Chandra Chattopadhyay", description: "Bengali novelist; wrote Anandamath, containing Vande Mataram."}
+- {id: ent.per.0844, level: 5, entity_type: person, home: gsp.art.0037, label: "Premchand", description: "Hindi and Urdu writer; wrote Godaan."}
+- {id: ent.per.0845, level: 5, entity_type: person, home: gsp.art.0037, label: "Mirza Ghalib", description: "Urdu and Persian poet."}
+- {id: ent.per.0846, level: 5, entity_type: person, home: gsp.art.0037, label: "Thunchaththu Ezhuthachan", description: "Called the father of Malayalam literature."}
+- {id: ent.per.0847, level: 5, entity_type: person, home: gsp.art.0037, label: "Subramania Bharati", description: "Tamil poet and nationalist."}
+- {id: ent.per.0848, level: 5, entity_type: person, home: gsp.art.0037, label: "Sarala Das", description: "Author of the Odia Mahabharata."}
+- {id: ent.con.0921, level: 5, entity_type: concept, home: gsp.art.0038, label: "Classical Language Status", description: "Status granted by the Government of India; Tamil was the first (2004)."}
+- {id: ent.con.0922, level: 5, entity_type: concept, home: gsp.art.0038, label: "Tamil (Classical Language)", description: "Declared classical in 2004."}
+- {id: ent.con.0923, level: 5, entity_type: concept, home: gsp.art.0038, label: "Sanskrit (Classical Language)", description: "Declared classical in 2005."}
+- {id: ent.con.0924, level: 5, entity_type: concept, home: gsp.art.0038, label: "Telugu (Classical Language)", description: "Declared classical in 2008."}
+- {id: ent.con.0925, level: 5, entity_type: concept, home: gsp.art.0038, label: "Kannada (Classical Language)", description: "Declared classical in 2008.", also_in: [gsp.art.0067]}
+- {id: ent.con.0926, level: 5, entity_type: concept, home: gsp.art.0038, label: "Malayalam (Classical Language)", description: "Declared classical in 2013."}
+- {id: ent.con.0927, level: 5, entity_type: concept, home: gsp.art.0038, label: "Odia (Classical Language)", description: "Declared classical in 2014."}
+- {id: ent.con.0928, level: 5, entity_type: concept, home: gsp.art.0038, label: "Classical Languages Declared in 2024", description: "Marathi, Pali, Prakrit, Assamese and Bengali."}
+- {id: ent.con.0929, level: 5, entity_type: concept, home: gsp.art.0038, label: "Brahmi Script", description: "Ancestor of most Indian scripts."}
+- {id: ent.con.0930, level: 5, entity_type: concept, home: gsp.art.0038, label: "Grantha Script", description: "Script used for Sanskrit in south India."}
+- {id: ent.con.0931, level: 5, entity_type: concept, home: gsp.art.0038, label: "Sharada Script", description: "Script of Kashmir."}
+- {id: ent.con.0932, level: 5, entity_type: concept, home: gsp.art.0038, label: "Devanagari", description: "Script used for Hindi, Sanskrit, Marathi and other languages."}
+- {id: ent.con.0933, level: 5, entity_type: concept, home: gsp.art.0040, label: "Nyaya", description: "Darshana of logic, founded by Gautama."}
+- {id: ent.con.0934, level: 5, entity_type: concept, home: gsp.art.0040, label: "Vaisheshika", description: "Atomist darshana founded by Kanada."}
+- {id: ent.con.0935, level: 5, entity_type: concept, home: gsp.art.0040, label: "Samkhya", description: "Dualist darshana attributed to Kapila."}
+- {id: ent.con.0936, level: 5, entity_type: concept, home: gsp.art.0040, label: "Yoga (Darshana)", description: "Darshana systematised by Patanjali in the Yoga Sutras."}
+- {id: ent.con.0937, level: 5, entity_type: concept, home: gsp.art.0040, label: "Mimamsa", aliases: ["Purva Mimamsa"], description: "Darshana of Vedic ritual, founded by Jaimini."}
+- {id: ent.con.0938, level: 5, entity_type: concept, home: gsp.art.0040, label: "Vedanta", aliases: ["Uttara Mimamsa"], description: "Darshana based on the Upanishads; Brahma Sutras of Badarayana."}
+- {id: ent.con.0939, level: 5, entity_type: concept, home: gsp.art.0041, label: "Shaivism", description: "Tradition centred on the worship of Shiva."}
+- {id: ent.con.0940, level: 5, entity_type: concept, home: gsp.art.0041, label: "Vaishnavism", description: "Tradition centred on the worship of Vishnu."}
+- {id: ent.con.0941, level: 5, entity_type: concept, home: gsp.art.0041, label: "Shaktism", description: "Tradition centred on the worship of the Goddess."}
+- {id: ent.txt.0831, level: 5, entity_type: text, home: gsp.art.0041, label: "Guru Granth Sahib", description: "Scripture of Sikhism, compiled as the Adi Granth by Guru Arjan."}
+- {id: ent.per.0851, level: 5, entity_type: person, home: gsp.art.0041, label: "Guru Gobind Singh", description: "Tenth Sikh Guru; founded the Khalsa (1699)."}
+- {id: ent.con.0942, level: 5, entity_type: concept, home: gsp.art.0041, label: "Zoroastrianism in India", description: "Faith of the Parsi community."}
+- {id: ent.evt.0801, level: 5, entity_type: event, home: gsp.art.0043, label: "Kumbh Mela", description: "Held at Prayagraj, Haridwar, Ujjain and Nashik; on UNESCO's ICH list (2017).", also_in: [gsp.art.0046]}
+- {id: ent.evt.0802, level: 5, entity_type: event, home: gsp.art.0043, label: "Durga Puja in Kolkata", description: "On UNESCO's ICH list (2021).", also_in: [gsp.art.0046]}
+- {id: ent.evt.0803, level: 5, entity_type: event, home: gsp.art.0043, label: "Pushkar Fair", description: "Camel and cattle fair in Rajasthan."}
+- {id: ent.evt.0804, level: 5, entity_type: event, home: gsp.art.0043, label: "Hornbill Festival", description: "Festival of Nagaland held in December."}
+- {id: ent.evt.0805, level: 5, entity_type: event, home: gsp.art.0043, label: "Onam", description: "Harvest festival of Kerala."}
+- {id: ent.evt.0806, level: 5, entity_type: event, home: gsp.art.0043, label: "Pongal", description: "Harvest festival of Tamil Nadu."}
+- {id: ent.evt.0807, level: 5, entity_type: event, home: gsp.art.0043, label: "Rongali Bihu", description: "Spring festival of Assam."}
+- {id: ent.evt.0808, level: 5, entity_type: event, home: gsp.art.0043, label: "Hemis Festival", description: "Buddhist festival of Ladakh."}
+- {id: ent.con.0951, level: 5, entity_type: concept, home: gsp.art.0044, label: "Geographical Indication", aliases: ["GI Tag"], description: "Tag identifying products from a specific place; Darjeeling Tea was the first in India."}
+- {id: ent.con.0952, level: 5, entity_type: concept, home: gsp.art.0044, label: "Banarasi Silk", description: "Silk brocade of Varanasi."}
+- {id: ent.con.0953, level: 5, entity_type: concept, home: gsp.art.0044, label: "Kanjeevaram Silk", description: "Silk sarees of Kanchipuram."}
+- {id: ent.con.0954, level: 5, entity_type: concept, home: gsp.art.0044, label: "Pashmina", description: "Fine wool shawls of Kashmir."}
+- {id: ent.con.0955, level: 5, entity_type: concept, home: gsp.art.0044, label: "Chikankari", description: "Embroidery of Lucknow."}
+- {id: ent.con.0956, level: 5, entity_type: concept, home: gsp.art.0044, label: "Phulkari", description: "Embroidery of Punjab."}
+- {id: ent.con.0957, level: 5, entity_type: concept, home: gsp.art.0044, label: "Patola", description: "Double-ikat silk of Patan, Gujarat."}
+- {id: ent.con.0958, level: 5, entity_type: concept, home: gsp.art.0044, label: "Bandhani", description: "Tie-and-dye of Gujarat and Rajasthan."}
+- {id: ent.con.0959, level: 5, entity_type: concept, home: gsp.art.0044, label: "Dhokra", description: "Lost-wax metal casting of tribal communities in central and eastern India."}
+- {id: ent.con.0960, level: 5, entity_type: concept, home: gsp.art.0044, label: "Blue Pottery of Jaipur", description: "Glazed quartz pottery."}
+- {id: ent.con.0961, level: 5, entity_type: concept, home: gsp.art.0044, label: "Thatheras of Jandiala Guru", description: "Brass and copper utensil craft of Punjab; on UNESCO's ICH list.", also_in: [gsp.art.0046]}
+- {id: ent.sit.0861, level: 5, entity_type: site, home: gsp.art.0045, label: "Jaipur City", description: "Walled city of Rajasthan; UNESCO World Heritage Site."}
+- {id: ent.sit.0862, level: 5, entity_type: site, home: gsp.art.0045, label: "Rani-ki-Vav", description: "Stepwell at Patan, Gujarat; UNESCO World Heritage Site.", also_in: [gsp.art.0051]}
+- {id: ent.sit.0863, level: 5, entity_type: site, home: gsp.art.0045, label: "Hill Forts of Rajasthan", description: "Group of six forts; UNESCO World Heritage Site."}
+- {id: ent.sit.0864, level: 5, entity_type: site, home: gsp.art.0045, label: "Champaner-Pavagadh", description: "Archaeological park in Gujarat; UNESCO World Heritage Site."}
+- {id: ent.sit.0865, level: 5, entity_type: site, home: gsp.art.0045, label: "Mountain Railways of India", description: "Darjeeling, Nilgiri and Kalka–Shimla railways; UNESCO World Heritage Site."}
+- {id: ent.sit.0866, level: 5, entity_type: site, home: gsp.art.0045, label: "Nalanda Mahavihara", description: "Ruins of the monastic university in Bihar; UNESCO World Heritage Site."}
+- {id: ent.sit.0867, level: 5, entity_type: site, home: gsp.art.0045, label: "Historic City of Ahmedabad", description: "First Indian city on the World Heritage List."}
+- {id: ent.sit.0868, level: 5, entity_type: site, home: gsp.art.0045, label: "Victorian Gothic and Art Deco Ensembles of Mumbai", description: "UNESCO World Heritage Site."}
+- {id: ent.sit.0869, level: 5, entity_type: site, home: gsp.art.0045, label: "Santiniketan", description: "Tagore's university town; UNESCO World Heritage Site (2023)."}
+- {id: ent.sit.0870, level: 5, entity_type: site, home: gsp.art.0045, label: "Moidams of Charaideo", description: "Ahom royal burial mounds in Assam; UNESCO World Heritage Site (2024)."}
+- {id: ent.sit.0871, level: 5, entity_type: site, home: gsp.art.0045, label: "Maratha Military Landscapes", description: "Group of Maratha forts; UNESCO World Heritage Site (2025)."}
+- {id: ent.con.0962, level: 5, entity_type: concept, home: gsp.art.0046, label: "Vedic Chanting", description: "On UNESCO's ICH list."}
+- {id: ent.con.0963, level: 5, entity_type: concept, home: gsp.art.0046, label: "Yoga", description: "On UNESCO's ICH list (2016)."}
+- {id: ent.con.0964, level: 5, entity_type: concept, home: gsp.art.0046, label: "Nowruz", description: "New Year festival; a multinational ICH listing including India."}
+- {id: ent.con.0965, level: 5, entity_type: concept, home: gsp.art.0046, label: "Buddhist Chanting of Ladakh", description: "On UNESCO's ICH list."}
+- {id: ent.con.0966, level: 5, entity_type: concept, home: gsp.art.0046, label: "Sankirtana of Manipur", description: "Ritual singing, drumming and dancing; on UNESCO's ICH list."}
+- {id: ent.con.0967, level: 5, entity_type: concept, home: gsp.art.0047, label: "Kalaripayattu", description: "Martial art of Kerala."}
+- {id: ent.con.0968, level: 5, entity_type: concept, home: gsp.art.0047, label: "Gatka", description: "Sikh martial art of Punjab."}
+- {id: ent.con.0969, level: 5, entity_type: concept, home: gsp.art.0047, label: "Thang-Ta", description: "Martial art of Manipur."}
+- {id: ent.con.0970, level: 5, entity_type: concept, home: gsp.art.0047, label: "Silambam", description: "Staff-fighting martial art of Tamil Nadu."}
+- {id: ent.con.0971, level: 5, entity_type: concept, home: gsp.art.0047, label: "Mallakhamb", description: "Gymnastics on a wooden pole, associated with Maharashtra and Madhya Pradesh."}
+- {id: ent.con.0972, level: 5, entity_type: concept, home: gsp.art.0047, label: "Jallikattu", description: "Bull-taming sport of Tamil Nadu."}
+- {id: ent.con.0973, level: 5, entity_type: concept, home: gsp.art.0049, label: "Zero and Decimal Place Value", description: "Indian contributions to the number system."}
+- {id: ent.txt.0841, level: 5, entity_type: text, home: gsp.art.0049, label: "Sulba Sutras", description: "Vedic texts on geometry for altar construction."}
+- {id: ent.per.0861, level: 5, entity_type: person, home: gsp.art.0049, label: "Bhaskara II", aliases: ["Bhaskaracharya"], description: "Mathematician; wrote the Lilavati and Siddhanta Shiromani."}
+- {id: ent.con.0974, level: 5, entity_type: concept, home: gsp.art.0049, label: "Kerala School of Mathematics", description: "School founded by Madhava of Sangamagrama."}
+- {id: ent.sit.0872, level: 5, entity_type: site, home: gsp.art.0049, label: "Jantar Mantar", description: "Astronomical observatories built by Sawai Jai Singh II; the Jaipur one is a UNESCO site.", also_in: [gsp.art.0045]}
+- {id: ent.txt.0842, level: 5, entity_type: text, home: gsp.art.0050, label: "Sushruta Samhita", description: "Treatise on surgery attributed to Sushruta."}
+- {id: ent.txt.0843, level: 5, entity_type: text, home: gsp.art.0050, label: "Charaka Samhita", description: "Treatise on medicine attributed to Charaka."}
+- {id: ent.con.0975, level: 5, entity_type: concept, home: gsp.art.0050, label: "Ayurveda", description: "Traditional Indian system of medicine.", also_in: [gsp.sci.0028]}
+- {id: ent.con.0976, level: 5, entity_type: concept, home: gsp.art.0050, label: "Siddha and Unani", description: "Traditional systems of medicine with Tamil and Greco-Arabic roots."}
+- {id: ent.con.0977, level: 5, entity_type: concept, home: gsp.art.0051, label: "Iron Pillar of Delhi", description: "Rust-resistant Gupta-period iron pillar at Mehrauli."}
+- {id: ent.con.0978, level: 5, entity_type: concept, home: gsp.art.0051, label: "Wootz Steel", description: "High-carbon crucible steel of south India."}
+- {id: ent.con.0979, level: 5, entity_type: concept, home: gsp.art.0051, label: "Stepwells", aliases: ["Baolis", "Vavs"], description: "Engineered water structures of western India."}
+- {id: ent.con.0980, level: 5, entity_type: concept, home: gsp.art.0053, label: "Vikram Samvat", description: "Era beginning in 57 BCE."}
+- {id: ent.con.0981, level: 5, entity_type: concept, home: gsp.art.0053, label: "National Calendar", description: "Saka-based calendar adopted on 22 March 1957; Chaitra is the first month."}
+- {id: ent.con.0982, level: 5, entity_type: concept, home: gsp.art.0053, label: "Hijri Calendar", description: "Islamic lunar calendar."}
+- {id: ent.con.0983, level: 5, entity_type: concept, home: gsp.art.0054, label: "National Emblem", description: "Adapted from the Sarnath Lion Capital; adopted on 26 January 1950; motto Satyameva Jayate.", also_in: [gsp.gkn.0029]}
+- {id: ent.con.0984, level: 5, entity_type: concept, home: gsp.art.0054, label: "National Flag", description: "Tricolour adopted on 22 July 1947; based on a design by Pingali Venkayya."}
+- {id: ent.con.0985, level: 5, entity_type: concept, home: gsp.art.0054, label: "Jana Gana Mana", description: "National anthem by Rabindranath Tagore; adopted on 24 January 1950."}
+- {id: ent.con.0986, level: 5, entity_type: concept, home: gsp.art.0054, label: "Vande Mataram", description: "National song from Bankim Chandra's Anandamath."}
+- {id: ent.con.0987, level: 5, entity_type: concept, home: gsp.art.0054, label: "National Animals and Symbols", description: "Tiger (animal), peacock (bird), lotus (flower), banyan (tree), Gangetic dolphin (aquatic animal)."}
+- {id: ent.ins.0811, level: 5, entity_type: institution, home: gsp.art.0055, label: "Archaeological Survey of India", aliases: ["ASI"], description: "Founded in 1861; Alexander Cunningham was its first Director-General."}
+- {id: ent.ins.0812, level: 5, entity_type: institution, home: gsp.art.0055, label: "Sangeet Natak Akademi", description: "National academy for music, dance and drama."}
+- {id: ent.ins.0813, level: 5, entity_type: institution, home: gsp.art.0055, label: "Sahitya Akademi", description: "National academy of letters, founded in 1954."}
+- {id: ent.ins.0814, level: 5, entity_type: institution, home: gsp.art.0055, label: "Lalit Kala Akademi", description: "National academy of fine arts, founded in 1954."}
+- {id: ent.ins.0815, level: 5, entity_type: institution, home: gsp.art.0055, label: "National School of Drama", description: "Theatre training institute in New Delhi."}
+- {id: ent.ins.0816, level: 5, entity_type: institution, home: gsp.art.0055, label: "ICCR", description: "Indian Council for Cultural Relations, founded in 1950.", also_in: [gsp.irl.0005]}
+- {id: ent.ins.0817, level: 5, entity_type: institution, home: gsp.art.0055, label: "National Gallery of Modern Art", aliases: ["NGMA"], description: "Founded in 1954."}
+- {id: ent.ins.0818, level: 5, entity_type: institution, home: gsp.art.0055, label: "IGNCA", description: "Indira Gandhi National Centre for the Arts."}
+- {id: ent.law.0801, level: 5, entity_type: law, home: gsp.art.0056, label: "AMASR Act, 1958", description: "Ancient Monuments and Archaeological Sites and Remains Act."}
+- {id: ent.scm.0801, level: 5, entity_type: scheme, home: gsp.art.0056, label: "PRASHAD", description: "Scheme for pilgrimage rejuvenation and spiritual heritage augmentation.", also_in: [gsp.eco.0050]}
+- {id: ent.scm.0802, level: 5, entity_type: scheme, home: gsp.art.0056, label: "HRIDAY", description: "Heritage City Development and Augmentation Yojana (2015)."}
+- {id: ent.scm.0803, level: 5, entity_type: scheme, home: gsp.art.0056, label: "Adopt a Heritage", aliases: ["Apni Dharohar Apni Pehchaan"], description: "Scheme for partners to maintain amenities at monuments."}
+- {id: ent.scm.0804, level: 5, entity_type: scheme, home: gsp.art.0056, label: "Project Mausam", description: "Ministry of Culture project on Indian Ocean cultural links."}
+- {id: ent.scm.0805, level: 5, entity_type: scheme, home: gsp.art.0056, label: "Swadesh Darshan", description: "Scheme for theme-based tourist circuits.", also_in: [gsp.eco.0050]}
+- {id: ent.con.0988, level: 5, entity_type: concept, home: gsp.art.0057, label: "Jnanpith Award", description: "Highest literary award; first given to G. Sankara Kurup (Malayalam).", also_in: [gsp.gkn.0014]}
+- {id: ent.con.0989, level: 5, entity_type: concept, home: gsp.art.0057, label: "Sahitya Akademi Award", description: "Annual award for literature in recognised languages.", also_in: [gsp.gkn.0014]}
+- {id: ent.con.0990, level: 5, entity_type: concept, home: gsp.art.0057, label: "Sangeet Natak Akademi Award", description: "Award for performing artists.", also_in: [gsp.gkn.0014]}

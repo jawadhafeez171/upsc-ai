@@ -1,0 +1,16 @@
+# Entities for Society & Social Justice – Children. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.law.8901, level: 5, entity_type: law, home: gsp.soc.0027, label: "POCSO Act, 2012", aliases: ["POCSO"], description: "Protection of Children from Sexual Offences; amended in 2019 for harsher punishment."}
+- {id: ent.law.8902, level: 5, entity_type: law, home: gsp.soc.0027, label: "Juvenile Justice Act, 2015", aliases: ["JJ Act"], description: "Lets children aged 16–18 be tried as adults for heinous crimes; adoption rules."}
+- {id: ent.law.8903, level: 5, entity_type: law, home: gsp.soc.0027, label: "Child Labour Amendment Act, 2016", aliases: ["Child and Adolescent Labour Act"], description: "Bans work by children below 14 and hazardous work below 18."}
+- {id: ent.law.8904, level: 5, entity_type: law, home: gsp.soc.0027, label: "Right to Education Act, 2009", aliases: ["RTE Act"], description: "Free and compulsory education for children aged 6–14; 25% private school seats for weaker sections."}
+- {id: ent.ins.8901, level: 5, entity_type: institution, home: gsp.soc.0027, label: "CARA", description: "Central Adoption Resource Authority."}
+- {id: ent.txt.8901, level: 5, entity_type: text, home: gsp.soc.0027, label: "UN Convention on the Rights of the Child", aliases: ["UNCRC"], description: "1989 convention; India ratified it in 1992."}
+- {id: ent.con.8901, level: 5, entity_type: concept, home: gsp.soc.0027, label: "Child Trafficking and Missing Children", description: "Trafficking for labour, marriage and sex."}
+- {id: ent.scm.8901, level: 5, entity_type: scheme, home: gsp.soc.0028, label: "Integrated Child Development Services", aliases: ["Anganwadi Services"], description: "Anganwadi-based services for children under six and mothers, from 1975."}
+- {id: ent.scm.8902, level: 5, entity_type: scheme, home: gsp.soc.0028, label: "POSHAN Abhiyaan and Mission Poshan 2.0", aliases: ["POSHAN Abhiyaan", "Poshan 2.0", "Saksham Anganwadi"], description: "National Nutrition Mission (2018), merged into Saksham Anganwadi and Poshan 2.0."}
+- {id: ent.scm.8903, level: 5, entity_type: scheme, home: gsp.soc.0028, label: "PM POSHAN", aliases: ["Mid-Day Meal Scheme"], description: "School meal scheme, formerly the Mid-Day Meal Scheme (1995)."}
+- {id: ent.scm.8904, level: 5, entity_type: scheme, home: gsp.soc.0028, label: "Mission Vatsalya", description: "Child protection scheme for children in need of care."}
+- {id: ent.scm.8905, level: 5, entity_type: scheme, home: gsp.soc.0028, label: "PM CARES for Children", description: "Support for children orphaned by COVID-19."}

@@ -1,0 +1,16 @@
+# Entities: Schedules of the Constitution (entity_type: schedule).
+map: ent
+subject: sch
+nodes:
+- {id: ent.sch.0001, level: 5, entity_type: schedule, home: gsp.pol.0020, label: "First Schedule", description: "Names of States and Union Territories and their territories.", also_in: [gsp.pol.0022]}
+- {id: ent.sch.0002, level: 5, entity_type: schedule, home: gsp.pol.0020, label: "Second Schedule", description: "Emoluments, allowances and privileges of the President, Governors, judges, CAG and others."}
+- {id: ent.sch.0003, level: 5, entity_type: schedule, home: gsp.pol.0020, label: "Third Schedule", description: "Forms of oaths and affirmations."}
+- {id: ent.sch.0004, level: 5, entity_type: schedule, home: gsp.pol.0020, label: "Fourth Schedule", description: "Allocation of Rajya Sabha seats to States and Union Territories.", also_in: [gsp.pol.0058]}
+- {id: ent.sch.0005, level: 5, entity_type: schedule, home: gsp.pol.0020, label: "Fifth Schedule", description: "Administration and control of Scheduled Areas and Scheduled Tribes.", also_in: [gsp.pol.0095]}
+- {id: ent.sch.0006, level: 5, entity_type: schedule, home: gsp.pol.0020, label: "Sixth Schedule", description: "Administration of tribal areas in Assam, Meghalaya, Tripura and Mizoram.", also_in: [gsp.pol.0095]}
+- {id: ent.sch.0007, level: 5, entity_type: schedule, home: gsp.pol.0020, label: "Seventh Schedule", description: "Union, State and Concurrent Lists.", also_in: [gsp.pol.0084]}
+- {id: ent.sch.0008, level: 5, entity_type: schedule, home: gsp.pol.0020, label: "Eighth Schedule", description: "Languages recognised by the Constitution (22).", also_in: [gsp.pol.0123]}
+- {id: ent.sch.0009, level: 5, entity_type: schedule, home: gsp.pol.0020, label: "Ninth Schedule", description: "Acts protected from challenge on grounds of violating Fundamental Rights (added by the 1st Amendment).", also_in: [gsp.pol.0037]}
+- {id: ent.sch.0010, level: 5, entity_type: schedule, home: gsp.pol.0020, label: "Tenth Schedule", description: "Disqualification on grounds of defection (added by the 52nd Amendment).", also_in: [gsp.pol.0107]}
+- {id: ent.sch.0011, level: 5, entity_type: schedule, home: gsp.pol.0020, label: "Eleventh Schedule", description: "Powers of Panchayats: 29 matters (added by the 73rd Amendment).", also_in: [gsp.pol.0099]}
+- {id: ent.sch.0012, level: 5, entity_type: schedule, home: gsp.pol.0020, label: "Twelfth Schedule", description: "Powers of Municipalities: 18 matters (added by the 74th Amendment).", also_in: [gsp.pol.0101]}

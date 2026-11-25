@@ -1,0 +1,33 @@
+# Teaching map: Child Development & Educational Psychology (code cdp). Converted from the old teaching graph and checked against TET/KSET/UGC-NET syllabi.
+map: tch
+subject: cdp
+nodes:
+
+- id: tch.cdp.0001
+  level: 1
+  label: "Child Development & Educational Psychology"
+  aliases: ["CDP", "Child Development", "Educational Psychology"]
+  description: "Growth and development, theories of development, and intelligence, creativity and emotional intelligence."
+  exam_tags: {set: [teaching_school, teaching_higher]}
+  sources: ["knowledge_graph_teaching.json v2.6.0 (converted)"]
+
+- {id: tch.cdp.0002, level: 2, home: tch.cdp.0001, label: "Growth & Development of the Child", description: "Stages and principles of development, heredity and environment, and socialisation."}
+- {id: tch.cdp.0003, level: 3, home: tch.cdp.0002, label: "Stages of Child Development", aliases: ["Infancy", "Adolescence"], description: "Infancy, early and late childhood, and adolescence."}
+- {id: tch.cdp.0004, level: 3, home: tch.cdp.0002, label: "Principles of Development", aliases: ["Cephalocaudal", "Proximodistal"], description: "Cephalocaudal and proximodistal trends, continuity and individual differences."}
+- {id: tch.cdp.0005, level: 3, home: tch.cdp.0002, label: "Heredity & Environment", aliases: ["Nature vs Nurture"], description: "Nature versus nurture and their interaction."}
+- {id: tch.cdp.0006, level: 3, home: tch.cdp.0002, label: "Socialisation, Self-Concept & Gender Identity", description: "Agents of socialisation and development of self and gender identity."}
+
+- {id: tch.cdp.0007, level: 2, home: tch.cdp.0001, label: "Theories of Development", description: "Cognitive, socio-cultural, moral and psychosocial theories."}
+- {id: tch.cdp.0008, level: 3, home: tch.cdp.0007, label: "Piaget's Cognitive Development Theory", aliases: ["Piaget", "Cognitive Development"], description: "Sensorimotor, preoperational, concrete operational and formal operational stages."}
+- {id: tch.cdp.0009, level: 3, home: tch.cdp.0007, label: "Vygotsky's Socio-Cultural Theory", aliases: ["Vygotsky"], description: "Learning through social interaction: ZPD, scaffolding and private speech."}
+- {id: tch.cdp.0010, level: 3, home: tch.cdp.0007, label: "Kohlberg's Moral Development Theory", aliases: ["Kohlberg", "Moral Development"], description: "Pre-conventional, conventional and post-conventional levels."}
+- {id: tch.cdp.0011, level: 3, home: tch.cdp.0007, label: "Erikson's Psychosocial Theory", aliases: ["Erikson", "Psychosocial Development"], description: "Eight life-span stages, each with a psychosocial crisis."}
+- {id: tch.cdp.0012, level: 3, home: tch.cdp.0007, label: "Language & Thought", aliases: ["Language and Cognition"], description: "Relation between language and thinking in Piaget and Vygotsky."}
+- {id: tch.cdp.0013, level: 3, home: tch.cdp.0007, label: "Other Theories of Development", aliases: ["Freud", "Bronfenbrenner"], description: "Freud's psychosexual stages and Bronfenbrenner's ecological systems."}
+
+- {id: tch.cdp.0014, level: 2, home: tch.cdp.0001, label: "Intelligence, Creativity & Emotional Intelligence", description: "Theories and measurement of intelligence, emotional intelligence and creativity."}
+- {id: tch.cdp.0015, level: 3, home: tch.cdp.0014, label: "Theories of Intelligence", aliases: ["Multiple Intelligences"], description: "Multiple intelligences, two-factor, primary abilities and structure of intellect."}
+- {id: tch.cdp.0016, level: 3, home: tch.cdp.0014, label: "Measurement of Intelligence", aliases: ["IQ", "Intelligence Tests"], description: "IQ, intelligence tests and their uses."}
+- {id: tch.cdp.0017, level: 3, home: tch.cdp.0014, label: "Emotional Intelligence in Education", aliases: ["EQ"], description: "Goleman's model and its use in classrooms."}
+- {id: tch.cdp.0018, level: 3, home: tch.cdp.0014, label: "Creativity", aliases: ["Divergent Thinking"], description: "Convergent and divergent thinking and creativity tests."}
+

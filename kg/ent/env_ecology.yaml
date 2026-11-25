@@ -1,0 +1,21 @@
+# Entities for Environment – Ecology. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.3001, level: 5, entity_type: concept, home: gsp.env.0003, label: "Food Chain and Food Web", description: "Linear and interlinked feeding relationships."}
+- {id: ent.con.3002, level: 5, entity_type: concept, home: gsp.env.0003, label: "Trophic Levels", description: "Producers, primary, secondary and tertiary consumers."}
+- {id: ent.con.3003, level: 5, entity_type: concept, home: gsp.env.0003, label: "Ecological Pyramids", description: "Pyramids of number, biomass and energy; the energy pyramid is always upright."}
+- {id: ent.con.3004, level: 5, entity_type: concept, home: gsp.env.0003, label: "Ten Percent Law", description: "About 10% of energy passes from one trophic level to the next (Lindeman)."}
+- {id: ent.con.3005, level: 5, entity_type: concept, home: gsp.env.0003, label: "Biomagnification", description: "Increasing concentration of toxins such as DDT and mercury up the food chain."}
+- {id: ent.con.3006, level: 5, entity_type: concept, home: gsp.env.0004, label: "Carbon Cycle", description: "Movement of carbon through the atmosphere, oceans, living things and rocks."}
+- {id: ent.con.3007, level: 5, entity_type: concept, home: gsp.env.0004, label: "Nitrogen Cycle", aliases: ["Nitrogen Fixation"], description: "Fixation, nitrification, ammonification and denitrification."}
+- {id: ent.con.3008, level: 5, entity_type: concept, home: gsp.env.0004, label: "Phosphorus Cycle", description: "Sedimentary cycle without a major atmospheric phase."}
+- {id: ent.con.3009, level: 5, entity_type: concept, home: gsp.env.0005, label: "Ecological Succession", aliases: ["Climax Community"], description: "Primary and secondary succession towards a climax community."}
+- {id: ent.con.3010, level: 5, entity_type: concept, home: gsp.env.0005, label: "Ecological Niche", description: "Role and position of a species in its ecosystem."}
+- {id: ent.con.3011, level: 5, entity_type: concept, home: gsp.env.0005, label: "Species Interactions", aliases: ["Mutualism", "Commensalism"], description: "Mutualism, commensalism, parasitism, predation, competition and amensalism."}
+- {id: ent.con.3012, level: 5, entity_type: concept, home: gsp.env.0005, label: "Keystone Species", description: "Species with a large effect on its ecosystem relative to its numbers."}
+- {id: ent.con.3013, level: 5, entity_type: concept, home: gsp.env.0005, label: "Ecotone and Edge Effect", description: "Transition zone between ecosystems and its greater diversity."}
+- {id: ent.con.3014, level: 5, entity_type: concept, home: gsp.env.0006, label: "Wetlands", description: "Areas of marsh, fen, peatland or water, protected under the Ramsar Convention."}
+- {id: ent.con.3015, level: 5, entity_type: concept, home: gsp.env.0006, label: "Estuaries", description: "Where rivers meet the sea; highly productive."}
+- {id: ent.con.3016, level: 5, entity_type: concept, home: gsp.env.0006, label: "Mangroves", description: "Salt-tolerant tidal forests; India's largest are in the Sundarbans."}
+- {id: ent.con.3017, level: 5, entity_type: concept, home: gsp.env.0006, label: "Grassland Ecosystems", description: "Natural grasslands such as shola grasslands and the Banni."}

@@ -1,0 +1,7 @@
+# Entities for EPFO – Applied Statistics. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.7829, level: 5, entity_type: concept, home: epf.sta.0003, label: "Census and Sample Methods", aliases: ["Sampling Error"], description: "Complete enumeration versus sampling; sampling and non-sampling errors."}
+- {id: ent.con.7830, level: 5, entity_type: concept, home: epf.sta.0007, label: "Correlation Coefficients", aliases: ["Karl Pearson", "Rank Correlation"], description: "Karl Pearson's coefficient (−1 to +1) and Spearman's rank correlation."}
+- {id: ent.con.7831, level: 5, entity_type: concept, home: epf.sta.0008, label: "Laspeyres, Paasche and Fisher Indices", description: "Base-year weights, current-year weights and their geometric mean."}

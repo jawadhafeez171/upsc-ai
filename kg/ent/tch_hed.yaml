@@ -1,0 +1,14 @@
+# Entities for Teaching – Teaching & Research Aptitude. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.7545, level: 5, entity_type: concept, home: tch.hed.0003, label: "Memory, Understanding and Reflective Levels", aliases: ["Reflective Level"], description: "Herbart (memory), Morrison (understanding) and Hunt (reflective) levels of teaching."}
+- {id: ent.con.7546, level: 5, entity_type: concept, home: tch.hed.0004, label: "Pedagogy vs Andragogy", description: "Teaching children versus adults (Knowles)."}
+- {id: ent.con.7547, level: 5, entity_type: concept, home: tch.hed.0007, label: "Choice Based Credit System", description: "Credit-based course choice in higher education."}
+- {id: ent.con.7548, level: 5, entity_type: concept, home: tch.hed.0010, label: "Probability and Non-Probability Sampling", aliases: ["Snowball Sampling", "Stratified Sampling"], description: "Random, stratified and cluster versus convenience, quota and snowball sampling."}
+- {id: ent.con.7549, level: 5, entity_type: concept, home: tch.hed.0010, label: "Types of Hypothesis", aliases: ["Null Hypothesis", "Type I Error"], description: "Null and alternative hypotheses; Type I and Type II errors."}
+- {id: ent.txt.7501, level: 5, entity_type: text, home: tch.hed.0012, label: "UGC Plagiarism Regulations, 2018", description: "Levels of similarity and penalties for academic plagiarism."}
+- {id: ent.con.7550, level: 5, entity_type: concept, home: tch.hed.0016, label: "Lasswell's Model", description: "Who says what, in which channel, to whom, with what effect."}
+- {id: ent.con.7551, level: 5, entity_type: concept, home: tch.hed.0021, label: "Six Pramanas", aliases: ["Pratyaksha", "Anumana", "Upamana"], description: "Pratyaksha, anumana, upamana, shabda, arthapatti and anupalabdhi."}
+- {id: ent.con.7552, level: 5, entity_type: concept, home: tch.hed.0021, label: "Structure of Anumana", aliases: ["Vyapti", "Hetvabhasa"], description: "Five-membered syllogism, vyapti and the fallacies of inference (hetvabhasa)."}
+- {id: ent.con.7553, level: 5, entity_type: concept, home: tch.hed.0025, label: "Digital Initiatives in Higher Education", aliases: ["Shodhganga", "National Digital Library of India"], description: "SWAYAM, SWAYAM Prabha, National Digital Library and Shodhganga."}

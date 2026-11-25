@@ -1,0 +1,60 @@
+# Entities for Geography – Geography of India. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.2301, level: 5, entity_type: concept, home: gsp.geo.0044, label: "Extent of India", description: "About 8°4' N to 37°6' N and 68°7' E to 97°25' E."}
+- {id: ent.con.2302, level: 5, entity_type: concept, home: gsp.geo.0044, label: "Area of India", description: "About 3.28 million sq km; seventh largest country."}
+- {id: ent.con.2303, level: 5, entity_type: concept, home: gsp.geo.0044, label: "Neighbours of India", description: "Pakistan, China, Nepal, Bhutan, Bangladesh, Myanmar and Afghanistan by land; Sri Lanka and Maldives by sea."}
+- {id: ent.con.2304, level: 5, entity_type: concept, home: gsp.geo.0046, label: "Himadri, Himachal and Shiwaliks", aliases: ["Greater Himalayas", "Lesser Himalayas"], description: "Greater, Lesser and Outer Himalayas."}
+- {id: ent.con.2305, level: 5, entity_type: concept, home: gsp.geo.0046, label: "Trans-Himalayas", description: "Ranges north of the Greater Himalayas, including the Karakoram and Ladakh ranges."}
+- {id: ent.con.2306, level: 5, entity_type: concept, home: gsp.geo.0046, label: "Duns", description: "Longitudinal valleys between the Lesser Himalayas and Shiwaliks, e.g. Dehradun."}
+- {id: ent.con.2307, level: 5, entity_type: concept, home: gsp.geo.0047, label: "Bhabar and Terai", description: "Pebbly piedmont belt and the marshy belt south of it."}
+- {id: ent.con.2308, level: 5, entity_type: concept, home: gsp.geo.0047, label: "Bhangar and Khadar", description: "Older and newer alluvium."}
+- {id: ent.con.2309, level: 5, entity_type: concept, home: gsp.geo.0048, label: "Central Highlands and Deccan Plateau", description: "Two main divisions of the peninsular plateau."}
+- {id: ent.con.2310, level: 5, entity_type: concept, home: gsp.geo.0048, label: "Chota Nagpur Plateau", description: "Mineral-rich plateau of eastern India."}
+- {id: ent.con.2311, level: 5, entity_type: concept, home: gsp.geo.0049, label: "Barchans of the Thar", description: "Crescent-shaped dunes of the Thar Desert."}
+- {id: ent.con.2312, level: 5, entity_type: concept, home: gsp.geo.0050, label: "Eastern and Western Coastal Plains", description: "Wide deltaic east coast and narrow west coast with lagoons and estuaries."}
+- {id: ent.con.2313, level: 5, entity_type: concept, home: gsp.geo.0052, label: "Antecedent Drainage", description: "Himalayan rivers older than the mountains, cutting deep gorges."}
+- {id: ent.con.2314, level: 5, entity_type: concept, home: gsp.geo.0053, label: "West-Flowing Rivers through Rift Valleys", description: "The Narmada and Tapi form estuaries, not deltas."}
+- {id: ent.con.2315, level: 5, entity_type: concept, home: gsp.geo.0053, label: "East-Flowing Rivers and Deltas", description: "The Mahanadi, Godavari, Krishna and Kaveri form deltas."}
+- {id: ent.con.2316, level: 5, entity_type: concept, home: gsp.geo.0054, label: "National River Linking Project", aliases: ["Ken-Betwa Link"], description: "Plan to transfer water from surplus to deficit basins; Ken–Betwa is the first link."}
+- {id: ent.con.2317, level: 5, entity_type: concept, home: gsp.geo.0054, label: "Inter-State River Water Disputes", description: "Disputes over the Kaveri, Krishna, Mahadayi and other rivers.", also_in: [gsp.pol.0087]}
+- {id: ent.con.2318, level: 5, entity_type: concept, home: gsp.geo.0055, label: "South-West Monsoon", description: "June–September monsoon with Arabian Sea and Bay of Bengal branches."}
+- {id: ent.con.2319, level: 5, entity_type: concept, home: gsp.geo.0055, label: "North-East Monsoon", aliases: ["Retreating Monsoon"], description: "October–December monsoon bringing rain to Tamil Nadu."}
+- {id: ent.con.2320, level: 5, entity_type: concept, home: gsp.geo.0055, label: "Mango Showers and Kalbaisakhi", aliases: ["Nor'westers"], description: "Pre-monsoon showers in Kerala/Karnataka and nor'westers in Bengal."}
+- {id: ent.con.2321, level: 5, entity_type: concept, home: gsp.geo.0055, label: "Rainfall Distribution in India", aliases: ["Mawsynram"], description: "Highest at Mawsynram; lowest in western Rajasthan and Ladakh."}
+- {id: ent.con.2322, level: 5, entity_type: concept, home: gsp.geo.0056, label: "Alluvial Soil", description: "Most widespread soil, in the northern plains and deltas."}
+- {id: ent.con.2323, level: 5, entity_type: concept, home: gsp.geo.0056, label: "Black Soil", aliases: ["Regur"], description: "Regur soil from Deccan basalt; suited to cotton."}
+- {id: ent.con.2324, level: 5, entity_type: concept, home: gsp.geo.0056, label: "Red and Yellow Soil", description: "Soil on crystalline rocks; red colour from iron."}
+- {id: ent.con.2325, level: 5, entity_type: concept, home: gsp.geo.0056, label: "Laterite Soil", description: "Leached soil of high-rainfall areas."}
+- {id: ent.con.2326, level: 5, entity_type: concept, home: gsp.geo.0057, label: "Tropical Evergreen Forests", description: "Forests of the Western Ghats, North-East and Andamans."}
+- {id: ent.con.2327, level: 5, entity_type: concept, home: gsp.geo.0057, label: "Tropical Deciduous Forests", aliases: ["Monsoon Forests"], description: "Most widespread forest type; teak and sal."}
+- {id: ent.con.2328, level: 5, entity_type: concept, home: gsp.geo.0057, label: "Mangrove Forests", description: "Tidal forests; Sundarbans is the largest.", also_in: [gsp.env.0006]}
+- {id: ent.con.2329, level: 5, entity_type: concept, home: gsp.geo.0057, label: "Montane Forests", description: "Forests that change with altitude in the Himalayas."}
+- {id: ent.con.2330, level: 5, entity_type: concept, home: gsp.geo.0059, label: "Kharif, Rabi and Zaid", description: "Monsoon, winter and summer cropping seasons."}
+- {id: ent.con.2331, level: 5, entity_type: concept, home: gsp.geo.0059, label: "Rice and Wheat", description: "Main kharif and rabi food grains."}
+- {id: ent.con.2332, level: 5, entity_type: concept, home: gsp.geo.0059, label: "Millets", aliases: ["Shree Anna"], description: "Hardy dryland grains such as jowar, bajra and ragi."}
+- {id: ent.con.2333, level: 5, entity_type: concept, home: gsp.geo.0059, label: "Plantation Crops of India", description: "Tea (Assam), coffee (Karnataka), rubber (Kerala)."}
+- {id: ent.con.2334, level: 5, entity_type: concept, home: gsp.geo.0060, label: "Canal, Well and Tank Irrigation", description: "Main sources of irrigation in India."}
+- {id: ent.con.2335, level: 5, entity_type: concept, home: gsp.geo.0060, label: "Micro-Irrigation", description: "Drip and sprinkler irrigation.", also_in: [gsp.eco.0039, gsp.sci.0070]}
+- {id: ent.con.2336, level: 5, entity_type: concept, home: gsp.geo.0061, label: "Iron Ore in India", description: "Major belts in Odisha, Jharkhand, Chhattisgarh and Karnataka."}
+- {id: ent.con.2337, level: 5, entity_type: concept, home: gsp.geo.0061, label: "Bauxite and Manganese in India", description: "Bauxite mainly in Odisha; manganese in Odisha, Madhya Pradesh and Karnataka."}
+- {id: ent.con.2338, level: 5, entity_type: concept, home: gsp.geo.0061, label: "Mica and Copper in India", description: "Mica in Andhra Pradesh, Jharkhand and Rajasthan; copper in Rajasthan and Madhya Pradesh."}
+- {id: ent.con.2339, level: 5, entity_type: concept, home: gsp.geo.0062, label: "Coal Fields of India", aliases: ["Jharia"], description: "Gondwana coal of the Damodar valley; Jharia is a major field."}
+- {id: ent.con.2340, level: 5, entity_type: concept, home: gsp.geo.0062, label: "Petroleum and Natural Gas in India", aliases: ["Mumbai High", "Digboi"], description: "Mumbai High, Assam, Gujarat and the Krishna–Godavari basin."}
+- {id: ent.con.2341, level: 5, entity_type: concept, home: gsp.geo.0062, label: "Nuclear Power Plants of India", aliases: ["Kudankulam", "Tarapur"], description: "Including Tarapur, Kudankulam and Kaiga.", also_in: [gsp.sci.0046]}
+- {id: ent.con.2342, level: 5, entity_type: concept, home: gsp.geo.0062, label: "Renewable Energy in India", description: "Solar and wind capacity, led by Rajasthan, Gujarat, Tamil Nadu and Karnataka.", also_in: [gsp.sci.0064]}
+- {id: ent.con.2343, level: 5, entity_type: concept, home: gsp.geo.0063, label: "Iron and Steel Plants", description: "Plants at Jamshedpur, Bhilai, Rourkela, Bokaro, Durgapur and Visakhapatnam."}
+- {id: ent.con.2344, level: 5, entity_type: concept, home: gsp.geo.0063, label: "Cotton Textile Industry", description: "Concentrated in Maharashtra and Gujarat; Mumbai was its early centre."}
+- {id: ent.con.2345, level: 5, entity_type: concept, home: gsp.geo.0063, label: "Industrial Regions of India", description: "Mumbai–Pune, Hugli, Bengaluru–Chennai and other regions."}
+- {id: ent.con.2346, level: 5, entity_type: concept, home: gsp.geo.0064, label: "Indian Railway Zones", description: "Railways organised into zones; one of the largest networks in the world."}
+- {id: ent.con.2347, level: 5, entity_type: concept, home: gsp.geo.0064, label: "National Highways", description: "Main road network linking states."}
+- {id: ent.con.2348, level: 5, entity_type: concept, home: gsp.geo.0065, label: "Census of India", description: "Decennial census; the last full census was in 2011.", also_in: [gsp.soc.0018]}
+- {id: ent.con.2349, level: 5, entity_type: concept, home: gsp.geo.0065, label: "Census 2011 Highlights", description: "Population about 121 crore; sex ratio 943; literacy about 74%."}
+- {id: ent.con.2350, level: 5, entity_type: concept, home: gsp.geo.0065, label: "Urbanisation in India", description: "About 31% urban in 2011."}
+- {id: ent.con.2351, level: 5, entity_type: concept, home: gsp.geo.0066, label: "Drought Prone Areas Programme", aliases: ["DPAP"], description: "Programme for drought-prone regions."}
+- {id: ent.con.2352, level: 5, entity_type: concept, home: gsp.geo.0066, label: "Command Area Development", aliases: ["CADWM"], description: "Programme to improve use of irrigation potential."}
+- {id: ent.con.2353, level: 5, entity_type: concept, home: gsp.geo.0066, label: "Hill Area Development", description: "Planning for hill regions."}
+- {id: ent.con.2354, level: 5, entity_type: concept, home: gsp.geo.0049, label: "Marusthali and Bagar", description: "The true desert (Marusthali) and the semi-arid belt (Bagar) east of it."}
+- {id: ent.con.2355, level: 5, entity_type: concept, home: gsp.geo.0050, label: "Kayals", aliases: ["Backwaters"], description: "Lagoons and backwaters of the Kerala coast."}
+- {id: ent.con.2356, level: 5, entity_type: concept, home: gsp.geo.0052, label: "Indus Waters Treaty", description: "1960 treaty between India and Pakistan, brokered by the World Bank, on sharing the Indus system; India held it in abeyance after the Pahalgam attack in April 2025.", also_in: [gsp.irl.0007]}

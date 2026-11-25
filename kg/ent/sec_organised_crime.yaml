@@ -1,0 +1,25 @@
+# Entities for Internal Security – Organised Crime & Economic Security. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.1501, level: 5, entity_type: concept, home: gsp.sec.0023, label: "Stages of Money Laundering", description: "Placement, layering and integration."}
+- {id: ent.law.1501, level: 5, entity_type: law, home: gsp.sec.0023, label: "PMLA, 2002", aliases: ["Prevention of Money Laundering Act"], description: "Prevention of Money Laundering Act, in force from 2005."}
+- {id: ent.ins.1501, level: 5, entity_type: institution, home: gsp.sec.0023, label: "Enforcement Directorate", aliases: ["ED"], description: "Agency that enforces PMLA and FEMA (1956)."}
+- {id: ent.ins.1502, level: 5, entity_type: institution, home: gsp.sec.0023, label: "FIU-IND", description: "Financial Intelligence Unit (2004), which receives suspicious transaction reports."}
+- {id: ent.cas.1501, level: 5, entity_type: case, home: gsp.sec.0023, label: "Vijay Madanlal Choudhary v Union of India (2022)", description: "Supreme Court upheld the main PMLA powers of the ED."}
+- {id: ent.con.1502, level: 5, entity_type: concept, home: gsp.sec.0023, label: "Hawala", description: "Informal money transfer system used in laundering and terror funding."}
+- {id: ent.con.1503, level: 5, entity_type: concept, home: gsp.sec.0023, label: "Terror Financing", description: "Funding of terror through hawala, fake currency, drugs, charities and crypto."}
+- {id: ent.con.1504, level: 5, entity_type: concept, home: gsp.sec.0024, label: "Golden Crescent and Golden Triangle", aliases: ["Golden Crescent", "Golden Triangle"], description: "Opium regions of Afghanistan–Iran–Pakistan and Myanmar–Laos–Thailand."}
+- {id: ent.law.1502, level: 5, entity_type: law, home: gsp.sec.0024, label: "NDPS Act, 1985", aliases: ["NDPS"], description: "Narcotic Drugs and Psychotropic Substances Act."}
+- {id: ent.ins.1503, level: 5, entity_type: institution, home: gsp.sec.0024, label: "Narcotics Control Bureau", aliases: ["NCB"], description: "Central drug law enforcement agency (1986)."}
+- {id: ent.con.1505, level: 5, entity_type: concept, home: gsp.sec.0024, label: "Narco-Terrorism", description: "Use of drug money to fund terror, as in Punjab and the North-East."}
+- {id: ent.evt.1501, level: 5, entity_type: event, home: gsp.sec.0024, label: "Mundra Port Drug Seizure (2021)", description: "Seizure of about 3,000 kg of heroin at Mundra."}
+- {id: ent.con.1506, level: 5, entity_type: concept, home: gsp.sec.0025, label: "Fake Indian Currency Notes", aliases: ["FICN"], description: "Counterfeit notes used to fund terror."}
+- {id: ent.ins.1504, level: 5, entity_type: institution, home: gsp.sec.0025, label: "DRI", description: "Directorate of Revenue Intelligence (1957), against smuggling."}
+- {id: ent.con.1507, level: 5, entity_type: concept, home: gsp.sec.0025, label: "Arms and Gold Smuggling", description: "Smuggling of weapons and gold across borders."}
+- {id: ent.con.1508, level: 5, entity_type: concept, home: gsp.sec.0025, label: "Crime–Terror Nexus", aliases: ["Gangster-Terror Nexus"], description: "Links between gangs, smugglers and terror groups."}
+- {id: ent.law.1503, level: 5, entity_type: law, home: gsp.sec.0025, label: "Organised Crime Laws", aliases: ["MCOCA", "KCOCA"], description: "State laws such as MCOCA (Maharashtra) and KCOCA (Karnataka); BNS now defines organised crime."}
+- {id: ent.law.1504, level: 5, entity_type: law, home: gsp.sec.0026, label: "Black Money Act, 2015", description: "Law on undisclosed foreign income and assets."}
+- {id: ent.law.1505, level: 5, entity_type: law, home: gsp.sec.0026, label: "Fugitive Economic Offenders Act, 2018", description: "Lets courts seize assets of offenders who flee India."}
+- {id: ent.law.1506, level: 5, entity_type: law, home: gsp.sec.0026, label: "Benami Transactions Amendment Act, 2016", aliases: ["Benami Act"], description: "Strengthened the law against benami property."}
+- {id: ent.ins.1505, level: 5, entity_type: institution, home: gsp.sec.0026, label: "Serious Fraud Investigation Office", aliases: ["SFIO"], description: "Agency for corporate fraud (2003)."}

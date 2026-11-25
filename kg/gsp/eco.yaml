@@ -1,0 +1,129 @@
+# GS Prelims map: Indian Economy (subject code: eco), including Rural Development (KAS GS Section III).
+# KAS Section III unit 8 (data interpretation, quantitative aptitude) belongs to the Quant and Reasoning subjects, not here.
+# Topics shared with Polity (Budget, Finance Commission, GST Council), History (land reforms, 1991) and Geography
+# (agriculture, energy, transport) have their home here only where the economics is the question; otherwise they link.
+
+map: gsp
+subject: eco
+nodes:
+
+- id: gsp.eco.0001
+  level: 1
+  label: "Economy"
+  aliases: [Indian Economy, Economic Development, Economics]
+  description: "Indian economy: national income, planning, money and banking, public finance, agriculture, industry, infrastructure, the external sector, rural development and the economy of Karnataka."
+  exam_tags: {set: [all_gs_objective]}
+  sources: ["upsc-cse-syllabus: Prelims Paper I – Economic and Social Development, Sustainable Development, Poverty, Inclusion, Demographics, Social Sector Initiatives", "upsc-cse-syllabus: Mains GS3 – Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment", "kpsc-kas-mains-syllabus-2021: GS Paper I Section III – Indian Economy – Planning – Rural Development"]
+
+# ═════════════ BASIC CONCEPTS & NATIONAL INCOME ═════════════
+- {id: gsp.eco.0002, level: 2, home: gsp.eco.0001, label: "Basic Concepts & National Income", aliases: [Macroeconomics], description: "Basic economic ideas, national income, growth and development, inflation, poverty and unemployment."}
+- {id: gsp.eco.0003, level: 3, home: gsp.eco.0002, label: "Basic Economic Concepts", aliases: [Microeconomics, Demand and Supply], description: "Economic systems, demand and supply, elasticity, market forms and sectors of the economy."}
+- {id: gsp.eco.0004, level: 3, home: gsp.eco.0002, label: "National Income", aliases: [GDP, National Income Accounting], description: "GDP, GVA, GNP and NNP, methods of measurement, base year and deflators."}
+- {id: gsp.eco.0005, level: 3, home: gsp.eco.0002, label: "Growth & Development", aliases: [Economic Growth, Human Development], description: "Growth versus development, human development measures and the demographic dividend."}
+- {id: gsp.eco.0006, level: 3, home: gsp.eco.0002, label: "Inflation", aliases: [Price Index], description: "Types and causes of inflation, price indices and their control."}
+- {id: gsp.eco.0007, level: 3, home: gsp.eco.0002, label: "Poverty & Inequality", description: "Poverty estimation, multidimensional poverty and measures of inequality."}
+- {id: gsp.eco.0008, level: 3, home: gsp.eco.0002, label: "Unemployment & Labour", aliases: [Employment, Labour Reforms], description: "Types of unemployment, labour force surveys, the informal sector and labour codes.", also_in: [epf.lab.0008]}
+
+# ═════════════ PLANNING & DEVELOPMENT ═════════════
+- {id: gsp.eco.0009, level: 2, home: gsp.eco.0001, label: "Planning & Development Strategy", aliases: [Planning in India, Economic Planning], description: "Five-year plans, NITI Aayog, the 1991 reforms, inclusive growth, regional disparities and decentralised planning."}
+- {id: gsp.eco.0010, level: 3, home: gsp.eco.0009, label: "Five-Year Plans", aliases: [Five Year Plans, FYP], description: "Goals, models, achievements and failures of India's twelve five-year plans.", also_in: [gsp.his.0155]}
+- {id: gsp.eco.0011, level: 4, home: gsp.eco.0010, label: "First to Seventh Plans (1951–1990)", description: "Plans I to VII, plan holidays and the annual plans."}
+- {id: gsp.eco.0012, level: 4, home: gsp.eco.0010, label: "Eighth to Twelfth Plans (1992–2017)", description: "Plans under the new economic policy, from the Eighth to the Twelfth."}
+- {id: gsp.eco.0013, level: 3, home: gsp.eco.0009, label: "NITI Aayog & Post-Plan Era", description: "The shift from five-year plans to NITI Aayog, its documents and indices."}
+- {id: gsp.eco.0014, level: 3, home: gsp.eco.0009, label: "1991 Economic Reforms (LPG)", aliases: [New Economic Policy, Liberalisation, Economic Reforms], description: "Liberalisation, privatisation and globalisation after 1991, and later reforms.", also_in: [gsp.his.0161]}
+- {id: gsp.eco.0015, level: 3, home: gsp.eco.0009, label: "Inclusive Growth & Mobilisation of Resources", aliases: [Capital Formation], description: "Inclusive and sustainable growth, savings, investment and capital formation."}
+- {id: gsp.eco.0016, level: 3, home: gsp.eco.0009, label: "Regional Disparities & SEZs", aliases: [Special Economic Zones, SEZ, Regional Imbalance], description: "Regional and rural–urban disparities, policies to reduce them, and special economic zones.", also_in: [gsp.geo.0066]}
+- {id: gsp.eco.0017, level: 3, home: gsp.eco.0009, label: "Decentralised Planning", aliases: [District Planning, Bottom-up Planning], description: "Top-down and bottom-up planning, planning through panchayats, district planning committees and state finance commissions."}
+
+# ═════════════ MONEY, BANKING & FINANCIAL MARKETS ═════════════
+- {id: gsp.eco.0018, level: 2, home: gsp.eco.0001, label: "Money, Banking & Financial Markets", aliases: [Banking, Monetary Policy], description: "Money supply, the RBI and monetary policy, banks, bad loans, financial inclusion, markets, insurance and digital payments."}
+- {id: gsp.eco.0019, level: 3, home: gsp.eco.0018, label: "Money & Money Supply", aliases: [Money Supply], description: "Functions of money, measures of money supply and the money multiplier."}
+- {id: gsp.eco.0020, level: 3, home: gsp.eco.0018, label: "RBI & Monetary Policy", aliases: [RBI, Repo Rate], description: "The RBI's functions, the Monetary Policy Committee, inflation targeting and policy tools."}
+- {id: gsp.eco.0021, level: 3, home: gsp.eco.0018, label: "Banking System", aliases: [Banks in India, Commercial Banks], description: "Types of banks, bank nationalisation, banking regulation and the Basel norms."}
+- {id: gsp.eco.0022, level: 3, home: gsp.eco.0018, label: "NPAs & Insolvency", aliases: [NPA, Bad Loans], description: "Non-performing assets, stressed asset resolution and the insolvency code."}
+- {id: gsp.eco.0023, level: 3, home: gsp.eco.0018, label: "Financial Inclusion", description: "Access to banking, credit, insurance and pensions for the unbanked."}
+- {id: gsp.eco.0024, level: 3, home: gsp.eco.0018, label: "Capital Markets & NBFCs", aliases: [Stock Market, Share Market, NBFC], description: "Money and capital markets, SEBI, stock exchanges, instruments and non-bank lenders."}
+- {id: gsp.eco.0025, level: 3, home: gsp.eco.0018, label: "Insurance & Pensions", aliases: [Insurance Sector], description: "Insurance and pension regulators and schemes.", also_in: [epf.sse.0008]}
+- {id: gsp.eco.0026, level: 3, home: gsp.eco.0018, label: "Digital Payments & Fintech", aliases: [UPI, Fintech], description: "Payment systems, UPI, digital currency and fintech regulation."}
+
+# ═════════════ PUBLIC FINANCE ═════════════
+- {id: gsp.eco.0027, level: 2, home: gsp.eco.0001, label: "Public Finance & Fiscal Policy", aliases: [Fiscal Policy, Public Finance, Budget], description: "The budget, deficits and fiscal rules, taxation, public debt, fiscal federalism and subsidies."}
+- {id: gsp.eco.0028, level: 3, home: gsp.eco.0027, label: "Union Budget: Receipts & Expenditure", aliases: [Union Budget, Budget Terms], description: "Revenue and capital receipts and expenditure, and budget documents.", also_in: [gsp.pol.0065]}
+- {id: gsp.eco.0029, level: 3, home: gsp.eco.0027, label: "Deficits & FRBM", aliases: [Fiscal Consolidation], description: "Types of deficit and the fiscal responsibility law."}
+- {id: gsp.eco.0030, level: 3, home: gsp.eco.0027, label: "Taxation", aliases: [Taxes, Tax System], description: "Principles and types of taxes in India and tax reforms."}
+- {id: gsp.eco.0031, level: 4, home: gsp.eco.0030, label: "Direct Taxes", aliases: [Income Tax, Corporate Tax], description: "Income tax, corporation tax and other direct taxes."}
+- {id: gsp.eco.0032, level: 4, home: gsp.eco.0030, label: "GST & Indirect Taxes", aliases: [GST, Goods and Services Tax, Indirect Taxes], description: "GST design and rates, customs duty and other indirect taxes.", also_in: [gsp.pol.0116]}
+- {id: gsp.eco.0033, level: 3, home: gsp.eco.0027, label: "Public Debt & Fiscal Federalism", aliases: [Public Debt, Centre-State Finance], description: "Government borrowing, the debt situation and sharing of revenue between Centre and states.", also_in: [gsp.pol.0113]}
+- {id: gsp.eco.0034, level: 3, home: gsp.eco.0027, label: "Subsidies", aliases: [Subsidy], description: "Food, fertiliser and fuel subsidies and their targeting."}
+
+# ═════════════ AGRICULTURE ═════════════
+- {id: gsp.eco.0035, level: 2, home: gsp.eco.0001, label: "Agriculture & Food Management", aliases: [Agriculture, Indian Agriculture, Agricultural Economics], description: "Agriculture in the economy, land reforms, the Green Revolution, irrigation, inputs, prices and marketing, food security, allied sectors and food processing."}
+- {id: gsp.eco.0036, level: 3, home: gsp.eco.0035, label: "Agriculture in the Indian Economy", aliases: [Farm Size and Productivity, Land Holdings], description: "Importance of agriculture, land holdings, farm size and productivity, and farm incomes."}
+- {id: gsp.eco.0037, level: 3, home: gsp.eco.0035, label: "Land Reforms & Agrarian Relations", aliases: [Land Reforms], description: "Intermediary abolition, tenancy reform, ceilings, consolidation and land records.", also_in: [gsp.his.0158]}
+- {id: gsp.eco.0038, level: 3, home: gsp.eco.0035, label: "Green Revolution & Farm Technology", aliases: [Green Revolution], description: "High-yielding varieties, the Green Revolution, its effects and newer farm technology.", also_in: [gsp.his.0158]}
+- {id: gsp.eco.0039, level: 3, home: gsp.eco.0035, label: "Irrigation & Dryland Farming", aliases: [Dryland Agriculture, Rainfed Farming], description: "Irrigation problems and schemes, water use efficiency and dryland farming.", also_in: [gsp.geo.0058]}
+- {id: gsp.eco.0040, level: 3, home: gsp.eco.0035, label: "Farm Inputs, Credit & Insurance", aliases: [Agricultural Credit, Crop Insurance], description: "Seeds, fertilisers, farm credit, crop insurance and income support."}
+- {id: gsp.eco.0041, level: 3, home: gsp.eco.0035, label: "Agricultural Pricing & Marketing", aliases: [MSP, Agricultural Marketing, APMC], description: "Minimum support prices, mandis, market reforms and farmer producer organisations."}
+- {id: gsp.eco.0042, level: 3, home: gsp.eco.0035, label: "Food Security & PDS", aliases: [Public Distribution System, PDS, Food Security, Buffer Stock], description: "Procurement, buffer stocks, the public distribution system and the food security law."}
+- {id: gsp.eco.0043, level: 3, home: gsp.eco.0035, label: "Allied Sectors: Livestock, Dairy & Fisheries", aliases: [Animal Husbandry, Allied Sectors], description: "Animal husbandry, dairying, fisheries and the colour revolutions."}
+- {id: gsp.eco.0044, level: 3, home: gsp.eco.0035, label: "Food Processing & Supply Chain", aliases: [Food Processing Industry], description: "Food processing, cold chains, warehousing and value chains."}
+
+# ═════════════ INDUSTRY & SERVICES ═════════════
+- {id: gsp.eco.0045, level: 2, home: gsp.eco.0001, label: "Industry & Services", aliases: [Industry], description: "Industrial policy, manufacturing, MSMEs, public sector and disinvestment, and services."}
+- {id: gsp.eco.0046, level: 3, home: gsp.eco.0045, label: "Industrial Policy", aliases: [Industrial Policy Resolutions], description: "Industrial policies from 1948 to 1991, licensing and its removal.", also_in: [gsp.geo.0063]}
+- {id: gsp.eco.0047, level: 3, home: gsp.eco.0045, label: "Manufacturing & Make in India", aliases: [Manufacturing Sector], description: "Manufacturing policy, production-linked incentives and industrial corridors."}
+- {id: gsp.eco.0048, level: 3, home: gsp.eco.0045, label: "MSMEs", aliases: [MSME, Small Industries], description: "Definition, role and support for micro, small and medium enterprises."}
+- {id: gsp.eco.0049, level: 3, home: gsp.eco.0045, label: "Public Sector & Disinvestment", aliases: [PSU, Disinvestment, Privatisation], description: "Public sector enterprises, their categories, disinvestment and asset monetisation."}
+- {id: gsp.eco.0050, level: 3, home: gsp.eco.0045, label: "Services Sector", aliases: [Tertiary Sector], description: "Growth of services, IT and IT-enabled services, and tourism."}
+- {id: gsp.eco.0051, level: 3, home: gsp.eco.0045, label: "Business Environment & Startups", aliases: [Startups], description: "Ease of doing business, startups, corporate governance and intellectual property."}
+
+# ═════════════ INFRASTRUCTURE & INVESTMENT ═════════════
+- {id: gsp.eco.0052, level: 2, home: gsp.eco.0001, label: "Infrastructure & Investment Models", aliases: [Infrastructure], description: "Transport and logistics, energy, urban and digital infrastructure, and infrastructure financing."}
+- {id: gsp.eco.0053, level: 3, home: gsp.eco.0052, label: "Transport & Logistics", aliases: [Logistics], description: "Roads, railways, ports, aviation and logistics programmes.", also_in: [gsp.geo.0064]}
+- {id: gsp.eco.0054, level: 3, home: gsp.eco.0052, label: "Energy & Power Sector", aliases: [Power Sector, Energy Security], description: "Power generation and distribution, energy security and energy schemes.", also_in: [gsp.geo.0062]}
+- {id: gsp.eco.0055, level: 3, home: gsp.eco.0052, label: "Urban & Digital Infrastructure", aliases: [Urban Infrastructure, Telecom], description: "Urban missions, housing, telecom and digital public infrastructure."}
+- {id: gsp.eco.0056, level: 3, home: gsp.eco.0052, label: "Investment Models & Infrastructure Finance", aliases: [PPP, Public Private Partnership], description: "Public–private partnership models, infrastructure trusts and development finance."}
+
+# ═════════════ EXTERNAL SECTOR ═════════════
+- {id: gsp.eco.0057, level: 2, home: gsp.eco.0001, label: "External Sector", aliases: [International Trade, Foreign Trade], description: "Balance of payments, exchange rate and reserves, foreign trade, foreign investment and trade agreements."}
+- {id: gsp.eco.0058, level: 3, home: gsp.eco.0057, label: "Balance of Payments", aliases: [BoP, Current Account Deficit], description: "Current and capital accounts and their deficits."}
+- {id: gsp.eco.0059, level: 3, home: gsp.eco.0057, label: "Exchange Rate & Forex Reserves", aliases: [Rupee, Exchange Rate], description: "Exchange-rate regimes, rupee convertibility, depreciation and foreign exchange reserves."}
+- {id: gsp.eco.0060, level: 3, home: gsp.eco.0057, label: "Foreign Trade & Trade Policy", aliases: [Exports and Imports, Foreign Trade Policy], description: "Volume, composition and direction of trade, and foreign trade policy."}
+- {id: gsp.eco.0061, level: 3, home: gsp.eco.0057, label: "Foreign Investment", aliases: [FDI, FPI], description: "Foreign direct and portfolio investment, external borrowing and foreign capital in development."}
+- {id: gsp.eco.0062, level: 3, home: gsp.eco.0057, label: "Trade Agreements", aliases: [FTA, Free Trade Agreements], description: "India's free trade and economic partnership agreements and regional trade blocs."}
+
+# ═════════════ INTERNATIONAL ECONOMIC ORGANISATIONS ═════════════
+- {id: gsp.eco.0063, level: 2, home: gsp.eco.0001, label: "International Economic Organisations", aliases: [Bretton Woods Institutions], description: "The IMF, World Bank, WTO, development banks, and global economic reports."}
+- {id: gsp.eco.0064, level: 3, home: gsp.eco.0063, label: "IMF & World Bank Group", aliases: [IMF, World Bank], description: "The Bretton Woods institutions, their arms and instruments."}
+- {id: gsp.eco.0065, level: 3, home: gsp.eco.0063, label: "WTO & Trade Negotiations", aliases: [WTO], description: "The WTO, its agreements and India's positions."}
+- {id: gsp.eco.0066, level: 3, home: gsp.eco.0063, label: "Development Banks & Economic Groupings", aliases: [Multilateral Development Banks], description: "Regional and multilateral development banks and economic forums."}
+- {id: gsp.eco.0067, level: 3, home: gsp.eco.0063, label: "Economic Reports & Indices", aliases: [Reports and Indices], description: "Major economic reports and indices and the bodies that publish them."}
+
+# ═════════════ RURAL DEVELOPMENT ═════════════
+- {id: gsp.eco.0068, level: 2, home: gsp.eco.0001, label: "Rural Development", description: "Approaches to rural development, poverty and employment programmes, rural infrastructure, rural finance and common property resources."}
+- {id: gsp.eco.0069, level: 3, home: gsp.eco.0068, label: "Approaches to Rural Development", aliases: [Gandhian Approach to Rural Development], description: "Gandhian and community approaches, rural industries and PURA."}
+- {id: gsp.eco.0070, level: 3, home: gsp.eco.0068, label: "Poverty Alleviation & Employment Programmes", aliases: [Rural Employment Schemes], description: "Wage employment, self-employment, livelihood and rural housing programmes."}
+- {id: gsp.eco.0071, level: 3, home: gsp.eco.0068, label: "Rural Infrastructure", aliases: [Rural Social Infrastructure], description: "Rural roads, electricity, drinking water, sanitation, housing and health systems."}
+- {id: gsp.eco.0072, level: 3, home: gsp.eco.0068, label: "Rural Finance, SHGs & Microfinance", aliases: [Self-Help Groups, SHG, Microfinance, Rural Credit], description: "Rural financial institutions, cooperatives, self-help groups and microfinance."}
+- {id: gsp.eco.0073, level: 3, home: gsp.eco.0068, label: "Common Property Resources", aliases: [Commons], description: "Village grasslands, woods and water bodies and their conservation."}
+
+# ═════════════ KARNATAKA ═════════════
+- id: gsp.eco.0074
+  level: 2
+  home: gsp.eco.0001
+  label: "Economy of Karnataka"
+  aliases: [Karnataka Economy]
+  description: "Growth and structure of Karnataka's economy, state finances, agriculture, industry, exports, regional disparities, planning and welfare schemes."
+  exam_tags: {remove: [national_only]}
+- {id: gsp.eco.0075, level: 3, home: gsp.eco.0074, label: "Growth & Structure of Karnataka's Economy", aliases: [Karnataka GSDP], description: "GSDP, sectoral change and linkages, and growth during the plan era."}
+- {id: gsp.eco.0076, level: 3, home: gsp.eco.0074, label: "State Finances of Karnataka", aliases: [Karnataka Budget], description: "Karnataka's budget, debt, fiscal rules and finances of local bodies."}
+- {id: gsp.eco.0077, level: 3, home: gsp.eco.0074, label: "Agriculture & Rural Markets of Karnataka", description: "Agricultural problems, state farm schemes and rural markets in Karnataka.", also_in: [gsp.geo.0080]}
+- {id: gsp.eco.0078, level: 3, home: gsp.eco.0074, label: "Industry, IT & Startups in Karnataka", description: "Industrial and startup policies, IT and the Beyond Bengaluru push.", also_in: [gsp.geo.0082]}
+- {id: gsp.eco.0079, level: 3, home: gsp.eco.0074, label: "Karnataka's Exports & Investment", aliases: [Exports of Karnataka], description: "Volume, composition and direction of Karnataka's exports and investment flows."}
+- {id: gsp.eco.0080, level: 3, home: gsp.eco.0074, label: "Infrastructure of Karnataka", description: "Economic and social infrastructure in Karnataka."}
+- {id: gsp.eco.0081, level: 3, home: gsp.eco.0074, label: "Regional Disparities in Karnataka", aliases: [Nanjundappa Report, Backward Taluks], description: "Development disparities, the Nanjundappa Committee, regional development boards and Article 371J.", also_in: [gsp.pol.0134]}
+- {id: gsp.eco.0082, level: 3, home: gsp.eco.0074, label: "Planning & Decentralised Planning in Karnataka", description: "State planning, district planning, resource devolution and the State Finance Commission.", also_in: [gsp.pol.0135]}
+- {id: gsp.eco.0083, level: 3, home: gsp.eco.0074, label: "Welfare Schemes of Karnataka", aliases: [Karnataka Schemes], description: "Guarantee schemes and other social welfare schemes of Karnataka."}
+- {id: gsp.eco.0084, level: 4, home: gsp.eco.0083, label: "Five Guarantees", aliases: [Guarantee Schemes, Pancha Guarantees], description: "The five guarantee schemes launched in 2023."}
+- {id: gsp.eco.0085, level: 4, home: gsp.eco.0083, label: "Other Welfare Schemes of Karnataka", description: "Long-running social welfare schemes of the state."}
+- {id: gsp.eco.0086, level: 3, home: gsp.eco.0074, label: "Rural Development in Karnataka", aliases: [Rural Development Schemes of Karnataka], description: "Rural housing, health, drinking water, sanitation, tank rejuvenation, SHGs and microfinance in Karnataka."}

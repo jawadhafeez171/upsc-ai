@@ -1,0 +1,39 @@
+# Entities for Internal Security – Security Framework & Forces. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.1101, level: 5, entity_type: concept, home: gsp.sec.0003, label: "Internal and External Security", description: "Threats from within the country versus threats from other states; the two often overlap."}
+- {id: ent.con.1102, level: 5, entity_type: concept, home: gsp.sec.0003, label: "Development and Extremism", description: "Poverty, poor governance and alienation feed extremism; development and security must go together."}
+- {id: ent.con.1103, level: 5, entity_type: concept, home: gsp.sec.0003, label: "State and Non-State Actors", description: "Hostile states and groups such as terror outfits, smugglers and hackers that threaten security."}
+- {id: ent.con.1104, level: 5, entity_type: concept, home: gsp.sec.0003, label: "Hybrid Warfare", aliases: ["Grey-Zone Warfare"], description: "Mix of military, cyber, economic and information attacks."}
+- {id: ent.con.1105, level: 5, entity_type: concept, home: gsp.sec.0003, label: "Police and Public Order as State Subjects", description: "Police and public order are in the State List; the Centre assists through CAPFs."}
+- {id: ent.ins.1101, level: 5, entity_type: institution, home: gsp.sec.0004, label: "National Security Council", aliases: ["NSC", "National Security Advisory Board"], description: "Three-tier body set up in 1998 with the Strategic Policy Group and National Security Advisory Board."}
+- {id: ent.ins.1102, level: 5, entity_type: institution, home: gsp.sec.0004, label: "National Security Adviser", aliases: ["NSA (Adviser)"], description: "Head of the National Security Council Secretariat; post created in 1998."}
+- {id: ent.ins.1103, level: 5, entity_type: institution, home: gsp.sec.0004, label: "Intelligence Bureau", aliases: ["IB"], description: "Internal intelligence agency, founded in 1887."}
+- {id: ent.ins.1104, level: 5, entity_type: institution, home: gsp.sec.0004, label: "Research and Analysis Wing", aliases: ["RAW", "R&AW"], description: "External intelligence agency set up in 1968."}
+- {id: ent.ins.1105, level: 5, entity_type: institution, home: gsp.sec.0004, label: "National Investigation Agency", aliases: ["NIA"], description: "Federal anti-terror agency set up in 2009 after 26/11; powers widened in 2019."}
+- {id: ent.ins.1106, level: 5, entity_type: institution, home: gsp.sec.0004, label: "NATGRID", description: "National Intelligence Grid linking databases for security agencies."}
+- {id: ent.ins.1107, level: 5, entity_type: institution, home: gsp.sec.0004, label: "Multi Agency Centre", aliases: ["MAC"], description: "IB-run centre for sharing intelligence between agencies."}
+- {id: ent.con.1106, level: 5, entity_type: concept, home: gsp.sec.0004, label: "National Counter Terrorism Centre", aliases: ["NCTC"], description: "Proposed anti-terror hub (2012) that states opposed."}
+- {id: ent.ins.1108, level: 5, entity_type: institution, home: gsp.sec.0004, label: "Ministry of Home Affairs", aliases: ["MHA"], description: "Ministry responsible for internal security and CAPFs."}
+- {id: ent.ins.1109, level: 5, entity_type: institution, home: gsp.sec.0004, label: "Defence and Technical Intelligence", aliases: ["DIA", "NTRO"], description: "Defence Intelligence Agency (2002) and NTRO (2004)."}
+- {id: ent.ins.1110, level: 5, entity_type: institution, home: gsp.sec.0005, label: "Chief of Defence Staff", aliases: ["CDS", "Department of Military Affairs"], description: "Post created in 2020; heads the Department of Military Affairs."}
+- {id: ent.con.1107, level: 5, entity_type: concept, home: gsp.sec.0005, label: "Theatre Commands", aliases: ["Jointness"], description: "Proposed Northern, Western and Maritime commands joining the three services; the Andaman and Nicobar Command (2001) is the only joint theatre command so far."}
+- {id: ent.scm.1101, level: 5, entity_type: scheme, home: gsp.sec.0005, label: "Agnipath Scheme", aliases: ["Agniveer"], description: "Short-term recruitment of Agniveers for four years, from 2022."}
+- {id: ent.ins.1111, level: 5, entity_type: institution, home: gsp.sec.0005, label: "Central Armed Police Forces", aliases: ["CAPFs"], description: "BSF, CRPF, CISF, ITBP and SSB under the Home Ministry."}
+- {id: ent.ins.1112, level: 5, entity_type: institution, home: gsp.sec.0005, label: "BSF", aliases: ["Border Security Force"], description: "Border Security Force (1965); guards the Pakistan and Bangladesh borders."}
+- {id: ent.ins.1113, level: 5, entity_type: institution, home: gsp.sec.0005, label: "CRPF", aliases: ["Central Reserve Police Force", "COBRA"], description: "Central Reserve Police Force (1939); largest CAPF; leads anti-Naxal operations."}
+- {id: ent.ins.1114, level: 5, entity_type: institution, home: gsp.sec.0005, label: "CISF", description: "Central Industrial Security Force (1969); guards airports, ports and plants."}
+- {id: ent.ins.1115, level: 5, entity_type: institution, home: gsp.sec.0005, label: "ITBP", description: "Indo-Tibetan Border Police (1962); guards the China border."}
+- {id: ent.ins.1116, level: 5, entity_type: institution, home: gsp.sec.0005, label: "SSB", description: "Sashastra Seema Bal (1963); guards the Nepal and Bhutan borders."}
+- {id: ent.ins.1117, level: 5, entity_type: institution, home: gsp.sec.0005, label: "Assam Rifles", description: "Oldest paramilitary force (1835); guards the Myanmar border; under MHA with Army operational control."}
+- {id: ent.ins.1118, level: 5, entity_type: institution, home: gsp.sec.0005, label: "National Security Guard", aliases: ["Black Cats"], description: "Counter-terror force (1984), known as the Black Cats."}
+- {id: ent.ins.1119, level: 5, entity_type: institution, home: gsp.sec.0005, label: "Indian Coast Guard", description: "Maritime force under the Ministry of Defence, set up in 1977."}
+- {id: ent.ins.1120, level: 5, entity_type: institution, home: gsp.sec.0005, label: "Home Guards and Civil Defence", description: "Volunteer forces that support police and disaster response."}
+- {id: ent.law.1101, level: 5, entity_type: law, home: gsp.sec.0006, label: "UAPA, 1967", aliases: ["Unlawful Activities (Prevention) Act"], description: "Unlawful Activities (Prevention) Act; main anti-terror law; 2019 amendment lets individuals be named terrorists."}
+- {id: ent.law.1102, level: 5, entity_type: law, home: gsp.sec.0006, label: "AFSPA, 1958", aliases: ["Armed Forces Special Powers Act", "Disturbed Areas"], description: "Armed Forces (Special Powers) Act for disturbed areas; areas reduced in the North-East since 2022."}
+- {id: ent.law.1103, level: 5, entity_type: law, home: gsp.sec.0006, label: "National Security Act, 1980", description: "Preventive detention law for threats to security and public order."}
+- {id: ent.law.1104, level: 5, entity_type: law, home: gsp.sec.0006, label: "New Criminal Laws (2023)", aliases: ["Bharatiya Nyaya Sanhita", "BNS", "BNSS", "Bharatiya Sakshya Adhiniyam"], description: "Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam, in force from 1 July 2024; BNS defines terrorism."}
+- {id: ent.law.1105, level: 5, entity_type: law, home: gsp.sec.0006, label: "Official Secrets Act, 1923", description: "Colonial law protecting state secrets."}
+- {id: ent.law.1106, level: 5, entity_type: law, home: gsp.sec.0006, label: "Earlier Anti-Terror Laws", aliases: ["TADA", "POTA"], description: "TADA (1985–95) and POTA (2002–04), both repealed."}
+- {id: ent.law.1107, level: 5, entity_type: law, home: gsp.sec.0006, label: "Arms Act, 1959", description: "Law on licensing of arms; amended in 2019."}

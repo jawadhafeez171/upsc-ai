@@ -1,0 +1,134 @@
+# GS Prelims map: Science & Technology (subject code: sci), including General Science and Defence technology.
+# Covers UPSC Prelims "General Science" and GS3 S&T, and KAS GS Paper IV (GS3) Sections I–II.
+# Ancient Indian science lives in Art & Culture (Indian Knowledge Traditions); the Solar System and Earth in Geography;
+# farm economics, schemes and food security in Economy; cyber threats and security forces in Internal Security;
+# computer basics in Computer Knowledge. Those are linked, not repeated.
+
+map: gsp
+subject: sci
+nodes:
+
+- id: gsp.sci.0001
+  level: 1
+  label: "Science & Technology"
+  aliases: [S&T, Science and Technology, General Science, Science]
+  description: "General science (physics, chemistry, biology, the human body and health), and technology: space, defence, nuclear, ICT, biotechnology, energy, materials, agricultural science and S&T policy."
+  exam_tags: {set: [all_gs_objective]}
+  sources: ["upsc-cse-syllabus: Prelims Paper I – General Science", "upsc-cse-syllabus: Mains GS3 – Science and Technology: developments and their applications; achievements of Indians in S&T; awareness in IT, Space, Computers, robotics, nano-technology, bio-technology and IPR", "kpsc-kas-mains-syllabus-2021: GS Paper IV (GS3) Section I – Role and Impact of Science and Technology; Section II – Natural Sciences, Life Sciences, Agricultural Science, Health and Hygiene"]
+
+# ═════════════ PHYSICS ═════════════
+- {id: gsp.sci.0002, level: 2, home: gsp.sci.0001, label: "Physics", aliases: [General Physics], description: "Measurement, motion, heat, waves, light, electricity, magnetism and modern physics."}
+- {id: gsp.sci.0003, level: 3, home: gsp.sci.0002, label: "Units & Measurement", aliases: [SI Units], description: "SI units, measuring instruments and dimensions."}
+- {id: gsp.sci.0004, level: 3, home: gsp.sci.0002, label: "Motion, Force & Gravitation", aliases: [Mechanics, Newton's Laws], description: "Motion, Newton's laws, work, energy, gravitation and properties of matter."}
+- {id: gsp.sci.0005, level: 3, home: gsp.sci.0002, label: "Heat & Thermodynamics", aliases: [Heat], description: "Temperature, heat transfer and the laws of thermodynamics."}
+- {id: gsp.sci.0006, level: 3, home: gsp.sci.0002, label: "Waves & Sound", aliases: [Sound], description: "Wave motion, sound and its properties, ultrasound."}
+- {id: gsp.sci.0007, level: 3, home: gsp.sci.0002, label: "Light & Optics", aliases: [Optics, Light], description: "Reflection, refraction, dispersion, lenses, the human eye and optical instruments."}
+- {id: gsp.sci.0008, level: 3, home: gsp.sci.0002, label: "Electricity & Magnetism", aliases: [Electricity, Magnetism], description: "Current, circuits, magnetism, electromagnetic induction and electronics."}
+- {id: gsp.sci.0009, level: 3, home: gsp.sci.0002, label: "Modern Physics", aliases: [Atomic Physics], description: "Atomic structure, radioactivity, X-rays, semiconductors and the electromagnetic spectrum."}
+
+# ═════════════ CHEMISTRY ═════════════
+- {id: gsp.sci.0010, level: 2, home: gsp.sci.0001, label: "Chemistry", aliases: [General Chemistry], description: "Matter, atoms, the periodic table, reactions, acids and bases, metals, carbon compounds and everyday chemistry."}
+- {id: gsp.sci.0011, level: 3, home: gsp.sci.0010, label: "Matter & Atomic Structure", description: "States of matter, mixtures, atoms, molecules and chemical bonding."}
+- {id: gsp.sci.0012, level: 3, home: gsp.sci.0010, label: "Periodic Table & Elements", aliases: [Periodic Table], description: "Periodic classification and important elements."}
+- {id: gsp.sci.0013, level: 3, home: gsp.sci.0010, label: "Chemical Reactions, Acids, Bases & Salts", aliases: [pH], description: "Types of reactions, acids, bases, salts and pH."}
+- {id: gsp.sci.0014, level: 3, home: gsp.sci.0010, label: "Metals, Non-Metals & Alloys", aliases: [Metallurgy], description: "Properties and extraction of metals, ores, alloys and corrosion."}
+- {id: gsp.sci.0015, level: 3, home: gsp.sci.0010, label: "Carbon & Organic Chemistry", aliases: [Organic Chemistry], description: "Carbon and its allotropes, hydrocarbons, fuels and polymers."}
+- {id: gsp.sci.0016, level: 3, home: gsp.sci.0010, label: "Chemistry in Everyday Life", aliases: [Everyday Science], description: "Soaps, detergents, medicines, food additives, cement, glass and common chemicals."}
+
+# ═════════════ BIOLOGY ═════════════
+- {id: gsp.sci.0017, level: 2, home: gsp.sci.0001, label: "Biology", aliases: [Life Sciences, General Biology], description: "Cells, genetics and evolution, plants, animals and microorganisms."}
+- {id: gsp.sci.0018, level: 3, home: gsp.sci.0017, label: "Cell Biology", aliases: [Cell], description: "Cell structure, organelles and cell division."}
+- {id: gsp.sci.0019, level: 3, home: gsp.sci.0017, label: "Genetics & Evolution", aliases: [Heredity, Evolution], description: "DNA, heredity, Mendel's laws, sex determination and evolution."}
+- {id: gsp.sci.0020, level: 3, home: gsp.sci.0017, label: "Plant Biology", aliases: [Botany], description: "Plant classification, photosynthesis, transpiration, plant hormones and useful and harmful plants."}
+- {id: gsp.sci.0021, level: 3, home: gsp.sci.0017, label: "Animal Kingdom", aliases: [Zoology, Animal Classification], description: "Classification of animals and their useful and harmful roles."}
+- {id: gsp.sci.0022, level: 3, home: gsp.sci.0017, label: "Microorganisms", aliases: [Microbes, Microbiology], description: "Bacteria, viruses, fungi and protozoa and their uses and harms."}
+
+# ═════════════ HUMAN BODY & HEALTH ═════════════
+- {id: gsp.sci.0023, level: 2, home: gsp.sci.0001, label: "Human Body & Health", aliases: [Health and Hygiene, Human Physiology], description: "Human organ systems, nutrition, diseases, immunity and vaccines, systems of medicine and public health programmes."}
+- {id: gsp.sci.0024, level: 3, home: gsp.sci.0023, label: "Human Body Systems", aliases: [Human Anatomy], description: "Digestive, circulatory, respiratory, excretory, nervous, endocrine, skeletal and reproductive systems."}
+- {id: gsp.sci.0025, level: 3, home: gsp.sci.0023, label: "Nutrition & Deficiency Diseases", aliases: [Vitamins, Nutrition], description: "Nutrients, vitamins, minerals and diseases caused by their lack."}
+- {id: gsp.sci.0026, level: 3, home: gsp.sci.0023, label: "Diseases & Pathogens", aliases: [Communicable Diseases, Infectious Diseases], description: "Bacterial, viral, protozoan, fungal and vector-borne diseases and non-communicable diseases."}
+- {id: gsp.sci.0027, level: 3, home: gsp.sci.0023, label: "Immunity & Vaccines", aliases: [Immunity, Vaccination], description: "The immune system, types of immunity, vaccines and diagnostic methods."}
+- {id: gsp.sci.0028, level: 3, home: gsp.sci.0023, label: "Systems of Medicine & AYUSH", aliases: [AYUSH, Traditional Medicine], description: "Allopathy and the AYUSH systems: Ayurveda, Yoga, Naturopathy, Unani, Siddha, Sowa-Rigpa and Homoeopathy.", also_in: [gsp.art.0050]}
+- {id: gsp.sci.0029, level: 3, home: gsp.sci.0023, label: "Public Health Programmes", aliases: [Health Programmes, Disease Control Programmes], description: "National health mission and disease elimination programmes."}
+
+# ═════════════ SPACE ═════════════
+- {id: gsp.sci.0030, level: 2, home: gsp.sci.0001, label: "Space Technology", aliases: [Space, Space Science], description: "India's space programme, launch vehicles, satellites, missions, global programmes, astronomy and space policy."}
+- {id: gsp.sci.0031, level: 3, home: gsp.sci.0030, label: "Indian Space Programme & Institutions", aliases: [Indian Space Programme], description: "History of the programme and its organisations."}
+- {id: gsp.sci.0032, level: 3, home: gsp.sci.0030, label: "Launch Vehicles", aliases: [Rockets, GSLV], description: "Indian launch vehicles and propulsion."}
+- {id: gsp.sci.0033, level: 3, home: gsp.sci.0030, label: "Satellites & Applications", aliases: [Satellite Applications, Remote Sensing], description: "Orbits, communication, remote sensing and navigation satellites and their uses in education, farming and rural development."}
+- {id: gsp.sci.0034, level: 3, home: gsp.sci.0030, label: "Indian Space Missions", aliases: [Chandrayaan, ISRO Missions], description: "Lunar, planetary, solar, astronomy and human spaceflight missions."}
+- {id: gsp.sci.0035, level: 3, home: gsp.sci.0030, label: "Global Space Programmes", aliases: [NASA, Space Race], description: "Space programmes of other countries and international missions."}
+- {id: gsp.sci.0036, level: 3, home: gsp.sci.0030, label: "Astronomy & Cosmology", aliases: [Astronomy, Universe], description: "Stars, galaxies, black holes, the Big Bang and telescopes.", also_in: [gsp.geo.0003]}
+- {id: gsp.sci.0037, level: 3, home: gsp.sci.0030, label: "Space Policy, Commerce & Debris", description: "India's space policy, private space industry, space law and debris."}
+
+# ═════════════ DEFENCE ═════════════
+- {id: gsp.sci.0038, level: 2, home: gsp.sci.0001, label: "Defence Technology", aliases: [Defence, Defence Tech], description: "Missiles, aircraft and drones, naval platforms, land systems, and defence R&D and production."}
+- {id: gsp.sci.0039, level: 3, home: gsp.sci.0038, label: "Missiles", aliases: [Missile Systems], description: "Indian missiles, missile defence and hypersonic weapons."}
+- {id: gsp.sci.0040, level: 3, home: gsp.sci.0038, label: "Aircraft & Drones", aliases: [Military Aircraft, UAV, Drones], description: "Fighter jets, helicopters, transport aircraft and unmanned systems."}
+- {id: gsp.sci.0041, level: 3, home: gsp.sci.0038, label: "Naval Platforms", aliases: [Warships, Submarines], description: "Aircraft carriers, submarines and warships."}
+- {id: gsp.sci.0042, level: 3, home: gsp.sci.0038, label: "Land Systems", aliases: [Tanks, Artillery], description: "Tanks, artillery and small arms."}
+- {id: gsp.sci.0043, level: 3, home: gsp.sci.0038, label: "Defence R&D & Indigenisation", aliases: [Defence Production], description: "DRDO, defence public sector units, indigenisation and defence exports."}
+
+# ═════════════ NUCLEAR ═════════════
+- {id: gsp.sci.0044, level: 2, home: gsp.sci.0001, label: "Nuclear Technology", aliases: [Nuclear Science, Nuclear Energy], description: "India's nuclear programme, reactors, nuclear tests, non-proliferation regimes and big-science facilities."}
+- {id: gsp.sci.0045, level: 3, home: gsp.sci.0044, label: "India's Nuclear Programme", description: "The three-stage programme, nuclear bodies, tests and the nuclear doctrine."}
+- {id: gsp.sci.0046, level: 3, home: gsp.sci.0044, label: "Nuclear Reactors & Fuel", aliases: [Nuclear Reactors], description: "Fission and fusion, reactor types and nuclear fuel.", also_in: [gsp.geo.0062]}
+- {id: gsp.sci.0047, level: 3, home: gsp.sci.0044, label: "Nuclear Treaties & Regimes", aliases: [Non-Proliferation, Nuclear Disarmament], description: "Treaties, export control groups and the IAEA."}
+- {id: gsp.sci.0048, level: 3, home: gsp.sci.0044, label: "Big-Science Facilities", aliases: [Particle Physics, Mega Science Projects], description: "Particle accelerators, observatories and international science projects."}
+
+# ═════════════ ICT & EMERGING TECHNOLOGIES ═════════════
+- {id: gsp.sci.0049, level: 2, home: gsp.sci.0001, label: "ICT & Emerging Technologies", aliases: [Information Technology, Emerging Technologies, ICT], description: "Telecom and internet, artificial intelligence, quantum, semiconductors, blockchain and IT in the public domain."}
+- {id: gsp.sci.0050, level: 3, home: gsp.sci.0049, label: "Telecom & Internet", aliases: [Telecommunications, Broadband], description: "Mobile generations, broadband, satellite internet, the internet and television technology."}
+- {id: gsp.sci.0051, level: 3, home: gsp.sci.0049, label: "Artificial Intelligence & Robotics", aliases: [AI, Robotics, Machine Learning], description: "AI, machine learning, generative AI, robotics and India's AI mission."}
+- {id: gsp.sci.0052, level: 3, home: gsp.sci.0049, label: "Quantum Technology", aliases: [Quantum Computing], description: "Quantum computing, communication and sensing."}
+- {id: gsp.sci.0053, level: 3, home: gsp.sci.0049, label: "Semiconductors & Electronics", aliases: [Chips, Semiconductor], description: "Chip design and fabrication and electronics manufacturing."}
+- {id: gsp.sci.0054, level: 3, home: gsp.sci.0049, label: "Blockchain, IoT & Other Technologies", aliases: [IoT, Metaverse], description: "Distributed ledgers, the Internet of Things, AR/VR, 3D printing and cloud and edge computing."}
+- {id: gsp.sci.0055, level: 3, home: gsp.sci.0049, label: "IT in the Public Domain", description: "IT industry and BPO, e-commerce, e-learning, IT in rural areas, regional languages in ICT and the digital divide.", also_in: [gsp.pol.0129]}
+
+# ═════════════ BIOTECHNOLOGY ═════════════
+- {id: gsp.sci.0056, level: 2, home: gsp.sci.0001, label: "Biotechnology", aliases: [Biotech], description: "Genetic engineering, genomics, stem cells, agricultural, medical and food biotechnology, and biosafety rules."}
+- {id: gsp.sci.0057, level: 3, home: gsp.sci.0056, label: "Genetic Engineering & Genome Editing", aliases: [Genetic Engineering, Gene Editing, rDNA Technology], description: "Recombinant DNA, PCR, CRISPR and DNA fingerprinting."}
+- {id: gsp.sci.0058, level: 3, home: gsp.sci.0056, label: "Genomics, Stem Cells & Cloning", aliases: [Genomics], description: "Genome sequencing, stem cell research, cloning and assisted reproduction."}
+- {id: gsp.sci.0059, level: 3, home: gsp.sci.0056, label: "Agricultural Biotechnology", aliases: [Agri-Biotech], description: "Transgenic crops, molecular breeding, marker-assisted selection, tissue culture, biofertilisers and biopesticides.", also_in: [gsp.eco.0038]}
+- {id: gsp.sci.0060, level: 3, home: gsp.sci.0056, label: "Medical Biotechnology", aliases: [Biopharma], description: "Vaccine platforms, monoclonal antibodies, gene therapy and biosimilars."}
+- {id: gsp.sci.0061, level: 3, home: gsp.sci.0056, label: "Food Biotechnology & Food Safety", aliases: [Food Safety, Food Standards], description: "Food biotechnology, microbial and quality standards, and food laws."}
+- {id: gsp.sci.0062, level: 3, home: gsp.sci.0056, label: "Biotech Policy & Biosafety", aliases: [Biosafety, BioE3], description: "Biotechnology policy, regulators and the bioeconomy."}
+
+# ═════════════ ENERGY & MATERIALS ═════════════
+- {id: gsp.sci.0063, level: 2, home: gsp.sci.0001, label: "Energy & Materials Technology", aliases: [Energy Technology], description: "Renewable energy, hydrogen, batteries and biofuels, nanotechnology and advanced materials."}
+- {id: gsp.sci.0064, level: 3, home: gsp.sci.0063, label: "Renewable Energy Technologies", aliases: [Renewable Energy, Solar Energy, Wind Energy], description: "Solar, wind, small hydro, biomass, waste-to-energy, geothermal and tidal energy.", also_in: [gsp.geo.0062, gsp.eco.0054, tch.hed.0026], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.sci.0065, level: 3, home: gsp.sci.0063, label: "Hydrogen, Fuel Cells & Batteries", aliases: [Green Hydrogen, Energy Storage], description: "Hydrogen production, fuel cells, batteries and energy storage."}
+- {id: gsp.sci.0066, level: 3, home: gsp.sci.0063, label: "Biofuels", aliases: [Bio-fuel], description: "Generations of biofuels, ethanol, biodiesel and compressed biogas."}
+- {id: gsp.sci.0067, level: 3, home: gsp.sci.0063, label: "Nanotechnology & Advanced Materials", aliases: [Nanomaterials, Advanced Materials], description: "Nanomaterials, graphene, superconductors, smart materials and rare earths."}
+
+# ═════════════ AGRICULTURAL SCIENCE ═════════════
+- {id: gsp.sci.0068, level: 2, home: gsp.sci.0001, label: "Agricultural Science", aliases: [Agri Science], description: "Crop science and protection, soil and water management, horticulture and sericulture, animal husbandry science and post-harvest technology."}
+- {id: gsp.sci.0069, level: 3, home: gsp.sci.0068, label: "Crop Science & Protection", aliases: [Crop Protection, Pest Control, Plant Protection], description: "Crop production, fertilisers, vermicompost, pests, crop diseases and integrated pest management."}
+- {id: gsp.sci.0070, level: 3, home: gsp.sci.0068, label: "Soil & Water Management", aliases: [Water Harvesting, Soil Conservation], description: "Soil fertility, farming systems, water harvesting and land and water management."}
+- {id: gsp.sci.0071, level: 3, home: gsp.sci.0068, label: "Horticulture & Sericulture", aliases: [Horticulture, Floriculture], description: "Fruits, vegetables, flowers, spices, protected cultivation, and mulberry and non-mulberry silk."}
+- {id: gsp.sci.0072, level: 3, home: gsp.sci.0068, label: "Animal Husbandry & Fisheries Science", aliases: [Livestock Breeds, Veterinary Science], description: "Indian and exotic breeds, dairy science, poultry, and marine and inland fisheries.", also_in: [gsp.eco.0043]}
+- {id: gsp.sci.0073, level: 3, home: gsp.sci.0068, label: "Farm Mechanisation & Post-Harvest Technology", aliases: [Farm Mechanisation, Post-Harvest Management], description: "Farm machinery, post-harvest handling, value addition and agro-processing.", also_in: [gsp.eco.0044]}
+- {id: gsp.sci.0074, level: 3, home: gsp.sci.0068, label: "Agricultural Research System", aliases: [NARS, Agricultural Research], description: "ICAR, agricultural universities, Krishi Vigyan Kendras and seed systems."}
+
+# ═════════════ S&T POLICY, INSTITUTIONS & PEOPLE ═════════════
+- {id: gsp.sci.0075, level: 2, home: gsp.sci.0001, label: "S&T Policy, Institutions & Achievements", aliases: [Science Policy, Indian Scientists], description: "S&T policies and missions, research bodies, Indian scientists, S&T for development, and intellectual property."}
+- {id: gsp.sci.0076, level: 3, home: gsp.sci.0075, label: "S&T Policies & Technology Missions", aliases: [Science and Technology Policy], description: "National S&T policies from 1958 to now and technology missions."}
+- {id: gsp.sci.0077, level: 3, home: gsp.sci.0075, label: "Research Bodies & Institutes", aliases: [Scientific Institutions], description: "Science departments, research councils and national institutes."}
+- {id: gsp.sci.0078, level: 3, home: gsp.sci.0075, label: "Indian Scientists & Achievements", aliases: [Achievements of Indians in S&T, Famous Scientists], description: "Modern Indian scientists and their work."}
+- {id: gsp.sci.0079, level: 3, home: gsp.sci.0075, label: "S&T for Development", aliases: [Technology with a Human Face, Science Literacy], description: "S&T as an engine of development, science literacy, the knowledge society, rural upliftment and indigenous knowledge."}
+- {id: gsp.sci.0080, level: 3, home: gsp.sci.0075, label: "Intellectual Property in S&T", aliases: [Patents in Science], description: "Patents in technology, biopiracy and protection of traditional knowledge.", also_in: [gsp.eco.0051]}
+- {id: gsp.sci.0081, level: 3, home: gsp.sci.0075, label: "Scientific Discoveries & Inventions", aliases: [Inventions, Discoveries, Inventors], description: "Major world discoveries and inventions and who made them."}
+
+# ═════════════ KARNATAKA ═════════════
+- id: gsp.sci.0082
+  level: 2
+  home: gsp.sci.0001
+  label: "Science & Technology in Karnataka"
+  aliases: [Karnataka S&T]
+  description: "Research institutions, aerospace and defence, biotechnology and dairy and silk science in Karnataka."
+  exam_tags: {remove: [national_only]}
+- {id: gsp.sci.0083, level: 3, home: gsp.sci.0082, label: "Research Institutions in Karnataka", description: "Science and research institutes based in Karnataka."}
+- {id: gsp.sci.0084, level: 3, home: gsp.sci.0082, label: "Aerospace, Space & Defence in Karnataka", aliases: [Aerospace Hub], description: "ISRO centres, defence and aerospace firms in Karnataka."}
+- {id: gsp.sci.0085, level: 3, home: gsp.sci.0082, label: "Biotech & Innovation in Karnataka", aliases: [Karnataka Biotechnology], description: "Biotechnology clusters, state S&T bodies and innovation policy."}
+- {id: gsp.sci.0086, level: 3, home: gsp.sci.0082, label: "Dairy, Silk & Farm Science in Karnataka", description: "KMF, sericulture, horticulture and agricultural universities of Karnataka.", also_in: [gsp.eco.0077]}

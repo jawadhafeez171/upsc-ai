@@ -1,0 +1,30 @@
+# Teaching map: Pedagogy, Curriculum & Assessment (code ped). Converted from the old teaching graph and checked against TET/KSET/UGC-NET syllabi.
+map: tch
+subject: ped
+nodes:
+
+- id: tch.ped.0001
+  level: 1
+  label: "Pedagogy, Curriculum & Assessment"
+  aliases: ["Pedagogy", "Teaching Methods", "Assessment"]
+  description: "Teaching methods and materials, assessment and evaluation, and action research and classroom management."
+  exam_tags: {set: [teaching_school, teaching_higher]}
+  sources: ["knowledge_graph_teaching.json v2.6.0 (converted)"]
+
+- {id: tch.ped.0002, level: 2, home: tch.ped.0001, label: "Teaching Methods & Learning Materials", aliases: ["TLM"], description: "Child-centred and cooperative methods, ICT and Bloom's taxonomy."}
+- {id: tch.ped.0003, level: 3, home: tch.ped.0002, label: "Child-Centred vs Teacher-Centred Methods", aliases: ["Inquiry-Based Learning", "Project Method"], description: "Inquiry, problem-based and project-based learning."}
+- {id: tch.ped.0004, level: 3, home: tch.ped.0002, label: "Cooperative & Collaborative Learning", aliases: ["Jigsaw", "Think-Pair-Share"], description: "Jigsaw, think-pair-share and peer tutoring."}
+- {id: tch.ped.0005, level: 3, home: tch.ped.0002, label: "ICT in School Education", aliases: ["PM eVidya"], description: "DIKSHA, SWAYAM, PM eVidya and digital resources."}
+- {id: tch.ped.0006, level: 3, home: tch.ped.0002, label: "Bloom's Taxonomy", aliases: ["Revised Bloom's Taxonomy"], description: "Cognitive, affective and psychomotor domains; revised taxonomy (Anderson and Krathwohl)."}
+
+- {id: tch.ped.0007, level: 2, home: tch.ped.0001, label: "Assessment & Evaluation", description: "Types of assessment, CCE, tools, test qualities and remedial teaching."}
+- {id: tch.ped.0008, level: 3, home: tch.ped.0007, label: "Assessment For, Of & As Learning", aliases: ["Formative Assessment", "Summative Assessment"], description: "Formative, summative and self-assessment."}
+- {id: tch.ped.0009, level: 3, home: tch.ped.0007, label: "Continuous & Comprehensive Evaluation", aliases: ["CCE"], description: "Scholastic and co-scholastic assessment."}
+- {id: tch.ped.0010, level: 3, home: tch.ped.0007, label: "Evaluation Tools", aliases: ["Rubrics", "Portfolio"], description: "Rubrics, portfolios, anecdotal records, checklists and rating scales."}
+- {id: tch.ped.0011, level: 3, home: tch.ped.0007, label: "Qualities of a Good Test", aliases: ["Validity", "Reliability"], description: "Validity, reliability, objectivity and usability."}
+- {id: tch.ped.0012, level: 3, home: tch.ped.0007, label: "Diagnostic Testing & Remedial Teaching", aliases: ["Remedial Teaching", "Diagnostic Test"], description: "Error analysis and remedial strategies."}
+
+- {id: tch.ped.0013, level: 2, home: tch.ped.0001, label: "Action Research & Classroom Management", description: "Teacher research and classroom management."}
+- {id: tch.ped.0014, level: 3, home: tch.ped.0013, label: "Action Research", aliases: ["Action Research Cycle"], description: "Plan, act, observe and reflect to solve classroom problems."}
+- {id: tch.ped.0015, level: 3, home: tch.ped.0013, label: "Classroom Management", aliases: ["PBIS"], description: "Positive behavioural support and classroom discipline."}
+

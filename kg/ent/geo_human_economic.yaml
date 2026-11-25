@@ -1,0 +1,33 @@
+# Entities for Geography – Soils, Human & Economic Geography. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.2201, level: 5, entity_type: concept, home: gsp.geo.0031, label: "Soil Profile", description: "Horizons of soil from the surface downward."}
+- {id: ent.con.2202, level: 5, entity_type: concept, home: gsp.geo.0031, label: "Podzol and Chernozem", description: "Acidic forest soil versus fertile grassland black earth."}
+- {id: ent.con.2203, level: 5, entity_type: concept, home: gsp.geo.0032, label: "Tropical Rainforests", description: "Evergreen forests of equatorial regions."}
+- {id: ent.con.2204, level: 5, entity_type: concept, home: gsp.geo.0032, label: "Temperate Grasslands", aliases: ["Prairies", "Steppes", "Veld", "Downs"], description: "Prairies (North America), Pampas (Argentina), Steppes (Eurasia), Veld (South Africa), Downs (Australia)."}
+- {id: ent.con.2205, level: 5, entity_type: concept, home: gsp.geo.0032, label: "Savanna", description: "Tropical grasslands with scattered trees."}
+- {id: ent.con.2206, level: 5, entity_type: concept, home: gsp.geo.0032, label: "Taiga and Tundra", aliases: ["Boreal Forest"], description: "Coniferous forest belt and treeless polar region."}
+- {id: ent.con.2207, level: 5, entity_type: concept, home: gsp.geo.0034, label: "Demographic Transition Model", description: "Stages of falling death and birth rates."}
+- {id: ent.con.2208, level: 5, entity_type: concept, home: gsp.geo.0034, label: "Population Density", description: "People per unit area."}
+- {id: ent.con.2209, level: 5, entity_type: concept, home: gsp.geo.0034, label: "Sex Ratio", description: "Number of females per 1,000 males (Indian definition)."}
+- {id: ent.con.2210, level: 5, entity_type: concept, home: gsp.geo.0035, label: "Push and Pull Factors", description: "Reasons for leaving and attracting migrants."}
+- {id: ent.con.2211, level: 5, entity_type: concept, home: gsp.geo.0035, label: "Internal and International Migration", description: "Movement within and between countries."}
+- {id: ent.con.2212, level: 5, entity_type: concept, home: gsp.geo.0036, label: "Rural Settlement Patterns", description: "Clustered, semi-clustered, hamleted and dispersed."}
+- {id: ent.con.2213, level: 5, entity_type: concept, home: gsp.geo.0036, label: "Urban Agglomeration and Conurbation", description: "Continuous urban spread and merged cities."}
+- {id: ent.con.2214, level: 5, entity_type: concept, home: gsp.geo.0036, label: "Primate City", description: "City much larger than others in a country."}
+- {id: ent.con.2215, level: 5, entity_type: concept, home: gsp.geo.0037, label: "Inuit", aliases: ["Eskimo"], description: "Indigenous people of the Arctic."}
+- {id: ent.con.2216, level: 5, entity_type: concept, home: gsp.geo.0037, label: "Maasai", description: "Pastoral people of Kenya and Tanzania."}
+- {id: ent.con.2217, level: 5, entity_type: concept, home: gsp.geo.0037, label: "Bedouin", description: "Nomadic Arab people of the deserts."}
+- {id: ent.con.2218, level: 5, entity_type: concept, home: gsp.geo.0037, label: "San", aliases: ["Bushmen"], description: "Hunter-gatherers of the Kalahari."}
+- {id: ent.con.2219, level: 5, entity_type: concept, home: gsp.geo.0037, label: "Maori", description: "Indigenous people of New Zealand."}
+- {id: ent.con.2220, level: 5, entity_type: concept, home: gsp.geo.0039, label: "Shifting Cultivation", aliases: ["Jhum", "Slash and Burn"], description: "Slash-and-burn farming; jhum in north-east India.", also_in: [gsp.env.0017]}
+- {id: ent.con.2221, level: 5, entity_type: concept, home: gsp.geo.0039, label: "Plantation Agriculture", description: "Large-scale single-crop farming such as tea, coffee and rubber."}
+- {id: ent.con.2222, level: 5, entity_type: concept, home: gsp.geo.0039, label: "Mixed Farming", description: "Crops combined with livestock."}
+- {id: ent.con.2223, level: 5, entity_type: concept, home: gsp.geo.0039, label: "Intensive Subsistence Farming", description: "High-input farming on small plots, typical of monsoon Asia."}
+- {id: ent.con.2224, level: 5, entity_type: concept, home: gsp.geo.0040, label: "World Oil Reserves", description: "Largest proven reserves in Venezuela and Saudi Arabia."}
+- {id: ent.con.2225, level: 5, entity_type: concept, home: gsp.geo.0040, label: "Rare Earth Elements", description: "Strategic minerals; China dominates production.", also_in: [gsp.sci.0012, gsp.sci.0067]}
+- {id: ent.con.2226, level: 5, entity_type: concept, home: gsp.geo.0041, label: "Weber's Least-Cost Theory", description: "Industrial location based on transport, labour and agglomeration costs."}
+- {id: ent.con.2227, level: 5, entity_type: concept, home: gsp.geo.0041, label: "World Industrial Regions", aliases: ["Ruhr"], description: "Ruhr (Germany), Great Lakes (USA), Tokyo–Yokohama, Pearl River Delta."}
+- {id: ent.con.2228, level: 5, entity_type: concept, home: gsp.geo.0042, label: "Trans-Siberian Railway", description: "Longest railway line, Moscow to Vladivostok."}
+- {id: ent.con.2229, level: 5, entity_type: concept, home: gsp.geo.0042, label: "International Trade Routes", description: "Major sea lanes through canals and straits."}

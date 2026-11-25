@@ -1,0 +1,18 @@
+# Entities for Quantitative Aptitude – Counting, Probability & Statistics. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.6801, level: 5, entity_type: concept, home: gsp.qnt.0031, label: "Fundamental Principle of Counting", description: "Addition and multiplication rules."}
+- {id: ent.con.6802, level: 5, entity_type: concept, home: gsp.qnt.0031, label: "Permutations", aliases: ["nPr", "Arrangements"], description: "Arrangements: nPr = n! ÷ (n − r)!; arrangements of letters in words."}
+- {id: ent.con.6803, level: 5, entity_type: concept, home: gsp.qnt.0031, label: "Combinations", aliases: ["nCr", "Selections"], description: "Selections: nCr = n! ÷ [r! (n − r)!]; committees and handshakes."}
+- {id: ent.con.6804, level: 5, entity_type: concept, home: gsp.qnt.0031, label: "Circular Permutations", description: "Arrangements around a table: (n − 1)!."}
+- {id: ent.con.6805, level: 5, entity_type: concept, home: gsp.qnt.0032, label: "Probability Basics", description: "Probability = favourable outcomes ÷ total outcomes; lies between 0 and 1."}
+- {id: ent.con.6806, level: 5, entity_type: concept, home: gsp.qnt.0032, label: "Coins and Dice", description: "Probability with coins and dice."}
+- {id: ent.con.6807, level: 5, entity_type: concept, home: gsp.qnt.0032, label: "Cards", aliases: ["Playing Cards"], description: "Probability with a pack of 52 cards."}
+- {id: ent.con.6808, level: 5, entity_type: concept, home: gsp.qnt.0032, label: "Balls and Bags", description: "Drawing balls with and without replacement."}
+- {id: ent.con.6809, level: 5, entity_type: concept, home: gsp.qnt.0032, label: "Independent and Mutually Exclusive Events", aliases: ["Mutually Exclusive Events"], description: "Addition and multiplication rules of probability."}
+- {id: ent.con.6810, level: 5, entity_type: concept, home: gsp.qnt.0033, label: "Union and Intersection of Sets", description: "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)."}
+- {id: ent.con.6811, level: 5, entity_type: concept, home: gsp.qnt.0033, label: "Three-Set Venn Problems", description: "Counting with three overlapping groups."}
+- {id: ent.con.6812, level: 5, entity_type: concept, home: gsp.qnt.0034, label: "Mean, Median and Mode", aliases: ["Median", "Mode", "Arithmetic Mean"], description: "Measures of central tendency; empirical relation Mode = 3 Median − 2 Mean."}
+- {id: ent.con.6813, level: 5, entity_type: concept, home: gsp.qnt.0034, label: "Range, Variance and Standard Deviation", aliases: ["Standard Deviation", "Variance"], description: "Measures of spread."}
+- {id: ent.con.6814, level: 5, entity_type: concept, home: gsp.qnt.0034, label: "Frequency Distribution", aliases: ["Histogram"], description: "Grouped data, class intervals and histograms."}

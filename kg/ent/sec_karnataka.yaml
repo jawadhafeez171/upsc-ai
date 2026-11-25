@@ -1,0 +1,13 @@
+# Entities for Internal Security – Internal Security in Karnataka. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.1701, level: 5, entity_type: concept, home: gsp.sec.0031, label: "Naxalism in Karnataka", description: "Naxal activity in the Malnad districts; Karnataka was declared Naxal-free in January 2025 after the last cadres surrendered."}
+- {id: ent.ins.1701, level: 5, entity_type: institution, home: gsp.sec.0031, label: "Anti-Naxal Force Karnataka", aliases: ["ANF"], description: "State force for anti-Naxal operations."}
+- {id: ent.ins.1702, level: 5, entity_type: institution, home: gsp.sec.0031, label: "INS Kadamba, Karwar", aliases: ["Project Seabird"], description: "Naval base under Project Seabird, being expanded into one of the largest in Asia."}
+- {id: ent.ins.1703, level: 5, entity_type: institution, home: gsp.sec.0031, label: "Coastal Security Police Karnataka", description: "Police wing for the state coastline."}
+- {id: ent.ins.1704, level: 5, entity_type: institution, home: gsp.sec.0032, label: "Karnataka State Police", description: "State police force with commissionerates and special units."}
+- {id: ent.ins.1705, level: 5, entity_type: institution, home: gsp.sec.0032, label: "Garuda Force", description: "Counter-terror unit of the Karnataka police."}
+- {id: ent.ins.1706, level: 5, entity_type: institution, home: gsp.sec.0032, label: "CEN Police Stations", aliases: ["CEN"], description: "Cyber, Economic and Narcotics crime police stations in each district."}
+- {id: ent.evt.1701, level: 5, entity_type: event, home: gsp.sec.0032, label: "Rameshwaram Cafe Blast (2024)", description: "Bomb blast in Bengaluru in March 2024, probed by the NIA."}
+- {id: ent.con.1702, level: 5, entity_type: concept, home: gsp.sec.0032, label: "Bengaluru Cyber Crime", description: "Bengaluru reports among the most cyber crimes in India."}

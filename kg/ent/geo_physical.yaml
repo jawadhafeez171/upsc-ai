@@ -1,0 +1,48 @@
+# Entities for Geography – Physical Geography. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.2001, level: 5, entity_type: concept, home: gsp.geo.0003, label: "Rotation and Revolution", description: "Earth's spin causes day and night; its orbit with axial tilt causes seasons."}
+- {id: ent.con.2002, level: 5, entity_type: concept, home: gsp.geo.0003, label: "Solstices and Equinoxes", description: "About 21 June and 22 December; about 21 March and 23 September."}
+- {id: ent.con.2003, level: 5, entity_type: concept, home: gsp.geo.0003, label: "Perihelion and Aphelion", description: "Earth's closest (early January) and farthest (early July) points from the Sun."}
+- {id: ent.con.2004, level: 5, entity_type: concept, home: gsp.geo.0003, label: "Planets of the Solar System", description: "Inner rocky planets and outer gas and ice giants.", also_in: [gsp.sci.0036]}
+- {id: ent.con.2005, level: 5, entity_type: concept, home: gsp.geo.0004, label: "Tropic of Cancer and Tropic of Capricorn", description: "About 23.5° N and 23.5° S."}
+- {id: ent.con.2006, level: 5, entity_type: concept, home: gsp.geo.0004, label: "Prime Meridian", description: "0° longitude, passing through Greenwich."}
+- {id: ent.con.2007, level: 5, entity_type: concept, home: gsp.geo.0004, label: "International Date Line", description: "Roughly along 180°; the date changes on crossing it."}
+- {id: ent.con.2008, level: 5, entity_type: concept, home: gsp.geo.0004, label: "Longitude and Time", description: "Each degree of longitude equals four minutes of time."}
+- {id: ent.con.2009, level: 5, entity_type: concept, home: gsp.geo.0005, label: "Crust, Mantle and Core", description: "The three main layers of the Earth."}
+- {id: ent.con.2010, level: 5, entity_type: concept, home: gsp.geo.0005, label: "Mohorovicic Discontinuity", aliases: ["Moho"], description: "Boundary between the crust and the mantle."}
+- {id: ent.con.2011, level: 5, entity_type: concept, home: gsp.geo.0005, label: "Gutenberg Discontinuity", description: "Boundary between the mantle and the core."}
+- {id: ent.con.2012, level: 5, entity_type: concept, home: gsp.geo.0005, label: "Asthenosphere", description: "Weak, partly molten upper-mantle layer beneath the lithosphere."}
+- {id: ent.con.2013, level: 5, entity_type: concept, home: gsp.geo.0006, label: "Continental Drift Theory", description: "Wegener's 1912 theory of a supercontinent, Pangaea, that broke apart."}
+- {id: ent.con.2014, level: 5, entity_type: concept, home: gsp.geo.0006, label: "Sea-Floor Spreading", description: "New crust forms at mid-ocean ridges; proposed by Harry Hess."}
+- {id: ent.con.2015, level: 5, entity_type: concept, home: gsp.geo.0006, label: "Plate Boundaries", description: "Divergent, convergent and transform boundaries."}
+- {id: ent.con.2016, level: 5, entity_type: concept, home: gsp.geo.0006, label: "Pangaea", aliases: ["Gondwanaland", "Laurasia"], description: "Supercontinent that split into Laurasia and Gondwanaland."}
+- {id: ent.con.2017, level: 5, entity_type: concept, home: gsp.geo.0007, label: "Igneous Rocks", description: "Formed from cooled magma or lava, e.g. granite and basalt."}
+- {id: ent.con.2018, level: 5, entity_type: concept, home: gsp.geo.0007, label: "Sedimentary Rocks", description: "Formed from deposited sediments, e.g. sandstone and limestone."}
+- {id: ent.con.2019, level: 5, entity_type: concept, home: gsp.geo.0007, label: "Metamorphic Rocks", description: "Formed by heat and pressure, e.g. marble from limestone and slate from shale."}
+- {id: ent.con.2020, level: 5, entity_type: concept, home: gsp.geo.0007, label: "Rock Cycle", description: "Continuous transformation of rocks from one type to another."}
+- {id: ent.con.2021, level: 5, entity_type: concept, home: gsp.geo.0008, label: "Seismic Waves", description: "P waves pass through solids and liquids; S waves only through solids; surface waves do most damage."}
+- {id: ent.con.2022, level: 5, entity_type: concept, home: gsp.geo.0008, label: "Focus and Epicentre", aliases: ["Hypocentre"], description: "Point of origin underground and the point directly above it on the surface."}
+- {id: ent.con.2023, level: 5, entity_type: concept, home: gsp.geo.0008, label: "Richter and Moment Magnitude Scales", description: "Scales measuring earthquake magnitude."}
+- {id: ent.con.2024, level: 5, entity_type: concept, home: gsp.geo.0008, label: "Seismic Zones of India", description: "Bureau of Indian Standards zoning: zones II to V, with zone V the most active.", also_in: [gsp.env.0032]}
+- {id: ent.con.2025, level: 5, entity_type: concept, home: gsp.geo.0008, label: "Tsunami", description: "Series of sea waves caused mainly by undersea earthquakes.", also_in: [gsp.env.0032]}
+- {id: ent.con.2026, level: 5, entity_type: concept, home: gsp.geo.0009, label: "Pacific Ring of Fire", description: "Belt of volcanoes and earthquakes around the Pacific."}
+- {id: ent.con.2027, level: 5, entity_type: concept, home: gsp.geo.0009, label: "Shield and Composite Volcanoes", description: "Gently sloping basaltic volcanoes versus steep explosive stratovolcanoes."}
+- {id: ent.con.2028, level: 5, entity_type: concept, home: gsp.geo.0009, label: "Volcanic Landforms", description: "Intrusive (batholith, laccolith, sill, dyke) and extrusive landforms."}
+- {id: ent.con.2029, level: 5, entity_type: concept, home: gsp.geo.0009, label: "Deccan Traps", description: "Basaltic lava plateau of the peninsula.", also_in: [gsp.geo.0048]}
+- {id: ent.con.2030, level: 5, entity_type: concept, home: gsp.geo.0011, label: "Meanders and Oxbow Lakes", description: "River bends and cut-off loops."}
+- {id: ent.con.2031, level: 5, entity_type: concept, home: gsp.geo.0011, label: "V-Shaped Valley and Gorge", description: "Valleys cut by river erosion in uplands."}
+- {id: ent.con.2032, level: 5, entity_type: concept, home: gsp.geo.0011, label: "Delta and Estuary", description: "Depositional river mouth versus drowned river mouth."}
+- {id: ent.con.2033, level: 5, entity_type: concept, home: gsp.geo.0011, label: "Alluvial Fan and Floodplain", description: "Depositional landforms of rivers."}
+- {id: ent.con.2034, level: 5, entity_type: concept, home: gsp.geo.0012, label: "Cirque and U-Shaped Valley", description: "Erosional glacial landforms."}
+- {id: ent.con.2035, level: 5, entity_type: concept, home: gsp.geo.0012, label: "Moraine and Drumlin", description: "Depositional glacial landforms."}
+- {id: ent.con.2036, level: 5, entity_type: concept, home: gsp.geo.0012, label: "Fjord", description: "Drowned glacial valley on a coast."}
+- {id: ent.con.2037, level: 5, entity_type: concept, home: gsp.geo.0013, label: "Sand Dunes", aliases: ["Barchan"], description: "Barchans and longitudinal (seif) dunes."}
+- {id: ent.con.2038, level: 5, entity_type: concept, home: gsp.geo.0013, label: "Mushroom Rock and Inselberg", description: "Erosional desert landforms."}
+- {id: ent.con.2039, level: 5, entity_type: concept, home: gsp.geo.0013, label: "Playa and Loess", description: "Desert lake basin and wind-blown silt deposits."}
+- {id: ent.con.2040, level: 5, entity_type: concept, home: gsp.geo.0014, label: "Sea Cliffs, Caves, Arches and Stacks", description: "Erosional coastal landforms."}
+- {id: ent.con.2041, level: 5, entity_type: concept, home: gsp.geo.0014, label: "Beaches, Spits and Bars", description: "Depositional coastal landforms."}
+- {id: ent.con.2042, level: 5, entity_type: concept, home: gsp.geo.0014, label: "Lagoons", description: "Shallow water bodies separated from the sea by bars, e.g. Chilika."}
+- {id: ent.con.2043, level: 5, entity_type: concept, home: gsp.geo.0015, label: "Stalactites and Stalagmites", description: "Cave deposits from dripping limestone solutions."}
+- {id: ent.con.2044, level: 5, entity_type: concept, home: gsp.geo.0015, label: "Sinkholes and Karst Topography", aliases: ["Dolines"], description: "Landforms of limestone solution."}

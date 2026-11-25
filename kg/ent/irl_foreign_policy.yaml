@@ -1,0 +1,22 @@
+# Entities for International Relations – India's Foreign Policy. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.7001, level: 5, entity_type: concept, home: gsp.irl.0003, label: "Strategic Autonomy", description: "Freedom to make foreign policy choices without joining alliances."}
+- {id: ent.con.7002, level: 5, entity_type: concept, home: gsp.irl.0003, label: "Multi-Alignment", description: "Working with many partners, often rival ones, at the same time."}
+- {id: ent.con.7003, level: 5, entity_type: concept, home: gsp.irl.0003, label: "Vasudhaiva Kutumbakam", description: "\"The world is one family\"; theme of India's G20 presidency."}
+- {id: ent.con.7004, level: 5, entity_type: concept, home: gsp.irl.0003, label: "Nehruvian Foreign Policy", description: "Non-alignment, anti-colonialism and support for the UN."}
+- {id: ent.con.7005, level: 5, entity_type: concept, home: gsp.irl.0004, label: "Gujral Doctrine", description: "1996 principles for neighbours: give without asking for reciprocity, non-interference and peaceful settlement."}
+- {id: ent.con.7006, level: 5, entity_type: concept, home: gsp.irl.0004, label: "Look East and Act East Policy", aliases: ["Look East Policy"], description: "Look East (1991, Narasimha Rao) upgraded to Act East in 2014."}
+- {id: ent.con.7007, level: 5, entity_type: concept, home: gsp.irl.0004, label: "Neighbourhood First Policy", description: "Priority to South Asian neighbours, from 2014."}
+- {id: ent.con.7008, level: 5, entity_type: concept, home: gsp.irl.0004, label: "SAGAR and MAHASAGAR", aliases: ["SAGAR", "MAHASAGAR"], description: "Security and Growth for All in the Region (2015), widened to MAHASAGAR in 2025 for the Global South.", also_in: [gsp.irl.0023]}
+- {id: ent.con.7009, level: 5, entity_type: concept, home: gsp.irl.0004, label: "Connect Central Asia Policy", description: "Policy of 2012 for closer ties with Central Asia.", also_in: [gsp.irl.0012]}
+- {id: ent.con.7010, level: 5, entity_type: concept, home: gsp.irl.0004, label: "Link West Policy", aliases: ["Think West"], description: "Outreach to the Gulf and West Asia.", also_in: [gsp.irl.0019]}
+- {id: ent.con.7011, level: 5, entity_type: concept, home: gsp.irl.0004, label: "Panchamrit of Foreign Policy", description: "Five pillars: samman, samvad, samriddhi, suraksha and sanskriti."}
+- {id: ent.ins.7001, level: 5, entity_type: institution, home: gsp.irl.0005, label: "Ministry of External Affairs", aliases: ["MEA"], description: "Ministry that runs India's foreign policy."}
+- {id: ent.scm.7001, level: 5, entity_type: scheme, home: gsp.irl.0005, label: "ITEC", aliases: ["Indian Technical and Economic Cooperation"], description: "Indian Technical and Economic Cooperation programme, from 1964.", also_in: [gsp.irl.0040]}
+- {id: ent.con.7012, level: 5, entity_type: concept, home: gsp.irl.0005, label: "Lines of Credit", description: "Concessional loans to partner countries through the EXIM Bank."}
+- {id: ent.scm.7002, level: 5, entity_type: scheme, home: gsp.irl.0005, label: "Vaccine Maitri", description: "Supply of Indian COVID-19 vaccines to other countries from 2021."}
+- {id: ent.con.7013, level: 5, entity_type: concept, home: gsp.irl.0005, label: "Humanitarian Assistance and Disaster Relief", aliases: ["HADR", "Operation Dost", "Operation Brahma"], description: "Operations such as Dost (Türkiye, 2023) and Brahma (Myanmar, 2025)."}
+- {id: ent.con.7014, level: 5, entity_type: concept, home: gsp.irl.0005, label: "Cultural and Yoga Diplomacy", description: "International Day of Yoga, Buddhist circuits and cultural centres abroad."}
+- {id: ent.con.7015, level: 5, entity_type: concept, home: gsp.irl.0005, label: "Track II Diplomacy", description: "Unofficial dialogue between non-government actors."}

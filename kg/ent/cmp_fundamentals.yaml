@@ -1,0 +1,21 @@
+# Entities for Computer Knowledge – Computer Fundamentals. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.3701, level: 5, entity_type: concept, home: gsp.cmp.0003, label: "Early Calculating Machines", aliases: ["Pascaline", "Abacus"], description: "Abacus, Napier's bones, Pascaline (1642) and Leibniz's stepped reckoner."}
+- {id: ent.per.3701, level: 5, entity_type: person, home: gsp.cmp.0003, label: "Charles Babbage", aliases: ["Analytical Engine", "Difference Engine"], description: "Father of the computer; designed the Difference Engine and Analytical Engine."}
+- {id: ent.per.3702, level: 5, entity_type: person, home: gsp.cmp.0003, label: "Ada Lovelace", description: "Regarded as the first computer programmer."}
+- {id: ent.con.3702, level: 5, entity_type: concept, home: gsp.cmp.0003, label: "Hollerith Punched Cards", aliases: ["Herman Hollerith", "Punched Cards"], description: "Herman Hollerith's tabulating machine for the 1890 US census; his firm became IBM."}
+- {id: ent.con.3703, level: 5, entity_type: concept, home: gsp.cmp.0003, label: "ENIAC and UNIVAC", aliases: ["ENIAC", "UNIVAC"], description: "ENIAC (1946), first general-purpose electronic computer; UNIVAC, first commercial computer."}
+- {id: ent.con.3704, level: 5, entity_type: concept, home: gsp.cmp.0003, label: "Von Neumann Architecture", aliases: ["Stored Program Concept"], description: "Stored-program design with memory holding both data and instructions."}
+- {id: ent.con.3705, level: 5, entity_type: concept, home: gsp.cmp.0003, label: "Five Generations of Computers", aliases: ["First Generation Computers", "Vacuum Tubes"], description: "Vacuum tubes, transistors, integrated circuits, microprocessors and artificial intelligence."}
+- {id: ent.con.3706, level: 5, entity_type: concept, home: gsp.cmp.0003, label: "Computers in India", aliases: ["TIFRAC", "PARAM 8000", "C-DAC"], description: "TIFRAC (1960), first Indian-built computer; PARAM 8000 (1991), first Indian supercomputer by C-DAC."}
+- {id: ent.con.3707, level: 5, entity_type: concept, home: gsp.cmp.0004, label: "Analog, Digital and Hybrid Computers", description: "Computers that work with continuous data, discrete data or both."}
+- {id: ent.con.3708, level: 5, entity_type: concept, home: gsp.cmp.0004, label: "Computers by Size", aliases: ["Mainframe", "Minicomputer", "Microcomputer"], description: "Supercomputer, mainframe, minicomputer and microcomputer."}
+- {id: ent.con.3709, level: 5, entity_type: concept, home: gsp.cmp.0004, label: "Personal and Mobile Devices", description: "Desktops, laptops, tablets and smartphones."}
+- {id: ent.con.3710, level: 5, entity_type: concept, home: gsp.cmp.0004, label: "Embedded Systems", description: "Computers built into machines such as washing machines and cars."}
+- {id: ent.con.3711, level: 5, entity_type: concept, home: gsp.cmp.0005, label: "Number Systems", aliases: ["Hexadecimal", "Octal", "Binary Number System"], description: "Binary (base 2), octal (8), decimal (10) and hexadecimal (16), and conversion between them."}
+- {id: ent.con.3712, level: 5, entity_type: concept, home: gsp.cmp.0005, label: "Bit, Nibble and Byte", aliases: ["Byte", "Nibble"], description: "A bit is 0 or 1; a nibble is 4 bits; a byte is 8 bits."}
+- {id: ent.con.3713, level: 5, entity_type: concept, home: gsp.cmp.0005, label: "Character Codes", aliases: ["ASCII", "Unicode", "EBCDIC"], description: "ASCII (7-bit), extended ASCII, EBCDIC and Unicode."}
+- {id: ent.con.3714, level: 5, entity_type: concept, home: gsp.cmp.0005, label: "Logic Gates", aliases: ["NAND Gate", "Universal Gates"], description: "AND, OR, NOT, XOR; NAND and NOR are universal gates."}
+- {id: ent.con.3715, level: 5, entity_type: concept, home: gsp.cmp.0005, label: "Boolean Algebra", aliases: ["George Boole"], description: "Algebra of true and false values, by George Boole."}

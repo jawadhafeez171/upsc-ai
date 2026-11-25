@@ -1,0 +1,228 @@
+# Entities for History – Ancient India. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.0101, level: 5, entity_type: concept, home: gsp.his.0004, label: "Epigraphy", description: "Study of inscriptions, the most reliable source for early dynasties."}
+- {id: ent.con.0102, level: 5, entity_type: concept, home: gsp.his.0004, label: "Numismatics", description: "Study of coins; reveals economy, rulers and religion."}
+- {id: ent.con.0103, level: 5, entity_type: concept, home: gsp.his.0004, label: "Punch-Marked Coins", aliases: ["Karshapana"], description: "Earliest Indian coins, mostly silver, from about the 6th–5th century BCE."}
+- {id: ent.txt.0101, level: 5, entity_type: text, home: gsp.his.0005, label: "Arthashastra", description: "Treatise on statecraft attributed to Kautilya.", also_in: [gsp.his.0042]}
+- {id: ent.txt.0102, level: 5, entity_type: text, home: gsp.his.0005, label: "Puranas", description: "Eighteen Mahapuranas with genealogies of dynasties and religious lore."}
+- {id: ent.txt.0103, level: 5, entity_type: text, home: gsp.his.0005, label: "Jataka Tales", description: "Stories of the Buddha's previous births."}
+- {id: ent.txt.0104, level: 5, entity_type: text, home: gsp.his.0005, label: "Rajatarangini", description: "Kalhana's 12th-century chronicle of the kings of Kashmir."}
+- {id: ent.txt.0105, level: 5, entity_type: text, home: gsp.his.0006, label: "Indica", description: "Account of Mauryan India by Megasthenes; survives only in quotations.", also_in: [gsp.his.0042]}
+- {id: ent.txt.0106, level: 5, entity_type: text, home: gsp.his.0006, label: "Periplus of the Erythraean Sea", description: "First-century CE Greek guide to Indian Ocean trade and ports."}
+- {id: ent.per.0101, level: 5, entity_type: person, home: gsp.his.0006, label: "Faxian", aliases: ["Fa-Hien", "Fa-Hsien"], description: "Chinese pilgrim who visited India during the reign of Chandragupta II.", also_in: [gsp.his.0054]}
+- {id: ent.per.0102, level: 5, entity_type: person, home: gsp.his.0006, label: "Xuanzang", aliases: ["Hiuen Tsang", "Hsuan Tsang"], description: "Chinese pilgrim who visited India in Harsha's reign and studied at Nalanda.", also_in: [gsp.his.0056]}
+- {id: ent.per.0103, level: 5, entity_type: person, home: gsp.his.0006, label: "Yijing", aliases: ["I-Tsing"], description: "Chinese pilgrim of the late 7th century who studied at Nalanda."}
+- {id: ent.per.0104, level: 5, entity_type: person, home: gsp.his.0006, label: "Al-Biruni", description: "Scholar who came with Mahmud of Ghazni; wrote Kitab-ul-Hind (Tahqiq-i-Hind).", also_in: [gsp.his.0068]}
+- {id: ent.sit.0101, level: 5, entity_type: site, home: gsp.his.0008, label: "Attirampakkam", description: "Palaeolithic site in Tamil Nadu with early Acheulian tools."}
+- {id: ent.sit.0102, level: 5, entity_type: site, home: gsp.his.0008, label: "Soan Valley", aliases: ["Soanian Culture"], description: "Palaeolithic pebble-tool culture (Soanian) in present-day Pakistan."}
+- {id: ent.sit.0103, level: 5, entity_type: site, home: gsp.his.0008, label: "Hunsgi", description: "Lower Palaeolithic site in Karnataka.", also_in: [gsp.his.0181]}
+- {id: ent.sit.0104, level: 5, entity_type: site, home: gsp.his.0008, label: "Belan Valley", description: "Valley in Uttar Pradesh with Palaeolithic, Mesolithic and Neolithic remains."}
+- {id: ent.sit.0105, level: 5, entity_type: site, home: gsp.his.0009, label: "Bhimbetka", description: "Rock shelters in Madhya Pradesh with prehistoric paintings; UNESCO World Heritage Site.", also_in: [gsp.art.0019, gsp.art.0045]}
+- {id: ent.sit.0106, level: 5, entity_type: site, home: gsp.his.0009, label: "Bagor", description: "Mesolithic site in Rajasthan with early evidence of animal domestication."}
+- {id: ent.sit.0107, level: 5, entity_type: site, home: gsp.his.0009, label: "Adamgarh", description: "Mesolithic site in Madhya Pradesh with evidence of animal domestication."}
+- {id: ent.con.0104, level: 5, entity_type: concept, home: gsp.his.0009, label: "Microliths", description: "Tiny stone tools characteristic of the Mesolithic."}
+- {id: ent.sit.0108, level: 5, entity_type: site, home: gsp.his.0010, label: "Mehrgarh", description: "Site in Balochistan with the earliest evidence of farming in the subcontinent."}
+- {id: ent.sit.0109, level: 5, entity_type: site, home: gsp.his.0010, label: "Burzahom", description: "Neolithic site in Kashmir with pit dwellings and dogs buried with humans."}
+- {id: ent.sit.0110, level: 5, entity_type: site, home: gsp.his.0010, label: "Chirand", description: "Neolithic site in Bihar known for bone tools."}
+- {id: ent.sit.0111, level: 5, entity_type: site, home: gsp.his.0010, label: "Koldihwa", description: "Site in Uttar Pradesh with early evidence of rice cultivation."}
+- {id: ent.con.0105, level: 5, entity_type: concept, home: gsp.his.0011, label: "Ahar–Banas Culture", aliases: ["Ahar Culture"], description: "Chalcolithic culture of south-east Rajasthan."}
+- {id: ent.con.0106, level: 5, entity_type: concept, home: gsp.his.0011, label: "Malwa Culture", description: "Chalcolithic culture of central India."}
+- {id: ent.con.0107, level: 5, entity_type: concept, home: gsp.his.0011, label: "Jorwe Culture", description: "Chalcolithic culture of Maharashtra."}
+- {id: ent.sit.0112, level: 5, entity_type: site, home: gsp.his.0011, label: "Inamgaon", description: "Large Jorwe-culture settlement in Maharashtra."}
+- {id: ent.sit.0113, level: 5, entity_type: site, home: gsp.his.0011, label: "Navdatoli", description: "Malwa-culture site on the Narmada."}
+- {id: ent.con.0108, level: 5, entity_type: concept, home: gsp.his.0011, label: "Ochre Coloured Pottery", aliases: ["OCP", "Copper Hoard Culture"], description: "Pottery tradition of the upper Ganga–Yamuna doab, often found with copper hoards."}
+- {id: ent.sit.0114, level: 5, entity_type: site, home: gsp.his.0013, label: "Manda", description: "Northernmost Harappan site, in Jammu."}
+- {id: ent.sit.0115, level: 5, entity_type: site, home: gsp.his.0013, label: "Daimabad", description: "Southernmost Harappan site, in Maharashtra."}
+- {id: ent.sit.0116, level: 5, entity_type: site, home: gsp.his.0013, label: "Sutkagen Dor", description: "Westernmost Harappan site, in Balochistan."}
+- {id: ent.sit.0117, level: 5, entity_type: site, home: gsp.his.0013, label: "Alamgirpur", description: "Easternmost Harappan site, in Uttar Pradesh."}
+- {id: ent.sit.0118, level: 5, entity_type: site, home: gsp.his.0014, label: "Harappa", description: "First Harappan site excavated (Daya Ram Sahni, 1921), on the Ravi; known for granaries."}
+- {id: ent.sit.0119, level: 5, entity_type: site, home: gsp.his.0014, label: "Mohenjo-daro", description: "Site on the Indus excavated by R.D. Banerji (1922); Great Bath, Dancing Girl, priest-king bust."}
+- {id: ent.sit.0120, level: 5, entity_type: site, home: gsp.his.0014, label: "Lothal", description: "Harappan port in Gujarat with a dockyard and bead-making units."}
+- {id: ent.sit.0121, level: 5, entity_type: site, home: gsp.his.0014, label: "Dholavira", description: "Harappan city in Kutch with water reservoirs and a signboard; UNESCO site since 2021.", also_in: [gsp.art.0045]}
+- {id: ent.sit.0122, level: 5, entity_type: site, home: gsp.his.0014, label: "Kalibangan", description: "Site in Rajasthan with a ploughed field and fire altars."}
+- {id: ent.sit.0123, level: 5, entity_type: site, home: gsp.his.0014, label: "Rakhigarhi", description: "Site in Haryana, among the largest Harappan settlements."}
+- {id: ent.sit.0124, level: 5, entity_type: site, home: gsp.his.0014, label: "Chanhudaro", description: "Site in Sindh with bead-making workshops and no citadel."}
+- {id: ent.sit.0125, level: 5, entity_type: site, home: gsp.his.0014, label: "Banawali", description: "Harappan site in Haryana."}
+- {id: ent.sit.0126, level: 5, entity_type: site, home: gsp.his.0014, label: "Surkotada", description: "Harappan site in Kutch, Gujarat."}
+- {id: ent.sit.0127, level: 5, entity_type: site, home: gsp.his.0014, label: "Ropar", aliases: ["Rupnagar"], description: "Harappan site in Punjab, on the Sutlej."}
+- {id: ent.con.0109, level: 5, entity_type: concept, home: gsp.his.0015, label: "Great Bath", description: "Large public bath at Mohenjo-daro.", also_in: [gsp.art.0003]}
+- {id: ent.con.0110, level: 5, entity_type: concept, home: gsp.his.0015, label: "Citadel and Lower Town", description: "Typical division of Harappan cities."}
+- {id: ent.con.0111, level: 5, entity_type: concept, home: gsp.his.0015, label: "Harappan Drainage System", description: "Covered drains along streets, a hallmark of Harappan planning."}
+- {id: ent.con.0112, level: 5, entity_type: concept, home: gsp.his.0015, label: "Harappan Burnt Bricks", description: "Standardised bricks in a 1:2:4 ratio."}
+- {id: ent.con.0113, level: 5, entity_type: concept, home: gsp.his.0016, label: "Meluhha", description: "Mesopotamian name thought to refer to the Indus region."}
+- {id: ent.con.0114, level: 5, entity_type: concept, home: gsp.his.0016, label: "Harappan Weights", description: "Standardised cubical weights following a binary system."}
+- {id: ent.con.0115, level: 5, entity_type: concept, home: gsp.his.0016, label: "Dilmun", description: "Trading intermediary (Bahrain) between Meluhha and Mesopotamia."}
+- {id: ent.con.0116, level: 5, entity_type: concept, home: gsp.his.0017, label: "Pashupati Seal", aliases: ["Proto-Shiva Seal"], description: "Seal from Mohenjo-daro showing a seated figure surrounded by animals.", also_in: [gsp.art.0003]}
+- {id: ent.con.0117, level: 5, entity_type: concept, home: gsp.his.0017, label: "Mother Goddess Figurines", description: "Terracotta female figurines found at Harappan sites."}
+- {id: ent.con.0118, level: 5, entity_type: concept, home: gsp.his.0017, label: "Indus Script", description: "Undeciphered pictographic script, written mostly right to left."}
+- {id: ent.con.0119, level: 5, entity_type: concept, home: gsp.his.0017, label: "Dancing Girl", description: "Bronze figurine from Mohenjo-daro made by the lost-wax method.", also_in: [gsp.art.0003]}
+- {id: ent.con.0120, level: 5, entity_type: concept, home: gsp.his.0018, label: "Aryan Invasion Theory of Harappan Decline", description: "Theory, associated with Mortimer Wheeler, that invaders destroyed the cities; now largely rejected."}
+- {id: ent.con.0121, level: 5, entity_type: concept, home: gsp.his.0018, label: "Climate & River-Shift Theories", description: "Explanations citing aridity, floods, tectonic shifts and the drying of the Ghaggar-Hakra."}
+- {id: ent.con.0122, level: 5, entity_type: concept, home: gsp.his.0019, label: "Megaliths", description: "Stone-marked burials of the Iron Age, mainly in the peninsula."}
+- {id: ent.con.0123, level: 5, entity_type: concept, home: gsp.his.0019, label: "Black-and-Red Ware", aliases: ["BRW"], description: "Pottery typical of Megalithic burials."}
+- {id: ent.sit.0128, level: 5, entity_type: site, home: gsp.his.0019, label: "Adichanallur", description: "Megalithic urn-burial site in Tamil Nadu."}
+- {id: ent.evt.0101, level: 5, entity_type: event, home: gsp.his.0021, label: "Battle of Ten Kings", aliases: ["Dasarajna"], description: "Rigvedic battle on the Parushni (Ravi) won by King Sudas of the Bharatas."}
+- {id: ent.con.0124, level: 5, entity_type: concept, home: gsp.his.0021, label: "Sabha and Samiti", aliases: ["Vidatha"], description: "Tribal assemblies of the Rigvedic period."}
+- {id: ent.con.0125, level: 5, entity_type: concept, home: gsp.his.0021, label: "Gavishti", description: "Rigvedic term for war, literally \"search for cows\"."}
+- {id: ent.con.0126, level: 5, entity_type: concept, home: gsp.his.0021, label: "Rigvedic Gods", description: "Indra, Agni, Varuna and Soma were the leading deities."}
+- {id: ent.con.0127, level: 5, entity_type: concept, home: gsp.his.0022, label: "Painted Grey Ware", aliases: ["PGW"], description: "Pottery associated with Later Vedic settlements."}
+- {id: ent.con.0128, level: 5, entity_type: concept, home: gsp.his.0022, label: "Rajasuya & Ashvamedha", aliases: ["Vajapeya"], description: "Royal sacrifices of the Later Vedic period."}
+- {id: ent.con.0129, level: 5, entity_type: concept, home: gsp.his.0022, label: "Varna System", description: "Fourfold social order that became rigid in the Later Vedic period."}
+- {id: ent.con.0130, level: 5, entity_type: concept, home: gsp.his.0022, label: "Ashrama System", description: "Four stages of life: brahmacharya, grihastha, vanaprastha, sannyasa."}
+- {id: ent.txt.0107, level: 5, entity_type: text, home: gsp.his.0023, label: "Rigveda", description: "Oldest Veda: ten mandalas of hymns; the Gayatri Mantra is in the third mandala.", also_in: [gsp.art.0036]}
+- {id: ent.txt.0108, level: 5, entity_type: text, home: gsp.his.0023, label: "Samaveda", description: "Veda of melodies, regarded as the source of Indian music."}
+- {id: ent.txt.0109, level: 5, entity_type: text, home: gsp.his.0023, label: "Yajurveda", description: "Veda of sacrificial formulae, in Shukla and Krishna recensions."}
+- {id: ent.txt.0110, level: 5, entity_type: text, home: gsp.his.0023, label: "Atharvaveda", description: "Veda of charms, spells and remedies."}
+- {id: ent.txt.0111, level: 5, entity_type: text, home: gsp.his.0023, label: "Upanishads", description: "Philosophical texts; \"Satyameva Jayate\" comes from the Mundaka Upanishad.", also_in: [gsp.art.0040]}
+- {id: ent.con.0131, level: 5, entity_type: concept, home: gsp.his.0023, label: "Vedangas", description: "Six auxiliary sciences: Shiksha, Kalpa, Vyakarana, Nirukta, Chhandas, Jyotisha."}
+- {id: ent.con.0132, level: 5, entity_type: concept, home: gsp.his.0025, label: "Sixteen Mahajanapadas", description: "States listed in the Anguttara Nikaya, such as Magadha, Kosala, Vatsa and Avanti."}
+- {id: ent.con.0133, level: 5, entity_type: concept, home: gsp.his.0025, label: "Vajji Confederacy", aliases: ["Licchavis"], description: "Republican confederacy with its capital at Vaishali."}
+- {id: ent.con.0134, level: 5, entity_type: concept, home: gsp.his.0025, label: "Ganasanghas", description: "Republican (oligarchic) states of the 6th century BCE."}
+- {id: ent.per.0105, level: 5, entity_type: person, home: gsp.his.0026, label: "Bimbisara", description: "Haryanka king of Magadha, contemporary of the Buddha."}
+- {id: ent.per.0106, level: 5, entity_type: person, home: gsp.his.0026, label: "Ajatashatru", description: "Haryanka king who expanded Magadha; the First Buddhist Council met in his reign."}
+- {id: ent.per.0107, level: 5, entity_type: person, home: gsp.his.0026, label: "Udayin", description: "Haryanka king credited with founding Pataliputra."}
+- {id: ent.per.0108, level: 5, entity_type: person, home: gsp.his.0026, label: "Shishunaga", description: "Founder of the Shishunaga dynasty; annexed Avanti."}
+- {id: ent.per.0109, level: 5, entity_type: person, home: gsp.his.0026, label: "Kalashoka", aliases: ["Kakavarna"], description: "Shishunaga king in whose reign the Second Buddhist Council met at Vaishali."}
+- {id: ent.per.0110, level: 5, entity_type: person, home: gsp.his.0026, label: "Mahapadma Nanda", description: "Founder of the Nanda dynasty; called Ekarat."}
+- {id: ent.per.0111, level: 5, entity_type: person, home: gsp.his.0026, label: "Dhana Nanda", description: "Last Nanda king, overthrown by Chandragupta Maurya."}
+- {id: ent.per.0112, level: 5, entity_type: person, home: gsp.his.0028, label: "Gautama Buddha", aliases: ["Siddhartha", "Shakyamuni"], description: "Founder of Buddhism, of the Shakya clan of Kapilavastu."}
+- {id: ent.sit.0129, level: 5, entity_type: site, home: gsp.his.0028, label: "Lumbini", description: "Birthplace of the Buddha, in present-day Nepal."}
+- {id: ent.sit.0130, level: 5, entity_type: site, home: gsp.his.0028, label: "Bodh Gaya", description: "Place of the Buddha's enlightenment."}
+- {id: ent.sit.0131, level: 5, entity_type: site, home: gsp.his.0028, label: "Sarnath", description: "Place of the Buddha's first sermon (Dharmachakra Pravartana)."}
+- {id: ent.sit.0132, level: 5, entity_type: site, home: gsp.his.0028, label: "Kushinagar", description: "Place of the Buddha's Mahaparinirvana."}
+- {id: ent.con.0135, level: 5, entity_type: concept, home: gsp.his.0029, label: "Four Noble Truths", aliases: ["Arya Satya"], description: "Suffering, its cause, its cessation and the path to cessation."}
+- {id: ent.con.0136, level: 5, entity_type: concept, home: gsp.his.0029, label: "Eightfold Path", aliases: ["Ashtangika Marga"], description: "Right view, intention, speech, action, livelihood, effort, mindfulness and concentration."}
+- {id: ent.con.0137, level: 5, entity_type: concept, home: gsp.his.0029, label: "Middle Path", description: "Avoidance of both indulgence and extreme asceticism."}
+- {id: ent.con.0138, level: 5, entity_type: concept, home: gsp.his.0029, label: "Pratityasamutpada", description: "Doctrine of dependent origination."}
+- {id: ent.txt.0112, level: 5, entity_type: text, home: gsp.his.0029, label: "Tripitaka", description: "Pali canon: Vinaya, Sutta and Abhidhamma Pitakas."}
+- {id: ent.evt.0102, level: 5, entity_type: event, home: gsp.his.0030, label: "First Buddhist Council", description: "Rajagriha, c. 483 BCE, under Ajatashatru; Sutta and Vinaya Pitakas compiled."}
+- {id: ent.evt.0103, level: 5, entity_type: event, home: gsp.his.0030, label: "Second Buddhist Council", description: "Vaishali, c. 383 BCE, under Kalashoka; split into Sthaviravadins and Mahasanghikas."}
+- {id: ent.evt.0104, level: 5, entity_type: event, home: gsp.his.0030, label: "Third Buddhist Council", description: "Pataliputra, c. 250 BCE, under Ashoka, presided by Moggaliputta Tissa; Abhidhamma Pitaka added."}
+- {id: ent.evt.0105, level: 5, entity_type: event, home: gsp.his.0030, label: "Fourth Buddhist Council", description: "Kashmir, 1st century CE, under Kanishka; Buddhism divided into Hinayana and Mahayana."}
+- {id: ent.con.0139, level: 5, entity_type: concept, home: gsp.his.0031, label: "Hinayana", aliases: ["Theravada"], description: "Older school following the Pali canon; Theravada is its surviving form."}
+- {id: ent.con.0140, level: 5, entity_type: concept, home: gsp.his.0031, label: "Mahayana", description: "School that worships the Buddha in image form and stresses the Bodhisattva ideal."}
+- {id: ent.con.0141, level: 5, entity_type: concept, home: gsp.his.0031, label: "Vajrayana", description: "Tantric form of Buddhism prominent in eastern India and Tibet."}
+- {id: ent.con.0142, level: 5, entity_type: concept, home: gsp.his.0031, label: "Bodhisattva", description: "Enlightened being who delays nirvana to help others, e.g. Avalokiteshvara, Maitreya."}
+- {id: ent.per.0113, level: 5, entity_type: person, home: gsp.his.0033, label: "Rishabhanatha", description: "First Tirthankara of Jainism."}
+- {id: ent.per.0114, level: 5, entity_type: person, home: gsp.his.0033, label: "Parshvanatha", description: "Twenty-third Tirthankara; taught four vows."}
+- {id: ent.per.0115, level: 5, entity_type: person, home: gsp.his.0033, label: "Mahavira", aliases: ["Vardhamana"], description: "Twenty-fourth Tirthankara; born at Kundagrama near Vaishali, died at Pavapuri."}
+- {id: ent.con.0143, level: 5, entity_type: concept, home: gsp.his.0034, label: "Triratna (Jainism)", description: "Right faith, right knowledge and right conduct."}
+- {id: ent.con.0144, level: 5, entity_type: concept, home: gsp.his.0034, label: "Anekantavada", description: "Doctrine of the many-sidedness of reality."}
+- {id: ent.con.0145, level: 5, entity_type: concept, home: gsp.his.0034, label: "Syadvada", description: "Doctrine that every statement is true only conditionally."}
+- {id: ent.con.0146, level: 5, entity_type: concept, home: gsp.his.0034, label: "Five Mahavratas", description: "Ahimsa, satya, asteya, aparigraha and brahmacharya; Mahavira added brahmacharya."}
+- {id: ent.evt.0106, level: 5, entity_type: event, home: gsp.his.0035, label: "First Jain Council", description: "Pataliputra, c. 300 BCE, presided by Sthulabhadra."}
+- {id: ent.evt.0107, level: 5, entity_type: event, home: gsp.his.0035, label: "Second Jain Council", description: "Valabhi, 5th–6th century CE, under Devardhi Kshamashramana; Agamas compiled."}
+- {id: ent.con.0147, level: 5, entity_type: concept, home: gsp.his.0035, label: "Digambara", description: "Sky-clad sect, associated with Bhadrabahu, who went south to Shravanabelagola."}
+- {id: ent.con.0148, level: 5, entity_type: concept, home: gsp.his.0035, label: "Shvetambara", description: "White-clad sect, associated with Sthulabhadra."}
+- {id: ent.per.0116, level: 5, entity_type: person, home: gsp.his.0036, label: "Makkhali Gosala", description: "Founder of the Ajivika sect, which held a fatalist doctrine."}
+- {id: ent.per.0117, level: 5, entity_type: person, home: gsp.his.0036, label: "Ajita Kesakambalin", description: "Materialist teacher contemporary with the Buddha."}
+- {id: ent.con.0149, level: 5, entity_type: concept, home: gsp.his.0036, label: "Charvaka", aliases: ["Lokayata"], description: "Materialist school that rejected the Vedas and afterlife."}
+- {id: ent.per.0118, level: 5, entity_type: person, home: gsp.his.0037, label: "Darius I", description: "Achaemenid ruler who annexed parts of the north-west in the late 6th century BCE."}
+- {id: ent.per.0119, level: 5, entity_type: person, home: gsp.his.0037, label: "Alexander", description: "Macedonian king who invaded the north-west in 326 BCE."}
+- {id: ent.evt.0108, level: 5, entity_type: event, home: gsp.his.0037, label: "Battle of the Hydaspes", description: "326 BCE, on the Jhelum, between Alexander and Porus."}
+- {id: ent.con.0150, level: 5, entity_type: concept, home: gsp.his.0037, label: "Kharosthi Script", description: "Script derived from Aramaic, used in the north-west.", also_in: [gsp.art.0038]}
+- {id: ent.per.0120, level: 5, entity_type: person, home: gsp.his.0039, label: "Chandragupta Maurya", description: "Founder of the Mauryan empire; defeated Seleucus; embraced Jainism late in life."}
+- {id: ent.per.0121, level: 5, entity_type: person, home: gsp.his.0039, label: "Kautilya", aliases: ["Chanakya", "Vishnugupta"], description: "Minister of Chandragupta Maurya; author of the Arthashastra."}
+- {id: ent.per.0122, level: 5, entity_type: person, home: gsp.his.0039, label: "Seleucus Nicator", description: "Greek ruler defeated by Chandragupta; sent Megasthenes as envoy."}
+- {id: ent.per.0123, level: 5, entity_type: person, home: gsp.his.0039, label: "Megasthenes", description: "Greek envoy at Chandragupta's court; author of Indica.", also_in: [gsp.his.0006]}
+- {id: ent.per.0124, level: 5, entity_type: person, home: gsp.his.0039, label: "Bindusara", description: "Second Mauryan emperor, called Amitraghata; patron of the Ajivikas."}
+- {id: ent.per.0125, level: 5, entity_type: person, home: gsp.his.0040, label: "Ashoka", aliases: ["Devanampiya Piyadasi"], description: "Mauryan emperor (c. 268–232 BCE) who adopted Buddhism after the Kalinga war."}
+- {id: ent.evt.0109, level: 5, entity_type: event, home: gsp.his.0040, label: "Kalinga War", description: "c. 261 BCE; led to Ashoka's turn to Dhamma."}
+- {id: ent.con.0151, level: 5, entity_type: concept, home: gsp.his.0040, label: "Ashoka's Dhamma", description: "Ethical code of tolerance, non-violence and welfare."}
+- {id: ent.con.0152, level: 5, entity_type: concept, home: gsp.his.0040, label: "Dhamma Mahamattas", description: "Officials appointed by Ashoka to spread Dhamma."}
+- {id: ent.txt.0113, level: 5, entity_type: text, home: gsp.his.0041, label: "Major Rock Edicts", description: "Fourteen edicts on rocks across the empire."}
+- {id: ent.txt.0114, level: 5, entity_type: text, home: gsp.his.0041, label: "Rock Edict XIII", description: "Describes the Kalinga war and Ashoka's remorse."}
+- {id: ent.txt.0115, level: 5, entity_type: text, home: gsp.his.0041, label: "Pillar Edicts", description: "Seven edicts inscribed on pillars.", also_in: [gsp.art.0004]}
+- {id: ent.txt.0116, level: 5, entity_type: text, home: gsp.his.0041, label: "Maski Edict", description: "Minor rock edict in Karnataka that names Ashoka directly.", also_in: [gsp.his.0181]}
+- {id: ent.con.0153, level: 5, entity_type: concept, home: gsp.his.0041, label: "Scripts of Ashokan Inscriptions", description: "Brahmi in most of India, Kharosthi in the north-west, Greek and Aramaic in Afghanistan.", also_in: [gsp.art.0038]}
+- {id: ent.per.0126, level: 5, entity_type: person, home: gsp.his.0041, label: "James Prinsep", description: "Deciphered the Brahmi script in 1837."}
+- {id: ent.con.0154, level: 5, entity_type: concept, home: gsp.his.0042, label: "Saptanga Theory", description: "Arthashastra theory of the seven limbs of the state."}
+- {id: ent.con.0155, level: 5, entity_type: concept, home: gsp.his.0042, label: "Mantriparishad", description: "Council of ministers in Mauryan administration."}
+- {id: ent.con.0156, level: 5, entity_type: concept, home: gsp.his.0042, label: "Samaharta and Sannidhata", description: "Chief revenue collector and chief treasurer."}
+- {id: ent.con.0157, level: 5, entity_type: concept, home: gsp.his.0042, label: "Mauryan City Administration", description: "Six committees of five members each, as described by Megasthenes."}
+- {id: ent.per.0127, level: 5, entity_type: person, home: gsp.his.0043, label: "Brihadratha", description: "Last Mauryan ruler, assassinated by Pushyamitra Shunga."}
+- {id: ent.per.0128, level: 5, entity_type: person, home: gsp.his.0043, label: "Pushyamitra Shunga", description: "Founder of the Shunga dynasty (c. 185 BCE).", also_in: [gsp.his.0045]}
+- {id: ent.per.0129, level: 5, entity_type: person, home: gsp.his.0045, label: "Patanjali", description: "Grammarian, author of the Mahabhashya, contemporary of Pushyamitra."}
+- {id: ent.per.0130, level: 5, entity_type: person, home: gsp.his.0045, label: "Vasudeva Kanva", description: "Founder of the Kanva dynasty."}
+- {id: ent.per.0131, level: 5, entity_type: person, home: gsp.his.0045, label: "Kharavela", description: "Chedi king of Kalinga known from the Hathigumpha inscription."}
+- {id: ent.txt.0117, level: 5, entity_type: text, home: gsp.his.0045, label: "Hathigumpha Inscription", description: "Inscription of Kharavela at Udayagiri, Odisha."}
+- {id: ent.per.0132, level: 5, entity_type: person, home: gsp.his.0046, label: "Simuka", description: "Founder of the Satavahana dynasty."}
+- {id: ent.per.0133, level: 5, entity_type: person, home: gsp.his.0046, label: "Gautamiputra Satakarni", description: "Greatest Satavahana ruler; defeated the Shaka ruler Nahapana."}
+- {id: ent.txt.0118, level: 5, entity_type: text, home: gsp.his.0046, label: "Nasik Inscription", description: "Prashasti of Gautamiputra Satakarni by his mother Gautami Balashri."}
+- {id: ent.txt.0119, level: 5, entity_type: text, home: gsp.his.0046, label: "Nanaghat Inscription", description: "Inscription of the Satavahana queen Naganika."}
+- {id: ent.con.0158, level: 5, entity_type: concept, home: gsp.his.0046, label: "Satavahana Land Grants", description: "Earliest land grants to Brahmins and Buddhist monks."}
+- {id: ent.per.0134, level: 5, entity_type: person, home: gsp.his.0047, label: "Menander", aliases: ["Milinda"], description: "Indo-Greek king, known as Milinda."}
+- {id: ent.txt.0120, level: 5, entity_type: text, home: gsp.his.0047, label: "Milinda Panha", description: "Dialogue between Menander and the monk Nagasena."}
+- {id: ent.per.0135, level: 5, entity_type: person, home: gsp.his.0047, label: "Rudradaman I", description: "Shaka ruler of western India; issued the Junagadh inscription."}
+- {id: ent.txt.0121, level: 5, entity_type: text, home: gsp.his.0047, label: "Junagadh Rock Inscription", description: "Rudradaman's inscription (c. 150 CE), the first long inscription in Sanskrit.", also_in: [gsp.his.0004]}
+- {id: ent.per.0136, level: 5, entity_type: person, home: gsp.his.0047, label: "Gondophares", description: "Indo-Parthian king, linked by tradition with St Thomas."}
+- {id: ent.con.0159, level: 5, entity_type: concept, home: gsp.his.0047, label: "Saka Era", description: "Era beginning in 78 CE; basis of India's national calendar.", also_in: [gsp.art.0053]}
+- {id: ent.per.0137, level: 5, entity_type: person, home: gsp.his.0048, label: "Kujula Kadphises", description: "Founder of Kushana rule in India."}
+- {id: ent.per.0138, level: 5, entity_type: person, home: gsp.his.0048, label: "Vima Kadphises", description: "Kushana ruler who issued large gold coins."}
+- {id: ent.per.0139, level: 5, entity_type: person, home: gsp.his.0048, label: "Kanishka", description: "Greatest Kushana ruler; the Fourth Buddhist Council met in his reign."}
+- {id: ent.per.0140, level: 5, entity_type: person, home: gsp.his.0048, label: "Ashvaghosha", description: "Author of the Buddhacharita, associated with Kanishka's court."}
+- {id: ent.per.0141, level: 5, entity_type: person, home: gsp.his.0048, label: "Charaka", description: "Physician associated with Kanishka; Charaka Samhita.", also_in: [gsp.art.0050]}
+- {id: ent.per.0142, level: 5, entity_type: person, home: gsp.his.0050, label: "Karikala", description: "Early Chola king credited with the Kallanai (Grand Anicut) on the Kaveri."}
+- {id: ent.per.0143, level: 5, entity_type: person, home: gsp.his.0050, label: "Senguttuvan", description: "Chera king associated with the Pattini (Kannagi) cult."}
+- {id: ent.per.0144, level: 5, entity_type: person, home: gsp.his.0050, label: "Nedunjeliyan", description: "Pandya king who won the battle of Talaiyalanganam."}
+- {id: ent.sit.0133, level: 5, entity_type: site, home: gsp.his.0050, label: "Puhar", aliases: ["Kaveripattinam"], description: "Chola port, also called Kaveripattinam."}
+- {id: ent.sit.0134, level: 5, entity_type: site, home: gsp.his.0050, label: "Madurai", description: "Pandya capital associated with the Sangam assemblies."}
+- {id: ent.sit.0135, level: 5, entity_type: site, home: gsp.his.0050, label: "Muziris", description: "Chera port that traded with Rome."}
+- {id: ent.txt.0122, level: 5, entity_type: text, home: gsp.his.0051, label: "Tolkappiyam", description: "Earliest Tamil grammar, by Tolkappiyar."}
+- {id: ent.txt.0123, level: 5, entity_type: text, home: gsp.his.0051, label: "Silappadikaram", description: "Tamil epic by Ilango Adigal about Kannagi.", also_in: [gsp.art.0037]}
+- {id: ent.txt.0124, level: 5, entity_type: text, home: gsp.his.0051, label: "Manimekalai", description: "Tamil epic by Sattanar, sequel to Silappadikaram."}
+- {id: ent.txt.0125, level: 5, entity_type: text, home: gsp.his.0051, label: "Tirukkural", description: "Tamil ethical classic by Tiruvalluvar.", also_in: [gsp.art.0037]}
+- {id: ent.con.0160, level: 5, entity_type: concept, home: gsp.his.0051, label: "Tinai", description: "Five landscapes of Sangam poetry."}
+- {id: ent.sit.0136, level: 5, entity_type: site, home: gsp.his.0051, label: "Keeladi", aliases: ["Keezhadi"], description: "Sangam-age urban settlement on the Vaigai, Tamil Nadu."}
+- {id: ent.per.0145, level: 5, entity_type: person, home: gsp.his.0053, label: "Chandragupta I", description: "Gupta king who began the Gupta era (319–320 CE); married the Licchavi princess Kumaradevi."}
+- {id: ent.per.0146, level: 5, entity_type: person, home: gsp.his.0053, label: "Samudragupta", description: "Conqueror described in the Allahabad Pillar inscription."}
+- {id: ent.txt.0126, level: 5, entity_type: text, home: gsp.his.0053, label: "Allahabad Pillar Inscription", aliases: ["Prayag Prashasti"], description: "Prayag Prashasti of Samudragupta, composed by Harisena.", also_in: [gsp.his.0004]}
+- {id: ent.per.0147, level: 5, entity_type: person, home: gsp.his.0053, label: "Chandragupta II", aliases: ["Vikramaditya"], description: "Gupta king who defeated the Shakas; Faxian visited in his reign."}
+- {id: ent.per.0148, level: 5, entity_type: person, home: gsp.his.0053, label: "Kumaragupta I", description: "Gupta king credited with founding Nalanda."}
+- {id: ent.per.0149, level: 5, entity_type: person, home: gsp.his.0053, label: "Skandagupta", description: "Gupta king who repelled the Hunas."}
+- {id: ent.con.0161, level: 5, entity_type: concept, home: gsp.his.0054, label: "Agrahara Grants", description: "Tax-free land grants to Brahmins."}
+- {id: ent.con.0162, level: 5, entity_type: concept, home: gsp.his.0054, label: "Vishti", description: "Forced labour."}
+- {id: ent.con.0163, level: 5, entity_type: concept, home: gsp.his.0054, label: "Gupta Gold Coins", aliases: ["Dinara"], description: "Gold dinaras, issued in large numbers by the Guptas."}
+- {id: ent.per.0150, level: 5, entity_type: person, home: gsp.his.0055, label: "Kalidasa", description: "Poet and dramatist: Abhijnanashakuntalam, Meghaduta, Raghuvamsha.", also_in: [gsp.art.0036]}
+- {id: ent.per.0151, level: 5, entity_type: person, home: gsp.his.0055, label: "Aryabhata", description: "Astronomer-mathematician; wrote the Aryabhatiya (499 CE).", also_in: [gsp.art.0049, gsp.sci.0078]}
+- {id: ent.per.0152, level: 5, entity_type: person, home: gsp.his.0055, label: "Varahamihira", description: "Astronomer; wrote the Brihat Samhita and Pancha Siddhantika.", also_in: [gsp.art.0049]}
+- {id: ent.per.0153, level: 5, entity_type: person, home: gsp.his.0055, label: "Brahmagupta", description: "Mathematician; wrote the Brahmasphutasiddhanta (628 CE).", also_in: [gsp.art.0049]}
+- {id: ent.per.0154, level: 5, entity_type: person, home: gsp.his.0055, label: "Vishakhadatta", description: "Dramatist; wrote the Mudrarakshasa."}
+- {id: ent.per.0155, level: 5, entity_type: person, home: gsp.his.0055, label: "Shudraka", description: "Dramatist; wrote the Mrichchhakatika."}
+- {id: ent.per.0156, level: 5, entity_type: person, home: gsp.his.0055, label: "Amarasimha", description: "Lexicographer; compiled the Amarakosha."}
+- {id: ent.per.0157, level: 5, entity_type: person, home: gsp.his.0056, label: "Harshavardhana", aliases: ["Harsha"], description: "King of Thanesar and Kannauj (606–647 CE); wrote Nagananda, Ratnavali and Priyadarshika."}
+- {id: ent.per.0158, level: 5, entity_type: person, home: gsp.his.0056, label: "Banabhatta", description: "Court poet of Harsha; wrote Harshacharita and Kadambari."}
+- {id: ent.per.0159, level: 5, entity_type: person, home: gsp.his.0056, label: "Shashanka", description: "King of Gauda, rival of Harsha."}
+- {id: ent.evt.0110, level: 5, entity_type: event, home: gsp.his.0056, label: "Battle on the Narmada", description: "Harsha's defeat by Pulakeshin II on the Narmada; the exact year is debated.", also_in: [gsp.his.0059]}
+- {id: ent.per.0160, level: 5, entity_type: person, home: gsp.his.0058, label: "Mahendravarman I", description: "Pallava king; wrote Mattavilasa Prahasana; patron of rock-cut temples."}
+- {id: ent.per.0161, level: 5, entity_type: person, home: gsp.his.0058, label: "Narasimhavarman I", description: "Pallava king who captured Vatapi; called Mamalla."}
+- {id: ent.per.0162, level: 5, entity_type: person, home: gsp.his.0058, label: "Narasimhavarman II", aliases: ["Rajasimha"], description: "Pallava king, called Rajasimha; built the Kailasanatha temple at Kanchi."}
+- {id: ent.sit.0137, level: 5, entity_type: site, home: gsp.his.0058, label: "Kanchipuram", description: "Pallava capital."}
+- {id: ent.sit.0138, level: 5, entity_type: site, home: gsp.his.0058, label: "Mahabalipuram", aliases: ["Mamallapuram"], description: "Pallava port with rock-cut monuments.", also_in: [gsp.art.0010, gsp.art.0045]}
+- {id: ent.per.0163, level: 5, entity_type: person, home: gsp.his.0059, label: "Pulakeshin I", description: "Founder of Badami Chalukya power."}
+- {id: ent.per.0164, level: 5, entity_type: person, home: gsp.his.0059, label: "Pulakeshin II", description: "Badami Chalukya king who defeated Harsha."}
+- {id: ent.txt.0127, level: 5, entity_type: text, home: gsp.his.0059, label: "Aihole Inscription", description: "Prashasti of Pulakeshin II by Ravikirti (634 CE)."}
+- {id: ent.sit.0139, level: 5, entity_type: site, home: gsp.his.0059, label: "Badami", aliases: ["Vatapi"], description: "Badami Chalukya capital.", also_in: [gsp.art.0060]}
+- {id: ent.sit.0140, level: 5, entity_type: site, home: gsp.his.0059, label: "Aihole", description: "Early Chalukya temple site.", also_in: [gsp.art.0060]}
+- {id: ent.sit.0141, level: 5, entity_type: site, home: gsp.his.0059, label: "Pattadakal", description: "Chalukya temple complex; UNESCO World Heritage Site.", also_in: [gsp.art.0060, gsp.art.0045]}
+- {id: ent.per.0165, level: 5, entity_type: person, home: gsp.his.0060, label: "Dantidurga", description: "Founder of the Rashtrakuta dynasty."}
+- {id: ent.per.0166, level: 5, entity_type: person, home: gsp.his.0060, label: "Krishna I", description: "Rashtrakuta king who built the Kailasa temple at Ellora."}
+- {id: ent.per.0167, level: 5, entity_type: person, home: gsp.his.0060, label: "Amoghavarsha I", description: "Rashtrakuta king; Kavirajamarga is attributed to his court."}
+- {id: ent.txt.0128, level: 5, entity_type: text, home: gsp.his.0060, label: "Kavirajamarga", description: "Earliest available Kannada work, on poetics.", also_in: [gsp.art.0067]}
+- {id: ent.per.0168, level: 5, entity_type: person, home: gsp.his.0060, label: "Krishna III", description: "Rashtrakuta king who defeated the Cholas at Takkolam (949 CE)."}
+- {id: ent.sit.0142, level: 5, entity_type: site, home: gsp.his.0060, label: "Manyakheta", aliases: ["Malkhed"], description: "Rashtrakuta capital."}
+- {id: ent.per.0169, level: 5, entity_type: person, home: gsp.his.0061, label: "Tailapa II", description: "Founder of the Chalukyas of Kalyana (973 CE)."}
+- {id: ent.per.0170, level: 5, entity_type: person, home: gsp.his.0061, label: "Vikramaditya VI", description: "Kalyana Chalukya king who began the Chalukya-Vikrama era (1076)."}
+- {id: ent.per.0171, level: 5, entity_type: person, home: gsp.his.0061, label: "Bilhana", description: "Poet; wrote Vikramankadevacharita about Vikramaditya VI."}
+- {id: ent.txt.0129, level: 5, entity_type: text, home: gsp.his.0061, label: "Mitakshara", description: "Commentary on Hindu law by Vijnaneshwara, at the Kalyana court."}
+- {id: ent.per.0172, level: 5, entity_type: person, home: gsp.his.0062, label: "Vijayalaya", description: "Founder of the imperial Chola line at Thanjavur."}
+- {id: ent.per.0173, level: 5, entity_type: person, home: gsp.his.0062, label: "Rajaraja I", description: "Chola king; built the Brihadeeswara temple; naval expeditions to Sri Lanka and the Maldives."}
+- {id: ent.per.0174, level: 5, entity_type: person, home: gsp.his.0062, label: "Rajendra I", description: "Chola king; founded Gangaikondacholapuram; expedition to Srivijaya."}
+- {id: ent.txt.0130, level: 5, entity_type: text, home: gsp.his.0062, label: "Uttaramerur Inscriptions", description: "Inscriptions describing election to village assemblies."}
+- {id: ent.con.0164, level: 5, entity_type: concept, home: gsp.his.0062, label: "Chola Local Self-Government", aliases: ["Ur", "Sabha", "Nadu"], description: "Village assemblies: ur, sabha and nadu."}
+- {id: ent.sit.0143, level: 5, entity_type: site, home: gsp.his.0063, label: "Angkor Wat", description: "Vishnu temple in Cambodia built by Suryavarman II."}
+- {id: ent.sit.0144, level: 5, entity_type: site, home: gsp.his.0063, label: "Borobudur", description: "Buddhist monument in Java built by the Shailendras."}
+- {id: ent.con.0165, level: 5, entity_type: concept, home: gsp.his.0063, label: "Srivijaya", description: "Maritime kingdom in Sumatra, targeted by Rajendra Chola."}
+- {id: ent.con.0166, level: 5, entity_type: concept, home: gsp.his.0063, label: "Funan and Champa", description: "Early Indianised kingdoms of South-East Asia."}

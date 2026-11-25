@@ -1,0 +1,26 @@
+# Entities for Environment – Disaster Management. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.3501, level: 5, entity_type: concept, home: gsp.env.0032, label: "Floods in India", description: "Most flood-prone areas lie in the Ganga and Brahmaputra basins."}
+- {id: ent.con.3502, level: 5, entity_type: concept, home: gsp.env.0032, label: "Cyclone-Prone Coasts", description: "Eastern coast more cyclone-prone than the western coast."}
+- {id: ent.con.3503, level: 5, entity_type: concept, home: gsp.env.0032, label: "Droughts", description: "Meteorological, hydrological and agricultural droughts."}
+- {id: ent.con.3504, level: 5, entity_type: concept, home: gsp.env.0032, label: "Landslides", description: "Landslide-prone Himalaya and Western Ghats."}
+- {id: ent.con.3505, level: 5, entity_type: concept, home: gsp.env.0032, label: "Heatwaves", description: "IMD criteria based on temperature departure from normal."}
+- {id: ent.con.3506, level: 5, entity_type: concept, home: gsp.env.0032, label: "Glacial Lake Outburst Floods", aliases: ["GLOF"], description: "Sudden floods from glacial lakes."}
+- {id: ent.con.3507, level: 5, entity_type: concept, home: gsp.env.0032, label: "Cloudbursts", description: "Very heavy, localised rainfall in short periods."}
+- {id: ent.law.3201, level: 5, entity_type: law, home: gsp.env.0033, label: "Disaster Management Act, 2005", description: "Created the NDMA, SDMAs and DDMAs; amended in 2025."}
+- {id: ent.ins.3201, level: 5, entity_type: institution, home: gsp.env.0033, label: "NDMA", description: "National Disaster Management Authority, chaired by the Prime Minister."}
+- {id: ent.ins.3202, level: 5, entity_type: institution, home: gsp.env.0033, label: "NDRF", description: "National Disaster Response Force."}
+- {id: ent.ins.3203, level: 5, entity_type: institution, home: gsp.env.0033, label: "NIDM", description: "National Institute of Disaster Management."}
+- {id: ent.ins.3204, level: 5, entity_type: institution, home: gsp.env.0033, label: "SDMA and DDMA", description: "State and district disaster management authorities."}
+- {id: ent.txt.3201, level: 5, entity_type: text, home: gsp.env.0034, label: "Sendai Framework", description: "Framework for Disaster Risk Reduction 2015–2030."}
+- {id: ent.txt.3202, level: 5, entity_type: text, home: gsp.env.0034, label: "Hyogo Framework", description: "Framework for Action 2005–2015."}
+- {id: ent.ins.3205, level: 5, entity_type: institution, home: gsp.env.0034, label: "Coalition for Disaster Resilient Infrastructure", aliases: ["CDRI"], description: "Launched by India in 2019."}
+- {id: ent.con.3508, level: 5, entity_type: concept, home: gsp.env.0034, label: "Prime Minister's Ten-Point Agenda on DRR", description: "Announced in 2016."}
+- {id: ent.ins.3206, level: 5, entity_type: institution, home: gsp.env.0035, label: "India Meteorological Department", aliases: ["IMD"], description: "National weather and cyclone warning agency."}
+- {id: ent.ins.3207, level: 5, entity_type: institution, home: gsp.env.0035, label: "INCOIS", description: "Indian National Centre for Ocean Information Services; tsunami early warning."}
+- {id: ent.con.3509, level: 5, entity_type: concept, home: gsp.env.0035, label: "NDRF and SDRF Funds", description: "National and State Disaster Response Funds."}
+- {id: ent.evt.3001, level: 5, entity_type: event, home: gsp.env.0036, label: "Bhopal Gas Tragedy", description: "December 1984 methyl isocyanate leak at the Union Carbide plant."}
+- {id: ent.evt.3002, level: 5, entity_type: event, home: gsp.env.0036, label: "Chernobyl Disaster", description: "1986 nuclear accident in Ukraine."}
+- {id: ent.evt.3003, level: 5, entity_type: event, home: gsp.env.0036, label: "Fukushima Disaster", description: "2011 nuclear accident in Japan after a tsunami."}

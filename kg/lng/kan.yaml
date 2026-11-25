@@ -1,0 +1,40 @@
+# Languages map: General Kannada (code kan).
+map: lng
+subject: kan
+nodes:
+
+- id: lng.kan.0001
+  level: 1
+  label: "General Kannada"
+  aliases: ["Kannada", "ಸಾಮಾನ್ಯ ಕನ್ನಡ"]
+  description: "Kannada grammar, vocabulary and usage, comprehension and writing, and links to Kannada literature."
+  exam_tags: {set: [karnataka_language, teaching_school, kpsc.kas.mains.kannada]}
+  sources: ["KPSC/KEA General Kannada papers", "KARTET and GPSTR language papers", "kpsc-kas-mains-syllabus-2021: Qualifying Kannada"]
+
+- {id: lng.kan.0002, level: 2, home: lng.kan.0001, label: "Kannada Grammar", aliases: ["ಕನ್ನಡ ವ್ಯಾಕರಣ", "Vyakarana"], description: "Alphabet, sandhi, samasa, vibhakti, parts of speech, tense, voice and prosody."}
+- {id: lng.kan.0003, level: 3, home: lng.kan.0002, label: "Kannada Alphabet", aliases: ["ವರ್ಣಮಾಲೆ", "Varnamale"], description: "Vowels, consonants and yogavahakas of the Kannada script."}
+- {id: lng.kan.0004, level: 3, home: lng.kan.0002, label: "Sandhi", aliases: ["ಸಂಧಿ"], description: "Joining of sounds in Kannada and Sanskrit words."}
+- {id: lng.kan.0005, level: 3, home: lng.kan.0002, label: "Samasa", aliases: ["ಸಮಾಸ"], description: "Compound words and their types."}
+- {id: lng.kan.0006, level: 3, home: lng.kan.0002, label: "Vibhakti & Pratyaya", aliases: ["ವಿಭಕ್ತಿ", "ಪ್ರತ್ಯಯ"], description: "Case endings and suffixes."}
+- {id: lng.kan.0007, level: 3, home: lng.kan.0002, label: "Nouns, Pronouns & Avyayas", aliases: ["ನಾಮಪದ", "ಸರ್ವನಾಮ", "ಅವ್ಯಯ"], description: "Kinds of nouns, pronouns and indeclinables."}
+- {id: lng.kan.0008, level: 3, home: lng.kan.0002, label: "Verbs, Tense & Voice", aliases: ["ಕ್ರಿಯಾಪದ", "ಕಾಲ", "ಪ್ರಯೋಗ"], description: "Verbs, tenses and active, passive and impersonal voice."}
+- {id: lng.kan.0009, level: 3, home: lng.kan.0002, label: "Chandassu & Alankara", aliases: ["ಛಂದಸ್ಸು", "ಅಲಂಕಾರ", "Prosody"], description: "Prosody and figures of speech."}
+- {id: lng.kan.0010, level: 3, home: lng.kan.0002, label: "Punctuation & Sentence Structure", aliases: ["ಲೇಖನ ಚಿಹ್ನೆಗಳು", "ವಾಕ್ಯ ರಚನೆ"], description: "Punctuation marks and kinds of sentences in Kannada."}
+
+- {id: lng.kan.0011, level: 2, home: lng.kan.0001, label: "Kannada Vocabulary & Usage", aliases: ["ಶಬ್ದಕೋಶ"], description: "Word origins, meanings, proverbs, idioms and correct usage."}
+- {id: lng.kan.0012, level: 3, home: lng.kan.0011, label: "Tatsama, Tadbhava & Loanwords", aliases: ["ತತ್ಸಮ", "ತದ್ಭವ", "ಅನ್ಯದೇಶ್ಯ"], description: "Sanskrit words, their Kannada forms and words from other languages."}
+- {id: lng.kan.0013, level: 3, home: lng.kan.0011, label: "Synonyms, Antonyms & Homonyms", aliases: ["ಸಮಾನಾರ್ಥಕ", "ವಿರುದ್ಧಾರ್ಥಕ", "ನಾನಾರ್ಥಕ"], description: "Words of same, opposite and multiple meanings."}
+- {id: lng.kan.0014, level: 3, home: lng.kan.0011, label: "Proverbs & Idioms", aliases: ["ಗಾದೆಗಳು", "ನುಡಿಗಟ್ಟು"], description: "Gaadegalu and nudigattugalu and their meanings."}
+- {id: lng.kan.0015, level: 3, home: lng.kan.0011, label: "Dvirukti & Jodunudi", aliases: ["ದ್ವಿರುಕ್ತಿ", "ಜೋಡುನುಡಿ"], description: "Repeated words and paired words."}
+- {id: lng.kan.0016, level: 3, home: lng.kan.0011, label: "Correct Usage & Spelling", aliases: ["ತಪ್ಪು-ಒಪ್ಪು", "Kannada Spelling"], description: "Common spelling errors and correct forms."}
+
+- {id: lng.kan.0017, level: 2, home: lng.kan.0001, label: "Kannada Comprehension & Writing", aliases: ["ಗ್ರಹಿಕೆ"], description: "Comprehension, précis, letters, essays, translation and communication."}
+- {id: lng.kan.0018, level: 3, home: lng.kan.0017, label: "Kannada Comprehension", aliases: ["ಗದ್ಯ ಗ್ರಹಿಕೆ"], description: "Understanding passages in Kannada."}
+- {id: lng.kan.0019, level: 3, home: lng.kan.0017, label: "Precis Writing in Kannada", aliases: ["ಸಾರಾಂಶ"], description: "Summarising a passage."}
+- {id: lng.kan.0020, level: 3, home: lng.kan.0017, label: "Letter & Essay Writing in Kannada", aliases: ["ಪತ್ರ ಲೇಖನ", "ಪ್ರಬಂಧ"], description: "Formal letters and essays."}
+- {id: lng.kan.0021, level: 3, home: lng.kan.0017, label: "Translation: English ↔ Kannada", aliases: ["ಭಾಷಾಂತರ", "Translation"], description: "Principles of translation between Kannada and English."}
+
+- {id: lng.kan.0022, level: 2, home: lng.kan.0001, label: "Kannada Literature for Language Papers", aliases: ["ಕನ್ನಡ ಸಾಹಿತ್ಯ"], description: "Poets, titles, works and awards asked in General Kannada; shared with Art & Culture."}
+- {id: lng.kan.0023, level: 3, home: lng.kan.0022, label: "Pen Names & Titles of Kannada Writers", aliases: ["ಕಾವ್ಯನಾಮ", "ಬಿರುದು"], description: "Kavyanama and birudu of poets and writers."}
+- {id: lng.kan.0024, level: 3, home: lng.kan.0022, label: "Periods of Kannada Literature", aliases: ["ಕನ್ನಡ ಸಾಹಿತ್ಯ ಚರಿತ್ರೆ"], description: "Pre-Pampa, Pampa, Basava, Kumaravyasa, Navodaya, Navya, Bandaya and Dalita periods."}
+

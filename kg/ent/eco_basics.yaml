@@ -1,0 +1,51 @@
+# Entities for Economy – Basic Concepts & National Income. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.4001, level: 5, entity_type: concept, home: gsp.eco.0003, label: "Economic Systems", aliases: ["Mixed Economy"], description: "Capitalist, socialist and mixed economies; India follows a mixed economy."}
+- {id: ent.con.4002, level: 5, entity_type: concept, home: gsp.eco.0003, label: "Law of Demand and Supply", description: "Price and quantity demanded move in opposite directions; supply rises with price."}
+- {id: ent.con.4003, level: 5, entity_type: concept, home: gsp.eco.0003, label: "Elasticity of Demand", aliases: ["Price Elasticity"], description: "Responsiveness of demand to price or income changes."}
+- {id: ent.con.4004, level: 5, entity_type: concept, home: gsp.eco.0003, label: "Market Structures", aliases: ["Monopoly", "Oligopoly"], description: "Perfect competition, monopoly, oligopoly, monopolistic competition and monopsony."}
+- {id: ent.con.4005, level: 5, entity_type: concept, home: gsp.eco.0003, label: "Sectors of the Economy", aliases: ["Primary Sector", "Secondary Sector"], description: "Primary, secondary and tertiary sectors."}
+- {id: ent.con.4006, level: 5, entity_type: concept, home: gsp.eco.0003, label: "Giffen and Veblen Goods", description: "Goods whose demand rises with price: inferior staples (Giffen) and luxury status goods (Veblen)."}
+- {id: ent.con.4007, level: 5, entity_type: concept, home: gsp.eco.0003, label: "Opportunity Cost", description: "Value of the next best alternative given up."}
+- {id: ent.con.4008, level: 5, entity_type: concept, home: gsp.eco.0003, label: "Public Goods", aliases: ["Merit Goods"], description: "Non-rival and non-excludable goods such as defence and street lighting."}
+- {id: ent.con.4009, level: 5, entity_type: concept, home: gsp.eco.0004, label: "GDP and GNP", aliases: ["Gross Domestic Product", "Gross National Product"], description: "Output produced within a country versus output by its residents (GDP plus net factor income from abroad)."}
+- {id: ent.con.4010, level: 5, entity_type: concept, home: gsp.eco.0004, label: "Net Domestic and National Product", aliases: ["NNP", "NDP"], description: "GDP or GNP minus depreciation."}
+- {id: ent.con.4011, level: 5, entity_type: concept, home: gsp.eco.0004, label: "Gross Value Added", aliases: ["GVA"], description: "Output minus intermediate consumption; GVA plus net product taxes gives GDP."}
+- {id: ent.con.4012, level: 5, entity_type: concept, home: gsp.eco.0004, label: "Factor Cost, Basic Price and Market Price", description: "Valuation of output with or without taxes and subsidies."}
+- {id: ent.con.4013, level: 5, entity_type: concept, home: gsp.eco.0004, label: "Methods of Measuring National Income", description: "Production (value added), income and expenditure methods."}
+- {id: ent.con.4014, level: 5, entity_type: concept, home: gsp.eco.0004, label: "Nominal and Real GDP", description: "Output at current prices versus constant prices of a base year."}
+- {id: ent.con.4015, level: 5, entity_type: concept, home: gsp.eco.0004, label: "GDP Deflator", description: "Ratio of nominal to real GDP; the broadest price measure."}
+- {id: ent.con.4016, level: 5, entity_type: concept, home: gsp.eco.0004, label: "Base Year Revision", description: "Periodic update of the base year of GDP and price indices; from 2026 the GDP and IIP base is 2022–23 and the CPI base is 2024."}
+- {id: ent.con.4017, level: 5, entity_type: concept, home: gsp.eco.0004, label: "Per Capita Income", description: "National income divided by population."}
+- {id: ent.con.4018, level: 5, entity_type: concept, home: gsp.eco.0004, label: "Purchasing Power Parity", aliases: ["PPP Exchange Rate"], description: "Comparison of incomes using the prices of a common basket."}
+- {id: ent.ins.4001, level: 5, entity_type: institution, home: gsp.eco.0004, label: "National Statistics Office", aliases: ["NSO", "CSO", "NSSO"], description: "MoSPI body that estimates GDP and runs national surveys; formed by merging the CSO and NSSO in 2019."}
+- {id: ent.con.4019, level: 5, entity_type: concept, home: gsp.eco.0005, label: "Growth versus Development", description: "Growth is rise in output; development also covers welfare, health and education."}
+- {id: ent.con.4020, level: 5, entity_type: concept, home: gsp.eco.0005, label: "Human Development Index", aliases: ["HDI"], description: "UNDP index of health, education and income, published in the Human Development Report."}
+- {id: ent.con.4021, level: 5, entity_type: concept, home: gsp.eco.0005, label: "Sustainable Development Goals", aliases: ["SDGs", "SDG India Index"], description: "17 UN goals for 2030; NITI Aayog publishes the SDG India Index."}
+- {id: ent.con.4022, level: 5, entity_type: concept, home: gsp.eco.0005, label: "Demographic Dividend", description: "Growth potential from a large working-age population.", also_in: [gsp.soc.0019]}
+- {id: ent.con.4023, level: 5, entity_type: concept, home: gsp.eco.0005, label: "Green GDP", description: "GDP adjusted for environmental depletion and damage."}
+- {id: ent.con.4024, level: 5, entity_type: concept, home: gsp.eco.0005, label: "Hindu Rate of Growth", description: "Term by Raj Krishna for India's slow growth of about 3.5% a year before 1980."}
+- {id: ent.con.4025, level: 5, entity_type: concept, home: gsp.eco.0006, label: "Types of Inflation", aliases: ["Demand-Pull Inflation", "Cost-Push Inflation"], description: "Creeping, walking, galloping and hyperinflation; demand-pull and cost-push."}
+- {id: ent.con.4026, level: 5, entity_type: concept, home: gsp.eco.0006, label: "Deflation, Disinflation and Reflation", description: "Falling prices, slowing inflation, and deliberate price recovery."}
+- {id: ent.con.4027, level: 5, entity_type: concept, home: gsp.eco.0006, label: "Stagflation", description: "High inflation with stagnant growth and unemployment."}
+- {id: ent.con.4028, level: 5, entity_type: concept, home: gsp.eco.0006, label: "Headline and Core Inflation", description: "Overall inflation versus inflation excluding food and fuel."}
+- {id: ent.con.4029, level: 5, entity_type: concept, home: gsp.eco.0006, label: "Consumer Price Index", aliases: ["CPI", "Retail Inflation"], description: "Retail price index compiled by the NSO (base 2024 from 2026); used for inflation targeting."}
+- {id: ent.con.4030, level: 5, entity_type: concept, home: gsp.eco.0006, label: "Wholesale Price Index", aliases: ["WPI"], description: "Wholesale price index compiled by the Office of the Economic Adviser, DPIIT."}
+- {id: ent.con.4031, level: 5, entity_type: concept, home: gsp.eco.0006, label: "Phillips Curve", description: "Inverse relation between inflation and unemployment in the short run."}
+- {id: ent.con.4032, level: 5, entity_type: concept, home: gsp.eco.0006, label: "CPI for Industrial Workers", aliases: ["CPI-IW"], description: "Index compiled by the Labour Bureau; used for dearness allowance."}
+- {id: ent.con.4033, level: 5, entity_type: concept, home: gsp.eco.0007, label: "Poverty Line", description: "Income or spending below which a person is counted as poor.", also_in: [gsp.soc.0042]}
+- {id: ent.cmt.4001, level: 5, entity_type: committee, home: gsp.eco.0007, label: "Tendulkar Committee (2009)", description: "Expert group on poverty estimation; put poverty at 37.2% in 2004–05."}
+- {id: ent.cmt.4002, level: 5, entity_type: committee, home: gsp.eco.0007, label: "Rangarajan Committee (2014)", description: "Expert group that revised the poverty line; put poverty at 29.5% in 2011–12."}
+- {id: ent.cmt.4003, level: 5, entity_type: committee, home: gsp.eco.0007, label: "Lakdawala Committee (1993)", description: "Expert group that set separate state poverty lines."}
+- {id: ent.con.4034, level: 5, entity_type: concept, home: gsp.eco.0007, label: "Multidimensional Poverty Index", aliases: ["MPI"], description: "Poverty measured by health, education and living standards; global by UNDP–OPHI, national by NITI Aayog."}
+- {id: ent.con.4035, level: 5, entity_type: concept, home: gsp.eco.0007, label: "Gini Coefficient and Lorenz Curve", aliases: ["Gini Coefficient", "Lorenz Curve"], description: "Measures of income inequality, from 0 (equal) to 1 (unequal)."}
+- {id: ent.con.4036, level: 5, entity_type: concept, home: gsp.eco.0007, label: "Kuznets Curve", description: "Idea that inequality first rises and then falls as an economy grows."}
+- {id: ent.con.4037, level: 5, entity_type: concept, home: gsp.eco.0007, label: "Absolute and Relative Poverty", description: "Poverty against a fixed minimum versus poverty relative to others."}
+- {id: ent.con.4038, level: 5, entity_type: concept, home: gsp.eco.0008, label: "Types of Unemployment", aliases: ["Disguised Unemployment"], description: "Disguised, seasonal, structural, frictional, cyclical and educated unemployment."}
+- {id: ent.rep.4001, level: 5, entity_type: report, home: gsp.eco.0008, label: "Periodic Labour Force Survey", aliases: ["PLFS"], description: "NSO survey of employment and unemployment, started in 2017."}
+- {id: ent.con.4039, level: 5, entity_type: concept, home: gsp.eco.0008, label: "Labour Force Participation Rate", aliases: ["LFPR"], description: "Share of working-age people working or seeking work."}
+- {id: ent.law.4001, level: 5, entity_type: law, home: gsp.eco.0008, label: "Four Labour Codes", aliases: ["Labour Codes"], description: "Codes on Wages (2019), Industrial Relations, Social Security, and Occupational Safety (2020); in force from 21 November 2025, replacing 29 central labour laws.", also_in: [gsp.soc.0042, epf.lab.0009, epf.lab.0010, epf.lab.0011, epf.lab.0012]}
+- {id: ent.con.4040, level: 5, entity_type: concept, home: gsp.eco.0008, label: "Informal Sector", aliases: ["Unorganised Sector", "Gig Economy"], description: "Unregistered enterprises and workers without social security.", also_in: [gsp.soc.0037]}
+- {id: ent.scm.4001, level: 5, entity_type: scheme, home: gsp.eco.0008, label: "e-Shram Portal", description: "National database of unorganised workers, launched in 2021.", also_in: [gsp.soc.0042, epf.sse.0009]}

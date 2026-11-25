@@ -1,0 +1,46 @@
+# Entities for Society & Social Justice – Indian Society. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.8501, level: 5, entity_type: concept, home: gsp.soc.0003, label: "Linguistic Diversity", aliases: ["Eighth Schedule Languages"], description: "India has 22 scheduled languages and hundreds of mother tongues."}
+- {id: ent.con.8502, level: 5, entity_type: concept, home: gsp.soc.0003, label: "Religious Diversity", description: "Hindus, Muslims, Christians, Sikhs, Buddhists, Jains, Parsis and tribal faiths."}
+- {id: ent.con.8503, level: 5, entity_type: concept, home: gsp.soc.0003, label: "Ethnic and Racial Diversity", description: "Racial groups classified by B.S. Guha and others."}
+- {id: ent.con.8504, level: 5, entity_type: concept, home: gsp.soc.0003, label: "Bonds of Unity", description: "Geographical, cultural, political and economic bonds that hold India together."}
+- {id: ent.con.8505, level: 5, entity_type: concept, home: gsp.soc.0003, label: "Pluralism and Syncretism", aliases: ["Syncretic Culture"], description: "Coexistence and blending of cultures, such as the Bhakti–Sufi tradition."}
+- {id: ent.con.8506, level: 5, entity_type: concept, home: gsp.soc.0004, label: "Joint and Nuclear Family", aliases: ["Nuclear Family"], description: "Traditional joint family and the shift to nuclear families."}
+- {id: ent.con.8507, level: 5, entity_type: concept, home: gsp.soc.0004, label: "Forms of Marriage", aliases: ["Endogamy", "Exogamy", "Hypergamy"], description: "Monogamy, polygamy, endogamy, exogamy, hypergamy and hypogamy."}
+- {id: ent.con.8508, level: 5, entity_type: concept, home: gsp.soc.0004, label: "Kinship Systems", aliases: ["Matrilineal Society"], description: "Patrilineal and matrilineal kinship; matrilineal Khasi, Garo and Nair communities."}
+- {id: ent.con.8509, level: 5, entity_type: concept, home: gsp.soc.0004, label: "Changing Family Structure", description: "Effects of urbanisation, migration and education on families."}
+- {id: ent.con.8510, level: 5, entity_type: concept, home: gsp.soc.0004, label: "Live-in Relationships", description: "Recognised by courts for protection under the Domestic Violence Act."}
+- {id: ent.con.8511, level: 5, entity_type: concept, home: gsp.soc.0005, label: "Varna and Jati", aliases: ["Jati"], description: "Fourfold varna model and thousands of endogamous jatis."}
+- {id: ent.con.8512, level: 5, entity_type: concept, home: gsp.soc.0005, label: "Features of Caste", aliases: ["Purity and Pollution"], description: "Hereditary membership, endogamy, hierarchy, occupation and purity–pollution."}
+- {id: ent.con.8513, level: 5, entity_type: concept, home: gsp.soc.0005, label: "Dominant Caste", description: "Concept by M.N. Srinivas: a caste with numbers, land and power in a village."}
+- {id: ent.con.8514, level: 5, entity_type: concept, home: gsp.soc.0005, label: "Caste and Politics", aliases: ["Politicisation of Caste"], description: "Caste associations, vote banks and caste in elections (Rajni Kothari)."}
+- {id: ent.con.8515, level: 5, entity_type: concept, home: gsp.soc.0005, label: "Changes in the Caste System", description: "Effects of education, urbanisation, law and reservation on caste."}
+- {id: ent.con.8516, level: 5, entity_type: concept, home: gsp.soc.0005, label: "Caste Census", aliases: ["Caste Enumeration"], description: "Counting of castes; caste to be enumerated in Census 2027."}
+- {id: ent.con.8517, level: 5, entity_type: concept, home: gsp.soc.0006, label: "Indian and Western Secularism", aliases: ["Principled Distance", "Sarva Dharma Sambhava"], description: "Principled distance (Rajeev Bhargava) versus strict separation of state and religion."}
+- {id: ent.con.8518, level: 5, entity_type: concept, home: gsp.soc.0006, label: "Religious Revivalism and Fundamentalism", aliases: ["Fundamentalism"], description: "Rigid return to religious basics and its social effects."}
+- {id: ent.con.8519, level: 5, entity_type: concept, home: gsp.soc.0006, label: "Personal Laws and Uniform Civil Code", description: "Religion-based family laws and the debate on a uniform code (Article 44); Uttarakhand UCC 2024."}
+- {id: ent.con.8520, level: 5, entity_type: concept, home: gsp.soc.0006, label: "Conversion and Anti-Conversion Laws", description: "State laws regulating religious conversion."}
+- {id: ent.con.8521, level: 5, entity_type: concept, home: gsp.soc.0007, label: "Particularly Vulnerable Tribal Groups", aliases: ["PVTG", "PVTGs"], description: "75 PVTGs identified by low literacy, pre-agricultural technology and declining population."}
+- {id: ent.con.8522, level: 5, entity_type: concept, home: gsp.soc.0007, label: "Tribal Classification", aliases: ["Gond", "Bhil"], description: "Tribes by region, language and economy; Gonds and Bhils are among the largest."}
+- {id: ent.con.8523, level: 5, entity_type: concept, home: gsp.soc.0007, label: "Tribal Issues", aliases: ["Tribal Displacement"], description: "Land alienation, displacement, indebtedness, health and identity."}
+- {id: ent.con.8524, level: 5, entity_type: concept, home: gsp.soc.0007, label: "Tribal Panchsheel", description: "Nehru's five principles for tribal development (Verrier Elwin)."}
+- {id: ent.con.8525, level: 5, entity_type: concept, home: gsp.soc.0007, label: "De-notified and Nomadic Tribes", aliases: ["DNTs", "Criminal Tribes Act"], description: "Communities once listed under the Criminal Tribes Act, 1871."}
+- {id: ent.con.8526, level: 5, entity_type: concept, home: gsp.soc.0007, label: "Tribes of Karnataka", aliases: ["Soliga", "Jenu Kuruba", "Koraga", "Siddi"], description: "Soligas, Jenu Kurubas, Koragas, Siddis, Hakki Pikkis and others; Koragas and Jenu Kurubas are PVTGs.", also_in: [gsp.soc.0047]}
+- {id: ent.con.8527, level: 5, entity_type: concept, home: gsp.soc.0008, label: "Jajmani System", description: "Hereditary exchange of goods and services between castes in villages (W.H. Wiser)."}
+- {id: ent.con.8528, level: 5, entity_type: concept, home: gsp.soc.0008, label: "Traditional Village Power Structure", aliases: ["Caste Panchayat"], description: "Dominant castes, landlords and caste panchayats in village life."}
+- {id: ent.con.8529, level: 5, entity_type: concept, home: gsp.soc.0008, label: "Rural Indebtedness", description: "Debt to moneylenders and its social effects."}
+- {id: ent.con.8530, level: 5, entity_type: concept, home: gsp.soc.0008, label: "Social Consequences of Land Reforms", description: "Change in agrarian relations, rise of middle peasants and tenant ownership."}
+- {id: ent.con.8531, level: 5, entity_type: concept, home: gsp.soc.0008, label: "Changing Rural Scene", description: "Effects of the Green Revolution, migration, MGNREGA and new technology on villages."}
+- {id: ent.con.8532, level: 5, entity_type: concept, home: gsp.soc.0008, label: "Democratisation of Rural Leadership", description: "New rural leaders through panchayats and reservation."}
+- {id: ent.con.8533, level: 5, entity_type: concept, home: gsp.soc.0009, label: "Sanskritisation", description: "Lower castes adopting upper-caste customs to rise in status (M.N. Srinivas)."}
+- {id: ent.con.8534, level: 5, entity_type: concept, home: gsp.soc.0009, label: "Westernisation", description: "Adoption of Western ways of life, coined by M.N. Srinivas."}
+- {id: ent.con.8535, level: 5, entity_type: concept, home: gsp.soc.0009, label: "Modernisation", aliases: ["Modernism versus Traditionalism"], description: "Shift to rational, scientific and secular values."}
+- {id: ent.con.8536, level: 5, entity_type: concept, home: gsp.soc.0009, label: "Theories of Social Change", description: "Evolutionary, cyclical, conflict and functional theories."}
+- {id: ent.con.8537, level: 5, entity_type: concept, home: gsp.soc.0009, label: "Social Stratification", aliases: ["Class"], description: "Ranking of groups by caste, class, gender and power."}
+- {id: ent.con.8538, level: 5, entity_type: concept, home: gsp.soc.0009, label: "Social Disorganisation", description: "Breakdown of social norms and institutions."}
+- {id: ent.con.8539, level: 5, entity_type: concept, home: gsp.soc.0009, label: "Directed Social Change", aliases: ["Social Policy"], description: "Planned change through law, policy and development."}
+- {id: ent.con.8540, level: 5, entity_type: concept, home: gsp.soc.0009, label: "Little and Great Traditions", aliases: ["Universalisation and Parochialisation"], description: "Folk and elite cultural traditions (Robert Redfield, McKim Marriott)."}
+- {id: ent.per.8501, level: 5, entity_type: person, home: gsp.soc.0009, label: "M.N. Srinivas", description: "Sociologist who coined Sanskritisation, Westernisation and dominant caste."}
+- {id: ent.per.8502, level: 5, entity_type: person, home: gsp.soc.0009, label: "G.S. Ghurye", description: "Founder of Indian sociology; wrote on caste and tribes."}

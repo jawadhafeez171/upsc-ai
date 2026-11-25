@@ -1,0 +1,47 @@
+# Teaching map: Teaching & Research Aptitude (code hed). Converted from the old teaching graph and checked against TET/KSET/UGC-NET syllabi.
+map: tch
+subject: hed
+nodes:
+
+- id: tch.hed.0001
+  level: 1
+  label: "Teaching & Research Aptitude"
+  aliases: ["KSET Paper 1", "UGC-NET Paper 1", "Paper 1"]
+  description: "KSET and UGC-NET Paper 1: teaching and research aptitude, comprehension, communication, reasoning, data interpretation, ICT, and people, development and environment."
+  exam_tags: {set: [teaching_higher]}
+  sources: ["UGC-NET Paper 1 syllabus (10 units)", "knowledge_graph_teaching.json v2.6.0 (converted)"]
+
+- {id: tch.hed.0002, level: 2, home: tch.hed.0001, label: "Teaching Aptitude", description: "Teaching concepts, learners, factors, methods and support and evaluation systems."}
+- {id: tch.hed.0003, level: 3, home: tch.hed.0002, label: "Concept, Objectives & Levels of Teaching", aliases: ["Levels of Teaching"], description: "Memory, understanding and reflective levels of teaching."}
+- {id: tch.hed.0004, level: 3, home: tch.hed.0002, label: "Learner Characteristics", aliases: ["Adult Learners", "Andragogy"], description: "Adolescent and adult learners and individual differences."}
+- {id: tch.hed.0005, level: 3, home: tch.hed.0002, label: "Factors Affecting Teaching", description: "Teacher, learner, support material, facilities and environment."}
+- {id: tch.hed.0006, level: 3, home: tch.hed.0002, label: "Methods of Teaching in Higher Education", aliases: ["Blended Learning", "Flipped Classroom"], description: "Teacher- and learner-centred, offline and online methods; SWAYAM and MOOCs."}
+- {id: tch.hed.0007, level: 3, home: tch.hed.0002, label: "Teaching Support & Evaluation Systems", aliases: ["CBCS"], description: "ICT aids, CBCS, choice-based credits and computer-based testing."}
+
+- {id: tch.hed.0008, level: 2, home: tch.hed.0001, label: "Research Aptitude", description: "Types of research, process, tools, ethics and writing."}
+- {id: tch.hed.0009, level: 3, home: tch.hed.0008, label: "Types of Research", aliases: ["Applied Research", "Qualitative Research"], description: "Fundamental, applied, action, qualitative and quantitative research."}
+- {id: tch.hed.0010, level: 3, home: tch.hed.0008, label: "Research Process & Sampling", aliases: ["Hypothesis", "Sampling"], description: "Problem, hypothesis, sampling and testing."}
+- {id: tch.hed.0011, level: 3, home: tch.hed.0008, label: "Tools of Data Collection", aliases: ["Questionnaire", "Likert Scale"], description: "Questionnaires, interviews and psychometric scales."}
+- {id: tch.hed.0012, level: 3, home: tch.hed.0008, label: "Research Ethics & Referencing", aliases: ["Plagiarism", "APA Style"], description: "Plagiarism rules, research ethics and APA and MLA styles."}
+- {id: tch.hed.0013, level: 3, home: tch.hed.0008, label: "Thesis & Article Writing", aliases: ["Peer Review"], description: "Structure, abstract, methodology and peer review."}
+
+- {id: tch.hed.0014, level: 2, home: tch.hed.0001, label: "Communication", description: "Types, models, barriers and mass media."}
+- {id: tch.hed.0015, level: 3, home: tch.hed.0014, label: "Meaning & Types of Communication", aliases: ["Non-Verbal Communication"], description: "Verbal, non-verbal, inter-cultural and group communication."}
+- {id: tch.hed.0016, level: 3, home: tch.hed.0014, label: "Models of Communication", aliases: ["Shannon-Weaver Model", "SMCR Model"], description: "Aristotle, Lasswell, Shannon–Weaver and Berlo's SMCR."}
+- {id: tch.hed.0017, level: 3, home: tch.hed.0014, label: "Effective & Classroom Communication", aliases: ["Mehrabian Rule"], description: "Barriers to communication and Mehrabian's 7-38-55 rule."}
+- {id: tch.hed.0018, level: 3, home: tch.hed.0014, label: "Mass Media & Society", aliases: ["Mass Communication"], description: "Functions of mass media; traditional, electronic and new media."}
+
+- {id: tch.hed.0019, level: 2, home: tch.hed.0001, label: "Comprehension (Paper 1)", description: "Passage-based questions in Paper 1, shared with CSAT reading comprehension."}
+
+- {id: tch.hed.0020, level: 2, home: tch.hed.0001, label: "Logical Reasoning (Paper 1)", description: "Arguments, deductive and inductive reasoning, analogies, Venn diagrams and Indian logic."}
+- {id: tch.hed.0021, level: 3, home: tch.hed.0020, label: "Indian Logic: Pramanas & Anumana", aliases: ["Pramanas", "Indian Logic"], description: "Sources of valid knowledge and the structure of inference in Indian logic."}
+- {id: tch.hed.0022, level: 3, home: tch.hed.0020, label: "Deductive & Inductive Reasoning", aliases: ["Inductive Reasoning"], description: "Structure of arguments, deduction and induction."}
+
+- {id: tch.hed.0023, level: 2, home: tch.hed.0001, label: "Mathematical Reasoning & Data Interpretation", description: "Number and letter series, codes, relationships, arithmetic aptitude and data interpretation, shared with Quantitative Aptitude."}
+
+- {id: tch.hed.0024, level: 2, home: tch.hed.0001, label: "ICT in Higher Education", description: "ICT terminology, internet, email and e-governance, shared with Computer Knowledge."}
+- {id: tch.hed.0025, level: 3, home: tch.hed.0024, label: "ICT in Higher Education & E-Governance", aliases: ["SWAYAM Prabha", "NDLI"], description: "Digital initiatives in higher education and governance."}
+
+- {id: tch.hed.0026, level: 2, home: tch.hed.0001, label: "People, Development & Environment", description: "Development and environment, pollution, climate, energy, hazards and environmental agreements."}
+- {id: tch.hed.0027, level: 3, home: tch.hed.0026, label: "Development & Environment", aliases: ["MDGs", "Human-Environment Interaction"], description: "Millennium and Sustainable Development Goals and human–environment interaction."}
+

@@ -1,0 +1,31 @@
+# Teaching map: Education Policies & Systems (code edp). Converted from the old teaching graph and checked against TET/KSET/UGC-NET syllabi.
+map: tch
+subject: edp
+nodes:
+
+- id: tch.edp.0001
+  level: 1
+  label: "Education Policies & Systems"
+  aliases: ["Educational Administration"]
+  description: "National and state education policies and laws, curriculum frameworks, and the higher education system."
+  exam_tags: {set: [teaching_school, teaching_higher]}
+  sources: ["knowledge_graph_teaching.json v2.6.0 (converted)"]
+
+- {id: tch.edp.0002, level: 2, home: tch.edp.0001, label: "Education Policies, Acts & Frameworks", description: "NEP 2020, RTE Act, curriculum frameworks, commissions and state law."}
+- {id: tch.edp.0003, level: 3, home: tch.edp.0002, label: "NEP 2020 in Schools", description: "School provisions of NEP 2020: 5+3+3+4, PARAKH and NCF-SE 2023."}
+- {id: tch.edp.0004, level: 3, home: tch.edp.0002, label: "RTE Act Provisions", aliases: ["School Management Committee", "SMC"], description: "Sections, pupil–teacher ratios (30:1 primary, 35:1 upper primary) and School Management Committees."}
+- {id: tch.edp.0005, level: 3, home: tch.edp.0002, label: "National Curriculum Frameworks", aliases: ["NCF 2005", "NCF-SE 2023", "NCF-FS"], description: "NCF 2005, NCF for Foundational Stage (2022) and NCF for School Education (2023)."}
+- {id: tch.edp.0006, level: 3, home: tch.edp.0002, label: "Education Commissions & Earlier Policies", aliases: ["Three-Language Formula"], description: "Radhakrishnan, Mudaliar and Kothari commissions; NPE 1968 and 1986; three-language formula."}
+- {id: tch.edp.0007, level: 3, home: tch.edp.0002, label: "Karnataka Education Act, 1983", aliases: ["Karnataka Education Act"], description: "Classification of institutions, managing committees and government control in Karnataka.", exam_tags: {set: [kartet.p1, kartet.p2, gpstr, hstr, kea.kset.p1]}}
+
+- {id: tch.edp.0008, level: 2, home: tch.edp.0001, label: "Educational Thinkers & Philosophies", aliases: ["Educational Philosophers"], description: "Western and Indian educational thinkers and progressive education."}
+- {id: tch.edp.0009, level: 3, home: tch.edp.0008, label: "Western Educational Thinkers", aliases: ["Progressive Education"], description: "Rousseau, Pestalozzi, Froebel, Dewey and Montessori."}
+- {id: tch.edp.0010, level: 3, home: tch.edp.0008, label: "Indian Educational Thinkers", aliases: ["Nai Talim", "Basic Education"], description: "Gandhi, Tagore, Vivekananda, Aurobindo and Gijubhai Badheka."}
+
+- {id: tch.edp.0011, level: 2, home: tch.edp.0001, label: "Higher Education System", description: "Regulators, history and types of higher education, and value and skill education."}
+- {id: tch.edp.0012, level: 3, home: tch.edp.0011, label: "Regulators & Quality Assurance", aliases: ["Academic Bank of Credits"], description: "UGC, AICTE, NCTE, NAAC, NIRF and the Academic Bank of Credits."}
+- {id: tch.edp.0013, level: 3, home: tch.edp.0011, label: "Ancient Centres of Learning", aliases: ["Nalanda", "Takshashila"], description: "Takshashila, Nalanda, Valabhi and Vikramashila."}
+- {id: tch.edp.0014, level: 3, home: tch.edp.0011, label: "Evolution of Higher Education after Independence", description: "Growth of universities, commissions and policies since 1947."}
+- {id: tch.edp.0015, level: 3, home: tch.edp.0011, label: "Conventional, Open & Distance Learning", aliases: ["Open and Distance Learning", "MOOCs"], description: "Oriental, conventional and non-conventional programmes; open universities and MOOCs."}
+- {id: tch.edp.0016, level: 3, home: tch.edp.0011, label: "Value, Environmental & Skill Education", aliases: ["Value Education"], description: "Value education, environmental education and skill development in higher education."}
+

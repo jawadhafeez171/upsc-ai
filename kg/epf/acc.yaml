@@ -1,0 +1,37 @@
+# EPFO map: General Accounting Principles (code acc).
+map: epf
+subject: acc
+nodes:
+
+- id: epf.acc.0001
+  level: 1
+  label: "General Accounting Principles"
+  aliases: ["Accounting", "Accountancy"]
+  description: "Accounting concepts and standards, the accounting process, final accounts, depreciation and special accounts."
+  exam_tags: {set: [epfo_exams]}
+  sources: ["UPSC EPFO EO/AO and APFC syllabus", "old knowledge_graph.json EPFO subjects (converted)"]
+
+- {id: epf.acc.0002, level: 2, home: epf.acc.0001, label: "Accounting Framework", description: "Nature of accounting, concepts and conventions, and standards."}
+- {id: epf.acc.0003, level: 3, home: epf.acc.0002, label: "Nature & Objectives of Accounting", aliases: ["Book-keeping"], description: "Book-keeping, accounting and users of accounting information."}
+- {id: epf.acc.0004, level: 3, home: epf.acc.0002, label: "Accounting Concepts & Conventions", aliases: ["GAAP"], description: "Going concern, accrual, consistency, prudence, matching and materiality."}
+- {id: epf.acc.0005, level: 3, home: epf.acc.0002, label: "Accounting Standards & Ind AS", aliases: ["Ind AS", "Accounting Standards"], description: "ICAI standards, Ind AS converged with IFRS, and the standard-setting process."}
+
+- {id: epf.acc.0006, level: 2, home: epf.acc.0001, label: "Accounting Process", description: "Double entry, journals, ledgers, subsidiary books, bank reconciliation and trial balance."}
+- {id: epf.acc.0007, level: 3, home: epf.acc.0006, label: "Double Entry System", aliases: ["Double Entry"], description: "Debit and credit rules for personal, real and nominal accounts."}
+- {id: epf.acc.0008, level: 3, home: epf.acc.0006, label: "Journal, Ledger & Subsidiary Books", aliases: ["Cash Book", "Ledger"], description: "Journal, ledger posting, cash book and other subsidiary books."}
+- {id: epf.acc.0009, level: 3, home: epf.acc.0006, label: "Bank Reconciliation Statement", aliases: ["BRS"], description: "Reconciling cash book and pass book balances."}
+- {id: epf.acc.0010, level: 3, home: epf.acc.0006, label: "Trial Balance & Rectification of Errors", aliases: ["Suspense Account"], description: "Trial balance, types of errors, suspense account and rectification."}
+
+- {id: epf.acc.0011, level: 2, home: epf.acc.0001, label: "Final Accounts & Adjustments", description: "Capital and revenue items, depreciation, inventory and financial statements."}
+- {id: epf.acc.0012, level: 3, home: epf.acc.0011, label: "Capital & Revenue Items", aliases: ["Deferred Revenue Expenditure"], description: "Capital and revenue expenditure and receipts, and deferred revenue expenditure."}
+- {id: epf.acc.0013, level: 3, home: epf.acc.0011, label: "Depreciation, Provisions & Reserves", aliases: ["Depreciation"], description: "Methods of depreciation and difference between provisions and reserves."}
+- {id: epf.acc.0014, level: 3, home: epf.acc.0011, label: "Valuation of Inventories", aliases: ["FIFO", "Inventory Valuation"], description: "FIFO, weighted average and the lower of cost or net realisable value."}
+- {id: epf.acc.0015, level: 3, home: epf.acc.0011, label: "Final Accounts", aliases: ["Balance Sheet", "Profit and Loss Account"], description: "Trading account, profit and loss account and balance sheet with adjustments."}
+- {id: epf.acc.0016, level: 3, home: epf.acc.0011, label: "Accounts of Non-Profit Organisations", aliases: ["Receipts and Payments Account"], description: "Receipts and payments account, and income and expenditure account."}
+
+- {id: epf.acc.0017, level: 2, home: epf.acc.0001, label: "Special Accounts", description: "Bills of exchange, consignment, joint ventures, partnership and company accounts."}
+- {id: epf.acc.0018, level: 3, home: epf.acc.0017, label: "Bills of Exchange & Promissory Notes", aliases: ["Negotiable Instruments"], description: "Negotiable instruments and their accounting."}
+- {id: epf.acc.0019, level: 3, home: epf.acc.0017, label: "Consignment & Joint Ventures", aliases: ["Consignment"], description: "Accounting for consignments and joint ventures."}
+- {id: epf.acc.0020, level: 3, home: epf.acc.0017, label: "Partnership Accounts", aliases: ["Goodwill"], description: "Capital accounts, admission, retirement and dissolution of partners; goodwill."}
+- {id: epf.acc.0021, level: 3, home: epf.acc.0017, label: "Company Accounts & Share Capital", aliases: ["Share Capital", "Debentures"], description: "Issue, forfeiture and reissue of shares, and debentures."}
+

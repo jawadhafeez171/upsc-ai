@@ -1,0 +1,49 @@
+# Entities for Environment – Biodiversity & Conservation. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.3101, level: 5, entity_type: concept, home: gsp.env.0008, label: "Biodiversity Hotspots", aliases: ["Hotspots"], description: "Regions rich in endemic species and under threat; India has parts of four."}
+- {id: ent.con.3102, level: 5, entity_type: concept, home: gsp.env.0008, label: "Hotspots in India", description: "Himalaya, Indo-Burma, Western Ghats–Sri Lanka and Sundaland (Nicobar Islands)."}
+- {id: ent.con.3103, level: 5, entity_type: concept, home: gsp.env.0008, label: "Megadiverse Countries", description: "Countries holding most of the world's species; India is one of them."}
+- {id: ent.con.3104, level: 5, entity_type: concept, home: gsp.env.0008, label: "Endemism", description: "Species found only in one region."}
+- {id: ent.con.3105, level: 5, entity_type: concept, home: gsp.env.0008, label: "Biogeographic Zones of India", description: "Ten zones, from the Trans-Himalaya to the islands."}
+- {id: ent.con.3106, level: 5, entity_type: concept, home: gsp.env.0008, label: "Alpha, Beta and Gamma Diversity", description: "Diversity within a habitat, between habitats and across a region."}
+- {id: ent.con.3107, level: 5, entity_type: concept, home: gsp.env.0009, label: "National Parks and Wildlife Sanctuaries", description: "Protected areas under the Wildlife (Protection) Act, 1972; national parks are more strictly protected.", also_in: [gsp.map.0012]}
+- {id: ent.con.3108, level: 5, entity_type: concept, home: gsp.env.0009, label: "Conservation and Community Reserves", description: "Protected-area categories added by the 2002 amendment of the Wildlife Act."}
+- {id: ent.con.3109, level: 5, entity_type: concept, home: gsp.env.0009, label: "Tiger Reserves", description: "Notified by states under Section 38V of the Wildlife (Protection) Act on the NTCA's recommendation; core and buffer zones.", also_in: [gsp.map.0012]}
+- {id: ent.con.3110, level: 5, entity_type: concept, home: gsp.env.0009, label: "Biosphere Reserve (Concept and Zones)", aliases: ["MAB", "Man and the Biosphere"], description: "Areas with core, buffer and transition zones designated by India; several are in UNESCO's World Network under the Man and the Biosphere programme.", also_in: [gsp.map.0014]}
+- {id: ent.con.3111, level: 5, entity_type: concept, home: gsp.env.0009, label: "Eco-Sensitive Zones", aliases: ["ESZ"], description: "Buffer zones around protected areas."}
+- {id: ent.con.3112, level: 5, entity_type: concept, home: gsp.env.0009, label: "Sacred Groves", aliases: ["Devarakadu"], description: "Community-protected forest patches, such as devarakadu in Karnataka.", also_in: [gsp.env.0038]}
+- {id: ent.con.3113, level: 5, entity_type: concept, home: gsp.env.0010, label: "Botanical Gardens and Zoos", description: "Ex-situ conservation of plants and animals."}
+- {id: ent.con.3114, level: 5, entity_type: concept, home: gsp.env.0010, label: "Gene and Seed Banks", aliases: ["Svalbard Global Seed Vault"], description: "Storage of genetic material; Svalbard Global Seed Vault."}
+- {id: ent.con.3115, level: 5, entity_type: concept, home: gsp.env.0010, label: "Cryopreservation", description: "Preservation of genetic material at very low temperatures."}
+- {id: ent.con.3116, level: 5, entity_type: concept, home: gsp.env.0011, label: "IUCN Red List Categories", description: "Extinct, Extinct in the Wild, Critically Endangered, Endangered, Vulnerable, Near Threatened, Least Concern."}
+- {id: ent.spc.3001, level: 5, entity_type: species, home: gsp.env.0011, label: "Bengal Tiger", aliases: ["Tiger"], description: "Endangered; India holds most of the world's wild tigers.", also_in: [gsp.env.0012]}
+- {id: ent.spc.3002, level: 5, entity_type: species, home: gsp.env.0011, label: "Asiatic Lion", description: "Found in the wild only in and around Gir, Gujarat.", also_in: [gsp.map.0012]}
+- {id: ent.spc.3003, level: 5, entity_type: species, home: gsp.env.0011, label: "Great Indian Bustard", aliases: ["GIB"], description: "Critically Endangered; mainly in Rajasthan."}
+- {id: ent.spc.3004, level: 5, entity_type: species, home: gsp.env.0011, label: "One-Horned Rhinoceros", aliases: ["Indian Rhinoceros"], description: "Vulnerable; stronghold in Kaziranga."}
+- {id: ent.spc.3005, level: 5, entity_type: species, home: gsp.env.0011, label: "Snow Leopard", description: "Vulnerable; high Himalaya."}
+- {id: ent.spc.3006, level: 5, entity_type: species, home: gsp.env.0011, label: "Gangetic River Dolphin", aliases: ["Ganges River Dolphin"], description: "Endangered; India's national aquatic animal."}
+- {id: ent.spc.3007, level: 5, entity_type: species, home: gsp.env.0011, label: "Gharial", description: "Critically Endangered; Chambal is a stronghold."}
+- {id: ent.spc.3008, level: 5, entity_type: species, home: gsp.env.0011, label: "Olive Ridley Turtle", aliases: ["Arribada"], description: "Vulnerable; mass nesting (arribada) at Gahirmatha and Rushikulya, Odisha."}
+- {id: ent.spc.3009, level: 5, entity_type: species, home: gsp.env.0011, label: "Nilgiri Tahr", description: "Endangered; endemic to the Western Ghats."}
+- {id: ent.spc.3010, level: 5, entity_type: species, home: gsp.env.0011, label: "Lion-Tailed Macaque", description: "Endangered; endemic to the Western Ghats.", also_in: [gsp.env.0038]}
+- {id: ent.spc.3011, level: 5, entity_type: species, home: gsp.env.0011, label: "Asian Elephant", description: "Endangered.", also_in: [gsp.env.0012]}
+- {id: ent.spc.3012, level: 5, entity_type: species, home: gsp.env.0011, label: "Red Panda", description: "Endangered; eastern Himalaya."}
+- {id: ent.spc.3013, level: 5, entity_type: species, home: gsp.env.0011, label: "Sangai", description: "Endangered brow-antlered deer of Keibul Lamjao, Manipur."}
+- {id: ent.spc.3014, level: 5, entity_type: species, home: gsp.env.0011, label: "Jerdon's Courser", description: "Critically Endangered bird of Andhra Pradesh."}
+- {id: ent.spc.3015, level: 5, entity_type: species, home: gsp.env.0011, label: "White-Rumped Vulture", description: "Critically Endangered; declined due to diclofenac."}
+- {id: ent.spc.3016, level: 5, entity_type: species, home: gsp.env.0011, label: "Indian Pangolin", description: "Endangered; heavily trafficked."}
+- {id: ent.spc.3017, level: 5, entity_type: species, home: gsp.env.0011, label: "Dugong", aliases: ["Sea Cow"], description: "Vulnerable marine mammal of the Gulf of Mannar and Andamans."}
+- {id: ent.spc.3018, level: 5, entity_type: species, home: gsp.env.0011, label: "Hangul", aliases: ["Kashmir Stag"], description: "Kashmir stag of Dachigam."}
+- {id: ent.scm.3001, level: 5, entity_type: scheme, home: gsp.env.0012, label: "Project Tiger", description: "Launched in 1973; now run by the NTCA."}
+- {id: ent.scm.3002, level: 5, entity_type: scheme, home: gsp.env.0012, label: "Project Elephant", description: "Launched in 1992."}
+- {id: ent.scm.3003, level: 5, entity_type: scheme, home: gsp.env.0012, label: "Project Cheetah", description: "Reintroduction of cheetahs to Kuno National Park from 2022."}
+- {id: ent.scm.3004, level: 5, entity_type: scheme, home: gsp.env.0012, label: "Crocodile Conservation Project", description: "Launched in 1975."}
+- {id: ent.scm.3005, level: 5, entity_type: scheme, home: gsp.env.0012, label: "Vulture Action Plan", description: "Plan for vulture conservation and a ban on veterinary diclofenac."}
+- {id: ent.scm.3006, level: 5, entity_type: scheme, home: gsp.env.0012, label: "Project Snow Leopard", description: "Programme for high-altitude conservation."}
+- {id: ent.scm.3007, level: 5, entity_type: scheme, home: gsp.env.0012, label: "Project Dolphin", description: "Programme for river and marine dolphins."}
+- {id: ent.con.3117, level: 5, entity_type: concept, home: gsp.env.0013, label: "Lantana camara", aliases: ["Lantana"], description: "Invasive shrub in Indian forests."}
+- {id: ent.con.3118, level: 5, entity_type: concept, home: gsp.env.0013, label: "Prosopis juliflora", aliases: ["Vilayati Babul"], description: "Invasive tree in dry regions."}
+- {id: ent.con.3119, level: 5, entity_type: concept, home: gsp.env.0013, label: "Water Hyacinth", aliases: ["Eichhornia"], description: "Invasive aquatic plant."}
+- {id: ent.con.3120, level: 5, entity_type: concept, home: gsp.env.0013, label: "African Catfish", aliases: ["Thai Magur"], description: "Invasive fish banned in India."}

@@ -1,0 +1,28 @@
+# Teaching map: Inclusive Education & Special Needs (code inc). Converted from the old teaching graph and checked against TET/KSET/UGC-NET syllabi.
+map: tch
+subject: inc
+nodes:
+
+- id: tch.inc.0001
+  level: 1
+  label: "Inclusive Education & Special Needs"
+  aliases: ["Inclusive Education", "CWSN", "Special Education"]
+  description: "Learning disabilities, gifted and disadvantaged learners, and laws, plans and assistive technology for inclusion."
+  exam_tags: {set: [teaching_school, teaching_higher]}
+  sources: ["knowledge_graph_teaching.json v2.6.0 (converted)"]
+
+- {id: tch.inc.0002, level: 2, home: tch.inc.0001, label: "Learning Disabilities & Neurodevelopmental Needs", description: "Specific learning disabilities, ADHD and autism."}
+- {id: tch.inc.0003, level: 3, home: tch.inc.0002, label: "Specific Learning Disabilities", aliases: ["Dyslexia", "Dyscalculia", "Dysgraphia"], description: "Dyslexia, dyscalculia, dysgraphia and dyspraxia."}
+- {id: tch.inc.0004, level: 3, home: tch.inc.0002, label: "ADHD", aliases: ["Attention Deficit Hyperactivity Disorder"], description: "Attention deficit hyperactivity disorder and behavioural support."}
+- {id: tch.inc.0005, level: 3, home: tch.inc.0002, label: "Autism Spectrum Disorder", aliases: ["ASD", "Autism"], description: "Communication and sensory needs of autistic learners."}
+
+- {id: tch.inc.0006, level: 2, home: tch.inc.0001, label: "Gifted & Disadvantaged Learners", description: "Gifted, first-generation and disadvantaged learners, and gender in classrooms."}
+- {id: tch.inc.0007, level: 3, home: tch.inc.0006, label: "Gifted & Talented Learners", aliases: ["Gifted Children"], description: "Identification, enrichment and acceleration."}
+- {id: tch.inc.0008, level: 3, home: tch.inc.0006, label: "Disadvantaged Learners & SEDGs", aliases: ["SEDGs", "First Generation Learners"], description: "First-generation learners and socio-economically disadvantaged groups."}
+- {id: tch.inc.0009, level: 3, home: tch.inc.0006, label: "Gender & Inclusive Classrooms", aliases: ["Gender Sensitisation"], description: "Gender stereotypes in textbooks and inclusive classroom culture."}
+
+- {id: tch.inc.0010, level: 2, home: tch.inc.0001, label: "Laws, Plans & Assistive Technology", description: "Disability law, individual plans, universal design and assistive devices."}
+- {id: tch.inc.0011, level: 3, home: tch.inc.0010, label: "Disability Laws for Education", aliases: ["RPwD Act and Education"], description: "RPwD Act, 2016 and inclusive education provisions."}
+- {id: tch.inc.0012, level: 3, home: tch.inc.0010, label: "IEP & Universal Design for Learning", aliases: ["IEP", "UDL"], description: "Individualised education plans and universal design."}
+- {id: tch.inc.0013, level: 3, home: tch.inc.0010, label: "Assistive Technologies", aliases: ["Braille", "Screen Readers"], description: "Braille, screen readers, AAC and hearing aids."}
+

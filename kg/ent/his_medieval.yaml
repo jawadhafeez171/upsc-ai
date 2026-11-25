@@ -1,0 +1,137 @@
+# Entities for History – Medieval India. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.0201, level: 5, entity_type: concept, home: gsp.his.0066, label: "Palas", description: "Bengal dynasty founded by Gopala; patrons of Buddhism."}
+- {id: ent.per.0201, level: 5, entity_type: person, home: gsp.his.0066, label: "Dharmapala", description: "Pala king who founded Vikramashila university."}
+- {id: ent.con.0202, level: 5, entity_type: concept, home: gsp.his.0066, label: "Gurjara-Pratiharas", description: "Dynasty that resisted the Arabs; party to the tripartite struggle."}
+- {id: ent.per.0202, level: 5, entity_type: person, home: gsp.his.0066, label: "Mihira Bhoja", description: "Pratihara king of Kannauj."}
+- {id: ent.sit.0201, level: 5, entity_type: site, home: gsp.his.0066, label: "Kannauj", description: "City contested in the tripartite struggle."}
+- {id: ent.per.0203, level: 5, entity_type: person, home: gsp.his.0067, label: "Prithviraj Chauhan", description: "Chauhan king who won the First and lost the Second Battle of Tarain."}
+- {id: ent.txt.0201, level: 5, entity_type: text, home: gsp.his.0067, label: "Prithviraj Raso", description: "Poem on Prithviraj Chauhan attributed to Chand Bardai."}
+- {id: ent.con.0203, level: 5, entity_type: concept, home: gsp.his.0067, label: "Agnikula Theory", description: "Legend of the fire-born origin of four Rajput clans."}
+- {id: ent.per.0204, level: 5, entity_type: person, home: gsp.his.0067, label: "Bhoja Paramara", aliases: ["Raja Bhoja"], description: "Paramara king of Dhar, a patron of learning."}
+- {id: ent.evt.0201, level: 5, entity_type: event, home: gsp.his.0068, label: "Arab Conquest of Sind", description: "712 CE, by Muhammad bin Qasim."}
+- {id: ent.per.0205, level: 5, entity_type: person, home: gsp.his.0068, label: "Mahmud of Ghazni", description: "Raided India 17 times, including Somnath (1025)."}
+- {id: ent.per.0206, level: 5, entity_type: person, home: gsp.his.0068, label: "Muhammad Ghori", description: "Ghurid ruler who founded Turkish rule in north India."}
+- {id: ent.evt.0202, level: 5, entity_type: event, home: gsp.his.0068, label: "First Battle of Tarain", description: "1191; Prithviraj Chauhan defeated Muhammad Ghori."}
+- {id: ent.evt.0203, level: 5, entity_type: event, home: gsp.his.0068, label: "Second Battle of Tarain", description: "1192; Muhammad Ghori defeated Prithviraj Chauhan."}
+- {id: ent.per.0207, level: 5, entity_type: person, home: gsp.his.0070, label: "Qutbuddin Aibak", aliases: ["Lakh Baksh"], description: "Founder of the Delhi Sultanate (1206); began the Qutub Minar."}
+- {id: ent.per.0208, level: 5, entity_type: person, home: gsp.his.0070, label: "Iltutmish", description: "Consolidated the Sultanate; introduced the silver tanka and copper jital; organised the Chahalgani."}
+- {id: ent.per.0209, level: 5, entity_type: person, home: gsp.his.0070, label: "Razia Sultan", description: "Only woman ruler of the Delhi Sultanate."}
+- {id: ent.per.0210, level: 5, entity_type: person, home: gsp.his.0070, label: "Balban", description: "Sultan who enforced sijda and paibos and broke the Chahalgani."}
+- {id: ent.con.0204, level: 5, entity_type: concept, home: gsp.his.0070, label: "Chahalgani", aliases: ["Turkan-i-Chahalgani"], description: "Group of forty Turkish nobles."}
+- {id: ent.per.0211, level: 5, entity_type: person, home: gsp.his.0071, label: "Jalaluddin Khalji", description: "Founder of the Khalji dynasty (1290)."}
+- {id: ent.per.0212, level: 5, entity_type: person, home: gsp.his.0071, label: "Alauddin Khalji", description: "Sultan known for market reforms, dagh and huliya, and southern campaigns."}
+- {id: ent.con.0205, level: 5, entity_type: concept, home: gsp.his.0071, label: "Market Reforms of Alauddin", description: "Price control and separate markets in Delhi."}
+- {id: ent.per.0213, level: 5, entity_type: person, home: gsp.his.0071, label: "Malik Kafur", description: "Alauddin's general who led campaigns into the Deccan and south."}
+- {id: ent.per.0214, level: 5, entity_type: person, home: gsp.his.0071, label: "Amir Khusrau", aliases: ["Tuti-i-Hind"], description: "Poet and musician at the Sultanate court, called the Parrot of India.", also_in: [gsp.art.0031]}
+- {id: ent.per.0215, level: 5, entity_type: person, home: gsp.his.0072, label: "Ghiyasuddin Tughlaq", description: "Founder of the Tughlaq dynasty (1320)."}
+- {id: ent.per.0216, level: 5, entity_type: person, home: gsp.his.0072, label: "Muhammad bin Tughlaq", description: "Sultan known for shifting the capital to Daulatabad and introducing token currency."}
+- {id: ent.per.0217, level: 5, entity_type: person, home: gsp.his.0072, label: "Firuz Shah Tughlaq", description: "Sultan known for canals, new towns and welfare departments."}
+- {id: ent.per.0218, level: 5, entity_type: person, home: gsp.his.0072, label: "Ibn Battuta", description: "Moroccan traveller who served as qazi under Muhammad bin Tughlaq; wrote the Rihla."}
+- {id: ent.evt.0204, level: 5, entity_type: event, home: gsp.his.0072, label: "Timur's Invasion", description: "1398; sack of Delhi."}
+- {id: ent.per.0219, level: 5, entity_type: person, home: gsp.his.0073, label: "Khizr Khan", description: "Founder of the Sayyid dynasty (1414)."}
+- {id: ent.per.0220, level: 5, entity_type: person, home: gsp.his.0073, label: "Bahlul Lodi", description: "Founder of the Lodi dynasty (1451)."}
+- {id: ent.per.0221, level: 5, entity_type: person, home: gsp.his.0073, label: "Sikandar Lodi", description: "Lodi sultan who founded Agra."}
+- {id: ent.per.0222, level: 5, entity_type: person, home: gsp.his.0073, label: "Ibrahim Lodi", description: "Last Lodi sultan, defeated by Babur."}
+- {id: ent.evt.0205, level: 5, entity_type: event, home: gsp.his.0073, label: "First Battle of Panipat", description: "1526; Babur defeated Ibrahim Lodi.", also_in: [gsp.his.0086]}
+- {id: ent.con.0206, level: 5, entity_type: concept, home: gsp.his.0074, label: "Iqta System", description: "Assignment of land revenue to nobles in return for service."}
+- {id: ent.con.0207, level: 5, entity_type: concept, home: gsp.his.0074, label: "Diwan-i-Arz", description: "Military department of the Sultanate."}
+- {id: ent.con.0208, level: 5, entity_type: concept, home: gsp.his.0074, label: "Jizya", description: "Tax on non-Muslims."}
+- {id: ent.con.0209, level: 5, entity_type: concept, home: gsp.his.0074, label: "Tanka and Jital", description: "Silver and copper coins of the Sultanate."}
+- {id: ent.per.0223, level: 5, entity_type: person, home: gsp.his.0076, label: "Harihara I and Bukka", description: "Founders of Vijayanagara (1336) and the Sangama dynasty."}
+- {id: ent.per.0224, level: 5, entity_type: person, home: gsp.his.0076, label: "Deva Raya II", description: "Sangama king in whose reign Abdur Razzaq visited."}
+- {id: ent.per.0225, level: 5, entity_type: person, home: gsp.his.0076, label: "Saluva Narasimha", description: "Founder of the Saluva dynasty."}
+- {id: ent.per.0226, level: 5, entity_type: person, home: gsp.his.0079, label: "Aliya Rama Raya", aliases: ["Rama Raya"], description: "Regent of Vijayanagara, killed at Talikota."}
+- {id: ent.txt.0202, level: 5, entity_type: text, home: gsp.his.0077, label: "Amuktamalyada", description: "Telugu work by Krishnadevaraya."}
+- {id: ent.con.0210, level: 5, entity_type: concept, home: gsp.his.0077, label: "Ashtadiggajas", description: "Eight Telugu poets at Krishnadevaraya's court, including Allasani Peddana."}
+- {id: ent.per.0227, level: 5, entity_type: person, home: gsp.his.0077, label: "Tenali Ramakrishna", aliases: ["Tenali Rama"], description: "Poet at Krishnadevaraya's court."}
+- {id: ent.per.0228, level: 5, entity_type: person, home: gsp.his.0077, label: "Domingo Paes", description: "Portuguese traveller who visited during Krishnadevaraya's reign."}
+- {id: ent.con.0211, level: 5, entity_type: concept, home: gsp.his.0078, label: "Nayankara System", description: "Military chiefs (nayakas) assigned territory in return for service."}
+- {id: ent.con.0212, level: 5, entity_type: concept, home: gsp.his.0078, label: "Ayagar System", description: "Village administration by hereditary officials."}
+- {id: ent.per.0229, level: 5, entity_type: person, home: gsp.his.0078, label: "Abdur Razzaq", description: "Persian envoy who visited Vijayanagara under Deva Raya II."}
+- {id: ent.per.0230, level: 5, entity_type: person, home: gsp.his.0078, label: "Niccolò de Conti", description: "Italian traveller who visited Vijayanagara under Deva Raya I."}
+- {id: ent.per.0231, level: 5, entity_type: person, home: gsp.his.0078, label: "Fernão Nuniz", description: "Portuguese horse trader who wrote on Vijayanagara."}
+- {id: ent.evt.0206, level: 5, entity_type: event, home: gsp.his.0079, label: "Battle of Talikota", aliases: ["Battle of Rakkasa-Tangadi"], description: "1565; the Deccan Sultanates defeated Vijayanagara."}
+- {id: ent.per.0232, level: 5, entity_type: person, home: gsp.his.0080, label: "Alauddin Hasan Bahman Shah", description: "Founder of the Bahmani kingdom (1347) with its capital at Gulbarga."}
+- {id: ent.per.0233, level: 5, entity_type: person, home: gsp.his.0080, label: "Mahmud Gawan", description: "Bahmani minister who built a madrasa at Bidar."}
+- {id: ent.sit.0202, level: 5, entity_type: site, home: gsp.his.0080, label: "Gulbarga", aliases: ["Kalaburagi"], description: "First Bahmani capital."}
+- {id: ent.sit.0203, level: 5, entity_type: site, home: gsp.his.0080, label: "Bidar", description: "Later Bahmani capital."}
+- {id: ent.con.0213, level: 5, entity_type: concept, home: gsp.his.0080, label: "Five Deccan Sultanates", description: "Bijapur, Golconda, Ahmednagar, Berar and Bidar."}
+- {id: ent.con.0214, level: 5, entity_type: concept, home: gsp.his.0082, label: "Alvars", description: "Twelve Tamil Vaishnava saints; Andal is the only woman among them."}
+- {id: ent.con.0215, level: 5, entity_type: concept, home: gsp.his.0082, label: "Nayanars", description: "Sixty-three Tamil Shaiva saints."}
+- {id: ent.per.0234, level: 5, entity_type: person, home: gsp.his.0082, label: "Adi Shankaracharya", description: "Philosopher of Advaita; founded four mathas.", also_in: [gsp.art.0040]}
+- {id: ent.per.0235, level: 5, entity_type: person, home: gsp.his.0082, label: "Ramanuja", description: "Philosopher of Vishishtadvaita."}
+- {id: ent.per.0236, level: 5, entity_type: person, home: gsp.his.0082, label: "Madhvacharya", description: "Philosopher of Dvaita, based at Udupi.", also_in: [gsp.his.0197]}
+- {id: ent.txt.0203, level: 5, entity_type: text, home: gsp.his.0082, label: "Nalayira Divya Prabandham", description: "Collection of Alvar hymns."}
+- {id: ent.per.0237, level: 5, entity_type: person, home: gsp.his.0083, label: "Ramananda", description: "Bhakti saint who preached in Hindi to all castes."}
+- {id: ent.per.0238, level: 5, entity_type: person, home: gsp.his.0083, label: "Kabir", description: "Nirguna Bhakti poet; his verses are in the Bijak."}
+- {id: ent.per.0239, level: 5, entity_type: person, home: gsp.his.0083, label: "Guru Nanak", description: "Founder of Sikhism (1469–1539)."}
+- {id: ent.per.0240, level: 5, entity_type: person, home: gsp.his.0083, label: "Mirabai", description: "Rajput princess and devotee of Krishna."}
+- {id: ent.per.0241, level: 5, entity_type: person, home: gsp.his.0083, label: "Tulsidas", description: "Author of the Ramcharitmanas."}
+- {id: ent.per.0242, level: 5, entity_type: person, home: gsp.his.0083, label: "Surdas", description: "Krishna devotee and poet of the Sursagar."}
+- {id: ent.per.0243, level: 5, entity_type: person, home: gsp.his.0083, label: "Chaitanya Mahaprabhu", description: "Founder of Gaudiya Vaishnavism in Bengal."}
+- {id: ent.per.0244, level: 5, entity_type: person, home: gsp.his.0083, label: "Namdev", description: "Marathi Bhakti saint."}
+- {id: ent.per.0245, level: 5, entity_type: person, home: gsp.his.0083, label: "Dnyaneshwar", aliases: ["Jnaneshwar"], description: "Marathi saint; wrote the Dnyaneshwari."}
+- {id: ent.per.0246, level: 5, entity_type: person, home: gsp.his.0083, label: "Tukaram", description: "Marathi saint-poet of the Warkari tradition."}
+- {id: ent.per.0247, level: 5, entity_type: person, home: gsp.his.0083, label: "Shankardev", description: "Assamese saint who founded Ekasarana Dharma and the namghar."}
+- {id: ent.per.0248, level: 5, entity_type: person, home: gsp.his.0083, label: "Vallabhacharya", description: "Founder of the Pushtimarg."}
+- {id: ent.con.0216, level: 5, entity_type: concept, home: gsp.his.0084, label: "Chishti Silsila", description: "Sufi order introduced in India by Moinuddin Chishti."}
+- {id: ent.per.0249, level: 5, entity_type: person, home: gsp.his.0084, label: "Moinuddin Chishti", description: "Sufi saint of Ajmer."}
+- {id: ent.per.0250, level: 5, entity_type: person, home: gsp.his.0084, label: "Nizamuddin Auliya", description: "Chishti saint of Delhi."}
+- {id: ent.con.0217, level: 5, entity_type: concept, home: gsp.his.0084, label: "Suhrawardi Silsila", description: "Sufi order centred at Multan."}
+- {id: ent.con.0218, level: 5, entity_type: concept, home: gsp.his.0084, label: "Naqshbandi Silsila", description: "Orthodox Sufi order; Sheikh Ahmad Sirhindi."}
+- {id: ent.con.0219, level: 5, entity_type: concept, home: gsp.his.0084, label: "Khanqah", description: "Sufi hospice."}
+- {id: ent.con.0220, level: 5, entity_type: concept, home: gsp.his.0084, label: "Sama", description: "Sufi devotional music."}
+- {id: ent.per.0251, level: 5, entity_type: person, home: gsp.his.0086, label: "Babur", description: "Founder of the Mughal empire."}
+- {id: ent.txt.0204, level: 5, entity_type: text, home: gsp.his.0086, label: "Baburnama", aliases: ["Tuzuk-i-Baburi"], description: "Babur's memoirs, written in Turki."}
+- {id: ent.evt.0207, level: 5, entity_type: event, home: gsp.his.0086, label: "Battle of Khanwa", description: "1527; Babur defeated Rana Sanga."}
+- {id: ent.evt.0208, level: 5, entity_type: event, home: gsp.his.0086, label: "Battle of Ghaghra", description: "1529; Babur defeated the Afghans."}
+- {id: ent.per.0252, level: 5, entity_type: person, home: gsp.his.0086, label: "Humayun", description: "Second Mughal emperor; lost his throne to Sher Shah and regained it in 1555."}
+- {id: ent.evt.0209, level: 5, entity_type: event, home: gsp.his.0086, label: "Battle of Chausa", description: "1539; Sher Shah defeated Humayun."}
+- {id: ent.evt.0210, level: 5, entity_type: event, home: gsp.his.0086, label: "Battle of Kannauj", aliases: ["Battle of Bilgram"], description: "1540; Sher Shah defeated Humayun."}
+- {id: ent.txt.0205, level: 5, entity_type: text, home: gsp.his.0086, label: "Humayun-nama", description: "Account of Humayun by Gulbadan Begum."}
+- {id: ent.per.0253, level: 5, entity_type: person, home: gsp.his.0087, label: "Sher Shah Suri", description: "Founder of the Sur empire; administrative reformer."}
+- {id: ent.con.0221, level: 5, entity_type: concept, home: gsp.his.0087, label: "Rupiya", description: "Silver coin introduced by Sher Shah."}
+- {id: ent.con.0222, level: 5, entity_type: concept, home: gsp.his.0087, label: "Grand Trunk Road", aliases: ["Sadak-e-Azam"], description: "Highway rebuilt by Sher Shah."}
+- {id: ent.con.0223, level: 5, entity_type: concept, home: gsp.his.0087, label: "Patta and Kabuliyat", description: "Title deed and acceptance deed in Sher Shah's revenue system."}
+- {id: ent.evt.0211, level: 5, entity_type: event, home: gsp.his.0088, label: "Second Battle of Panipat", description: "1556; Akbar's forces defeated Hemu."}
+- {id: ent.per.0254, level: 5, entity_type: person, home: gsp.his.0088, label: "Bairam Khan", description: "Akbar's regent."}
+- {id: ent.evt.0212, level: 5, entity_type: event, home: gsp.his.0088, label: "Battle of Haldighati", description: "1576; Mughals against Maharana Pratap."}
+- {id: ent.con.0224, level: 5, entity_type: concept, home: gsp.his.0088, label: "Sulh-i-Kul", description: "Akbar's policy of universal peace."}
+- {id: ent.con.0225, level: 5, entity_type: concept, home: gsp.his.0088, label: "Din-i-Ilahi", aliases: ["Tauhid-i-Ilahi"], description: "Akbar's order of discipleship (1582)."}
+- {id: ent.con.0226, level: 5, entity_type: concept, home: gsp.his.0088, label: "Ibadat Khana", description: "House of worship at Fatehpur Sikri for religious debates."}
+- {id: ent.con.0227, level: 5, entity_type: concept, home: gsp.his.0088, label: "Mahzar", description: "1579 declaration giving Akbar authority in religious disputes."}
+- {id: ent.per.0255, level: 5, entity_type: person, home: gsp.his.0088, label: "Abul Fazl", description: "Author of the Akbarnama and Ain-i-Akbari."}
+- {id: ent.txt.0206, level: 5, entity_type: text, home: gsp.his.0088, label: "Ain-i-Akbari", description: "Account of Akbar's administration by Abul Fazl."}
+- {id: ent.per.0256, level: 5, entity_type: person, home: gsp.his.0088, label: "Raja Todar Mal", description: "Akbar's revenue minister; developed the zabti system."}
+- {id: ent.con.0228, level: 5, entity_type: concept, home: gsp.his.0088, label: "Navaratnas", description: "Nine notable members of Akbar's court."}
+- {id: ent.per.0257, level: 5, entity_type: person, home: gsp.his.0089, label: "Nur Jahan", description: "Wife of Jahangir, influential in state affairs."}
+- {id: ent.per.0258, level: 5, entity_type: person, home: gsp.his.0089, label: "Thomas Roe", description: "English ambassador at Jahangir's court."}
+- {id: ent.con.0229, level: 5, entity_type: concept, home: gsp.his.0089, label: "Chain of Justice", description: "Jahangir's golden chain for petitioners."}
+- {id: ent.per.0259, level: 5, entity_type: person, home: gsp.his.0089, label: "Shah Jahan", description: "Mughal emperor (1628–1658)."}
+- {id: ent.per.0260, level: 5, entity_type: person, home: gsp.his.0089, label: "Dara Shikoh", description: "Son of Shah Jahan; translated Upanishads into Persian (Sirr-i-Akbar)."}
+- {id: ent.evt.0213, level: 5, entity_type: event, home: gsp.his.0089, label: "Mughal War of Succession (1657–58)", description: "Contest among Shah Jahan's sons won by Aurangzeb."}
+- {id: ent.per.0261, level: 5, entity_type: person, home: gsp.his.0090, label: "Aurangzeb", description: "Mughal emperor (1658–1707); reimposed jizya in 1679."}
+- {id: ent.per.0262, level: 5, entity_type: person, home: gsp.his.0090, label: "Guru Tegh Bahadur", description: "Ninth Sikh Guru, executed in 1675."}
+- {id: ent.evt.0214, level: 5, entity_type: event, home: gsp.his.0090, label: "Nadir Shah's Invasion", description: "1739; sack of Delhi and removal of the Peacock Throne."}
+- {id: ent.per.0263, level: 5, entity_type: person, home: gsp.his.0090, label: "Bahadur Shah I", description: "Aurangzeb's successor."}
+- {id: ent.con.0230, level: 5, entity_type: concept, home: gsp.his.0091, label: "Mansabdari System", description: "Ranking of officials by zat and sawar."}
+- {id: ent.con.0231, level: 5, entity_type: concept, home: gsp.his.0091, label: "Jagirdari System", description: "Assignment of revenue from land (jagir) in lieu of salary."}
+- {id: ent.con.0232, level: 5, entity_type: concept, home: gsp.his.0091, label: "Zabti System", aliases: ["Dahsala"], description: "Revenue assessment based on measurement."}
+- {id: ent.per.0264, level: 5, entity_type: person, home: gsp.his.0093, label: "Shivaji", aliases: ["Chhatrapati Shivaji"], description: "Founder of the Maratha state; crowned at Raigad in 1674."}
+- {id: ent.con.0233, level: 5, entity_type: concept, home: gsp.his.0093, label: "Ashtapradhan", description: "Shivaji's council of eight ministers."}
+- {id: ent.con.0234, level: 5, entity_type: concept, home: gsp.his.0093, label: "Chauth and Sardeshmukhi", description: "Maratha levies of one-fourth and one-tenth of revenue."}
+- {id: ent.evt.0215, level: 5, entity_type: event, home: gsp.his.0093, label: "Treaty of Purandar", description: "1665; Shivaji and Jai Singh."}
+- {id: ent.per.0265, level: 5, entity_type: person, home: gsp.his.0094, label: "Balaji Vishwanath", description: "First Peshwa (1713)."}
+- {id: ent.per.0266, level: 5, entity_type: person, home: gsp.his.0094, label: "Baji Rao I", description: "Peshwa who expanded Maratha power north."}
+- {id: ent.per.0267, level: 5, entity_type: person, home: gsp.his.0094, label: "Balaji Baji Rao", aliases: ["Nana Saheb Peshwa"], description: "Peshwa at the time of the Third Battle of Panipat."}
+- {id: ent.evt.0216, level: 5, entity_type: event, home: gsp.his.0094, label: "Third Battle of Panipat", description: "1761; Ahmad Shah Abdali defeated the Marathas.", also_in: [gsp.his.0095]}
+- {id: ent.per.0268, level: 5, entity_type: person, home: gsp.his.0094, label: "Ahmad Shah Abdali", aliases: ["Ahmad Shah Durrani"], description: "Afghan ruler who won the Third Battle of Panipat."}
+- {id: ent.per.0269, level: 5, entity_type: person, home: gsp.his.0094, label: "Mahadji Scindia", description: "Maratha chief who restored Maratha influence at Delhi."}
+- {id: ent.per.0270, level: 5, entity_type: person, home: gsp.his.0095, label: "Murshid Quli Khan", description: "Founder of the autonomous Nawabi of Bengal."}
+- {id: ent.per.0271, level: 5, entity_type: person, home: gsp.his.0095, label: "Saadat Khan", aliases: ["Burhan-ul-Mulk"], description: "Founder of the autonomous state of Awadh."}
+- {id: ent.per.0272, level: 5, entity_type: person, home: gsp.his.0095, label: "Nizam-ul-Mulk", aliases: ["Asaf Jah I"], description: "Founder of the Hyderabad state (1724)."}
+- {id: ent.per.0273, level: 5, entity_type: person, home: gsp.his.0095, label: "Maharaja Ranjit Singh", description: "Founder of the Sikh kingdom of Punjab."}
+- {id: ent.per.0274, level: 5, entity_type: person, home: gsp.his.0095, label: "Martanda Varma", description: "Ruler who built the state of Travancore."}

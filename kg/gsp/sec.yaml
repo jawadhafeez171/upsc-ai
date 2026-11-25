@@ -1,0 +1,68 @@
+# GS Prelims map: Internal Security (subject code: sec).
+# Covers UPSC Mains GS3 Security, and the KAS "current social evils – fundamentalism and terrorism, Naxalism" line.
+# Linked, not repeated: India–Pakistan terror events, FATF, UNSC 1267 and Interpol (International Relations);
+# North-East accords and Naxalbari (History); border lines and the Siliguri Corridor (Mapping);
+# defence platforms, IT Act, Telecom Act and DPDP Act (Science & Tech); emergency provisions and CVC (Polity).
+
+map: gsp
+subject: sec
+nodes:
+
+- id: gsp.sec.0001
+  level: 1
+  label: "Internal Security"
+  aliases: [Security, National Security, Security Issues]
+  description: "Security framework and forces, terrorism and extremism, border management, cyber security, organised crime and money laundering, policing and internal order."
+  exam_tags: {set: [all_gs_objective]}
+  sources: ["upsc-cse-syllabus: Mains GS3 – Linkages between development and spread of extremism; role of external state and non-state actors in creating challenges to internal security; challenges to internal security through communication networks, role of media and social networking sites, basics of cyber security; money-laundering and its prevention; security challenges and their management in border areas; linkages of organized crime with terrorism; various security forces and agencies and their mandate", "kpsc-kas-mains-syllabus-2021: GS Paper I Section II unit 3 – Current social evils – fundamentalism and terrorism, Naxalism"]
+
+# ═════════════ FRAMEWORK ═════════════
+- {id: gsp.sec.0002, level: 2, home: gsp.sec.0001, label: "Security Framework & Forces", aliases: [Security Architecture], description: "Security concepts and challenges, agencies, armed forces and central armed police, and security laws."}
+- {id: gsp.sec.0003, level: 3, home: gsp.sec.0002, label: "Internal Security: Concepts & Challenges", aliases: [Internal Security Challenges], description: "Internal versus external security, development–extremism linkages and state and non-state actors."}
+- {id: gsp.sec.0004, level: 3, home: gsp.sec.0002, label: "Security & Intelligence Agencies", aliases: [Intelligence Agencies], description: "National Security Council, intelligence agencies, NIA and coordination bodies."}
+- {id: gsp.sec.0005, level: 3, home: gsp.sec.0002, label: "Armed Forces & Central Armed Police Forces", aliases: [CAPF, Paramilitary Forces], description: "Army, Navy, Air Force, defence reforms, CAPFs, NSG and the Coast Guard.", also_in: [gsp.sci.0038]}
+- {id: gsp.sec.0006, level: 3, home: gsp.sec.0002, label: "Security Laws", aliases: [Anti-Terror Laws], description: "UAPA, AFSPA, preventive detention, the new criminal laws and other security laws."}
+
+# ═════════════ TERRORISM & EXTREMISM ═════════════
+- {id: gsp.sec.0007, level: 2, home: gsp.sec.0001, label: "Terrorism & Extremism", aliases: [Extremism, Insurgency], description: "Terrorism, Left Wing Extremism, North-East insurgencies, radicalisation and counter-terror operations."}
+- {id: gsp.sec.0008, level: 3, home: gsp.sec.0007, label: "Terrorism in India", aliases: [Terrorism in J&K], description: "Cross-border terrorism in Jammu and Kashmir, major terror attacks and terror groups.", also_in: [gsp.irl.0007]}
+- {id: gsp.sec.0009, level: 3, home: gsp.sec.0007, label: "Left Wing Extremism", aliases: [Naxalism, Maoism, LWE, Red Corridor], description: "Origin, spread and decline of Naxalism and the security-and-development approach.", also_in: [gsp.his.0159]}
+- {id: gsp.sec.0010, level: 3, home: gsp.sec.0007, label: "North-East Insurgency & Ethnic Conflict", aliases: [North-East Insurgency, Insurgency in North-East], description: "Insurgent groups, peace accords, ethnic conflicts and the Manipur crisis.", also_in: [gsp.his.0159]}
+- {id: gsp.sec.0011, level: 3, home: gsp.sec.0007, label: "Radicalisation & Religious Extremism", aliases: [Radicalisation, Fundamentalism and Terrorism], description: "Religious radicalisation, separatist movements, online radicalisation and banned outfits."}
+- {id: gsp.sec.0012, level: 3, home: gsp.sec.0007, label: "Counter-Terrorism & Counter-Insurgency", aliases: [Counter-Insurgency], description: "Major operations, strategies and special forces against terror and insurgency."}
+
+# ═════════════ BORDERS ═════════════
+- {id: gsp.sec.0013, level: 2, home: gsp.sec.0001, label: "Border Management", aliases: [Border Security], description: "Border guarding and development, land borders with neighbours and coastal security."}
+- {id: gsp.sec.0014, level: 3, home: gsp.sec.0013, label: "Border Guarding & Development", aliases: [Border Area Development], description: "Border guarding forces, fencing, technology and border village programmes."}
+- {id: gsp.sec.0015, level: 3, home: gsp.sec.0013, label: "Western & Northern Borders", aliases: [India-Pakistan Border, India-China Border], description: "Security on the borders with Pakistan and China.", also_in: [gsp.map.0017]}
+- {id: gsp.sec.0016, level: 3, home: gsp.sec.0013, label: "Eastern Borders", aliases: [India-Bangladesh Border, India-Myanmar Border], description: "Borders with Bangladesh, Myanmar, Nepal and Bhutan: infiltration, smuggling and open borders."}
+- {id: gsp.sec.0017, level: 3, home: gsp.sec.0013, label: "Coastal & Maritime Security", aliases: [Coastal Security, Maritime Security], description: "Coastal security after 26/11, piracy and maritime domain awareness.", also_in: [gsp.irl.0023]}
+
+# ═════════════ CYBER ═════════════
+- {id: gsp.sec.0018, level: 2, home: gsp.sec.0001, label: "Cyber Security & Communication Networks", aliases: [Cyber Security, Cybersecurity], description: "Cyber threats and agencies, social media and information warfare, and critical infrastructure."}
+- {id: gsp.sec.0019, level: 3, home: gsp.sec.0018, label: "Cyber Threats & Cyber Crime", aliases: [Cyber Crime, Cyber Attacks], description: "Types of cyber attacks and frauds, and the agencies that respond to them.", also_in: [gsp.sci.0055]}
+- {id: gsp.sec.0020, level: 3, home: gsp.sec.0018, label: "Social Media, Fake News & Information Warfare", aliases: [Fake News, Misinformation], description: "Role of media and social networks in security, fake news, hate speech and regulation."}
+- {id: gsp.sec.0021, level: 3, home: gsp.sec.0018, label: "Critical Infrastructure & Data Security", description: "Protection of critical systems, data and supply chains."}
+
+# ═════════════ ORGANISED CRIME ═════════════
+- {id: gsp.sec.0022, level: 2, home: gsp.sec.0001, label: "Organised Crime & Economic Security", aliases: [Organised Crime], description: "Money laundering and terror financing, drugs, smuggling and counterfeit currency, and economic offences."}
+- {id: gsp.sec.0023, level: 3, home: gsp.sec.0022, label: "Money Laundering & Terror Financing", aliases: [Money Laundering, PMLA], description: "Stages of money laundering, PMLA, enforcement agencies and terror funding.", also_in: [gsp.irl.0038]}
+- {id: gsp.sec.0024, level: 3, home: gsp.sec.0022, label: "Drug Trafficking & Narco-Terrorism", aliases: [Drug Trafficking], description: "Drug routes, narcotics law and agencies, and the drug–terror nexus."}
+- {id: gsp.sec.0025, level: 3, home: gsp.sec.0022, label: "Smuggling, Counterfeiting & Organised Crime Networks", aliases: [Smuggling, Fake Currency], description: "Arms, gold and wildlife smuggling, fake currency, gangs and the crime–terror nexus."}
+- {id: gsp.sec.0026, level: 3, home: gsp.sec.0022, label: "Black Money & Economic Offences", aliases: [Black Money, Economic Offences], description: "Laws and agencies against black money, fugitive offenders and fraud."}
+
+# ═════════════ POLICING ═════════════
+- {id: gsp.sec.0027, level: 2, home: gsp.sec.0001, label: "Policing & Internal Order", aliases: [Policing, Law and Order], description: "Police reforms and modernisation, communal and mob violence, and public order."}
+- {id: gsp.sec.0028, level: 3, home: gsp.sec.0027, label: "Police Reforms & Modernisation", aliases: [Police Reforms], description: "Police reform commissions, court directions and technology in policing."}
+- {id: gsp.sec.0029, level: 3, home: gsp.sec.0027, label: "Communal & Mob Violence", aliases: [Mob Lynching], description: "Communal riots, mob lynching and hate crimes and how the state responds.", also_in: [gsp.soc.0011]}
+
+# ═════════════ KARNATAKA ═════════════
+- id: gsp.sec.0030
+  level: 2
+  home: gsp.sec.0001
+  label: "Internal Security in Karnataka"
+  aliases: [Karnataka Security]
+  description: "Naxalism in the Malnad, coastal and naval security, and policing and cyber crime in Karnataka."
+  exam_tags: {remove: [national_only]}
+- {id: gsp.sec.0031, level: 3, home: gsp.sec.0030, label: "Naxalism & Coastal Security in Karnataka", description: "Naxal activity in the Western Ghats, its end, and coastal and naval security."}
+- {id: gsp.sec.0032, level: 3, home: gsp.sec.0030, label: "Policing & Cyber Crime in Karnataka", aliases: [Karnataka Police], description: "Karnataka State Police, special units and cyber crime policing."}

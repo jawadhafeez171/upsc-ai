@@ -1,0 +1,15 @@
+# Entities for Computer Knowledge – Office Software. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.4951, level: 5, entity_type: concept, home: gsp.cmp.0015, label: "Features of Word Processors", aliases: ["Mail Merge"], description: "Formatting, mail merge, header and footer, spell check, word wrap and tables."}
+- {id: ent.con.4952, level: 5, entity_type: concept, home: gsp.cmp.0015, label: "Word Processing Software", aliases: ["MS Word File", "LibreOffice"], description: "MS Word (.docx), Google Docs, LibreOffice Writer and WordPad."}
+- {id: ent.con.4953, level: 5, entity_type: concept, home: gsp.cmp.0016, label: "Spreadsheet Basics", aliases: ["Spreadsheet Cell", "Worksheet", "Workbook"], description: "Cells, rows (1,048,576) and columns (16,384, up to XFD) in MS Excel; workbook and worksheet."}
+- {id: ent.con.4954, level: 5, entity_type: concept, home: gsp.cmp.0016, label: "Formulas and Functions", aliases: ["VLOOKUP", "SUM Function"], description: "Formulas start with =; functions such as SUM, AVERAGE, IF, COUNT and VLOOKUP."}
+- {id: ent.con.4955, level: 5, entity_type: concept, home: gsp.cmp.0016, label: "Cell References", aliases: ["Absolute Reference"], description: "Relative (A1), absolute ($A$1) and mixed references."}
+- {id: ent.con.4956, level: 5, entity_type: concept, home: gsp.cmp.0016, label: "Charts and Data Tools", aliases: ["Pivot Table"], description: "Charts, sorting, filtering and pivot tables."}
+- {id: ent.con.4957, level: 5, entity_type: concept, home: gsp.cmp.0017, label: "Presentation Software", aliases: ["Slide Sorter", "Transition"], description: "MS PowerPoint (.pptx): slides, slide sorter, transitions and animations."}
+- {id: ent.con.4958, level: 5, entity_type: concept, home: gsp.cmp.0017, label: "Office Suites", aliases: ["MS Access", "Outlook"], description: "MS Office, Google Workspace and LibreOffice; MS Access for databases and Outlook for email."}
+- {id: ent.con.4959, level: 5, entity_type: concept, home: gsp.cmp.0018, label: "Common Shortcut Keys", aliases: ["Ctrl+C", "Ctrl+Z"], description: "Ctrl+C copy, Ctrl+V paste, Ctrl+X cut, Ctrl+Z undo, Ctrl+Y redo, Ctrl+S save, Ctrl+P print and Ctrl+A select all."}
+- {id: ent.con.4960, level: 5, entity_type: concept, home: gsp.cmp.0018, label: "Function Keys", aliases: ["F5 Key"], description: "F1 help, F2 rename, F5 refresh or slide show, F7 spell check in Word and F12 save as."}
+- {id: ent.con.4961, level: 5, entity_type: concept, home: gsp.cmp.0018, label: "Windows Shortcuts", aliases: ["Alt+F4", "Ctrl+Alt+Del"], description: "Alt+F4 close, Alt+Tab switch, Win+D desktop, Win+L lock and Ctrl+Alt+Del."}

@@ -1,0 +1,42 @@
+# Entities for Economy – Planning & Development Strategy. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.4101, level: 5, entity_type: concept, home: gsp.eco.0011, label: "First Five-Year Plan (1951–56)", aliases: ["First Plan"], description: "Based on the Harrod–Domar model; priority to agriculture and irrigation."}
+- {id: ent.con.4102, level: 5, entity_type: concept, home: gsp.eco.0011, label: "Second Five-Year Plan (1956–61)", aliases: ["Second Plan"], description: "Based on the Mahalanobis model; priority to heavy industry."}
+- {id: ent.con.4103, level: 5, entity_type: concept, home: gsp.eco.0011, label: "Third Five-Year Plan (1961–66)", aliases: ["Third Plan"], description: "Aimed at self-reliance; failed because of wars and drought."}
+- {id: ent.con.4104, level: 5, entity_type: concept, home: gsp.eco.0011, label: "Plan Holiday (1966–69)", aliases: ["Annual Plans"], description: "Three annual plans after the Third Plan failed."}
+- {id: ent.con.4105, level: 5, entity_type: concept, home: gsp.eco.0011, label: "Fourth Five-Year Plan (1969–74)", aliases: ["Fourth Plan"], description: "Growth with stability and progress towards self-reliance; Gadgil formula used."}
+- {id: ent.con.4106, level: 5, entity_type: concept, home: gsp.eco.0011, label: "Fifth Five-Year Plan (1974–79)", aliases: ["Fifth Plan"], description: "Poverty removal (Garibi Hatao) and self-reliance; ended a year early in 1978."}
+- {id: ent.con.4107, level: 5, entity_type: concept, home: gsp.eco.0011, label: "Rolling Plan (1978–80)", description: "Plan system of the Janata government, revised each year."}
+- {id: ent.con.4108, level: 5, entity_type: concept, home: gsp.eco.0011, label: "Sixth Five-Year Plan (1980–85)", aliases: ["Sixth Plan"], description: "Poverty removal and employment; IRDP launched."}
+- {id: ent.con.4109, level: 5, entity_type: concept, home: gsp.eco.0011, label: "Seventh Five-Year Plan (1985–90)", aliases: ["Seventh Plan"], description: "Food, work and productivity; Jawahar Rozgar Yojana began in 1989."}
+- {id: ent.con.4110, level: 5, entity_type: concept, home: gsp.eco.0012, label: "Eighth Five-Year Plan (1992–97)", aliases: ["Eighth Plan"], description: "First plan after the 1991 reforms; human resource development."}
+- {id: ent.con.4111, level: 5, entity_type: concept, home: gsp.eco.0012, label: "Ninth Five-Year Plan (1997–2002)", aliases: ["Ninth Plan"], description: "Growth with social justice and equality."}
+- {id: ent.con.4112, level: 5, entity_type: concept, home: gsp.eco.0012, label: "Tenth Five-Year Plan (2002–07)", aliases: ["Tenth Plan"], description: "Set monitorable targets and an 8% growth target."}
+- {id: ent.con.4113, level: 5, entity_type: concept, home: gsp.eco.0012, label: "Eleventh Five-Year Plan (2007–12)", aliases: ["Eleventh Plan"], description: "Towards faster and more inclusive growth."}
+- {id: ent.con.4114, level: 5, entity_type: concept, home: gsp.eco.0012, label: "Twelfth Five-Year Plan (2012–17)", aliases: ["Twelfth Plan"], description: "Faster, more sustainable and more inclusive growth; the last five-year plan."}
+- {id: ent.con.4115, level: 5, entity_type: concept, home: gsp.eco.0011, label: "Gadgil Formula", aliases: ["Gadgil–Mukherjee Formula"], description: "Formula for distributing central plan assistance among states, used from the Fourth Plan."}
+- {id: ent.con.4116, level: 5, entity_type: concept, home: gsp.eco.0011, label: "Harrod–Domar Model", description: "Growth model linking growth to savings and the capital–output ratio; basis of the First Plan."}
+- {id: ent.con.4117, level: 5, entity_type: concept, home: gsp.eco.0011, label: "Bombay Plan (1944)", aliases: ["Gandhian Plan", "People's Plan"], description: "Plan drawn up by Indian industrialists for state-led development."}
+- {id: ent.txt.4001, level: 5, entity_type: text, home: gsp.eco.0013, label: "Strategy for New India @75", description: "NITI Aayog strategy document released in 2018."}
+- {id: ent.con.4118, level: 5, entity_type: concept, home: gsp.eco.0013, label: "Viksit Bharat @2047", aliases: ["Viksit Bharat"], description: "Goal of making India a developed country by 2047."}
+- {id: ent.scm.4101, level: 5, entity_type: scheme, home: gsp.eco.0013, label: "Aspirational Districts Programme", aliases: ["Aspirational Blocks Programme"], description: "NITI Aayog programme for 112 backward districts, launched in 2018."}
+- {id: ent.con.4119, level: 5, entity_type: concept, home: gsp.eco.0013, label: "Cooperative and Competitive Federalism", description: "NITI Aayog's approach of working with states and ranking them."}
+- {id: ent.con.4120, level: 5, entity_type: concept, home: gsp.eco.0014, label: "Liberalisation, Privatisation and Globalisation", aliases: ["Globalisation"], description: "Three pillars of the 1991 reforms: fewer controls, a smaller public sector, and openness to world markets."}
+- {id: ent.con.4121, level: 5, entity_type: concept, home: gsp.eco.0014, label: "Abolition of Licence Raj", aliases: ["Licence Raj"], description: "End of industrial licensing for most industries in 1991."}
+- {id: ent.con.4122, level: 5, entity_type: concept, home: gsp.eco.0014, label: "Second-Generation Reforms", description: "Reforms after the first wave: factor markets, governance and states."}
+- {id: ent.cmt.4101, level: 5, entity_type: committee, home: gsp.eco.0014, label: "Narasimham Committee (1991, 1998)", description: "Committees on financial and banking sector reform."}
+- {id: ent.cmt.4102, level: 5, entity_type: committee, home: gsp.eco.0014, label: "Chelliah Committee (1991)", description: "Tax Reforms Committee that recommended simpler, lower taxes."}
+- {id: ent.con.4123, level: 5, entity_type: concept, home: gsp.eco.0015, label: "Inclusive Growth", description: "Growth that reaches all sections and reduces poverty and inequality."}
+- {id: ent.con.4124, level: 5, entity_type: concept, home: gsp.eco.0015, label: "Savings and Capital Formation", aliases: ["Gross Capital Formation"], description: "Domestic savings and investment as the base of growth."}
+- {id: ent.con.4125, level: 5, entity_type: concept, home: gsp.eco.0015, label: "Incremental Capital–Output Ratio", aliases: ["ICOR"], description: "Extra capital needed for each extra unit of output."}
+- {id: ent.con.4126, level: 5, entity_type: concept, home: gsp.eco.0016, label: "Regional Imbalances", description: "Differences in development between states, regions and rural and urban areas."}
+- {id: ent.law.4101, level: 5, entity_type: law, home: gsp.eco.0016, label: "SEZ Act, 2005", aliases: ["Special Economic Zones Act"], description: "Law for special economic zones, in force from 2006."}
+- {id: ent.con.4127, level: 5, entity_type: concept, home: gsp.eco.0016, label: "Export Processing Zones", aliases: ["EPZ"], description: "Forerunners of SEZs; Kandla (1965) was the first in Asia."}
+- {id: ent.con.4128, level: 5, entity_type: concept, home: gsp.eco.0016, label: "Backward Region Grant Fund", aliases: ["BRGF"], description: "Central fund for backward districts (2006–2015)."}
+- {id: ent.con.4129, level: 5, entity_type: concept, home: gsp.eco.0017, label: "Top-down and Bottom-up Planning", description: "Planning from the centre versus planning from villages upwards."}
+- {id: ent.ins.4101, level: 5, entity_type: institution, home: gsp.eco.0017, label: "District Planning Committee", aliases: ["DPC"], description: "Committee under Article 243ZD that consolidates rural and urban plans of a district."}
+- {id: ent.ins.4102, level: 5, entity_type: institution, home: gsp.eco.0017, label: "State Finance Commission", aliases: ["SFC"], description: "Body under Articles 243I and 243Y that reviews finances of panchayats and municipalities.", also_in: [gsp.pol.0102]}
+- {id: ent.scm.4102, level: 5, entity_type: scheme, home: gsp.eco.0017, label: "People's Plan Campaign", aliases: ["GPDP", "Gram Panchayat Development Plan"], description: "Gram panchayat development plan campaign (Sabki Yojana Sabka Vikas), started in 2018."}
+- {id: ent.ins.4103, level: 5, entity_type: institution, home: gsp.eco.0017, label: "Metropolitan Planning Committee", aliases: ["MPC (Metropolitan)"], description: "Committee under Article 243ZE for planning metropolitan areas."}

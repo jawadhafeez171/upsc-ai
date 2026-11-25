@@ -1,0 +1,27 @@
+# EPFO map: Auditing (code aud).
+map: epf
+subject: aud
+nodes:
+
+- id: epf.aud.0001
+  level: 1
+  label: "Auditing"
+  aliases: ["Audit"]
+  description: "Nature and types of audit, internal control, vouching and verification, company audit and standards on auditing."
+  exam_tags: {set: [epfo_exams]}
+  sources: ["UPSC EPFO EO/AO and APFC syllabus", "old knowledge_graph.json EPFO subjects (converted)"]
+
+- {id: epf.aud.0002, level: 2, home: epf.aud.0001, label: "Basics of Auditing", description: "Meaning, objectives and types of audit."}
+- {id: epf.aud.0003, level: 3, home: epf.aud.0002, label: "Nature & Objectives of Audit", aliases: ["Objectives of Audit"], description: "Detection and prevention of errors and frauds; independence of auditors."}
+- {id: epf.aud.0004, level: 3, home: epf.aud.0002, label: "Types of Audit", aliases: ["Internal Audit", "Statutory Audit"], description: "Statutory, internal, continuous, interim, cost, tax, government and social audit."}
+
+- {id: epf.aud.0005, level: 2, home: epf.aud.0001, label: "Audit Process", description: "Internal control, vouching, verification and audit evidence."}
+- {id: epf.aud.0006, level: 3, home: epf.aud.0005, label: "Internal Control & Internal Check", aliases: ["Internal Check"], description: "Internal control systems and internal check."}
+- {id: epf.aud.0007, level: 3, home: epf.aud.0005, label: "Vouching & Verification", aliases: ["Vouching", "Verification of Assets"], description: "Checking documentary evidence and verifying assets and liabilities."}
+- {id: epf.aud.0008, level: 3, home: epf.aud.0005, label: "Audit Evidence, Sampling & Reports", aliases: ["Audit Report"], description: "Audit evidence, audit sampling, working papers and types of audit reports."}
+
+- {id: epf.aud.0009, level: 2, home: epf.aud.0001, label: "Company & Government Audit", description: "Company auditors, standards on auditing and government audit."}
+- {id: epf.aud.0010, level: 3, home: epf.aud.0009, label: "Company Audit", aliases: ["Company Auditor"], description: "Appointment, rights, duties and rotation of company auditors under the Companies Act, 2013."}
+- {id: epf.aud.0011, level: 3, home: epf.aud.0009, label: "Standards on Auditing", aliases: ["SA", "Auditing Standards"], description: "Standards on auditing issued by the ICAI."}
+- {id: epf.aud.0012, level: 3, home: epf.aud.0009, label: "Government Audit", aliases: ["Performance Audit"], description: "Audit by the Comptroller and Auditor General and performance audit."}
+

@@ -1,0 +1,8581 @@
+{
+ "map": "gsm",
+ "schema": "kg/SCHEMA.md",
+ "roots": [
+  "gsm.ess.0001",
+  "gsm.one.0001",
+  "gsm.two.0001",
+  "gsm.thr.0001",
+  "gsm.fou.0001"
+ ],
+ "count": 295,
+ "nodes": {
+  "gsm.ess.0001": {
+   "id": "gsm.ess.0001",
+   "level": 1,
+   "kind": "paper",
+   "label": "Essay",
+   "aliases": [
+    "Essay Paper",
+    "Paper-I Essay"
+   ],
+   "syllabus_text": "Essay: Candidates will be required to write an essay on a specific topic. The choice of subjects will be given.",
+   "official_no": "",
+   "description": "Essay paper of the Civil Services Main Examination; KAS Mains Paper I is also an essay paper.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "gsm.ess.0002"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.essay",
+    "kpsc.kas.mains.essay"
+   ],
+   "status": "approved"
+  },
+  "gsm.ess.0002": {
+   "id": "gsm.ess.0002",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Essay: Write on a Specific Topic",
+   "aliases": [],
+   "syllabus_text": "Essay: Candidates will be required to write an essay on a specific topic. The choice of subjects will be given. They will be expected to keep closely to the subject of the essay to arrange their ideas in orderly fashion, and to write concisely. Credit will be given for effective and exact expression.",
+   "official_no": "Essay",
+   "description": "Single syllabus line for the essay paper.",
+   "home": "gsm.ess.0001",
+   "ancestors": [
+    "gsm.ess.0001"
+   ],
+   "children": [
+    "gsm.ess.0003",
+    "gsm.ess.0004",
+    "gsm.ess.0005",
+    "gsm.ess.0006",
+    "gsm.ess.0007",
+    "gsm.ess.0008",
+    "gsm.ess.0009",
+    "gsm.ess.0010"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.essay",
+    "kpsc.kas.mains.essay"
+   ],
+   "status": "approved"
+  },
+  "gsm.ess.0003": {
+   "id": "gsm.ess.0003",
+   "level": 3,
+   "kind": "theme",
+   "label": "Philosophical & Abstract Essays",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Essays on quotes and abstract ideas such as truth, happiness, time and values.",
+   "home": "gsm.ess.0002",
+   "ancestors": [
+    "gsm.ess.0001",
+    "gsm.ess.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.essay",
+    "kpsc.kas.mains.essay"
+   ],
+   "status": "approved"
+  },
+  "gsm.ess.0004": {
+   "id": "gsm.ess.0004",
+   "level": 3,
+   "kind": "theme",
+   "label": "Society, Women & Education Essays",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Essays on social change, gender, education and youth.",
+   "home": "gsm.ess.0002",
+   "ancestors": [
+    "gsm.ess.0001",
+    "gsm.ess.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0010"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0021"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0039"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.essay",
+    "kpsc.kas.mains.essay"
+   ],
+   "status": "approved"
+  },
+  "gsm.ess.0005": {
+   "id": "gsm.ess.0005",
+   "level": 3,
+   "kind": "theme",
+   "label": "Polity, Governance & Democracy Essays",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Essays on democracy, institutions, governance and citizenship.",
+   "home": "gsm.ess.0002",
+   "ancestors": [
+    "gsm.ess.0001",
+    "gsm.ess.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0124"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.essay",
+    "kpsc.kas.mains.essay"
+   ],
+   "status": "approved"
+  },
+  "gsm.ess.0006": {
+   "id": "gsm.ess.0006",
+   "level": 3,
+   "kind": "theme",
+   "label": "Economy & Development Essays",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Essays on growth, inequality, employment and development.",
+   "home": "gsm.ess.0002",
+   "ancestors": [
+    "gsm.ess.0001",
+    "gsm.ess.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0009"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0007"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.essay",
+    "kpsc.kas.mains.essay"
+   ],
+   "status": "approved"
+  },
+  "gsm.ess.0007": {
+   "id": "gsm.ess.0007",
+   "level": 3,
+   "kind": "theme",
+   "label": "Science, Technology & Future Essays",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Essays on technology, AI and the future of work.",
+   "home": "gsm.ess.0002",
+   "ancestors": [
+    "gsm.ess.0001",
+    "gsm.ess.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0049"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.essay",
+    "kpsc.kas.mains.essay"
+   ],
+   "status": "approved"
+  },
+  "gsm.ess.0008": {
+   "id": "gsm.ess.0008",
+   "level": 3,
+   "kind": "theme",
+   "label": "Environment & Sustainability Essays",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Essays on climate, nature and sustainable living.",
+   "home": "gsm.ess.0002",
+   "ancestors": [
+    "gsm.ess.0001",
+    "gsm.ess.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.env.0020"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.essay",
+    "kpsc.kas.mains.essay"
+   ],
+   "status": "approved"
+  },
+  "gsm.ess.0009": {
+   "id": "gsm.ess.0009",
+   "level": 3,
+   "kind": "theme",
+   "label": "India & the World Essays",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Essays on India's global role, peace and conflict.",
+   "home": "gsm.ess.0002",
+   "ancestors": [
+    "gsm.ess.0001",
+    "gsm.ess.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.irl.0002"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.essay",
+    "kpsc.kas.mains.essay"
+   ],
+   "status": "approved"
+  },
+  "gsm.ess.0010": {
+   "id": "gsm.ess.0010",
+   "level": 3,
+   "kind": "theme",
+   "label": "Essay Writing Skills",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Structure, introduction, body, conclusion, use of examples, and multi-dimensional treatment.",
+   "home": "gsm.ess.0002",
+   "ancestors": [
+    "gsm.ess.0001",
+    "gsm.ess.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.essay",
+    "kpsc.kas.mains.essay"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0001": {
+   "id": "gsm.one.0001",
+   "level": 1,
+   "kind": "paper",
+   "label": "GS Paper I",
+   "aliases": [
+    "GS1",
+    "General Studies I",
+    "Paper-II"
+   ],
+   "syllabus_text": "General Studies- I: Indian Heritage and Culture, History and Geography of the World and Society.",
+   "official_no": "",
+   "description": "Indian Heritage and Culture, History and Geography of the World and Society.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "gsm.one.0002",
+    "gsm.one.0013",
+    "gsm.one.0019",
+    "gsm.one.0025",
+    "gsm.one.0030",
+    "gsm.one.0035",
+    "gsm.one.0039",
+    "gsm.one.0044",
+    "gsm.one.0046",
+    "gsm.one.0050",
+    "gsm.one.0055",
+    "gsm.one.0059"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0002": {
+   "id": "gsm.one.0002",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Indian Culture: Art Forms, Literature & Architecture",
+   "aliases": [],
+   "syllabus_text": "Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times.",
+   "official_no": "GS1.1",
+   "description": "Official syllabus line GS1.1.",
+   "home": "gsm.one.0001",
+   "ancestors": [
+    "gsm.one.0001"
+   ],
+   "children": [
+    "gsm.one.0003",
+    "gsm.one.0004",
+    "gsm.one.0005",
+    "gsm.one.0006",
+    "gsm.one.0007",
+    "gsm.one.0008",
+    "gsm.one.0009",
+    "gsm.one.0010",
+    "gsm.one.0011",
+    "gsm.one.0012"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0003": {
+   "id": "gsm.one.0003",
+   "level": 3,
+   "kind": "theme",
+   "label": "Architecture from Ancient to Modern Times",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Temple, Buddhist, Indo-Islamic and colonial architecture.",
+   "home": "gsm.one.0002",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.art.0002"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0004": {
+   "id": "gsm.one.0004",
+   "level": 3,
+   "kind": "theme",
+   "label": "Painting, Performing Arts & Literature",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Painting traditions, classical and folk arts, and literature.",
+   "home": "gsm.one.0002",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.art.0018"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.art.0027"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.art.0035"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0005": {
+   "id": "gsm.one.0005",
+   "level": 3,
+   "kind": "theme",
+   "label": "Religion, Philosophy & Knowledge Traditions",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Schools of philosophy, Bhakti–Sufi and ancient science.",
+   "home": "gsm.one.0002",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.art.0039"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.art.0048"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0081"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0006": {
+   "id": "gsm.one.0006",
+   "level": 3,
+   "kind": "theme",
+   "label": "Heritage Conservation & Living Traditions",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "World heritage sites, intangible heritage, crafts and festivals.",
+   "home": "gsm.one.0002",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.art.0042"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.art.0052"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0007": {
+   "id": "gsm.one.0007",
+   "level": 3,
+   "kind": "theme",
+   "label": "Art & Culture of Karnataka",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Architecture, Yakshagana, literature, music and festivals of Karnataka.",
+   "home": "gsm.one.0002",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.art.0058"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0008": {
+   "id": "gsm.one.0008",
+   "level": 3,
+   "kind": "theme",
+   "label": "Ancient Civilisation & Sanskrit Literature",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Indus and Vedic civilisations, varna and jati, Vedic literature, epics, Puranas and neeti works (KAS GS1 Unit 1).",
+   "home": "gsm.one.0002",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0012"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0020"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.art.0036"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0009": {
+   "id": "gsm.one.0009",
+   "level": 3,
+   "kind": "theme",
+   "label": "Religions of India",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Hindu dharma, Jainism, Buddhism, Christianity, Islam and Sikhism: principles and sects (KAS GS1 Unit 1).",
+   "home": "gsm.one.0002",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.art.0039"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0027"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0032"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0010": {
+   "id": "gsm.one.0010",
+   "level": 3,
+   "kind": "theme",
+   "label": "India's Cultural Contributions Abroad",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Influence on Central Asia, China, Japan, South-East Asia and Sri Lanka (KAS GS1 Unit 1).",
+   "home": "gsm.one.0002",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0063"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0011": {
+   "id": "gsm.one.0011",
+   "level": 3,
+   "kind": "theme",
+   "label": "Karnataka Dynasties: Kadambas to Hoysalas",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Antiquity of Karnataka and contributions of its dynasties (KAS GS1 Unit 3).",
+   "home": "gsm.one.0002",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0181"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0182"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0012": {
+   "id": "gsm.one.0012",
+   "level": 3,
+   "kind": "theme",
+   "label": "Vijayanagara, Bahmanis & Religious Sects of Karnataka",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Vijayanagara, the Bahmani and Adil Shahi kingdoms, Vachana and Haridasa movements (KAS GS1 Unit 4).",
+   "home": "gsm.one.0002",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0187"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0195"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0013": {
+   "id": "gsm.one.0013",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Modern Indian History (Mid-18th Century Onwards)",
+   "aliases": [],
+   "syllabus_text": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues",
+   "official_no": "GS1.2",
+   "description": "Official syllabus line GS1.2.",
+   "home": "gsm.one.0001",
+   "ancestors": [
+    "gsm.one.0001"
+   ],
+   "children": [
+    "gsm.one.0014",
+    "gsm.one.0015",
+    "gsm.one.0016",
+    "gsm.one.0017",
+    "gsm.one.0018"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0014": {
+   "id": "gsm.one.0014",
+   "level": 3,
+   "kind": "theme",
+   "label": "British Conquest & Colonial Administration",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Expansion of British power, administration and policies.",
+   "home": "gsm.one.0013",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0013"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0096"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0015": {
+   "id": "gsm.one.0015",
+   "level": 3,
+   "kind": "theme",
+   "label": "Economic Impact of Colonial Rule",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Drain of wealth, deindustrialisation and land revenue systems.",
+   "home": "gsm.one.0013",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0013"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0109"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0016": {
+   "id": "gsm.one.0016",
+   "level": 3,
+   "kind": "theme",
+   "label": "Social & Religious Reform",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Reform movements, education and the press under British rule.",
+   "home": "gsm.one.0013",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0013"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0114"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0113"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0017": {
+   "id": "gsm.one.0017",
+   "level": 3,
+   "kind": "theme",
+   "label": "Modern Karnataka: Mysore and Colonial Rule",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Hyder Ali, Tipu Sultan, the Wodeyars and Model Mysore.",
+   "home": "gsm.one.0013",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0013"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0190"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0018": {
+   "id": "gsm.one.0018",
+   "level": 3,
+   "kind": "theme",
+   "label": "Schools of Thought Transforming Indian Society",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Reformers, emancipation of depressed classes, Dravida movement, Gram Swaraj and Total Revolution (KAS GS1 Unit 2).",
+   "home": "gsm.one.0013",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0013"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0114"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0147"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0160"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0015"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0019": {
+   "id": "gsm.one.0019",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Freedom Struggle: Stages & Contributors",
+   "aliases": [],
+   "syllabus_text": "The Freedom Struggle - its various stages and important contributors /contributions from different parts of the country.",
+   "official_no": "GS1.3",
+   "description": "Official syllabus line GS1.3.",
+   "home": "gsm.one.0001",
+   "ancestors": [
+    "gsm.one.0001"
+   ],
+   "children": [
+    "gsm.one.0020",
+    "gsm.one.0021",
+    "gsm.one.0022",
+    "gsm.one.0023",
+    "gsm.one.0024"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0020": {
+   "id": "gsm.one.0020",
+   "level": 3,
+   "kind": "theme",
+   "label": "Early Phase: 1857 to the Moderates",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Revolt of 1857, early associations and the moderate Congress.",
+   "home": "gsm.one.0019",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0019"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0124"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0128"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0129"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0021": {
+   "id": "gsm.one.0021",
+   "level": 3,
+   "kind": "theme",
+   "label": "Extremists, Revolutionaries & Gandhian Mass Movements",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Swadeshi, revolutionary nationalism, Non-Cooperation, Civil Disobedience and Quit India.",
+   "home": "gsm.one.0019",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0019"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0130"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0132"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0138"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0141"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0148"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0022": {
+   "id": "gsm.one.0022",
+   "level": 3,
+   "kind": "theme",
+   "label": "Contributors from Different Regions & Groups",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Regional, women's, peasant, worker and depressed-class contributions.",
+   "home": "gsm.one.0019",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0019"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0146"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0147"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0023": {
+   "id": "gsm.one.0023",
+   "level": 3,
+   "kind": "theme",
+   "label": "Towards Independence & Partition",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Constitutional reforms, communal politics and the transfer of power.",
+   "home": "gsm.one.0019",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0019"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0150"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0151"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0024": {
+   "id": "gsm.one.0024",
+   "level": 3,
+   "kind": "theme",
+   "label": "Freedom Movement in Karnataka",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Early resistance, the national movement and Hyderabad-Karnataka liberation.",
+   "home": "gsm.one.0019",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0019"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0198"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0025": {
+   "id": "gsm.one.0025",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Post-Independence Consolidation & Reorganisation",
+   "aliases": [],
+   "syllabus_text": "Post-independence consolidation and reorganization within the country.",
+   "official_no": "GS1.4",
+   "description": "Official syllabus line GS1.4.",
+   "home": "gsm.one.0001",
+   "ancestors": [
+    "gsm.one.0001"
+   ],
+   "children": [
+    "gsm.one.0026",
+    "gsm.one.0027",
+    "gsm.one.0028",
+    "gsm.one.0029"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0026": {
+   "id": "gsm.one.0026",
+   "level": 3,
+   "kind": "theme",
+   "label": "Integration of Princely States & Partition",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Integration of princely states and the refugee crisis.",
+   "home": "gsm.one.0025",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0025"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0153"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0027": {
+   "id": "gsm.one.0027",
+   "level": 3,
+   "kind": "theme",
+   "label": "Linguistic Reorganisation of States",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Reorganisation of states on linguistic lines.",
+   "home": "gsm.one.0025",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0025"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0154"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0028": {
+   "id": "gsm.one.0028",
+   "level": 3,
+   "kind": "theme",
+   "label": "Nation-Building after 1947",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Planning, land reforms, wars, the Emergency and regional movements.",
+   "home": "gsm.one.0025",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0025"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0155"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0157"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0159"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0029": {
+   "id": "gsm.one.0029",
+   "level": 3,
+   "kind": "theme",
+   "label": "Unification and Post-Unification Karnataka",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Unification of Karnataka, the Gokak agitation and boundary disputes.",
+   "home": "gsm.one.0025",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0025"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0202"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0203"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0030": {
+   "id": "gsm.one.0030",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "World History from the 18th Century",
+   "aliases": [],
+   "syllabus_text": "History of the world will include events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.- their forms and effect on the society.",
+   "official_no": "GS1.5",
+   "description": "Official syllabus line GS1.5.",
+   "home": "gsm.one.0001",
+   "ancestors": [
+    "gsm.one.0001"
+   ],
+   "children": [
+    "gsm.one.0031",
+    "gsm.one.0032",
+    "gsm.one.0033",
+    "gsm.one.0034"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0031": {
+   "id": "gsm.one.0031",
+   "level": 3,
+   "kind": "theme",
+   "label": "Revolutions of the 18th and 19th Centuries",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Industrial, American and French revolutions.",
+   "home": "gsm.one.0030",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0030"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0167"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0165"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0166"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0032": {
+   "id": "gsm.one.0032",
+   "level": 3,
+   "kind": "theme",
+   "label": "World Wars & Redrawal of Boundaries",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Causes and results of the World Wars and new national borders.",
+   "home": "gsm.one.0030",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0030"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0171"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0173"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0174"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0033": {
+   "id": "gsm.one.0033",
+   "level": 3,
+   "kind": "theme",
+   "label": "Colonisation & Decolonisation",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Imperialism and the end of empires in Asia and Africa.",
+   "home": "gsm.one.0030",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0030"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0170"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0176"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0034": {
+   "id": "gsm.one.0034",
+   "level": 3,
+   "kind": "theme",
+   "label": "Political Philosophies & Their Effects",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Communism, capitalism and socialism and their effects on society.",
+   "home": "gsm.one.0030",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0030"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0168"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0172"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0175"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0035": {
+   "id": "gsm.one.0035",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Salient Features of Indian Society & Diversity",
+   "aliases": [],
+   "syllabus_text": "Salient features of Indian Society, Diversity of India.",
+   "official_no": "GS1.6",
+   "description": "Official syllabus line GS1.6.",
+   "home": "gsm.one.0001",
+   "ancestors": [
+    "gsm.one.0001"
+   ],
+   "children": [
+    "gsm.one.0036",
+    "gsm.one.0037",
+    "gsm.one.0038"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0036": {
+   "id": "gsm.one.0036",
+   "level": 3,
+   "kind": "theme",
+   "label": "Salient Features of Indian Society",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Family, caste, religion, tribe and village society.",
+   "home": "gsm.one.0035",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0035"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0002"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0037": {
+   "id": "gsm.one.0037",
+   "level": 3,
+   "kind": "theme",
+   "label": "Diversity of India",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Linguistic, religious, ethnic and regional diversity and unity.",
+   "home": "gsm.one.0035",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0035"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0003"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0038": {
+   "id": "gsm.one.0038",
+   "level": 3,
+   "kind": "theme",
+   "label": "Social Change & Modernisation",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Sanskritisation, Westernisation, modernisation and theories of social change.",
+   "home": "gsm.one.0035",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0035"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0009"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0016"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0039": {
+   "id": "gsm.one.0039",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Women, Population, Poverty & Urbanisation",
+   "aliases": [],
+   "syllabus_text": "Role of women and women's organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+   "official_no": "GS1.7",
+   "description": "Official syllabus line GS1.7.",
+   "home": "gsm.one.0001",
+   "ancestors": [
+    "gsm.one.0001"
+   ],
+   "children": [
+    "gsm.one.0040",
+    "gsm.one.0041",
+    "gsm.one.0042",
+    "gsm.one.0043"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0040": {
+   "id": "gsm.one.0040",
+   "level": 3,
+   "kind": "theme",
+   "label": "Role of Women & Women's Organisations",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Status of women, women's movements and organisations.",
+   "home": "gsm.one.0039",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0039"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0021"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0041": {
+   "id": "gsm.one.0041",
+   "level": 3,
+   "kind": "theme",
+   "label": "Population & Associated Issues",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Population trends, demographic dividend, ageing and migration.",
+   "home": "gsm.one.0039",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0039"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0017"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0042": {
+   "id": "gsm.one.0042",
+   "level": 3,
+   "kind": "theme",
+   "label": "Poverty & Developmental Issues",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Poverty, inequality and development challenges.",
+   "home": "gsm.one.0039",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0039"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0007"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0038"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0043": {
+   "id": "gsm.one.0043",
+   "level": 3,
+   "kind": "theme",
+   "label": "Urbanisation: Problems & Remedies",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Urban growth and its social problems.",
+   "home": "gsm.one.0039",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0039"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0014"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0036"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0044": {
+   "id": "gsm.one.0044",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Effects of Globalisation on Indian Society",
+   "aliases": [],
+   "syllabus_text": "Effects of globalization on Indian society",
+   "official_no": "GS1.8",
+   "description": "Official syllabus line GS1.8.",
+   "home": "gsm.one.0001",
+   "ancestors": [
+    "gsm.one.0001"
+   ],
+   "children": [
+    "gsm.one.0045"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0045": {
+   "id": "gsm.one.0045",
+   "level": 3,
+   "kind": "theme",
+   "label": "Globalisation & Culture, Family and Work",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Social effects of globalisation and the market economy.",
+   "home": "gsm.one.0044",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0044"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0013"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0046": {
+   "id": "gsm.one.0046",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Social Empowerment, Communalism, Regionalism & Secularism",
+   "aliases": [],
+   "syllabus_text": "Social empowerment, communalism, regionalism & secularism.",
+   "official_no": "GS1.9",
+   "description": "Official syllabus line GS1.9.",
+   "home": "gsm.one.0001",
+   "ancestors": [
+    "gsm.one.0001"
+   ],
+   "children": [
+    "gsm.one.0047",
+    "gsm.one.0048",
+    "gsm.one.0049"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0047": {
+   "id": "gsm.one.0047",
+   "level": 3,
+   "kind": "theme",
+   "label": "Social Empowerment",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Empowerment of vulnerable sections.",
+   "home": "gsm.one.0046",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0046"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0029"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0048": {
+   "id": "gsm.one.0048",
+   "level": 3,
+   "kind": "theme",
+   "label": "Communalism & Regionalism",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Communal and regional identities and national integration.",
+   "home": "gsm.one.0046",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0046"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0011"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0049": {
+   "id": "gsm.one.0049",
+   "level": 3,
+   "kind": "theme",
+   "label": "Secularism",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Indian and Western secularism.",
+   "home": "gsm.one.0046",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0046"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0006"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0050": {
+   "id": "gsm.one.0050",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Salient Features of World's Physical Geography",
+   "aliases": [],
+   "syllabus_text": "Salient features of world's physical geography.",
+   "official_no": "GS1.10",
+   "description": "Official syllabus line GS1.10.",
+   "home": "gsm.one.0001",
+   "ancestors": [
+    "gsm.one.0001"
+   ],
+   "children": [
+    "gsm.one.0051",
+    "gsm.one.0052",
+    "gsm.one.0053",
+    "gsm.one.0054"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0051": {
+   "id": "gsm.one.0051",
+   "level": 3,
+   "kind": "theme",
+   "label": "Geomorphology",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Earth's interior, plate tectonics and landforms.",
+   "home": "gsm.one.0050",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0050"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0002"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0052": {
+   "id": "gsm.one.0052",
+   "level": 3,
+   "kind": "theme",
+   "label": "Climatology",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Atmosphere, winds, cyclones and climatic regions.",
+   "home": "gsm.one.0050",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0050"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0016"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0053": {
+   "id": "gsm.one.0053",
+   "level": 3,
+   "kind": "theme",
+   "label": "Oceanography",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Ocean relief, currents, tides and marine resources.",
+   "home": "gsm.one.0050",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0050"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0024"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0054": {
+   "id": "gsm.one.0054",
+   "level": 3,
+   "kind": "theme",
+   "label": "Physical Geography of India and Karnataka",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Physiography, drainage, climate and soils of India and Karnataka.",
+   "home": "gsm.one.0050",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0050"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0043"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0075"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0055": {
+   "id": "gsm.one.0055",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Distribution of Resources & Location of Industries",
+   "aliases": [],
+   "syllabus_text": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India)",
+   "official_no": "GS1.11",
+   "description": "Official syllabus line GS1.11.",
+   "home": "gsm.one.0001",
+   "ancestors": [
+    "gsm.one.0001"
+   ],
+   "children": [
+    "gsm.one.0056",
+    "gsm.one.0057",
+    "gsm.one.0058"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0056": {
+   "id": "gsm.one.0056",
+   "level": 3,
+   "kind": "theme",
+   "label": "Distribution of Natural Resources",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Minerals, energy, water and forest resources of the world and India.",
+   "home": "gsm.one.0055",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0055"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0040"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0061"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0062"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0057": {
+   "id": "gsm.one.0057",
+   "level": 3,
+   "kind": "theme",
+   "label": "Location of Industries",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Factors behind the location of primary, secondary and tertiary industries.",
+   "home": "gsm.one.0055",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0055"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0041"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0063"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0058": {
+   "id": "gsm.one.0058",
+   "level": 3,
+   "kind": "theme",
+   "label": "Human & Economic Geography of India and Karnataka",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Population, industry, transport, regional planning and urbanisation of India and Karnataka (KAS GS2 Section I).",
+   "home": "gsm.one.0055",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0055"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0065"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0066"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0082"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0083"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0059": {
+   "id": "gsm.one.0059",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Geophysical Phenomena & Changes in Geographical Features",
+   "aliases": [],
+   "syllabus_text": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location- changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+   "official_no": "GS1.12",
+   "description": "Official syllabus line GS1.12.",
+   "home": "gsm.one.0001",
+   "ancestors": [
+    "gsm.one.0001"
+   ],
+   "children": [
+    "gsm.one.0060",
+    "gsm.one.0061",
+    "gsm.one.0062"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0060": {
+   "id": "gsm.one.0060",
+   "level": 3,
+   "kind": "theme",
+   "label": "Earthquakes, Tsunamis, Volcanoes & Cyclones",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Causes, distribution and effects of geophysical hazards.",
+   "home": "gsm.one.0059",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0059"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0008"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0009"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0020"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0061": {
+   "id": "gsm.one.0061",
+   "level": 3,
+   "kind": "theme",
+   "label": "Geographical Features & Their Location",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Mapping of physical features in India and the world.",
+   "home": "gsm.one.0059",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0059"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.map.0002"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.map.0018"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.one.0062": {
+   "id": "gsm.one.0062",
+   "level": 3,
+   "kind": "theme",
+   "label": "Changes in Water Bodies, Ice-Caps, Flora & Fauna",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Shrinking glaciers, lakes and habitats and their effects.",
+   "home": "gsm.one.0059",
+   "ancestors": [
+    "gsm.one.0001",
+    "gsm.one.0059"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.env.0021"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0074"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs1",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0001": {
+   "id": "gsm.two.0001",
+   "level": 1,
+   "kind": "paper",
+   "label": "GS Paper II",
+   "aliases": [
+    "GS2",
+    "General Studies II",
+    "Paper-III"
+   ],
+   "syllabus_text": "General Studies- II: Governance, Constitution, Polity, Social Justice and International relations.",
+   "official_no": "",
+   "description": "Governance, Constitution, Polity, Social Justice and International relations.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "gsm.two.0002",
+    "gsm.two.0006",
+    "gsm.two.0011",
+    "gsm.two.0014",
+    "gsm.two.0016",
+    "gsm.two.0020",
+    "gsm.two.0024",
+    "gsm.two.0026",
+    "gsm.two.0028",
+    "gsm.two.0031",
+    "gsm.two.0033",
+    "gsm.two.0035",
+    "gsm.two.0039",
+    "gsm.two.0043",
+    "gsm.two.0046",
+    "gsm.two.0051",
+    "gsm.two.0062",
+    "gsm.two.0064",
+    "gsm.two.0068",
+    "gsm.two.0071"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0002": {
+   "id": "gsm.two.0002",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Constitution: Evolution, Features & Basic Structure",
+   "aliases": [],
+   "syllabus_text": "Indian Constitution- historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+   "official_no": "GS2.1",
+   "description": "Official syllabus line GS2.1.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0003",
+    "gsm.two.0004",
+    "gsm.two.0005"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0003": {
+   "id": "gsm.two.0003",
+   "level": 3,
+   "kind": "theme",
+   "label": "Historical Underpinnings & Making of the Constitution",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Colonial acts and the Constituent Assembly.",
+   "home": "gsm.two.0002",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0002"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0004": {
+   "id": "gsm.two.0004",
+   "level": 3,
+   "kind": "theme",
+   "label": "Features & Significant Provisions",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Salient features, Preamble, rights, directive principles and duties.",
+   "home": "gsm.two.0002",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0012"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0024"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0039"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0005": {
+   "id": "gsm.two.0005",
+   "level": 3,
+   "kind": "theme",
+   "label": "Amendments & Basic Structure",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Amendment procedure, key amendments and the basic structure doctrine.",
+   "home": "gsm.two.0002",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0044"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0006": {
+   "id": "gsm.two.0006",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Federalism, Devolution & Local Government",
+   "aliases": [],
+   "syllabus_text": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+   "official_no": "GS2.2",
+   "description": "Official syllabus line GS2.2.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0007",
+    "gsm.two.0008",
+    "gsm.two.0009",
+    "gsm.two.0010"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0007": {
+   "id": "gsm.two.0007",
+   "level": 3,
+   "kind": "theme",
+   "label": "Union–State Relations & Federal Challenges",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Legislative, administrative and financial relations and federal tensions.",
+   "home": "gsm.two.0006",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0083"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0089"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0008": {
+   "id": "gsm.two.0008",
+   "level": 3,
+   "kind": "theme",
+   "label": "Fiscal Federalism",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Tax devolution, Finance Commission and GST.",
+   "home": "gsm.two.0006",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0033"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0113"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0116"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0009": {
+   "id": "gsm.two.0009",
+   "level": 3,
+   "kind": "theme",
+   "label": "Devolution to Local Bodies",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Panchayats, municipalities and funds, functions and functionaries.",
+   "home": "gsm.two.0006",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0098"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0010": {
+   "id": "gsm.two.0010",
+   "level": 3,
+   "kind": "theme",
+   "label": "Panchayat Raj & Local Bodies in Karnataka",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Panchayats and urban local bodies of Karnataka.",
+   "home": "gsm.two.0006",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0135"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0136"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0011": {
+   "id": "gsm.two.0011",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Separation of Powers & Dispute Redressal",
+   "aliases": [],
+   "syllabus_text": "Separation of powers between various organs dispute redressal mechanisms and institutions.",
+   "official_no": "GS2.3",
+   "description": "Official syllabus line GS2.3.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0012",
+    "gsm.two.0013"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0012": {
+   "id": "gsm.two.0012",
+   "level": 3,
+   "kind": "theme",
+   "label": "Separation of Powers & Checks and Balances",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Relations between legislature, executive and judiciary.",
+   "home": "gsm.two.0011",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0075"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0013": {
+   "id": "gsm.two.0013",
+   "level": 3,
+   "kind": "theme",
+   "label": "Dispute Redressal Mechanisms",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Tribunals, ADR, inter-state councils and water tribunals.",
+   "home": "gsm.two.0011",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0076"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0077"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0087"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0014": {
+   "id": "gsm.two.0014",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Comparison with Other Constitutions",
+   "aliases": [],
+   "syllabus_text": "Comparison of the Indian constitutional scheme with that of other countries",
+   "official_no": "GS2.4",
+   "description": "Official syllabus line GS2.4.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0015"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0015": {
+   "id": "gsm.two.0015",
+   "level": 3,
+   "kind": "theme",
+   "label": "Borrowed Features & Comparative Constitutions",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Comparison with the UK, USA and other constitutions.",
+   "home": "gsm.two.0014",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0014"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0013"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0016": {
+   "id": "gsm.two.0016",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Parliament & State Legislatures",
+   "aliases": [],
+   "syllabus_text": "Parliament and State Legislatures - structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+   "official_no": "GS2.5",
+   "description": "Official syllabus line GS2.5.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0017",
+    "gsm.two.0018",
+    "gsm.two.0019"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0017": {
+   "id": "gsm.two.0017",
+   "level": 3,
+   "kind": "theme",
+   "label": "Structure & Functioning of Parliament",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Houses, sessions, legislative procedure and committees.",
+   "home": "gsm.two.0016",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0016"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0057"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0018": {
+   "id": "gsm.two.0018",
+   "level": 3,
+   "kind": "theme",
+   "label": "State Legislatures",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Composition, functioning and issues of state legislatures.",
+   "home": "gsm.two.0016",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0016"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0081"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0134"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0019": {
+   "id": "gsm.two.0019",
+   "level": 3,
+   "kind": "theme",
+   "label": "Privileges & Issues of Legislatures",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Privileges, productivity and decline of deliberation.",
+   "home": "gsm.two.0016",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0016"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0067"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0020": {
+   "id": "gsm.two.0020",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Executive, Judiciary & Pressure Groups",
+   "aliases": [],
+   "syllabus_text": "Structure, organization and functioning of the Executive and the Judiciary-Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+   "official_no": "GS2.6",
+   "description": "Official syllabus line GS2.6.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0021",
+    "gsm.two.0022",
+    "gsm.two.0023"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0021": {
+   "id": "gsm.two.0021",
+   "level": 3,
+   "kind": "theme",
+   "label": "Union and State Executive",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "President, Prime Minister, Governor and Chief Minister.",
+   "home": "gsm.two.0020",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0020"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0050"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0078"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0022": {
+   "id": "gsm.two.0022",
+   "level": 3,
+   "kind": "theme",
+   "label": "Judiciary",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Supreme Court, High Courts, judicial appointments and reforms.",
+   "home": "gsm.two.0020",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0020"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0069"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0023": {
+   "id": "gsm.two.0023",
+   "level": 3,
+   "kind": "theme",
+   "label": "Pressure Groups & Associations",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Role of pressure groups and associations in the polity.",
+   "home": "gsm.two.0020",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0020"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0108"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0024": {
+   "id": "gsm.two.0024",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Representation of People's Act",
+   "aliases": [],
+   "syllabus_text": "Salient features of the Representation of People's Act.",
+   "official_no": "GS2.7",
+   "description": "Official syllabus line GS2.7.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0025"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0025": {
+   "id": "gsm.two.0025",
+   "level": 3,
+   "kind": "theme",
+   "label": "Representation of the People Acts & Electoral Reforms",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Elections, disqualification and electoral reforms.",
+   "home": "gsm.two.0024",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0024"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0104"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0026": {
+   "id": "gsm.two.0026",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Constitutional Posts & Bodies",
+   "aliases": [],
+   "syllabus_text": "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.",
+   "official_no": "GS2.8",
+   "description": "Official syllabus line GS2.8.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0027"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0027": {
+   "id": "gsm.two.0027",
+   "level": 3,
+   "kind": "theme",
+   "label": "Constitutional Bodies",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Election Commission, UPSC, Finance Commission, CAG and national commissions.",
+   "home": "gsm.two.0026",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0026"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0110"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0028": {
+   "id": "gsm.two.0028",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Statutory, Regulatory & Quasi-Judicial Bodies",
+   "aliases": [],
+   "syllabus_text": "Statutory, regulatory and various quasi-judicial bodies",
+   "official_no": "GS2.9",
+   "description": "Official syllabus line GS2.9.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0029",
+    "gsm.two.0030"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0029": {
+   "id": "gsm.two.0029",
+   "level": 3,
+   "kind": "theme",
+   "label": "Roles, Autonomy & Reform of Bodies",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "NHRC, Lokpal, CVC, regulators and tribunals.",
+   "home": "gsm.two.0028",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0028"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0117"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0030": {
+   "id": "gsm.two.0030",
+   "level": 3,
+   "kind": "theme",
+   "label": "Karnataka State Bodies",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Karnataka Lokayukta, KPSC and state commissions.",
+   "home": "gsm.two.0028",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0028"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0137"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0138"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0139"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0031": {
+   "id": "gsm.two.0031",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Government Policies & Interventions",
+   "aliases": [],
+   "syllabus_text": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+   "official_no": "GS2.10",
+   "description": "Official syllabus line GS2.10.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0032"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0032": {
+   "id": "gsm.two.0032",
+   "level": 3,
+   "kind": "theme",
+   "label": "Policy Design & Implementation Issues",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Gaps in design, targeting and delivery of public policy.",
+   "home": "gsm.two.0031",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0031"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0131"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0033": {
+   "id": "gsm.two.0033",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Development Processes: NGOs, SHGs & Stakeholders",
+   "aliases": [],
+   "syllabus_text": "Development processes and the development industry- the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders",
+   "official_no": "GS2.11",
+   "description": "Official syllabus line GS2.11.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0034"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0034": {
+   "id": "gsm.two.0034",
+   "level": 3,
+   "kind": "theme",
+   "label": "NGOs, SHGs & Civil Society",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Role of NGOs, self-help groups and civil society in development.",
+   "home": "gsm.two.0033",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0033"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0072"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0035": {
+   "id": "gsm.two.0035",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Welfare Schemes for Vulnerable Sections",
+   "aliases": [],
+   "syllabus_text": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+   "official_no": "GS2.12",
+   "description": "Official syllabus line GS2.12.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0036",
+    "gsm.two.0037",
+    "gsm.two.0038"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0036": {
+   "id": "gsm.two.0036",
+   "level": 3,
+   "kind": "theme",
+   "label": "Welfare Schemes & Their Performance",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Schemes for SCs, STs, OBCs, minorities, women, children, the disabled and the elderly.",
+   "home": "gsm.two.0035",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0035"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0029"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0021"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0026"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0037": {
+   "id": "gsm.two.0037",
+   "level": 3,
+   "kind": "theme",
+   "label": "Laws, Institutions & Bodies for Vulnerable Sections",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Protective laws and commissions.",
+   "home": "gsm.two.0035",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0035"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0036"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0115"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0038": {
+   "id": "gsm.two.0038",
+   "level": 3,
+   "kind": "theme",
+   "label": "Welfare Schemes of Karnataka",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Guarantee schemes and social welfare in Karnataka.",
+   "home": "gsm.two.0035",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0035"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0083"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0047"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0039": {
+   "id": "gsm.two.0039",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Social Sector: Health, Education & Human Resources",
+   "aliases": [],
+   "syllabus_text": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+   "official_no": "GS2.13",
+   "description": "Official syllabus line GS2.13.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0040",
+    "gsm.two.0041",
+    "gsm.two.0042"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0040": {
+   "id": "gsm.two.0040",
+   "level": 3,
+   "kind": "theme",
+   "label": "Health",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Health policy, financing and health indicators.",
+   "home": "gsm.two.0039",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0039"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0040"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0029"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0041": {
+   "id": "gsm.two.0041",
+   "level": 3,
+   "kind": "theme",
+   "label": "Education",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Education policy, school and higher education.",
+   "home": "gsm.two.0039",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0039"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0039"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0042": {
+   "id": "gsm.two.0042",
+   "level": 3,
+   "kind": "theme",
+   "label": "Human Resource Development",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Skilling and employment of human resources.",
+   "home": "gsm.two.0039",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0039"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0008"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0043": {
+   "id": "gsm.two.0043",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Poverty & Hunger",
+   "aliases": [],
+   "syllabus_text": "Issues relating to poverty and hunger.",
+   "official_no": "GS2.14",
+   "description": "Official syllabus line GS2.14.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0044",
+    "gsm.two.0045"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0044": {
+   "id": "gsm.two.0044",
+   "level": 3,
+   "kind": "theme",
+   "label": "Poverty",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Measurement and causes of poverty and anti-poverty programmes.",
+   "home": "gsm.two.0043",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0043"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0007"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0070"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0045": {
+   "id": "gsm.two.0045",
+   "level": 3,
+   "kind": "theme",
+   "label": "Hunger & Malnutrition",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Hunger, malnutrition and food security.",
+   "home": "gsm.two.0043",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0043"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.soc.0041"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0042"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0046": {
+   "id": "gsm.two.0046",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Governance, Transparency & E-Governance",
+   "aliases": [],
+   "syllabus_text": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+   "official_no": "GS2.15",
+   "description": "Official syllabus line GS2.15.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0047",
+    "gsm.two.0048",
+    "gsm.two.0049",
+    "gsm.two.0050"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0047": {
+   "id": "gsm.two.0047",
+   "level": 3,
+   "kind": "theme",
+   "label": "Good Governance",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Principles of good governance and administrative reforms.",
+   "home": "gsm.two.0046",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0046"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0125"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0048": {
+   "id": "gsm.two.0048",
+   "level": 3,
+   "kind": "theme",
+   "label": "Transparency & Accountability",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "RTI, citizen's charters and social audit.",
+   "home": "gsm.two.0046",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0046"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0126"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0049": {
+   "id": "gsm.two.0049",
+   "level": 3,
+   "kind": "theme",
+   "label": "E-Governance: Models, Successes & Limits",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Digital governance, its applications and limits.",
+   "home": "gsm.two.0046",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0046"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0129"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0050": {
+   "id": "gsm.two.0050",
+   "level": 3,
+   "kind": "theme",
+   "label": "Governance & E-Governance in Karnataka",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Sakala, Bhoomi and other Karnataka initiatives.",
+   "home": "gsm.two.0046",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0046"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0140"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0143"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0051": {
+   "id": "gsm.two.0051",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Role of Civil Services in a Democracy",
+   "aliases": [],
+   "syllabus_text": "Role of civil services in a democracy.",
+   "official_no": "GS2.16",
+   "description": "Official syllabus line GS2.16.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0052",
+    "gsm.two.0053",
+    "gsm.two.0057"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0052": {
+   "id": "gsm.two.0052",
+   "level": 3,
+   "kind": "theme",
+   "label": "Civil Services: Role & Reforms",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Neutrality, lateral entry and civil service reforms.",
+   "home": "gsm.two.0051",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0051"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0130"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0053": {
+   "id": "gsm.two.0053",
+   "level": 3,
+   "kind": "theme",
+   "label": "Public Administration Concepts",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Public and private administration, New Public Administration, development administration and welfare administration (KAS GS2 Section III).",
+   "home": "gsm.two.0051",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0051"
+   ],
+   "children": [
+    "gsm.two.0054",
+    "gsm.two.0055",
+    "gsm.two.0056"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0124"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0054": {
+   "id": "gsm.two.0054",
+   "level": 4,
+   "kind": "dimension",
+   "label": "New Public Administration and New Public Management",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.two.0053",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0051",
+    "gsm.two.0053"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0055": {
+   "id": "gsm.two.0055",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Development Administration",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.two.0053",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0051",
+    "gsm.two.0053"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0056": {
+   "id": "gsm.two.0056",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Formal and Informal Organisation",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.two.0053",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0051",
+    "gsm.two.0053"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0057": {
+   "id": "gsm.two.0057",
+   "level": 3,
+   "kind": "theme",
+   "label": "Management Concepts & Tools",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Organisational behaviour, functional management, leadership and management tools (KAS GS2 Section III).",
+   "home": "gsm.two.0051",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0051"
+   ],
+   "children": [
+    "gsm.two.0058",
+    "gsm.two.0059",
+    "gsm.two.0060",
+    "gsm.two.0061"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.rsn.0030"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0058": {
+   "id": "gsm.two.0058",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Leadership and Motivation",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.two.0057",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0051",
+    "gsm.two.0057"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0059": {
+   "id": "gsm.two.0059",
+   "level": 4,
+   "kind": "dimension",
+   "label": "PERT and CPM",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.two.0057",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0051",
+    "gsm.two.0057"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0060": {
+   "id": "gsm.two.0060",
+   "level": 4,
+   "kind": "dimension",
+   "label": "SWOT Analysis and PDCA Cycle",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.two.0057",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0051",
+    "gsm.two.0057"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0061": {
+   "id": "gsm.two.0061",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Delegation, Centralisation and Decentralisation",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.two.0057",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0051",
+    "gsm.two.0057"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0062": {
+   "id": "gsm.two.0062",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "India and its Neighbourhood",
+   "aliases": [],
+   "syllabus_text": "India and its neighborhood- relations.",
+   "official_no": "GS2.17",
+   "description": "Official syllabus line GS2.17.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0063"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0063": {
+   "id": "gsm.two.0063",
+   "level": 3,
+   "kind": "theme",
+   "label": "India and its Neighbours",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Relations with Pakistan, China and other neighbours.",
+   "home": "gsm.two.0062",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0062"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.irl.0006"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0064": {
+   "id": "gsm.two.0064",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Bilateral, Regional & Global Groupings",
+   "aliases": [],
+   "syllabus_text": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests",
+   "official_no": "GS2.18",
+   "description": "Official syllabus line GS2.18.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0065",
+    "gsm.two.0066",
+    "gsm.two.0067"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0065": {
+   "id": "gsm.two.0065",
+   "level": 3,
+   "kind": "theme",
+   "label": "Bilateral Relations with Major Powers & Regions",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Ties with the USA, Russia, Europe, Japan and world regions.",
+   "home": "gsm.two.0064",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0064"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.irl.0013"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.irl.0018"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0066": {
+   "id": "gsm.two.0066",
+   "level": 3,
+   "kind": "theme",
+   "label": "Regional & Global Groupings",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "G20, BRICS, SCO, Quad, SAARC, BIMSTEC and others.",
+   "home": "gsm.two.0064",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0064"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.irl.0030"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0067": {
+   "id": "gsm.two.0067",
+   "level": 3,
+   "kind": "theme",
+   "label": "Trade & Strategic Agreements",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Trade, defence and connectivity agreements.",
+   "home": "gsm.two.0064",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0064"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0062"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0068": {
+   "id": "gsm.two.0068",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Policies of Developed & Developing Countries; Diaspora",
+   "aliases": [],
+   "syllabus_text": "Effect of policies and politics of developed and developing countries on India's interests, Indian diaspora.",
+   "official_no": "GS2.19",
+   "description": "Official syllabus line GS2.19.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0069",
+    "gsm.two.0070"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0069": {
+   "id": "gsm.two.0069",
+   "level": 3,
+   "kind": "theme",
+   "label": "Effects of Foreign Policies on India",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Tariffs, sanctions, migration rules and conflicts affecting India.",
+   "home": "gsm.two.0068",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0068"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.irl.0035"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0070": {
+   "id": "gsm.two.0070",
+   "level": 3,
+   "kind": "theme",
+   "label": "Indian Diaspora",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Diaspora and its role.",
+   "home": "gsm.two.0068",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0068"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.irl.0042"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0071": {
+   "id": "gsm.two.0071",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "International Institutions, Agencies & Fora",
+   "aliases": [],
+   "syllabus_text": "Important International institutions, agencies and fora- their structure, mandate.",
+   "official_no": "GS2.20",
+   "description": "Official syllabus line GS2.20.",
+   "home": "gsm.two.0001",
+   "ancestors": [
+    "gsm.two.0001"
+   ],
+   "children": [
+    "gsm.two.0072",
+    "gsm.two.0073"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0072": {
+   "id": "gsm.two.0072",
+   "level": 3,
+   "kind": "theme",
+   "label": "United Nations & Its Agencies",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "UN organs, reform and specialised agencies.",
+   "home": "gsm.two.0071",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0071"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.irl.0024"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.two.0073": {
+   "id": "gsm.two.0073",
+   "level": 3,
+   "kind": "theme",
+   "label": "Global Economic Institutions",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "IMF, World Bank, WTO and development banks.",
+   "home": "gsm.two.0071",
+   "ancestors": [
+    "gsm.two.0001",
+    "gsm.two.0071"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0063"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs2",
+    "kpsc.kas.mains.gs2"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0001": {
+   "id": "gsm.thr.0001",
+   "level": 1,
+   "kind": "paper",
+   "label": "GS Paper III",
+   "aliases": [
+    "GS3",
+    "General Studies III",
+    "Paper-IV"
+   ],
+   "syllabus_text": "General Studies-III : Technology, Economic Development, Bio diversity, Environment, Security and Disaster Management.",
+   "official_no": "",
+   "description": "Technology, Economic Development, Bio diversity, Environment, Security and Disaster Management.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "gsm.thr.0002",
+    "gsm.thr.0007",
+    "gsm.thr.0009",
+    "gsm.thr.0011",
+    "gsm.thr.0017",
+    "gsm.thr.0021",
+    "gsm.thr.0023",
+    "gsm.thr.0025",
+    "gsm.thr.0028",
+    "gsm.thr.0032",
+    "gsm.thr.0034",
+    "gsm.thr.0037",
+    "gsm.thr.0040",
+    "gsm.thr.0045",
+    "gsm.thr.0051",
+    "gsm.thr.0053",
+    "gsm.thr.0055",
+    "gsm.thr.0057",
+    "gsm.thr.0060",
+    "gsm.thr.0063"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0002": {
+   "id": "gsm.thr.0002",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Planning, Resources, Growth, Development & Employment",
+   "aliases": [],
+   "syllabus_text": "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.",
+   "official_no": "GS3.1",
+   "description": "Official syllabus line GS3.1.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0003",
+    "gsm.thr.0004",
+    "gsm.thr.0005",
+    "gsm.thr.0006"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0003": {
+   "id": "gsm.thr.0003",
+   "level": 3,
+   "kind": "theme",
+   "label": "Planning in India",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Five-year plans, NITI Aayog and decentralised planning.",
+   "home": "gsm.thr.0002",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0009"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0004": {
+   "id": "gsm.thr.0004",
+   "level": 3,
+   "kind": "theme",
+   "label": "Growth, Development & Employment",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "National income, growth versus development, and unemployment.",
+   "home": "gsm.thr.0002",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0002"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0005": {
+   "id": "gsm.thr.0005",
+   "level": 3,
+   "kind": "theme",
+   "label": "Mobilisation of Resources",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Savings, investment, taxation and borrowing.",
+   "home": "gsm.thr.0002",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0015"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0027"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0006": {
+   "id": "gsm.thr.0006",
+   "level": 3,
+   "kind": "theme",
+   "label": "Economy of Karnataka & Rural Development",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Karnataka's economy, planning and rural development (KAS GS1 Section III).",
+   "home": "gsm.thr.0002",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0074"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0068"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0007": {
+   "id": "gsm.thr.0007",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Inclusive Growth",
+   "aliases": [],
+   "syllabus_text": "Inclusive growth and issues arising from it.",
+   "official_no": "GS3.2",
+   "description": "Official syllabus line GS3.2.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0008"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0008": {
+   "id": "gsm.thr.0008",
+   "level": 3,
+   "kind": "theme",
+   "label": "Inclusive Growth & Inequality",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Regional, social and gender gaps in growth.",
+   "home": "gsm.thr.0007",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0007"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0015"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0016"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0009": {
+   "id": "gsm.thr.0009",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Government Budgeting",
+   "aliases": [],
+   "syllabus_text": "Government Budgeting.",
+   "official_no": "GS3.3",
+   "description": "Official syllabus line GS3.3.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0010"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0010": {
+   "id": "gsm.thr.0010",
+   "level": 3,
+   "kind": "theme",
+   "label": "Union Budget, Deficits & Fiscal Policy",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Budget, deficits, FRBM and taxation.",
+   "home": "gsm.thr.0009",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0009"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0027"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0065"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0011": {
+   "id": "gsm.thr.0011",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Crops, Irrigation & Agricultural Marketing",
+   "aliases": [],
+   "syllabus_text": "Major crops—cropping patterns in various parts of the country, – different types of irrigation and irrigation systems –storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers",
+   "official_no": "GS3.4",
+   "description": "Official syllabus line GS3.4.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0012",
+    "gsm.thr.0013",
+    "gsm.thr.0014",
+    "gsm.thr.0015",
+    "gsm.thr.0016"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0012": {
+   "id": "gsm.thr.0012",
+   "level": 3,
+   "kind": "theme",
+   "label": "Cropping Patterns",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Major crops and cropping seasons across India.",
+   "home": "gsm.thr.0011",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0058"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0036"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0013": {
+   "id": "gsm.thr.0013",
+   "level": 3,
+   "kind": "theme",
+   "label": "Irrigation Systems",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Types of irrigation and water use.",
+   "home": "gsm.thr.0011",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0039"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0060"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0014": {
+   "id": "gsm.thr.0014",
+   "level": 3,
+   "kind": "theme",
+   "label": "Storage, Transport & Marketing",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Warehousing, APMCs, e-NAM and marketing constraints.",
+   "home": "gsm.thr.0011",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0041"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0015": {
+   "id": "gsm.thr.0015",
+   "level": 3,
+   "kind": "theme",
+   "label": "E-Technology for Farmers",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Digital agriculture and precision farming.",
+   "home": "gsm.thr.0011",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0038"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0073"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0016": {
+   "id": "gsm.thr.0016",
+   "level": 3,
+   "kind": "theme",
+   "label": "Agricultural Science & Horticulture",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Crop science, horticulture, sericulture and agricultural research (KAS GS3 Section II).",
+   "home": "gsm.thr.0011",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0068"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0017": {
+   "id": "gsm.thr.0017",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Farm Subsidies, MSP, PDS & Food Security",
+   "aliases": [],
+   "syllabus_text": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System- objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+   "official_no": "GS3.5",
+   "description": "Official syllabus line GS3.5.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0018",
+    "gsm.thr.0019",
+    "gsm.thr.0020"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0018": {
+   "id": "gsm.thr.0018",
+   "level": 3,
+   "kind": "theme",
+   "label": "Farm Subsidies & MSP",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Input subsidies, income support and minimum support prices.",
+   "home": "gsm.thr.0017",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0034"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0040"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0041"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0019": {
+   "id": "gsm.thr.0019",
+   "level": 3,
+   "kind": "theme",
+   "label": "PDS, Buffer Stocks & Food Security",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Public distribution, buffer norms and the food security law.",
+   "home": "gsm.thr.0017",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0042"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0020": {
+   "id": "gsm.thr.0020",
+   "level": 3,
+   "kind": "theme",
+   "label": "Technology Missions & Animal Rearing",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Technology missions and the economics of livestock.",
+   "home": "gsm.thr.0017",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0043"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0072"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0021": {
+   "id": "gsm.thr.0021",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Food Processing Industries",
+   "aliases": [],
+   "syllabus_text": "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.",
+   "official_no": "GS3.6",
+   "description": "Official syllabus line GS3.6.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0022"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0022": {
+   "id": "gsm.thr.0022",
+   "level": 3,
+   "kind": "theme",
+   "label": "Food Processing & Supply Chains",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Scope, location and supply chain of food processing.",
+   "home": "gsm.thr.0021",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0021"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0044"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0073"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0023": {
+   "id": "gsm.thr.0023",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Land Reforms in India",
+   "aliases": [],
+   "syllabus_text": "Land reforms in India.",
+   "official_no": "GS3.7",
+   "description": "Official syllabus line GS3.7.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0024"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0024": {
+   "id": "gsm.thr.0024",
+   "level": 3,
+   "kind": "theme",
+   "label": "Land Reforms",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Abolition of intermediaries, tenancy reform, ceilings and land records.",
+   "home": "gsm.thr.0023",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0023"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0037"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0158"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0025": {
+   "id": "gsm.thr.0025",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Liberalisation & Industrial Policy",
+   "aliases": [],
+   "syllabus_text": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+   "official_no": "GS3.8",
+   "description": "Official syllabus line GS3.8.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0026",
+    "gsm.thr.0027"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0026": {
+   "id": "gsm.thr.0026",
+   "level": 3,
+   "kind": "theme",
+   "label": "Liberalisation and Its Effects",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "The 1991 reforms and their effects.",
+   "home": "gsm.thr.0025",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0025"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0014"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0027": {
+   "id": "gsm.thr.0027",
+   "level": 3,
+   "kind": "theme",
+   "label": "Industrial Policy & Industrial Growth",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Changes in industrial policy, manufacturing and MSMEs.",
+   "home": "gsm.thr.0025",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0025"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0045"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0028": {
+   "id": "gsm.thr.0028",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Infrastructure: Energy, Ports, Roads, Airports, Railways",
+   "aliases": [],
+   "syllabus_text": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+   "official_no": "GS3.9",
+   "description": "Official syllabus line GS3.9.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0029",
+    "gsm.thr.0030",
+    "gsm.thr.0031"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0029": {
+   "id": "gsm.thr.0029",
+   "level": 3,
+   "kind": "theme",
+   "label": "Transport Infrastructure",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Roads, railways, ports, airports and logistics.",
+   "home": "gsm.thr.0028",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0028"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0053"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0030": {
+   "id": "gsm.thr.0030",
+   "level": 3,
+   "kind": "theme",
+   "label": "Energy Infrastructure",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Power sector and energy security.",
+   "home": "gsm.thr.0028",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0028"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0054"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0063"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0031": {
+   "id": "gsm.thr.0031",
+   "level": 3,
+   "kind": "theme",
+   "label": "Energy Resources & Renewables",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Hydel, thermal, nuclear and renewable energy, incentives and investment (KAS GS3 Section I).",
+   "home": "gsm.thr.0028",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0028"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0064"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.geo.0062"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0032": {
+   "id": "gsm.thr.0032",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Investment Models",
+   "aliases": [],
+   "syllabus_text": "Investment models.",
+   "official_no": "GS3.10",
+   "description": "Official syllabus line GS3.10.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0033"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0033": {
+   "id": "gsm.thr.0033",
+   "level": 3,
+   "kind": "theme",
+   "label": "PPP & Infrastructure Finance",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "PPP models and infrastructure financing.",
+   "home": "gsm.thr.0032",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0032"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0056"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0034": {
+   "id": "gsm.thr.0034",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Science & Technology in Everyday Life",
+   "aliases": [],
+   "syllabus_text": "Science and Technology- developments and their applications and effects in everyday life",
+   "official_no": "GS3.11",
+   "description": "Official syllabus line GS3.11.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0035",
+    "gsm.thr.0036"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0035": {
+   "id": "gsm.thr.0035",
+   "level": 3,
+   "kind": "theme",
+   "label": "S&T Developments & Their Applications",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Uses of science and technology in daily life and development.",
+   "home": "gsm.thr.0034",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0034"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0079"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0049"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0036": {
+   "id": "gsm.thr.0036",
+   "level": 3,
+   "kind": "theme",
+   "label": "Natural Sciences & Health (KAS)",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Plants, animals, microbes and human health (KAS GS3 Section II).",
+   "home": "gsm.thr.0034",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0034"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0017"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0023"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0037": {
+   "id": "gsm.thr.0037",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Achievements of Indians in S&T; Indigenisation",
+   "aliases": [],
+   "syllabus_text": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+   "official_no": "GS3.12",
+   "description": "Official syllabus line GS3.12.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0038",
+    "gsm.thr.0039"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0038": {
+   "id": "gsm.thr.0038",
+   "level": 3,
+   "kind": "theme",
+   "label": "Achievements of Indians in S&T",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Indian scientists and institutions.",
+   "home": "gsm.thr.0037",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0037"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0075"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0039": {
+   "id": "gsm.thr.0039",
+   "level": 3,
+   "kind": "theme",
+   "label": "Indigenisation of Technology",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Self-reliance in defence, space and electronics.",
+   "home": "gsm.thr.0037",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0037"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0043"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0053"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0040": {
+   "id": "gsm.thr.0040",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "IT, Space, Computers, Robotics, Nano, Bio & IPR",
+   "aliases": [],
+   "syllabus_text": "Awareness in the fields of IT, Space, Computers, robotics, nano-technology, bio-technology and issues relating to intellectual property rights.",
+   "official_no": "GS3.13",
+   "description": "Official syllabus line GS3.13.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0041",
+    "gsm.thr.0042",
+    "gsm.thr.0043",
+    "gsm.thr.0044"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0041": {
+   "id": "gsm.thr.0041",
+   "level": 3,
+   "kind": "theme",
+   "label": "IT, Computers & Robotics",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "ICT, AI and robotics.",
+   "home": "gsm.thr.0040",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0040"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0049"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.cmp.0002"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0042": {
+   "id": "gsm.thr.0042",
+   "level": 3,
+   "kind": "theme",
+   "label": "Space Technology",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "India's space programme and applications.",
+   "home": "gsm.thr.0040",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0040"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0030"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0043": {
+   "id": "gsm.thr.0043",
+   "level": 3,
+   "kind": "theme",
+   "label": "Nanotechnology & Biotechnology",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Nanotech and biotech and their applications.",
+   "home": "gsm.thr.0040",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0040"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0067"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0056"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0044": {
+   "id": "gsm.thr.0044",
+   "level": 3,
+   "kind": "theme",
+   "label": "Intellectual Property Rights",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Patents and protection of traditional knowledge.",
+   "home": "gsm.thr.0040",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0040"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sci.0080"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0051"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0045": {
+   "id": "gsm.thr.0045",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Conservation, Pollution & EIA",
+   "aliases": [],
+   "syllabus_text": "Conservation, environmental pollution and degradation, environmental impact assessment",
+   "official_no": "GS3.14",
+   "description": "Official syllabus line GS3.14.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0046",
+    "gsm.thr.0047",
+    "gsm.thr.0048",
+    "gsm.thr.0049",
+    "gsm.thr.0050"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0046": {
+   "id": "gsm.thr.0046",
+   "level": 3,
+   "kind": "theme",
+   "label": "Conservation of Biodiversity",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Protected areas and species conservation.",
+   "home": "gsm.thr.0045",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0045"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.env.0007"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0047": {
+   "id": "gsm.thr.0047",
+   "level": 3,
+   "kind": "theme",
+   "label": "Environmental Pollution & Degradation",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Air, water and land pollution and waste.",
+   "home": "gsm.thr.0045",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0045"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.env.0014"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0048": {
+   "id": "gsm.thr.0048",
+   "level": 3,
+   "kind": "theme",
+   "label": "Environmental Impact Assessment",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "EIA and environmental clearances.",
+   "home": "gsm.thr.0045",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0045"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.env.0028"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0049": {
+   "id": "gsm.thr.0049",
+   "level": 3,
+   "kind": "theme",
+   "label": "Climate Change",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Climate science, negotiations and India's climate action.",
+   "home": "gsm.thr.0045",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0045"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.env.0020"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0050": {
+   "id": "gsm.thr.0050",
+   "level": 3,
+   "kind": "theme",
+   "label": "Environment of Karnataka",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Western Ghats, wildlife and environmental issues in Karnataka.",
+   "home": "gsm.thr.0045",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0045"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.env.0037"
+    }
+   ],
+   "exam_tags": [
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0051": {
+   "id": "gsm.thr.0051",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Disaster & Disaster Management",
+   "aliases": [],
+   "syllabus_text": "Disaster and disaster management.",
+   "official_no": "GS3.15",
+   "description": "Official syllabus line GS3.15.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0052"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0052": {
+   "id": "gsm.thr.0052",
+   "level": 3,
+   "kind": "theme",
+   "label": "Disaster Management in India",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Hazards, the DM framework and global frameworks.",
+   "home": "gsm.thr.0051",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0051"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.env.0031"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0053": {
+   "id": "gsm.thr.0053",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Development and Spread of Extremism",
+   "aliases": [],
+   "syllabus_text": "Linkages between development and spread of extremism.",
+   "official_no": "GS3.16",
+   "description": "Official syllabus line GS3.16.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0054"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0054": {
+   "id": "gsm.thr.0054",
+   "level": 3,
+   "kind": "theme",
+   "label": "Development–Extremism Linkages",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Left Wing Extremism and the security-and-development approach.",
+   "home": "gsm.thr.0053",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0053"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sec.0009"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sec.0003"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3",
+    "kpsc.kas.mains.gs1"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0055": {
+   "id": "gsm.thr.0055",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "External State & Non-State Actors",
+   "aliases": [],
+   "syllabus_text": "Role of external state and non-state actors in creating challenges to internal security.",
+   "official_no": "GS3.17",
+   "description": "Official syllabus line GS3.17.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0056"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0056": {
+   "id": "gsm.thr.0056",
+   "level": 3,
+   "kind": "theme",
+   "label": "Cross-Border Terrorism & Insurgency",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Terrorism, insurgency and radicalisation backed from abroad.",
+   "home": "gsm.thr.0055",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0055"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sec.0007"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0057": {
+   "id": "gsm.thr.0057",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Communication Networks, Cyber Security & Money Laundering",
+   "aliases": [],
+   "syllabus_text": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention",
+   "official_no": "GS3.18",
+   "description": "Official syllabus line GS3.18.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0058",
+    "gsm.thr.0059"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0058": {
+   "id": "gsm.thr.0058",
+   "level": 3,
+   "kind": "theme",
+   "label": "Cyber Security & Social Media",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Cyber threats, fake news and information warfare.",
+   "home": "gsm.thr.0057",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0057"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sec.0018"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0059": {
+   "id": "gsm.thr.0059",
+   "level": 3,
+   "kind": "theme",
+   "label": "Money Laundering & Its Prevention",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "PMLA, FATF and terror financing.",
+   "home": "gsm.thr.0057",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0057"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sec.0023"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0060": {
+   "id": "gsm.thr.0060",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Border Areas & Organised Crime–Terrorism Links",
+   "aliases": [],
+   "syllabus_text": "Security challenges and their management in border areas; – linkages of organized crime with terrorism",
+   "official_no": "GS3.19",
+   "description": "Official syllabus line GS3.19.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0061",
+    "gsm.thr.0062"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0061": {
+   "id": "gsm.thr.0061",
+   "level": 3,
+   "kind": "theme",
+   "label": "Border Management",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Guarding and development of land and coastal borders.",
+   "home": "gsm.thr.0060",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0060"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sec.0013"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0062": {
+   "id": "gsm.thr.0062",
+   "level": 3,
+   "kind": "theme",
+   "label": "Organised Crime & Terrorism",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Drugs, smuggling, fake currency and the crime–terror nexus.",
+   "home": "gsm.thr.0060",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0060"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sec.0022"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0063": {
+   "id": "gsm.thr.0063",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Security Forces & Agencies",
+   "aliases": [],
+   "syllabus_text": "Various Security forces and agencies and their mandate",
+   "official_no": "GS3.20",
+   "description": "Official syllabus line GS3.20.",
+   "home": "gsm.thr.0001",
+   "ancestors": [
+    "gsm.thr.0001"
+   ],
+   "children": [
+    "gsm.thr.0064"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.thr.0064": {
+   "id": "gsm.thr.0064",
+   "level": 3,
+   "kind": "theme",
+   "label": "Mandates of Forces & Agencies",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Armed forces, CAPFs and intelligence agencies.",
+   "home": "gsm.thr.0063",
+   "ancestors": [
+    "gsm.thr.0001",
+    "gsm.thr.0063"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sec.0002"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs3"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0001": {
+   "id": "gsm.fou.0001",
+   "level": 1,
+   "kind": "paper",
+   "label": "GS Paper IV: Ethics, Integrity & Aptitude",
+   "aliases": [
+    "GS4",
+    "General Studies IV",
+    "Ethics Paper",
+    "Paper-V"
+   ],
+   "syllabus_text": "General Studies- IV: Ethics, Integrity, and Aptitude",
+   "official_no": "",
+   "description": "Ethics, Integrity, and Aptitude: attitude and approach to integrity, probity in public life and problem solving, including case studies.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "gsm.fou.0002",
+    "gsm.fou.0018",
+    "gsm.fou.0029",
+    "gsm.fou.0037",
+    "gsm.fou.0042",
+    "gsm.fou.0060",
+    "gsm.fou.0073",
+    "gsm.fou.0083"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0002": {
+   "id": "gsm.fou.0002",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Ethics and Human Interface",
+   "aliases": [],
+   "syllabus_text": "Ethics and Human Interface: Essence, determinants and consequences of Ethics in - human actions; dimensions of ethics; ethics - in private and public relationships. Human Values – lessons from the lives and teachings of great leaders, reformers and administrators; role of family, society and educational institutions in inculcating values.",
+   "official_no": "GS4.1",
+   "description": "Official syllabus line GS4.1.",
+   "home": "gsm.fou.0001",
+   "ancestors": [
+    "gsm.fou.0001"
+   ],
+   "children": [
+    "gsm.fou.0003",
+    "gsm.fou.0007",
+    "gsm.fou.0011",
+    "gsm.fou.0014"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0003": {
+   "id": "gsm.fou.0003",
+   "level": 3,
+   "kind": "theme",
+   "label": "Essence, Determinants & Consequences of Ethics",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "What ethics is and what shapes ethical action.",
+   "home": "gsm.fou.0002",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002"
+   ],
+   "children": [
+    "gsm.fou.0004",
+    "gsm.fou.0005",
+    "gsm.fou.0006"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0004": {
+   "id": "gsm.fou.0004",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Ethics, Morality and Law",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0003",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002",
+    "gsm.fou.0003"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0005": {
+   "id": "gsm.fou.0005",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Determinants: Individual, Society, Religion and Law",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0003",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002",
+    "gsm.fou.0003"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0006": {
+   "id": "gsm.fou.0006",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Consequences of Ethical and Unethical Conduct",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0003",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002",
+    "gsm.fou.0003"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0007": {
+   "id": "gsm.fou.0007",
+   "level": 3,
+   "kind": "theme",
+   "label": "Dimensions of Ethics",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Branches and dimensions of ethics.",
+   "home": "gsm.fou.0002",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002"
+   ],
+   "children": [
+    "gsm.fou.0008",
+    "gsm.fou.0009",
+    "gsm.fou.0010"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0008": {
+   "id": "gsm.fou.0008",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Normative Ethics",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0007",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002",
+    "gsm.fou.0007"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0009": {
+   "id": "gsm.fou.0009",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Applied Ethics",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0007",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002",
+    "gsm.fou.0007"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0010": {
+   "id": "gsm.fou.0010",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Meta-Ethics and Descriptive Ethics",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0007",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002",
+    "gsm.fou.0007"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0011": {
+   "id": "gsm.fou.0011",
+   "level": 3,
+   "kind": "theme",
+   "label": "Ethics in Private & Public Relationships",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Ethics at home, at work and in public office.",
+   "home": "gsm.fou.0002",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002"
+   ],
+   "children": [
+    "gsm.fou.0012",
+    "gsm.fou.0013"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0012": {
+   "id": "gsm.fou.0012",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Private versus Public Morality",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0011",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002",
+    "gsm.fou.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0013": {
+   "id": "gsm.fou.0013",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Conflict of Interest",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0011",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002",
+    "gsm.fou.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0014": {
+   "id": "gsm.fou.0014",
+   "level": 3,
+   "kind": "theme",
+   "label": "Human Values & Lessons from Great Lives",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Values drawn from leaders, reformers and administrators.",
+   "home": "gsm.fou.0002",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002"
+   ],
+   "children": [
+    "gsm.fou.0015",
+    "gsm.fou.0016",
+    "gsm.fou.0017"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0114"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0015": {
+   "id": "gsm.fou.0015",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Lessons from Leaders and Reformers",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0014",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002",
+    "gsm.fou.0014"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0016": {
+   "id": "gsm.fou.0016",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Lessons from Administrators",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0014",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002",
+    "gsm.fou.0014"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0017": {
+   "id": "gsm.fou.0017",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Role of Family, Society and Education",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0014",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0002",
+    "gsm.fou.0014"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0018": {
+   "id": "gsm.fou.0018",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Attitude",
+   "aliases": [],
+   "syllabus_text": "Attitude: content, structure, function; its influence and relation with thought and behaviour; moral and political attitudes; social influence and persuasion.",
+   "official_no": "GS4.2",
+   "description": "Official syllabus line GS4.2.",
+   "home": "gsm.fou.0001",
+   "ancestors": [
+    "gsm.fou.0001"
+   ],
+   "children": [
+    "gsm.fou.0019",
+    "gsm.fou.0022",
+    "gsm.fou.0025",
+    "gsm.fou.0026"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0019": {
+   "id": "gsm.fou.0019",
+   "level": 3,
+   "kind": "theme",
+   "label": "Content, Structure & Function of Attitude",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Components and functions of attitudes.",
+   "home": "gsm.fou.0018",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0018"
+   ],
+   "children": [
+    "gsm.fou.0020",
+    "gsm.fou.0021"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0020": {
+   "id": "gsm.fou.0020",
+   "level": 4,
+   "kind": "dimension",
+   "label": "ABC Model of Attitude",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0019",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0018",
+    "gsm.fou.0019"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0021": {
+   "id": "gsm.fou.0021",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Functions of Attitude",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0019",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0018",
+    "gsm.fou.0019"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0022": {
+   "id": "gsm.fou.0022",
+   "level": 3,
+   "kind": "theme",
+   "label": "Attitude, Thought & Behaviour",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "How attitudes shape and are shaped by behaviour.",
+   "home": "gsm.fou.0018",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0018"
+   ],
+   "children": [
+    "gsm.fou.0023",
+    "gsm.fou.0024"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0023": {
+   "id": "gsm.fou.0023",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Cognitive Dissonance",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0022",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0018",
+    "gsm.fou.0022"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0024": {
+   "id": "gsm.fou.0024",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Attitude–Behaviour Gap",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0022",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0018",
+    "gsm.fou.0022"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0025": {
+   "id": "gsm.fou.0025",
+   "level": 3,
+   "kind": "theme",
+   "label": "Moral & Political Attitudes",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Attitudes on right and wrong and on politics.",
+   "home": "gsm.fou.0018",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0018"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0026": {
+   "id": "gsm.fou.0026",
+   "level": 3,
+   "kind": "theme",
+   "label": "Social Influence & Persuasion",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "How attitudes change.",
+   "home": "gsm.fou.0018",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0018"
+   ],
+   "children": [
+    "gsm.fou.0027",
+    "gsm.fou.0028"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0027": {
+   "id": "gsm.fou.0027",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Conformity, Compliance and Obedience",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0026",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0018",
+    "gsm.fou.0026"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0028": {
+   "id": "gsm.fou.0028",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Persuasion and Its Models",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0026",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0018",
+    "gsm.fou.0026"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0029": {
+   "id": "gsm.fou.0029",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Aptitude & Foundational Values for Civil Service",
+   "aliases": [],
+   "syllabus_text": "Aptitude and foundational values for Civil Service , integrity, impartiality and non-partisanship, objectivity, dedication to public service, empathy, tolerance and compassion towards the weaker-sections.",
+   "official_no": "GS4.3",
+   "description": "Official syllabus line GS4.3.",
+   "home": "gsm.fou.0001",
+   "ancestors": [
+    "gsm.fou.0001"
+   ],
+   "children": [
+    "gsm.fou.0030",
+    "gsm.fou.0031"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0030": {
+   "id": "gsm.fou.0030",
+   "level": 3,
+   "kind": "theme",
+   "label": "Aptitude for Civil Service",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Aptitude and how it differs from attitude.",
+   "home": "gsm.fou.0029",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0029"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0031": {
+   "id": "gsm.fou.0031",
+   "level": 3,
+   "kind": "theme",
+   "label": "Foundational Values",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Core values of a civil servant.",
+   "home": "gsm.fou.0029",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0029"
+   ],
+   "children": [
+    "gsm.fou.0032",
+    "gsm.fou.0033",
+    "gsm.fou.0034",
+    "gsm.fou.0035",
+    "gsm.fou.0036"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0130"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0032": {
+   "id": "gsm.fou.0032",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Integrity",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0031",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0029",
+    "gsm.fou.0031"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0033": {
+   "id": "gsm.fou.0033",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Impartiality and Non-Partisanship",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0031",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0029",
+    "gsm.fou.0031"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0034": {
+   "id": "gsm.fou.0034",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Objectivity",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0031",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0029",
+    "gsm.fou.0031"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0035": {
+   "id": "gsm.fou.0035",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Dedication to Public Service",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0031",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0029",
+    "gsm.fou.0031"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0036": {
+   "id": "gsm.fou.0036",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Empathy, Tolerance and Compassion",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0031",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0029",
+    "gsm.fou.0031"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0037": {
+   "id": "gsm.fou.0037",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Emotional Intelligence",
+   "aliases": [],
+   "syllabus_text": "Emotional intelligence-concepts, and their utilities and application in administration and governance.",
+   "official_no": "GS4.4",
+   "description": "Official syllabus line GS4.4.",
+   "home": "gsm.fou.0001",
+   "ancestors": [
+    "gsm.fou.0001"
+   ],
+   "children": [
+    "gsm.fou.0038",
+    "gsm.fou.0041"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0038": {
+   "id": "gsm.fou.0038",
+   "level": 3,
+   "kind": "theme",
+   "label": "Concepts of Emotional Intelligence",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Models and components of emotional intelligence.",
+   "home": "gsm.fou.0037",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0037"
+   ],
+   "children": [
+    "gsm.fou.0039",
+    "gsm.fou.0040"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.rsn.0031"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0039": {
+   "id": "gsm.fou.0039",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Goleman's Model of Emotional Intelligence",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0038",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0037",
+    "gsm.fou.0038"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0040": {
+   "id": "gsm.fou.0040",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Ability Model of Emotional Intelligence",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0038",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0037",
+    "gsm.fou.0038"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0041": {
+   "id": "gsm.fou.0041",
+   "level": 3,
+   "kind": "theme",
+   "label": "Emotional Intelligence in Administration",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Use of emotional intelligence in leadership, conflict and stress.",
+   "home": "gsm.fou.0037",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0037"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0042": {
+   "id": "gsm.fou.0042",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Moral Thinkers & Philosophers of India and the World",
+   "aliases": [],
+   "syllabus_text": "Contributions of moral thinkers and philosophers from India and world.",
+   "official_no": "GS4.5",
+   "description": "Official syllabus line GS4.5.",
+   "home": "gsm.fou.0001",
+   "ancestors": [
+    "gsm.fou.0001"
+   ],
+   "children": [
+    "gsm.fou.0043",
+    "gsm.fou.0050",
+    "gsm.fou.0055"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0043": {
+   "id": "gsm.fou.0043",
+   "level": 3,
+   "kind": "theme",
+   "label": "Indian Moral Thinkers",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Ethical ideas of Indian thinkers.",
+   "home": "gsm.fou.0042",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042"
+   ],
+   "children": [
+    "gsm.fou.0044",
+    "gsm.fou.0045",
+    "gsm.fou.0046",
+    "gsm.fou.0047",
+    "gsm.fou.0048",
+    "gsm.fou.0049"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.art.0040"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.his.0195"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0044": {
+   "id": "gsm.fou.0044",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Buddha and Mahavira",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0043",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042",
+    "gsm.fou.0043"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0045": {
+   "id": "gsm.fou.0045",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Kautilya and Thiruvalluvar",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0043",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042",
+    "gsm.fou.0043"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0046": {
+   "id": "gsm.fou.0046",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Basavanna and the Vachana Tradition",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0043",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042",
+    "gsm.fou.0043"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0047": {
+   "id": "gsm.fou.0047",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Vivekananda and Tagore",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0043",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042",
+    "gsm.fou.0043"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0048": {
+   "id": "gsm.fou.0048",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Gandhi",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0043",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042",
+    "gsm.fou.0043"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0049": {
+   "id": "gsm.fou.0049",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Ambedkar",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0043",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042",
+    "gsm.fou.0043"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0050": {
+   "id": "gsm.fou.0050",
+   "level": 3,
+   "kind": "theme",
+   "label": "Western Moral Thinkers",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Ethical ideas of Western thinkers.",
+   "home": "gsm.fou.0042",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042"
+   ],
+   "children": [
+    "gsm.fou.0051",
+    "gsm.fou.0052",
+    "gsm.fou.0053",
+    "gsm.fou.0054"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0051": {
+   "id": "gsm.fou.0051",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Socrates, Plato and Aristotle",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0050",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042",
+    "gsm.fou.0050"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0052": {
+   "id": "gsm.fou.0052",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Kant",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0050",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042",
+    "gsm.fou.0050"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0053": {
+   "id": "gsm.fou.0053",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Bentham and Mill",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0050",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042",
+    "gsm.fou.0050"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0054": {
+   "id": "gsm.fou.0054",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Rawls",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0050",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042",
+    "gsm.fou.0050"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0055": {
+   "id": "gsm.fou.0055",
+   "level": 3,
+   "kind": "theme",
+   "label": "Ethical Theories",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Main schools of ethical thought.",
+   "home": "gsm.fou.0042",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042"
+   ],
+   "children": [
+    "gsm.fou.0056",
+    "gsm.fou.0057",
+    "gsm.fou.0058",
+    "gsm.fou.0059"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0056": {
+   "id": "gsm.fou.0056",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Virtue Ethics",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0055",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042",
+    "gsm.fou.0055"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0057": {
+   "id": "gsm.fou.0057",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Deontology",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0055",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042",
+    "gsm.fou.0055"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0058": {
+   "id": "gsm.fou.0058",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Utilitarianism and Consequentialism",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0055",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042",
+    "gsm.fou.0055"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0059": {
+   "id": "gsm.fou.0059",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Theories of Justice",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0055",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0042",
+    "gsm.fou.0055"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0060": {
+   "id": "gsm.fou.0060",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Public Service Values & Ethics in Public Administration",
+   "aliases": [],
+   "syllabus_text": "Public/Civil service values and Ethics in Public administration: Status and problems; ethical concerns and dilemmas in government and private institutions; laws, rules, regulations and conscience as sources of ethical guidance; accountability and ethical governance; strengthening of ethical and moral values in governance; ethical issues in international relations and funding; corporate governance.",
+   "official_no": "GS4.6",
+   "description": "Official syllabus line GS4.6.",
+   "home": "gsm.fou.0001",
+   "ancestors": [
+    "gsm.fou.0001"
+   ],
+   "children": [
+    "gsm.fou.0061",
+    "gsm.fou.0062",
+    "gsm.fou.0065",
+    "gsm.fou.0068",
+    "gsm.fou.0071",
+    "gsm.fou.0072"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0061": {
+   "id": "gsm.fou.0061",
+   "level": 3,
+   "kind": "theme",
+   "label": "Status & Problems of Ethics in Public Administration",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "State of ethics in public service in India.",
+   "home": "gsm.fou.0060",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0060"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0062": {
+   "id": "gsm.fou.0062",
+   "level": 3,
+   "kind": "theme",
+   "label": "Ethical Concerns & Dilemmas",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Dilemmas in government and private institutions and ways to resolve them.",
+   "home": "gsm.fou.0060",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0060"
+   ],
+   "children": [
+    "gsm.fou.0063",
+    "gsm.fou.0064"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.rsn.0030"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0063": {
+   "id": "gsm.fou.0063",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Types of Ethical Dilemmas",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0062",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0060",
+    "gsm.fou.0062"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0064": {
+   "id": "gsm.fou.0064",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Frameworks for Resolving Dilemmas",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0062",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0060",
+    "gsm.fou.0062"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0065": {
+   "id": "gsm.fou.0065",
+   "level": 3,
+   "kind": "theme",
+   "label": "Sources of Ethical Guidance",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Laws, rules, regulations and conscience.",
+   "home": "gsm.fou.0060",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0060"
+   ],
+   "children": [
+    "gsm.fou.0066",
+    "gsm.fou.0067"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0066": {
+   "id": "gsm.fou.0066",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Laws, Rules and Regulations",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0065",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0060",
+    "gsm.fou.0065"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0067": {
+   "id": "gsm.fou.0067",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Conscience",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0065",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0060",
+    "gsm.fou.0065"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0068": {
+   "id": "gsm.fou.0068",
+   "level": 3,
+   "kind": "theme",
+   "label": "Accountability & Ethical Governance",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Accountability and ways to strengthen ethics in governance.",
+   "home": "gsm.fou.0060",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0060"
+   ],
+   "children": [
+    "gsm.fou.0069",
+    "gsm.fou.0070"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0125"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0126"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0069": {
+   "id": "gsm.fou.0069",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Nolan Principles of Public Life",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0068",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0060",
+    "gsm.fou.0068"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0070": {
+   "id": "gsm.fou.0070",
+   "level": 4,
+   "kind": "dimension",
+   "label": "2nd ARC Report on Ethics in Governance",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0068",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0060",
+    "gsm.fou.0068"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0071": {
+   "id": "gsm.fou.0071",
+   "level": 3,
+   "kind": "theme",
+   "label": "Ethics in International Relations & Funding",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Ethics in foreign policy, aid and funding.",
+   "home": "gsm.fou.0060",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0060"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.irl.0035"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0072": {
+   "id": "gsm.fou.0072",
+   "level": 3,
+   "kind": "theme",
+   "label": "Corporate Governance",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Ethics in business and corporate governance.",
+   "home": "gsm.fou.0060",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0060"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.eco.0051"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0073": {
+   "id": "gsm.fou.0073",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Probity in Governance",
+   "aliases": [],
+   "syllabus_text": "Probity in Governance: Concept of public service; Philosophical basis of governance and probity; Information sharing and transparency in government, Right to Information, Codes of Ethics, Codes of Conduct, Citizen's Charters, Work culture, Quality of service delivery, Utilization of public funds, challenges of corruption.",
+   "official_no": "GS4.7",
+   "description": "Official syllabus line GS4.7.",
+   "home": "gsm.fou.0001",
+   "ancestors": [
+    "gsm.fou.0001"
+   ],
+   "children": [
+    "gsm.fou.0074",
+    "gsm.fou.0075",
+    "gsm.fou.0076",
+    "gsm.fou.0079",
+    "gsm.fou.0080"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0074": {
+   "id": "gsm.fou.0074",
+   "level": 3,
+   "kind": "theme",
+   "label": "Concept of Public Service & Probity",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Philosophical basis of governance and probity.",
+   "home": "gsm.fou.0073",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0073"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0075": {
+   "id": "gsm.fou.0075",
+   "level": 3,
+   "kind": "theme",
+   "label": "Transparency & Right to Information",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Information sharing and RTI.",
+   "home": "gsm.fou.0073",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0073"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0127"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0076": {
+   "id": "gsm.fou.0076",
+   "level": 3,
+   "kind": "theme",
+   "label": "Codes of Ethics, Codes of Conduct & Citizen's Charters",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Codes for public servants and citizen's charters.",
+   "home": "gsm.fou.0073",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0073"
+   ],
+   "children": [
+    "gsm.fou.0077",
+    "gsm.fou.0078"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0128"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0077": {
+   "id": "gsm.fou.0077",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Codes of Ethics versus Codes of Conduct",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0076",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0073",
+    "gsm.fou.0076"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0078": {
+   "id": "gsm.fou.0078",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Civil Service Conduct Rules",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0076",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0073",
+    "gsm.fou.0076"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0079": {
+   "id": "gsm.fou.0079",
+   "level": 3,
+   "kind": "theme",
+   "label": "Work Culture, Service Delivery & Public Funds",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Work culture, quality of service and use of public money.",
+   "home": "gsm.fou.0073",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0073"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0114"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0080": {
+   "id": "gsm.fou.0080",
+   "level": 3,
+   "kind": "theme",
+   "label": "Challenges of Corruption",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Causes, effects and remedies for corruption.",
+   "home": "gsm.fou.0073",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0073"
+   ],
+   "children": [
+    "gsm.fou.0081",
+    "gsm.fou.0082"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0118"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.pol.0138"
+    },
+    {
+     "rel": "evidence_for",
+     "to": "gsp.sec.0026"
+    }
+   ],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0081": {
+   "id": "gsm.fou.0081",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Causes and Effects of Corruption",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0080",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0073",
+    "gsm.fou.0080"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0082": {
+   "id": "gsm.fou.0082",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Anti-Corruption Laws and Institutions",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0080",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0073",
+    "gsm.fou.0080"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0083": {
+   "id": "gsm.fou.0083",
+   "level": 2,
+   "kind": "syllabus_line",
+   "label": "Case Studies",
+   "aliases": [],
+   "syllabus_text": "Case Studies on above issues.",
+   "official_no": "GS4.8",
+   "description": "Official syllabus line GS4.8.",
+   "home": "gsm.fou.0001",
+   "ancestors": [
+    "gsm.fou.0001"
+   ],
+   "children": [
+    "gsm.fou.0084"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0084": {
+   "id": "gsm.fou.0084",
+   "level": 3,
+   "kind": "theme",
+   "label": "Case Study Approach",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Handling GS4 case studies.",
+   "home": "gsm.fou.0083",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0083"
+   ],
+   "children": [
+    "gsm.fou.0085",
+    "gsm.fou.0086"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0085": {
+   "id": "gsm.fou.0085",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Identifying Stakeholders and Issues",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0084",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0083",
+    "gsm.fou.0084"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  },
+  "gsm.fou.0086": {
+   "id": "gsm.fou.0086",
+   "level": 4,
+   "kind": "dimension",
+   "label": "Weighing Options and Consequences",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "",
+   "home": "gsm.fou.0084",
+   "ancestors": [
+    "gsm.fou.0001",
+    "gsm.fou.0083",
+    "gsm.fou.0084"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.cse.mains.gs4",
+    "kpsc.kas.mains.gs4"
+   ],
+   "status": "approved"
+  }
+ }
+}

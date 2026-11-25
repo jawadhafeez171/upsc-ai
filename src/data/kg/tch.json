@@ -1,0 +1,3939 @@
+{
+ "map": "tch",
+ "schema": "kg/SCHEMA.md",
+ "roots": [
+  "tch.cdp.0001",
+  "tch.edp.0001",
+  "tch.hed.0001",
+  "tch.inc.0001",
+  "tch.lrn.0001",
+  "tch.ped.0001",
+  "tch.ssp.0001"
+ ],
+ "count": 123,
+ "nodes": {
+  "tch.cdp.0001": {
+   "id": "tch.cdp.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Child Development & Educational Psychology",
+   "aliases": [
+    "CDP",
+    "Child Development",
+    "Educational Psychology"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Growth and development, theories of development, and intelligence, creativity and emotional intelligence.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "tch.cdp.0002",
+    "tch.cdp.0007",
+    "tch.cdp.0014"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0002": {
+   "id": "tch.cdp.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Growth & Development of the Child",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Stages and principles of development, heredity and environment, and socialisation.",
+   "home": "tch.cdp.0001",
+   "ancestors": [
+    "tch.cdp.0001"
+   ],
+   "children": [
+    "tch.cdp.0003",
+    "tch.cdp.0004",
+    "tch.cdp.0005",
+    "tch.cdp.0006"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0003": {
+   "id": "tch.cdp.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Stages of Child Development",
+   "aliases": [
+    "Infancy",
+    "Adolescence"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Infancy, early and late childhood, and adolescence.",
+   "home": "tch.cdp.0002",
+   "ancestors": [
+    "tch.cdp.0001",
+    "tch.cdp.0002"
+   ],
+   "children": [
+    "ent.con.7501"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0004": {
+   "id": "tch.cdp.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Principles of Development",
+   "aliases": [
+    "Cephalocaudal",
+    "Proximodistal"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Cephalocaudal and proximodistal trends, continuity and individual differences.",
+   "home": "tch.cdp.0002",
+   "ancestors": [
+    "tch.cdp.0001",
+    "tch.cdp.0002"
+   ],
+   "children": [
+    "ent.con.7502",
+    "ent.con.7503"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0005": {
+   "id": "tch.cdp.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Heredity & Environment",
+   "aliases": [
+    "Nature vs Nurture"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Nature versus nurture and their interaction.",
+   "home": "tch.cdp.0002",
+   "ancestors": [
+    "tch.cdp.0001",
+    "tch.cdp.0002"
+   ],
+   "children": [
+    "ent.con.7504"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0006": {
+   "id": "tch.cdp.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "Socialisation, Self-Concept & Gender Identity",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Agents of socialisation and development of self and gender identity.",
+   "home": "tch.cdp.0002",
+   "ancestors": [
+    "tch.cdp.0001",
+    "tch.cdp.0002"
+   ],
+   "children": [
+    "ent.con.7505"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0007": {
+   "id": "tch.cdp.0007",
+   "level": 2,
+   "kind": "area",
+   "label": "Theories of Development",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Cognitive, socio-cultural, moral and psychosocial theories.",
+   "home": "tch.cdp.0001",
+   "ancestors": [
+    "tch.cdp.0001"
+   ],
+   "children": [
+    "tch.cdp.0008",
+    "tch.cdp.0009",
+    "tch.cdp.0010",
+    "tch.cdp.0011",
+    "tch.cdp.0012",
+    "tch.cdp.0013"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0008": {
+   "id": "tch.cdp.0008",
+   "level": 3,
+   "kind": "topic",
+   "label": "Piaget's Cognitive Development Theory",
+   "aliases": [
+    "Piaget",
+    "Cognitive Development"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Sensorimotor, preoperational, concrete operational and formal operational stages.",
+   "home": "tch.cdp.0007",
+   "ancestors": [
+    "tch.cdp.0001",
+    "tch.cdp.0007"
+   ],
+   "children": [
+    "ent.per.7501",
+    "ent.con.7506",
+    "ent.con.7507"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0009": {
+   "id": "tch.cdp.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Vygotsky's Socio-Cultural Theory",
+   "aliases": [
+    "Vygotsky"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Learning through social interaction: ZPD, scaffolding and private speech.",
+   "home": "tch.cdp.0007",
+   "ancestors": [
+    "tch.cdp.0001",
+    "tch.cdp.0007"
+   ],
+   "children": [
+    "ent.per.7502",
+    "ent.con.7508",
+    "ent.con.7509"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0010": {
+   "id": "tch.cdp.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Kohlberg's Moral Development Theory",
+   "aliases": [
+    "Kohlberg",
+    "Moral Development"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Pre-conventional, conventional and post-conventional levels.",
+   "home": "tch.cdp.0007",
+   "ancestors": [
+    "tch.cdp.0001",
+    "tch.cdp.0007"
+   ],
+   "children": [
+    "ent.per.7503",
+    "ent.con.7510"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0011": {
+   "id": "tch.cdp.0011",
+   "level": 3,
+   "kind": "topic",
+   "label": "Erikson's Psychosocial Theory",
+   "aliases": [
+    "Erikson",
+    "Psychosocial Development"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Eight life-span stages, each with a psychosocial crisis.",
+   "home": "tch.cdp.0007",
+   "ancestors": [
+    "tch.cdp.0001",
+    "tch.cdp.0007"
+   ],
+   "children": [
+    "ent.per.7504",
+    "ent.con.7511"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0012": {
+   "id": "tch.cdp.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Language & Thought",
+   "aliases": [
+    "Language and Cognition"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Relation between language and thinking in Piaget and Vygotsky.",
+   "home": "tch.cdp.0007",
+   "ancestors": [
+    "tch.cdp.0001",
+    "tch.cdp.0007"
+   ],
+   "children": [
+    "ent.con.7554"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0013": {
+   "id": "tch.cdp.0013",
+   "level": 3,
+   "kind": "topic",
+   "label": "Other Theories of Development",
+   "aliases": [
+    "Freud",
+    "Bronfenbrenner"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Freud's psychosexual stages and Bronfenbrenner's ecological systems.",
+   "home": "tch.cdp.0007",
+   "ancestors": [
+    "tch.cdp.0001",
+    "tch.cdp.0007"
+   ],
+   "children": [
+    "ent.per.7505",
+    "ent.per.7506"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0014": {
+   "id": "tch.cdp.0014",
+   "level": 2,
+   "kind": "area",
+   "label": "Intelligence, Creativity & Emotional Intelligence",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Theories and measurement of intelligence, emotional intelligence and creativity.",
+   "home": "tch.cdp.0001",
+   "ancestors": [
+    "tch.cdp.0001"
+   ],
+   "children": [
+    "tch.cdp.0015",
+    "tch.cdp.0016",
+    "tch.cdp.0017",
+    "tch.cdp.0018"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0015": {
+   "id": "tch.cdp.0015",
+   "level": 3,
+   "kind": "topic",
+   "label": "Theories of Intelligence",
+   "aliases": [
+    "Multiple Intelligences"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Multiple intelligences, two-factor, primary abilities and structure of intellect.",
+   "home": "tch.cdp.0014",
+   "ancestors": [
+    "tch.cdp.0001",
+    "tch.cdp.0014"
+   ],
+   "children": [
+    "ent.per.7507",
+    "ent.con.7512",
+    "ent.con.7513"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0016": {
+   "id": "tch.cdp.0016",
+   "level": 3,
+   "kind": "topic",
+   "label": "Measurement of Intelligence",
+   "aliases": [
+    "IQ",
+    "Intelligence Tests"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "IQ, intelligence tests and their uses.",
+   "home": "tch.cdp.0014",
+   "ancestors": [
+    "tch.cdp.0001",
+    "tch.cdp.0014"
+   ],
+   "children": [
+    "ent.con.7514",
+    "ent.con.7515"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0017": {
+   "id": "tch.cdp.0017",
+   "level": 3,
+   "kind": "topic",
+   "label": "Emotional Intelligence in Education",
+   "aliases": [
+    "EQ"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Goleman's model and its use in classrooms.",
+   "home": "tch.cdp.0014",
+   "ancestors": [
+    "tch.cdp.0001",
+    "tch.cdp.0014"
+   ],
+   "children": [
+    "ent.per.7508"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.cdp.0018": {
+   "id": "tch.cdp.0018",
+   "level": 3,
+   "kind": "topic",
+   "label": "Creativity",
+   "aliases": [
+    "Divergent Thinking"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Convergent and divergent thinking and creativity tests.",
+   "home": "tch.cdp.0014",
+   "ancestors": [
+    "tch.cdp.0001",
+    "tch.cdp.0014"
+   ],
+   "children": [
+    "ent.con.7516",
+    "ent.con.7517"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0001": {
+   "id": "tch.edp.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Education Policies & Systems",
+   "aliases": [
+    "Educational Administration"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "National and state education policies and laws, curriculum frameworks, and the higher education system.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "tch.edp.0002",
+    "tch.edp.0008",
+    "tch.edp.0011"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0002": {
+   "id": "tch.edp.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Education Policies, Acts & Frameworks",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "NEP 2020, RTE Act, curriculum frameworks, commissions and state law.",
+   "home": "tch.edp.0001",
+   "ancestors": [
+    "tch.edp.0001"
+   ],
+   "children": [
+    "tch.edp.0003",
+    "tch.edp.0004",
+    "tch.edp.0005",
+    "tch.edp.0006",
+    "tch.edp.0007"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0003": {
+   "id": "tch.edp.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "NEP 2020 in Schools",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "School provisions of NEP 2020: 5+3+3+4, PARAKH and NCF-SE 2023.",
+   "home": "tch.edp.0002",
+   "ancestors": [
+    "tch.edp.0001",
+    "tch.edp.0002"
+   ],
+   "children": [
+    "ent.ins.9501"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0004": {
+   "id": "tch.edp.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "RTE Act Provisions",
+   "aliases": [
+    "School Management Committee",
+    "SMC"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Sections, pupil–teacher ratios (30:1 primary, 35:1 upper primary) and School Management Committees.",
+   "home": "tch.edp.0002",
+   "ancestors": [
+    "tch.edp.0001",
+    "tch.edp.0002"
+   ],
+   "children": [
+    "ent.con.7542"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0005": {
+   "id": "tch.edp.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "National Curriculum Frameworks",
+   "aliases": [
+    "NCF 2005",
+    "NCF-SE 2023",
+    "NCF-FS"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "NCF 2005, NCF for Foundational Stage (2022) and NCF for School Education (2023).",
+   "home": "tch.edp.0002",
+   "ancestors": [
+    "tch.edp.0001",
+    "tch.edp.0002"
+   ],
+   "children": [
+    "ent.con.7543"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0006": {
+   "id": "tch.edp.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "Education Commissions & Earlier Policies",
+   "aliases": [
+    "Three-Language Formula"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Radhakrishnan, Mudaliar and Kothari commissions; NPE 1968 and 1986; three-language formula.",
+   "home": "tch.edp.0002",
+   "ancestors": [
+    "tch.edp.0001",
+    "tch.edp.0002"
+   ],
+   "children": [
+    "ent.cmt.9501",
+    "ent.cmt.9502",
+    "ent.cmt.9503",
+    "ent.scm.7501"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0007": {
+   "id": "tch.edp.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Karnataka Education Act, 1983",
+   "aliases": [
+    "Karnataka Education Act"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Classification of institutions, managing committees and government control in Karnataka.",
+   "home": "tch.edp.0002",
+   "ancestors": [
+    "tch.edp.0001",
+    "tch.edp.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "kea.kset.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0008": {
+   "id": "tch.edp.0008",
+   "level": 2,
+   "kind": "area",
+   "label": "Educational Thinkers & Philosophies",
+   "aliases": [
+    "Educational Philosophers"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Western and Indian educational thinkers and progressive education.",
+   "home": "tch.edp.0001",
+   "ancestors": [
+    "tch.edp.0001"
+   ],
+   "children": [
+    "tch.edp.0009",
+    "tch.edp.0010"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0009": {
+   "id": "tch.edp.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Western Educational Thinkers",
+   "aliases": [
+    "Progressive Education"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Rousseau, Pestalozzi, Froebel, Dewey and Montessori.",
+   "home": "tch.edp.0008",
+   "ancestors": [
+    "tch.edp.0001",
+    "tch.edp.0008"
+   ],
+   "children": [
+    "ent.per.7518",
+    "ent.per.7519",
+    "ent.per.7520",
+    "ent.per.7521",
+    "ent.per.7522"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0010": {
+   "id": "tch.edp.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Indian Educational Thinkers",
+   "aliases": [
+    "Nai Talim",
+    "Basic Education"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Gandhi, Tagore, Vivekananda, Aurobindo and Gijubhai Badheka.",
+   "home": "tch.edp.0008",
+   "ancestors": [
+    "tch.edp.0001",
+    "tch.edp.0008"
+   ],
+   "children": [
+    "ent.con.7557",
+    "ent.con.7558",
+    "ent.per.7523",
+    "ent.con.7559"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0011": {
+   "id": "tch.edp.0011",
+   "level": 2,
+   "kind": "area",
+   "label": "Higher Education System",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Regulators, history and types of higher education, and value and skill education.",
+   "home": "tch.edp.0001",
+   "ancestors": [
+    "tch.edp.0001"
+   ],
+   "children": [
+    "tch.edp.0012",
+    "tch.edp.0013",
+    "tch.edp.0014",
+    "tch.edp.0015",
+    "tch.edp.0016"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0012": {
+   "id": "tch.edp.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Regulators & Quality Assurance",
+   "aliases": [
+    "Academic Bank of Credits"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "UGC, AICTE, NCTE, NAAC, NIRF and the Academic Bank of Credits.",
+   "home": "tch.edp.0011",
+   "ancestors": [
+    "tch.edp.0001",
+    "tch.edp.0011"
+   ],
+   "children": [
+    "ent.ins.9502",
+    "ent.con.7544",
+    "ent.ins.9503",
+    "ent.law.7502"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0013": {
+   "id": "tch.edp.0013",
+   "level": 3,
+   "kind": "topic",
+   "label": "Ancient Centres of Learning",
+   "aliases": [
+    "Nalanda",
+    "Takshashila"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Takshashila, Nalanda, Valabhi and Vikramashila.",
+   "home": "tch.edp.0011",
+   "ancestors": [
+    "tch.edp.0001",
+    "tch.edp.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0014": {
+   "id": "tch.edp.0014",
+   "level": 3,
+   "kind": "topic",
+   "label": "Evolution of Higher Education after Independence",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Growth of universities, commissions and policies since 1947.",
+   "home": "tch.edp.0011",
+   "ancestors": [
+    "tch.edp.0001",
+    "tch.edp.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0015": {
+   "id": "tch.edp.0015",
+   "level": 3,
+   "kind": "topic",
+   "label": "Conventional, Open & Distance Learning",
+   "aliases": [
+    "Open and Distance Learning",
+    "MOOCs"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Oriental, conventional and non-conventional programmes; open universities and MOOCs.",
+   "home": "tch.edp.0011",
+   "ancestors": [
+    "tch.edp.0001",
+    "tch.edp.0011"
+   ],
+   "children": [
+    "ent.ins.9504"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.edp.0016": {
+   "id": "tch.edp.0016",
+   "level": 3,
+   "kind": "topic",
+   "label": "Value, Environmental & Skill Education",
+   "aliases": [
+    "Value Education"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Value education, environmental education and skill development in higher education.",
+   "home": "tch.edp.0011",
+   "ancestors": [
+    "tch.edp.0001",
+    "tch.edp.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0001": {
+   "id": "tch.hed.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Teaching & Research Aptitude",
+   "aliases": [
+    "KSET Paper 1",
+    "UGC-NET Paper 1",
+    "Paper 1"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "KSET and UGC-NET Paper 1: teaching and research aptitude, comprehension, communication, reasoning, data interpretation, ICT, and people, development and environment.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "tch.hed.0002",
+    "tch.hed.0008",
+    "tch.hed.0014",
+    "tch.hed.0019",
+    "tch.hed.0020",
+    "tch.hed.0023",
+    "tch.hed.0024",
+    "tch.hed.0026"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0002": {
+   "id": "tch.hed.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Teaching Aptitude",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Teaching concepts, learners, factors, methods and support and evaluation systems.",
+   "home": "tch.hed.0001",
+   "ancestors": [
+    "tch.hed.0001"
+   ],
+   "children": [
+    "tch.hed.0003",
+    "tch.hed.0004",
+    "tch.hed.0005",
+    "tch.hed.0006",
+    "tch.hed.0007"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0003": {
+   "id": "tch.hed.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Concept, Objectives & Levels of Teaching",
+   "aliases": [
+    "Levels of Teaching"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Memory, understanding and reflective levels of teaching.",
+   "home": "tch.hed.0002",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0002"
+   ],
+   "children": [
+    "ent.con.7545"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0004": {
+   "id": "tch.hed.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Learner Characteristics",
+   "aliases": [
+    "Adult Learners",
+    "Andragogy"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Adolescent and adult learners and individual differences.",
+   "home": "tch.hed.0002",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0002"
+   ],
+   "children": [
+    "ent.con.7546"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0005": {
+   "id": "tch.hed.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Factors Affecting Teaching",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Teacher, learner, support material, facilities and environment.",
+   "home": "tch.hed.0002",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0006": {
+   "id": "tch.hed.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "Methods of Teaching in Higher Education",
+   "aliases": [
+    "Blended Learning",
+    "Flipped Classroom"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Teacher- and learner-centred, offline and online methods; SWAYAM and MOOCs.",
+   "home": "tch.hed.0002",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0007": {
+   "id": "tch.hed.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Teaching Support & Evaluation Systems",
+   "aliases": [
+    "CBCS"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "ICT aids, CBCS, choice-based credits and computer-based testing.",
+   "home": "tch.hed.0002",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0002"
+   ],
+   "children": [
+    "ent.con.7547"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0008": {
+   "id": "tch.hed.0008",
+   "level": 2,
+   "kind": "area",
+   "label": "Research Aptitude",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Types of research, process, tools, ethics and writing.",
+   "home": "tch.hed.0001",
+   "ancestors": [
+    "tch.hed.0001"
+   ],
+   "children": [
+    "tch.hed.0009",
+    "tch.hed.0010",
+    "tch.hed.0011",
+    "tch.hed.0012",
+    "tch.hed.0013"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0009": {
+   "id": "tch.hed.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Types of Research",
+   "aliases": [
+    "Applied Research",
+    "Qualitative Research"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Fundamental, applied, action, qualitative and quantitative research.",
+   "home": "tch.hed.0008",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0008"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0010": {
+   "id": "tch.hed.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Research Process & Sampling",
+   "aliases": [
+    "Hypothesis",
+    "Sampling"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Problem, hypothesis, sampling and testing.",
+   "home": "tch.hed.0008",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0008"
+   ],
+   "children": [
+    "ent.con.7548",
+    "ent.con.7549"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0011": {
+   "id": "tch.hed.0011",
+   "level": 3,
+   "kind": "topic",
+   "label": "Tools of Data Collection",
+   "aliases": [
+    "Questionnaire",
+    "Likert Scale"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Questionnaires, interviews and psychometric scales.",
+   "home": "tch.hed.0008",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0008"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0012": {
+   "id": "tch.hed.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Research Ethics & Referencing",
+   "aliases": [
+    "Plagiarism",
+    "APA Style"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Plagiarism rules, research ethics and APA and MLA styles.",
+   "home": "tch.hed.0008",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0008"
+   ],
+   "children": [
+    "ent.txt.7501"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0013": {
+   "id": "tch.hed.0013",
+   "level": 3,
+   "kind": "topic",
+   "label": "Thesis & Article Writing",
+   "aliases": [
+    "Peer Review"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Structure, abstract, methodology and peer review.",
+   "home": "tch.hed.0008",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0008"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0014": {
+   "id": "tch.hed.0014",
+   "level": 2,
+   "kind": "area",
+   "label": "Communication",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Types, models, barriers and mass media.",
+   "home": "tch.hed.0001",
+   "ancestors": [
+    "tch.hed.0001"
+   ],
+   "children": [
+    "tch.hed.0015",
+    "tch.hed.0016",
+    "tch.hed.0017",
+    "tch.hed.0018"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0015": {
+   "id": "tch.hed.0015",
+   "level": 3,
+   "kind": "topic",
+   "label": "Meaning & Types of Communication",
+   "aliases": [
+    "Non-Verbal Communication"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Verbal, non-verbal, inter-cultural and group communication.",
+   "home": "tch.hed.0014",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0014"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0016": {
+   "id": "tch.hed.0016",
+   "level": 3,
+   "kind": "topic",
+   "label": "Models of Communication",
+   "aliases": [
+    "Shannon-Weaver Model",
+    "SMCR Model"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Aristotle, Lasswell, Shannon–Weaver and Berlo's SMCR.",
+   "home": "tch.hed.0014",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0014"
+   ],
+   "children": [
+    "ent.con.7550"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0017": {
+   "id": "tch.hed.0017",
+   "level": 3,
+   "kind": "topic",
+   "label": "Effective & Classroom Communication",
+   "aliases": [
+    "Mehrabian Rule"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Barriers to communication and Mehrabian's 7-38-55 rule.",
+   "home": "tch.hed.0014",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0014"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0018": {
+   "id": "tch.hed.0018",
+   "level": 3,
+   "kind": "topic",
+   "label": "Mass Media & Society",
+   "aliases": [
+    "Mass Communication"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Functions of mass media; traditional, electronic and new media.",
+   "home": "tch.hed.0014",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0014"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0019": {
+   "id": "tch.hed.0019",
+   "level": 2,
+   "kind": "area",
+   "label": "Comprehension (Paper 1)",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Passage-based questions in Paper 1, shared with CSAT reading comprehension.",
+   "home": "tch.hed.0001",
+   "ancestors": [
+    "tch.hed.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [
+    "gsp.rsn.0029"
+   ],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0020": {
+   "id": "tch.hed.0020",
+   "level": 2,
+   "kind": "area",
+   "label": "Logical Reasoning (Paper 1)",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Arguments, deductive and inductive reasoning, analogies, Venn diagrams and Indian logic.",
+   "home": "tch.hed.0001",
+   "ancestors": [
+    "tch.hed.0001"
+   ],
+   "children": [
+    "tch.hed.0021",
+    "tch.hed.0022"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "gsp.rsn.0003",
+    "gsp.rsn.0014",
+    "gsp.rsn.0015",
+    "gsp.rsn.0020",
+    "gsp.rsn.0022"
+   ],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0021": {
+   "id": "tch.hed.0021",
+   "level": 3,
+   "kind": "topic",
+   "label": "Indian Logic: Pramanas & Anumana",
+   "aliases": [
+    "Pramanas",
+    "Indian Logic"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Sources of valid knowledge and the structure of inference in Indian logic.",
+   "home": "tch.hed.0020",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0020"
+   ],
+   "children": [
+    "ent.con.7551",
+    "ent.con.7552"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0022": {
+   "id": "tch.hed.0022",
+   "level": 3,
+   "kind": "topic",
+   "label": "Deductive & Inductive Reasoning",
+   "aliases": [
+    "Inductive Reasoning"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Structure of arguments, deduction and induction.",
+   "home": "tch.hed.0020",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0020"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0023": {
+   "id": "tch.hed.0023",
+   "level": 2,
+   "kind": "area",
+   "label": "Mathematical Reasoning & Data Interpretation",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Number and letter series, codes, relationships, arithmetic aptitude and data interpretation, shared with Quantitative Aptitude.",
+   "home": "tch.hed.0001",
+   "ancestors": [
+    "tch.hed.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [
+    "gsp.qnt.0008",
+    "gsp.qnt.0009",
+    "gsp.qnt.0010",
+    "gsp.qnt.0011",
+    "gsp.qnt.0012",
+    "gsp.qnt.0014",
+    "gsp.qnt.0036",
+    "gsp.qnt.0038",
+    "gsp.qnt.0039",
+    "gsp.qnt.0040",
+    "gsp.rsn.0004",
+    "gsp.rsn.0005"
+   ],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0024": {
+   "id": "tch.hed.0024",
+   "level": 2,
+   "kind": "area",
+   "label": "ICT in Higher Education",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "ICT terminology, internet, email and e-governance, shared with Computer Knowledge.",
+   "home": "tch.hed.0001",
+   "ancestors": [
+    "tch.hed.0001"
+   ],
+   "children": [
+    "tch.hed.0025"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "gsp.cmp.0003",
+    "gsp.cmp.0022",
+    "gsp.cmp.0026",
+    "gsp.pol.0129"
+   ],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0025": {
+   "id": "tch.hed.0025",
+   "level": 3,
+   "kind": "topic",
+   "label": "ICT in Higher Education & E-Governance",
+   "aliases": [
+    "SWAYAM Prabha",
+    "NDLI"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Digital initiatives in higher education and governance.",
+   "home": "tch.hed.0024",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0024"
+   ],
+   "children": [
+    "ent.con.7553"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0026": {
+   "id": "tch.hed.0026",
+   "level": 2,
+   "kind": "area",
+   "label": "People, Development & Environment",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Development and environment, pollution, climate, energy, hazards and environmental agreements.",
+   "home": "tch.hed.0001",
+   "ancestors": [
+    "tch.hed.0001"
+   ],
+   "children": [
+    "tch.hed.0027"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "gsp.env.0015",
+    "gsp.env.0016",
+    "gsp.env.0021",
+    "gsp.env.0023",
+    "gsp.env.0030",
+    "gsp.env.0032",
+    "gsp.sci.0064"
+   ],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.hed.0027": {
+   "id": "tch.hed.0027",
+   "level": 3,
+   "kind": "topic",
+   "label": "Development & Environment",
+   "aliases": [
+    "MDGs",
+    "Human-Environment Interaction"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Millennium and Sustainable Development Goals and human–environment interaction.",
+   "home": "tch.hed.0026",
+   "ancestors": [
+    "tch.hed.0001",
+    "tch.hed.0026"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.inc.0001": {
+   "id": "tch.inc.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Inclusive Education & Special Needs",
+   "aliases": [
+    "Inclusive Education",
+    "CWSN",
+    "Special Education"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Learning disabilities, gifted and disadvantaged learners, and laws, plans and assistive technology for inclusion.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "tch.inc.0002",
+    "tch.inc.0006",
+    "tch.inc.0010"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.inc.0002": {
+   "id": "tch.inc.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Learning Disabilities & Neurodevelopmental Needs",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Specific learning disabilities, ADHD and autism.",
+   "home": "tch.inc.0001",
+   "ancestors": [
+    "tch.inc.0001"
+   ],
+   "children": [
+    "tch.inc.0003",
+    "tch.inc.0004",
+    "tch.inc.0005"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.inc.0003": {
+   "id": "tch.inc.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Specific Learning Disabilities",
+   "aliases": [
+    "Dyslexia",
+    "Dyscalculia",
+    "Dysgraphia"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Dyslexia, dyscalculia, dysgraphia and dyspraxia.",
+   "home": "tch.inc.0002",
+   "ancestors": [
+    "tch.inc.0001",
+    "tch.inc.0002"
+   ],
+   "children": [
+    "ent.con.7532"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.inc.0004": {
+   "id": "tch.inc.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "ADHD",
+   "aliases": [
+    "Attention Deficit Hyperactivity Disorder"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Attention deficit hyperactivity disorder and behavioural support.",
+   "home": "tch.inc.0002",
+   "ancestors": [
+    "tch.inc.0001",
+    "tch.inc.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.inc.0005": {
+   "id": "tch.inc.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Autism Spectrum Disorder",
+   "aliases": [
+    "ASD",
+    "Autism"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Communication and sensory needs of autistic learners.",
+   "home": "tch.inc.0002",
+   "ancestors": [
+    "tch.inc.0001",
+    "tch.inc.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.inc.0006": {
+   "id": "tch.inc.0006",
+   "level": 2,
+   "kind": "area",
+   "label": "Gifted & Disadvantaged Learners",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Gifted, first-generation and disadvantaged learners, and gender in classrooms.",
+   "home": "tch.inc.0001",
+   "ancestors": [
+    "tch.inc.0001"
+   ],
+   "children": [
+    "tch.inc.0007",
+    "tch.inc.0008",
+    "tch.inc.0009"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.inc.0007": {
+   "id": "tch.inc.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Gifted & Talented Learners",
+   "aliases": [
+    "Gifted Children"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Identification, enrichment and acceleration.",
+   "home": "tch.inc.0006",
+   "ancestors": [
+    "tch.inc.0001",
+    "tch.inc.0006"
+   ],
+   "children": [
+    "ent.con.7533"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.inc.0008": {
+   "id": "tch.inc.0008",
+   "level": 3,
+   "kind": "topic",
+   "label": "Disadvantaged Learners & SEDGs",
+   "aliases": [
+    "SEDGs",
+    "First Generation Learners"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "First-generation learners and socio-economically disadvantaged groups.",
+   "home": "tch.inc.0006",
+   "ancestors": [
+    "tch.inc.0001",
+    "tch.inc.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.inc.0009": {
+   "id": "tch.inc.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Gender & Inclusive Classrooms",
+   "aliases": [
+    "Gender Sensitisation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Gender stereotypes in textbooks and inclusive classroom culture.",
+   "home": "tch.inc.0006",
+   "ancestors": [
+    "tch.inc.0001",
+    "tch.inc.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.inc.0010": {
+   "id": "tch.inc.0010",
+   "level": 2,
+   "kind": "area",
+   "label": "Laws, Plans & Assistive Technology",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Disability law, individual plans, universal design and assistive devices.",
+   "home": "tch.inc.0001",
+   "ancestors": [
+    "tch.inc.0001"
+   ],
+   "children": [
+    "tch.inc.0011",
+    "tch.inc.0012",
+    "tch.inc.0013"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.inc.0011": {
+   "id": "tch.inc.0011",
+   "level": 3,
+   "kind": "topic",
+   "label": "Disability Laws for Education",
+   "aliases": [
+    "RPwD Act and Education"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "RPwD Act, 2016 and inclusive education provisions.",
+   "home": "tch.inc.0010",
+   "ancestors": [
+    "tch.inc.0001",
+    "tch.inc.0010"
+   ],
+   "children": [
+    "ent.con.7534"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.inc.0012": {
+   "id": "tch.inc.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "IEP & Universal Design for Learning",
+   "aliases": [
+    "IEP",
+    "UDL"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Individualised education plans and universal design.",
+   "home": "tch.inc.0010",
+   "ancestors": [
+    "tch.inc.0001",
+    "tch.inc.0010"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.inc.0013": {
+   "id": "tch.inc.0013",
+   "level": 3,
+   "kind": "topic",
+   "label": "Assistive Technologies",
+   "aliases": [
+    "Braille",
+    "Screen Readers"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Braille, screen readers, AAC and hearing aids.",
+   "home": "tch.inc.0010",
+   "ancestors": [
+    "tch.inc.0001",
+    "tch.inc.0010"
+   ],
+   "children": [
+    "ent.con.7535"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0001": {
+   "id": "tch.lrn.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Learning, Cognition & Motivation",
+   "aliases": [
+    "Theories of Learning",
+    "Learning and Motivation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Behaviourist, cognitive and social theories of learning, motivation, personality and factors affecting learning.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "tch.lrn.0002",
+    "tch.lrn.0006",
+    "tch.lrn.0013"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0002": {
+   "id": "tch.lrn.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Behaviourist Theories of Learning",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Conditioning and connectionist theories.",
+   "home": "tch.lrn.0001",
+   "ancestors": [
+    "tch.lrn.0001"
+   ],
+   "children": [
+    "tch.lrn.0003",
+    "tch.lrn.0004",
+    "tch.lrn.0005"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0003": {
+   "id": "tch.lrn.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Classical Conditioning (Pavlov)",
+   "aliases": [
+    "Pavlov",
+    "Classical Conditioning"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Learning by association of stimuli.",
+   "home": "tch.lrn.0002",
+   "ancestors": [
+    "tch.lrn.0001",
+    "tch.lrn.0002"
+   ],
+   "children": [
+    "ent.per.7509",
+    "ent.con.7518"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0004": {
+   "id": "tch.lrn.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Operant Conditioning (Skinner)",
+   "aliases": [
+    "Skinner",
+    "Operant Conditioning"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Learning by consequences: reinforcement and punishment.",
+   "home": "tch.lrn.0002",
+   "ancestors": [
+    "tch.lrn.0001",
+    "tch.lrn.0002"
+   ],
+   "children": [
+    "ent.per.7510",
+    "ent.con.7519",
+    "ent.con.7520",
+    "ent.con.7521"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0005": {
+   "id": "tch.lrn.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Trial and Error Learning (Thorndike)",
+   "aliases": [
+    "Thorndike",
+    "Connectionism"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Connectionism and the laws of learning.",
+   "home": "tch.lrn.0002",
+   "ancestors": [
+    "tch.lrn.0001",
+    "tch.lrn.0002"
+   ],
+   "children": [
+    "ent.per.7511",
+    "ent.con.7522"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0006": {
+   "id": "tch.lrn.0006",
+   "level": 2,
+   "kind": "area",
+   "label": "Cognitive & Social Learning Theories",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Gestalt, social cognitive, discovery, constructivist and information-processing theories.",
+   "home": "tch.lrn.0001",
+   "ancestors": [
+    "tch.lrn.0001"
+   ],
+   "children": [
+    "tch.lrn.0007",
+    "tch.lrn.0008",
+    "tch.lrn.0009",
+    "tch.lrn.0010",
+    "tch.lrn.0011",
+    "tch.lrn.0012"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0007": {
+   "id": "tch.lrn.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Insight Learning (Gestalt)",
+   "aliases": [
+    "Gestalt",
+    "Insight Learning"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Learning by sudden understanding of the whole.",
+   "home": "tch.lrn.0006",
+   "ancestors": [
+    "tch.lrn.0001",
+    "tch.lrn.0006"
+   ],
+   "children": [
+    "ent.per.7512"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0008": {
+   "id": "tch.lrn.0008",
+   "level": 3,
+   "kind": "topic",
+   "label": "Social Learning Theory (Bandura)",
+   "aliases": [
+    "Bandura",
+    "Observational Learning"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Learning by observation, modelling and self-efficacy.",
+   "home": "tch.lrn.0006",
+   "ancestors": [
+    "tch.lrn.0001",
+    "tch.lrn.0006"
+   ],
+   "children": [
+    "ent.per.7513",
+    "ent.con.7523"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0009": {
+   "id": "tch.lrn.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Discovery Learning (Bruner)",
+   "aliases": [
+    "Bruner",
+    "Spiral Curriculum"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Enactive, iconic and symbolic modes and the spiral curriculum.",
+   "home": "tch.lrn.0006",
+   "ancestors": [
+    "tch.lrn.0001",
+    "tch.lrn.0006"
+   ],
+   "children": [
+    "ent.per.7514"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0010": {
+   "id": "tch.lrn.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Constructivism & the 5E Model",
+   "aliases": [
+    "Constructivism",
+    "5E Model"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Learners build knowledge; engage, explore, explain, elaborate and evaluate.",
+   "home": "tch.lrn.0006",
+   "ancestors": [
+    "tch.lrn.0001",
+    "tch.lrn.0006"
+   ],
+   "children": [
+    "ent.con.7524"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0011": {
+   "id": "tch.lrn.0011",
+   "level": 3,
+   "kind": "topic",
+   "label": "Information Processing & Memory",
+   "aliases": [
+    "Human Memory",
+    "Forgetting"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Sensory register, working memory and long-term memory; forgetting.",
+   "home": "tch.lrn.0006",
+   "ancestors": [
+    "tch.lrn.0001",
+    "tch.lrn.0006"
+   ],
+   "children": [
+    "ent.con.7525",
+    "ent.con.7526"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0012": {
+   "id": "tch.lrn.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "How Children Think & Learn",
+   "aliases": [
+    "Alternative Conceptions",
+    "Child as Problem Solver"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Child as problem-solver and young scientist; errors as steps in learning; alternative conceptions.",
+   "home": "tch.lrn.0006",
+   "ancestors": [
+    "tch.lrn.0001",
+    "tch.lrn.0006"
+   ],
+   "children": [
+    "ent.con.7555",
+    "ent.con.7556"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0013": {
+   "id": "tch.lrn.0013",
+   "level": 2,
+   "kind": "area",
+   "label": "Motivation, Personality & Factors in Learning",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Theories of motivation, transfer of learning, personality and factors affecting learning.",
+   "home": "tch.lrn.0001",
+   "ancestors": [
+    "tch.lrn.0001"
+   ],
+   "children": [
+    "tch.lrn.0014",
+    "tch.lrn.0015",
+    "tch.lrn.0016",
+    "tch.lrn.0017",
+    "tch.lrn.0018"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0014": {
+   "id": "tch.lrn.0014",
+   "level": 3,
+   "kind": "topic",
+   "label": "Maslow's Hierarchy of Needs",
+   "aliases": [
+    "Maslow"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Deficiency and growth needs up to self-actualisation.",
+   "home": "tch.lrn.0013",
+   "ancestors": [
+    "tch.lrn.0001",
+    "tch.lrn.0013"
+   ],
+   "children": [
+    "ent.per.7515"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0015": {
+   "id": "tch.lrn.0015",
+   "level": 3,
+   "kind": "topic",
+   "label": "Intrinsic & Extrinsic Motivation",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Types of motivation and self-determination theory.",
+   "home": "tch.lrn.0013",
+   "ancestors": [
+    "tch.lrn.0001",
+    "tch.lrn.0013"
+   ],
+   "children": [
+    "ent.con.7527",
+    "ent.con.7528"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0016": {
+   "id": "tch.lrn.0016",
+   "level": 3,
+   "kind": "topic",
+   "label": "Transfer of Learning",
+   "aliases": [
+    "Transfer of Training"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Positive, negative, zero, vertical, lateral and bilateral transfer.",
+   "home": "tch.lrn.0013",
+   "ancestors": [
+    "tch.lrn.0001",
+    "tch.lrn.0013"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0017": {
+   "id": "tch.lrn.0017",
+   "level": 3,
+   "kind": "topic",
+   "label": "Factors Influencing Learning",
+   "aliases": [
+    "Attention",
+    "Fatigue"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Maturation, attention, interest, memory, fatigue and environment.",
+   "home": "tch.lrn.0013",
+   "ancestors": [
+    "tch.lrn.0001",
+    "tch.lrn.0013"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.lrn.0018": {
+   "id": "tch.lrn.0018",
+   "level": 3,
+   "kind": "topic",
+   "label": "Personality & Adjustment",
+   "aliases": [
+    "Personality"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Theories of personality, adjustment and defence mechanisms.",
+   "home": "tch.lrn.0013",
+   "ancestors": [
+    "tch.lrn.0001",
+    "tch.lrn.0013"
+   ],
+   "children": [
+    "ent.con.7529",
+    "ent.con.7530",
+    "ent.con.7531"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0001": {
+   "id": "tch.ped.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Pedagogy, Curriculum & Assessment",
+   "aliases": [
+    "Pedagogy",
+    "Teaching Methods",
+    "Assessment"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Teaching methods and materials, assessment and evaluation, and action research and classroom management.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "tch.ped.0002",
+    "tch.ped.0007",
+    "tch.ped.0013"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0002": {
+   "id": "tch.ped.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Teaching Methods & Learning Materials",
+   "aliases": [
+    "TLM"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Child-centred and cooperative methods, ICT and Bloom's taxonomy.",
+   "home": "tch.ped.0001",
+   "ancestors": [
+    "tch.ped.0001"
+   ],
+   "children": [
+    "tch.ped.0003",
+    "tch.ped.0004",
+    "tch.ped.0005",
+    "tch.ped.0006"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0003": {
+   "id": "tch.ped.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Child-Centred vs Teacher-Centred Methods",
+   "aliases": [
+    "Inquiry-Based Learning",
+    "Project Method"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Inquiry, problem-based and project-based learning.",
+   "home": "tch.ped.0002",
+   "ancestors": [
+    "tch.ped.0001",
+    "tch.ped.0002"
+   ],
+   "children": [
+    "ent.con.7536"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0004": {
+   "id": "tch.ped.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Cooperative & Collaborative Learning",
+   "aliases": [
+    "Jigsaw",
+    "Think-Pair-Share"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Jigsaw, think-pair-share and peer tutoring.",
+   "home": "tch.ped.0002",
+   "ancestors": [
+    "tch.ped.0001",
+    "tch.ped.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0005": {
+   "id": "tch.ped.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "ICT in School Education",
+   "aliases": [
+    "PM eVidya"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "DIKSHA, SWAYAM, PM eVidya and digital resources.",
+   "home": "tch.ped.0002",
+   "ancestors": [
+    "tch.ped.0001",
+    "tch.ped.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0006": {
+   "id": "tch.ped.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "Bloom's Taxonomy",
+   "aliases": [
+    "Revised Bloom's Taxonomy"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Cognitive, affective and psychomotor domains; revised taxonomy (Anderson and Krathwohl).",
+   "home": "tch.ped.0002",
+   "ancestors": [
+    "tch.ped.0001",
+    "tch.ped.0002"
+   ],
+   "children": [
+    "ent.con.7537"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0007": {
+   "id": "tch.ped.0007",
+   "level": 2,
+   "kind": "area",
+   "label": "Assessment & Evaluation",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Types of assessment, CCE, tools, test qualities and remedial teaching.",
+   "home": "tch.ped.0001",
+   "ancestors": [
+    "tch.ped.0001"
+   ],
+   "children": [
+    "tch.ped.0008",
+    "tch.ped.0009",
+    "tch.ped.0010",
+    "tch.ped.0011",
+    "tch.ped.0012"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0008": {
+   "id": "tch.ped.0008",
+   "level": 3,
+   "kind": "topic",
+   "label": "Assessment For, Of & As Learning",
+   "aliases": [
+    "Formative Assessment",
+    "Summative Assessment"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Formative, summative and self-assessment.",
+   "home": "tch.ped.0007",
+   "ancestors": [
+    "tch.ped.0001",
+    "tch.ped.0007"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0009": {
+   "id": "tch.ped.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Continuous & Comprehensive Evaluation",
+   "aliases": [
+    "CCE"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Scholastic and co-scholastic assessment.",
+   "home": "tch.ped.0007",
+   "ancestors": [
+    "tch.ped.0001",
+    "tch.ped.0007"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0010": {
+   "id": "tch.ped.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Evaluation Tools",
+   "aliases": [
+    "Rubrics",
+    "Portfolio"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Rubrics, portfolios, anecdotal records, checklists and rating scales.",
+   "home": "tch.ped.0007",
+   "ancestors": [
+    "tch.ped.0001",
+    "tch.ped.0007"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0011": {
+   "id": "tch.ped.0011",
+   "level": 3,
+   "kind": "topic",
+   "label": "Qualities of a Good Test",
+   "aliases": [
+    "Validity",
+    "Reliability"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Validity, reliability, objectivity and usability.",
+   "home": "tch.ped.0007",
+   "ancestors": [
+    "tch.ped.0001",
+    "tch.ped.0007"
+   ],
+   "children": [
+    "ent.con.7538",
+    "ent.con.7539"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0012": {
+   "id": "tch.ped.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Diagnostic Testing & Remedial Teaching",
+   "aliases": [
+    "Remedial Teaching",
+    "Diagnostic Test"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Error analysis and remedial strategies.",
+   "home": "tch.ped.0007",
+   "ancestors": [
+    "tch.ped.0001",
+    "tch.ped.0007"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0013": {
+   "id": "tch.ped.0013",
+   "level": 2,
+   "kind": "area",
+   "label": "Action Research & Classroom Management",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Teacher research and classroom management.",
+   "home": "tch.ped.0001",
+   "ancestors": [
+    "tch.ped.0001"
+   ],
+   "children": [
+    "tch.ped.0014",
+    "tch.ped.0015"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0014": {
+   "id": "tch.ped.0014",
+   "level": 3,
+   "kind": "topic",
+   "label": "Action Research",
+   "aliases": [
+    "Action Research Cycle"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Plan, act, observe and reflect to solve classroom problems.",
+   "home": "tch.ped.0013",
+   "ancestors": [
+    "tch.ped.0001",
+    "tch.ped.0013"
+   ],
+   "children": [
+    "ent.per.7516"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ped.0015": {
+   "id": "tch.ped.0015",
+   "level": 3,
+   "kind": "topic",
+   "label": "Classroom Management",
+   "aliases": [
+    "PBIS"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Positive behavioural support and classroom discipline.",
+   "home": "tch.ped.0013",
+   "ancestors": [
+    "tch.ped.0001",
+    "tch.ped.0013"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kea.kset.p1",
+    "ugcnet.p1"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0001": {
+   "id": "tch.ssp.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Subject Pedagogies",
+   "aliases": [
+    "Subject-Specific Pedagogy",
+    "Content Pedagogy"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Pedagogy of mathematics, science and EVS, social science and language.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "tch.ssp.0002",
+    "tch.ssp.0006",
+    "tch.ssp.0010",
+    "tch.ssp.0013"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0002": {
+   "id": "tch.ssp.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Pedagogy of Mathematics",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Nature of mathematics, geometric thinking and misconceptions.",
+   "home": "tch.ssp.0001",
+   "ancestors": [
+    "tch.ssp.0001"
+   ],
+   "children": [
+    "tch.ssp.0003",
+    "tch.ssp.0004",
+    "tch.ssp.0005"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0003": {
+   "id": "tch.ssp.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Nature & Values of Mathematics",
+   "aliases": [
+    "Nature of Mathematics"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Inductive and deductive reasoning in mathematics.",
+   "home": "tch.ssp.0002",
+   "ancestors": [
+    "tch.ssp.0001",
+    "tch.ssp.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0004": {
+   "id": "tch.ssp.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Van Hiele Levels & Number Sense",
+   "aliases": [
+    "Van Hiele"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Levels of geometric thinking and development of number sense.",
+   "home": "tch.ssp.0002",
+   "ancestors": [
+    "tch.ssp.0001",
+    "tch.ssp.0002"
+   ],
+   "children": [
+    "ent.con.7540"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0005": {
+   "id": "tch.ssp.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Mathematical Misconceptions & Math Anxiety",
+   "aliases": [
+    "Math Anxiety"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Common errors, fear of mathematics and remedies.",
+   "home": "tch.ssp.0002",
+   "ancestors": [
+    "tch.ssp.0001",
+    "tch.ssp.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0006": {
+   "id": "tch.ssp.0006",
+   "level": 2,
+   "kind": "area",
+   "label": "Pedagogy of Science & EVS",
+   "aliases": [
+    "EVS Pedagogy"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Inquiry, EVS themes and practical work.",
+   "home": "tch.ssp.0001",
+   "ancestors": [
+    "tch.ssp.0001"
+   ],
+   "children": [
+    "tch.ssp.0007",
+    "tch.ssp.0008",
+    "tch.ssp.0009"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0007": {
+   "id": "tch.ssp.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Scientific Inquiry & Process Skills",
+   "aliases": [
+    "Science Process Skills"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Observation, hypothesis and experimentation.",
+   "home": "tch.ssp.0006",
+   "ancestors": [
+    "tch.ssp.0001",
+    "tch.ssp.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0008": {
+   "id": "tch.ssp.0008",
+   "level": 3,
+   "kind": "topic",
+   "label": "EVS Themes",
+   "aliases": [
+    "NCERT EVS Themes"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "NCERT EVS themes: family and friends, food, shelter, water, travel and things we make.",
+   "home": "tch.ssp.0006",
+   "ancestors": [
+    "tch.ssp.0001",
+    "tch.ssp.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0009": {
+   "id": "tch.ssp.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Laboratories, Kits & Exhibitions",
+   "aliases": [
+    "Science Kits"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Hands-on science through labs, kits and fairs.",
+   "home": "tch.ssp.0006",
+   "ancestors": [
+    "tch.ssp.0001",
+    "tch.ssp.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0010": {
+   "id": "tch.ssp.0010",
+   "level": 2,
+   "kind": "area",
+   "label": "Pedagogy of Social Science",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Nature of social science and use of sources.",
+   "home": "tch.ssp.0001",
+   "ancestors": [
+    "tch.ssp.0001"
+   ],
+   "children": [
+    "tch.ssp.0011",
+    "tch.ssp.0012"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0011": {
+   "id": "tch.ssp.0011",
+   "level": 3,
+   "kind": "topic",
+   "label": "Nature of Social Science Teaching",
+   "aliases": [
+    "Source Method"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Source method, critical inquiry and role play.",
+   "home": "tch.ssp.0010",
+   "ancestors": [
+    "tch.ssp.0001",
+    "tch.ssp.0010"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0012": {
+   "id": "tch.ssp.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Sources, Maps & Timelines",
+   "aliases": [
+    "Primary Sources"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Using primary sources, maps, timelines and artefacts.",
+   "home": "tch.ssp.0010",
+   "ancestors": [
+    "tch.ssp.0001",
+    "tch.ssp.0010"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0013": {
+   "id": "tch.ssp.0013",
+   "level": 2,
+   "kind": "area",
+   "label": "Pedagogy of Language",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Language skills, acquisition and teaching approaches.",
+   "home": "tch.ssp.0001",
+   "ancestors": [
+    "tch.ssp.0001"
+   ],
+   "children": [
+    "tch.ssp.0014",
+    "tch.ssp.0015",
+    "tch.ssp.0016"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0014": {
+   "id": "tch.ssp.0014",
+   "level": 3,
+   "kind": "topic",
+   "label": "LSRW Skills",
+   "aliases": [
+    "Four Language Skills"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Listening, speaking, reading and writing.",
+   "home": "tch.ssp.0013",
+   "ancestors": [
+    "tch.ssp.0001",
+    "tch.ssp.0013"
+   ],
+   "children": [],
+   "also_in": [
+    "lng.eng.0023"
+   ],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0015": {
+   "id": "tch.ssp.0015",
+   "level": 3,
+   "kind": "topic",
+   "label": "Language Acquisition Theories",
+   "aliases": [
+    "LAD",
+    "Universal Grammar"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Chomsky's LAD and universal grammar, and Krashen's hypotheses.",
+   "home": "tch.ssp.0013",
+   "ancestors": [
+    "tch.ssp.0001",
+    "tch.ssp.0013"
+   ],
+   "children": [
+    "ent.per.7517",
+    "ent.con.7541"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  },
+  "tch.ssp.0016": {
+   "id": "tch.ssp.0016",
+   "level": 3,
+   "kind": "topic",
+   "label": "Language Teaching Approaches",
+   "aliases": [
+    "Communicative Language Teaching",
+    "Grammar-Translation Method"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Communicative, structural, grammar-translation and direct methods.",
+   "home": "tch.ssp.0013",
+   "ancestors": [
+    "tch.ssp.0001",
+    "tch.ssp.0013"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet"
+   ],
+   "status": "draft"
+  }
+ }
+}

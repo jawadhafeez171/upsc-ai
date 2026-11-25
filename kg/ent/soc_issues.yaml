@@ -1,0 +1,35 @@
+# Entities for Society & Social Justice – Social Issues & Movements. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.8601, level: 5, entity_type: concept, home: gsp.soc.0011, label: "Communalism", description: "Use of religion for political ends and conflict between communities.", also_in: [gsp.sec.0029]}
+- {id: ent.con.8602, level: 5, entity_type: concept, home: gsp.soc.0011, label: "Regionalism and Sons of the Soil", aliases: ["Sons of the Soil"], description: "Demands based on regional identity, including job quotas for locals."}
+- {id: ent.con.8603, level: 5, entity_type: concept, home: gsp.soc.0011, label: "Linguism", description: "Politics based on language, as in the linguistic reorganisation of states."}
+- {id: ent.con.8604, level: 5, entity_type: concept, home: gsp.soc.0011, label: "Vote Bank Politics", description: "Appealing to groups as blocs of votes."}
+- {id: ent.con.8605, level: 5, entity_type: concept, home: gsp.soc.0011, label: "National Integration", aliases: ["National Integration Council"], description: "Building unity across groups; National Integration Council (1961)."}
+- {id: ent.con.8606, level: 5, entity_type: concept, home: gsp.soc.0011, label: "Identity Politics", description: "Politics based on caste, religion, language or region."}
+- {id: ent.con.8607, level: 5, entity_type: concept, home: gsp.soc.0012, label: "Dowry", description: "Payments at marriage; banned by the Dowry Prohibition Act, 1961."}
+- {id: ent.con.8608, level: 5, entity_type: concept, home: gsp.soc.0012, label: "Child Marriage", description: "Marriage below 18 for girls and 21 for boys."}
+- {id: ent.con.8609, level: 5, entity_type: concept, home: gsp.soc.0012, label: "Superstition and Witch-Hunting", aliases: ["Anti-Superstition Laws"], description: "Harmful beliefs; state laws against black magic and witch-hunting."}
+- {id: ent.con.8610, level: 5, entity_type: concept, home: gsp.soc.0012, label: "Honour Killings", description: "Killings over marriage choice; condemned in Shakti Vahini (2018)."}
+- {id: ent.con.8611, level: 5, entity_type: concept, home: gsp.soc.0012, label: "Corruption and Nepotism as Social Evils", aliases: ["Nepotism"], description: "Social roots and effects of corruption, nepotism and black money."}
+- {id: ent.con.8612, level: 5, entity_type: concept, home: gsp.soc.0012, label: "Substance Abuse", aliases: ["Nasha Mukt Bharat Abhiyaan"], description: "Drug and alcohol addiction; Nasha Mukt Bharat Abhiyaan (2020).", also_in: [gsp.sec.0024]}
+- {id: ent.con.8613, level: 5, entity_type: concept, home: gsp.soc.0013, label: "Social Impact of Globalisation", aliases: ["Cultural Homogenisation"], description: "Consumerism, cultural homogenisation, new jobs and new inequalities."}
+- {id: ent.con.8614, level: 5, entity_type: concept, home: gsp.soc.0013, label: "Market Economy and Society", aliases: ["Occupational Diversification"], description: "Commercialisation of social life and occupational diversification."}
+- {id: ent.con.8615, level: 5, entity_type: concept, home: gsp.soc.0013, label: "Professionalisation", description: "Rise of professions and professional values."}
+- {id: ent.con.8616, level: 5, entity_type: concept, home: gsp.soc.0013, label: "Digital Society", aliases: ["Social Media"], description: "Social effects of the internet, social media and smartphones."}
+- {id: ent.con.8631, level: 5, entity_type: concept, home: gsp.soc.0013, label: "Trade Unions and Society", description: "Role of trade unions in work, politics and social change."}
+- {id: ent.con.8617, level: 5, entity_type: concept, home: gsp.soc.0014, label: "Slums", description: "Informal settlements; about 6.5 crore people lived in slums in 2011."}
+- {id: ent.con.8618, level: 5, entity_type: concept, home: gsp.soc.0014, label: "Urban Poverty", description: "Poverty in cities and its link with informal work."}
+- {id: ent.con.8619, level: 5, entity_type: concept, home: gsp.soc.0014, label: "Urban Crime and Alienation", description: "Crime, loneliness and weakening of community in cities."}
+- {id: ent.con.8620, level: 5, entity_type: concept, home: gsp.soc.0014, label: "Gentrification and Gated Communities", description: "Exclusion and segregation in cities."}
+- {id: ent.con.8621, level: 5, entity_type: concept, home: gsp.soc.0015, label: "Dalit Movement after Independence", description: "Movements against caste oppression from Ambedkar to the Dalit Panthers and BSP."}
+- {id: ent.con.8622, level: 5, entity_type: concept, home: gsp.soc.0015, label: "Peasant Movements after Independence", aliases: ["Farmers Movements"], description: "Movements of farmers and tenants after 1947."}
+- {id: ent.con.8623, level: 5, entity_type: concept, home: gsp.soc.0015, label: "Backward Class Movements", description: "Movements for OBC rights; Self-Respect and anti-Brahmin movements."}
+- {id: ent.con.8624, level: 5, entity_type: concept, home: gsp.soc.0015, label: "Environmental Movements", description: "Chipko, Appiko, Narmada Bachao and Silent Valley."}
+- {id: ent.con.8625, level: 5, entity_type: concept, home: gsp.soc.0015, label: "Tribal Movements", description: "Movements for land, forest and autonomy, such as Jharkhand."}
+- {id: ent.con.8626, level: 5, entity_type: concept, home: gsp.soc.0015, label: "Role of Pressure Groups in Society", description: "Interest groups that shape social policy."}
+- {id: ent.con.8627, level: 5, entity_type: concept, home: gsp.soc.0016, label: "Intergenerational Gap", description: "Value differences between generations."}
+- {id: ent.con.8628, level: 5, entity_type: concept, home: gsp.soc.0016, label: "Youth Unrest", description: "Unemployment, frustration and protest among youth."}
+- {id: ent.con.8629, level: 5, entity_type: concept, home: gsp.soc.0016, label: "Commercialisation of Education", description: "Growth of private, fee-driven education and coaching."}
+- {id: ent.con.8630, level: 5, entity_type: concept, home: gsp.soc.0016, label: "Role Conflict", description: "Clash between roles a person must play, such as working women at home."}

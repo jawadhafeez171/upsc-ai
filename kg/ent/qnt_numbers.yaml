@@ -1,0 +1,22 @@
+# Entities for Quantitative Aptitude – Number System & Simplification. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.6301, level: 5, entity_type: concept, home: gsp.qnt.0003, label: "Types of Numbers", aliases: ["Prime Numbers", "Rational Numbers", "Irrational Numbers"], description: "Natural, whole, integer, rational, irrational, real, prime, composite, even and odd numbers."}
+- {id: ent.con.6302, level: 5, entity_type: concept, home: gsp.qnt.0003, label: "Divisibility Rules", description: "Tests for divisibility by 2, 3, 4, 5, 6, 8, 9, 11 and others."}
+- {id: ent.con.6303, level: 5, entity_type: concept, home: gsp.qnt.0003, label: "Remainder Problems", aliases: ["Remainder Theorem"], description: "Questions on remainders, including remainders of large powers."}
+- {id: ent.con.6304, level: 5, entity_type: concept, home: gsp.qnt.0003, label: "Unit Digit Problems", aliases: ["Cyclicity"], description: "Finding the last digit of products and powers through cyclicity."}
+- {id: ent.con.6305, level: 5, entity_type: concept, home: gsp.qnt.0003, label: "Factors and Multiples", aliases: ["Number of Factors"], description: "Number of factors, sum of factors and multiples."}
+- {id: ent.con.6306, level: 5, entity_type: concept, home: gsp.qnt.0003, label: "Trailing Zeros", aliases: ["Factorial"], description: "Number of zeros at the end of a factorial or product."}
+- {id: ent.con.6307, level: 5, entity_type: concept, home: gsp.qnt.0003, label: "Place Value and Face Value", description: "Value of a digit by its position."}
+- {id: ent.con.6308, level: 5, entity_type: concept, home: gsp.qnt.0004, label: "HCF and LCM of Numbers", description: "Finding HCF and LCM by prime factors and division; product of two numbers equals HCF × LCM."}
+- {id: ent.con.6309, level: 5, entity_type: concept, home: gsp.qnt.0004, label: "HCF and LCM of Fractions", description: "HCF of numerators over LCM of denominators, and the reverse for LCM."}
+- {id: ent.con.6310, level: 5, entity_type: concept, home: gsp.qnt.0004, label: "HCF and LCM Word Problems", description: "Bells ringing together, largest tile, smallest number leaving a given remainder."}
+- {id: ent.con.6311, level: 5, entity_type: concept, home: gsp.qnt.0005, label: "BODMAS Rule", description: "Order of operations: brackets, orders, division, multiplication, addition and subtraction."}
+- {id: ent.con.6312, level: 5, entity_type: concept, home: gsp.qnt.0005, label: "Fractions and Decimals", aliases: ["Recurring Decimals"], description: "Types of fractions, recurring decimals and conversion."}
+- {id: ent.con.6313, level: 5, entity_type: concept, home: gsp.qnt.0005, label: "Approximation", description: "Estimating answers by rounding."}
+- {id: ent.con.6314, level: 5, entity_type: concept, home: gsp.qnt.0005, label: "Orders of Magnitude", description: "Comparing sizes of numbers in powers of ten; place values in lakhs, crores, millions and billions."}
+- {id: ent.con.6315, level: 5, entity_type: concept, home: gsp.qnt.0006, label: "Laws of Indices", aliases: ["Exponents"], description: "Rules for multiplying, dividing and raising powers."}
+- {id: ent.con.6316, level: 5, entity_type: concept, home: gsp.qnt.0006, label: "Squares, Cubes and Roots", aliases: ["Square Root", "Cube Root"], description: "Squares and cubes of numbers and their roots."}
+- {id: ent.con.6317, level: 5, entity_type: concept, home: gsp.qnt.0006, label: "Surds", description: "Irrational roots and their simplification and rationalisation."}
+- {id: ent.con.6318, level: 5, entity_type: concept, home: gsp.qnt.0006, label: "Comparison of Numbers", description: "Comparing fractions, surds and powers."}

@@ -1,0 +1,13 @@
+# Pattern rules applied by the Kannada fill script. Status: draft until approved.
+status: draft
+article: {pattern: "Article {n}", label: "ವಿಧಿ {n}", aliases: ["ಅನುಚ್ಛೇದ {n}", "{n}ನೇ ವಿಧಿ"]}
+amendment: {pattern: "{n}{suffix} Amendment ({year})", label: "{n}ನೇ ತಿದ್ದುಪಡಿ ({year})", aliases: ["{n}ನೇ ಸಂವಿಧಾನ ತಿದ್ದುಪಡಿ"]}
+schedule:
+  pattern: "{ordinal} Schedule"
+  label: "{ordinal_kn} ಅನುಸೂಚಿ"
+  aliases: ["{n}ನೇ ಅನುಸೂಚಿ"]
+  ordinals: {First: ಮೊದಲನೇ, Second: ಎರಡನೇ, Third: ಮೂರನೇ, Fourth: ನಾಲ್ಕನೇ, Fifth: ಐದನೇ, Sixth: ಆರನೇ,
+             Seventh: ಏಳನೇ, Eighth: ಎಂಟನೇ, Ninth: ಒಂಬತ್ತನೇ, Tenth: ಹತ್ತನೇ, Eleventh: ಹನ್ನೊಂದನೇ, Twelfth: ಹನ್ನೆರಡನೇ}
+regnal_numbers:
+  note: "Kannada style for regnal numbers on kings and queens: I is dropped or ಒಂದನೇ, II ಇಮ್ಮಡಿ, III ಮುಮ್ಮಡಿ, IV ನಾಲ್ವಡಿ."
+  map: {"I": "ಒಂದನೇ", "II": "ಇಮ್ಮಡಿ", "III": "ಮುಮ್ಮಡಿ", "IV": "ನಾಲ್ವಡಿ"}

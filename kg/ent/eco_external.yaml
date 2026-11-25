@@ -1,0 +1,61 @@
+# Entities for Economy – External Sector & International Organisations. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.4701, level: 5, entity_type: concept, home: gsp.eco.0058, label: "Current Account", aliases: ["Invisibles"], description: "Trade in goods and services, income and transfers."}
+- {id: ent.con.4702, level: 5, entity_type: concept, home: gsp.eco.0058, label: "Capital Account", description: "Foreign investment, loans and banking capital."}
+- {id: ent.con.4703, level: 5, entity_type: concept, home: gsp.eco.0058, label: "Trade Deficit", description: "Imports of goods minus exports."}
+- {id: ent.con.4704, level: 5, entity_type: concept, home: gsp.eco.0058, label: "Remittances", description: "Money sent home by workers abroad; India is the largest recipient.", also_in: [gsp.irl.0043]}
+- {id: ent.con.4705, level: 5, entity_type: concept, home: gsp.eco.0059, label: "Exchange Rate Regimes", aliases: ["Managed Float"], description: "Fixed, floating and managed float; India has a managed float."}
+- {id: ent.con.4706, level: 5, entity_type: concept, home: gsp.eco.0059, label: "Rupee Convertibility", aliases: ["Capital Account Convertibility"], description: "Full current account convertibility since 1994; partial capital account convertibility."}
+- {id: ent.cmt.4701, level: 5, entity_type: committee, home: gsp.eco.0059, label: "Tarapore Committees (1997, 2006)", description: "Committees on capital account convertibility."}
+- {id: ent.con.4707, level: 5, entity_type: concept, home: gsp.eco.0059, label: "Depreciation and Devaluation", aliases: ["Devaluation"], description: "Market fall in a currency versus an official cut in its value; India devalued in 1966 and 1991."}
+- {id: ent.con.4708, level: 5, entity_type: concept, home: gsp.eco.0059, label: "Forex Reserves", aliases: ["Foreign Exchange Reserves"], description: "Foreign currency assets, gold, SDRs and the IMF reserve tranche."}
+- {id: ent.con.4709, level: 5, entity_type: concept, home: gsp.eco.0059, label: "NEER and REER", description: "Trade-weighted nominal and real effective exchange rates."}
+- {id: ent.law.4701, level: 5, entity_type: law, home: gsp.eco.0059, label: "FEMA, 1999", aliases: ["FERA"], description: "Foreign Exchange Management Act, replacing FERA, 1973."}
+- {id: ent.scm.4702, level: 5, entity_type: scheme, home: gsp.eco.0059, label: "Liberalised Remittance Scheme", aliases: ["LRS"], description: "Lets residents send up to $250,000 a year abroad."}
+- {id: ent.con.4710, level: 5, entity_type: concept, home: gsp.eco.0059, label: "Internationalisation of the Rupee", aliases: ["Rupee Trade Settlement"], description: "Rupee trade settlement and vostro accounts."}
+- {id: ent.con.4711, level: 5, entity_type: concept, home: gsp.eco.0060, label: "Composition of India's Trade", description: "Main exports (petroleum products, engineering, gems, drugs) and imports (crude oil, electronics, gold)."}
+- {id: ent.con.4712, level: 5, entity_type: concept, home: gsp.eco.0060, label: "Direction of India's Trade", description: "Main trading partners: the USA, China, the UAE and the EU."}
+- {id: ent.txt.4701, level: 5, entity_type: text, home: gsp.eco.0060, label: "Foreign Trade Policy, 2023", aliases: ["FTP 2023"], description: "Trade policy in force from 1 April 2023 with no end date."}
+- {id: ent.scm.4701, level: 5, entity_type: scheme, home: gsp.eco.0060, label: "RoDTEP", description: "Remission of Duties and Taxes on Exported Products, from 2021."}
+- {id: ent.con.4713, level: 5, entity_type: concept, home: gsp.eco.0060, label: "Export Promotion Schemes", aliases: ["EOU", "EPCG"], description: "EOUs, advance authorisation, EPCG and Districts as Export Hubs."}
+- {id: ent.con.4714, level: 5, entity_type: concept, home: gsp.eco.0060, label: "Anti-Dumping and Safeguard Duties", aliases: ["Anti-Dumping Duty", "DGTR"], description: "Trade remedies against cheap or surging imports."}
+- {id: ent.con.4715, level: 5, entity_type: concept, home: gsp.eco.0061, label: "Foreign Direct Investment", aliases: ["Automatic Route"], description: "Long-term investment with control; automatic and government routes."}
+- {id: ent.con.4716, level: 5, entity_type: concept, home: gsp.eco.0061, label: "Foreign Portfolio Investment", aliases: ["FPI Hot Money", "Participatory Notes"], description: "Investment in shares and bonds without control."}
+- {id: ent.con.4717, level: 5, entity_type: concept, home: gsp.eco.0061, label: "External Commercial Borrowing", aliases: ["ECB", "Masala Bonds"], description: "Loans raised abroad by Indian firms."}
+- {id: ent.con.4718, level: 5, entity_type: concept, home: gsp.eco.0061, label: "External Debt", description: "Debt owed to foreign lenders."}
+- {id: ent.con.4719, level: 5, entity_type: concept, home: gsp.eco.0062, label: "India–ASEAN Trade in Goods Agreement", aliases: ["AITIGA"], description: "FTA in force from 2010.", also_in: [gsp.irl.0021]}
+- {id: ent.con.4720, level: 5, entity_type: concept, home: gsp.eco.0062, label: "SAFTA", description: "South Asian Free Trade Area, from 2006."}
+- {id: ent.con.4721, level: 5, entity_type: concept, home: gsp.eco.0062, label: "India–UAE CEPA", description: "Comprehensive Economic Partnership Agreement in force from 2022.", also_in: [gsp.irl.0019]}
+- {id: ent.con.4722, level: 5, entity_type: concept, home: gsp.eco.0062, label: "India–Australia ECTA", description: "Economic Cooperation and Trade Agreement in force from December 2022.", also_in: [gsp.irl.0017]}
+- {id: ent.con.4723, level: 5, entity_type: concept, home: gsp.eco.0062, label: "India–EFTA TEPA", description: "Trade and Economic Partnership Agreement with Switzerland, Norway, Iceland and Liechtenstein, signed in March 2024 and in force from 1 October 2025.", also_in: [gsp.irl.0016]}
+- {id: ent.con.4724, level: 5, entity_type: concept, home: gsp.eco.0062, label: "India–UK CETA", description: "Comprehensive Economic and Trade Agreement signed in July 2025.", also_in: [gsp.irl.0016]}
+- {id: ent.con.4725, level: 5, entity_type: concept, home: gsp.eco.0062, label: "RCEP", aliases: ["Regional Comprehensive Economic Partnership"], description: "Asia-Pacific trade bloc of 15 countries; India stayed out in 2019.", also_in: [gsp.irl.0021]}
+- {id: ent.con.4726, level: 5, entity_type: concept, home: gsp.eco.0062, label: "IPEF", description: "Indo-Pacific Economic Framework led by the USA, launched in 2022.", also_in: [gsp.irl.0033]}
+- {id: ent.ins.4701, level: 5, entity_type: institution, home: gsp.eco.0064, label: "International Monetary Fund", description: "Set up at Bretton Woods in 1944; headquarters in Washington, D.C.", also_in: [gsp.irl.0034]}
+- {id: ent.ins.4702, level: 5, entity_type: institution, home: gsp.eco.0064, label: "World Bank Group", aliases: ["IBRD", "IDA", "IFC"], description: "IBRD, IDA, IFC, MIGA and ICSID.", also_in: [gsp.irl.0034]}
+- {id: ent.con.4727, level: 5, entity_type: concept, home: gsp.eco.0064, label: "Special Drawing Rights", aliases: ["SDR"], description: "IMF reserve asset valued against a basket of five currencies."}
+- {id: ent.con.4728, level: 5, entity_type: concept, home: gsp.eco.0064, label: "Bretton Woods Conference (1944)", description: "Conference that created the IMF and the World Bank."}
+- {id: ent.ins.4703, level: 5, entity_type: institution, home: gsp.eco.0065, label: "World Trade Organization", aliases: ["GATT"], description: "Set up in 1995 under the Marrakesh Agreement, replacing GATT; headquarters in Geneva.", also_in: [gsp.irl.0034]}
+- {id: ent.con.4729, level: 5, entity_type: concept, home: gsp.eco.0065, label: "Agreement on Agriculture", aliases: ["Amber Box", "Green Box"], description: "WTO farm rules with amber, blue and green box subsidies."}
+- {id: ent.con.4730, level: 5, entity_type: concept, home: gsp.eco.0065, label: "TRIPS Agreement", aliases: ["TRIPS"], description: "WTO agreement on intellectual property."}
+- {id: ent.con.4731, level: 5, entity_type: concept, home: gsp.eco.0065, label: "Peace Clause", description: "Bali (2013) protection for food stockholding programmes."}
+- {id: ent.con.4732, level: 5, entity_type: concept, home: gsp.eco.0065, label: "Most Favoured Nation", aliases: ["MFN"], description: "WTO principle of equal treatment of trading partners."}
+- {id: ent.con.4733, level: 5, entity_type: concept, home: gsp.eco.0065, label: "WTO Ministerial Conferences", description: "Top WTO decision body; MC13 was held in Abu Dhabi (2024) and MC14 in Yaoundé, Cameroon (2026), where the e-commerce duty moratorium lapsed."}
+- {id: ent.ins.4704, level: 5, entity_type: institution, home: gsp.eco.0066, label: "Asian Development Bank", aliases: ["ADB"], description: "Set up in 1966; headquarters in Manila.", also_in: [gsp.irl.0032]}
+- {id: ent.ins.4705, level: 5, entity_type: institution, home: gsp.eco.0066, label: "Asian Infrastructure Investment Bank", aliases: ["AIIB"], description: "China-led bank set up in 2016; headquarters in Beijing; India is the second-largest shareholder."}
+- {id: ent.ins.4706, level: 5, entity_type: institution, home: gsp.eco.0066, label: "New Development Bank", aliases: ["NDB", "BRICS Bank"], description: "BRICS bank set up in 2015; headquarters in Shanghai.", also_in: [gsp.irl.0031]}
+- {id: ent.ins.4707, level: 5, entity_type: institution, home: gsp.eco.0066, label: "Bank for International Settlements", aliases: ["BIS"], description: "Bank of central banks, set up in 1930; headquarters in Basel."}
+- {id: ent.ins.4708, level: 5, entity_type: institution, home: gsp.eco.0066, label: "OECD", description: "Organisation for Economic Co-operation and Development; India is not a member."}
+- {id: ent.ins.4709, level: 5, entity_type: institution, home: gsp.eco.0066, label: "UNCTAD", description: "UN Conference on Trade and Development; publishes the World Investment Report."}
+- {id: ent.rep.4701, level: 5, entity_type: report, home: gsp.eco.0067, label: "Economic Survey", description: "Annual review of the economy by the Ministry of Finance, presented before the budget."}
+- {id: ent.rep.4702, level: 5, entity_type: report, home: gsp.eco.0067, label: "World Economic Outlook", description: "IMF report on global growth, twice a year."}
+- {id: ent.rep.4703, level: 5, entity_type: report, home: gsp.eco.0067, label: "World Development Report", description: "Annual World Bank report."}
+- {id: ent.rep.4704, level: 5, entity_type: report, home: gsp.eco.0067, label: "Human Development Report", description: "UNDP report with the HDI."}
+- {id: ent.rep.4705, level: 5, entity_type: report, home: gsp.eco.0067, label: "Global Innovation Index", aliases: ["GII"], description: "WIPO index of innovation."}
+- {id: ent.rep.4706, level: 5, entity_type: report, home: gsp.eco.0067, label: "Global Gender Gap Report", description: "World Economic Forum report."}
+- {id: ent.rep.4707, level: 5, entity_type: report, home: gsp.eco.0067, label: "Global Hunger Index", aliases: ["GHI"], description: "Index by Concern Worldwide and Welthungerhilfe.", also_in: [gsp.soc.0041]}
+- {id: ent.rep.4708, level: 5, entity_type: report, home: gsp.eco.0067, label: "Financial Stability Report", description: "RBI report published twice a year."}
+- {id: ent.rep.4709, level: 5, entity_type: report, home: gsp.eco.0067, label: "World Investment Report", description: "UNCTAD report on foreign investment."}
+- {id: ent.rep.4710, level: 5, entity_type: report, home: gsp.eco.0067, label: "Export Preparedness Index", description: "NITI Aayog index ranking states on export readiness.", also_in: [gsp.eco.0079]}

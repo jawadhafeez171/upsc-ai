@@ -1,0 +1,9 @@
+# Entities for Teaching – Pedagogy, Curriculum & Assessment. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.7536, level: 5, entity_type: concept, home: tch.ped.0003, label: "Methods of Teaching", aliases: ["Project Method (Kilpatrick)", "Heuristic Method"], description: "Lecture, demonstration, discussion, project (Kilpatrick), heuristic (Armstrong) and play-way methods."}
+- {id: ent.con.7537, level: 5, entity_type: concept, home: tch.ped.0006, label: "Levels of the Cognitive Domain", description: "Remember, understand, apply, analyse, evaluate and create."}
+- {id: ent.con.7538, level: 5, entity_type: concept, home: tch.ped.0011, label: "Types of Validity and Reliability", aliases: ["Test-Retest Reliability"], description: "Content, construct and criterion validity; test-retest, split-half and parallel-form reliability."}
+- {id: ent.con.7539, level: 5, entity_type: concept, home: tch.ped.0011, label: "Norm- and Criterion-Referenced Tests", description: "Comparing a learner with others versus with a standard."}
+- {id: ent.per.7516, level: 5, entity_type: person, home: tch.ped.0014, label: "Stephen Corey", description: "Introduced action research in education."}

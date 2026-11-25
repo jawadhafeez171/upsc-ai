@@ -1,0 +1,15 @@
+# Entities for Internal Security – Policing & Internal Order. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.cas.1601, level: 5, entity_type: case, home: gsp.sec.0028, label: "Prakash Singh v Union of India (2006)", description: "Supreme Court gave seven directions on police reform."}
+- {id: ent.cmt.1601, level: 5, entity_type: committee, home: gsp.sec.0028, label: "Police Reform Commissions", aliases: ["National Police Commission", "Malimath Committee"], description: "National Police Commission (1977–81), Padmanabhaiah Committee (2000) and Malimath Committee (2003)."}
+- {id: ent.txt.1601, level: 5, entity_type: text, home: gsp.sec.0028, label: "Model Police Act, 2006", description: "Draft law by the Soli Sorabjee committee."}
+- {id: ent.scm.1601, level: 5, entity_type: scheme, home: gsp.sec.0028, label: "CCTNS", description: "Crime and Criminal Tracking Network and Systems (2009)."}
+- {id: ent.con.1601, level: 5, entity_type: concept, home: gsp.sec.0028, label: "SMART Policing", description: "Strict and sensitive, modern and mobile, alert and accountable, reliable and responsive, tech-savvy and trained (2014)."}
+- {id: ent.con.1602, level: 5, entity_type: concept, home: gsp.sec.0028, label: "Police–Population Ratio", description: "India has far fewer police per lakh people than the UN norm."}
+- {id: ent.scm.1602, level: 5, entity_type: scheme, home: gsp.sec.0028, label: "Modernisation of Police Forces", description: "Central scheme to equip state police."}
+- {id: ent.con.1603, level: 5, entity_type: concept, home: gsp.sec.0029, label: "Communal Riots", description: "Major riots and their causes and prevention."}
+- {id: ent.cas.1602, level: 5, entity_type: case, home: gsp.sec.0029, label: "Tehseen Poonawalla v Union of India (2018)", description: "Supreme Court guidelines against mob lynching."}
+- {id: ent.con.1604, level: 5, entity_type: concept, home: gsp.sec.0029, label: "Mob Lynching in BNS", description: "Murder by a group on grounds such as caste or religion is a separate offence in the BNS."}
+- {id: ent.con.1605, level: 5, entity_type: concept, home: gsp.sec.0029, label: "Hate Speech", description: "Speech that incites hatred; laws and court rulings."}

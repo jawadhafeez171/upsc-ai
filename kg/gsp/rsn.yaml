@@ -1,0 +1,58 @@
+# GS Prelims map: Reasoning & Mental Ability (subject code: rsn).
+# Covers UPSC CSAT (Paper II) comprehension, interpersonal and communication skills, logical reasoning and analytical ability,
+# decision making and problem solving, and general mental ability; KAS GS Paper I Section III unit 8 (analytical and critical
+# reasoning, reading comprehension); and verbal and non-verbal reasoning of SSC, banking and state exams.
+# Entities are concepts and question types; worked methods belong to the Teaching graph. Numerical series and quantitative data
+# sufficiency are in Quantitative Aptitude.
+
+map: gsp
+subject: rsn
+nodes:
+
+- id: gsp.rsn.0001
+  level: 1
+  label: "Reasoning & Mental Ability"
+  aliases: [Reasoning, Logical Reasoning, Mental Ability, General Mental Ability, CSAT Reasoning]
+  description: "Verbal reasoning, puzzles and analytical reasoning, critical reasoning, non-verbal reasoning, comprehension, and decision making."
+  exam_tags: {set: [all_gs_objective]}
+  sources: ["upsc-cse-syllabus: Prelims Paper II – Comprehension; Interpersonal skills including communication skills; Logical reasoning and analytical ability; Decision making and problem solving; General mental ability", "kpsc-kas-mains-syllabus-2021: GS Paper I Section III unit 8 – Analytical and Critical Reasoning, Reading Comprehension"]
+
+# ═════════════ VERBAL ═════════════
+- {id: gsp.rsn.0002, level: 2, home: gsp.rsn.0001, label: "Verbal Reasoning", aliases: [Verbal Ability Reasoning], description: "Analogy, classification, coding, relations, directions, ranking, clocks and calendars, inequalities and operations."}
+- {id: gsp.rsn.0003, level: 3, home: gsp.rsn.0002, label: "Analogy & Classification", aliases: [Analogy, Odd One Out], description: "Word, letter and number analogies and odd-one-out questions.", also_in: [tch.hed.0020], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.rsn.0004, level: 3, home: gsp.rsn.0002, label: "Coding–Decoding", aliases: [Coding Decoding], description: "Letter, number, symbol and sentence coding.", also_in: [tch.hed.0023], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.rsn.0005, level: 3, home: gsp.rsn.0002, label: "Blood Relations", aliases: [Family Tree], description: "Relationship puzzles in statements, coded and family-tree form.", also_in: [tch.hed.0023], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.rsn.0006, level: 3, home: gsp.rsn.0002, label: "Direction Sense", aliases: [Directions, Distance and Direction], description: "Directions, turns, shortest distance and shadows."}
+- {id: gsp.rsn.0007, level: 3, home: gsp.rsn.0002, label: "Order, Ranking & Alphabet Tests", aliases: [Ranking], description: "Positions in a row or class, alphabet positions, letter series and word order."}
+- {id: gsp.rsn.0008, level: 3, home: gsp.rsn.0002, label: "Clocks & Calendars", aliases: [Clocks, Calendars], description: "Angles between hands and finding days of the week."}
+- {id: gsp.rsn.0009, level: 3, home: gsp.rsn.0002, label: "Coded Inequalities & Mathematical Operations", aliases: [Coded Inequality], description: "Direct and coded inequalities and symbol-substitution operations."}
+- {id: gsp.rsn.0010, level: 3, home: gsp.rsn.0002, label: "Input–Output & Logical Sequence", aliases: [Machine Input, Input Output], description: "Machine input–output steps and logical ordering of words."}
+
+# ═════════════ ANALYTICAL ═════════════
+- {id: gsp.rsn.0011, level: 2, home: gsp.rsn.0001, label: "Analytical Reasoning & Puzzles", aliases: [Analytical Ability], description: "Seating arrangements, puzzles, syllogisms, Venn diagrams and logical data sufficiency."}
+- {id: gsp.rsn.0012, level: 3, home: gsp.rsn.0011, label: "Seating Arrangement", aliases: [Seating Arrangements], description: "Linear, circular, square and double-row arrangements."}
+- {id: gsp.rsn.0013, level: 3, home: gsp.rsn.0011, label: "Puzzles", aliases: [Logical Puzzles], description: "Floor, box, scheduling, comparison and grouping puzzles."}
+- {id: gsp.rsn.0014, level: 3, home: gsp.rsn.0011, label: "Syllogism", aliases: [Syllogisms], description: "Drawing conclusions from statements using all, some and no.", also_in: [tch.hed.0020], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.rsn.0015, level: 3, home: gsp.rsn.0011, label: "Logical Venn Diagrams", aliases: [Venn Diagram Reasoning], description: "Showing relations between groups with diagrams.", also_in: [tch.hed.0020], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.rsn.0016, level: 3, home: gsp.rsn.0011, label: "Data Sufficiency (Logical)", aliases: [Reasoning Data Sufficiency], description: "Whether given statements are enough to answer a reasoning question."}
+
+# ═════════════ CRITICAL ═════════════
+- {id: gsp.rsn.0017, level: 2, home: gsp.rsn.0001, label: "Critical Reasoning", aliases: [Critical Thinking, Analytical and Critical Reasoning], description: "Assumptions, arguments, conclusions, courses of action, cause and effect, and argument evaluation."}
+- {id: gsp.rsn.0018, level: 3, home: gsp.rsn.0017, label: "Statement & Assumption", aliases: [Assumptions], description: "Identifying what a statement takes for granted."}
+- {id: gsp.rsn.0019, level: 3, home: gsp.rsn.0017, label: "Statement & Argument", description: "Judging arguments as strong or weak."}
+- {id: gsp.rsn.0020, level: 3, home: gsp.rsn.0017, label: "Conclusions & Inferences", aliases: [Inference], description: "Drawing valid conclusions and inferences from statements and passages.", also_in: [tch.hed.0020], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.rsn.0021, level: 3, home: gsp.rsn.0017, label: "Course of Action & Cause–Effect", description: "Choosing actions and linking causes with effects."}
+- {id: gsp.rsn.0022, level: 3, home: gsp.rsn.0017, label: "Argument Evaluation", aliases: [Strengthen and Weaken], description: "Strengthening, weakening and finding flaws in arguments.", also_in: [tch.hed.0020], exam_tags: {add: [teaching_higher]}}
+
+# ═════════════ NON-VERBAL ═════════════
+- {id: gsp.rsn.0023, level: 2, home: gsp.rsn.0001, label: "Non-Verbal Reasoning", aliases: [Figural Reasoning, Visual Reasoning], description: "Figure series and analogies, images, paper folding, embedded figures, cubes and dice, and counting figures."}
+- {id: gsp.rsn.0024, level: 3, home: gsp.rsn.0023, label: "Figure Series, Analogy & Classification", description: "Patterns in sequences and groups of figures."}
+- {id: gsp.rsn.0025, level: 3, home: gsp.rsn.0023, label: "Mirror Images, Paper Folding & Embedded Figures", aliases: [Mirror Image, Paper Folding], description: "Mirror and water images, paper folding and cutting, embedded and completion figures."}
+- {id: gsp.rsn.0026, level: 3, home: gsp.rsn.0023, label: "Cubes & Dice", aliases: [Cubes], description: "Painted cubes and the faces of dice."}
+- {id: gsp.rsn.0027, level: 3, home: gsp.rsn.0023, label: "Counting Figures", aliases: [Figure Counting], description: "Counting triangles, squares and lines in figures."}
+
+# ═════════════ COMPREHENSION & DECISION MAKING ═════════════
+- {id: gsp.rsn.0028, level: 2, home: gsp.rsn.0001, label: "Comprehension & Decision Making", aliases: [Comprehension], description: "Reading comprehension, decision making and problem solving, and interpersonal and communication skills."}
+- {id: gsp.rsn.0029, level: 3, home: gsp.rsn.0028, label: "Reading Comprehension", aliases: [Passages, RC], description: "Passage-based questions on main idea, inference, tone and assumptions.", also_in: [tch.hed.0019, lng.eng.0023], exam_tags: {add: [teaching_higher, karnataka_language]}}
+- {id: gsp.rsn.0030, level: 3, home: gsp.rsn.0028, label: "Decision Making & Problem Solving", aliases: [Decision Making, Problem Solving], description: "Choosing the best response in practical and administrative situations."}
+- {id: gsp.rsn.0031, level: 3, home: gsp.rsn.0028, label: "Interpersonal & Communication Skills", aliases: [Interpersonal Skills], description: "Communication, listening, teamwork and handling people.", also_in: [lng.eng.0023]}

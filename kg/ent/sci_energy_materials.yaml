@@ -1,0 +1,37 @@
+# Entities for Science & Technology – Energy & Materials Technology. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.5901, level: 5, entity_type: concept, home: gsp.sci.0064, label: "Solar Photovoltaic Technology", aliases: ["Solar Cells", "Perovskite"], description: "Solar cells converting light to electricity; perovskite cells."}
+- {id: ent.con.5902, level: 5, entity_type: concept, home: gsp.sci.0064, label: "Concentrated Solar Power", aliases: ["CSP"], description: "Mirrors focusing sunlight to make heat and power."}
+- {id: ent.con.5903, level: 5, entity_type: concept, home: gsp.sci.0064, label: "Wind Energy Technology", aliases: ["Offshore Wind"], description: "Onshore and offshore wind turbines."}
+- {id: ent.con.5904, level: 5, entity_type: concept, home: gsp.sci.0064, label: "Small and Micro Hydel", aliases: ["Small Hydro"], description: "Hydropower projects below 25 MW."}
+- {id: ent.con.5905, level: 5, entity_type: concept, home: gsp.sci.0064, label: "Biomass and Waste-to-Energy", aliases: ["Waste-to-Energy"], description: "Power from crop waste, municipal waste and biogas."}
+- {id: ent.con.5906, level: 5, entity_type: concept, home: gsp.sci.0064, label: "Geothermal Energy", description: "Heat from inside the Earth; Puga valley in Ladakh."}
+- {id: ent.con.5907, level: 5, entity_type: concept, home: gsp.sci.0064, label: "Tidal and Ocean Energy", aliases: ["OTEC"], description: "Power from tides, waves and ocean heat (OTEC)."}
+- {id: ent.con.5908, level: 5, entity_type: concept, home: gsp.sci.0064, label: "Renewable Energy Targets", description: "India aims for 500 GW of non-fossil capacity by 2030."}
+- {id: ent.law.5901, level: 5, entity_type: law, home: gsp.sci.0064, label: "Electricity Act, 2003", description: "Law that delicensed generation, set up electricity regulatory commissions and backs renewable purchase obligations.", also_in: [gsp.eco.0054]}
+- {id: ent.law.5902, level: 5, entity_type: law, home: gsp.sci.0064, label: "Energy Conservation Act, 2001", aliases: ["Bureau of Energy Efficiency", "BEE"], description: "Created the Bureau of Energy Efficiency; amended in 2022 to set up a carbon market."}
+- {id: ent.con.5927, level: 5, entity_type: concept, home: gsp.sci.0064, label: "Renewable Energy Incentives", aliases: ["Renewable Purchase Obligation", "RPO", "Green Energy Open Access"], description: "Renewable purchase obligations, green energy open access, PLI for solar modules, waiver of inter-state transmission charges and viability gap funding."}
+- {id: ent.con.5909, level: 5, entity_type: concept, home: gsp.sci.0065, label: "Green, Blue and Grey Hydrogen", aliases: ["Blue Hydrogen"], description: "Hydrogen made from renewables, from gas with carbon capture, and from gas."}
+- {id: ent.con.5910, level: 5, entity_type: concept, home: gsp.sci.0065, label: "Electrolysis", aliases: ["Electrolyser"], description: "Splitting water into hydrogen and oxygen using electricity."}
+- {id: ent.con.5911, level: 5, entity_type: concept, home: gsp.sci.0065, label: "Fuel Cells", aliases: ["Hydrogen Fuel Cell"], description: "Devices that turn hydrogen into electricity."}
+- {id: ent.con.5912, level: 5, entity_type: concept, home: gsp.sci.0065, label: "Lithium-Ion Batteries", description: "Main rechargeable battery for phones and EVs."}
+- {id: ent.con.5913, level: 5, entity_type: concept, home: gsp.sci.0065, label: "Alternative Batteries", aliases: ["Sodium-Ion Battery", "Solid-State Battery"], description: "Sodium-ion, solid-state and flow batteries."}
+- {id: ent.con.5914, level: 5, entity_type: concept, home: gsp.sci.0065, label: "Electric Vehicles", aliases: ["EV", "FAME", "PM E-DRIVE"], description: "Battery and hybrid vehicles; FAME and PM E-DRIVE schemes."}
+- {id: ent.con.5915, level: 5, entity_type: concept, home: gsp.sci.0065, label: "Pumped Storage", description: "Storing energy by pumping water uphill."}
+- {id: ent.con.5916, level: 5, entity_type: concept, home: gsp.sci.0066, label: "Generations of Biofuels", aliases: ["Second-Generation Biofuels"], description: "First (food crops), second (crop waste), third (algae) and fourth generation biofuels."}
+- {id: ent.con.5917, level: 5, entity_type: concept, home: gsp.sci.0066, label: "Ethanol Blending", aliases: ["E20"], description: "India reached 20% ethanol in petrol (E20) in 2025."}
+- {id: ent.con.5918, level: 5, entity_type: concept, home: gsp.sci.0066, label: "Biodiesel", aliases: ["Jatropha"], description: "Diesel substitute from oils such as jatropha and used cooking oil."}
+- {id: ent.scm.5901, level: 5, entity_type: scheme, home: gsp.sci.0066, label: "SATAT", aliases: ["Compressed Biogas"], description: "Scheme for compressed biogas plants, from 2018."}
+- {id: ent.txt.5901, level: 5, entity_type: text, home: gsp.sci.0066, label: "National Policy on Biofuels", description: "Policy of 2018, amended in 2022."}
+- {id: ent.con.5919, level: 5, entity_type: concept, home: gsp.sci.0066, label: "Sustainable Aviation Fuel", aliases: ["SAF"], description: "Low-carbon jet fuel."}
+- {id: ent.con.5920, level: 5, entity_type: concept, home: gsp.sci.0067, label: "Nanotechnology", aliases: ["Nanoscience"], description: "Science of materials at 1–100 nanometres."}
+- {id: ent.con.5921, level: 5, entity_type: concept, home: gsp.sci.0067, label: "Nanomaterials and their Uses", aliases: ["Nanoparticles"], description: "Nanoparticles in medicine, electronics, textiles and water purification."}
+- {id: ent.con.5922, level: 5, entity_type: concept, home: gsp.sci.0067, label: "Graphene", description: "Single layer of carbon atoms; strong and highly conductive."}
+- {id: ent.con.5923, level: 5, entity_type: concept, home: gsp.sci.0067, label: "Superconductivity", description: "Zero electrical resistance below a critical temperature."}
+- {id: ent.con.5924, level: 5, entity_type: concept, home: gsp.sci.0067, label: "Smart Materials", aliases: ["Shape-Memory Alloys"], description: "Materials that change with stimuli, such as shape-memory alloys."}
+- {id: ent.con.5925, level: 5, entity_type: concept, home: gsp.sci.0067, label: "Critical Minerals", aliases: ["Lithium", "Cobalt"], description: "Minerals such as lithium, cobalt and rare earths vital for clean technology."}
+- {id: ent.scm.5902, level: 5, entity_type: scheme, home: gsp.sci.0067, label: "National Critical Mineral Mission", description: "Mission approved in 2025 to secure critical minerals."}
+- {id: ent.scm.5903, level: 5, entity_type: scheme, home: gsp.sci.0067, label: "Nano Mission", description: "Mission on Nano Science and Technology (2007)."}
+- {id: ent.con.5926, level: 5, entity_type: concept, home: gsp.sci.0067, label: "Composite Materials", aliases: ["Carbon Fibre"], description: "Combined materials such as carbon fibre."}

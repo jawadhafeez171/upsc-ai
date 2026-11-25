@@ -1,0 +1,27 @@
+# Entities for Environment – Climate Change. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.3301, level: 5, entity_type: concept, home: gsp.env.0021, label: "Greenhouse Gases", aliases: ["GHGs"], description: "CO2, methane, nitrous oxide, fluorinated gases and water vapour."}
+- {id: ent.con.3302, level: 5, entity_type: concept, home: gsp.env.0021, label: "Global Warming Potential", aliases: ["GWP"], description: "Warming effect of a gas relative to CO2."}
+- {id: ent.ins.3001, level: 5, entity_type: institution, home: gsp.env.0021, label: "IPCC", description: "Intergovernmental Panel on Climate Change, set up in 1988 by WMO and UNEP."}
+- {id: ent.con.3303, level: 5, entity_type: concept, home: gsp.env.0021, label: "Black Carbon", description: "Soot from incomplete combustion; a short-lived climate pollutant."}
+- {id: ent.con.3304, level: 5, entity_type: concept, home: gsp.env.0022, label: "Ozone-Depleting Substances", aliases: ["CFCs"], description: "CFCs, halons, carbon tetrachloride and others."}
+- {id: ent.txt.3001, level: 5, entity_type: text, home: gsp.env.0022, label: "Montreal Protocol", description: "1987 treaty to phase out ozone-depleting substances."}
+- {id: ent.txt.3002, level: 5, entity_type: text, home: gsp.env.0022, label: "Kigali Amendment", description: "2016 amendment to phase down HFCs."}
+- {id: ent.txt.3003, level: 5, entity_type: text, home: gsp.env.0023, label: "UNFCCC", description: "UN climate convention adopted in 1992 and opened for signature at the Rio Earth Summit."}
+- {id: ent.txt.3004, level: 5, entity_type: text, home: gsp.env.0023, label: "Kyoto Protocol", description: "1997 protocol with binding targets for developed countries."}
+- {id: ent.txt.3005, level: 5, entity_type: text, home: gsp.env.0023, label: "Paris Agreement", description: "2015 agreement to keep warming well below 2 °C, aiming for 1.5 °C; based on NDCs."}
+- {id: ent.con.3305, level: 5, entity_type: concept, home: gsp.env.0023, label: "Common but Differentiated Responsibilities", aliases: ["CBDR"], description: "Principle that countries share responsibility in different measure."}
+- {id: ent.con.3306, level: 5, entity_type: concept, home: gsp.env.0023, label: "Loss and Damage Fund", description: "Fund agreed at COP27 (Sharm el-Sheikh) for climate-vulnerable countries."}
+- {id: ent.con.3307, level: 5, entity_type: concept, home: gsp.env.0023, label: "Global Stocktake", description: "Five-yearly review under the Paris Agreement; first concluded at COP28."}
+- {id: ent.con.3308, level: 5, entity_type: concept, home: gsp.env.0024, label: "Carbon Credits", description: "Tradable permits for one tonne of CO2 equivalent."}
+- {id: ent.con.3309, level: 5, entity_type: concept, home: gsp.env.0024, label: "Clean Development Mechanism", aliases: ["CDM"], description: "Kyoto mechanism for emission-reduction projects in developing countries."}
+- {id: ent.scm.3301, level: 5, entity_type: scheme, home: gsp.env.0024, label: "Carbon Credit Trading Scheme", aliases: ["CCTS"], description: "India's carbon market framework notified in 2023."}
+- {id: ent.ins.3002, level: 5, entity_type: institution, home: gsp.env.0024, label: "Green Climate Fund", aliases: ["GCF"], description: "UNFCCC fund for climate finance."}
+- {id: ent.scm.3302, level: 5, entity_type: scheme, home: gsp.env.0025, label: "National Action Plan on Climate Change", aliases: ["NAPCC"], description: "Launched in 2008 with eight national missions."}
+- {id: ent.con.3310, level: 5, entity_type: concept, home: gsp.env.0025, label: "India's NDC", aliases: ["Nationally Determined Contribution"], description: "Updated in 2022: 45% lower emission intensity of GDP by 2030 (from 2005) and 50% non-fossil power capacity by 2030."}
+- {id: ent.con.3311, level: 5, entity_type: concept, home: gsp.env.0025, label: "Net Zero 2070", aliases: ["Panchamrit"], description: "India's net-zero target announced at COP26."}
+- {id: ent.scm.3303, level: 5, entity_type: scheme, home: gsp.env.0025, label: "Mission LiFE", aliases: ["LiFE"], description: "Lifestyle for Environment, launched in 2022."}
+- {id: ent.ins.3003, level: 5, entity_type: institution, home: gsp.env.0025, label: "International Solar Alliance", aliases: ["ISA"], description: "Launched by India and France in 2015; headquarters at Gurugram.", also_in: [gsp.sci.0064, gsp.irl.0005]}
+- {id: ent.scm.3304, level: 5, entity_type: scheme, home: gsp.env.0025, label: "Green Credit Programme", description: "Market-based programme for environmental actions, notified in 2023."}

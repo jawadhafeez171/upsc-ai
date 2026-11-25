@@ -1,0 +1,36 @@
+# Entities for Economy – Industry & Services. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.4501, level: 5, entity_type: concept, home: gsp.eco.0046, label: "Industrial Policy Resolution, 1948", description: "First industrial policy; set out a mixed economy."}
+- {id: ent.con.4502, level: 5, entity_type: concept, home: gsp.eco.0046, label: "Industrial Policy Resolution, 1956", description: "Divided industries into three schedules, with 17 reserved for the state."}
+- {id: ent.con.4503, level: 5, entity_type: concept, home: gsp.eco.0046, label: "New Industrial Policy, 1991", description: "Ended licensing for most industries and opened up to foreign investment."}
+- {id: ent.law.4501, level: 5, entity_type: law, home: gsp.eco.0046, label: "Industries (Development and Regulation) Act, 1951", aliases: ["IDRA"], description: "Law that brought industrial licensing."}
+- {id: ent.law.4502, level: 5, entity_type: law, home: gsp.eco.0046, label: "MRTP Act, 1969", aliases: ["Monopolies and Restrictive Trade Practices Act"], description: "Law against monopolies, replaced by the Competition Act, 2002."}
+- {id: ent.con.4504, level: 5, entity_type: concept, home: gsp.eco.0046, label: "Index of Industrial Production", aliases: ["IIP", "Eight Core Industries"], description: "Monthly index of industrial output by the NSO (base 2022–23 from 2026); includes the eight core industries."}
+- {id: ent.scm.4501, level: 5, entity_type: scheme, home: gsp.eco.0047, label: "Make in India", description: "Initiative launched in September 2014 to make India a manufacturing hub."}
+- {id: ent.scm.4502, level: 5, entity_type: scheme, home: gsp.eco.0047, label: "Production Linked Incentive Scheme", aliases: ["PLI"], description: "Incentives on extra sales, launched in 2020 for 14 sectors."}
+- {id: ent.con.4505, level: 5, entity_type: concept, home: gsp.eco.0047, label: "Industrial Corridors", aliases: ["DMIC", "NICDC"], description: "Corridors such as the Delhi–Mumbai Industrial Corridor under the NICDC."}
+- {id: ent.scm.4503, level: 5, entity_type: scheme, home: gsp.eco.0047, label: "India Semiconductor Mission", aliases: ["Semicon India"], description: "Programme to build chip fabs and design, from 2021.", also_in: [gsp.sci.0053]}
+- {id: ent.con.4506, level: 5, entity_type: concept, home: gsp.eco.0047, label: "Atmanirbhar Bharat", aliases: ["Self-Reliant India"], description: "Self-reliant India package announced in May 2020."}
+- {id: ent.law.4503, level: 5, entity_type: law, home: gsp.eco.0048, label: "MSMED Act, 2006", description: "Law that defines and supports micro, small and medium enterprises."}
+- {id: ent.con.4507, level: 5, entity_type: concept, home: gsp.eco.0048, label: "MSME Classification", description: "Classified by investment and turnover since 2020; limits raised in 2025."}
+- {id: ent.scm.4504, level: 5, entity_type: scheme, home: gsp.eco.0048, label: "Udyam Registration", description: "Online registration of MSMEs, from July 2020."}
+- {id: ent.scm.4505, level: 5, entity_type: scheme, home: gsp.eco.0048, label: "CGTMSE", description: "Credit guarantee for collateral-free loans to small firms."}
+- {id: ent.scm.4506, level: 5, entity_type: scheme, home: gsp.eco.0048, label: "PM Vishwakarma", description: "Support for traditional artisans and craftspeople, from 2023."}
+- {id: ent.scm.4507, level: 5, entity_type: scheme, home: gsp.eco.0048, label: "PMEGP", aliases: ["KVIC"], description: "Prime Minister's Employment Generation Programme, run by KVIC."}
+- {id: ent.con.4508, level: 5, entity_type: concept, home: gsp.eco.0049, label: "Maharatna, Navratna and Miniratna", aliases: ["Navratna"], description: "Categories of public sector enterprises with financial autonomy."}
+- {id: ent.ins.4501, level: 5, entity_type: institution, home: gsp.eco.0049, label: "DIPAM", description: "Department of Investment and Public Asset Management."}
+- {id: ent.con.4509, level: 5, entity_type: concept, home: gsp.eco.0049, label: "Strategic Disinvestment", description: "Sale of government control in a public enterprise, such as Air India in 2022."}
+- {id: ent.scm.4508, level: 5, entity_type: scheme, home: gsp.eco.0049, label: "National Monetisation Pipeline", aliases: ["NMP", "Asset Monetisation"], description: "Plan to lease out public assets worth ₹6 lakh crore, from 2021."}
+- {id: ent.con.4510, level: 5, entity_type: concept, home: gsp.eco.0049, label: "New Public Sector Enterprise Policy (2021)", description: "Policy to keep a minimum presence only in strategic sectors."}
+- {id: ent.con.4511, level: 5, entity_type: concept, home: gsp.eco.0050, label: "IT and IT-Enabled Services", aliases: ["ITES"], description: "Software and business process services; a major export."}
+- {id: ent.con.4512, level: 5, entity_type: concept, home: gsp.eco.0050, label: "Global Capability Centres", description: "Offshore units of multinational firms; India hosts many."}
+- {id: ent.con.4513, level: 5, entity_type: concept, home: gsp.eco.0050, label: "Tourism Sector", description: "Tourism as a services industry; Swadesh Darshan and PRASHAD schemes."}
+- {id: ent.con.4514, level: 5, entity_type: concept, home: gsp.eco.0051, label: "Ease of Doing Business", aliases: ["Doing Business Report"], description: "World Bank ranking (India 63rd in 2020), discontinued in 2021."}
+- {id: ent.scm.4509, level: 5, entity_type: scheme, home: gsp.eco.0051, label: "Startup India", aliases: ["DPIIT Startups"], description: "Initiative launched in January 2016 to support startups."}
+- {id: ent.con.4515, level: 5, entity_type: concept, home: gsp.eco.0051, label: "Unicorns", description: "Startups valued at over a billion dollars."}
+- {id: ent.con.4516, level: 5, entity_type: concept, home: gsp.eco.0051, label: "Intellectual Property Rights", aliases: ["Patents", "IPR"], description: "Patents, trademarks, copyright and geographical indications."}
+- {id: ent.con.4517, level: 5, entity_type: concept, home: gsp.eco.0051, label: "Corporate Social Responsibility", aliases: ["CSR"], description: "Mandatory CSR spending of 2% of profits under the Companies Act, 2013."}
+- {id: ent.law.4504, level: 5, entity_type: law, home: gsp.eco.0051, label: "Companies Act, 2013", description: "Main company law, replacing the Act of 1956."}
+- {id: ent.law.4505, level: 5, entity_type: law, home: gsp.eco.0051, label: "Jan Vishwas Act, 2023", description: "Decriminalised minor offences in many business laws."}

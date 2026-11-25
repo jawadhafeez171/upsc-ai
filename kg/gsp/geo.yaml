@@ -1,0 +1,120 @@
+# GS Prelims map: Geography (subject code: geo) — concepts and processes.
+# Places (rivers, peaks, passes, parks, straits, ports) live in the Mapping subject and the gazetteer (kg/ent, entity_type place).
+
+map: gsp
+subject: geo
+nodes:
+
+- id: gsp.geo.0001
+  level: 1
+  label: "Geography"
+  aliases: [World Geography, Physical Geography]
+  description: "Physical, human and economic geography of the world, India and Karnataka."
+  exam_tags: {set: [all_gs_objective]}
+  sources: ["upsc-cse-syllabus: Prelims Paper I – Indian and World Geography", "kpsc-kas-mains: GS2 Section I"]
+
+# ═════════════ EARTH & GEOMORPHOLOGY ═════════════
+- {id: gsp.geo.0002, level: 2, home: gsp.geo.0001, label: "Earth & Geomorphology", aliases: [Geomorphology, Lithosphere], description: "The Earth, its interior, plate tectonics, rocks, earthquakes, volcanoes and landforms."}
+- {id: gsp.geo.0003, level: 3, home: gsp.geo.0002, label: "Earth in the Solar System", aliases: [Solar System], description: "The Sun, planets, Earth's motions and seasons."}
+- {id: gsp.geo.0004, level: 3, home: gsp.geo.0002, label: "Latitudes, Longitudes & Time", aliases: [Time Zones], description: "Coordinate system, important parallels and meridians, and time."}
+- {id: gsp.geo.0005, level: 3, home: gsp.geo.0002, label: "Interior of the Earth", description: "Crust, mantle and core, and the discontinuities between them."}
+- {id: gsp.geo.0006, level: 3, home: gsp.geo.0002, label: "Continental Drift & Plate Tectonics", description: "From Wegener's drift to sea-floor spreading and plate boundaries."}
+- {id: gsp.geo.0007, level: 3, home: gsp.geo.0002, label: "Rocks & Minerals", description: "Igneous, sedimentary and metamorphic rocks and the rock cycle."}
+- {id: gsp.geo.0008, level: 3, home: gsp.geo.0002, label: "Earthquakes & Tsunamis", description: "Seismic waves, measurement and tsunamis."}
+- {id: gsp.geo.0009, level: 3, home: gsp.geo.0002, label: "Volcanoes", aliases: [Volcanism], description: "Types of volcanoes, eruptions and volcanic landforms."}
+- {id: gsp.geo.0010, level: 3, home: gsp.geo.0002, label: "Landforms & Geomorphic Processes", aliases: [Weathering, Erosion], description: "Weathering, mass movement and landforms made by rivers, glaciers, wind, waves and solution."}
+- {id: gsp.geo.0011, level: 4, home: gsp.geo.0010, label: "Fluvial Landforms", aliases: [River Landforms], description: "Landforms made by running water."}
+- {id: gsp.geo.0012, level: 4, home: gsp.geo.0010, label: "Glacial Landforms", description: "Landforms made by glaciers."}
+- {id: gsp.geo.0013, level: 4, home: gsp.geo.0010, label: "Desert (Aeolian) Landforms", aliases: [Aeolian Landforms], description: "Landforms made by wind."}
+- {id: gsp.geo.0014, level: 4, home: gsp.geo.0010, label: "Coastal Landforms", description: "Landforms made by waves and currents."}
+- {id: gsp.geo.0015, level: 4, home: gsp.geo.0010, label: "Karst Landforms", aliases: [Limestone Landforms], description: "Landforms made by the solution of limestone."}
+
+# ═════════════ CLIMATOLOGY ═════════════
+- {id: gsp.geo.0016, level: 2, home: gsp.geo.0001, label: "Climatology", aliases: [Atmosphere, Weather and Climate], description: "The atmosphere, heat, pressure, winds, moisture, storms and climate types."}
+- {id: gsp.geo.0017, level: 3, home: gsp.geo.0016, label: "Structure & Composition of the Atmosphere", description: "Layers and gases of the atmosphere."}
+- {id: gsp.geo.0018, level: 3, home: gsp.geo.0016, label: "Insolation & Heat Budget", aliases: [Temperature], description: "Solar radiation, heat balance, albedo and temperature inversion."}
+- {id: gsp.geo.0019, level: 3, home: gsp.geo.0016, label: "Pressure Belts & Winds", aliases: [Planetary Winds], description: "Pressure belts, planetary, periodic and local winds, and jet streams."}
+- {id: gsp.geo.0020, level: 3, home: gsp.geo.0016, label: "Air Masses, Fronts & Cyclones", aliases: [Cyclones], description: "Air masses, fronts, tropical and temperate cyclones."}
+- {id: gsp.geo.0021, level: 3, home: gsp.geo.0016, label: "Humidity, Clouds & Precipitation", description: "Humidity, condensation, clouds and types of rainfall."}
+- {id: gsp.geo.0022, level: 3, home: gsp.geo.0016, label: "Climatic Regions of the World", aliases: [Koppen Classification], description: "Climate classification and the world's climatic regions."}
+- {id: gsp.geo.0023, level: 3, home: gsp.geo.0016, label: "El Niño, La Niña & Ocean-Atmosphere Links", aliases: [ENSO], description: "ENSO, the Indian Ocean Dipole and their effect on the monsoon."}
+
+# ═════════════ OCEANOGRAPHY ═════════════
+- {id: gsp.geo.0024, level: 2, home: gsp.geo.0001, label: "Oceanography", aliases: [Hydrosphere], description: "Ocean floor, temperature, salinity, currents, tides and marine resources."}
+- {id: gsp.geo.0025, level: 3, home: gsp.geo.0024, label: "Ocean Floor Relief", description: "Continental shelf, slope, abyssal plains, ridges and trenches."}
+- {id: gsp.geo.0026, level: 3, home: gsp.geo.0024, label: "Ocean Temperature & Salinity", description: "Distribution of temperature and salinity in the oceans."}
+- {id: gsp.geo.0027, level: 3, home: gsp.geo.0024, label: "Ocean Currents", description: "Warm and cold currents and their effects."}
+- {id: gsp.geo.0028, level: 3, home: gsp.geo.0024, label: "Tides & Waves", description: "Causes and types of tides and waves."}
+- {id: gsp.geo.0029, level: 3, home: gsp.geo.0024, label: "Coral Reefs & Marine Resources", description: "Coral reefs and biotic, mineral and energy resources of the oceans."}
+
+# ═════════════ SOILS & BIOGEOGRAPHY ═════════════
+- {id: gsp.geo.0030, level: 2, home: gsp.geo.0001, label: "Soils & Biogeography", description: "World soils, biomes and natural vegetation."}
+- {id: gsp.geo.0031, level: 3, home: gsp.geo.0030, label: "Soil Formation & World Soils", description: "Soil-forming factors, soil profile and major world soils."}
+- {id: gsp.geo.0032, level: 3, home: gsp.geo.0030, label: "Biomes & Natural Vegetation of the World", aliases: [Grasslands, Biomes], description: "Forest, grassland, desert and tundra biomes."}
+
+# ═════════════ HUMAN GEOGRAPHY ═════════════
+- {id: gsp.geo.0033, level: 2, home: gsp.geo.0001, label: "Human Geography", description: "Population, migration, settlements and peoples."}
+- {id: gsp.geo.0034, level: 3, home: gsp.geo.0033, label: "Population & Demography", description: "Population growth, distribution, density and demographic transition."}
+- {id: gsp.geo.0035, level: 3, home: gsp.geo.0033, label: "Migration", description: "Types, causes and consequences of migration."}
+- {id: gsp.geo.0036, level: 3, home: gsp.geo.0033, label: "Settlements & Urbanisation", aliases: [Urbanisation], description: "Rural and urban settlements, city hierarchies and urban models."}
+- {id: gsp.geo.0037, level: 3, home: gsp.geo.0033, label: "Tribes & Peoples of the World", description: "Notable indigenous peoples and their regions."}
+
+# ═════════════ ECONOMIC GEOGRAPHY ═════════════
+- {id: gsp.geo.0038, level: 2, home: gsp.geo.0001, label: "Economic Geography", aliases: [Resource Geography], description: "Agriculture, minerals, energy, industries, transport and trade in a world setting."}
+- {id: gsp.geo.0039, level: 3, home: gsp.geo.0038, label: "Types of Agriculture", aliases: [Agricultural Geography], description: "Subsistence, shifting, plantation, commercial and other farming types."}
+- {id: gsp.geo.0040, level: 3, home: gsp.geo.0038, label: "World Mineral & Energy Resources", description: "Distribution of major minerals and energy resources."}
+- {id: gsp.geo.0041, level: 3, home: gsp.geo.0038, label: "Location of Industries", aliases: [Industrial Location], description: "Factors and theories of industrial location and world industrial regions."}
+- {id: gsp.geo.0042, level: 3, home: gsp.geo.0038, label: "Transport & Trade", description: "World transport routes and trade patterns."}
+
+# ═════════════ GEOGRAPHY OF INDIA ═════════════
+- {id: gsp.geo.0043, level: 2, home: gsp.geo.0001, label: "Geography of India", aliases: [Indian Geography], description: "India's location, physiography, drainage, climate, soils, vegetation, resources, industries, transport and population."}
+- {id: gsp.geo.0044, level: 3, home: gsp.geo.0043, label: "Location & Extent of India", description: "Latitudinal and longitudinal extent, area, borders and neighbours."}
+- {id: gsp.geo.0045, level: 3, home: gsp.geo.0043, label: "Physiography of India", aliases: [Physiographic Divisions], description: "The Himalayas, northern plains, peninsular plateau, desert, coastal plains and islands."}
+- {id: gsp.geo.0046, level: 4, home: gsp.geo.0045, label: "The Himalayas", description: "Formation and divisions of the Himalayas."}
+- {id: gsp.geo.0047, level: 4, home: gsp.geo.0045, label: "Northern Plains", aliases: [Indo-Gangetic Plain], description: "Bhabar, terai, bhangar and khadar."}
+- {id: gsp.geo.0048, level: 4, home: gsp.geo.0045, label: "Peninsular Plateau", aliases: [Deccan Plateau], description: "Central highlands, Deccan plateau and the Ghats."}
+- {id: gsp.geo.0049, level: 4, home: gsp.geo.0045, label: "Thar Desert", aliases: [Great Indian Desert], description: "Arid western region of India."}
+- {id: gsp.geo.0050, level: 4, home: gsp.geo.0045, label: "Coastal Plains & Islands", description: "Eastern and western coastal plains and the island groups."}
+- {id: gsp.geo.0051, level: 3, home: gsp.geo.0043, label: "Drainage System of India", description: "Himalayan and peninsular river systems."}
+- {id: gsp.geo.0052, level: 4, home: gsp.geo.0051, label: "Himalayan Drainage", description: "Characteristics of the Indus, Ganga and Brahmaputra systems."}
+- {id: gsp.geo.0053, level: 4, home: gsp.geo.0051, label: "Peninsular Drainage", description: "Characteristics of east- and west-flowing peninsular rivers."}
+- {id: gsp.geo.0054, level: 4, home: gsp.geo.0051, label: "River Interlinking & Water Disputes", description: "River-linking projects and water-sharing questions."}
+- {id: gsp.geo.0055, level: 3, home: gsp.geo.0043, label: "Indian Climate & Monsoon", aliases: [Monsoon, Indian Monsoon], description: "Mechanism of the monsoon, seasons and rainfall distribution."}
+- {id: gsp.geo.0056, level: 3, home: gsp.geo.0043, label: "Soils of India", description: "Major soil types of India and their distribution."}
+- {id: gsp.geo.0057, level: 3, home: gsp.geo.0043, label: "Natural Vegetation of India", aliases: [Forests of India, Forest Types], description: "Forest types and their distribution."}
+- {id: gsp.geo.0058, level: 3, home: gsp.geo.0043, label: "Agriculture in India", description: "Cropping seasons, major crops and irrigation."}
+- {id: gsp.geo.0059, level: 4, home: gsp.geo.0058, label: "Crops & Cropping Seasons", description: "Kharif, rabi and zaid seasons and major crops."}
+- {id: gsp.geo.0060, level: 4, home: gsp.geo.0058, label: "Irrigation in India", description: "Sources and methods of irrigation."}
+- {id: gsp.geo.0061, level: 3, home: gsp.geo.0043, label: "Mineral Resources of India", aliases: [Minerals of India], description: "Distribution of metallic and non-metallic minerals."}
+- {id: gsp.geo.0062, level: 3, home: gsp.geo.0043, label: "Energy Resources of India", description: "Coal, petroleum, natural gas, nuclear and renewable energy."}
+- {id: gsp.geo.0063, level: 3, home: gsp.geo.0043, label: "Industries of India", aliases: [Industrial Regions], description: "Location of major industries and industrial regions."}
+- {id: gsp.geo.0064, level: 3, home: gsp.geo.0043, label: "Transport in India", description: "Railways, roads, waterways, ports and airways."}
+- {id: gsp.geo.0065, level: 3, home: gsp.geo.0043, label: "Population & Urbanisation of India", description: "Census, population distribution, density, sex ratio and urbanisation."}
+- {id: gsp.geo.0066, level: 3, home: gsp.geo.0043, label: "Regional Planning in India", description: "Planning for drought-prone, hill, tribal and command areas."}
+
+# ═════════════ WORLD REGIONAL GEOGRAPHY ═════════════
+- {id: gsp.geo.0067, level: 2, home: gsp.geo.0001, label: "World Regional Geography", aliases: [Geography of the World, Continents], description: "Physiography, climate and resources of the continents."}
+- {id: gsp.geo.0068, level: 3, home: gsp.geo.0067, label: "Asia", description: "Regional geography of Asia."}
+- {id: gsp.geo.0069, level: 3, home: gsp.geo.0067, label: "Africa", description: "Regional geography of Africa."}
+- {id: gsp.geo.0070, level: 3, home: gsp.geo.0067, label: "Europe", description: "Regional geography of Europe."}
+- {id: gsp.geo.0071, level: 3, home: gsp.geo.0067, label: "North America", description: "Regional geography of North America."}
+- {id: gsp.geo.0072, level: 3, home: gsp.geo.0067, label: "South America", description: "Regional geography of South America."}
+- {id: gsp.geo.0073, level: 3, home: gsp.geo.0067, label: "Australia & Oceania", description: "Regional geography of Australia, New Zealand and the Pacific."}
+- {id: gsp.geo.0074, level: 3, home: gsp.geo.0067, label: "Polar Regions", aliases: [Antarctica, Arctic], description: "Geography of Antarctica and the Arctic."}
+
+# ═════════════ GEOGRAPHY OF KARNATAKA ═════════════
+- id: gsp.geo.0075
+  level: 2
+  home: gsp.geo.0001
+  label: "Geography of Karnataka"
+  aliases: [Karnataka Geography]
+  description: "Karnataka's physiography, rivers, climate, soils, forests, agriculture, minerals, power, industries and population."
+  exam_tags: {remove: [national_only]}
+- {id: gsp.geo.0076, level: 3, home: gsp.geo.0075, label: "Physiography of Karnataka", description: "Coastal plain, Malnad (Western Ghats) and Maidan (plateau) regions."}
+- {id: gsp.geo.0077, level: 3, home: gsp.geo.0075, label: "Rivers of Karnataka", description: "Krishna and Kaveri basins and the west-flowing rivers."}
+- {id: gsp.geo.0078, level: 3, home: gsp.geo.0075, label: "Climate & Agro-Climatic Zones of Karnataka", description: "Seasons, rainfall pattern and the ten agro-climatic zones."}
+- {id: gsp.geo.0079, level: 3, home: gsp.geo.0075, label: "Soils & Forests of Karnataka", description: "Soil types and forest types of Karnataka."}
+- {id: gsp.geo.0080, level: 3, home: gsp.geo.0075, label: "Agriculture & Crops of Karnataka", description: "Major food, commercial and plantation crops."}
+- {id: gsp.geo.0081, level: 3, home: gsp.geo.0075, label: "Minerals & Power in Karnataka", description: "Mineral belts and hydro, thermal, nuclear, solar and wind power."}
+- {id: gsp.geo.0082, level: 3, home: gsp.geo.0075, label: "Industries & Transport of Karnataka", description: "Industrial regions and transport networks of Karnataka."}
+- {id: gsp.geo.0083, level: 3, home: gsp.geo.0075, label: "Population & Urbanisation of Karnataka", description: "Demographic features and urban growth in Karnataka."}

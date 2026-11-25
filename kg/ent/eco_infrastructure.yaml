@@ -1,0 +1,32 @@
+# Entities for Economy – Infrastructure & Investment Models. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.scm.4601, level: 5, entity_type: scheme, home: gsp.eco.0053, label: "PM Gati Shakti", description: "National master plan for multimodal connectivity, launched in October 2021."}
+- {id: ent.con.4601, level: 5, entity_type: concept, home: gsp.eco.0053, label: "National Logistics Policy (2022)", aliases: ["LEADS"], description: "Policy to cut logistics costs; LEADS index of states."}
+- {id: ent.scm.4602, level: 5, entity_type: scheme, home: gsp.eco.0053, label: "Bharatmala Pariyojana", description: "Road and highway programme launched in 2017."}
+- {id: ent.scm.4603, level: 5, entity_type: scheme, home: gsp.eco.0053, label: "Sagarmala Programme", description: "Port-led development programme launched in 2015."}
+- {id: ent.con.4602, level: 5, entity_type: concept, home: gsp.eco.0053, label: "Dedicated Freight Corridors", aliases: ["DFC"], description: "Freight railway lines: the Eastern and Western corridors."}
+- {id: ent.scm.4604, level: 5, entity_type: scheme, home: gsp.eco.0053, label: "UDAN", aliases: ["Ude Desh ka Aam Nagrik"], description: "Regional air connectivity scheme launched in 2016."}
+- {id: ent.con.4603, level: 5, entity_type: concept, home: gsp.eco.0053, label: "Inland Waterways", aliases: ["National Waterways"], description: "111 national waterways; NW-1 on the Ganga is the longest."}
+- {id: ent.scm.4606, level: 5, entity_type: scheme, home: gsp.eco.0054, label: "UDAY", description: "Ujwal DISCOM Assurance Yojana for power distribution companies, 2015."}
+- {id: ent.scm.4607, level: 5, entity_type: scheme, home: gsp.eco.0054, label: "Saubhagya", description: "Household electrification scheme, launched in 2017."}
+- {id: ent.scm.4608, level: 5, entity_type: scheme, home: gsp.eco.0054, label: "PM Ujjwala Yojana", aliases: ["PMUY"], description: "LPG connections for poor women, launched in 2016."}
+- {id: ent.scm.4609, level: 5, entity_type: scheme, home: gsp.eco.0054, label: "PM Surya Ghar Muft Bijli Yojana", description: "Rooftop solar for one crore homes, launched in 2024."}
+- {id: ent.con.4604, level: 5, entity_type: concept, home: gsp.eco.0054, label: "Power Sector Structure", aliases: ["DISCOMs"], description: "Generation, transmission and distribution; the role of DISCOMs and regulators."}
+- {id: ent.con.4605, level: 5, entity_type: concept, home: gsp.eco.0054, label: "Strategic Petroleum Reserves", aliases: ["SPR"], description: "Underground crude stores at Visakhapatnam, Mangaluru and Padur.", also_in: [gsp.eco.0080]}
+- {id: ent.scm.4610, level: 5, entity_type: scheme, home: gsp.eco.0054, label: "National Green Hydrogen Mission", description: "Mission launched in 2023 for green hydrogen.", also_in: [gsp.sci.0065]}
+- {id: ent.scm.4611, level: 5, entity_type: scheme, home: gsp.eco.0055, label: "Smart Cities Mission", description: "Urban mission launched in 2015 for 100 cities."}
+- {id: ent.scm.4612, level: 5, entity_type: scheme, home: gsp.eco.0055, label: "AMRUT", description: "Atal Mission for Rejuvenation and Urban Transformation, 2015; AMRUT 2.0 from 2021."}
+- {id: ent.scm.4613, level: 5, entity_type: scheme, home: gsp.eco.0055, label: "PM Awas Yojana (Urban)", aliases: ["PMAY-U"], description: "Urban housing scheme launched in 2015."}
+- {id: ent.scm.4614, level: 5, entity_type: scheme, home: gsp.eco.0055, label: "BharatNet", description: "Optical fibre broadband for gram panchayats."}
+- {id: ent.con.4606, level: 5, entity_type: concept, home: gsp.eco.0055, label: "Digital Public Infrastructure", aliases: ["India Stack", "DPI"], description: "Open digital systems such as Aadhaar, UPI and DigiLocker (India Stack).", also_in: [gsp.pol.0129]}
+- {id: ent.con.4607, level: 5, entity_type: concept, home: gsp.eco.0056, label: "PPP Models", aliases: ["BOT", "BOOT"], description: "BOT, BOOT, BOLT and other public–private partnership models."}
+- {id: ent.con.4608, level: 5, entity_type: concept, home: gsp.eco.0056, label: "Hybrid Annuity Model", aliases: ["HAM"], description: "Road PPP model from 2016 with 40% paid by the government during construction."}
+- {id: ent.con.4609, level: 5, entity_type: concept, home: gsp.eco.0056, label: "EPC Model", description: "Engineering, procurement and construction contract paid fully by the government."}
+- {id: ent.con.4610, level: 5, entity_type: concept, home: gsp.eco.0056, label: "InvITs and REITs", aliases: ["InvIT", "REIT"], description: "Trusts that pool money for infrastructure and real estate assets."}
+- {id: ent.scm.4615, level: 5, entity_type: scheme, home: gsp.eco.0056, label: "National Infrastructure Pipeline", aliases: ["NIP"], description: "Infrastructure project pipeline of ₹111 lakh crore for 2020–25."}
+- {id: ent.ins.4601, level: 5, entity_type: institution, home: gsp.eco.0056, label: "NaBFID", description: "National Bank for Financing Infrastructure and Development, set up in 2021."}
+- {id: ent.con.4611, level: 5, entity_type: concept, home: gsp.eco.0056, label: "Viability Gap Funding", aliases: ["VGF"], description: "Grant to make socially useful PPP projects viable."}
+- {id: ent.con.4612, level: 5, entity_type: concept, home: gsp.eco.0056, label: "Swiss Challenge Method", description: "Bidding method where others may better an unsolicited proposal."}
+- {id: ent.cmt.4601, level: 5, entity_type: committee, home: gsp.eco.0056, label: "Kelkar Committee on PPP (2015)", description: "Committee on revisiting and revitalising the PPP model."}

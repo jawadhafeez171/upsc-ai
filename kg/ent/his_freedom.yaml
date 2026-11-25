@@ -1,0 +1,141 @@
+# Entities for History – Freedom Struggle (1857–1947). Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.0401, level: 5, entity_type: concept, home: gsp.his.0125, label: "Enfield Rifle Cartridges", description: "Greased cartridges that provoked the sepoys."}
+- {id: ent.law.0401, level: 5, entity_type: law, home: gsp.his.0125, label: "General Service Enlistment Act, 1856", description: "Required sepoys to serve overseas if ordered."}
+- {id: ent.evt.0401, level: 5, entity_type: event, home: gsp.his.0125, label: "Annexation of Awadh", description: "1856, on grounds of misgovernance."}
+- {id: ent.per.0401, level: 5, entity_type: person, home: gsp.his.0125, label: "Mangal Pandey", description: "Sepoy who attacked officers at Barrackpore (29 March 1857)."}
+- {id: ent.sit.0401, level: 5, entity_type: site, home: gsp.his.0126, label: "Meerut", description: "Where the revolt broke out on 10 May 1857."}
+- {id: ent.per.0402, level: 5, entity_type: person, home: gsp.his.0126, label: "Bahadur Shah Zafar", description: "Mughal emperor proclaimed leader of the revolt at Delhi."}
+- {id: ent.per.0403, level: 5, entity_type: person, home: gsp.his.0126, label: "Rani Lakshmibai", description: "Leader of the revolt at Jhansi."}
+- {id: ent.per.0404, level: 5, entity_type: person, home: gsp.his.0126, label: "Nana Saheb", description: "Leader of the revolt at Kanpur."}
+- {id: ent.per.0405, level: 5, entity_type: person, home: gsp.his.0126, label: "Tantia Tope", description: "Commander associated with Nana Saheb."}
+- {id: ent.per.0406, level: 5, entity_type: person, home: gsp.his.0126, label: "Begum Hazrat Mahal", description: "Leader of the revolt at Lucknow."}
+- {id: ent.per.0407, level: 5, entity_type: person, home: gsp.his.0126, label: "Kunwar Singh", description: "Leader of the revolt in Bihar (Arrah, Jagdishpur)."}
+- {id: ent.per.0408, level: 5, entity_type: person, home: gsp.his.0126, label: "Maulvi Ahmadullah", description: "Leader of the revolt at Faizabad."}
+- {id: ent.txt.0401, level: 5, entity_type: text, home: gsp.his.0127, label: "Queen's Proclamation", description: "1 November 1858; announced Crown rule."}
+- {id: ent.law.0402, level: 5, entity_type: law, home: gsp.his.0127, label: "Government of India Act, 1858", description: "Transferred power from the Company to the Crown.", also_in: [gsp.pol.0004]}
+- {id: ent.cmt.0401, level: 5, entity_type: committee, home: gsp.his.0127, label: "Peel Commission", description: "1858–59 commission on reorganising the army."}
+- {id: ent.ins.0401, level: 5, entity_type: institution, home: gsp.his.0128, label: "Landholders' Society", description: "Founded in 1838."}
+- {id: ent.ins.0402, level: 5, entity_type: institution, home: gsp.his.0128, label: "British Indian Association", description: "Founded in Calcutta in 1851."}
+- {id: ent.ins.0403, level: 5, entity_type: institution, home: gsp.his.0128, label: "Indian Association", description: "Founded in 1876 by Surendranath Banerjee and Ananda Mohan Bose."}
+- {id: ent.ins.0404, level: 5, entity_type: institution, home: gsp.his.0128, label: "Poona Sarvajanik Sabha", description: "Founded in 1870."}
+- {id: ent.ins.0405, level: 5, entity_type: institution, home: gsp.his.0128, label: "Madras Mahajana Sabha", description: "Founded in 1884."}
+- {id: ent.ins.0406, level: 5, entity_type: institution, home: gsp.his.0128, label: "Bombay Presidency Association", description: "Founded in 1885."}
+- {id: ent.evt.0402, level: 5, entity_type: event, home: gsp.his.0128, label: "Ilbert Bill Controversy", description: "1883 controversy over Indian judges trying Europeans."}
+- {id: ent.per.0409, level: 5, entity_type: person, home: gsp.his.0129, label: "A.O. Hume", description: "Retired civil servant who helped found the Congress."}
+- {id: ent.evt.0403, level: 5, entity_type: event, home: gsp.his.0129, label: "First Session of the INC", description: "Bombay, December 1885, presided by W.C. Bonnerjee."}
+- {id: ent.per.0410, level: 5, entity_type: person, home: gsp.his.0129, label: "W.C. Bonnerjee", description: "First president of the Indian National Congress."}
+- {id: ent.per.0411, level: 5, entity_type: person, home: gsp.his.0129, label: "Pherozeshah Mehta", description: "Moderate leader from Bombay."}
+- {id: ent.per.0412, level: 5, entity_type: person, home: gsp.his.0129, label: "Gopal Krishna Gokhale", description: "Moderate leader; founded the Servants of India Society (1905)."}
+- {id: ent.per.0413, level: 5, entity_type: person, home: gsp.his.0129, label: "Surendranath Banerjee", description: "Moderate leader of Bengal."}
+- {id: ent.con.0402, level: 5, entity_type: concept, home: gsp.his.0129, label: "Safety-Valve Theory", description: "View that the Congress was founded to release Indian discontent safely."}
+- {id: ent.ins.0407, level: 5, entity_type: institution, home: gsp.his.0129, label: "Servants of India Society", description: "Founded by Gokhale in 1905."}
+- {id: ent.evt.0404, level: 5, entity_type: event, home: gsp.his.0130, label: "Partition of Bengal", description: "Announced by Curzon; effective 16 October 1905."}
+- {id: ent.evt.0405, level: 5, entity_type: event, home: gsp.his.0130, label: "Annulment of the Partition of Bengal", description: "1911, announced at the Delhi Durbar."}
+- {id: ent.con.0403, level: 5, entity_type: concept, home: gsp.his.0130, label: "Swadeshi and Boycott", description: "Promotion of Indian goods and boycott of British goods."}
+- {id: ent.con.0404, level: 5, entity_type: concept, home: gsp.his.0130, label: "National Education Movement", description: "Bengal National College and other national institutions."}
+- {id: ent.per.0414, level: 5, entity_type: person, home: gsp.his.0130, label: "Rabindranath Tagore", description: "Poet; wrote Amar Sonar Bangla; renounced his knighthood after Jallianwala Bagh.", also_in: [gsp.his.0137, gsp.art.0037]}
+- {id: ent.per.0415, level: 5, entity_type: person, home: gsp.his.0131, label: "Bal Gangadhar Tilak", description: "Extremist leader; \"Swaraj is my birthright\"; edited Kesari."}
+- {id: ent.per.0416, level: 5, entity_type: person, home: gsp.his.0131, label: "Lala Lajpat Rai", description: "Extremist leader from Punjab."}
+- {id: ent.per.0417, level: 5, entity_type: person, home: gsp.his.0131, label: "Bipin Chandra Pal", description: "Extremist leader from Bengal."}
+- {id: ent.per.0418, level: 5, entity_type: person, home: gsp.his.0131, label: "Aurobindo Ghose", description: "Extremist leader and later philosopher."}
+- {id: ent.evt.0406, level: 5, entity_type: event, home: gsp.his.0131, label: "Surat Split", description: "1907 split between Moderates and Extremists."}
+- {id: ent.ins.0408, level: 5, entity_type: institution, home: gsp.his.0133, label: "Anushilan Samiti", description: "Revolutionary society in Bengal."}
+- {id: ent.ins.0409, level: 5, entity_type: institution, home: gsp.his.0133, label: "Jugantar", description: "Revolutionary group in Bengal."}
+- {id: ent.per.0419, level: 5, entity_type: person, home: gsp.his.0133, label: "Khudiram Bose", description: "Revolutionary executed after the Muzaffarpur bombing (1908)."}
+- {id: ent.ins.0410, level: 5, entity_type: institution, home: gsp.his.0133, label: "India House", description: "Revolutionary centre in London founded by Shyamji Krishna Varma."}
+- {id: ent.ins.0411, level: 5, entity_type: institution, home: gsp.his.0133, label: "Ghadar Party", description: "Founded in 1913 in San Francisco; Lala Har Dayal."}
+- {id: ent.per.0420, level: 5, entity_type: person, home: gsp.his.0133, label: "Lala Har Dayal", description: "Founder of the Ghadar Party."}
+- {id: ent.evt.0407, level: 5, entity_type: event, home: gsp.his.0133, label: "Komagata Maru Incident", description: "1914; ship of Indian migrants turned back from Canada."}
+- {id: ent.per.0421, level: 5, entity_type: person, home: gsp.his.0133, label: "Rash Behari Bose", description: "Revolutionary; organised the bomb attack on Lord Hardinge (1912)."}
+- {id: ent.per.0422, level: 5, entity_type: person, home: gsp.his.0133, label: "V.D. Savarkar", aliases: ["Vinayak Damodar Savarkar"], description: "Revolutionary; founded Abhinav Bharat; wrote on 1857.", also_in: [gsp.his.0127]}
+- {id: ent.ins.0412, level: 5, entity_type: institution, home: gsp.his.0134, label: "Hindustan Republican Association", aliases: ["HRA"], description: "Founded in 1924."}
+- {id: ent.evt.0408, level: 5, entity_type: event, home: gsp.his.0134, label: "Kakori Conspiracy", description: "1925 train robbery by HRA revolutionaries."}
+- {id: ent.ins.0413, level: 5, entity_type: institution, home: gsp.his.0134, label: "HSRA", description: "Hindustan Socialist Republican Association, formed in 1928."}
+- {id: ent.per.0423, level: 5, entity_type: person, home: gsp.his.0134, label: "Bhagat Singh", description: "Revolutionary executed on 23 March 1931."}
+- {id: ent.per.0424, level: 5, entity_type: person, home: gsp.his.0134, label: "Chandrashekhar Azad", description: "HSRA leader."}
+- {id: ent.evt.0409, level: 5, entity_type: event, home: gsp.his.0134, label: "Central Legislative Assembly Bombing", description: "8 April 1929; Bhagat Singh and B.K. Dutt."}
+- {id: ent.evt.0410, level: 5, entity_type: event, home: gsp.his.0134, label: "Chittagong Armoury Raid", description: "1930; led by Surya Sen."}
+- {id: ent.per.0425, level: 5, entity_type: person, home: gsp.his.0134, label: "Surya Sen", description: "Leader of the Chittagong Armoury Raid."}
+- {id: ent.ins.0414, level: 5, entity_type: institution, home: gsp.his.0135, label: "Home Rule Leagues", description: "Founded in 1916 by Tilak and Annie Besant."}
+- {id: ent.evt.0411, level: 5, entity_type: event, home: gsp.his.0135, label: "Lucknow Pact", description: "1916 agreement between the Congress and the Muslim League."}
+- {id: ent.per.0426, level: 5, entity_type: person, home: gsp.his.0136, label: "Mahatma Gandhi", aliases: ["Gandhi", "Bapu", "M.K. Gandhi"], description: "Leader of the national movement; returned to India in 1915."}
+- {id: ent.evt.0412, level: 5, entity_type: event, home: gsp.his.0136, label: "Champaran Satyagraha", description: "1917; against indigo planters in Bihar."}
+- {id: ent.evt.0413, level: 5, entity_type: event, home: gsp.his.0136, label: "Ahmedabad Mill Strike", description: "1918; Gandhi's first hunger strike."}
+- {id: ent.evt.0414, level: 5, entity_type: event, home: gsp.his.0136, label: "Kheda Satyagraha", description: "1918; revenue remission for peasants."}
+- {id: ent.con.0405, level: 5, entity_type: concept, home: gsp.his.0136, label: "Satyagraha", description: "Gandhi's method of non-violent resistance, developed in South Africa."}
+- {id: ent.txt.0402, level: 5, entity_type: text, home: gsp.his.0136, label: "Hind Swaraj", description: "Gandhi's 1909 work on self-rule."}
+- {id: ent.law.0403, level: 5, entity_type: law, home: gsp.his.0137, label: "Rowlatt Act, 1919", description: "Allowed detention without trial."}
+- {id: ent.evt.0415, level: 5, entity_type: event, home: gsp.his.0137, label: "Jallianwala Bagh Massacre", description: "13 April 1919, Amritsar; firing ordered by General Dyer."}
+- {id: ent.cmt.0402, level: 5, entity_type: committee, home: gsp.his.0137, label: "Hunter Committee (1919)", description: "Inquiry into the Jallianwala Bagh massacre."}
+- {id: ent.per.0427, level: 5, entity_type: person, home: gsp.his.0137, label: "Udham Singh", description: "Assassinated Michael O'Dwyer in London (1940)."}
+- {id: ent.con.0406, level: 5, entity_type: concept, home: gsp.his.0138, label: "Khilafat Movement", description: "Movement in support of the Ottoman Caliph, led by the Ali brothers."}
+- {id: ent.per.0428, level: 5, entity_type: person, home: gsp.his.0138, label: "Ali Brothers", description: "Muhammad Ali and Shaukat Ali, leaders of the Khilafat movement."}
+- {id: ent.evt.0416, level: 5, entity_type: event, home: gsp.his.0138, label: "Nagpur Session (1920)", description: "Congress endorsed non-cooperation."}
+- {id: ent.evt.0417, level: 5, entity_type: event, home: gsp.his.0138, label: "Chauri Chaura Incident", description: "5 February 1922; led to the withdrawal of non-cooperation."}
+- {id: ent.ins.0415, level: 5, entity_type: institution, home: gsp.his.0139, label: "Swaraj Party", description: "Founded in 1923 by C.R. Das and Motilal Nehru."}
+- {id: ent.per.0429, level: 5, entity_type: person, home: gsp.his.0139, label: "C.R. Das", aliases: ["Deshbandhu"], description: "Founder of the Swaraj Party."}
+- {id: ent.per.0430, level: 5, entity_type: person, home: gsp.his.0139, label: "Motilal Nehru", description: "Founder of the Swaraj Party; chaired the Nehru Report committee.", also_in: [gsp.his.0140]}
+- {id: ent.con.0407, level: 5, entity_type: concept, home: gsp.his.0139, label: "No-Changers", description: "Leaders opposed to council entry."}
+- {id: ent.con.0408, level: 5, entity_type: concept, home: gsp.his.0139, label: "Constructive Programme", description: "Khadi, Hindu-Muslim unity, removal of untouchability."}
+- {id: ent.cmt.0403, level: 5, entity_type: committee, home: gsp.his.0140, label: "Simon Commission", description: "All-white statutory commission appointed in 1927."}
+- {id: ent.txt.0403, level: 5, entity_type: text, home: gsp.his.0140, label: "Nehru Report", description: "1928 report recommending dominion status."}
+- {id: ent.txt.0404, level: 5, entity_type: text, home: gsp.his.0140, label: "Jinnah's Fourteen Points", description: "1929 response to the Nehru Report."}
+- {id: ent.evt.0418, level: 5, entity_type: event, home: gsp.his.0142, label: "Lahore Session (1929)", description: "Congress adopted Purna Swaraj under Jawaharlal Nehru."}
+- {id: ent.evt.0419, level: 5, entity_type: event, home: gsp.his.0142, label: "Dandi March", aliases: ["Salt March"], description: "12 March–6 April 1930."}
+- {id: ent.evt.0420, level: 5, entity_type: event, home: gsp.his.0142, label: "Dharasana Satyagraha", description: "1930 salt raid led by Sarojini Naidu."}
+- {id: ent.per.0431, level: 5, entity_type: person, home: gsp.his.0142, label: "Khan Abdul Ghaffar Khan", aliases: ["Frontier Gandhi"], description: "Led the Khudai Khidmatgars."}
+- {id: ent.per.0432, level: 5, entity_type: person, home: gsp.his.0142, label: "Sarojini Naidu", description: "Poet and Congress leader."}
+- {id: ent.per.0433, level: 5, entity_type: person, home: gsp.his.0142, label: "Rani Gaidinliu", description: "Naga leader of resistance to British rule."}
+- {id: ent.evt.0421, level: 5, entity_type: event, home: gsp.his.0143, label: "First Round Table Conference", description: "1930–31; the Congress did not attend."}
+- {id: ent.evt.0422, level: 5, entity_type: event, home: gsp.his.0143, label: "Gandhi–Irwin Pact", description: "5 March 1931."}
+- {id: ent.evt.0423, level: 5, entity_type: event, home: gsp.his.0143, label: "Karachi Session (1931)", description: "Resolutions on Fundamental Rights and economic policy."}
+- {id: ent.evt.0424, level: 5, entity_type: event, home: gsp.his.0143, label: "Second Round Table Conference", description: "1931; Gandhi attended."}
+- {id: ent.evt.0425, level: 5, entity_type: event, home: gsp.his.0143, label: "Third Round Table Conference", description: "1932."}
+- {id: ent.evt.0426, level: 5, entity_type: event, home: gsp.his.0144, label: "Communal Award", description: "August 1932; separate electorates including for depressed classes."}
+- {id: ent.evt.0427, level: 5, entity_type: event, home: gsp.his.0144, label: "Poona Pact", description: "24 September 1932; reserved seats in joint electorates."}
+- {id: ent.evt.0428, level: 5, entity_type: event, home: gsp.his.0145, label: "Provincial Elections of 1937", description: "Congress formed ministries in most provinces."}
+- {id: ent.con.0409, level: 5, entity_type: concept, home: gsp.his.0145, label: "Congress Ministries", description: "Provincial ministries (1937–39); resigned over the war."}
+- {id: ent.evt.0429, level: 5, entity_type: event, home: gsp.his.0145, label: "Day of Deliverance", description: "22 December 1939; Muslim League celebrated the Congress resignations."}
+- {id: ent.ins.0416, level: 5, entity_type: institution, home: gsp.his.0146, label: "AITUC", description: "All India Trade Union Congress, founded in 1920.", also_in: [epf.lab.0004]}
+- {id: ent.ins.0417, level: 5, entity_type: institution, home: gsp.his.0146, label: "Congress Socialist Party", description: "Founded in 1934."}
+- {id: ent.ins.0418, level: 5, entity_type: institution, home: gsp.his.0146, label: "All India Kisan Sabha", description: "Founded in 1936."}
+- {id: ent.ins.0419, level: 5, entity_type: institution, home: gsp.his.0146, label: "Communist Party of India", description: "Founded in the 1920s."}
+- {id: ent.evt.0430, level: 5, entity_type: event, home: gsp.his.0146, label: "Meerut Conspiracy Case", description: "1929 trial of communist and trade union leaders."}
+- {id: ent.evt.0431, level: 5, entity_type: event, home: gsp.his.0146, label: "Bardoli Satyagraha", description: "1928 no-tax campaign led by Vallabhbhai Patel."}
+- {id: ent.evt.0432, level: 5, entity_type: event, home: gsp.his.0146, label: "Tebhaga Movement", description: "1946–47 sharecroppers' movement in Bengal."}
+- {id: ent.evt.0433, level: 5, entity_type: event, home: gsp.his.0146, label: "Telangana Movement", description: "1946–51 peasant armed struggle in Hyderabad state."}
+- {id: ent.ins.0420, level: 5, entity_type: institution, home: gsp.his.0147, label: "Bahishkrit Hitakarini Sabha", description: "Founded by B.R. Ambedkar in 1924."}
+- {id: ent.evt.0434, level: 5, entity_type: event, home: gsp.his.0147, label: "Mahad Satyagraha", description: "1927; access to the Chavdar tank."}
+- {id: ent.evt.0435, level: 5, entity_type: event, home: gsp.his.0147, label: "Vaikom Satyagraha", description: "1924–25; temple road access in Travancore."}
+- {id: ent.evt.0436, level: 5, entity_type: event, home: gsp.his.0147, label: "Guruvayur Satyagraha", description: "1931–32; temple entry."}
+- {id: ent.txt.0405, level: 5, entity_type: text, home: gsp.his.0147, label: "Annihilation of Caste", description: "Text by B.R. Ambedkar (1936)."}
+- {id: ent.ins.0421, level: 5, entity_type: institution, home: gsp.his.0147, label: "Harijan Sevak Sangh", description: "Founded in 1932."}
+- {id: ent.evt.0437, level: 5, entity_type: event, home: gsp.his.0148, label: "August Offer", description: "1940 offer by Linlithgow."}
+- {id: ent.evt.0438, level: 5, entity_type: event, home: gsp.his.0148, label: "Individual Satyagraha", description: "1940; Vinoba Bhave was the first satyagrahi."}
+- {id: ent.evt.0439, level: 5, entity_type: event, home: gsp.his.0148, label: "Cripps Mission", description: "March 1942."}
+- {id: ent.evt.0440, level: 5, entity_type: event, home: gsp.his.0148, label: "Quit India Resolution", description: "8 August 1942, Bombay; \"Do or Die\"."}
+- {id: ent.per.0434, level: 5, entity_type: person, home: gsp.his.0148, label: "Aruna Asaf Ali", description: "Hoisted the flag at Gowalia Tank in 1942."}
+- {id: ent.per.0435, level: 5, entity_type: person, home: gsp.his.0148, label: "Usha Mehta", description: "Ran the underground Congress Radio in 1942."}
+- {id: ent.con.0410, level: 5, entity_type: concept, home: gsp.his.0148, label: "Parallel Governments of 1942", description: "Ballia, Tamluk and Satara."}
+- {id: ent.per.0436, level: 5, entity_type: person, home: gsp.his.0149, label: "Subhas Chandra Bose", aliases: ["Netaji"], description: "Congress president (1938, 1939); led the INA."}
+- {id: ent.ins.0422, level: 5, entity_type: institution, home: gsp.his.0149, label: "Forward Bloc", description: "Founded by Subhas Chandra Bose in 1939."}
+- {id: ent.ins.0423, level: 5, entity_type: institution, home: gsp.his.0149, label: "Indian National Army", aliases: ["Azad Hind Fauj", "INA"], description: "Formed in 1942; led by Bose from 1943."}
+- {id: ent.con.0411, level: 5, entity_type: concept, home: gsp.his.0149, label: "Azad Hind Government", description: "Provisional government proclaimed in Singapore (21 October 1943)."}
+- {id: ent.evt.0441, level: 5, entity_type: event, home: gsp.his.0149, label: "INA Trials", description: "1945 Red Fort trials."}
+- {id: ent.evt.0442, level: 5, entity_type: event, home: gsp.his.0149, label: "Royal Indian Navy Mutiny", aliases: ["RIN Mutiny"], description: "February 1946, Bombay."}
+- {id: ent.ins.0424, level: 5, entity_type: institution, home: gsp.his.0150, label: "All-India Muslim League", description: "Founded at Dacca in 1906."}
+- {id: ent.per.0437, level: 5, entity_type: person, home: gsp.his.0150, label: "Muhammad Ali Jinnah", description: "Leader of the Muslim League."}
+- {id: ent.per.0438, level: 5, entity_type: person, home: gsp.his.0150, label: "Muhammad Iqbal", description: "Poet; 1930 Allahabad address."}
+- {id: ent.evt.0443, level: 5, entity_type: event, home: gsp.his.0150, label: "Lahore Resolution", aliases: ["Pakistan Resolution"], description: "23 March 1940; demand for separate Muslim states."}
+- {id: ent.evt.0444, level: 5, entity_type: event, home: gsp.his.0150, label: "Direct Action Day", description: "16 August 1946."}
+- {id: ent.con.0412, level: 5, entity_type: concept, home: gsp.his.0150, label: "Two-Nation Theory", description: "Idea that Hindus and Muslims are separate nations."}
+- {id: ent.ins.0425, level: 5, entity_type: institution, home: gsp.his.0150, label: "Hindu Mahasabha", description: "Founded in 1915."}
+- {id: ent.evt.0445, level: 5, entity_type: event, home: gsp.his.0151, label: "Wavell Plan and Simla Conference", description: "1945."}
+- {id: ent.evt.0446, level: 5, entity_type: event, home: gsp.his.0151, label: "Cabinet Mission", description: "1946; Pethick-Lawrence, Cripps and A.V. Alexander."}
+- {id: ent.evt.0447, level: 5, entity_type: event, home: gsp.his.0151, label: "Interim Government", description: "Formed on 2 September 1946."}
+- {id: ent.evt.0448, level: 5, entity_type: event, home: gsp.his.0151, label: "Attlee's Statement", description: "20 February 1947; British to leave by June 1948."}
+- {id: ent.per.0439, level: 5, entity_type: person, home: gsp.his.0151, label: "Maulana Abul Kalam Azad", description: "Congress president (1940–46).", also_in: [gsp.his.0138]}
+- {id: ent.cmt.0404, level: 5, entity_type: committee, home: gsp.his.0151, label: "Radcliffe Boundary Commission", description: "Drew the boundaries of Partition."}

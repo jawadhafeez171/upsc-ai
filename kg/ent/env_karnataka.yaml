@@ -1,0 +1,17 @@
+# Entities for Environment – Environment of Karnataka. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.cmt.3001, level: 5, entity_type: committee, home: gsp.env.0038, label: "Gadgil Committee", aliases: ["WGEEP"], description: "Western Ghats Ecology Expert Panel (2011)."}
+- {id: ent.cmt.3002, level: 5, entity_type: committee, home: gsp.env.0038, label: "Kasturirangan Committee", description: "High-level working group on the Western Ghats (2013)."}
+- {id: ent.con.3601, level: 5, entity_type: concept, home: gsp.env.0038, label: "Shola Grasslands", description: "Montane grassland and forest mosaic of the Western Ghats."}
+- {id: ent.con.3602, level: 5, entity_type: concept, home: gsp.env.0039, label: "Elephants in Karnataka", description: "Karnataka has one of the largest wild elephant populations in India."}
+- {id: ent.con.3603, level: 5, entity_type: concept, home: gsp.env.0039, label: "Tigers in Karnataka", description: "Karnataka is among the states with the most tigers."}
+- {id: ent.con.3604, level: 5, entity_type: concept, home: gsp.env.0039, label: "Great Hornbill and Malabar Fauna", description: "Western Ghats birds and wildlife of Karnataka."}
+- {id: ent.con.3605, level: 5, entity_type: concept, home: gsp.env.0040, label: "Kudremukh Mining Issue", description: "Iron ore mining ended after court orders to protect the forest."}
+- {id: ent.con.3606, level: 5, entity_type: concept, home: gsp.env.0040, label: "Mahadayi River Dispute", aliases: ["Kalasa-Banduri"], description: "Water dispute among Karnataka, Goa and Maharashtra; Kalasa–Banduri project."}
+- {id: ent.con.3607, level: 5, entity_type: concept, home: gsp.env.0040, label: "Bengaluru Lakes Pollution", aliases: ["Bellandur Lake"], description: "Pollution of lakes such as Bellandur and Varthur."}
+- {id: ent.con.3608, level: 5, entity_type: concept, home: gsp.env.0040, label: "Yettinahole Project", description: "Project to divert water from the Western Ghats to dry districts."}
+- {id: ent.ins.3601, level: 5, entity_type: institution, home: gsp.env.0041, label: "KSNDMC", description: "Karnataka State Natural Disaster Monitoring Centre."}
+- {id: ent.evt.3601, level: 5, entity_type: event, home: gsp.env.0041, label: "Kodagu Floods and Landslides (2018)", description: "Heavy rain caused floods and landslides in Kodagu."}
+- {id: ent.con.3609, level: 5, entity_type: concept, home: gsp.env.0041, label: "Droughts in Karnataka", description: "North interior Karnataka is among the most drought-prone regions."}

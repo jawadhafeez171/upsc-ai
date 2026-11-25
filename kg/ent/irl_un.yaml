@@ -1,0 +1,36 @@
+# Entities for International Relations – United Nations. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.7401, level: 5, entity_type: concept, home: gsp.irl.0025, label: "UN Charter", aliases: ["UN Day"], description: "Signed at San Francisco on 26 June 1945; in force on 24 October 1945 (UN Day).", also_in: [gsp.gkn.0022]}
+- {id: ent.con.7402, level: 5, entity_type: concept, home: gsp.irl.0025, label: "UN Membership", description: "193 member states; India was a founding member."}
+- {id: ent.ins.7401, level: 5, entity_type: institution, home: gsp.irl.0025, label: "UN General Assembly", aliases: ["UNGA"], description: "Main deliberative organ; one vote per member."}
+- {id: ent.ins.7402, level: 5, entity_type: institution, home: gsp.irl.0025, label: "UN Security Council", aliases: ["UNSC", "P5"], description: "15 members: 5 permanent with veto (USA, UK, France, Russia, China) and 10 elected."}
+- {id: ent.ins.7403, level: 5, entity_type: institution, home: gsp.irl.0025, label: "Economic and Social Council", aliases: ["ECOSOC"], description: "54-member UN organ on economic and social issues."}
+- {id: ent.ins.7404, level: 5, entity_type: institution, home: gsp.irl.0025, label: "Trusteeship Council", description: "Supervised trust territories; suspended work in 1994."}
+- {id: ent.ins.7405, level: 5, entity_type: institution, home: gsp.irl.0025, label: "International Court of Justice", aliases: ["ICJ", "World Court"], description: "Main UN court at The Hague; 15 judges with nine-year terms.", also_in: [gsp.irl.0041]}
+- {id: ent.ins.7406, level: 5, entity_type: institution, home: gsp.irl.0025, label: "UN Secretariat", aliases: ["UN Secretary-General"], description: "Headed by the Secretary-General, appointed by the General Assembly on the Security Council's advice."}
+- {id: ent.con.7403, level: 5, entity_type: concept, home: gsp.irl.0025, label: "UN80 Initiative", description: "Reform drive launched in 2025 for the UN's 80th year."}
+- {id: ent.con.7404, level: 5, entity_type: concept, home: gsp.irl.0026, label: "G4 Nations", aliases: ["G4"], description: "India, Brazil, Germany and Japan, backing each other's bids for permanent UNSC seats."}
+- {id: ent.con.7405, level: 5, entity_type: concept, home: gsp.irl.0026, label: "Uniting for Consensus", aliases: ["Coffee Club"], description: "Group opposed to new permanent seats (Coffee Club)."}
+- {id: ent.con.7406, level: 5, entity_type: concept, home: gsp.irl.0026, label: "India in the UNSC", description: "India has been a non-permanent member eight times, most recently in 2021–22."}
+- {id: ent.con.7407, level: 5, entity_type: concept, home: gsp.irl.0026, label: "UNSC Veto", description: "Right of each permanent member to block substantive resolutions; India seeks it as a new permanent member."}
+- {id: ent.con.7408, level: 5, entity_type: concept, home: gsp.irl.0026, label: "L.69 Group and Ezulwini Consensus", aliases: ["Ezulwini Consensus"], description: "Developing-country and African positions on UNSC reform."}
+- {id: ent.ins.7407, level: 5, entity_type: institution, home: gsp.irl.0027, label: "World Health Organization", aliases: ["WHO"], description: "Set up in 1948; Geneva; the USA left in January 2026."}
+- {id: ent.ins.7408, level: 5, entity_type: institution, home: gsp.irl.0027, label: "International Labour Organization", aliases: ["ILO"], description: "Set up in 1919; Geneva; tripartite; Nobel Peace Prize 1969.", also_in: [epf.lab.0007]}
+- {id: ent.ins.7409, level: 5, entity_type: institution, home: gsp.irl.0027, label: "Food and Agriculture Organization", aliases: ["FAO"], description: "Set up in 1945; Rome."}
+- {id: ent.ins.7410, level: 5, entity_type: institution, home: gsp.irl.0027, label: "UNESCO", description: "UN agency for education, science and culture; Paris; set up in 1945."}
+- {id: ent.ins.7411, level: 5, entity_type: institution, home: gsp.irl.0027, label: "Other Specialised Agencies", aliases: ["ICAO", "IMO", "ITU", "UPU", "WMO", "IFAD", "UNIDO"], description: "ICAO (Montreal), IMO (London), ITU and WMO (Geneva), UPU (Bern), IFAD (Rome) and UNIDO (Vienna)."}
+- {id: ent.ins.7412, level: 5, entity_type: institution, home: gsp.irl.0027, label: "WIPO", description: "World Intellectual Property Organization, Geneva."}
+- {id: ent.ins.7413, level: 5, entity_type: institution, home: gsp.irl.0027, label: "UN Tourism", aliases: ["UNWTO"], description: "UN agency for tourism, Madrid; formerly UNWTO."}
+- {id: ent.ins.7414, level: 5, entity_type: institution, home: gsp.irl.0028, label: "UNDP", description: "UN Development Programme, New York; publishes the Human Development Report."}
+- {id: ent.ins.7415, level: 5, entity_type: institution, home: gsp.irl.0028, label: "UNICEF", description: "UN Children's Fund, set up in 1946; New York."}
+- {id: ent.ins.7416, level: 5, entity_type: institution, home: gsp.irl.0028, label: "UNHCR", description: "UN refugee agency, set up in 1950; Geneva.", also_in: [gsp.irl.0039]}
+- {id: ent.ins.7417, level: 5, entity_type: institution, home: gsp.irl.0028, label: "UNEP", description: "UN Environment Programme, set up in 1972; Nairobi."}
+- {id: ent.ins.7418, level: 5, entity_type: institution, home: gsp.irl.0028, label: "World Food Programme", aliases: ["WFP"], description: "UN food aid agency, Rome; Nobel Peace Prize 2020."}
+- {id: ent.ins.7419, level: 5, entity_type: institution, home: gsp.irl.0028, label: "Other UN Bodies", aliases: ["UNFPA", "UN Women", "UN-Habitat", "UNODC"], description: "UNFPA, UN Women, UN-Habitat (Nairobi), UNODC (Vienna) and UNRWA."}
+- {id: ent.ins.7420, level: 5, entity_type: institution, home: gsp.irl.0028, label: "UN Human Rights Council", aliases: ["UNHRC"], description: "Body of 47 elected members in Geneva, set up in 2006."}
+- {id: ent.con.7409, level: 5, entity_type: concept, home: gsp.irl.0029, label: "UN Peacekeeping Operations", aliases: ["Blue Helmets"], description: "Blue helmet missions under UN command; India is among the largest troop contributors."}
+- {id: ent.con.7410, level: 5, entity_type: concept, home: gsp.irl.0029, label: "India's Women Peacekeepers", description: "India sent the first all-women formed police unit to Liberia in 2007."}
+- {id: ent.ins.7421, level: 5, entity_type: institution, home: gsp.irl.0029, label: "UN Office for Disarmament Affairs", aliases: ["Conference on Disarmament"], description: "UN office for disarmament; the Conference on Disarmament in Geneva."}
+- {id: ent.con.7411, level: 5, entity_type: concept, home: gsp.irl.0029, label: "Responsibility to Protect", aliases: ["R2P"], description: "Principle that states must protect people from mass atrocities."}

@@ -1,0 +1,50 @@
+# Entities for Geography – Climatology & Oceanography. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.2101, level: 5, entity_type: concept, home: gsp.geo.0017, label: "Layers of the Atmosphere", description: "Troposphere, stratosphere, mesosphere, thermosphere and exosphere."}
+- {id: ent.con.2102, level: 5, entity_type: concept, home: gsp.geo.0017, label: "Tropopause", description: "Boundary between the troposphere and stratosphere; higher over the Equator."}
+- {id: ent.con.2103, level: 5, entity_type: concept, home: gsp.geo.0017, label: "Ozone Layer", description: "Ozone concentration in the stratosphere that absorbs ultraviolet radiation.", also_in: [gsp.env.0022]}
+- {id: ent.con.2104, level: 5, entity_type: concept, home: gsp.geo.0017, label: "Ionosphere", description: "Ionised layer that reflects radio waves."}
+- {id: ent.con.2105, level: 5, entity_type: concept, home: gsp.geo.0018, label: "Albedo", description: "Proportion of solar radiation reflected by a surface."}
+- {id: ent.con.2106, level: 5, entity_type: concept, home: gsp.geo.0018, label: "Temperature Inversion", description: "Temperature increasing with height instead of decreasing."}
+- {id: ent.con.2107, level: 5, entity_type: concept, home: gsp.geo.0018, label: "Greenhouse Effect", description: "Trapping of outgoing long-wave radiation by atmospheric gases.", also_in: [gsp.env.0021]}
+- {id: ent.con.2108, level: 5, entity_type: concept, home: gsp.geo.0018, label: "Heat Budget", description: "Balance between incoming and outgoing radiation."}
+- {id: ent.con.2109, level: 5, entity_type: concept, home: gsp.geo.0019, label: "Pressure Belts", description: "Equatorial low, subtropical highs, subpolar lows and polar highs."}
+- {id: ent.con.2110, level: 5, entity_type: concept, home: gsp.geo.0019, label: "Coriolis Force", description: "Deflection due to Earth's rotation: right in the north, left in the south."}
+- {id: ent.con.2111, level: 5, entity_type: concept, home: gsp.geo.0019, label: "Trade Winds and Westerlies", aliases: ["Roaring Forties"], description: "Planetary winds of the tropics and mid-latitudes."}
+- {id: ent.con.2112, level: 5, entity_type: concept, home: gsp.geo.0019, label: "Jet Streams", description: "Fast upper-air westerly winds; the subtropical jet influences the Indian monsoon."}
+- {id: ent.con.2113, level: 5, entity_type: concept, home: gsp.geo.0019, label: "Local Winds", aliases: ["Loo", "Chinook", "Foehn", "Sirocco", "Mistral", "Harmattan"], description: "Loo (India), Chinook (North America), Foehn (Alps), Sirocco (Sahara), Mistral (France), Harmattan (West Africa)."}
+- {id: ent.con.2114, level: 5, entity_type: concept, home: gsp.geo.0019, label: "Land and Sea Breezes", description: "Daily winds caused by differential heating of land and sea."}
+- {id: ent.con.2115, level: 5, entity_type: concept, home: gsp.geo.0020, label: "Air Masses and Fronts", description: "Large bodies of uniform air and the boundaries between them."}
+- {id: ent.con.2116, level: 5, entity_type: concept, home: gsp.geo.0020, label: "Tropical Cyclones", aliases: ["Hurricane", "Typhoon"], description: "Storms over warm oceans: cyclones, hurricanes, typhoons and willy-willies.", also_in: [gsp.env.0032]}
+- {id: ent.con.2117, level: 5, entity_type: concept, home: gsp.geo.0020, label: "Temperate Cyclones", aliases: ["Extra-tropical Cyclones"], description: "Frontal low-pressure systems of the mid-latitudes."}
+- {id: ent.con.2118, level: 5, entity_type: concept, home: gsp.geo.0020, label: "Western Disturbances", description: "Mid-latitude systems that bring winter rain and snow to north-west India.", also_in: [gsp.geo.0055]}
+- {id: ent.con.2119, level: 5, entity_type: concept, home: gsp.geo.0021, label: "Relative Humidity", description: "Moisture present as a percentage of what the air can hold."}
+- {id: ent.con.2120, level: 5, entity_type: concept, home: gsp.geo.0021, label: "Types of Rainfall", description: "Convectional, orographic and cyclonic rainfall."}
+- {id: ent.con.2121, level: 5, entity_type: concept, home: gsp.geo.0021, label: "Rain-Shadow Area", description: "Leeward side of mountains receiving little rain."}
+- {id: ent.con.2122, level: 5, entity_type: concept, home: gsp.geo.0021, label: "Clouds", description: "Cirrus, cumulus, stratus and nimbus."}
+- {id: ent.con.2123, level: 5, entity_type: concept, home: gsp.geo.0022, label: "Koppen Climate Classification", description: "Classification based on temperature and precipitation."}
+- {id: ent.con.2124, level: 5, entity_type: concept, home: gsp.geo.0022, label: "Mediterranean Climate", description: "Dry summers and wet winters."}
+- {id: ent.con.2125, level: 5, entity_type: concept, home: gsp.geo.0022, label: "Equatorial Climate", description: "Hot and wet throughout the year."}
+- {id: ent.con.2126, level: 5, entity_type: concept, home: gsp.geo.0022, label: "Monsoon Climate", description: "Seasonal reversal of winds."}
+- {id: ent.con.2127, level: 5, entity_type: concept, home: gsp.geo.0023, label: "El Niño", description: "Warming of the eastern equatorial Pacific; often weakens the Indian monsoon."}
+- {id: ent.con.2128, level: 5, entity_type: concept, home: gsp.geo.0023, label: "La Niña", description: "Cooling of the eastern equatorial Pacific."}
+- {id: ent.con.2129, level: 5, entity_type: concept, home: gsp.geo.0023, label: "Indian Ocean Dipole", aliases: ["IOD"], description: "Temperature difference between the western and eastern Indian Ocean."}
+- {id: ent.con.2130, level: 5, entity_type: concept, home: gsp.geo.0023, label: "Southern Oscillation", description: "See-saw of air pressure across the tropical Pacific."}
+- {id: ent.con.2131, level: 5, entity_type: concept, home: gsp.geo.0025, label: "Continental Shelf and Slope", description: "Shallow submerged edge of a continent and the slope beyond it."}
+- {id: ent.con.2132, level: 5, entity_type: concept, home: gsp.geo.0025, label: "Mid-Ocean Ridges", description: "Underwater mountain chains at divergent boundaries."}
+- {id: ent.con.2133, level: 5, entity_type: concept, home: gsp.geo.0025, label: "Ocean Trenches", aliases: ["Mariana Trench"], description: "Deepest parts of the ocean; Mariana Trench is the deepest."}
+- {id: ent.con.2134, level: 5, entity_type: concept, home: gsp.geo.0026, label: "Ocean Salinity", description: "Average about 35 parts per thousand; highest in enclosed seas such as the Red Sea."}
+- {id: ent.con.2135, level: 5, entity_type: concept, home: gsp.geo.0026, label: "Thermocline", description: "Layer where temperature falls rapidly with depth."}
+- {id: ent.con.2136, level: 5, entity_type: concept, home: gsp.geo.0027, label: "Gulf Stream", description: "Warm current of the North Atlantic."}
+- {id: ent.con.2137, level: 5, entity_type: concept, home: gsp.geo.0027, label: "Kuroshio Current", description: "Warm current off Japan."}
+- {id: ent.con.2138, level: 5, entity_type: concept, home: gsp.geo.0027, label: "Humboldt Current", aliases: ["Peru Current"], description: "Cold current off Peru and Chile."}
+- {id: ent.con.2139, level: 5, entity_type: concept, home: gsp.geo.0027, label: "Labrador Current", description: "Cold current off north-east North America."}
+- {id: ent.con.2140, level: 5, entity_type: concept, home: gsp.geo.0027, label: "Benguela and Canary Currents", description: "Cold currents off south-west and north-west Africa."}
+- {id: ent.con.2141, level: 5, entity_type: concept, home: gsp.geo.0028, label: "Spring and Neap Tides", description: "Highest tides at new and full moon; lowest at the quarter moons."}
+- {id: ent.con.2142, level: 5, entity_type: concept, home: gsp.geo.0028, label: "Tidal Bore", description: "Wave moving up a river with the incoming tide."}
+- {id: ent.con.2143, level: 5, entity_type: concept, home: gsp.geo.0029, label: "Coral Reefs", description: "Fringing, barrier reefs and atolls.", also_in: [gsp.env.0006]}
+- {id: ent.con.2144, level: 5, entity_type: concept, home: gsp.geo.0029, label: "Coral Bleaching", description: "Loss of symbiotic algae from corals under stress.", also_in: [gsp.env.0006]}
+- {id: ent.con.2145, level: 5, entity_type: concept, home: gsp.geo.0029, label: "Great Barrier Reef", description: "Largest coral reef system, off Australia."}
+- {id: ent.con.2146, level: 5, entity_type: concept, home: gsp.geo.0029, label: "Polymetallic Nodules", description: "Deep-sea mineral deposits."}

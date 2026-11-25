@@ -1,0 +1,112 @@
+# FROZEN 2026-11-24: IDs are permanent. Edit this YAML directly; do not regenerate. New nodes take the next free serial.
+# GS Mains map: GS Paper IV: Ethics, Integrity & Aptitude (code fou). Level 2 = official UPSC syllabus line (verbatim; PDF split-word artefacts
+# repaired and to be checked against the printed notification). Themes link to Prelims topics as evidence.
+# KAS Mains tags are added on matching lines; Karnataka-only themes carry KAS tags only.
+map: gsm
+subject: fou
+nodes:
+
+- id: gsm.fou.0001
+  level: 1
+  kind: paper
+  label: "GS Paper IV: Ethics, Integrity & Aptitude"
+  aliases: ["GS4", "General Studies IV", "Ethics Paper", "Paper-V"]
+  syllabus_text: "General Studies- IV: Ethics, Integrity, and Aptitude"
+  description: "Ethics, Integrity, and Aptitude: attitude and approach to integrity, probity in public life and problem solving, including case studies."
+  exam_tags: {set: [upsc.cse.mains.gs4, kpsc.kas.mains.gs4]}
+  sources: ["upsc-cse-syllabus: Civil Services (Main) Examination", "kpsc-kas-mains-syllabus-2021"]
+  status: approved
+
+- {id: gsm.fou.0002, level: 2, kind: syllabus_line, home: gsm.fou.0001, label: "Ethics and Human Interface", official_no: "GS4.1", syllabus_text: "Ethics and Human Interface: Essence, determinants and consequences of Ethics in - human actions; dimensions of ethics; ethics - in private and public relationships. Human Values – lessons from the lives and teachings of great leaders, reformers and administrators; role of family, society and educational institutions in inculcating values.", description: "Official syllabus line GS4.1.", status: approved}
+- {id: gsm.fou.0003, level: 3, kind: theme, home: gsm.fou.0002, label: "Essence, Determinants & Consequences of Ethics", description: "What ethics is and what shapes ethical action.", status: approved}
+- {id: gsm.fou.0004, level: 4, kind: dimension, home: gsm.fou.0003, label: "Ethics, Morality and Law", status: approved}
+- {id: gsm.fou.0005, level: 4, kind: dimension, home: gsm.fou.0003, label: "Determinants: Individual, Society, Religion and Law", status: approved}
+- {id: gsm.fou.0006, level: 4, kind: dimension, home: gsm.fou.0003, label: "Consequences of Ethical and Unethical Conduct", status: approved}
+- {id: gsm.fou.0007, level: 3, kind: theme, home: gsm.fou.0002, label: "Dimensions of Ethics", description: "Branches and dimensions of ethics.", status: approved}
+- {id: gsm.fou.0008, level: 4, kind: dimension, home: gsm.fou.0007, label: "Normative Ethics", status: approved}
+- {id: gsm.fou.0009, level: 4, kind: dimension, home: gsm.fou.0007, label: "Applied Ethics", status: approved}
+- {id: gsm.fou.0010, level: 4, kind: dimension, home: gsm.fou.0007, label: "Meta-Ethics and Descriptive Ethics", status: approved}
+- {id: gsm.fou.0011, level: 3, kind: theme, home: gsm.fou.0002, label: "Ethics in Private & Public Relationships", description: "Ethics at home, at work and in public office.", status: approved}
+- {id: gsm.fou.0012, level: 4, kind: dimension, home: gsm.fou.0011, label: "Private versus Public Morality", status: approved}
+- {id: gsm.fou.0013, level: 4, kind: dimension, home: gsm.fou.0011, label: "Conflict of Interest", status: approved}
+- {id: gsm.fou.0014, level: 3, kind: theme, home: gsm.fou.0002, label: "Human Values & Lessons from Great Lives", description: "Values drawn from leaders, reformers and administrators.", links: [{rel: evidence_for, to: gsp.his.0114}], status: approved}
+- {id: gsm.fou.0015, level: 4, kind: dimension, home: gsm.fou.0014, label: "Lessons from Leaders and Reformers", status: approved}
+- {id: gsm.fou.0016, level: 4, kind: dimension, home: gsm.fou.0014, label: "Lessons from Administrators", status: approved}
+- {id: gsm.fou.0017, level: 4, kind: dimension, home: gsm.fou.0014, label: "Role of Family, Society and Education", status: approved}
+
+- {id: gsm.fou.0018, level: 2, kind: syllabus_line, home: gsm.fou.0001, label: "Attitude", official_no: "GS4.2", syllabus_text: "Attitude: content, structure, function; its influence and relation with thought and behaviour; moral and political attitudes; social influence and persuasion.", description: "Official syllabus line GS4.2.", status: approved}
+- {id: gsm.fou.0019, level: 3, kind: theme, home: gsm.fou.0018, label: "Content, Structure & Function of Attitude", description: "Components and functions of attitudes.", status: approved}
+- {id: gsm.fou.0020, level: 4, kind: dimension, home: gsm.fou.0019, label: "ABC Model of Attitude", status: approved}
+- {id: gsm.fou.0021, level: 4, kind: dimension, home: gsm.fou.0019, label: "Functions of Attitude", status: approved}
+- {id: gsm.fou.0022, level: 3, kind: theme, home: gsm.fou.0018, label: "Attitude, Thought & Behaviour", description: "How attitudes shape and are shaped by behaviour.", status: approved}
+- {id: gsm.fou.0023, level: 4, kind: dimension, home: gsm.fou.0022, label: "Cognitive Dissonance", status: approved}
+- {id: gsm.fou.0024, level: 4, kind: dimension, home: gsm.fou.0022, label: "Attitude–Behaviour Gap", status: approved}
+- {id: gsm.fou.0025, level: 3, kind: theme, home: gsm.fou.0018, label: "Moral & Political Attitudes", description: "Attitudes on right and wrong and on politics.", status: approved}
+- {id: gsm.fou.0026, level: 3, kind: theme, home: gsm.fou.0018, label: "Social Influence & Persuasion", description: "How attitudes change.", status: approved}
+- {id: gsm.fou.0027, level: 4, kind: dimension, home: gsm.fou.0026, label: "Conformity, Compliance and Obedience", status: approved}
+- {id: gsm.fou.0028, level: 4, kind: dimension, home: gsm.fou.0026, label: "Persuasion and Its Models", status: approved}
+
+- {id: gsm.fou.0029, level: 2, kind: syllabus_line, home: gsm.fou.0001, label: "Aptitude & Foundational Values for Civil Service", official_no: "GS4.3", syllabus_text: "Aptitude and foundational values for Civil Service , integrity, impartiality and non-partisanship, objectivity, dedication to public service, empathy, tolerance and compassion towards the weaker-sections.", description: "Official syllabus line GS4.3.", status: approved}
+- {id: gsm.fou.0030, level: 3, kind: theme, home: gsm.fou.0029, label: "Aptitude for Civil Service", description: "Aptitude and how it differs from attitude.", status: approved}
+- {id: gsm.fou.0031, level: 3, kind: theme, home: gsm.fou.0029, label: "Foundational Values", description: "Core values of a civil servant.", links: [{rel: evidence_for, to: gsp.pol.0130}], status: approved}
+- {id: gsm.fou.0032, level: 4, kind: dimension, home: gsm.fou.0031, label: "Integrity", status: approved}
+- {id: gsm.fou.0033, level: 4, kind: dimension, home: gsm.fou.0031, label: "Impartiality and Non-Partisanship", status: approved}
+- {id: gsm.fou.0034, level: 4, kind: dimension, home: gsm.fou.0031, label: "Objectivity", status: approved}
+- {id: gsm.fou.0035, level: 4, kind: dimension, home: gsm.fou.0031, label: "Dedication to Public Service", status: approved}
+- {id: gsm.fou.0036, level: 4, kind: dimension, home: gsm.fou.0031, label: "Empathy, Tolerance and Compassion", status: approved}
+
+- {id: gsm.fou.0037, level: 2, kind: syllabus_line, home: gsm.fou.0001, label: "Emotional Intelligence", official_no: "GS4.4", syllabus_text: "Emotional intelligence-concepts, and their utilities and application in administration and governance.", description: "Official syllabus line GS4.4.", status: approved}
+- {id: gsm.fou.0038, level: 3, kind: theme, home: gsm.fou.0037, label: "Concepts of Emotional Intelligence", description: "Models and components of emotional intelligence.", links: [{rel: evidence_for, to: gsp.rsn.0031}], status: approved}
+- {id: gsm.fou.0039, level: 4, kind: dimension, home: gsm.fou.0038, label: "Goleman's Model of Emotional Intelligence", status: approved}
+- {id: gsm.fou.0040, level: 4, kind: dimension, home: gsm.fou.0038, label: "Ability Model of Emotional Intelligence", status: approved}
+- {id: gsm.fou.0041, level: 3, kind: theme, home: gsm.fou.0037, label: "Emotional Intelligence in Administration", description: "Use of emotional intelligence in leadership, conflict and stress.", status: approved}
+
+- {id: gsm.fou.0042, level: 2, kind: syllabus_line, home: gsm.fou.0001, label: "Moral Thinkers & Philosophers of India and the World", official_no: "GS4.5", syllabus_text: "Contributions of moral thinkers and philosophers from India and world.", description: "Official syllabus line GS4.5.", status: approved}
+- {id: gsm.fou.0043, level: 3, kind: theme, home: gsm.fou.0042, label: "Indian Moral Thinkers", description: "Ethical ideas of Indian thinkers.", links: [{rel: evidence_for, to: gsp.art.0040}, {rel: evidence_for, to: gsp.his.0195}], status: approved}
+- {id: gsm.fou.0044, level: 4, kind: dimension, home: gsm.fou.0043, label: "Buddha and Mahavira", status: approved}
+- {id: gsm.fou.0045, level: 4, kind: dimension, home: gsm.fou.0043, label: "Kautilya and Thiruvalluvar", status: approved}
+- {id: gsm.fou.0046, level: 4, kind: dimension, home: gsm.fou.0043, label: "Basavanna and the Vachana Tradition", status: approved}
+- {id: gsm.fou.0047, level: 4, kind: dimension, home: gsm.fou.0043, label: "Vivekananda and Tagore", status: approved}
+- {id: gsm.fou.0048, level: 4, kind: dimension, home: gsm.fou.0043, label: "Gandhi", status: approved}
+- {id: gsm.fou.0049, level: 4, kind: dimension, home: gsm.fou.0043, label: "Ambedkar", status: approved}
+- {id: gsm.fou.0050, level: 3, kind: theme, home: gsm.fou.0042, label: "Western Moral Thinkers", description: "Ethical ideas of Western thinkers.", status: approved}
+- {id: gsm.fou.0051, level: 4, kind: dimension, home: gsm.fou.0050, label: "Socrates, Plato and Aristotle", status: approved}
+- {id: gsm.fou.0052, level: 4, kind: dimension, home: gsm.fou.0050, label: "Kant", status: approved}
+- {id: gsm.fou.0053, level: 4, kind: dimension, home: gsm.fou.0050, label: "Bentham and Mill", status: approved}
+- {id: gsm.fou.0054, level: 4, kind: dimension, home: gsm.fou.0050, label: "Rawls", status: approved}
+- {id: gsm.fou.0055, level: 3, kind: theme, home: gsm.fou.0042, label: "Ethical Theories", description: "Main schools of ethical thought.", status: approved}
+- {id: gsm.fou.0056, level: 4, kind: dimension, home: gsm.fou.0055, label: "Virtue Ethics", status: approved}
+- {id: gsm.fou.0057, level: 4, kind: dimension, home: gsm.fou.0055, label: "Deontology", status: approved}
+- {id: gsm.fou.0058, level: 4, kind: dimension, home: gsm.fou.0055, label: "Utilitarianism and Consequentialism", status: approved}
+- {id: gsm.fou.0059, level: 4, kind: dimension, home: gsm.fou.0055, label: "Theories of Justice", status: approved}
+
+- {id: gsm.fou.0060, level: 2, kind: syllabus_line, home: gsm.fou.0001, label: "Public Service Values & Ethics in Public Administration", official_no: "GS4.6", syllabus_text: "Public/Civil service values and Ethics in Public administration: Status and problems; ethical concerns and dilemmas in government and private institutions; laws, rules, regulations and conscience as sources of ethical guidance; accountability and ethical governance; strengthening of ethical and moral values in governance; ethical issues in international relations and funding; corporate governance.", description: "Official syllabus line GS4.6.", status: approved}
+- {id: gsm.fou.0061, level: 3, kind: theme, home: gsm.fou.0060, label: "Status & Problems of Ethics in Public Administration", description: "State of ethics in public service in India.", status: approved}
+- {id: gsm.fou.0062, level: 3, kind: theme, home: gsm.fou.0060, label: "Ethical Concerns & Dilemmas", description: "Dilemmas in government and private institutions and ways to resolve them.", links: [{rel: evidence_for, to: gsp.rsn.0030}], status: approved}
+- {id: gsm.fou.0063, level: 4, kind: dimension, home: gsm.fou.0062, label: "Types of Ethical Dilemmas", status: approved}
+- {id: gsm.fou.0064, level: 4, kind: dimension, home: gsm.fou.0062, label: "Frameworks for Resolving Dilemmas", status: approved}
+- {id: gsm.fou.0065, level: 3, kind: theme, home: gsm.fou.0060, label: "Sources of Ethical Guidance", description: "Laws, rules, regulations and conscience.", status: approved}
+- {id: gsm.fou.0066, level: 4, kind: dimension, home: gsm.fou.0065, label: "Laws, Rules and Regulations", status: approved}
+- {id: gsm.fou.0067, level: 4, kind: dimension, home: gsm.fou.0065, label: "Conscience", status: approved}
+- {id: gsm.fou.0068, level: 3, kind: theme, home: gsm.fou.0060, label: "Accountability & Ethical Governance", description: "Accountability and ways to strengthen ethics in governance.", links: [{rel: evidence_for, to: gsp.pol.0125}, {rel: evidence_for, to: gsp.pol.0126}], status: approved}
+- {id: gsm.fou.0069, level: 4, kind: dimension, home: gsm.fou.0068, label: "Nolan Principles of Public Life", status: approved}
+- {id: gsm.fou.0070, level: 4, kind: dimension, home: gsm.fou.0068, label: "2nd ARC Report on Ethics in Governance", status: approved}
+- {id: gsm.fou.0071, level: 3, kind: theme, home: gsm.fou.0060, label: "Ethics in International Relations & Funding", description: "Ethics in foreign policy, aid and funding.", links: [{rel: evidence_for, to: gsp.irl.0035}], status: approved}
+- {id: gsm.fou.0072, level: 3, kind: theme, home: gsm.fou.0060, label: "Corporate Governance", description: "Ethics in business and corporate governance.", links: [{rel: evidence_for, to: gsp.eco.0051}], status: approved}
+
+- {id: gsm.fou.0073, level: 2, kind: syllabus_line, home: gsm.fou.0001, label: "Probity in Governance", official_no: "GS4.7", syllabus_text: "Probity in Governance: Concept of public service; Philosophical basis of governance and probity; Information sharing and transparency in government, Right to Information, Codes of Ethics, Codes of Conduct, Citizen's Charters, Work culture, Quality of service delivery, Utilization of public funds, challenges of corruption.", description: "Official syllabus line GS4.7.", status: approved}
+- {id: gsm.fou.0074, level: 3, kind: theme, home: gsm.fou.0073, label: "Concept of Public Service & Probity", description: "Philosophical basis of governance and probity.", status: approved}
+- {id: gsm.fou.0075, level: 3, kind: theme, home: gsm.fou.0073, label: "Transparency & Right to Information", description: "Information sharing and RTI.", links: [{rel: evidence_for, to: gsp.pol.0127}], status: approved}
+- {id: gsm.fou.0076, level: 3, kind: theme, home: gsm.fou.0073, label: "Codes of Ethics, Codes of Conduct & Citizen's Charters", description: "Codes for public servants and citizen's charters.", links: [{rel: evidence_for, to: gsp.pol.0128}], status: approved}
+- {id: gsm.fou.0077, level: 4, kind: dimension, home: gsm.fou.0076, label: "Codes of Ethics versus Codes of Conduct", status: approved}
+- {id: gsm.fou.0078, level: 4, kind: dimension, home: gsm.fou.0076, label: "Civil Service Conduct Rules", status: approved}
+- {id: gsm.fou.0079, level: 3, kind: theme, home: gsm.fou.0073, label: "Work Culture, Service Delivery & Public Funds", description: "Work culture, quality of service and use of public money.", links: [{rel: evidence_for, to: gsp.pol.0114}], status: approved}
+- {id: gsm.fou.0080, level: 3, kind: theme, home: gsm.fou.0073, label: "Challenges of Corruption", description: "Causes, effects and remedies for corruption.", links: [{rel: evidence_for, to: gsp.pol.0118}, {rel: evidence_for, to: gsp.pol.0138}, {rel: evidence_for, to: gsp.sec.0026}], status: approved}
+- {id: gsm.fou.0081, level: 4, kind: dimension, home: gsm.fou.0080, label: "Causes and Effects of Corruption", status: approved}
+- {id: gsm.fou.0082, level: 4, kind: dimension, home: gsm.fou.0080, label: "Anti-Corruption Laws and Institutions", status: approved}
+
+- {id: gsm.fou.0083, level: 2, kind: syllabus_line, home: gsm.fou.0001, label: "Case Studies", official_no: "GS4.8", syllabus_text: "Case Studies on above issues.", description: "Official syllabus line GS4.8.", status: approved}
+- {id: gsm.fou.0084, level: 3, kind: theme, home: gsm.fou.0083, label: "Case Study Approach", description: "Handling GS4 case studies.", status: approved}
+- {id: gsm.fou.0085, level: 4, kind: dimension, home: gsm.fou.0084, label: "Identifying Stakeholders and Issues", status: approved}
+- {id: gsm.fou.0086, level: 4, kind: dimension, home: gsm.fou.0084, label: "Weighing Options and Consequences", status: approved}
+

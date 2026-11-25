@@ -1,0 +1,36 @@
+# Entities for Science & Technology – Nuclear Technology. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.5601, level: 5, entity_type: concept, home: gsp.sci.0045, label: "Three-Stage Nuclear Programme", description: "Bhabha's plan: PHWRs, fast breeder reactors, then thorium reactors."}
+- {id: ent.per.5601, level: 5, entity_type: person, home: gsp.sci.0045, label: "Homi J. Bhabha", description: "Father of India's nuclear programme."}
+- {id: ent.ins.5601, level: 5, entity_type: institution, home: gsp.sci.0045, label: "Atomic Energy Commission", aliases: ["Department of Atomic Energy", "DAE"], description: "Set up in 1948; the Department of Atomic Energy followed in 1954."}
+- {id: ent.ins.5602, level: 5, entity_type: institution, home: gsp.sci.0045, label: "BARC", aliases: ["Bhabha Atomic Research Centre"], description: "Bhabha Atomic Research Centre, Trombay."}
+- {id: ent.ins.5603, level: 5, entity_type: institution, home: gsp.sci.0045, label: "NPCIL", description: "Nuclear Power Corporation of India Limited, which runs nuclear power plants."}
+- {id: ent.ins.5604, level: 5, entity_type: institution, home: gsp.sci.0045, label: "Atomic Energy Regulatory Board", aliases: ["AERB"], description: "Nuclear safety regulator, set up in 1983; made statutory by the SHANTI Act, 2025."}
+- {id: ent.evt.5601, level: 5, entity_type: event, home: gsp.sci.0045, label: "Pokhran Tests", aliases: ["Smiling Buddha", "Operation Shakti", "Pokhran-II"], description: "Smiling Buddha (1974) and Operation Shakti (1998)."}
+- {id: ent.con.5602, level: 5, entity_type: concept, home: gsp.sci.0045, label: "Nuclear Doctrine of India", aliases: ["No First Use"], description: "No first use and credible minimum deterrence (2003)."}
+- {id: ent.law.5601, level: 5, entity_type: law, home: gsp.sci.0045, label: "SHANTI Act, 2025", aliases: ["SHANTI Act", "Atomic Energy Act, 1962"], description: "Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India Act; December 2025; opens nuclear power to private firms, repeals the Atomic Energy Act, 1962 and the nuclear liability law of 2010, and gives the AERB statutory status."}
+- {id: ent.con.5603, level: 5, entity_type: concept, home: gsp.sci.0045, label: "Indo-US Civil Nuclear Deal", aliases: ["123 Agreement"], description: "2008 agreement ending India's nuclear isolation; NSG waiver.", also_in: [gsp.irl.0014]}
+- {id: ent.con.5604, level: 5, entity_type: concept, home: gsp.sci.0046, label: "Nuclear Fission and Fusion", aliases: ["Nuclear Fission", "Nuclear Fusion"], description: "Splitting heavy nuclei versus joining light nuclei."}
+- {id: ent.con.5605, level: 5, entity_type: concept, home: gsp.sci.0046, label: "Pressurised Heavy Water Reactor", aliases: ["PHWR", "Heavy Water"], description: "Reactor using natural uranium and heavy water; mainstay of India's first stage."}
+- {id: ent.con.5606, level: 5, entity_type: concept, home: gsp.sci.0046, label: "Fast Breeder Reactor", aliases: ["PFBR", "Kalpakkam"], description: "Reactor that makes more fuel than it uses; the PFBR at Kalpakkam."}
+- {id: ent.con.5607, level: 5, entity_type: concept, home: gsp.sci.0046, label: "Thorium", aliases: ["Monazite"], description: "India has large thorium reserves in monazite sands."}
+- {id: ent.con.5608, level: 5, entity_type: concept, home: gsp.sci.0046, label: "Small Modular Reactors", aliases: ["SMR", "Bharat Small Reactors"], description: "Small factory-built reactors; India's Bharat Small Reactors."}
+- {id: ent.con.5609, level: 5, entity_type: concept, home: gsp.sci.0046, label: "Reactor Components", aliases: ["Moderator", "Control Rods"], description: "Fuel, moderator, coolant and control rods."}
+- {id: ent.con.5610, level: 5, entity_type: concept, home: gsp.sci.0046, label: "Nuclear Waste", aliases: ["Spent Fuel"], description: "Spent fuel and its storage and reprocessing."}
+- {id: ent.con.5611, level: 5, entity_type: concept, home: gsp.sci.0046, label: "Uranium Enrichment", aliases: ["Enriched Uranium"], description: "Raising the share of U-235 for reactors or weapons."}
+- {id: ent.txt.5601, level: 5, entity_type: text, home: gsp.sci.0047, label: "NPT", aliases: ["Non-Proliferation Treaty"], description: "Nuclear Non-Proliferation Treaty (1968); India has not signed it.", also_in: [gsp.irl.0029]}
+- {id: ent.txt.5602, level: 5, entity_type: text, home: gsp.sci.0047, label: "CTBT", description: "Comprehensive Nuclear-Test-Ban Treaty (1996); not yet in force; India has not signed.", also_in: [gsp.irl.0029]}
+- {id: ent.ins.5605, level: 5, entity_type: institution, home: gsp.sci.0047, label: "IAEA", description: "International Atomic Energy Agency (1957), Vienna.", also_in: [gsp.irl.0027]}
+- {id: ent.ins.5606, level: 5, entity_type: institution, home: gsp.sci.0047, label: "Nuclear Suppliers Group", aliases: ["NSG"], description: "Group controlling nuclear exports; India is not a member.", also_in: [gsp.irl.0034]}
+- {id: ent.ins.5607, level: 5, entity_type: institution, home: gsp.sci.0047, label: "Export Control Regimes", aliases: ["MTCR", "Wassenaar Arrangement", "Australia Group"], description: "MTCR (India joined 2016), Wassenaar Arrangement (2017) and Australia Group (2018)."}
+- {id: ent.txt.5603, level: 5, entity_type: text, home: gsp.sci.0047, label: "Treaty on the Prohibition of Nuclear Weapons", aliases: ["TPNW"], description: "2017 treaty banning nuclear weapons; in force from 2021.", also_in: [gsp.irl.0029]}
+- {id: ent.txt.5604, level: 5, entity_type: text, home: gsp.sci.0047, label: "Chemical and Biological Weapons Conventions", aliases: ["CWC", "BWC", "OPCW"], description: "CWC (1993, OPCW) and BWC (1972).", also_in: [gsp.irl.0029]}
+- {id: ent.ins.5608, level: 5, entity_type: institution, home: gsp.sci.0048, label: "CERN", aliases: ["Large Hadron Collider", "LHC"], description: "European particle physics lab with the Large Hadron Collider; India is an associate member."}
+- {id: ent.con.5612, level: 5, entity_type: concept, home: gsp.sci.0048, label: "ITER", description: "International fusion reactor project in France; India is a member."}
+- {id: ent.con.5613, level: 5, entity_type: concept, home: gsp.sci.0048, label: "LIGO-India", description: "Gravitational-wave observatory planned in Hingoli, Maharashtra."}
+- {id: ent.con.5614, level: 5, entity_type: concept, home: gsp.sci.0048, label: "India-based Neutrino Observatory", aliases: ["INO"], description: "Planned underground lab in Theni, Tamil Nadu."}
+- {id: ent.con.5615, level: 5, entity_type: concept, home: gsp.sci.0048, label: "Square Kilometre Array", aliases: ["SKA"], description: "Radio telescope project; India is a member."}
+- {id: ent.con.5616, level: 5, entity_type: concept, home: gsp.sci.0048, label: "Thirty Meter Telescope", aliases: ["TMT"], description: "Planned large optical telescope; India is a partner."}
+- {id: ent.con.5617, level: 5, entity_type: concept, home: gsp.sci.0048, label: "Indian Telescopes", aliases: ["GMRT", "Devasthal Optical Telescope"], description: "GMRT (Pune), Devasthal telescope (Nainital) and Hanle observatory (Ladakh)."}

@@ -1,0 +1,39 @@
+# Entities for International Relations – International Groupings & Organisations. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.ins.7501, level: 5, entity_type: institution, home: gsp.irl.0031, label: "G20", aliases: ["Group of Twenty", "New Delhi Leaders' Declaration"], description: "Group of 19 countries, the EU and the African Union; leaders' summits since 2008; India presided in 2023."}
+- {id: ent.ins.7502, level: 5, entity_type: institution, home: gsp.irl.0031, label: "G7", aliases: ["G8"], description: "Group of Seven advanced economies; Russia suspended from the G8 in 2014."}
+- {id: ent.ins.7503, level: 5, entity_type: institution, home: gsp.irl.0031, label: "BRICS", aliases: ["BRIC", "BRICS Partner Countries"], description: "Group founded as BRIC (first summit 2009), joined by South Africa in 2010 and expanded from 2024; India chaired it in 2026."}
+- {id: ent.ins.7504, level: 5, entity_type: institution, home: gsp.irl.0031, label: "Shanghai Cooperation Organisation", aliases: ["SCO", "RATS"], description: "Eurasian body set up in 2001; India and Pakistan joined in 2017, Iran in 2023 and Belarus in 2024."}
+- {id: ent.ins.7505, level: 5, entity_type: institution, home: gsp.irl.0031, label: "G77", aliases: ["Group of 77"], description: "Coalition of developing countries at the UN, set up in 1964.", also_in: [gsp.irl.0040]}
+- {id: ent.ins.7506, level: 5, entity_type: institution, home: gsp.irl.0031, label: "Commonwealth of Nations", aliases: ["Commonwealth"], description: "56 countries, mostly former British colonies; Gabon and Togo joined in 2022."}
+- {id: ent.ins.7507, level: 5, entity_type: institution, home: gsp.irl.0031, label: "IBSA", description: "India, Brazil and South Africa dialogue forum (2003)."}
+- {id: ent.ins.7601, level: 5, entity_type: institution, home: gsp.irl.0032, label: "SAARC", aliases: ["South Asian Association for Regional Cooperation"], description: "South Asian Association for Regional Cooperation (1985); eight members; Secretariat in Kathmandu."}
+- {id: ent.ins.7602, level: 5, entity_type: institution, home: gsp.irl.0032, label: "BIMSTEC", description: "Bay of Bengal grouping of seven countries (1997); Secretariat in Dhaka; charter in force since 2024."}
+- {id: ent.ins.7603, level: 5, entity_type: institution, home: gsp.irl.0032, label: "ASEAN", aliases: ["Association of Southeast Asian Nations"], description: "Association of Southeast Asian Nations (1967); 11 members after Timor-Leste joined in 2025; Secretariat in Jakarta."}
+- {id: ent.ins.7604, level: 5, entity_type: institution, home: gsp.irl.0032, label: "European Union", aliases: ["EU", "Brexit"], description: "Union of 27 states; Brexit took the UK out in 2020."}
+- {id: ent.ins.7605, level: 5, entity_type: institution, home: gsp.irl.0032, label: "African Union", aliases: ["AU", "OAU"], description: "Union of 55 states (2002), successor to the OAU (1963); Addis Ababa."}
+- {id: ent.ins.7606, level: 5, entity_type: institution, home: gsp.irl.0032, label: "IORA", description: "Indian Ocean Rim Association (1997); Secretariat in Mauritius.", also_in: [gsp.irl.0023]}
+- {id: ent.ins.7607, level: 5, entity_type: institution, home: gsp.irl.0032, label: "Mekong–Ganga Cooperation", aliases: ["MGC"], description: "India and five Mekong countries (2000)."}
+- {id: ent.ins.7608, level: 5, entity_type: institution, home: gsp.irl.0032, label: "BBIN", description: "Bangladesh, Bhutan, India and Nepal subregional grouping; motor vehicles agreement (2015)."}
+- {id: ent.ins.7609, level: 5, entity_type: institution, home: gsp.irl.0032, label: "Arctic Council", description: "Forum of eight Arctic states (1996); India an observer since 2013.", also_in: [gsp.irl.0037]}
+- {id: ent.ins.7610, level: 5, entity_type: institution, home: gsp.irl.0032, label: "OPEC", aliases: ["OPEC+"], description: "Organization of the Petroleum Exporting Countries (1960, Baghdad); headquarters Vienna; OPEC+ includes Russia."}
+- {id: ent.ins.7611, level: 5, entity_type: institution, home: gsp.irl.0032, label: "Gulf Cooperation Council", aliases: ["GCC"], description: "Six Gulf monarchies (1981)."}
+- {id: ent.ins.7612, level: 5, entity_type: institution, home: gsp.irl.0032, label: "APEC", description: "Asia-Pacific Economic Cooperation (1989); India is not a member."}
+- {id: ent.ins.7613, level: 5, entity_type: institution, home: gsp.irl.0032, label: "East Asia Summit", aliases: ["EAS"], description: "Leaders' forum from 2005 with ASEAN and eight partners including India."}
+- {id: ent.ins.7614, level: 5, entity_type: institution, home: gsp.irl.0032, label: "ASEAN Regional Forum", aliases: ["ARF"], description: "Security dialogue forum of ASEAN (1994)."}
+- {id: ent.ins.7615, level: 5, entity_type: institution, home: gsp.irl.0032, label: "Colombo Plan", description: "Development plan for Asia and the Pacific (1950)."}
+- {id: ent.ins.7616, level: 5, entity_type: institution, home: gsp.irl.0032, label: "Organisation of Islamic Cooperation", aliases: ["OIC"], description: "57-member Islamic body (1969); India is not a member."}
+- {id: ent.ins.7701, level: 5, entity_type: institution, home: gsp.irl.0033, label: "Quad", aliases: ["Quadrilateral Security Dialogue"], description: "India, USA, Japan and Australia; started after the 2004 tsunami, revived in 2017; leaders' summits since 2021."}
+- {id: ent.con.7701, level: 5, entity_type: concept, home: gsp.irl.0033, label: "Malabar Exercise", description: "Naval exercise begun by India and the USA in 1992; now includes Japan and Australia."}
+- {id: ent.ins.7702, level: 5, entity_type: institution, home: gsp.irl.0033, label: "AUKUS", description: "Australia, UK and USA security pact (2021) for nuclear submarines."}
+- {id: ent.ins.7703, level: 5, entity_type: institution, home: gsp.irl.0033, label: "I2U2", description: "India, Israel, UAE and USA grouping (2022)."}
+- {id: ent.con.7702, level: 5, entity_type: concept, home: gsp.irl.0033, label: "Indo-Pacific", aliases: ["IPOI", "Indo-Pacific Oceans Initiative"], description: "Strategic concept joining the Indian and Pacific oceans; Indo-Pacific Oceans Initiative (2019)."}
+- {id: ent.ins.7704, level: 5, entity_type: institution, home: gsp.irl.0033, label: "Five Eyes", description: "Intelligence alliance of the USA, UK, Canada, Australia and New Zealand."}
+- {id: ent.ins.7801, level: 5, entity_type: institution, home: gsp.irl.0034, label: "Interpol", aliases: ["Red Corner Notice"], description: "International police organisation (1923); Lyon; issues colour-coded notices.", also_in: [gsp.sec.0025, gsp.gkn.0028]}
+- {id: ent.ins.7802, level: 5, entity_type: institution, home: gsp.irl.0034, label: "International Criminal Court", aliases: ["ICC", "Rome Statute"], description: "Court under the Rome Statute (1998, in force 2002) at The Hague; India is not a party."}
+- {id: ent.ins.7803, level: 5, entity_type: institution, home: gsp.irl.0034, label: "Permanent Court of Arbitration", description: "Arbitral body at The Hague (1899).", also_in: [gsp.irl.0041]}
+- {id: ent.ins.7804, level: 5, entity_type: institution, home: gsp.irl.0034, label: "International Committee of the Red Cross", aliases: ["ICRC", "Red Cross"], description: "Humanitarian body (1863), Geneva.", also_in: [gsp.gkn.0028]}
+- {id: ent.ins.7805, level: 5, entity_type: institution, home: gsp.irl.0034, label: "World Economic Forum", aliases: ["WEF", "Davos"], description: "Swiss foundation that holds the Davos meeting."}
+- {id: ent.ins.7806, level: 5, entity_type: institution, home: gsp.irl.0034, label: "International Organization for Migration", aliases: ["IOM"], description: "UN-related migration agency, Geneva.", also_in: [gsp.irl.0039]}

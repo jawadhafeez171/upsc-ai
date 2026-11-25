@@ -1,0 +1,55 @@
+# Entities for Science & Technology – Human Body & Health. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.5301, level: 5, entity_type: concept, home: gsp.sci.0024, label: "Digestive System", aliases: ["Digestion", "Liver"], description: "Mouth to large intestine; digestive enzymes and the liver (largest gland)."}
+- {id: ent.con.5302, level: 5, entity_type: concept, home: gsp.sci.0024, label: "Circulatory System", aliases: ["Heart", "Blood"], description: "Heart, blood vessels and blood; the heart has four chambers."}
+- {id: ent.con.5303, level: 5, entity_type: concept, home: gsp.sci.0024, label: "Respiratory System", aliases: ["Lungs", "Respiration"], description: "Lungs and breathing; aerobic and anaerobic respiration."}
+- {id: ent.con.5304, level: 5, entity_type: concept, home: gsp.sci.0024, label: "Excretory System", aliases: ["Kidneys", "Dialysis"], description: "Kidneys, nephrons and urine formation; dialysis."}
+- {id: ent.con.5305, level: 5, entity_type: concept, home: gsp.sci.0024, label: "Nervous System", aliases: ["Brain", "Neurons"], description: "Brain, spinal cord and nerves; neurons and reflex action."}
+- {id: ent.con.5306, level: 5, entity_type: concept, home: gsp.sci.0024, label: "Endocrine System", aliases: ["Hormones", "Insulin", "Pituitary Gland"], description: "Glands and hormones such as insulin, thyroxine and adrenaline."}
+- {id: ent.con.5307, level: 5, entity_type: concept, home: gsp.sci.0024, label: "Skeletal and Muscular System", aliases: ["Bones", "Femur"], description: "An adult has 206 bones; the femur is the longest and stapes the smallest."}
+- {id: ent.con.5308, level: 5, entity_type: concept, home: gsp.sci.0024, label: "Reproductive System", description: "Male and female reproductive organs and the menstrual cycle."}
+- {id: ent.con.5309, level: 5, entity_type: concept, home: gsp.sci.0024, label: "Sense Organs", description: "Eye, ear, nose, tongue and skin."}
+- {id: ent.con.5310, level: 5, entity_type: concept, home: gsp.sci.0024, label: "Blood Components", aliases: ["Haemoglobin", "Platelets"], description: "Red cells, white cells, platelets and plasma; haemoglobin carries oxygen."}
+- {id: ent.con.5311, level: 5, entity_type: concept, home: gsp.sci.0025, label: "Vitamins and Deficiency Diseases", aliases: ["Scurvy", "Rickets", "Beriberi", "Night Blindness"], description: "A (night blindness), B1 (beriberi), C (scurvy), D (rickets) and K (poor clotting)."}
+- {id: ent.con.5312, level: 5, entity_type: concept, home: gsp.sci.0025, label: "Minerals and Deficiency Diseases", aliases: ["Goitre", "Anaemia"], description: "Iron (anaemia), iodine (goitre) and calcium deficiency."}
+- {id: ent.con.5313, level: 5, entity_type: concept, home: gsp.sci.0025, label: "Protein-Energy Malnutrition", aliases: ["Kwashiorkor", "Marasmus"], description: "Kwashiorkor and marasmus."}
+- {id: ent.con.5314, level: 5, entity_type: concept, home: gsp.sci.0025, label: "Balanced Diet", description: "Diet with the right mix of nutrients."}
+- {id: ent.con.5315, level: 5, entity_type: concept, home: gsp.sci.0025, label: "Food Fortification", aliases: ["Fortified Rice", "Iodised Salt"], description: "Adding micronutrients to food, such as fortified rice and iodised salt."}
+- {id: ent.con.5316, level: 5, entity_type: concept, home: gsp.sci.0026, label: "Bacterial Diseases", aliases: ["Tuberculosis", "Cholera", "Typhoid", "Leprosy"], description: "Tuberculosis, cholera, typhoid, tetanus, diphtheria, leprosy and plague."}
+- {id: ent.con.5317, level: 5, entity_type: concept, home: gsp.sci.0026, label: "Viral Diseases", aliases: ["Polio", "Rabies", "Hepatitis", "HIV/AIDS", "COVID-19"], description: "Polio, measles, rabies, hepatitis, influenza, HIV/AIDS and COVID-19."}
+- {id: ent.con.5318, level: 5, entity_type: concept, home: gsp.sci.0026, label: "Protozoan and Parasitic Diseases", aliases: ["Malaria", "Kala-azar", "Filariasis"], description: "Malaria, kala-azar, amoebiasis and filariasis."}
+- {id: ent.con.5319, level: 5, entity_type: concept, home: gsp.sci.0026, label: "Vector-Borne Diseases", aliases: ["Dengue", "Chikungunya", "Japanese Encephalitis", "Zika"], description: "Diseases spread by mosquitoes and other vectors: dengue, chikungunya, Japanese encephalitis, Zika."}
+- {id: ent.con.5320, level: 5, entity_type: concept, home: gsp.sci.0026, label: "Zoonotic Diseases", aliases: ["Bird Flu", "Nipah Virus", "Kyasanur Forest Disease", "Monkey Fever", "Mpox"], description: "Diseases from animals: bird flu, Nipah, Kyasanur Forest Disease and mpox."}
+- {id: ent.con.5321, level: 5, entity_type: concept, home: gsp.sci.0026, label: "Fungal Diseases", aliases: ["Mucormycosis", "Black Fungus"], description: "Ringworm, athlete's foot and mucormycosis (black fungus)."}
+- {id: ent.con.5322, level: 5, entity_type: concept, home: gsp.sci.0026, label: "Non-Communicable Diseases", aliases: ["Diabetes", "Cancer", "Hypertension"], description: "Diabetes, hypertension, cancer and heart disease."}
+- {id: ent.con.5323, level: 5, entity_type: concept, home: gsp.sci.0026, label: "Epidemic, Endemic and Pandemic", aliases: ["Pandemic", "Epidemic"], description: "Disease patterns by spread."}
+- {id: ent.con.5324, level: 5, entity_type: concept, home: gsp.sci.0026, label: "Gastroenteritis and Water-Borne Diseases", aliases: ["Water-Borne Diseases"], description: "Diarrhoea, cholera, typhoid and hepatitis A spread through dirty water."}
+- {id: ent.con.5325, level: 5, entity_type: concept, home: gsp.sci.0026, label: "Neglected Tropical Diseases", aliases: ["NTDs"], description: "Diseases of the poor such as lymphatic filariasis and kala-azar."}
+- {id: ent.con.5326, level: 5, entity_type: concept, home: gsp.sci.0027, label: "Innate and Acquired Immunity", aliases: ["Active Immunity", "Passive Immunity"], description: "Inborn defences and immunity gained by infection or vaccination."}
+- {id: ent.con.5327, level: 5, entity_type: concept, home: gsp.sci.0027, label: "Antigens and Antibodies", aliases: ["Antibodies"], description: "Foreign molecules and the proteins that bind them."}
+- {id: ent.con.5328, level: 5, entity_type: concept, home: gsp.sci.0027, label: "Types of Vaccines", aliases: ["mRNA Vaccine", "Toxoid"], description: "Live attenuated, inactivated, subunit, toxoid, viral vector and mRNA vaccines."}
+- {id: ent.con.5329, level: 5, entity_type: concept, home: gsp.sci.0027, label: "DPT, Rabies and Hepatitis Vaccines", aliases: ["DPT Vaccine"], description: "Vaccines against diphtheria, pertussis and tetanus, rabies and hepatitis B."}
+- {id: ent.con.5330, level: 5, entity_type: concept, home: gsp.sci.0027, label: "Immunological Diagnosis", aliases: ["ELISA", "Widal Test"], description: "ELISA, rapid antigen tests and Widal test."}
+- {id: ent.con.5331, level: 5, entity_type: concept, home: gsp.sci.0027, label: "Herd Immunity", description: "Protection of a population when enough people are immune."}
+- {id: ent.con.5332, level: 5, entity_type: concept, home: gsp.sci.0027, label: "Autoimmune Diseases and Allergies", description: "Immune system attacking the body or reacting to harmless substances."}
+- {id: ent.per.5301, level: 5, entity_type: person, home: gsp.sci.0027, label: "Edward Jenner", description: "Developed the smallpox vaccine in 1796."}
+- {id: ent.per.5302, level: 5, entity_type: person, home: gsp.sci.0027, label: "Louis Pasteur", description: "Developed rabies vaccine and pasteurisation."}
+- {id: ent.con.5334, level: 5, entity_type: concept, home: gsp.sci.0028, label: "Unani and Siddha", aliases: ["Unani", "Siddha"], description: "Unani from Greek–Arab tradition; Siddha from Tamil tradition."}
+- {id: ent.con.5335, level: 5, entity_type: concept, home: gsp.sci.0028, label: "Homoeopathy", description: "System of medicine founded by Samuel Hahnemann."}
+- {id: ent.con.5336, level: 5, entity_type: concept, home: gsp.sci.0028, label: "Sowa-Rigpa", description: "Traditional Himalayan (Tibetan) medicine, recognised in 2010."}
+- {id: ent.con.5337, level: 5, entity_type: concept, home: gsp.sci.0028, label: "Yoga and Naturopathy", aliases: ["International Day of Yoga", "Naturopathy"], description: "Yoga, nature cure and International Day of Yoga (21 June).", also_in: [gsp.gkn.0022]}
+- {id: ent.ins.5301, level: 5, entity_type: institution, home: gsp.sci.0028, label: "Ministry of AYUSH", aliases: ["AYUSH Ministry"], description: "Ministry set up in 2014 for traditional systems of medicine."}
+- {id: ent.ins.5302, level: 5, entity_type: institution, home: gsp.sci.0028, label: "WHO Global Centre for Traditional Medicine", description: "WHO centre at Jamnagar, Gujarat, foundation laid in 2022."}
+- {id: ent.con.5338, level: 5, entity_type: concept, home: gsp.sci.0028, label: "Allopathy", description: "Modern evidence-based medicine."}
+- {id: ent.scm.5301, level: 5, entity_type: scheme, home: gsp.sci.0029, label: "National Health Mission", aliases: ["NRHM", "NUHM"], description: "Umbrella mission of NRHM (2005) and NUHM (2013)."}
+- {id: ent.scm.5302, level: 5, entity_type: scheme, home: gsp.sci.0029, label: "National TB Elimination Programme", aliases: ["NTEP", "RNTCP", "Nikshay"], description: "Programme to end TB; India targeted 2025, ahead of the SDG year 2030."}
+- {id: ent.scm.5303, level: 5, entity_type: scheme, home: gsp.sci.0029, label: "National AIDS Control Programme", aliases: ["NACO", "NACP"], description: "Programme run by NACO since 1992."}
+- {id: ent.scm.5304, level: 5, entity_type: scheme, home: gsp.sci.0029, label: "Universal Immunisation Programme", aliases: ["UIP", "Mission Indradhanush"], description: "Free vaccination for children and pregnant women, from 1985."}
+- {id: ent.scm.5305, level: 5, entity_type: scheme, home: gsp.sci.0029, label: "Pulse Polio Programme", aliases: ["Polio-Free India"], description: "Oral polio drive from 1995; WHO certified India polio-free in 2014."}
+- {id: ent.scm.5306, level: 5, entity_type: scheme, home: gsp.sci.0029, label: "National Vector Borne Disease Control Programme", aliases: ["NVBDCP"], description: "Programme against malaria, dengue, kala-azar, filariasis and JE."}
+- {id: ent.scm.5307, level: 5, entity_type: scheme, home: gsp.sci.0029, label: "Ayushman Bharat", aliases: ["PM-JAY", "Ayushman Arogya Mandir"], description: "Health insurance (PM-JAY) and Ayushman Arogya Mandirs (health and wellness centres), from 2018.", also_in: [gsp.soc.0040]}
+- {id: ent.con.5339, level: 5, entity_type: concept, home: gsp.sci.0029, label: "Preventive and Social Medicine", aliases: ["PSM", "Community Medicine"], description: "Community medicine; prevention, sanitation and public health."}
+- {id: ent.scm.5308, level: 5, entity_type: scheme, home: gsp.sci.0029, label: "Anaemia Mukt Bharat", description: "Strategy to reduce anaemia, from 2018."}
+- {id: ent.evt.5301, level: 5, entity_type: event, home: gsp.sci.0029, label: "Elimination Milestones", description: "Smallpox (1977), polio (2014), yaws (2016) and maternal and neonatal tetanus (2015) eliminated in India."}

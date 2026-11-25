@@ -1,0 +1,55 @@
+# Entities for Science & Technology – Physics. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.5001, level: 5, entity_type: concept, home: gsp.sci.0003, label: "SI Base Units", description: "Seven base units: metre, kilogram, second, ampere, kelvin, mole and candela; redefined by constants in 2019."}
+- {id: ent.con.5002, level: 5, entity_type: concept, home: gsp.sci.0003, label: "Scalar and Vector Quantities", description: "Quantities with magnitude only versus magnitude and direction."}
+- {id: ent.con.5003, level: 5, entity_type: concept, home: gsp.sci.0003, label: "Measuring Instruments", aliases: ["Barometer", "Lactometer"], description: "Instruments such as the barometer, hygrometer, ammeter, lactometer and seismograph."}
+- {id: ent.con.5004, level: 5, entity_type: concept, home: gsp.sci.0003, label: "Light Year and Astronomical Unit", aliases: ["Parsec"], description: "Units of astronomical distance; a light year is the distance light travels in a year."}
+- {id: ent.con.5005, level: 5, entity_type: concept, home: gsp.sci.0004, label: "Newton's Laws of Motion", aliases: ["Inertia"], description: "Inertia, force equals mass times acceleration, and action–reaction."}
+- {id: ent.con.5006, level: 5, entity_type: concept, home: gsp.sci.0004, label: "Law of Gravitation", aliases: ["Acceleration due to Gravity"], description: "Newton's universal law; g is about 9.8 m/s² at Earth's surface."}
+- {id: ent.con.5007, level: 5, entity_type: concept, home: gsp.sci.0004, label: "Escape and Orbital Velocity", aliases: ["Escape Velocity"], description: "Escape velocity from Earth is about 11.2 km/s."}
+- {id: ent.con.5008, level: 5, entity_type: concept, home: gsp.sci.0004, label: "Work, Energy and Power", aliases: ["Kinetic Energy", "Potential Energy"], description: "Work done, kinetic and potential energy, conservation of energy and power."}
+- {id: ent.con.5009, level: 5, entity_type: concept, home: gsp.sci.0004, label: "Momentum and Collisions", description: "Conservation of linear momentum; the principle behind rockets."}
+- {id: ent.con.5010, level: 5, entity_type: concept, home: gsp.sci.0004, label: "Circular Motion", aliases: ["Centripetal Force"], description: "Centripetal and centrifugal forces."}
+- {id: ent.con.5011, level: 5, entity_type: concept, home: gsp.sci.0004, label: "Pressure and Buoyancy", aliases: ["Archimedes' Principle", "Pascal's Law"], description: "Pascal's law, Archimedes' principle and flotation."}
+- {id: ent.con.5012, level: 5, entity_type: concept, home: gsp.sci.0004, label: "Surface Tension and Viscosity", aliases: ["Capillarity"], description: "Properties of liquids; capillary action."}
+- {id: ent.con.5013, level: 5, entity_type: concept, home: gsp.sci.0004, label: "Bernoulli's Principle", description: "Faster-moving fluids exert less pressure; basis of aircraft lift."}
+- {id: ent.con.5014, level: 5, entity_type: concept, home: gsp.sci.0004, label: "Elasticity", aliases: ["Hooke's Law"], description: "Hooke's law and the elastic behaviour of solids."}
+- {id: ent.con.5051, level: 5, entity_type: concept, home: gsp.sci.0004, label: "Simple Machines and Levers", aliases: ["Levers", "Mechanical Advantage"], description: "Three classes of levers, pulleys, inclined planes and mechanical advantage."}
+- {id: ent.con.5015, level: 5, entity_type: concept, home: gsp.sci.0005, label: "Temperature Scales", aliases: ["Kelvin Scale"], description: "Celsius, Fahrenheit and Kelvin; −40° is the same on Celsius and Fahrenheit."}
+- {id: ent.con.5016, level: 5, entity_type: concept, home: gsp.sci.0005, label: "Modes of Heat Transfer", aliases: ["Conduction", "Convection"], description: "Conduction, convection and radiation."}
+- {id: ent.con.5017, level: 5, entity_type: concept, home: gsp.sci.0005, label: "Specific and Latent Heat", aliases: ["Latent Heat"], description: "Heat to raise temperature versus heat to change state."}
+- {id: ent.con.5018, level: 5, entity_type: concept, home: gsp.sci.0005, label: "Laws of Thermodynamics", aliases: ["Entropy"], description: "Energy conservation, entropy and absolute zero."}
+- {id: ent.con.5019, level: 5, entity_type: concept, home: gsp.sci.0005, label: "Anomalous Expansion of Water", description: "Water is densest at 4 °C."}
+- {id: ent.con.5020, level: 5, entity_type: concept, home: gsp.sci.0005, label: "Thermal Expansion", description: "Expansion of solids, liquids and gases on heating."}
+- {id: ent.con.5021, level: 5, entity_type: concept, home: gsp.sci.0006, label: "Longitudinal and Transverse Waves", description: "Sound waves are longitudinal; light waves are transverse."}
+- {id: ent.con.5022, level: 5, entity_type: concept, home: gsp.sci.0006, label: "Speed of Sound", description: "About 343 m/s in air at 20 °C; faster in liquids and solids; cannot travel in a vacuum."}
+- {id: ent.con.5023, level: 5, entity_type: concept, home: gsp.sci.0006, label: "Infrasound and Ultrasound", aliases: ["Ultrasound", "SONAR"], description: "Sound below 20 Hz and above 20 kHz; ultrasound is used in sonography and SONAR."}
+- {id: ent.con.5024, level: 5, entity_type: concept, home: gsp.sci.0006, label: "Doppler Effect", description: "Change in observed frequency due to relative motion of source and observer."}
+- {id: ent.con.5025, level: 5, entity_type: concept, home: gsp.sci.0006, label: "Echo and Resonance", aliases: ["Echo", "Resonance"], description: "Reflected sound and forced vibration at natural frequency."}
+- {id: ent.con.5026, level: 5, entity_type: concept, home: gsp.sci.0006, label: "Decibel", description: "Unit of sound intensity level."}
+- {id: ent.con.5027, level: 5, entity_type: concept, home: gsp.sci.0007, label: "Reflection and Mirrors", aliases: ["Concave Mirror", "Convex Mirror"], description: "Laws of reflection; plane, concave and convex mirrors."}
+- {id: ent.con.5028, level: 5, entity_type: concept, home: gsp.sci.0007, label: "Refraction and Lenses", aliases: ["Refraction", "Convex Lens"], description: "Bending of light; convex and concave lenses."}
+- {id: ent.con.5029, level: 5, entity_type: concept, home: gsp.sci.0007, label: "Total Internal Reflection", aliases: ["Optical Fibre", "Mirage"], description: "Basis of optical fibres, mirages and the sparkle of diamonds."}
+- {id: ent.con.5030, level: 5, entity_type: concept, home: gsp.sci.0007, label: "Dispersion and Scattering", aliases: ["Rayleigh Scattering", "Rainbow"], description: "Splitting of white light into colours and scattering that makes the sky blue."}
+- {id: ent.con.5031, level: 5, entity_type: concept, home: gsp.sci.0007, label: "Human Eye and its Defects", aliases: ["Myopia", "Hypermetropia"], description: "Myopia, hypermetropia, presbyopia and astigmatism and their correction."}
+- {id: ent.con.5032, level: 5, entity_type: concept, home: gsp.sci.0007, label: "Optical Instruments", description: "Microscope, telescope, camera and periscope."}
+- {id: ent.con.5033, level: 5, entity_type: concept, home: gsp.sci.0007, label: "Interference, Diffraction and Polarisation", aliases: ["Polarisation"], description: "Wave properties of light."}
+- {id: ent.con.5034, level: 5, entity_type: concept, home: gsp.sci.0007, label: "Raman Effect", aliases: ["Raman Scattering"], description: "Scattering of light with change of wavelength, discovered by C.V. Raman in 1928."}
+- {id: ent.con.5035, level: 5, entity_type: concept, home: gsp.sci.0008, label: "Ohm's Law and Resistance", aliases: ["Ohm's Law"], description: "Voltage equals current times resistance; series and parallel circuits."}
+- {id: ent.con.5036, level: 5, entity_type: concept, home: gsp.sci.0008, label: "Electric Current and Power", aliases: ["Kilowatt-hour"], description: "Ampere, volt, watt and the kilowatt-hour (unit)."}
+- {id: ent.con.5037, level: 5, entity_type: concept, home: gsp.sci.0008, label: "AC and DC", description: "Alternating and direct current; India's supply is 230 V at 50 Hz."}
+- {id: ent.con.5038, level: 5, entity_type: concept, home: gsp.sci.0008, label: "Electromagnetic Induction", aliases: ["Transformer", "Electric Generator"], description: "Faraday's law; basis of generators and transformers."}
+- {id: ent.con.5039, level: 5, entity_type: concept, home: gsp.sci.0008, label: "Magnetism and Earth's Magnetic Field", description: "Magnets, magnetic poles and the compass."}
+- {id: ent.con.5040, level: 5, entity_type: concept, home: gsp.sci.0008, label: "Conductors, Insulators and Superconductors", description: "Materials by how easily they conduct electricity."}
+- {id: ent.con.5041, level: 5, entity_type: concept, home: gsp.sci.0008, label: "Electrical Safety Devices", aliases: ["Fuse", "MCB"], description: "Fuses, MCBs and earthing."}
+- {id: ent.con.5042, level: 5, entity_type: concept, home: gsp.sci.0008, label: "Static Electricity", description: "Charges at rest; lightning and lightning conductors."}
+- {id: ent.con.5043, level: 5, entity_type: concept, home: gsp.sci.0009, label: "Electromagnetic Spectrum", aliases: ["Infrared", "Ultraviolet Rays"], description: "Radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays."}
+- {id: ent.con.5044, level: 5, entity_type: concept, home: gsp.sci.0009, label: "Radioactivity", aliases: ["Half-Life", "Gamma Rays"], description: "Alpha, beta and gamma radiation; half-life; discovered by Becquerel."}
+- {id: ent.con.5045, level: 5, entity_type: concept, home: gsp.sci.0009, label: "X-Rays", description: "High-energy radiation discovered by Röntgen in 1895; used in imaging."}
+- {id: ent.con.5046, level: 5, entity_type: concept, home: gsp.sci.0009, label: "Photoelectric Effect", description: "Emission of electrons by light; explained by Einstein (Nobel 1921)."}
+- {id: ent.con.5047, level: 5, entity_type: concept, home: gsp.sci.0009, label: "Semiconductors and Diodes", aliases: ["Transistor", "LED"], description: "Materials such as silicon; p–n junctions, diodes, transistors and LEDs.", also_in: [gsp.cmp.0003]}
+- {id: ent.con.5048, level: 5, entity_type: concept, home: gsp.sci.0009, label: "Theory of Relativity", aliases: ["E = mc²"], description: "Einstein's special (1905) and general (1915) relativity; E = mc²."}
+- {id: ent.con.5049, level: 5, entity_type: concept, home: gsp.sci.0009, label: "Lasers", aliases: ["LASER"], description: "Light amplification by stimulated emission of radiation."}
+- {id: ent.con.5050, level: 5, entity_type: concept, home: gsp.sci.0009, label: "Elementary Particles", aliases: ["Higgs Boson", "Quarks"], description: "Electrons, protons, neutrons, quarks and the Higgs boson."}

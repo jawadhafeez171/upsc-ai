@@ -1,0 +1,102 @@
+# FROZEN 2026-11-24: IDs are permanent. Edit this YAML directly; do not regenerate. New nodes take the next free serial.
+# GS Mains map: GS Paper III (code thr). Level 2 = official UPSC syllabus line (verbatim; PDF split-word artefacts
+# repaired and to be checked against the printed notification). Themes link to Prelims topics as evidence.
+# KAS Mains tags are added on matching lines; Karnataka-only themes carry KAS tags only.
+map: gsm
+subject: thr
+nodes:
+
+- id: gsm.thr.0001
+  level: 1
+  kind: paper
+  label: "GS Paper III"
+  aliases: ["GS3", "General Studies III", "Paper-IV"]
+  syllabus_text: "General Studies-III : Technology, Economic Development, Bio diversity, Environment, Security and Disaster Management."
+  description: "Technology, Economic Development, Bio diversity, Environment, Security and Disaster Management."
+  exam_tags: {set: [upsc.cse.mains.gs3]}
+  sources: ["upsc-cse-syllabus: Civil Services (Main) Examination"]
+  status: approved
+
+- {id: gsm.thr.0002, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Planning, Resources, Growth, Development & Employment", official_no: "GS3.1", syllabus_text: "Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment.", description: "Official syllabus line GS3.1.", exam_tags: {add: [kpsc.kas.mains.gs1]}, status: approved}
+- {id: gsm.thr.0003, level: 3, kind: theme, home: gsm.thr.0002, label: "Planning in India", description: "Five-year plans, NITI Aayog and decentralised planning.", links: [{rel: evidence_for, to: gsp.eco.0009}], status: approved}
+- {id: gsm.thr.0004, level: 3, kind: theme, home: gsm.thr.0002, label: "Growth, Development & Employment", description: "National income, growth versus development, and unemployment.", links: [{rel: evidence_for, to: gsp.eco.0002}], status: approved}
+- {id: gsm.thr.0005, level: 3, kind: theme, home: gsm.thr.0002, label: "Mobilisation of Resources", description: "Savings, investment, taxation and borrowing.", links: [{rel: evidence_for, to: gsp.eco.0015}, {rel: evidence_for, to: gsp.eco.0027}], status: approved}
+- {id: gsm.thr.0006, level: 3, kind: theme, home: gsm.thr.0002, label: "Economy of Karnataka & Rural Development", description: "Karnataka's economy, planning and rural development (KAS GS1 Section III).", links: [{rel: evidence_for, to: gsp.eco.0074}, {rel: evidence_for, to: gsp.eco.0068}], exam_tags: {set: [kpsc.kas.mains.gs1]}, status: approved}
+
+- {id: gsm.thr.0007, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Inclusive Growth", official_no: "GS3.2", syllabus_text: "Inclusive growth and issues arising from it.", description: "Official syllabus line GS3.2.", exam_tags: {add: [kpsc.kas.mains.gs1]}, status: approved}
+- {id: gsm.thr.0008, level: 3, kind: theme, home: gsm.thr.0007, label: "Inclusive Growth & Inequality", description: "Regional, social and gender gaps in growth.", links: [{rel: evidence_for, to: gsp.eco.0015}, {rel: evidence_for, to: gsp.eco.0016}], status: approved}
+
+- {id: gsm.thr.0009, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Government Budgeting", official_no: "GS3.3", syllabus_text: "Government Budgeting.", description: "Official syllabus line GS3.3.", exam_tags: {add: [kpsc.kas.mains.gs1]}, status: approved}
+- {id: gsm.thr.0010, level: 3, kind: theme, home: gsm.thr.0009, label: "Union Budget, Deficits & Fiscal Policy", description: "Budget, deficits, FRBM and taxation.", links: [{rel: evidence_for, to: gsp.eco.0027}, {rel: evidence_for, to: gsp.pol.0065}], status: approved}
+
+- {id: gsm.thr.0011, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Crops, Irrigation & Agricultural Marketing", official_no: "GS3.4", syllabus_text: "Major crops—cropping patterns in various parts of the country, – different types of irrigation and irrigation systems –storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers", description: "Official syllabus line GS3.4.", exam_tags: {add: [kpsc.kas.mains.gs1]}, status: approved}
+- {id: gsm.thr.0012, level: 3, kind: theme, home: gsm.thr.0011, label: "Cropping Patterns", description: "Major crops and cropping seasons across India.", links: [{rel: evidence_for, to: gsp.geo.0058}, {rel: evidence_for, to: gsp.eco.0036}], status: approved}
+- {id: gsm.thr.0013, level: 3, kind: theme, home: gsm.thr.0011, label: "Irrigation Systems", description: "Types of irrigation and water use.", links: [{rel: evidence_for, to: gsp.eco.0039}, {rel: evidence_for, to: gsp.geo.0060}], status: approved}
+- {id: gsm.thr.0014, level: 3, kind: theme, home: gsm.thr.0011, label: "Storage, Transport & Marketing", description: "Warehousing, APMCs, e-NAM and marketing constraints.", links: [{rel: evidence_for, to: gsp.eco.0041}], status: approved}
+- {id: gsm.thr.0015, level: 3, kind: theme, home: gsm.thr.0011, label: "E-Technology for Farmers", description: "Digital agriculture and precision farming.", links: [{rel: evidence_for, to: gsp.eco.0038}, {rel: evidence_for, to: gsp.sci.0073}], status: approved}
+- {id: gsm.thr.0016, level: 3, kind: theme, home: gsm.thr.0011, label: "Agricultural Science & Horticulture", description: "Crop science, horticulture, sericulture and agricultural research (KAS GS3 Section II).", links: [{rel: evidence_for, to: gsp.sci.0068}], exam_tags: {set: [kpsc.kas.mains.gs3]}, status: approved}
+
+- {id: gsm.thr.0017, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Farm Subsidies, MSP, PDS & Food Security", official_no: "GS3.5", syllabus_text: "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System- objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.", description: "Official syllabus line GS3.5.", exam_tags: {add: [kpsc.kas.mains.gs1]}, status: approved}
+- {id: gsm.thr.0018, level: 3, kind: theme, home: gsm.thr.0017, label: "Farm Subsidies & MSP", description: "Input subsidies, income support and minimum support prices.", links: [{rel: evidence_for, to: gsp.eco.0034}, {rel: evidence_for, to: gsp.eco.0040}, {rel: evidence_for, to: gsp.eco.0041}], status: approved}
+- {id: gsm.thr.0019, level: 3, kind: theme, home: gsm.thr.0017, label: "PDS, Buffer Stocks & Food Security", description: "Public distribution, buffer norms and the food security law.", links: [{rel: evidence_for, to: gsp.eco.0042}], status: approved}
+- {id: gsm.thr.0020, level: 3, kind: theme, home: gsm.thr.0017, label: "Technology Missions & Animal Rearing", description: "Technology missions and the economics of livestock.", links: [{rel: evidence_for, to: gsp.eco.0043}, {rel: evidence_for, to: gsp.sci.0072}], status: approved}
+
+- {id: gsm.thr.0021, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Food Processing Industries", official_no: "GS3.6", syllabus_text: "Food processing and related industries in India- scope and significance, location, upstream and downstream requirements, supply chain management.", description: "Official syllabus line GS3.6.", exam_tags: {add: [kpsc.kas.mains.gs1]}, status: approved}
+- {id: gsm.thr.0022, level: 3, kind: theme, home: gsm.thr.0021, label: "Food Processing & Supply Chains", description: "Scope, location and supply chain of food processing.", links: [{rel: evidence_for, to: gsp.eco.0044}, {rel: evidence_for, to: gsp.sci.0073}], status: approved}
+
+- {id: gsm.thr.0023, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Land Reforms in India", official_no: "GS3.7", syllabus_text: "Land reforms in India.", description: "Official syllabus line GS3.7.", exam_tags: {add: [kpsc.kas.mains.gs1]}, status: approved}
+- {id: gsm.thr.0024, level: 3, kind: theme, home: gsm.thr.0023, label: "Land Reforms", description: "Abolition of intermediaries, tenancy reform, ceilings and land records.", links: [{rel: evidence_for, to: gsp.eco.0037}, {rel: evidence_for, to: gsp.his.0158}], status: approved}
+
+- {id: gsm.thr.0025, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Liberalisation & Industrial Policy", official_no: "GS3.8", syllabus_text: "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.", description: "Official syllabus line GS3.8.", exam_tags: {add: [kpsc.kas.mains.gs1]}, status: approved}
+- {id: gsm.thr.0026, level: 3, kind: theme, home: gsm.thr.0025, label: "Liberalisation and Its Effects", description: "The 1991 reforms and their effects.", links: [{rel: evidence_for, to: gsp.eco.0014}], status: approved}
+- {id: gsm.thr.0027, level: 3, kind: theme, home: gsm.thr.0025, label: "Industrial Policy & Industrial Growth", description: "Changes in industrial policy, manufacturing and MSMEs.", links: [{rel: evidence_for, to: gsp.eco.0045}], status: approved}
+
+- {id: gsm.thr.0028, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Infrastructure: Energy, Ports, Roads, Airports, Railways", official_no: "GS3.9", syllabus_text: "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.", description: "Official syllabus line GS3.9.", exam_tags: {add: [kpsc.kas.mains.gs1]}, status: approved}
+- {id: gsm.thr.0029, level: 3, kind: theme, home: gsm.thr.0028, label: "Transport Infrastructure", description: "Roads, railways, ports, airports and logistics.", links: [{rel: evidence_for, to: gsp.eco.0053}], status: approved}
+- {id: gsm.thr.0030, level: 3, kind: theme, home: gsm.thr.0028, label: "Energy Infrastructure", description: "Power sector and energy security.", links: [{rel: evidence_for, to: gsp.eco.0054}, {rel: evidence_for, to: gsp.sci.0063}], status: approved}
+- {id: gsm.thr.0031, level: 3, kind: theme, home: gsm.thr.0028, label: "Energy Resources & Renewables", description: "Hydel, thermal, nuclear and renewable energy, incentives and investment (KAS GS3 Section I).", links: [{rel: evidence_for, to: gsp.sci.0064}, {rel: evidence_for, to: gsp.geo.0062}], exam_tags: {set: [kpsc.kas.mains.gs3]}, status: approved}
+
+- {id: gsm.thr.0032, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Investment Models", official_no: "GS3.10", syllabus_text: "Investment models.", description: "Official syllabus line GS3.10.", exam_tags: {add: [kpsc.kas.mains.gs1]}, status: approved}
+- {id: gsm.thr.0033, level: 3, kind: theme, home: gsm.thr.0032, label: "PPP & Infrastructure Finance", description: "PPP models and infrastructure financing.", links: [{rel: evidence_for, to: gsp.eco.0056}], status: approved}
+
+- {id: gsm.thr.0034, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Science & Technology in Everyday Life", official_no: "GS3.11", syllabus_text: "Science and Technology- developments and their applications and effects in everyday life", description: "Official syllabus line GS3.11.", exam_tags: {add: [kpsc.kas.mains.gs3]}, status: approved}
+- {id: gsm.thr.0035, level: 3, kind: theme, home: gsm.thr.0034, label: "S&T Developments & Their Applications", description: "Uses of science and technology in daily life and development.", links: [{rel: evidence_for, to: gsp.sci.0079}, {rel: evidence_for, to: gsp.sci.0049}], status: approved}
+- {id: gsm.thr.0036, level: 3, kind: theme, home: gsm.thr.0034, label: "Natural Sciences & Health (KAS)", description: "Plants, animals, microbes and human health (KAS GS3 Section II).", links: [{rel: evidence_for, to: gsp.sci.0017}, {rel: evidence_for, to: gsp.sci.0023}], exam_tags: {set: [kpsc.kas.mains.gs3]}, status: approved}
+
+- {id: gsm.thr.0037, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Achievements of Indians in S&T; Indigenisation", official_no: "GS3.12", syllabus_text: "Achievements of Indians in science & technology; indigenization of technology and developing new technology.", description: "Official syllabus line GS3.12.", exam_tags: {add: [kpsc.kas.mains.gs3]}, status: approved}
+- {id: gsm.thr.0038, level: 3, kind: theme, home: gsm.thr.0037, label: "Achievements of Indians in S&T", description: "Indian scientists and institutions.", links: [{rel: evidence_for, to: gsp.sci.0075}], status: approved}
+- {id: gsm.thr.0039, level: 3, kind: theme, home: gsm.thr.0037, label: "Indigenisation of Technology", description: "Self-reliance in defence, space and electronics.", links: [{rel: evidence_for, to: gsp.sci.0043}, {rel: evidence_for, to: gsp.sci.0053}], status: approved}
+
+- {id: gsm.thr.0040, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "IT, Space, Computers, Robotics, Nano, Bio & IPR", official_no: "GS3.13", syllabus_text: "Awareness in the fields of IT, Space, Computers, robotics, nano-technology, bio-technology and issues relating to intellectual property rights.", description: "Official syllabus line GS3.13.", exam_tags: {add: [kpsc.kas.mains.gs3]}, status: approved}
+- {id: gsm.thr.0041, level: 3, kind: theme, home: gsm.thr.0040, label: "IT, Computers & Robotics", description: "ICT, AI and robotics.", links: [{rel: evidence_for, to: gsp.sci.0049}, {rel: evidence_for, to: gsp.cmp.0002}], status: approved}
+- {id: gsm.thr.0042, level: 3, kind: theme, home: gsm.thr.0040, label: "Space Technology", description: "India's space programme and applications.", links: [{rel: evidence_for, to: gsp.sci.0030}], status: approved}
+- {id: gsm.thr.0043, level: 3, kind: theme, home: gsm.thr.0040, label: "Nanotechnology & Biotechnology", description: "Nanotech and biotech and their applications.", links: [{rel: evidence_for, to: gsp.sci.0067}, {rel: evidence_for, to: gsp.sci.0056}], status: approved}
+- {id: gsm.thr.0044, level: 3, kind: theme, home: gsm.thr.0040, label: "Intellectual Property Rights", description: "Patents and protection of traditional knowledge.", links: [{rel: evidence_for, to: gsp.sci.0080}, {rel: evidence_for, to: gsp.eco.0051}], status: approved}
+
+- {id: gsm.thr.0045, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Conservation, Pollution & EIA", official_no: "GS3.14", syllabus_text: "Conservation, environmental pollution and degradation, environmental impact assessment", description: "Official syllabus line GS3.14.", exam_tags: {add: [kpsc.kas.mains.gs3]}, status: approved}
+- {id: gsm.thr.0046, level: 3, kind: theme, home: gsm.thr.0045, label: "Conservation of Biodiversity", description: "Protected areas and species conservation.", links: [{rel: evidence_for, to: gsp.env.0007}], status: approved}
+- {id: gsm.thr.0047, level: 3, kind: theme, home: gsm.thr.0045, label: "Environmental Pollution & Degradation", description: "Air, water and land pollution and waste.", links: [{rel: evidence_for, to: gsp.env.0014}], status: approved}
+- {id: gsm.thr.0048, level: 3, kind: theme, home: gsm.thr.0045, label: "Environmental Impact Assessment", description: "EIA and environmental clearances.", links: [{rel: evidence_for, to: gsp.env.0028}], status: approved}
+- {id: gsm.thr.0049, level: 3, kind: theme, home: gsm.thr.0045, label: "Climate Change", description: "Climate science, negotiations and India's climate action.", links: [{rel: evidence_for, to: gsp.env.0020}], status: approved}
+- {id: gsm.thr.0050, level: 3, kind: theme, home: gsm.thr.0045, label: "Environment of Karnataka", description: "Western Ghats, wildlife and environmental issues in Karnataka.", links: [{rel: evidence_for, to: gsp.env.0037}], exam_tags: {set: [kpsc.kas.mains.gs3]}, status: approved}
+
+- {id: gsm.thr.0051, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Disaster & Disaster Management", official_no: "GS3.15", syllabus_text: "Disaster and disaster management.", description: "Official syllabus line GS3.15.", exam_tags: {add: [kpsc.kas.mains.gs3]}, status: approved}
+- {id: gsm.thr.0052, level: 3, kind: theme, home: gsm.thr.0051, label: "Disaster Management in India", description: "Hazards, the DM framework and global frameworks.", links: [{rel: evidence_for, to: gsp.env.0031}], status: approved}
+
+- {id: gsm.thr.0053, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Development and Spread of Extremism", official_no: "GS3.16", syllabus_text: "Linkages between development and spread of extremism.", description: "Official syllabus line GS3.16.", exam_tags: {add: [kpsc.kas.mains.gs1]}, status: approved}
+- {id: gsm.thr.0054, level: 3, kind: theme, home: gsm.thr.0053, label: "Development–Extremism Linkages", description: "Left Wing Extremism and the security-and-development approach.", links: [{rel: evidence_for, to: gsp.sec.0009}, {rel: evidence_for, to: gsp.sec.0003}], status: approved}
+
+- {id: gsm.thr.0055, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "External State & Non-State Actors", official_no: "GS3.17", syllabus_text: "Role of external state and non-state actors in creating challenges to internal security.", description: "Official syllabus line GS3.17.", status: approved}
+- {id: gsm.thr.0056, level: 3, kind: theme, home: gsm.thr.0055, label: "Cross-Border Terrorism & Insurgency", description: "Terrorism, insurgency and radicalisation backed from abroad.", links: [{rel: evidence_for, to: gsp.sec.0007}], status: approved}
+
+- {id: gsm.thr.0057, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Communication Networks, Cyber Security & Money Laundering", official_no: "GS3.18", syllabus_text: "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention", description: "Official syllabus line GS3.18.", status: approved}
+- {id: gsm.thr.0058, level: 3, kind: theme, home: gsm.thr.0057, label: "Cyber Security & Social Media", description: "Cyber threats, fake news and information warfare.", links: [{rel: evidence_for, to: gsp.sec.0018}], status: approved}
+- {id: gsm.thr.0059, level: 3, kind: theme, home: gsm.thr.0057, label: "Money Laundering & Its Prevention", description: "PMLA, FATF and terror financing.", links: [{rel: evidence_for, to: gsp.sec.0023}], status: approved}
+
+- {id: gsm.thr.0060, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Border Areas & Organised Crime–Terrorism Links", official_no: "GS3.19", syllabus_text: "Security challenges and their management in border areas; – linkages of organized crime with terrorism", description: "Official syllabus line GS3.19.", status: approved}
+- {id: gsm.thr.0061, level: 3, kind: theme, home: gsm.thr.0060, label: "Border Management", description: "Guarding and development of land and coastal borders.", links: [{rel: evidence_for, to: gsp.sec.0013}], status: approved}
+- {id: gsm.thr.0062, level: 3, kind: theme, home: gsm.thr.0060, label: "Organised Crime & Terrorism", description: "Drugs, smuggling, fake currency and the crime–terror nexus.", links: [{rel: evidence_for, to: gsp.sec.0022}], status: approved}
+
+- {id: gsm.thr.0063, level: 2, kind: syllabus_line, home: gsm.thr.0001, label: "Security Forces & Agencies", official_no: "GS3.20", syllabus_text: "Various Security forces and agencies and their mandate", description: "Official syllabus line GS3.20.", status: approved}
+- {id: gsm.thr.0064, level: 3, kind: theme, home: gsm.thr.0063, label: "Mandates of Forces & Agencies", description: "Armed forces, CAPFs and intelligence agencies.", links: [{rel: evidence_for, to: gsp.sec.0002}], status: approved}
+

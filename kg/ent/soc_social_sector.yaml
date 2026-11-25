@@ -1,0 +1,26 @@
+# Entities for Society & Social Justice – Social Sector: Education, Health & Hunger. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.txt.9801, level: 5, entity_type: text, home: gsp.soc.0039, label: "National Education Policy 2020", aliases: ["NEP 2020", "5+3+3+4"], description: "Policy with a 5+3+3+4 school structure, multidisciplinary higher education and mother-tongue teaching."}
+- {id: ent.txt.9802, level: 5, entity_type: text, home: gsp.soc.0039, label: "Earlier Education Policies", aliases: ["Kothari Commission", "NPE 1986"], description: "Kothari Commission (1964–66), NPE 1968 and NPE 1986."}
+- {id: ent.scm.9801, level: 5, entity_type: scheme, home: gsp.soc.0039, label: "Samagra Shiksha", description: "Integrated school education scheme, from 2018."}
+- {id: ent.scm.9802, level: 5, entity_type: scheme, home: gsp.soc.0039, label: "PM SHRI Schools", description: "Model schools under NEP 2020."}
+- {id: ent.scm.9803, level: 5, entity_type: scheme, home: gsp.soc.0039, label: "NIPUN Bharat", description: "Mission for foundational literacy and numeracy by 2026–27."}
+- {id: ent.rep.9801, level: 5, entity_type: report, home: gsp.soc.0039, label: "ASER and UDISE+", aliases: ["ASER", "UDISE+"], description: "Surveys of learning levels (ASER, by Pratham) and school data (UDISE+)."}
+- {id: ent.con.9801, level: 5, entity_type: concept, home: gsp.soc.0039, label: "Gross Enrolment Ratio", aliases: ["GER"], description: "Share of an age group enrolled in education; NEP target of 50% in higher education by 2035."}
+- {id: ent.ins.9801, level: 5, entity_type: institution, home: gsp.soc.0039, label: "Higher Education Regulators", aliases: ["UGC", "AICTE", "HECI"], description: "UGC, AICTE and NCTE; the VBSA Bill, 2025 proposes one regulator in their place."}
+- {id: ent.con.9802, level: 5, entity_type: concept, home: gsp.soc.0039, label: "India as an Education Hub", description: "Foreign students in India and Indian campuses abroad."}
+- {id: ent.txt.9803, level: 5, entity_type: text, home: gsp.soc.0040, label: "National Health Policy 2017", aliases: ["NHP 2017"], description: "Aims at universal health coverage and public spending of 2.5% of GDP by 2025."}
+- {id: ent.con.9803, level: 5, entity_type: concept, home: gsp.soc.0040, label: "Health Indicators", aliases: ["IMR", "MMR", "Infant Mortality Rate", "Maternal Mortality Ratio"], description: "IMR, MMR, life expectancy and under-five mortality."}
+- {id: ent.con.9804, level: 5, entity_type: concept, home: gsp.soc.0040, label: "Out-of-Pocket Health Spending", aliases: ["OOPE"], description: "Share of health costs paid by households."}
+- {id: ent.scm.9804, level: 5, entity_type: scheme, home: gsp.soc.0040, label: "Ayushman Bharat Digital Mission", aliases: ["ABHA", "ABDM"], description: "Digital health IDs (ABHA) and health records, from 2021."}
+- {id: ent.ins.9802, level: 5, entity_type: institution, home: gsp.soc.0040, label: "National Medical Commission", aliases: ["NMC"], description: "Regulator of medical education, replacing the MCI in 2020."}
+- {id: ent.con.9805, level: 5, entity_type: concept, home: gsp.soc.0040, label: "Mental Health", aliases: ["Mental Healthcare Act", "Tele-MANAS"], description: "Mental Healthcare Act, 2017 and Tele-MANAS."}
+- {id: ent.con.9806, level: 5, entity_type: concept, home: gsp.soc.0041, label: "Stunting, Wasting and Underweight", aliases: ["Stunting", "Wasting"], description: "Measures of child undernutrition from NFHS."}
+- {id: ent.con.9807, level: 5, entity_type: concept, home: gsp.soc.0041, label: "Anaemia among Women and Children", description: "Very common among women and children in India."}
+- {id: ent.con.9808, level: 5, entity_type: concept, home: gsp.soc.0041, label: "Double Burden of Malnutrition", aliases: ["Obesity"], description: "Undernutrition and obesity together."}
+- {id: ent.con.9809, level: 5, entity_type: concept, home: gsp.soc.0041, label: "Hidden Hunger", description: "Micronutrient deficiency."}
+- {id: ent.con.9813, level: 5, entity_type: concept, home: gsp.soc.0042, label: "Social Security Coverage in India", description: "Share of people covered by pensions, insurance and social assistance; rose sharply in ILO estimates after 2020."}
+- {id: ent.con.9811, level: 5, entity_type: concept, home: gsp.soc.0042, label: "Universal Social Protection", description: "Floors of income, health and pension support for all."}
+- {id: ent.con.9812, level: 5, entity_type: concept, home: gsp.soc.0042, label: "Targeting and Exclusion Errors", description: "Problems of identifying the right beneficiaries."}

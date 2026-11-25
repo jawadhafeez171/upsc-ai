@@ -1,0 +1,42 @@
+# Entities for Geography – World Regions & Karnataka. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.2401, level: 5, entity_type: concept, home: gsp.geo.0068, label: "Tibetan Plateau", description: "Highest plateau in the world."}
+- {id: ent.con.2402, level: 5, entity_type: concept, home: gsp.geo.0068, label: "Gobi Desert", description: "Cold desert of Mongolia and China."}
+- {id: ent.con.2403, level: 5, entity_type: concept, home: gsp.geo.0068, label: "Mesopotamia", description: "Land between the Tigris and Euphrates."}
+- {id: ent.con.2404, level: 5, entity_type: concept, home: gsp.geo.0069, label: "Great Rift Valley", description: "Rift system of East Africa."}
+- {id: ent.con.2405, level: 5, entity_type: concept, home: gsp.geo.0069, label: "Kalahari Desert", description: "Semi-arid region of southern Africa."}
+- {id: ent.con.2406, level: 5, entity_type: concept, home: gsp.geo.0070, label: "Alps", description: "Major mountain range of Europe."}
+- {id: ent.con.2407, level: 5, entity_type: concept, home: gsp.geo.0070, label: "Scandinavian Fjords", description: "Glacial coastline of Norway."}
+- {id: ent.con.2408, level: 5, entity_type: concept, home: gsp.geo.0071, label: "Rocky Mountains", description: "Western mountain system of North America."}
+- {id: ent.con.2409, level: 5, entity_type: concept, home: gsp.geo.0071, label: "Great Lakes", description: "Five freshwater lakes on the US–Canada border."}
+- {id: ent.con.2410, level: 5, entity_type: concept, home: gsp.geo.0071, label: "Canadian Shield", description: "Ancient rock region of Canada."}
+- {id: ent.con.2411, level: 5, entity_type: concept, home: gsp.geo.0072, label: "Amazon Basin", description: "Largest rainforest region."}
+- {id: ent.con.2412, level: 5, entity_type: concept, home: gsp.geo.0072, label: "Pampas", description: "Grasslands of Argentina."}
+- {id: ent.con.2413, level: 5, entity_type: concept, home: gsp.geo.0073, label: "Great Dividing Range", description: "Mountain range of eastern Australia."}
+- {id: ent.con.2414, level: 5, entity_type: concept, home: gsp.geo.0073, label: "Murray–Darling Basin", description: "Main river system of Australia."}
+- {id: ent.con.2415, level: 5, entity_type: concept, home: gsp.geo.0074, label: "Antarctic Treaty", description: "1959 treaty reserving Antarctica for peaceful scientific use.", also_in: [gsp.irl.0037]}
+- {id: ent.con.2416, level: 5, entity_type: concept, home: gsp.geo.0074, label: "Indian Antarctic Stations", aliases: ["Maitri", "Bharati", "Dakshin Gangotri"], description: "Maitri and Bharati; Dakshin Gangotri was the first.", also_in: [gsp.sci.0077]}
+- {id: ent.con.2417, level: 5, entity_type: concept, home: gsp.geo.0074, label: "Himadri Station", description: "India's Arctic research station at Svalbard."}
+- {id: ent.con.2418, level: 5, entity_type: concept, home: gsp.geo.0076, label: "Malnad, Maidan and Karavali", aliases: ["Malnad", "Maidan"], description: "Hilly Western Ghats region, plateau region and coastal belt."}
+- {id: ent.con.2419, level: 5, entity_type: concept, home: gsp.geo.0077, label: "Krishna Basin in Karnataka", description: "Northern Karnataka basin with the Bhima, Ghataprabha, Malaprabha and Tungabhadra."}
+- {id: ent.con.2420, level: 5, entity_type: concept, home: gsp.geo.0077, label: "Kaveri Basin in Karnataka", description: "Southern basin with the Hemavati, Kabini, Arkavathi and Shimsha."}
+- {id: ent.con.2421, level: 5, entity_type: concept, home: gsp.geo.0078, label: "Ten Agro-Climatic Zones of Karnataka", description: "From the North-Eastern Transition Zone to the Coastal Zone."}
+- {id: ent.con.2422, level: 5, entity_type: concept, home: gsp.geo.0078, label: "Rainfall in Karnataka", description: "Heavy on the coast and Malnad; low in the northern dry zone."}
+- {id: ent.con.2423, level: 5, entity_type: concept, home: gsp.geo.0079, label: "Soils of Karnataka", description: "Red soils in the south, black soils in the north, laterite on the coast."}
+- {id: ent.con.2424, level: 5, entity_type: concept, home: gsp.geo.0079, label: "Forests of Karnataka", description: "Evergreen forests in the Ghats, deciduous forests in the plateau."}
+- {id: ent.con.2425, level: 5, entity_type: concept, home: gsp.geo.0080, label: "Coffee in Karnataka", description: "Karnataka is India's largest coffee producer."}
+- {id: ent.con.2426, level: 5, entity_type: concept, home: gsp.geo.0080, label: "Ragi in Karnataka", aliases: ["Finger Millet"], description: "Karnataka is the largest producer of ragi."}
+- {id: ent.con.2427, level: 5, entity_type: concept, home: gsp.geo.0080, label: "Commercial Crops of Karnataka", aliases: ["Sericulture", "Areca Nut"], description: "Sugarcane, cotton, areca nut, silk (sericulture) and others."}
+- {id: ent.con.2428, level: 5, entity_type: concept, home: gsp.geo.0081, label: "Kolar Gold Fields", aliases: ["KGF"], description: "Historic gold mines, now closed."}
+- {id: ent.con.2429, level: 5, entity_type: concept, home: gsp.geo.0081, label: "Hutti Gold Mines", description: "Operating gold mine in Raichur district."}
+- {id: ent.con.2430, level: 5, entity_type: concept, home: gsp.geo.0081, label: "Iron Ore of Ballari and Hosapete", description: "Major iron ore region of Karnataka."}
+- {id: ent.con.2431, level: 5, entity_type: concept, home: gsp.geo.0081, label: "Kaiga Atomic Power Station", description: "Nuclear power station in Uttara Kannada.", also_in: [gsp.geo.0062, gsp.eco.0080, gsp.sci.0046]}
+- {id: ent.con.2432, level: 5, entity_type: concept, home: gsp.geo.0081, label: "Raichur Thermal Power Station", description: "Coal-based power station.", also_in: [gsp.eco.0080]}
+- {id: ent.con.2433, level: 5, entity_type: concept, home: gsp.geo.0081, label: "Pavagada Solar Park", description: "Large solar park in Tumakuru district.", also_in: [gsp.sci.0064]}
+- {id: ent.con.2434, level: 5, entity_type: concept, home: gsp.geo.0082, label: "Bengaluru IT Hub", aliases: ["Silicon Valley of India"], description: "India's leading IT and electronics centre.", also_in: [gsp.eco.0078]}
+- {id: ent.con.2435, level: 5, entity_type: concept, home: gsp.geo.0082, label: "Visvesvaraya Iron and Steel Plant", description: "Steel plant at Bhadravathi."}
+- {id: ent.con.2436, level: 5, entity_type: concept, home: gsp.geo.0083, label: "Karnataka Census 2011", description: "Population about 6.1 crore; sex ratio 973; literacy about 75%."}
+- {id: ent.con.2437, level: 5, entity_type: concept, home: gsp.geo.0083, label: "Urbanisation in Karnataka", description: "About 39% urban in 2011, led by Bengaluru."}
+- {id: ent.con.2438, level: 5, entity_type: concept, home: gsp.geo.0076, label: "Northern and Southern Maidan", description: "Black-soil northern plateau and red-soil southern plateau of Karnataka."}

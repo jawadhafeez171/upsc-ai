@@ -1,0 +1,24 @@
+# Entities for Languages – General Kannada. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.7601, level: 5, entity_type: concept, home: lng.kan.0003, label: "Swara, Vyanjana and Yogavahaka", aliases: ["ಸ್ವರ", "ವ್ಯಂಜನ", "ಯೋಗವಾಹ"], description: "Kannada has 13 vowels (swara), 34 structured and unstructured consonants (vyanjana) and 2 yogavahakas (anusvara and visarga) in the 49-letter alphabet."}
+- {id: ent.con.7602, level: 5, entity_type: concept, home: lng.kan.0003, label: "Hrasva, Dirgha and Pluta", aliases: ["ಹ್ರಸ್ವ", "ದೀರ್ಘ"], description: "Short, long and prolonged vowels."}
+- {id: ent.con.7603, level: 5, entity_type: concept, home: lng.kan.0003, label: "Vargiya and Avargiya Vyanjanas", aliases: ["ವರ್ಗೀಯ ವ್ಯಂಜನ", "ಅವರ್ಗೀಯ ವ್ಯಂಜನ", "Alpaprana and Mahaprana"], description: "Structured consonants in five groups and unstructured consonants."}
+- {id: ent.con.7604, level: 5, entity_type: concept, home: lng.kan.0004, label: "Kannada Sandhis", aliases: ["ಲೋಪ ಸಂಧಿ", "ಆಗಮ ಸಂಧಿ", "ಆದೇಶ ಸಂಧಿ"], description: "Lopa, agama and adesha sandhis."}
+- {id: ent.con.7605, level: 5, entity_type: concept, home: lng.kan.0004, label: "Sanskrit Swara Sandhis", aliases: ["ಸವರ್ಣದೀರ್ಘ ಸಂಧಿ", "ಗುಣ ಸಂಧಿ", "ವೃದ್ಧಿ ಸಂಧಿ", "ಯಣ್ ಸಂಧಿ"], description: "Savarnadirgha, guna, vriddhi and yan sandhis."}
+- {id: ent.con.7606, level: 5, entity_type: concept, home: lng.kan.0004, label: "Sanskrit Vyanjana Sandhis", aliases: ["ಜಶ್ತ್ವ ಸಂಧಿ", "ಶ್ಚುತ್ವ ಸಂಧಿ", "ಅನುನಾಸಿಕ ಸಂಧಿ"], description: "Jashtva, shchutva and anunasika sandhis."}
+- {id: ent.con.7607, level: 5, entity_type: concept, home: lng.kan.0005, label: "Types of Samasa", aliases: ["ತತ್ಪುರುಷ", "ಕರ್ಮಧಾರಯ", "ದ್ವಿಗು", "ಬಹುವ್ರೀಹಿ", "ದ್ವಂದ್ವ"], description: "Tatpurusha, karmadharaya, dvigu, bahuvrihi, dvandva, amshi, kriya and gamaka samasas."}
+- {id: ent.con.7608, level: 5, entity_type: concept, home: lng.kan.0006, label: "Seven Vibhaktis", aliases: ["ಪ್ರಥಮಾ ವಿಭಕ್ತಿ", "ಸಪ್ತಮಿ"], description: "Prathama to saptami case endings and their meanings, plus sambodhana."}
+- {id: ent.con.7609, level: 5, entity_type: concept, home: lng.kan.0006, label: "Taddhita and Krit Pratyayas", aliases: ["ತದ್ಧಿತ", "ಕೃದಂತ"], description: "Suffixes that form new nouns and words from verbs."}
+- {id: ent.con.7610, level: 5, entity_type: concept, home: lng.kan.0007, label: "Linga and Vachana", aliases: ["ಲಿಂಗ", "ವಚನ"], description: "Gender (pullinga, strilinga, napumsakalinga) and number (ekavachana, bahuvachana)."}
+- {id: ent.con.7611, level: 5, entity_type: concept, home: lng.kan.0007, label: "Kinds of Avyayas", description: "Indeclinable words: sambandharthaka, bhavasuchaka, kriyarthaka and others."}
+- {id: ent.con.7612, level: 5, entity_type: concept, home: lng.kan.0008, label: "Kala (Tense)", aliases: ["ಭೂತಕಾಲ", "ವರ್ತಮಾನಕಾಲ", "ಭವಿಷ್ಯತ್ಕಾಲ"], description: "Past, present and future tense in Kannada."}
+- {id: ent.con.7613, level: 5, entity_type: concept, home: lng.kan.0008, label: "Kartari, Karmani and Bhave Prayoga", aliases: ["ಕರ್ತರಿ ಪ್ರಯೋಗ", "ಕರ್ಮಣಿ ಪ್ರಯೋಗ"], description: "Active, passive and impersonal constructions."}
+- {id: ent.con.7614, level: 5, entity_type: concept, home: lng.kan.0009, label: "Matra and Akshara Ganas", aliases: ["ಗಣ", "Laghu and Guru"], description: "Units of metre by syllable length."}
+- {id: ent.con.7615, level: 5, entity_type: concept, home: lng.kan.0009, label: "Kannada Metres", aliases: ["ಷಟ್ಪದಿ", "ರಗಳೆ", "ತ್ರಿಪದಿ", "ಸಾಂಗತ್ಯ"], description: "Shatpadi, ragale, kanda, tripadi and sangatya."}
+- {id: ent.con.7616, level: 5, entity_type: concept, home: lng.kan.0009, label: "Arthalankara and Shabdalankara", aliases: ["ಉಪಮಾ", "ರೂಪಕ", "ಉತ್ಪ್ರೇಕ್ಷೆ"], description: "Figures of meaning (upama, rupaka, utpreksha) and of sound (anuprasa, yamaka)."}
+- {id: ent.con.7617, level: 5, entity_type: concept, home: lng.kan.0012, label: "Tatsama–Tadbhava Pairs", description: "Sanskrit word and its changed Kannada form, such as ashcharya–achchari."}
+- {id: ent.con.7618, level: 5, entity_type: concept, home: lng.kan.0012, label: "Anyadeshya Words", description: "Kannada words from Persian, Arabic, Portuguese and English."}
+- {id: ent.con.7619, level: 5, entity_type: concept, home: lng.kan.0023, label: "Pen Names of Kannada Writers", aliases: ["Kavyanama"], description: "Kuvempu (K.V. Puttappa), Ambikatanayadatta (D.R. Bendre), Srinivasa (Masti), Vinayaka (V.K. Gokak) and others."}
+- {id: ent.con.7620, level: 5, entity_type: concept, home: lng.kan.0023, label: "Titles of Classical Poets", aliases: ["Adikavi", "Kavichakravarti"], description: "Adikavi (Pampa), Ubhayakavichakravarti (Ponna), Kavichakravarti (Ranna) and others."}

@@ -1,0 +1,39 @@
+# Entities for Science & Technology – Biotechnology. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.5801, level: 5, entity_type: concept, home: gsp.sci.0057, label: "Recombinant DNA Technology", aliases: ["Restriction Enzymes", "Plasmid"], description: "Joining DNA from different sources using restriction enzymes and vectors."}
+- {id: ent.con.5802, level: 5, entity_type: concept, home: gsp.sci.0057, label: "Polymerase Chain Reaction", aliases: ["PCR", "RT-PCR"], description: "Technique to copy DNA; used in RT-PCR tests."}
+- {id: ent.con.5803, level: 5, entity_type: concept, home: gsp.sci.0057, label: "CRISPR-Cas9", aliases: ["CRISPR"], description: "Gene-editing tool (Nobel 2020 to Charpentier and Doudna)."}
+- {id: ent.con.5804, level: 5, entity_type: concept, home: gsp.sci.0057, label: "DNA Fingerprinting", aliases: ["DNA Profiling"], description: "Identifying people by DNA; developed in India by Lalji Singh."}
+- {id: ent.con.5805, level: 5, entity_type: concept, home: gsp.sci.0057, label: "Gene Editing Types", aliases: ["SDN-1"], description: "SDN-1, SDN-2 and SDN-3; SDN-1 and SDN-2 are exempt from GM rules in India."}
+- {id: ent.con.5806, level: 5, entity_type: concept, home: gsp.sci.0057, label: "Gene-Edited Rice Varieties", description: "India released two genome-edited rice varieties in 2025."}
+- {id: ent.con.5807, level: 5, entity_type: concept, home: gsp.sci.0058, label: "Human Genome Project", description: "International project that mapped the human genome (completed 2003)."}
+- {id: ent.scm.5801, level: 5, entity_type: scheme, home: gsp.sci.0058, label: "Genome India Project", description: "Sequencing of 10,000 Indian genomes; data released in 2025."}
+- {id: ent.con.5808, level: 5, entity_type: concept, home: gsp.sci.0058, label: "Stem Cells", aliases: ["Embryonic Stem Cells"], description: "Undifferentiated cells; embryonic and adult stem cells."}
+- {id: ent.con.5809, level: 5, entity_type: concept, home: gsp.sci.0058, label: "Cloning", aliases: ["Dolly the Sheep"], description: "Making genetically identical copies; Dolly the sheep (1996)."}
+- {id: ent.con.5810, level: 5, entity_type: concept, home: gsp.sci.0058, label: "Assisted Reproductive Technology", aliases: ["IVF", "Surrogacy"], description: "IVF, surrogacy and their regulation."}
+- {id: ent.con.5811, level: 5, entity_type: concept, home: gsp.sci.0058, label: "Three-Parent Babies", description: "Mitochondrial replacement therapy."}
+- {id: ent.con.5812, level: 5, entity_type: concept, home: gsp.sci.0058, label: "Genetic Testing and Gene Banks", description: "Genetic screening and biobanks."}
+- {id: ent.con.5813, level: 5, entity_type: concept, home: gsp.sci.0059, label: "Transgenic Crops", aliases: ["Transgenic Plants"], description: "Crops with foreign genes: benefits and risks to the environment."}
+- {id: ent.con.5814, level: 5, entity_type: concept, home: gsp.sci.0059, label: "Marker-Assisted Selection", aliases: ["Molecular Breeding"], description: "Breeding using DNA markers."}
+- {id: ent.con.5815, level: 5, entity_type: concept, home: gsp.sci.0059, label: "Tissue Culture", aliases: ["Micropropagation"], description: "Growing plants from cells in a nutrient medium; micropropagation."}
+- {id: ent.con.5816, level: 5, entity_type: concept, home: gsp.sci.0059, label: "Biofertilisers", aliases: ["Azotobacter", "Rhizobium"], description: "Rhizobium, Azotobacter, blue-green algae and mycorrhiza.", also_in: [gsp.sci.0069]}
+- {id: ent.con.5817, level: 5, entity_type: concept, home: gsp.sci.0059, label: "Biopesticides", aliases: ["Bt", "Trichoderma"], description: "Pest control using Bacillus thuringiensis, neem and Trichoderma.", also_in: [gsp.sci.0069]}
+- {id: ent.con.5818, level: 5, entity_type: concept, home: gsp.sci.0059, label: "Biofortification", aliases: ["Golden Rice"], description: "Breeding crops with more nutrients, such as golden rice."}
+- {id: ent.con.5819, level: 5, entity_type: concept, home: gsp.sci.0060, label: "Monoclonal Antibodies", description: "Identical lab-made antibodies used in treatment and tests."}
+- {id: ent.con.5820, level: 5, entity_type: concept, home: gsp.sci.0060, label: "Gene Therapy", description: "Treating disease by fixing genes; India's first haemophilia gene therapy trial."}
+- {id: ent.con.5821, level: 5, entity_type: concept, home: gsp.sci.0060, label: "CAR-T Cell Therapy", aliases: ["NexCAR19"], description: "Cancer therapy using modified T cells; India's NexCAR19 (2023)."}
+- {id: ent.con.5822, level: 5, entity_type: concept, home: gsp.sci.0060, label: "Biosimilars", description: "Copies of biological medicines."}
+- {id: ent.con.5823, level: 5, entity_type: concept, home: gsp.sci.0060, label: "Indian Vaccines", aliases: ["Covaxin", "Cervavac"], description: "Covaxin, Covishield, ZyCoV-D (first DNA vaccine) and Cervavac (HPV)."}
+- {id: ent.con.5824, level: 5, entity_type: concept, home: gsp.sci.0060, label: "Insulin and Recombinant Drugs", description: "Medicines made by genetically engineered microbes."}
+- {id: ent.ins.5801, level: 5, entity_type: institution, home: gsp.sci.0061, label: "FSSAI", aliases: ["Food Safety and Standards Act"], description: "Food Safety and Standards Authority of India, under the Food Safety and Standards Act, 2006."}
+- {id: ent.con.5825, level: 5, entity_type: concept, home: gsp.sci.0061, label: "Food Quality Marks", aliases: ["AGMARK"], description: "AGMARK, FPO mark, ISI and the vegetarian green dot."}
+- {id: ent.con.5826, level: 5, entity_type: concept, home: gsp.sci.0061, label: "Food Adulteration", description: "Mixing of harmful or cheap substances in food."}
+- {id: ent.con.5827, level: 5, entity_type: concept, home: gsp.sci.0061, label: "Microbial Standards and Food Preservation", aliases: ["Pasteurisation", "Food Irradiation"], description: "Limits for microbes in food; pasteurisation, irradiation and canning."}
+- {id: ent.con.5828, level: 5, entity_type: concept, home: gsp.sci.0061, label: "Food Biotechnology", aliases: ["Probiotics"], description: "Use of microbes and enzymes in making food, such as probiotics."}
+- {id: ent.ins.5802, level: 5, entity_type: institution, home: gsp.sci.0062, label: "Department of Biotechnology", description: "Set up in 1986 under the Ministry of Science and Technology."}
+- {id: ent.ins.5804, level: 5, entity_type: institution, home: gsp.sci.0062, label: "BIRAC", description: "Biotechnology Industry Research Assistance Council, from 2012."}
+- {id: ent.scm.5802, level: 5, entity_type: scheme, home: gsp.sci.0062, label: "BioE3 Policy", description: "Biotechnology for Economy, Environment and Employment policy (2024)."}
+- {id: ent.con.5829, level: 5, entity_type: concept, home: gsp.sci.0062, label: "Bioeconomy", description: "Economic activity based on biological resources."}
+- {id: ent.con.5830, level: 5, entity_type: concept, home: gsp.sci.0062, label: "Biosafety Levels", aliases: ["BSL-4"], description: "Lab containment levels BSL-1 to BSL-4."}

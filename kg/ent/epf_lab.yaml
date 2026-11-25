@@ -1,0 +1,36 @@
+# Entities for EPFO – Industrial Relations & Labour Laws. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.7802, level: 5, entity_type: concept, home: epf.lab.0004, label: "Central Trade Union Organisations", aliases: ["BMS", "INTUC"], description: "AITUC (1920), INTUC, CITU, HMS and BMS."}
+- {id: ent.con.7803, level: 5, entity_type: concept, home: epf.lab.0004, label: "Negotiating Agent and Recognition", description: "Recognition of a union as sole negotiating agent with 51% support under the IR Code."}
+- {id: ent.con.7804, level: 5, entity_type: concept, home: epf.lab.0005, label: "Dispute Settlement Machinery", aliases: ["Conciliation", "Industrial Tribunal"], description: "Conciliation, voluntary arbitration, labour courts and industrial tribunals."}
+- {id: ent.con.7805, level: 5, entity_type: concept, home: epf.lab.0005, label: "Strike, Lockout, Lay-off and Retrenchment", aliases: ["Retrenchment", "Lay-off"], description: "Key terms of industrial disputes; under the IR Code a strike needs 60 days' notice and cannot begin within 14 days of it."}
+- {id: ent.con.7806, level: 5, entity_type: concept, home: epf.lab.0007, label: "Indian Labour Conference", description: "Tripartite national forum of government, employers and workers (1942)."}
+- {id: ent.con.7807, level: 5, entity_type: concept, home: epf.lab.0007, label: "ILO Core Conventions", description: "Fundamental conventions on forced labour, child labour, discrimination, freedom of association and safety; India has ratified six of the ten."}
+- {id: ent.con.7808, level: 5, entity_type: concept, home: epf.lab.0009, label: "Floor Wage and Minimum Wages", aliases: ["Floor Wage"], description: "National floor wage set by the Centre; states fix minimum wages not below it."}
+- {id: ent.con.7809, level: 5, entity_type: concept, home: epf.lab.0009, label: "Definition of Wages under the Codes", description: "Basic pay plus dearness allowance must be at least half of total pay."}
+- {id: ent.con.7810, level: 5, entity_type: concept, home: epf.lab.0010, label: "Standing Orders Threshold", description: "Standing orders needed in establishments with 300 or more workers."}
+- {id: ent.con.7811, level: 5, entity_type: concept, home: epf.lab.0010, label: "Reskilling Fund", aliases: ["Worker Re-skilling Fund"], description: "Fund for retrenched workers under the IR Code."}
+- {id: ent.con.7812, level: 5, entity_type: concept, home: epf.lab.0011, label: "Gig and Platform Workers under the Code", description: "First legal recognition of gig and platform workers and schemes for them."}
+- {id: ent.con.7813, level: 5, entity_type: concept, home: epf.lab.0011, label: "Gratuity for Fixed-Term Employees", description: "Fixed-term employees get gratuity after one year of service."}
+- {id: ent.con.7814, level: 5, entity_type: concept, home: epf.lab.0012, label: "Thresholds under the OSH Code", description: "Factory definition raised to 20 workers with power and 40 without; contract labour rules from 50 workers."}
+- {id: ent.con.7815, level: 5, entity_type: concept, home: epf.lab.0012, label: "Women in Night Shifts", description: "Women may work at night with consent and safeguards."}
+- {id: ent.law.7601, level: 5, entity_type: law, home: epf.lab.0014, label: "Trade Unions Act, 1926", description: "Registration of trade unions; replaced by the IR Code."}
+- {id: ent.law.7602, level: 5, entity_type: law, home: epf.lab.0014, label: "Industrial Disputes Act, 1947", aliases: ["ID Act"], description: "Investigation and settlement of disputes; replaced by the IR Code."}
+- {id: ent.law.7603, level: 5, entity_type: law, home: epf.lab.0014, label: "Industrial Employment (Standing Orders) Act, 1946", description: "Conditions of service in industrial establishments; replaced by the IR Code."}
+- {id: ent.law.7604, level: 5, entity_type: law, home: epf.lab.0015, label: "Minimum Wages Act, 1948", description: "Minimum wages in scheduled employments; replaced by the Code on Wages."}
+- {id: ent.law.7605, level: 5, entity_type: law, home: epf.lab.0015, label: "Payment of Bonus Act, 1965", description: "Minimum bonus of 8.33% of wages; replaced by the Code on Wages."}
+- {id: ent.law.7606, level: 5, entity_type: law, home: epf.lab.0015, label: "Payment of Wages Act, 1936", description: "Timely payment and permitted deductions; replaced by the Code on Wages."}
+- {id: ent.law.7607, level: 5, entity_type: law, home: epf.lab.0015, label: "Equal Remuneration Act, 1976", description: "Equal pay for equal work; replaced by the Code on Wages."}
+- {id: ent.law.7608, level: 5, entity_type: law, home: epf.lab.0016, label: "Factories Act, 1948", description: "Health, safety and welfare in factories; replaced by the OSH Code."}
+- {id: ent.law.7609, level: 5, entity_type: law, home: epf.lab.0016, label: "Contract Labour (Regulation and Abolition) Act, 1970", description: "Regulation of contract labour; replaced by the OSH Code."}
+- {id: ent.law.7610, level: 5, entity_type: law, home: epf.lab.0016, label: "Inter-State Migrant Workmen Act, 1979", description: "Protection of migrant workers; replaced by the OSH Code."}
+- {id: ent.law.7611, level: 5, entity_type: law, home: epf.lab.0016, label: "Mines Act, 1952", description: "Safety in mines; replaced by the OSH Code."}
+- {id: ent.law.7612, level: 5, entity_type: law, home: epf.lab.0017, label: "EPF and Miscellaneous Provisions Act, 1952", aliases: ["EPF & MP Act"], description: "Provident fund, pension and insurance for workers; replaced by the Code on Social Security."}
+- {id: ent.law.7613, level: 5, entity_type: law, home: epf.lab.0017, label: "Employees' State Insurance Act, 1948", aliases: ["ESI Act"], description: "Health and cash benefits through ESIC; replaced by the Code on Social Security."}
+- {id: ent.law.7614, level: 5, entity_type: law, home: epf.lab.0017, label: "Payment of Gratuity Act, 1972", aliases: ["Gratuity Act"], description: "Gratuity of 15 days' wages per year after five years; ceiling ₹20 lakh; replaced by the Code on Social Security."}
+- {id: ent.law.7615, level: 5, entity_type: law, home: epf.lab.0017, label: "Maternity Benefit Act, 1961", description: "Paid maternity leave of 26 weeks after the 2017 amendment; replaced by the Code on Social Security."}
+- {id: ent.law.7616, level: 5, entity_type: law, home: epf.lab.0017, label: "Employees' Compensation Act, 1923", aliases: ["Workmen's Compensation Act"], description: "Compensation for work injuries (Workmen's Compensation Act until 2010); replaced by the Code on Social Security."}
+- {id: ent.law.7619, level: 5, entity_type: law, home: epf.lab.0017, label: "Unorganised Workers' Social Security Act, 2008", description: "Social security schemes and boards for unorganised workers; replaced by the Code on Social Security."}
+- {id: ent.law.7617, level: 5, entity_type: law, home: epf.lab.0018, label: "Building and Other Construction Workers Act, 1996", aliases: ["BOCW Act"], description: "Welfare of construction workers through cess-funded boards."}

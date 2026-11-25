@@ -1,0 +1,23 @@
+# Entities for Internal Security – Border Management. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.1301, level: 5, entity_type: concept, home: gsp.sec.0014, label: "Length of India's Land Borders", description: "About 15,100 km: Bangladesh (4,097 km, longest), China (3,488), Pakistan (3,323), Nepal (1,751), Myanmar (1,643), Bhutan (699), Afghanistan (106)."}
+- {id: ent.con.1302, level: 5, entity_type: concept, home: gsp.sec.0014, label: "One Border One Force", description: "Principle that each border is guarded by a single force (Group of Ministers, 2001)."}
+- {id: ent.cmt.1301, level: 5, entity_type: committee, home: gsp.sec.0014, label: "Kargil Review Committee (1999)", aliases: ["K. Subrahmanyam"], description: "Committee under K. Subrahmanyam on security reforms after Kargil."}
+- {id: ent.con.1303, level: 5, entity_type: concept, home: gsp.sec.0014, label: "Comprehensive Integrated Border Management System", aliases: ["CIBMS", "Smart Fencing", "BOLD-QIT"], description: "Smart fencing with sensors and cameras, such as BOLD-QIT on the Bangladesh riverine border."}
+- {id: ent.scm.1301, level: 5, entity_type: scheme, home: gsp.sec.0014, label: "Border Area Development Programme", aliases: ["BADP"], description: "Development of villages near the international border, from 1986–87."}
+- {id: ent.scm.1302, level: 5, entity_type: scheme, home: gsp.sec.0014, label: "Vibrant Villages Programme", aliases: ["VVP"], description: "Development of villages on the northern border, from 2023; second phase for other borders in 2025."}
+- {id: ent.ins.1301, level: 5, entity_type: institution, home: gsp.sec.0014, label: "Land Ports Authority of India", aliases: ["LPAI", "Integrated Check Posts"], description: "Manages integrated check posts on land borders (2012)."}
+- {id: ent.con.1304, level: 5, entity_type: concept, home: gsp.sec.0015, label: "India–Pakistan Border Challenges", aliases: ["Drone Smuggling"], description: "Infiltration, tunnels, drone drops of arms and drugs, and ceasefire violations."}
+- {id: ent.con.1305, level: 5, entity_type: concept, home: gsp.sec.0015, label: "India–China Border Challenges", description: "Undemarcated LAC, Chinese border villages and infrastructure race."}
+- {id: ent.con.1306, level: 5, entity_type: concept, home: gsp.sec.0015, label: "Border Infrastructure", aliases: ["BRO", "Atal Tunnel", "Sela Tunnel"], description: "Roads, tunnels and bridges by BRO, such as the Atal and Sela tunnels."}
+- {id: ent.con.1307, level: 5, entity_type: concept, home: gsp.sec.0016, label: "India–Bangladesh Border Challenges", description: "Illegal migration, cattle and drug smuggling, and unfenced riverine stretches."}
+- {id: ent.con.1308, level: 5, entity_type: concept, home: gsp.sec.0016, label: "India–Myanmar Border Fencing", description: "Decision in 2024 to fence the full border."}
+- {id: ent.con.1309, level: 5, entity_type: concept, home: gsp.sec.0016, label: "Open Borders with Nepal and Bhutan", description: "Visa-free borders and their misuse by criminals."}
+- {id: ent.con.1312, level: 5, entity_type: concept, home: gsp.sec.0016, label: "National Register of Citizens (Assam)", aliases: ["Section 6A"], description: "Updated NRC published in August 2019 left out about 19 lakh people; the Supreme Court upheld Section 6A of the Citizenship Act in 2024.", also_in: [gsp.pol.0023]}
+- {id: ent.con.1310, level: 5, entity_type: concept, home: gsp.sec.0017, label: "Coastline of India", description: "About 7,516 km by the old method; re-measured at about 11,098 km in 2025."}
+- {id: ent.scm.1303, level: 5, entity_type: scheme, home: gsp.sec.0017, label: "Coastal Security Scheme", aliases: ["Coastal Radar Chain"], description: "Coastal police stations, boats and radar chain after 26/11."}
+- {id: ent.evt.1301, level: 5, entity_type: event, home: gsp.sec.0017, label: "Sagar Kavach", description: "Coastal security exercise held regularly."}
+- {id: ent.law.1301, level: 5, entity_type: law, home: gsp.sec.0017, label: "Maritime Anti-Piracy Act, 2022", description: "India's first law against piracy at sea."}
+- {id: ent.con.1311, level: 5, entity_type: concept, home: gsp.sec.0017, label: "Maritime Domain Awareness", aliases: ["NC3I"], description: "Watching ship traffic; NC3I network and fishing boat identification."}

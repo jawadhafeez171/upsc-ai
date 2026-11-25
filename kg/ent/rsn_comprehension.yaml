@@ -1,0 +1,15 @@
+# Entities for Reasoning & Mental Ability – Comprehension & Decision Making. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.8451, level: 5, entity_type: concept, home: gsp.rsn.0029, label: "Main Idea and Central Theme", description: "The core message of a passage."}
+- {id: ent.con.8452, level: 5, entity_type: concept, home: gsp.rsn.0029, label: "Inference and Implication", description: "What the passage suggests without stating it."}
+- {id: ent.con.8453, level: 5, entity_type: concept, home: gsp.rsn.0029, label: "Assumptions in Passages", description: "Unstated beliefs the author relies on, a common CSAT type."}
+- {id: ent.con.8454, level: 5, entity_type: concept, home: gsp.rsn.0029, label: "Tone and Author's Attitude", description: "The author's stance or mood."}
+- {id: ent.con.8455, level: 5, entity_type: concept, home: gsp.rsn.0029, label: "Vocabulary in Context", description: "Meaning of words and phrases as used in a passage."}
+- {id: ent.con.8456, level: 5, entity_type: concept, home: gsp.rsn.0030, label: "Administrative Decision Making", description: "Choosing the best course in situations faced by officials."}
+- {id: ent.con.8457, level: 5, entity_type: concept, home: gsp.rsn.0030, label: "Ethical Dilemmas in Decision Making", description: "Situations with competing duties or values."}
+- {id: ent.con.8458, level: 5, entity_type: concept, home: gsp.rsn.0030, label: "Problem-Solving Steps", description: "Defining the problem, finding options, choosing and acting."}
+- {id: ent.con.8459, level: 5, entity_type: concept, home: gsp.rsn.0031, label: "Communication Skills", aliases: ["Barriers to Communication"], description: "Clear speaking, listening and writing; barriers to communication."}
+- {id: ent.con.8460, level: 5, entity_type: concept, home: gsp.rsn.0031, label: "Teamwork and Conflict Resolution", description: "Working with others and settling disagreements."}
+- {id: ent.con.8461, level: 5, entity_type: concept, home: gsp.rsn.0031, label: "Empathy and Emotional Intelligence", aliases: ["Emotional Intelligence"], description: "Understanding and managing one's own and others' emotions."}

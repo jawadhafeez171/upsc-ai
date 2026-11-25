@@ -1,0 +1,25 @@
+# Entities for Environment – Pollution & Waste. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.3201, level: 5, entity_type: concept, home: gsp.env.0015, label: "Particulate Matter", aliases: ["PM2.5", "PM10"], description: "PM2.5 and PM10 particles."}
+- {id: ent.con.3202, level: 5, entity_type: concept, home: gsp.env.0015, label: "Air Quality Index", aliases: ["AQI"], description: "Index based on eight pollutants, launched in 2014."}
+- {id: ent.scm.3201, level: 5, entity_type: scheme, home: gsp.env.0015, label: "National Clean Air Programme", aliases: ["NCAP"], description: "Launched in 2019 for cleaner air in non-attainment cities."}
+- {id: ent.con.3203, level: 5, entity_type: concept, home: gsp.env.0015, label: "Graded Response Action Plan", aliases: ["GRAP"], description: "Emergency measures for Delhi-NCR air pollution."}
+- {id: ent.con.3204, level: 5, entity_type: concept, home: gsp.env.0015, label: "Smog", description: "Classical (sulphurous) and photochemical smog."}
+- {id: ent.con.3205, level: 5, entity_type: concept, home: gsp.env.0015, label: "Acid Rain", description: "Rain acidified by sulphur and nitrogen oxides."}
+- {id: ent.con.3206, level: 5, entity_type: concept, home: gsp.env.0016, label: "Biochemical Oxygen Demand", aliases: ["BOD"], description: "Measure of organic pollution in water."}
+- {id: ent.con.3207, level: 5, entity_type: concept, home: gsp.env.0016, label: "Eutrophication", aliases: ["Algal Bloom"], description: "Nutrient enrichment causing algal blooms."}
+- {id: ent.scm.3202, level: 5, entity_type: scheme, home: gsp.env.0016, label: "Namami Gange", description: "Programme for cleaning the Ganga, launched in 2014."}
+- {id: ent.con.3208, level: 5, entity_type: concept, home: gsp.env.0016, label: "Minamata and Itai-Itai Diseases", description: "Diseases caused by mercury and cadmium poisoning."}
+- {id: ent.con.3209, level: 5, entity_type: concept, home: gsp.env.0016, label: "Arsenic and Fluoride Contamination", description: "Groundwater contamination in parts of India."}
+- {id: ent.con.3210, level: 5, entity_type: concept, home: gsp.env.0017, label: "Desertification", description: "Land degradation in dry areas."}
+- {id: ent.con.3211, level: 5, entity_type: concept, home: gsp.env.0017, label: "Land Degradation Neutrality", description: "Goal of balancing degradation with restoration."}
+- {id: ent.con.3212, level: 5, entity_type: concept, home: gsp.env.0017, label: "Soil Erosion", description: "Removal of topsoil by water and wind."}
+- {id: ent.law.3001, level: 5, entity_type: law, home: gsp.env.0018, label: "Solid Waste Management Rules, 2016", description: "Rules for segregation and processing of municipal waste."}
+- {id: ent.law.3002, level: 5, entity_type: law, home: gsp.env.0018, label: "Plastic Waste Management Rules", description: "Rules including Extended Producer Responsibility and the single-use plastic ban (2022)."}
+- {id: ent.law.3003, level: 5, entity_type: law, home: gsp.env.0018, label: "E-Waste Management Rules", description: "Rules based on Extended Producer Responsibility."}
+- {id: ent.con.3213, level: 5, entity_type: concept, home: gsp.env.0018, label: "Extended Producer Responsibility", aliases: ["EPR"], description: "Producers responsible for post-consumer waste."}
+- {id: ent.con.3214, level: 5, entity_type: concept, home: gsp.env.0019, label: "Bioremediation", description: "Use of microbes to clean pollutants."}
+- {id: ent.con.3215, level: 5, entity_type: concept, home: gsp.env.0019, label: "Phytoremediation", description: "Use of plants to remove pollutants."}
+- {id: ent.con.3216, level: 5, entity_type: concept, home: gsp.env.0019, label: "Carbon Capture and Storage", aliases: ["CCS"], description: "Capturing CO2 and storing it underground."}

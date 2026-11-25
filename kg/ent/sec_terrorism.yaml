@@ -1,0 +1,36 @@
+# Entities for Internal Security – Terrorism & Extremism. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.1201, level: 5, entity_type: concept, home: gsp.sec.0008, label: "Cross-Border Terrorism", description: "Terror backed from Pakistan in Jammu and Kashmir and elsewhere."}
+- {id: ent.con.1202, level: 5, entity_type: concept, home: gsp.sec.0008, label: "Terror Groups in Kashmir", aliases: ["Lashkar-e-Taiba", "Jaish-e-Mohammed", "The Resistance Front"], description: "Lashkar-e-Taiba, Jaish-e-Mohammed, Hizbul Mujahideen and fronts such as The Resistance Front."}
+- {id: ent.evt.1201, level: 5, entity_type: event, home: gsp.sec.0008, label: "Bombay Blasts (1993)", description: "Serial bomb blasts in Mumbai in March 1993."}
+- {id: ent.evt.1202, level: 5, entity_type: event, home: gsp.sec.0008, label: "Parliament Attack (2001)", description: "Attack on Parliament on 13 December 2001."}
+- {id: ent.evt.1203, level: 5, entity_type: event, home: gsp.sec.0008, label: "Pulwama Attack (2019)", description: "Suicide attack on a CRPF convoy on 14 February 2019."}
+- {id: ent.con.1203, level: 5, entity_type: concept, home: gsp.sec.0008, label: "Lone-Wolf and Urban Terror", description: "Small-cell and individual attacks in cities."}
+- {id: ent.con.1204, level: 5, entity_type: concept, home: gsp.sec.0008, label: "Banned Terror Organisations", description: "Groups listed under UAPA as terrorist organisations."}
+- {id: ent.con.1205, level: 5, entity_type: concept, home: gsp.sec.0009, label: "Spread of Naxalism", description: "From Naxalbari (1967) to the Red Corridor across central and eastern India."}
+- {id: ent.ins.1201, level: 5, entity_type: institution, home: gsp.sec.0009, label: "CPI (Maoist)", aliases: ["People's War Group", "MCC"], description: "Main Maoist party, formed in 2004 by merging the People's War Group and MCC."}
+- {id: ent.con.1206, level: 5, entity_type: concept, home: gsp.sec.0009, label: "Causes of Left Wing Extremism", description: "Land alienation, displacement, forest rights, poverty and poor governance in tribal areas."}
+- {id: ent.con.1207, level: 5, entity_type: concept, home: gsp.sec.0009, label: "SAMADHAN Strategy", description: "2017 anti-LWE strategy: smart leadership, aggressive strategy, motivation, actionable intelligence, dashboards, harnessing technology, action plans and no access to financing."}
+- {id: ent.con.1208, level: 5, entity_type: concept, home: gsp.sec.0009, label: "Security and Development Approach", aliases: ["Road Requirement Plan"], description: "Road, mobile tower, banking and school projects in LWE areas along with security operations."}
+- {id: ent.cas.1201, level: 5, entity_type: case, home: gsp.sec.0009, label: "Nandini Sundar v State of Chhattisgarh (2011)", aliases: ["Salwa Judum"], description: "Supreme Court ordered the disbanding of Salwa Judum and special police officers."}
+- {id: ent.evt.1204, level: 5, entity_type: event, home: gsp.sec.0009, label: "End of LWE (2026)", aliases: ["Naxal-Free India"], description: "The government set a target of 31 March 2026 for ending Naxalism and declared India effectively free of LWE after it."}
+- {id: ent.evt.1205, level: 5, entity_type: event, home: gsp.sec.0009, label: "Operation Kagar", aliases: ["Operation Black Forest"], description: "Intensive anti-Maoist operations from 2024; Maoist chief Basavaraju was killed in May 2025."}
+- {id: ent.con.1209, level: 5, entity_type: concept, home: gsp.sec.0009, label: "Surrender and Rehabilitation Policy", description: "Policy to bring Maoist cadres back into society."}
+- {id: ent.con.1210, level: 5, entity_type: concept, home: gsp.sec.0010, label: "Naga Insurgency", aliases: ["NSCN", "Framework Agreement"], description: "Oldest insurgency; NSCN (IM) Framework Agreement of 2015; demand for a separate flag and constitution."}
+- {id: ent.evt.1206, level: 5, entity_type: event, home: gsp.sec.0010, label: "Bodo Peace Accord (2020)", description: "Accord creating the Bodoland Territorial Region."}
+- {id: ent.evt.1207, level: 5, entity_type: event, home: gsp.sec.0010, label: "ULFA Peace Accord (2023)", aliases: ["ULFA"], description: "Tripartite accord with the pro-talks faction of ULFA."}
+- {id: ent.evt.1208, level: 5, entity_type: event, home: gsp.sec.0010, label: "Other North-East Accords", aliases: ["Bru-Reang Agreement", "Karbi Anglong Agreement"], description: "Bru-Reang (2020), Karbi Anglong (2021), NLFT Tripura (2019) and Assam–Meghalaya boundary (2022) agreements."}
+- {id: ent.evt.1209, level: 5, entity_type: event, home: gsp.sec.0010, label: "Manipur Ethnic Violence", aliases: ["Meitei–Kuki Conflict"], description: "Meitei–Kuki violence from May 2023; President's Rule from February 2025 to February 2026."}
+- {id: ent.con.1211, level: 5, entity_type: concept, home: gsp.sec.0010, label: "Inner Line Permit", aliases: ["ILP"], description: "Permit needed to enter some North-Eastern states, from the Bengal Eastern Frontier Regulation, 1873."}
+- {id: ent.con.1212, level: 5, entity_type: concept, home: gsp.sec.0010, label: "Causes of North-East Insurgency", description: "Ethnic identity, migration, isolation, porous borders and underdevelopment."}
+- {id: ent.con.1213, level: 5, entity_type: concept, home: gsp.sec.0011, label: "Khalistan Movement", description: "Sikh separatist movement of the 1980s and its revival abroad."}
+- {id: ent.con.1214, level: 5, entity_type: concept, home: gsp.sec.0011, label: "Banned Radical Outfits", aliases: ["PFI", "SIMI"], description: "SIMI (banned 2001) and Popular Front of India (banned 2022)."}
+- {id: ent.con.1215, level: 5, entity_type: concept, home: gsp.sec.0011, label: "Online Radicalisation", aliases: ["ISIS"], description: "Recruitment through the internet, such as by ISIS."}
+- {id: ent.con.1216, level: 5, entity_type: concept, home: gsp.sec.0011, label: "Deradicalisation", description: "Programmes to turn people away from extremism."}
+- {id: ent.evt.1210, level: 5, entity_type: event, home: gsp.sec.0012, label: "Operation Black Tornado (2008)", description: "NSG operation that ended the 26/11 Mumbai siege."}
+- {id: ent.evt.1211, level: 5, entity_type: event, home: gsp.sec.0012, label: "Operation All Out (2017)", description: "Joint anti-terror drive in Jammu and Kashmir."}
+- {id: ent.con.1217, level: 5, entity_type: concept, home: gsp.sec.0012, label: "Unified Command", description: "Joint command of army, police and CAPFs in conflict areas."}
+- {id: ent.ins.1202, level: 5, entity_type: institution, home: gsp.sec.0012, label: "Special Forces", aliases: ["MARCOS", "Greyhounds", "Para SF"], description: "Para SF, MARCOS, Garud and state units such as the Greyhounds."}
+- {id: ent.con.1218, level: 5, entity_type: concept, home: gsp.sec.0012, label: "Counter-Terror Strategy", description: "Prevention, intelligence, prosecution and international cooperation."}

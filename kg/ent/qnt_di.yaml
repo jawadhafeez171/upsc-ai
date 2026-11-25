@@ -1,0 +1,13 @@
+# Entities for Quantitative Aptitude – Data Interpretation. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.6951, level: 5, entity_type: concept, home: gsp.qnt.0038, label: "Table DI", description: "Questions on data in rows and columns."}
+- {id: ent.con.6952, level: 5, entity_type: concept, home: gsp.qnt.0038, label: "Caselet DI", description: "Data given as a paragraph to be organised before answering."}
+- {id: ent.con.6953, level: 5, entity_type: concept, home: gsp.qnt.0039, label: "Bar Graph DI", aliases: ["Stacked Bar Graph"], description: "Simple, multiple and stacked bar graphs."}
+- {id: ent.con.6954, level: 5, entity_type: concept, home: gsp.qnt.0039, label: "Line Graph DI", description: "Trends over time on line graphs."}
+- {id: ent.con.6955, level: 5, entity_type: concept, home: gsp.qnt.0040, label: "Pie Chart DI", description: "Shares shown as degrees or percentages of a circle (360° = 100%)."}
+- {id: ent.con.6956, level: 5, entity_type: concept, home: gsp.qnt.0040, label: "Mixed Graph DI", description: "Questions combining two or more types of chart."}
+- {id: ent.con.6957, level: 5, entity_type: concept, home: gsp.qnt.0038, label: "Statistical Data Appreciation", aliases: ["Interpretation of Statistical Data"], description: "Reading growth rates, averages and ratios from official data."}
+- {id: ent.con.6958, level: 5, entity_type: concept, home: gsp.qnt.0041, label: "Two-Statement Data Sufficiency", description: "Deciding whether statement I, II, both or neither is enough."}
+- {id: ent.con.6959, level: 5, entity_type: concept, home: gsp.qnt.0041, label: "Three-Statement Data Sufficiency", description: "Deciding which combination of three statements is enough."}

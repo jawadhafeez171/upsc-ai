@@ -1,0 +1,75 @@
+# Entities for Art & Culture – Architecture & Sculpture. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.0801, level: 5, entity_type: concept, home: gsp.art.0003, label: "Priest-King Bust", description: "Steatite bust of a bearded man from Mohenjo-daro."}
+- {id: ent.con.0802, level: 5, entity_type: concept, home: gsp.art.0003, label: "Harappan Seals", description: "Square steatite seals, often showing a unicorn, bull or other animals, with script."}
+- {id: ent.con.0803, level: 5, entity_type: concept, home: gsp.art.0003, label: "Harappan Terracotta", description: "Terracotta toys, figurines and animal models."}
+- {id: ent.con.0804, level: 5, entity_type: concept, home: gsp.art.0004, label: "Sarnath Lion Capital", description: "Ashokan capital with four lions; adopted as India's national emblem."}
+- {id: ent.con.0805, level: 5, entity_type: concept, home: gsp.art.0004, label: "Ashokan Pillars", description: "Monolithic polished sandstone pillars, mostly of Chunar sandstone."}
+- {id: ent.con.0806, level: 5, entity_type: concept, home: gsp.art.0004, label: "Didarganj Yakshi", description: "Polished sandstone yakshi figure found near Patna."}
+- {id: ent.sit.0801, level: 5, entity_type: site, home: gsp.art.0004, label: "Barabar Caves", aliases: ["Lomas Rishi Cave"], description: "Earliest rock-cut caves, in Bihar, dedicated to the Ajivikas."}
+- {id: ent.sit.0802, level: 5, entity_type: site, home: gsp.art.0005, label: "Sanchi Stupa", description: "Stupa begun under Ashoka with later gateways (toranas); UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.sit.0803, level: 5, entity_type: site, home: gsp.art.0005, label: "Bharhut Stupa", description: "Stupa in Madhya Pradesh known for its carved railings."}
+- {id: ent.sit.0804, level: 5, entity_type: site, home: gsp.art.0005, label: "Amaravati Stupa", description: "Stupa in Andhra Pradesh known for white limestone reliefs."}
+- {id: ent.sit.0805, level: 5, entity_type: site, home: gsp.art.0005, label: "Dhamek Stupa", description: "Stupa at Sarnath marking the site of the first sermon."}
+- {id: ent.con.0807, level: 5, entity_type: concept, home: gsp.art.0005, label: "Parts of a Stupa", description: "Anda (dome), harmika, chhatra, medhi and toranas."}
+- {id: ent.sit.0806, level: 5, entity_type: site, home: gsp.art.0006, label: "Ajanta Caves", description: "Buddhist caves with paintings and sculpture (2nd century BCE–5th century CE); UNESCO World Heritage Site.", also_in: [gsp.art.0045, gsp.art.0019]}
+- {id: ent.sit.0807, level: 5, entity_type: site, home: gsp.art.0006, label: "Ellora Caves", description: "Buddhist, Hindu and Jain caves; UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.sit.0808, level: 5, entity_type: site, home: gsp.art.0006, label: "Elephanta Caves", description: "Shaiva caves near Mumbai with the Maheshmurti; UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.sit.0809, level: 5, entity_type: site, home: gsp.art.0006, label: "Karla Caves", description: "Buddhist chaitya hall in Maharashtra."}
+- {id: ent.sit.0810, level: 5, entity_type: site, home: gsp.art.0006, label: "Udayagiri and Khandagiri Caves", description: "Jain caves near Bhubaneswar associated with Kharavela."}
+- {id: ent.sit.0811, level: 5, entity_type: site, home: gsp.art.0006, label: "Udayagiri Caves (Vidisha)", description: "Gupta-period caves with the Varaha panel."}
+- {id: ent.con.0808, level: 5, entity_type: concept, home: gsp.art.0007, label: "Gandhara School", description: "Kushana-era sculpture with Graeco-Roman influence, mostly in grey schist."}
+- {id: ent.con.0809, level: 5, entity_type: concept, home: gsp.art.0007, label: "Mathura School", description: "Indigenous school in red sandstone, producing Buddhist, Jain and Hindu images."}
+- {id: ent.con.0810, level: 5, entity_type: concept, home: gsp.art.0007, label: "Amaravati School", description: "Narrative sculpture in white limestone under the Satavahanas and Ikshvakus."}
+- {id: ent.con.0811, level: 5, entity_type: concept, home: gsp.art.0007, label: "Chola Bronzes", description: "Bronze images such as Nataraja made by the lost-wax method.", also_in: [gsp.art.0010]}
+- {id: ent.con.0812, level: 5, entity_type: concept, home: gsp.art.0009, label: "Shikhara", description: "Curvilinear tower of the Nagara temple."}
+- {id: ent.sit.0812, level: 5, entity_type: site, home: gsp.art.0009, label: "Khajuraho Temples", description: "Chandela temples including Kandariya Mahadeva; UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.sit.0813, level: 5, entity_type: site, home: gsp.art.0009, label: "Konark Sun Temple", description: "13th-century temple built as a chariot by Narasimhadeva I; UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.sit.0814, level: 5, entity_type: site, home: gsp.art.0009, label: "Lingaraja Temple", description: "Major Kalinga-style temple at Bhubaneswar."}
+- {id: ent.sit.0815, level: 5, entity_type: site, home: gsp.art.0009, label: "Dilwara Temples", description: "Marble Jain temples at Mount Abu."}
+- {id: ent.sit.0816, level: 5, entity_type: site, home: gsp.art.0009, label: "Modhera Sun Temple", description: "Solanki-period sun temple in Gujarat."}
+- {id: ent.con.0813, level: 5, entity_type: concept, home: gsp.art.0009, label: "Kalinga Temple Types", description: "Rekha deul, pidha deul and khakhara deul."}
+- {id: ent.con.0814, level: 5, entity_type: concept, home: gsp.art.0010, label: "Vimana", description: "Pyramidal tower over the sanctum of a Dravida temple."}
+- {id: ent.con.0815, level: 5, entity_type: concept, home: gsp.art.0010, label: "Gopuram", description: "Monumental gateway tower of south Indian temples."}
+- {id: ent.sit.0817, level: 5, entity_type: site, home: gsp.art.0010, label: "Brihadeeswara Temple, Thanjavur", aliases: ["Great Living Chola Temples"], description: "Built by Rajaraja I; part of the Great Living Chola Temples (UNESCO).", also_in: [gsp.art.0045]}
+- {id: ent.sit.0818, level: 5, entity_type: site, home: gsp.art.0010, label: "Shore Temple", description: "Pallava temple at Mahabalipuram built under Rajasimha."}
+- {id: ent.con.0816, level: 5, entity_type: concept, home: gsp.art.0010, label: "Pancha Rathas", description: "Monolithic temples at Mahabalipuram."}
+- {id: ent.sit.0819, level: 5, entity_type: site, home: gsp.art.0010, label: "Kailasanatha Temple, Kanchipuram", description: "Pallava temple built by Rajasimha."}
+- {id: ent.sit.0820, level: 5, entity_type: site, home: gsp.art.0010, label: "Meenakshi Temple, Madurai", description: "Temple known for Nayaka-period gopurams."}
+- {id: ent.sit.0821, level: 5, entity_type: site, home: gsp.art.0010, label: "Airavatesvara Temple, Darasuram", description: "Chola temple of Rajaraja II; part of the Great Living Chola Temples."}
+- {id: ent.con.0817, level: 5, entity_type: concept, home: gsp.art.0011, label: "Vesara Style", description: "Hybrid style of the Deccan combining Nagara and Dravida elements."}
+- {id: ent.sit.0822, level: 5, entity_type: site, home: gsp.art.0011, label: "Kailasa Temple, Ellora", description: "Monolithic temple carved under Rashtrakuta Krishna I."}
+- {id: ent.sit.0823, level: 5, entity_type: site, home: gsp.art.0011, label: "Ramappa Temple", aliases: ["Rudreswara Temple"], description: "Kakatiya temple in Telangana; UNESCO World Heritage Site (2021).", also_in: [gsp.art.0045]}
+- {id: ent.sit.0824, level: 5, entity_type: site, home: gsp.art.0012, label: "Dashavatara Temple, Deogarh", description: "Gupta-period temple with an early shikhara."}
+- {id: ent.sit.0825, level: 5, entity_type: site, home: gsp.art.0012, label: "Bhitargaon Temple", description: "Gupta-period brick temple near Kanpur."}
+- {id: ent.sit.0826, level: 5, entity_type: site, home: gsp.art.0012, label: "Mahabodhi Temple", description: "Brick temple at Bodh Gaya; UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.con.0818, level: 5, entity_type: concept, home: gsp.art.0012, label: "Panchayatana Style", description: "Main shrine surrounded by four subsidiary shrines."}
+- {id: ent.sit.0827, level: 5, entity_type: site, home: gsp.art.0014, label: "Qutb Minar", description: "Begun by Qutbuddin Aibak and completed by Iltutmish; UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.sit.0828, level: 5, entity_type: site, home: gsp.art.0014, label: "Quwwat-ul-Islam Mosque", description: "Early mosque in the Qutb complex."}
+- {id: ent.sit.0829, level: 5, entity_type: site, home: gsp.art.0014, label: "Alai Darwaza", description: "Gateway built by Alauddin Khalji (1311); early true arch and dome."}
+- {id: ent.con.0819, level: 5, entity_type: concept, home: gsp.art.0014, label: "True Arch and Dome", description: "Arcuate construction introduced by the Sultanate builders."}
+- {id: ent.sit.0830, level: 5, entity_type: site, home: gsp.art.0014, label: "Tughlaqabad Fort", description: "Fort city built by Ghiyasuddin Tughlaq."}
+- {id: ent.sit.0831, level: 5, entity_type: site, home: gsp.art.0015, label: "Charminar", description: "Built in Hyderabad by Muhammad Quli Qutb Shah (1591)."}
+- {id: ent.sit.0832, level: 5, entity_type: site, home: gsp.art.0015, label: "Atala Mosque", description: "Sharqi-style mosque at Jaunpur."}
+- {id: ent.sit.0833, level: 5, entity_type: site, home: gsp.art.0015, label: "Jahaz Mahal", description: "Malwa-style palace at Mandu."}
+- {id: ent.sit.0834, level: 5, entity_type: site, home: gsp.art.0016, label: "Humayun's Tomb", description: "Early Mughal garden tomb in Delhi; UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.sit.0835, level: 5, entity_type: site, home: gsp.art.0016, label: "Fatehpur Sikri", description: "Akbar's capital with the Buland Darwaza; UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.sit.0836, level: 5, entity_type: site, home: gsp.art.0016, label: "Taj Mahal", description: "Shah Jahan's marble tomb at Agra; UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.sit.0837, level: 5, entity_type: site, home: gsp.art.0016, label: "Red Fort", aliases: ["Lal Qila"], description: "Shah Jahan's fort at Delhi; UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.sit.0838, level: 5, entity_type: site, home: gsp.art.0016, label: "Agra Fort", description: "Mughal fort at Agra; UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.sit.0839, level: 5, entity_type: site, home: gsp.art.0016, label: "Jama Masjid, Delhi", description: "Mosque built by Shah Jahan."}
+- {id: ent.sit.0840, level: 5, entity_type: site, home: gsp.art.0016, label: "Bibi Ka Maqbara", description: "Aurangabad tomb modelled on the Taj Mahal."}
+- {id: ent.con.0820, level: 5, entity_type: concept, home: gsp.art.0016, label: "Charbagh", description: "Four-part Persian garden plan."}
+- {id: ent.con.0821, level: 5, entity_type: concept, home: gsp.art.0016, label: "Pietra Dura", description: "Inlay of semi-precious stones in marble."}
+- {id: ent.con.0822, level: 5, entity_type: concept, home: gsp.art.0017, label: "Indo-Saracenic Style", description: "Colonial style blending Indian, Islamic and Gothic elements."}
+- {id: ent.sit.0841, level: 5, entity_type: site, home: gsp.art.0017, label: "Chhatrapati Shivaji Maharaj Terminus", aliases: ["Victoria Terminus", "CST"], description: "Victorian Gothic railway station in Mumbai; UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.sit.0842, level: 5, entity_type: site, home: gsp.art.0017, label: "Victoria Memorial", description: "Marble memorial in Kolkata."}
+- {id: ent.sit.0843, level: 5, entity_type: site, home: gsp.art.0017, label: "Rashtrapati Bhavan", description: "Designed by Edwin Lutyens."}
+- {id: ent.per.0801, level: 5, entity_type: person, home: gsp.art.0017, label: "Edwin Lutyens", description: "Architect of New Delhi."}
+- {id: ent.sit.0844, level: 5, entity_type: site, home: gsp.art.0017, label: "Basilica of Bom Jesus", aliases: ["Churches and Convents of Goa"], description: "Church in Old Goa with the relics of St Francis Xavier; part of the Churches of Goa (UNESCO).", also_in: [gsp.art.0045]}
+- {id: ent.sit.0845, level: 5, entity_type: site, home: gsp.art.0017, label: "St. Paul's Cathedral, Kolkata", description: "Gothic Revival cathedral."}
+- {id: ent.sit.0846, level: 5, entity_type: site, home: gsp.art.0017, label: "San Thome Basilica", description: "Church in Chennai associated with St Thomas."}
+- {id: ent.sit.0847, level: 5, entity_type: site, home: gsp.art.0017, label: "Capitol Complex, Chandigarh", description: "Designed by Le Corbusier; UNESCO World Heritage Site.", also_in: [gsp.art.0045]}
+- {id: ent.per.0802, level: 5, entity_type: person, home: gsp.art.0017, label: "Le Corbusier", description: "Architect who planned Chandigarh."}

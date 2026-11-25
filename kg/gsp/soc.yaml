@@ -1,0 +1,85 @@
+# GS Prelims map: Society & Social Justice (subject code: soc).
+# Covers UPSC GS1 Indian Society and GS2 Social Justice, and KAS GS Paper I Section II (Social and Political Perspective).
+# Linked, not repeated: constitutional safeguards, reservation cases and commissions (Polity); census, urbanisation and
+# migration data (Geography); historical social movements (History); Forest Rights Act (Environment); poverty, labour codes
+# and rural programmes (Economy); health programmes and diseases (Science & Tech). Naxalism and terrorism are in Internal Security.
+
+map: gsp
+subject: soc
+nodes:
+
+- id: gsp.soc.0001
+  level: 1
+  label: "Society & Social Justice"
+  aliases: [Social Justice, Sociology]
+  description: "Indian society and its institutions, social change and social issues, population, women, children and vulnerable sections, the social sector, and social justice in Karnataka."
+  exam_tags: {set: [all_gs_objective]}
+  sources: ["upsc-cse-syllabus: Mains GS1 – Salient features of Indian Society, Diversity of India; Role of women and women's organisation, population and associated issues, poverty and developmental issues, urbanization; Effects of globalization on Indian society; Social empowerment, communalism, regionalism & secularism", "upsc-cse-syllabus: Mains GS2 – Welfare schemes for vulnerable sections; Development and management of Social Sector/Services relating to Health, Education, Human Resources; Issues relating to poverty and hunger", "kpsc-kas-mains-syllabus-2021: GS Paper I Section II – Social and Political Perspective"]
+
+# ═════════════ INDIAN SOCIETY ═════════════
+- {id: gsp.soc.0002, level: 2, home: gsp.soc.0001, label: "Indian Society", aliases: [Salient Features of Indian Society], description: "Diversity, family and marriage, caste, religion, tribes, village society and sociological concepts."}
+- {id: gsp.soc.0003, level: 3, home: gsp.soc.0002, label: "Diversity & Unity of India", aliases: [Unity in Diversity, Pluralism], description: "Linguistic, religious, ethnic and regional diversity and the bonds of unity."}
+- {id: gsp.soc.0004, level: 3, home: gsp.soc.0002, label: "Family, Marriage & Kinship", aliases: [Joint Family, Marriage], description: "Joint and nuclear families, marriage forms and kinship systems and their change."}
+- {id: gsp.soc.0005, level: 3, home: gsp.soc.0002, label: "Caste System", aliases: [Caste, Varna], description: "Varna and jati, caste hierarchy, caste mobility and caste in politics."}
+- {id: gsp.soc.0006, level: 3, home: gsp.soc.0002, label: "Religion & Secularism", aliases: [Secularism, Indian Secularism], description: "Religious diversity, Indian and Western secularism and religion in public life.", also_in: [gsp.pol.0033]}
+- {id: gsp.soc.0007, level: 3, home: gsp.soc.0002, label: "Tribes in India", aliases: [Tribal Society, Adivasis], description: "Tribal communities, PVTGs, tribal issues and tribal identity."}
+- {id: gsp.soc.0008, level: 3, home: gsp.soc.0002, label: "Village Community & Agrarian Society", aliases: [Rural Society, Village Community], description: "Village social structure, traditional power, the jajmani system, indebtedness and the changing rural scene."}
+- {id: gsp.soc.0009, level: 3, home: gsp.soc.0002, label: "Social Change & Sociological Concepts", aliases: [Social Change], description: "Theories of social change, Sanskritisation, Westernisation, modernisation and social stratification."}
+
+# ═════════════ SOCIAL ISSUES ═════════════
+- {id: gsp.soc.0010, level: 2, home: gsp.soc.0001, label: "Social Issues & Movements", aliases: [Social Problems], description: "Communalism and regionalism, social evils, globalisation, urban problems, social movements and youth."}
+- {id: gsp.soc.0011, level: 3, home: gsp.soc.0010, label: "Communalism, Regionalism & Linguism", aliases: [Regionalism], description: "Communal and regional identities, language politics, vote-bank politics and national integration."}
+- {id: gsp.soc.0012, level: 3, home: gsp.soc.0010, label: "Social Evils", aliases: [Social Evils in India], description: "Dowry, child marriage, untouchability, superstition, fundamentalism and corruption as social problems."}
+- {id: gsp.soc.0013, level: 3, home: gsp.soc.0010, label: "Globalisation & Indian Society", aliases: [Effects of Globalisation], description: "Effects of globalisation and the market economy on culture, family, work and inequality."}
+- {id: gsp.soc.0014, level: 3, home: gsp.soc.0010, label: "Urbanisation & Urban Social Problems", description: "Urban growth and its social effects: slums, urban poverty, crime and loneliness.", also_in: [gsp.geo.0065]}
+- {id: gsp.soc.0015, level: 3, home: gsp.soc.0010, label: "Social Movements", aliases: [Social Movements in India], description: "Dalit, women's, peasant, tribal, environmental and backward-class movements.", also_in: [gsp.his.0160]}
+- {id: gsp.soc.0016, level: 3, home: gsp.soc.0010, label: "Youth & Changing Values", aliases: [Generation Gap], description: "Intergenerational gap, role conflict, youth unrest, and modernity versus tradition."}
+
+# ═════════════ POPULATION ═════════════
+- {id: gsp.soc.0017, level: 2, home: gsp.soc.0001, label: "Population Issues", aliases: [Demographic Issues], description: "Population trends and policy, demographic dividend and ageing, and migration."}
+- {id: gsp.soc.0018, level: 3, home: gsp.soc.0017, label: "Population Trends & Policy", aliases: [Population Policy, Population Control], description: "Population growth, fertility, sex ratio, census and population policies.", also_in: [gsp.geo.0065]}
+- {id: gsp.soc.0019, level: 3, home: gsp.soc.0017, label: "Demographic Dividend & Ageing", aliases: [Ageing Population], description: "Working-age population, its use and the coming rise in the elderly."}
+- {id: gsp.soc.0020, level: 3, home: gsp.soc.0017, label: "Migration & Society", aliases: [Internal Migration, Migrant Workers], description: "Internal and international migration and its social effects.", also_in: [gsp.geo.0035]}
+
+# ═════════════ WOMEN ═════════════
+- {id: gsp.soc.0021, level: 2, home: gsp.soc.0001, label: "Women & Gender", aliases: [Women Empowerment, Gender Issues], description: "Status of women, laws, schemes and institutions for women, and gender minorities."}
+- {id: gsp.soc.0022, level: 3, home: gsp.soc.0021, label: "Status of Women & Gender Gaps", aliases: [Status of Women, Gender Inequality], description: "Sex ratio, female work participation, violence against women and women's representation."}
+- {id: gsp.soc.0023, level: 3, home: gsp.soc.0021, label: "Laws for Women", aliases: [Women's Rights Laws], description: "Laws on dowry, domestic violence, sexual harassment, maternity and marriage."}
+- {id: gsp.soc.0024, level: 3, home: gsp.soc.0021, label: "Schemes & Institutions for Women", aliases: [Women Schemes], description: "Central schemes and bodies for women's safety and empowerment."}
+- {id: gsp.soc.0025, level: 3, home: gsp.soc.0021, label: "Women's Organisations & Movements", aliases: [Women's Movement, Feminism], description: "Women's organisations and movements in India."}
+
+# ═════════════ CHILDREN ═════════════
+- {id: gsp.soc.0026, level: 2, home: gsp.soc.0001, label: "Children", aliases: [Child Rights, Child Welfare], description: "Child rights and protection laws, and child development and nutrition schemes."}
+- {id: gsp.soc.0027, level: 3, home: gsp.soc.0026, label: "Child Rights & Protection Laws", aliases: [Child Protection], description: "Laws on child labour, child marriage, sexual offences against children and juvenile justice."}
+- {id: gsp.soc.0028, level: 3, home: gsp.soc.0026, label: "Child Development & Nutrition Schemes", aliases: [ICDS, Anganwadi], description: "Anganwadis, nutrition missions, school meals and child protection schemes."}
+
+# ═════════════ VULNERABLE SECTIONS ═════════════
+- {id: gsp.soc.0029, level: 2, home: gsp.soc.0001, label: "Vulnerable Sections & Social Justice", aliases: [Vulnerable Sections, Weaker Sections, Marginalised Groups], description: "SCs, STs, OBCs, minorities, persons with disabilities, transgender persons, the elderly and informal workers."}
+- {id: gsp.soc.0030, level: 3, home: gsp.soc.0029, label: "Scheduled Castes & Untouchability", aliases: [Dalits, Scheduled Castes], description: "Untouchability, atrocities, manual scavenging and welfare of SCs.", also_in: [gsp.pol.0036]}
+- {id: gsp.soc.0031, level: 3, home: gsp.soc.0029, label: "Scheduled Tribes & Tribal Welfare", aliases: [Tribal Welfare, Scheduled Tribes], description: "Tribal rights, forest rights, PVTG and tribal development schemes."}
+- {id: gsp.soc.0032, level: 3, home: gsp.soc.0029, label: "Backward Classes & Reservation", aliases: [OBCs, Reservation, Reservations in India], description: "OBC identification, commissions, the creamy layer, sub-classification and caste census.", also_in: [gsp.pol.0036]}
+- {id: gsp.soc.0033, level: 3, home: gsp.soc.0029, label: "Minorities", aliases: [Religious Minorities, Minority Welfare], description: "Socio-economic status and welfare of minorities."}
+- {id: gsp.soc.0034, level: 3, home: gsp.soc.0029, label: "Persons with Disabilities", aliases: [Divyangjan, Disability Rights, PwD], description: "Rights and schemes for persons with disabilities."}
+- {id: gsp.soc.0035, level: 3, home: gsp.soc.0029, label: "Transgender Persons & LGBTQ+ Rights", aliases: [Transgender Rights, Third Gender, LGBTQ], description: "Legal recognition and rights of transgender and queer persons."}
+- {id: gsp.soc.0036, level: 3, home: gsp.soc.0029, label: "Senior Citizens", aliases: [Elderly, Old Age], description: "Rights and welfare of the elderly."}
+- {id: gsp.soc.0037, level: 3, home: gsp.soc.0029, label: "Bonded Labour, Trafficking & Informal Workers", aliases: [Bonded Labour], description: "Bonded labour, trafficking, beggary and the welfare of unorganised workers.", also_in: [gsp.eco.0008]}
+
+# ═════════════ SOCIAL SECTOR ═════════════
+- {id: gsp.soc.0038, level: 2, home: gsp.soc.0001, label: "Social Sector: Education, Health & Hunger", aliases: [Social Sector], description: "Education, health policy, hunger and nutrition, and social security and welfare delivery."}
+- {id: gsp.soc.0039, level: 3, home: gsp.soc.0038, label: "Education", aliases: [Education Policy, NEP], description: "Education policy, school and higher education, outcomes and regulators."}
+- {id: gsp.soc.0040, level: 3, home: gsp.soc.0038, label: "Health Policy & Indicators", aliases: [Health Sector, Public Health], description: "Health policy, health financing and health indicators such as IMR and MMR.", also_in: [gsp.sci.0029]}
+- {id: gsp.soc.0041, level: 3, home: gsp.soc.0038, label: "Hunger & Malnutrition", aliases: [Malnutrition, Hunger], description: "Stunting, wasting, anaemia, hunger indices and nutrition policy.", also_in: [gsp.eco.0042]}
+- {id: gsp.soc.0042, level: 3, home: gsp.soc.0038, label: "Social Security & Welfare Delivery", aliases: [Social Security, Social Welfare], description: "Pensions, social assistance, social audit and welfare delivery.", also_in: [gsp.pol.0131, epf.sse.0002]}
+
+# ═════════════ KARNATAKA ═════════════
+- id: gsp.soc.0043
+  level: 2
+  home: gsp.soc.0001
+  label: "Society & Social Justice in Karnataka"
+  aliases: [Karnataka Society]
+  description: "Backward classes and reservation, social movements, caste and politics, and social welfare in Karnataka."
+  exam_tags: {remove: [national_only]}
+- {id: gsp.soc.0044, level: 3, home: gsp.soc.0043, label: "Backward Classes & Reservation in Karnataka", aliases: [Karnataka Backward Classes Commissions], description: "Backward-class commissions, caste surveys and reservation policy in Karnataka.", also_in: [gsp.pol.0139]}
+- {id: gsp.soc.0045, level: 3, home: gsp.soc.0043, label: "Social Movements in Karnataka", aliases: [Dalit Movement in Karnataka, Farmers' Movement in Karnataka], description: "Dalit, farmers', language and literary movements after unification.", also_in: [gsp.his.0203]}
+- {id: gsp.soc.0046, level: 3, home: gsp.soc.0043, label: "Caste, Community & Politics in Karnataka", aliases: [Caste Politics in Karnataka], description: "Dominant communities, AHINDA politics and the social base of parties."}
+- {id: gsp.soc.0047, level: 3, home: gsp.soc.0043, label: "Social Welfare in Karnataka", aliases: [Karnataka Social Welfare], description: "Welfare of SCs, STs, women, children and minorities in Karnataka.", also_in: [gsp.eco.0083]}

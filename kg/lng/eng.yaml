@@ -1,0 +1,42 @@
+# Languages map: General English (code eng).
+map: lng
+subject: eng
+nodes:
+
+- id: lng.eng.0001
+  level: 1
+  label: "General English"
+  aliases: ["English", "English Language"]
+  description: "English grammar, vocabulary, verbal ability, and comprehension and writing."
+  exam_tags: {set: [karnataka_language, teaching_school, kpsc.kas.mains.english]}
+  sources: ["KPSC/KEA General English papers", "TET language papers", "kpsc-kas-mains-syllabus-2021: Qualifying English"]
+
+- {id: lng.eng.0002, level: 2, home: lng.eng.0001, label: "English Grammar", description: "Parts of speech, tenses, agreement, voice, narration and sentence structure."}
+- {id: lng.eng.0003, level: 3, home: lng.eng.0002, label: "Parts of Speech", aliases: ["Parts of Speech in English"], description: "Nouns, pronouns, adjectives, verbs, adverbs, prepositions, conjunctions and interjections."}
+- {id: lng.eng.0004, level: 3, home: lng.eng.0002, label: "Tenses", aliases: ["English Tenses"], description: "Twelve tenses and their uses."}
+- {id: lng.eng.0005, level: 3, home: lng.eng.0002, label: "Subject–Verb Agreement", aliases: ["Concord"], description: "Rules of agreement between subject and verb."}
+- {id: lng.eng.0006, level: 3, home: lng.eng.0002, label: "Active & Passive Voice", aliases: ["Voice"], description: "Changing sentences from active to passive voice."}
+- {id: lng.eng.0007, level: 3, home: lng.eng.0002, label: "Direct & Indirect Speech", aliases: ["Narration", "Reported Speech"], description: "Reporting statements, questions and commands."}
+- {id: lng.eng.0008, level: 3, home: lng.eng.0002, label: "Modals, Conditionals & Non-Finites", aliases: ["Modals", "Conditionals", "Gerund"], description: "Modal verbs, if-clauses, gerunds, infinitives and participles."}
+- {id: lng.eng.0009, level: 3, home: lng.eng.0002, label: "Sentences, Clauses & Question Tags", aliases: ["Question Tags", "Clauses"], description: "Simple, compound and complex sentences; clauses; question tags."}
+- {id: lng.eng.0010, level: 3, home: lng.eng.0002, label: "Punctuation", aliases: ["Punctuation Marks"], description: "Use of full stop, comma, apostrophe and other marks."}
+
+- {id: lng.eng.0011, level: 2, home: lng.eng.0001, label: "English Vocabulary", description: "Synonyms, antonyms, one-word substitutes, idioms, phrasal verbs and spelling."}
+- {id: lng.eng.0012, level: 3, home: lng.eng.0011, label: "Synonyms & Antonyms", aliases: ["Synonyms", "Antonyms"], description: "Words of similar and opposite meaning."}
+- {id: lng.eng.0013, level: 3, home: lng.eng.0011, label: "One-Word Substitution", aliases: ["One Word Substitutes"], description: "Single words for phrases, such as philanthropist and omnipotent."}
+- {id: lng.eng.0014, level: 3, home: lng.eng.0011, label: "Idioms & Phrases", aliases: ["Idioms"], description: "Meanings of common idioms and phrases."}
+- {id: lng.eng.0015, level: 3, home: lng.eng.0011, label: "Phrasal Verbs", description: "Verb and particle combinations such as give up and look after."}
+- {id: lng.eng.0016, level: 3, home: lng.eng.0011, label: "Spelling & Confusable Words", aliases: ["Homophones", "Spelling"], description: "Commonly misspelt words, homophones and confusables."}
+- {id: lng.eng.0017, level: 3, home: lng.eng.0011, label: "Foreign Words & Phrases", aliases: ["Foreign Phrases"], description: "Latin and French phrases used in English, such as ad hoc and bona fide."}
+
+- {id: lng.eng.0018, level: 2, home: lng.eng.0001, label: "Verbal Ability", aliases: ["Verbal Aptitude"], description: "Error spotting, sentence improvement, cloze tests, para jumbles and sentence completion."}
+- {id: lng.eng.0019, level: 3, home: lng.eng.0018, label: "Error Spotting", aliases: ["Spotting Errors", "Sentence Correction"], description: "Finding the grammatical error in a sentence."}
+- {id: lng.eng.0020, level: 3, home: lng.eng.0018, label: "Sentence Improvement", description: "Replacing a part of a sentence with the correct form."}
+- {id: lng.eng.0021, level: 3, home: lng.eng.0018, label: "Fill in the Blanks & Cloze Test", aliases: ["Cloze Test"], description: "Choosing words for blanks in sentences and passages."}
+- {id: lng.eng.0022, level: 3, home: lng.eng.0018, label: "Para Jumbles & Sentence Arrangement", aliases: ["Para Jumbles", "Sentence Rearrangement"], description: "Arranging sentences or parts into a meaningful order."}
+
+- {id: lng.eng.0023, level: 2, home: lng.eng.0001, label: "English Comprehension & Writing", description: "Comprehension, précis, letters, essays and communication skills."}
+- {id: lng.eng.0024, level: 3, home: lng.eng.0023, label: "Précis Writing", aliases: ["Precis"], description: "Summarising a passage in fewer words."}
+- {id: lng.eng.0025, level: 3, home: lng.eng.0023, label: "Letter, Email & Report Writing", aliases: ["Letter Writing"], description: "Formal and informal letters, emails and reports."}
+- {id: lng.eng.0026, level: 3, home: lng.eng.0023, label: "Essay & Paragraph Writing", aliases: ["Essay Writing"], description: "Structure and style of essays and paragraphs."}
+

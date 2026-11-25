@@ -1,0 +1,117 @@
+# FROZEN 2026-11-24: IDs are permanent. Edit this YAML directly; do not regenerate. New nodes take the next free serial.
+# Anthropology optional: Anthropology Paper II (code ptw). Level 2 = official numbered line (verbatim); level 3 = official
+# sub-line (a), (b)… where printed, otherwise a theme; level 4 = dimension. Official typos kept; correct forms in aliases.
+# Extraction artefacts to check against the printed notification: Checked against the printed notification on 2026-11-24: PreDarwinian, HardyWeinberg, magicoreligious and postHarappan are printed typos and are kept, with correct forms in aliases | PDF text-layer split words (cultu re, marriag e, trib al and others) are not in the print and were joined
+map: ant
+subject: ptw
+nodes:
+
+- id: ant.ptw.0001
+  level: 1
+  kind: paper
+  label: "Anthropology Paper II"
+  aliases: ["Anthropology P2", "Indian Anthropology"]
+  description: "Indian anthropology: Indian culture and civilisation, social system, village and tribal India, weaker sections and tribal development."
+  exam_tags: {set: [upsc.cse.opt.anthropology.p2]}
+  sources: ["upsc-cse-syllabus: Optional Subject – Anthropology"]
+  status: approved
+
+- {id: ant.ptw.0002, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "1.1 Evolution of Indian Culture & Civilisation", official_no: "1.1", syllabus_text: "Evolution of the Indian Culture and Civilization — Prehistoric (Palaeolithic, Mesolithic, Neolithic and Neolithic Chalcolithic). Protohistoric (Indus Civilization): Pre- Harappan, Harappan and postHarappan cultures. Contributions of tribal cultures to Indian civilization.", aliases: ["Post-Harappan"], description: "Part of Unit 1. ", status: approved}
+- {id: ant.ptw.0003, level: 3, kind: theme, home: ant.ptw.0002, label: "Prehistoric Cultures of India", description: "Palaeolithic to Chalcolithic cultures of India.", links: [{rel: evidence_for, to: gsp.his.0007}, {rel: evidence_for, to: ent.sit.0105}, {rel: evidence_for, to: ent.sit.0108}], status: approved}
+- {id: ant.ptw.0004, level: 3, kind: theme, home: ant.ptw.0002, label: "Indus Civilisation and Its Phases", description: "Pre-Harappan, Harappan and post-Harappan cultures.", links: [{rel: evidence_for, to: gsp.his.0012}], status: approved}
+- {id: ant.ptw.0005, level: 3, kind: theme, home: ant.ptw.0002, label: "Tribal Contributions to Indian Civilisation", description: "Contributions of tribal cultures.", links: [{rel: evidence_for, to: gsp.soc.0007}], status: approved}
+
+- {id: ant.ptw.0006, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "1.2 Palaeo-Anthropological Evidence from India", official_no: "1.2", syllabus_text: "Palaeo – anthropological evidences from India with special reference to Siwaliks and Narmada basin (Ramapithecus, Sivapithecus and Narmada Man).", description: "Part of Unit 1. ", status: approved}
+- {id: ant.ptw.0007, level: 3, kind: theme, home: ant.ptw.0006, label: "Siwalik and Narmada Fossils", description: "Fossil evidence from the Siwaliks and the Narmada basin.", status: approved}
+- {id: ant.ptw.0008, level: 4, kind: dimension, home: ant.ptw.0007, label: "Ramapithecus", status: approved}
+- {id: ant.ptw.0009, level: 4, kind: dimension, home: ant.ptw.0007, label: "Sivapithecus", status: approved}
+- {id: ant.ptw.0010, level: 4, kind: dimension, home: ant.ptw.0007, label: "Narmada Man", status: approved}
+
+- {id: ant.ptw.0011, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "1.3 Ethno-Archaeology in India", official_no: "1.3", syllabus_text: "Ethno-archaeology in India : The concept of ethno-archaeology; Survivals and Parallels among the hunting, foraging, fishing, pastoral and peasant communities including arts and crafts producing communities.", description: "Part of Unit 1. ", status: approved}
+- {id: ant.ptw.0012, level: 3, kind: theme, home: ant.ptw.0011, label: "Survivals and Parallels", description: "Living communities as evidence of past ways of life.", links: [{rel: evidence_for, to: gsp.his.0007}], status: approved}
+
+- {id: ant.ptw.0013, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "2 Demographic Profile of India", official_no: "2", syllabus_text: "Demographic profile of India — Ethnic and linguistic elements in the Indian population and their distribution. Indian population – factors influencing its structure and growth.", description: "Official syllabus line 2.", status: approved}
+- {id: ant.ptw.0014, level: 3, kind: theme, home: ant.ptw.0013, label: "Ethnic and Linguistic Elements", description: "Racial and linguistic groups of India and their distribution.", links: [{rel: evidence_for, to: gsp.soc.0003}], status: approved}
+- {id: ant.ptw.0015, level: 4, kind: dimension, home: ant.ptw.0014, label: "Racial Classification of India (Risley and Guha)", status: approved}
+- {id: ant.ptw.0016, level: 3, kind: theme, home: ant.ptw.0013, label: "Structure and Growth of Indian Population", description: "Factors shaping India's population.", links: [{rel: evidence_for, to: gsp.soc.0017}], status: approved}
+
+- {id: ant.ptw.0017, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "3.1 Traditional Indian Social System", official_no: "3.1", syllabus_text: "The structure and nature of traditional Indian social system — Varnashram, Purushartha, Karma, Rina and Rebirth.", description: "Part of Unit 3. ", status: approved}
+- {id: ant.ptw.0018, level: 3, kind: theme, home: ant.ptw.0017, label: "Varnashrama, Purushartha, Karma and Rina", description: "Foundational concepts of the traditional social system.", links: [{rel: evidence_for, to: gsp.art.0040}], status: approved}
+
+- {id: ant.ptw.0019, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "3.2 Caste System in India", official_no: "3.2", syllabus_text: "Caste system in India- structure and characteristics, Varna and caste, Theories of origin of caste system, Dominant caste, Caste mobility, Future of caste system, Jajmani system, Tribe- caste continuum.", description: "Part of Unit 3. ", status: approved}
+- {id: ant.ptw.0020, level: 3, kind: theme, home: ant.ptw.0019, label: "Structure and Theories of Caste", description: "Features of caste and theories of its origin.", links: [{rel: evidence_for, to: gsp.soc.0005}], status: approved}
+- {id: ant.ptw.0021, level: 4, kind: dimension, home: ant.ptw.0020, label: "Theories of Origin of Caste", status: approved}
+- {id: ant.ptw.0022, level: 3, kind: theme, home: ant.ptw.0019, label: "Dominant Caste, Mobility & Jajmani", description: "Dominant caste, caste mobility and the jajmani system.", links: [{rel: evidence_for, to: gsp.soc.0008}], status: approved}
+- {id: ant.ptw.0023, level: 4, kind: dimension, home: ant.ptw.0022, label: "Tribe–Caste Continuum", status: approved}
+
+- {id: ant.ptw.0024, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "3.3 Sacred Complex & Nature-Man-Spirit Complex", official_no: "3.3", syllabus_text: "Sacred Complex and Nature- Man-Spirit Complex.", description: "Part of Unit 3. ", status: approved}
+- {id: ant.ptw.0025, level: 3, kind: theme, home: ant.ptw.0024, label: "Sacred Complex", description: "L.P. Vidyarthi's concepts of the sacred complex and nature-man-spirit complex.", status: approved}
+- {id: ant.ptw.0026, level: 4, kind: dimension, home: ant.ptw.0025, label: "L.P. Vidyarthi", status: approved}
+
+- {id: ant.ptw.0027, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "3.4 Impact of Buddhism, Jainism, Islam & Christianity", official_no: "3.4", syllabus_text: "Impact of Buddhism, Jainism, Islam and Christianity on Indian society.", description: "Part of Unit 3. ", status: approved}
+- {id: ant.ptw.0028, level: 3, kind: theme, home: ant.ptw.0027, label: "Religions and Indian Society", description: "Effects of major religions on Indian society.", links: [{rel: evidence_for, to: gsp.his.0027}, {rel: evidence_for, to: gsp.his.0032}, {rel: evidence_for, to: gsp.art.0041}], status: approved}
+
+- {id: ant.ptw.0029, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "4 Emergence of Anthropology in India", official_no: "4", syllabus_text: "Emergence and growth of anthropology in India-Contributions of the 18th, 19th and early 20th Century scholar-administrators. Contributions of Indian anthropologists to tribal and caste studies.", description: "Official syllabus line 4.", status: approved}
+- {id: ant.ptw.0030, level: 3, kind: theme, home: ant.ptw.0029, label: "Scholar-Administrators", description: "Colonial scholar-administrators who studied Indian peoples.", links: [{rel: evidence_for, to: ent.con.8524}], status: approved}
+- {id: ant.ptw.0031, level: 4, kind: dimension, home: ant.ptw.0030, label: "H.H. Risley", status: approved}
+- {id: ant.ptw.0032, level: 4, kind: dimension, home: ant.ptw.0030, label: "J.H. Hutton", status: approved}
+- {id: ant.ptw.0033, level: 4, kind: dimension, home: ant.ptw.0030, label: "Verrier Elwin", status: approved}
+- {id: ant.ptw.0034, level: 3, kind: theme, home: ant.ptw.0029, label: "Indian Anthropologists", description: "Indian anthropologists' work on tribes and caste.", links: [{rel: evidence_for, to: ent.per.8501}, {rel: evidence_for, to: ent.per.8502}], status: approved}
+- {id: ant.ptw.0035, level: 4, kind: dimension, home: ant.ptw.0034, label: "S.C. Roy", status: approved}
+- {id: ant.ptw.0036, level: 4, kind: dimension, home: ant.ptw.0034, label: "Iravati Karve", status: approved}
+- {id: ant.ptw.0037, level: 4, kind: dimension, home: ant.ptw.0034, label: "S.C. Dube", status: approved}
+- {id: ant.ptw.0038, level: 4, kind: dimension, home: ant.ptw.0034, label: "B.S. Guha", status: approved}
+
+- {id: ant.ptw.0039, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "5.1 Indian Village", official_no: "5.1", syllabus_text: "Indian Village: Significance of village study in India; Indian village as a social system; Traditional and changing patterns of settlement and inter-caste relations; Agrarian relations in Indian villages; Impact of globalization on Indian villages.", description: "Part of Unit 5. ", status: approved}
+- {id: ant.ptw.0040, level: 3, kind: theme, home: ant.ptw.0039, label: "Village Studies in India", description: "Village as a social system and major village studies.", links: [{rel: evidence_for, to: gsp.soc.0008}], status: approved}
+- {id: ant.ptw.0041, level: 4, kind: dimension, home: ant.ptw.0040, label: "Rampura (M.N. Srinivas)", status: approved}
+- {id: ant.ptw.0042, level: 4, kind: dimension, home: ant.ptw.0040, label: "Shamirpet (S.C. Dube)", status: approved}
+- {id: ant.ptw.0043, level: 3, kind: theme, home: ant.ptw.0039, label: "Agrarian Relations & Globalisation in Villages", description: "Agrarian relations and the effects of globalisation.", links: [{rel: evidence_for, to: gsp.eco.0037}, {rel: evidence_for, to: gsp.soc.0013}], status: approved}
+
+- {id: ant.ptw.0044, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "5.2 Linguistic & Religious Minorities", official_no: "5.2", syllabus_text: "Linguistic and religious minorities and their social, political and economic status.", description: "Part of Unit 5. ", status: approved}
+- {id: ant.ptw.0045, level: 3, kind: theme, home: ant.ptw.0044, label: "Status of Minorities", description: "Social, political and economic status of minorities.", links: [{rel: evidence_for, to: gsp.soc.0033}], status: approved}
+
+- {id: ant.ptw.0046, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "5.3 Processes of Socio-Cultural Change", official_no: "5.3", syllabus_text: "Indigenous and exogenous processes of socio-cultural change in Indian society: Sanskritization, Westernization, Modernization; Inter-play of little and great traditions; Panchayati raj and social change; Media and social change.", description: "Part of Unit 5. ", status: approved}
+- {id: ant.ptw.0047, level: 3, kind: theme, home: ant.ptw.0046, label: "Sanskritisation, Westernisation & Modernisation", description: "Processes of change in Indian society.", links: [{rel: evidence_for, to: gsp.soc.0009}, {rel: evidence_for, to: ent.con.8540}], status: approved}
+- {id: ant.ptw.0048, level: 3, kind: theme, home: ant.ptw.0046, label: "Panchayati Raj, Media & Social Change", description: "Effects of panchayats and media on society.", links: [{rel: evidence_for, to: gsp.pol.0098}], status: approved}
+
+- {id: ant.ptw.0049, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "6.1 Tribal Situation in India", official_no: "6.1", syllabus_text: "Tribal situation in India – Bio-genetic variability, linguistic and socio- economic characteristics of tribal populations and their distribution.", description: "Part of Unit 6. ", status: approved}
+- {id: ant.ptw.0050, level: 3, kind: theme, home: ant.ptw.0049, label: "Distribution & Characteristics of Tribes", description: "Bio-genetic, linguistic and socio-economic features of tribes.", links: [{rel: evidence_for, to: gsp.soc.0007}], status: approved}
+
+- {id: ant.ptw.0051, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "6.2 Problems of Tribal Communities", official_no: "6.2", syllabus_text: "Problems of the tribal Communities — land alienation, poverty, indebtedness, low literacy, poor educational facilities, unemployment, underemployment, health and nutrition.", description: "Part of Unit 6. ", status: approved}
+- {id: ant.ptw.0052, level: 3, kind: theme, home: ant.ptw.0051, label: "Land Alienation, Poverty & Indebtedness", description: "Economic problems of tribes.", links: [{rel: evidence_for, to: gsp.soc.0007}, {rel: evidence_for, to: gsp.soc.0031}], status: approved}
+- {id: ant.ptw.0053, level: 3, kind: theme, home: ant.ptw.0051, label: "Education, Health & Nutrition among Tribes", description: "Social-sector problems of tribes.", links: [{rel: evidence_for, to: gsp.soc.0038}], status: approved}
+
+- {id: ant.ptw.0054, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "6.3 Development Projects, Displacement & Forest Policy", official_no: "6.3", syllabus_text: "Developmental projects and their impact on tribal displacement and problems of rehabilitation. Development of forest policy and tribals. Impact of urbanization and industrialization on tribal populations.", description: "Part of Unit 6. ", status: approved}
+- {id: ant.ptw.0055, level: 3, kind: theme, home: ant.ptw.0054, label: "Displacement and Rehabilitation", description: "Tribal displacement by projects and rehabilitation.", links: [{rel: evidence_for, to: gsp.soc.0031}], status: approved}
+- {id: ant.ptw.0056, level: 3, kind: theme, home: ant.ptw.0054, label: "Forest Policy and Tribals", description: "Forest policies and forest rights of tribals.", links: [{rel: evidence_for, to: gsp.env.0027}], status: approved}
+
+- {id: ant.ptw.0057, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "7.1 Exploitation of SCs, STs & OBCs; Safeguards", official_no: "7.1", syllabus_text: "Problems of exploitation and deprivation of Scheduled Castes, Scheduled Tribes and Other Backward Classes. Constitutional safeguards for Scheduled Tribes and Scheduled Castes.", description: "Part of Unit 7. ", status: approved}
+- {id: ant.ptw.0058, level: 3, kind: theme, home: ant.ptw.0057, label: "Deprivation of Weaker Sections", description: "Exploitation of SCs, STs and OBCs.", links: [{rel: evidence_for, to: gsp.soc.0030}, {rel: evidence_for, to: gsp.soc.0032}], status: approved}
+- {id: ant.ptw.0059, level: 3, kind: theme, home: ant.ptw.0057, label: "Constitutional Safeguards", description: "Safeguards for SCs and STs.", links: [{rel: evidence_for, to: gsp.pol.0036}, {rel: evidence_for, to: gsp.pol.0095}], status: approved}
+
+- {id: ant.ptw.0060, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "7.2 Social Change in Contemporary Tribal Societies", official_no: "7.2", syllabus_text: "Social change and contemporary tribal societies: Impact of modern democratic institutions, development programmes and welfare measures on tribals and weaker sections.", description: "Part of Unit 7. ", status: approved}
+- {id: ant.ptw.0061, level: 3, kind: theme, home: ant.ptw.0060, label: "Democratic Institutions, Development & Welfare", description: "Effects of modern institutions and programmes on tribes.", links: [{rel: evidence_for, to: gsp.soc.0031}, {rel: evidence_for, to: gsp.pol.0102}], status: approved}
+
+- {id: ant.ptw.0062, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "7.3 Ethnicity, Ethnic Conflicts & Tribal Unrest", official_no: "7.3", syllabus_text: "The concept of ethnicity; Ethnic conflicts and political developments; Unrest among tribal communities; Regionalism and demand for autonomy; Pseudo-tribalism; Social change among the tribes during colonial and post-Independent India.", description: "Part of Unit 7. ", status: approved}
+- {id: ant.ptw.0063, level: 3, kind: theme, home: ant.ptw.0062, label: "Ethnicity and Ethnic Conflict", description: "Ethnic identity and conflict.", links: [{rel: evidence_for, to: gsp.sec.0010}, {rel: evidence_for, to: gsp.soc.0011}], status: approved}
+- {id: ant.ptw.0064, level: 3, kind: theme, home: ant.ptw.0062, label: "Tribal Unrest and Demands for Autonomy", description: "Tribal movements and autonomy demands.", links: [{rel: evidence_for, to: gsp.soc.0015}, {rel: evidence_for, to: gsp.his.0119}], status: approved}
+
+- {id: ant.ptw.0065, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "8.1 Impact of Religions on Tribal Societies", official_no: "8.1", syllabus_text: "Impact of Hinduism, Buddhism, Christianity, Islam and other religions on tribal societies.", description: "Part of Unit 8. ", status: approved}
+- {id: ant.ptw.0066, level: 3, kind: theme, home: ant.ptw.0065, label: "Religion and Tribal Societies", description: "Effects of major religions on tribal life.", links: [{rel: evidence_for, to: gsp.soc.0007}], status: approved}
+
+- {id: ant.ptw.0067, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "8.2 Tribe and Nation State", official_no: "8.2", syllabus_text: "Tribe and nation state — a comparative study of tribal communities in India and other countries.", description: "Part of Unit 8. ", status: approved}
+- {id: ant.ptw.0068, level: 3, kind: theme, home: ant.ptw.0067, label: "Tribes in India and Other Countries", description: "Comparison of indigenous peoples across countries.", links: [{rel: evidence_for, to: gsp.geo.0037}], status: approved}
+
+- {id: ant.ptw.0069, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "9.1 Tribal Administration, Policies & PTGs", official_no: "9.1", syllabus_text: "History of administration of tribal areas, tribal policies, plans, programmes of tribal development and their implementation. The concept of PTGs (Primitive Tribal Groups), their distribution, special programmes for their development. Role of N.G.O.s in tribal development.", description: "Part of Unit 9. ", status: approved}
+- {id: ant.ptw.0070, level: 3, kind: theme, home: ant.ptw.0069, label: "Tribal Administration & Policies", description: "Administration of tribal areas and tribal policy.", links: [{rel: evidence_for, to: gsp.pol.0095}, {rel: evidence_for, to: gsp.soc.0031}, {rel: evidence_for, to: ent.con.8524}], status: approved}
+- {id: ant.ptw.0071, level: 4, kind: dimension, home: ant.ptw.0070, label: "Tribal Sub-Plan", status: approved}
+- {id: ant.ptw.0072, level: 3, kind: theme, home: ant.ptw.0069, label: "PTGs and Their Development", description: "Particularly vulnerable tribal groups and special programmes.", links: [{rel: evidence_for, to: gsp.soc.0007}, {rel: evidence_for, to: ent.con.8521}], status: approved}
+- {id: ant.ptw.0073, level: 3, kind: theme, home: ant.ptw.0069, label: "NGOs in Tribal Development", description: "Role of NGOs among tribes.", status: approved}
+
+- {id: ant.ptw.0074, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "9.2 Anthropology in Tribal & Rural Development", official_no: "9.2", syllabus_text: "Role of anthropology in tribal and rural development.", description: "Part of Unit 9. ", status: approved}
+- {id: ant.ptw.0075, level: 3, kind: theme, home: ant.ptw.0074, label: "Applied Anthropology in Development", description: "Anthropology in planning tribal and rural development.", links: [{rel: evidence_for, to: gsp.eco.0068}], status: approved}
+
+- {id: ant.ptw.0076, level: 2, kind: syllabus_line, home: ant.ptw.0001, label: "9.3 Anthropology, Regionalism & Ethnic Movements", official_no: "9.3", syllabus_text: "Contributions of anthropology to the understanding of regionalism, communalism, and ethnic and political movements.", description: "Part of Unit 9. ", status: approved}
+- {id: ant.ptw.0077, level: 3, kind: theme, home: ant.ptw.0076, label: "Understanding Regional and Ethnic Movements", description: "Anthropological views on regionalism, communalism and ethnic movements.", links: [{rel: evidence_for, to: gsp.soc.0011}, {rel: evidence_for, to: gsp.sec.0010}], status: approved}
+

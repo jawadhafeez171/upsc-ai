@@ -1,0 +1,17 @@
+# Entities for International Relations – Indian Diaspora. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.8001, level: 5, entity_type: concept, home: gsp.irl.0043, label: "Size of the Indian Diaspora", description: "The world's largest diaspora, over 3 crore people."}
+- {id: ent.con.8002, level: 5, entity_type: concept, home: gsp.irl.0043, label: "NRI, PIO and OCI", aliases: ["NRI", "PIO", "Overseas Citizen of India"], description: "Non-resident Indians, persons of Indian origin and Overseas Citizens of India (OCI from 2005; PIO card merged in 2015)."}
+- {id: ent.evt.8001, level: 5, entity_type: event, home: gsp.irl.0043, label: "Pravasi Bharatiya Divas", aliases: ["PBD"], description: "Held on 9 January, the day Gandhi returned from South Africa in 1915; from 2003.", also_in: [gsp.gkn.0021]}
+- {id: ent.cmt.8001, level: 5, entity_type: committee, home: gsp.irl.0043, label: "High Level Committee on the Indian Diaspora", description: "Committee under L.M. Singhvi (2000); its report (2002) led to Pravasi Bharatiya Divas."}
+- {id: ent.law.8001, level: 5, entity_type: law, home: gsp.irl.0043, label: "Emigration Act, 1983", aliases: ["e-Migrate"], description: "Law on emigration of Indian workers; e-Migrate system."}
+- {id: ent.scm.8001, level: 5, entity_type: scheme, home: gsp.irl.0043, label: "Know India Programme", description: "Programme for young diaspora members to visit India."}
+- {id: ent.evt.8101, level: 5, entity_type: event, home: gsp.irl.0044, label: "Vande Bharat Mission", description: "Evacuation of Indians during COVID-19 in 2020."}
+- {id: ent.evt.8102, level: 5, entity_type: event, home: gsp.irl.0044, label: "Operation Ganga", description: "Evacuation from Ukraine in 2022."}
+- {id: ent.evt.8103, level: 5, entity_type: event, home: gsp.irl.0044, label: "Operation Kaveri", description: "Evacuation from Sudan in 2023."}
+- {id: ent.evt.8104, level: 5, entity_type: event, home: gsp.irl.0044, label: "Operation Ajay", description: "Evacuation from Israel in 2023."}
+- {id: ent.evt.8105, level: 5, entity_type: event, home: gsp.irl.0044, label: "Operation Sindhu", description: "Evacuation from Iran and Israel in 2025."}
+- {id: ent.evt.8106, level: 5, entity_type: event, home: gsp.irl.0044, label: "Operation Rahat", description: "Evacuation from Yemen in 2015."}
+- {id: ent.evt.8107, level: 5, entity_type: event, home: gsp.irl.0044, label: "Kuwait Airlift (1990)", description: "Evacuation of about 1.7 lakh Indians from Kuwait."}

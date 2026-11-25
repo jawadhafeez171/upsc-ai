@@ -1,0 +1,21 @@
+# Entities for Computer Knowledge – Software & Operating Systems. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.3901, level: 5, entity_type: concept, home: gsp.cmp.0011, label: "System and Application Software", description: "Software that runs the computer versus software for user tasks."}
+- {id: ent.con.3902, level: 5, entity_type: concept, home: gsp.cmp.0011, label: "Utility Software", description: "Tools such as antivirus, disk cleanup, compression and backup."}
+- {id: ent.con.3903, level: 5, entity_type: concept, home: gsp.cmp.0011, label: "Software Licences", aliases: ["Open Source", "Freeware", "Shareware"], description: "Proprietary, freeware, shareware and open-source software (GPL)."}
+- {id: ent.con.3904, level: 5, entity_type: concept, home: gsp.cmp.0011, label: "Firmware and Device Drivers", aliases: ["Firmware", "Device Driver"], description: "Software stored in hardware and programs that control devices."}
+- {id: ent.con.3917, level: 5, entity_type: concept, home: gsp.cmp.0011, label: "Cloud Service Models", aliases: ["IaaS", "PaaS", "SaaS"], description: "IaaS (infrastructure), PaaS (platform) and SaaS (software) delivered over the internet; public, private and hybrid clouds."}
+- {id: ent.con.3905, level: 5, entity_type: concept, home: gsp.cmp.0012, label: "Functions of an Operating System", description: "Process, memory, file, device and security management."}
+- {id: ent.con.3906, level: 5, entity_type: concept, home: gsp.cmp.0012, label: "Types of Operating Systems", aliases: ["Real-Time OS"], description: "Batch, time-sharing, real-time, multiprogramming and distributed systems."}
+- {id: ent.con.3907, level: 5, entity_type: concept, home: gsp.cmp.0012, label: "GUI and CLI", aliases: ["Graphical User Interface", "Command Line"], description: "Graphical and command-line interfaces."}
+- {id: ent.con.3908, level: 5, entity_type: concept, home: gsp.cmp.0012, label: "Common Operating Systems", aliases: ["Linux", "Unix", "Android"], description: "Windows (Microsoft), Unix (Bell Labs, 1969), Linux (Linus Torvalds, 1991), macOS, Android and iOS."}
+- {id: ent.con.3909, level: 5, entity_type: concept, home: gsp.cmp.0012, label: "Indian Operating Systems", aliases: ["BharOS", "Maya OS"], description: "BharOS (IIT Madras, 2023) for phones and Maya OS for defence computers."}
+- {id: ent.con.3910, level: 5, entity_type: concept, home: gsp.cmp.0012, label: "File Systems and Files", aliases: ["File Extension", "NTFS"], description: "Files, folders, extensions and file systems such as FAT and NTFS."}
+- {id: ent.con.3911, level: 5, entity_type: concept, home: gsp.cmp.0013, label: "Generations of Programming Languages", aliases: ["Machine Language", "Assembly Language", "High-Level Language"], description: "Machine language, assembly language and high-level languages."}
+- {id: ent.con.3912, level: 5, entity_type: concept, home: gsp.cmp.0013, label: "Compiler, Interpreter and Assembler", aliases: ["Compiler", "Interpreter", "Assembler"], description: "Translators from source code to machine code: whole program, line by line, or from assembly."}
+- {id: ent.con.3913, level: 5, entity_type: concept, home: gsp.cmp.0013, label: "Important Programming Languages", aliases: ["FORTRAN", "COBOL", "Java", "Python"], description: "FORTRAN (1957, first high-level), COBOL, C (Dennis Ritchie, 1972), C++, Java (James Gosling, 1995) and Python (Guido van Rossum, 1991)."}
+- {id: ent.con.3914, level: 5, entity_type: concept, home: gsp.cmp.0013, label: "Algorithms and Flowcharts", aliases: ["Algorithm", "Flowchart"], description: "Step-by-step solutions and their diagrams."}
+- {id: ent.con.3915, level: 5, entity_type: concept, home: gsp.cmp.0013, label: "Bugs and Debugging", aliases: ["Debugging", "Grace Hopper"], description: "Errors in programs; syntax, runtime and logical errors; term linked to Grace Hopper."}
+- {id: ent.con.3916, level: 5, entity_type: concept, home: gsp.cmp.0013, label: "Object-Oriented Programming", aliases: ["OOP"], description: "Classes, objects, inheritance, encapsulation and polymorphism."}

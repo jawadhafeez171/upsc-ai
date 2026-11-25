@@ -1,0 +1,43 @@
+# Entities for Science & Technology – Agricultural Science. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.6001, level: 5, entity_type: concept, home: gsp.sci.0069, label: "Crop Seasons and Crop Plants", aliases: ["Kharif", "Rabi"], description: "Kharif, rabi and zaid crops; cereals, pulses, oilseeds and fibres."}
+- {id: ent.con.6002, level: 5, entity_type: concept, home: gsp.sci.0069, label: "Vermicompost and Organic Manure", aliases: ["Vermicompost", "Green Manure"], description: "Compost made by earthworms; farmyard manure and green manure."}
+- {id: ent.con.6003, level: 5, entity_type: concept, home: gsp.sci.0069, label: "Integrated Pest Management", aliases: ["IPM"], description: "Pest control combining biological, cultural and chemical methods."}
+- {id: ent.con.6004, level: 5, entity_type: concept, home: gsp.sci.0069, label: "Crop Diseases", aliases: ["Rice Blast", "Wheat Rust"], description: "Diseases such as blast of rice, rust of wheat and wilt."}
+- {id: ent.con.6005, level: 5, entity_type: concept, home: gsp.sci.0069, label: "Major Crop Pests", aliases: ["Locust", "Pink Bollworm", "Fall Armyworm"], description: "Locusts, pink bollworm and fall armyworm."}
+- {id: ent.con.6006, level: 5, entity_type: concept, home: gsp.sci.0069, label: "Nano Fertilisers", aliases: ["Nano Urea"], description: "Nano urea and nano DAP from IFFCO."}
+- {id: ent.con.6007, level: 5, entity_type: concept, home: gsp.sci.0069, label: "Seed Science", aliases: ["Hybrid Seeds"], description: "Hybrid, certified and foundation seeds; seed replacement."}
+- {id: ent.con.6008, level: 5, entity_type: concept, home: gsp.sci.0069, label: "Weeds and Weedicides", description: "Unwanted plants and their control."}
+- {id: ent.con.6009, level: 5, entity_type: concept, home: gsp.sci.0070, label: "Soil Fertility and Testing", aliases: ["NPK"], description: "Soil nutrients, NPK ratio and soil testing."}
+- {id: ent.con.6010, level: 5, entity_type: concept, home: gsp.sci.0070, label: "Farming Systems", aliases: ["Integrated Farming"], description: "Mixed, integrated and sustainable farming systems."}
+- {id: ent.con.6011, level: 5, entity_type: concept, home: gsp.sci.0070, label: "Rainwater Harvesting", aliases: ["Check Dams", "Rooftop Rainwater Harvesting"], description: "Collecting and storing rain; check dams, farm ponds and recharge."}
+- {id: ent.con.6012, level: 5, entity_type: concept, home: gsp.sci.0070, label: "Soil Conservation Methods", aliases: ["Mulching", "Terrace Farming"], description: "Contour ploughing, terracing, mulching and shelterbelts."}
+- {id: ent.con.6013, level: 5, entity_type: concept, home: gsp.sci.0070, label: "Conservation Agriculture", aliases: ["Zero Tillage"], description: "Zero tillage, crop residue cover and rotation."}
+- {id: ent.con.6014, level: 5, entity_type: concept, home: gsp.sci.0070, label: "Hydroponics and Aeroponics", aliases: ["Hydroponics"], description: "Growing plants without soil."}
+- {id: ent.con.6015, level: 5, entity_type: concept, home: gsp.sci.0071, label: "Branches of Horticulture", aliases: ["Pomology", "Olericulture"], description: "Pomology, olericulture, floriculture and spices."}
+- {id: ent.con.6016, level: 5, entity_type: concept, home: gsp.sci.0071, label: "Protected Cultivation", aliases: ["Polyhouse", "Greenhouse Farming"], description: "Greenhouse and polyhouse farming."}
+- {id: ent.scm.6001, level: 5, entity_type: scheme, home: gsp.sci.0071, label: "Mission for Integrated Development of Horticulture", aliases: ["MIDH"], description: "Central scheme for horticulture, from 2014."}
+- {id: ent.con.6017, level: 5, entity_type: concept, home: gsp.sci.0071, label: "Mulberry and Non-Mulberry Silk", aliases: ["Tasar", "Eri Silk", "Muga Silk"], description: "Mulberry, tasar, eri and muga silk; Karnataka leads mulberry silk."}
+- {id: ent.con.6018, level: 5, entity_type: concept, home: gsp.sci.0071, label: "Cocoon Production", aliases: ["Silkworm"], description: "Rearing silkworms and producing cocoons."}
+- {id: ent.ins.6001, level: 5, entity_type: institution, home: gsp.sci.0071, label: "Central Silk Board", description: "Statutory body for sericulture, set up in 1948; headquarters in Bengaluru.", also_in: [gsp.sci.0086]}
+- {id: ent.con.6019, level: 5, entity_type: concept, home: gsp.sci.0071, label: "Medicinal Plant Cultivation", description: "Growing medicinal and aromatic crops."}
+- {id: ent.con.6020, level: 5, entity_type: concept, home: gsp.sci.0072, label: "Indian Cattle Breeds", aliases: ["Gir Cattle", "Sahiwal", "Hallikar", "Amrit Mahal"], description: "Gir, Sahiwal, Red Sindhi, Tharparkar, Hallikar and Amrit Mahal."}
+- {id: ent.con.6021, level: 5, entity_type: concept, home: gsp.sci.0072, label: "Exotic Cattle Breeds", aliases: ["Jersey", "Holstein Friesian"], description: "Jersey and Holstein Friesian."}
+- {id: ent.con.6022, level: 5, entity_type: concept, home: gsp.sci.0072, label: "Buffalo Breeds", aliases: ["Murrah"], description: "Murrah, Mehsana and Surti."}
+- {id: ent.con.6023, level: 5, entity_type: concept, home: gsp.sci.0072, label: "Sheep, Goat, Pig and Poultry Breeds", aliases: ["Kadaknath", "Bannur Sheep", "Jamunapari"], description: "Deccani and Bannur sheep, Jamunapari goat, Kadaknath chicken and others."}
+- {id: ent.con.6024, level: 5, entity_type: concept, home: gsp.sci.0072, label: "Dairy Cooperatives", aliases: ["AMUL", "Anand Pattern"], description: "Anand pattern cooperatives: AMUL in Gujarat and KMF in Karnataka.", also_in: [gsp.sci.0086]}
+- {id: ent.con.6025, level: 5, entity_type: concept, home: gsp.sci.0072, label: "Marine Fisheries", aliases: ["EEZ Fisheries"], description: "Marine resources, India's exclusive economic zone and responsible fishing."}
+- {id: ent.con.6026, level: 5, entity_type: concept, home: gsp.sci.0072, label: "Inland Fisheries and Aquaculture", aliases: ["Aquaculture"], description: "Freshwater and coastal aquaculture; commercially important fish."}
+- {id: ent.con.6027, level: 5, entity_type: concept, home: gsp.sci.0072, label: "Ornamental Fisheries", description: "Breeding of aquarium fish."}
+- {id: ent.con.6028, level: 5, entity_type: concept, home: gsp.sci.0072, label: "Artificial Insemination and Sex-Sorted Semen", description: "Breeding techniques to improve livestock."}
+- {id: ent.con.6029, level: 5, entity_type: concept, home: gsp.sci.0073, label: "Farm Machinery", aliases: ["Custom Hiring Centres"], description: "Tractors, harvesters and custom hiring centres."}
+- {id: ent.con.6030, level: 5, entity_type: concept, home: gsp.sci.0073, label: "Post-Harvest Losses", description: "Loss of produce after harvest; storage and handling."}
+- {id: ent.con.6031, level: 5, entity_type: concept, home: gsp.sci.0073, label: "Agro-Processing and Value Addition", description: "Processing, grading, packaging and branding of farm produce."}
+- {id: ent.con.6032, level: 5, entity_type: concept, home: gsp.sci.0073, label: "Grading and Standardisation", description: "Quality grades for farm produce, such as AGMARK."}
+- {id: ent.ins.6002, level: 5, entity_type: institution, home: gsp.sci.0074, label: "ICAR", aliases: ["Indian Council of Agricultural Research"], description: "Indian Council of Agricultural Research (1929), New Delhi."}
+- {id: ent.ins.6003, level: 5, entity_type: institution, home: gsp.sci.0074, label: "Krishi Vigyan Kendras", aliases: ["KVK"], description: "District-level farm science centres."}
+- {id: ent.con.6033, level: 5, entity_type: concept, home: gsp.sci.0074, label: "State Agricultural Universities", description: "Farm universities in each state."}
+- {id: ent.txt.6001, level: 5, entity_type: text, home: gsp.sci.0074, label: "National Seed Policy", aliases: ["Seeds Act"], description: "Seed policy of 2002 and the Seeds Act, 1966."}
+- {id: ent.con.6034, level: 5, entity_type: concept, home: gsp.sci.0074, label: "Crop Insurance Schemes (History)", aliases: ["NAIS", "WBCIS"], description: "NAIS (1999) and WBCIS (2007), later replaced by PMFBY."}

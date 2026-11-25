@@ -1,0 +1,21 @@
+# Entities for Society & Social Justice – Population & Demography. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.8701, level: 5, entity_type: concept, home: gsp.soc.0018, label: "Census 2027", description: "First digital census, with caste enumeration; reference date 1 March 2027 and house-listing from April 2026.", also_in: [gsp.geo.0065]}
+- {id: ent.con.8702, level: 5, entity_type: concept, home: gsp.soc.0018, label: "Demographic Transition", description: "Stages from high to low birth and death rates."}
+- {id: ent.con.8703, level: 5, entity_type: concept, home: gsp.soc.0018, label: "Total Fertility Rate", aliases: ["TFR", "Replacement Level"], description: "India's TFR fell to 2.0 (NFHS-5), below the replacement level of 2.1."}
+- {id: ent.con.8704, level: 5, entity_type: concept, home: gsp.soc.0018, label: "Sex Ratio and Child Sex Ratio", aliases: ["Child Sex Ratio", "Sex Ratio at Birth"], description: "Females per 1,000 males; 943 (Census 2011) and 1,020 (NFHS-5)."}
+- {id: ent.txt.8701, level: 5, entity_type: text, home: gsp.soc.0018, label: "National Population Policy, 2000", description: "Aimed at replacement fertility by 2010 and population stabilisation by 2045."}
+- {id: ent.law.8701, level: 5, entity_type: law, home: gsp.soc.0018, label: "PCPNDT Act, 1994", aliases: ["PCPNDT"], description: "Pre-Conception and Pre-Natal Diagnostic Techniques Act against sex selection."}
+- {id: ent.con.8705, level: 5, entity_type: concept, home: gsp.soc.0018, label: "Missing Women", description: "Women missing due to sex selection and neglect (Amartya Sen)."}
+- {id: ent.rep.8701, level: 5, entity_type: report, home: gsp.soc.0018, label: "National Family Health Survey", aliases: ["NFHS", "NFHS-5"], description: "Survey of population and health; NFHS-5 (2019–21)."}
+- {id: ent.con.8706, level: 5, entity_type: concept, home: gsp.soc.0018, label: "Population Stabilisation", description: "Policies to stabilise population; Jansankhya Sthirata Kosh."}
+- {id: ent.con.8707, level: 5, entity_type: concept, home: gsp.soc.0018, label: "North–South Demographic Divide", description: "Southern states with low fertility versus northern states with high fertility; delimitation concerns."}
+- {id: ent.con.8708, level: 5, entity_type: concept, home: gsp.soc.0019, label: "Ageing in India", aliases: ["India Ageing Report"], description: "Elderly share rising to about a fifth by 2050 (India Ageing Report 2023)."}
+- {id: ent.con.8709, level: 5, entity_type: concept, home: gsp.soc.0019, label: "Feminisation of Ageing", description: "Women outnumbering men among the very old."}
+- {id: ent.con.8710, level: 5, entity_type: concept, home: gsp.soc.0019, label: "Dependency Ratio", description: "Ratio of dependants to working-age people."}
+- {id: ent.con.8711, level: 5, entity_type: concept, home: gsp.soc.0020, label: "Types of Migration", aliases: ["Distress Migration"], description: "Rural–urban, seasonal, distress and international migration."}
+- {id: ent.con.8712, level: 5, entity_type: concept, home: gsp.soc.0020, label: "Migrant Workers and the Lockdown (2020)", description: "Mass return of migrant workers during COVID-19."}
+- {id: ent.con.8713, level: 5, entity_type: concept, home: gsp.soc.0020, label: "Remittances and Left-Behind Families", description: "Social effects of migration on families back home."}
+- {id: ent.con.8714, level: 5, entity_type: concept, home: gsp.soc.0020, label: "Brain Drain and Brain Gain", aliases: ["Brain Drain"], description: "Emigration of skilled people and its reverse."}

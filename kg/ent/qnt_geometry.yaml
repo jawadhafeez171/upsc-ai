@@ -1,0 +1,23 @@
+# Entities for Quantitative Aptitude – Geometry & Mensuration. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.6601, level: 5, entity_type: concept, home: gsp.qnt.0022, label: "Lines and Angles", aliases: ["Transversal"], description: "Complementary, supplementary and vertically opposite angles; parallel lines and transversals."}
+- {id: ent.con.6602, level: 5, entity_type: concept, home: gsp.qnt.0022, label: "Types and Properties of Triangles", aliases: ["Triangle Inequality"], description: "Angle sum 180°, exterior angle, and triangle inequality."}
+- {id: ent.con.6603, level: 5, entity_type: concept, home: gsp.qnt.0022, label: "Pythagoras Theorem", aliases: ["Pythagorean Triplets"], description: "In a right triangle, the square of the hypotenuse equals the sum of the squares of the other sides; Pythagorean triplets."}
+- {id: ent.con.6604, level: 5, entity_type: concept, home: gsp.qnt.0022, label: "Congruence and Similarity", aliases: ["Similar Triangles"], description: "Tests for congruent and similar triangles; ratio of areas of similar triangles."}
+- {id: ent.con.6605, level: 5, entity_type: concept, home: gsp.qnt.0022, label: "Centres of a Triangle", aliases: ["Centroid", "Incentre", "Circumcentre"], description: "Centroid, incentre, circumcentre and orthocentre."}
+- {id: ent.con.6606, level: 5, entity_type: concept, home: gsp.qnt.0023, label: "Circle Theorems", aliases: ["Tangent", "Cyclic Quadrilateral"], description: "Chords, tangents, angles in a semicircle and cyclic quadrilaterals."}
+- {id: ent.con.6607, level: 5, entity_type: concept, home: gsp.qnt.0023, label: "Quadrilaterals", aliases: ["Rhombus", "Trapezium"], description: "Properties of parallelograms, rectangles, rhombuses, squares and trapeziums."}
+- {id: ent.con.6608, level: 5, entity_type: concept, home: gsp.qnt.0023, label: "Polygons", aliases: ["Regular Polygon"], description: "Sum of interior angles (n − 2) × 180° and number of diagonals."}
+- {id: ent.con.6609, level: 5, entity_type: concept, home: gsp.qnt.0024, label: "Distance and Section Formula", description: "Distance between points and the point dividing a line in a ratio."}
+- {id: ent.con.6610, level: 5, entity_type: concept, home: gsp.qnt.0024, label: "Slope and Equation of a Line", description: "Slope, intercepts and forms of the equation of a line."}
+- {id: ent.con.6611, level: 5, entity_type: concept, home: gsp.qnt.0024, label: "Area of a Triangle by Coordinates", description: "Area from the vertices of a triangle."}
+- {id: ent.con.6612, level: 5, entity_type: concept, home: gsp.qnt.0025, label: "Area and Perimeter of Rectangles and Squares", description: "Basic plane figure formulas."}
+- {id: ent.con.6613, level: 5, entity_type: concept, home: gsp.qnt.0025, label: "Area of Triangles", aliases: ["Heron's Formula"], description: "Half base × height, Heron's formula and equilateral triangle area."}
+- {id: ent.con.6614, level: 5, entity_type: concept, home: gsp.qnt.0025, label: "Circle and Sector", aliases: ["Sector", "Arc Length"], description: "Circumference, area, arc length and sector area."}
+- {id: ent.con.6615, level: 5, entity_type: concept, home: gsp.qnt.0025, label: "Paths and Borders", description: "Area of paths around or across fields."}
+- {id: ent.con.6616, level: 5, entity_type: concept, home: gsp.qnt.0026, label: "Cube and Cuboid", aliases: ["Cuboid"], description: "Volume, surface area and diagonal."}
+- {id: ent.con.6617, level: 5, entity_type: concept, home: gsp.qnt.0026, label: "Cylinder, Cone and Sphere", aliases: ["Cylinder", "Cone", "Sphere"], description: "Volumes and surface areas of round solids."}
+- {id: ent.con.6618, level: 5, entity_type: concept, home: gsp.qnt.0026, label: "Prism, Pyramid and Frustum", aliases: ["Frustum"], description: "Volumes of prisms, pyramids and frustums."}
+- {id: ent.con.6619, level: 5, entity_type: concept, home: gsp.qnt.0026, label: "Melting and Recasting", description: "Volume stays the same when a solid is melted into another shape."}

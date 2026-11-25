@@ -1,0 +1,43 @@
+# Entities for Science & Technology – Chemistry. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.5101, level: 5, entity_type: concept, home: gsp.sci.0011, label: "States of Matter", aliases: ["Plasma State", "Bose–Einstein Condensate"], description: "Solid, liquid, gas, plasma and Bose–Einstein condensate."}
+- {id: ent.con.5102, level: 5, entity_type: concept, home: gsp.sci.0011, label: "Elements, Compounds and Mixtures", aliases: ["Separation of Mixtures"], description: "Pure substances and mixtures; methods of separation."}
+- {id: ent.con.5103, level: 5, entity_type: concept, home: gsp.sci.0011, label: "Atomic Models", aliases: ["Bohr Model"], description: "Dalton, Thomson, Rutherford and Bohr models of the atom."}
+- {id: ent.con.5104, level: 5, entity_type: concept, home: gsp.sci.0011, label: "Isotopes, Isobars and Isotones", aliases: ["Isotopes"], description: "Atoms with the same protons, mass number or neutrons."}
+- {id: ent.con.5105, level: 5, entity_type: concept, home: gsp.sci.0011, label: "Chemical Bonding", aliases: ["Covalent Bond", "Ionic Bond"], description: "Ionic, covalent and metallic bonds; valency."}
+- {id: ent.con.5106, level: 5, entity_type: concept, home: gsp.sci.0011, label: "Mole Concept and Avogadro Number", aliases: ["Avogadro Number"], description: "One mole contains about 6.022 × 10²³ particles."}
+- {id: ent.con.5107, level: 5, entity_type: concept, home: gsp.sci.0011, label: "Gas Laws", aliases: ["Boyle's Law"], description: "Boyle's, Charles's and Avogadro's laws."}
+- {id: ent.con.5108, level: 5, entity_type: concept, home: gsp.sci.0011, label: "Colloids and Solutions", aliases: ["Tyndall Effect"], description: "True solutions, colloids and suspensions; Tyndall effect."}
+- {id: ent.con.5109, level: 5, entity_type: concept, home: gsp.sci.0012, label: "Modern Periodic Law", aliases: ["Mendeleev Periodic Table"], description: "Elements arranged by atomic number (Moseley); 18 groups and 7 periods."}
+- {id: ent.con.5110, level: 5, entity_type: concept, home: gsp.sci.0012, label: "Noble Gases", aliases: ["Inert Gases"], description: "Inert gases of group 18: helium, neon, argon, krypton, xenon and radon."}
+- {id: ent.con.5111, level: 5, entity_type: concept, home: gsp.sci.0012, label: "Halogens", description: "Group 17: fluorine, chlorine, bromine and iodine."}
+- {id: ent.con.5112, level: 5, entity_type: concept, home: gsp.sci.0012, label: "Alkali and Alkaline Earth Metals", description: "Groups 1 and 2, such as sodium, potassium, calcium and magnesium."}
+- {id: ent.con.5114, level: 5, entity_type: concept, home: gsp.sci.0012, label: "Hydrogen and Oxygen", description: "Lightest element and the most abundant element in the Earth's crust."}
+- {id: ent.con.5115, level: 5, entity_type: concept, home: gsp.sci.0012, label: "Nitrogen and Phosphorus", description: "Elements vital to life and fertilisers."}
+- {id: ent.con.5116, level: 5, entity_type: concept, home: gsp.sci.0013, label: "Types of Chemical Reactions", aliases: ["Redox Reaction"], description: "Combination, decomposition, displacement, double displacement and redox."}
+- {id: ent.con.5117, level: 5, entity_type: concept, home: gsp.sci.0013, label: "Acids and Bases", aliases: ["Litmus"], description: "Substances giving H⁺ or OH⁻ ions; indicators such as litmus."}
+- {id: ent.con.5118, level: 5, entity_type: concept, home: gsp.sci.0013, label: "pH Scale", description: "Scale of 0–14; 7 is neutral; human blood is about 7.4."}
+- {id: ent.con.5119, level: 5, entity_type: concept, home: gsp.sci.0013, label: "Common Salts and their Uses", aliases: ["Baking Soda", "Bleaching Powder", "Plaster of Paris"], description: "Baking soda, washing soda, bleaching powder and plaster of Paris."}
+- {id: ent.con.5120, level: 5, entity_type: concept, home: gsp.sci.0013, label: "Catalysts and Enzymes", aliases: ["Catalyst"], description: "Substances that speed up reactions without being used up."}
+- {id: ent.con.5121, level: 5, entity_type: concept, home: gsp.sci.0013, label: "Oxidation and Combustion", aliases: ["Rancidity"], description: "Burning, rusting and rancidity."}
+- {id: ent.con.5122, level: 5, entity_type: concept, home: gsp.sci.0014, label: "Ores and Extraction of Metals", aliases: ["Bauxite", "Haematite"], description: "Ores such as bauxite, haematite and galena; smelting and refining."}
+- {id: ent.con.5123, level: 5, entity_type: concept, home: gsp.sci.0014, label: "Reactivity Series", description: "Order of metals by reactivity."}
+- {id: ent.con.5124, level: 5, entity_type: concept, home: gsp.sci.0014, label: "Alloys", aliases: ["Brass", "Bronze", "Stainless Steel"], description: "Brass, bronze, steel, stainless steel, solder and amalgams."}
+- {id: ent.con.5125, level: 5, entity_type: concept, home: gsp.sci.0014, label: "Corrosion and its Prevention", aliases: ["Galvanisation", "Rusting"], description: "Rusting; galvanisation and electroplating."}
+- {id: ent.con.5126, level: 5, entity_type: concept, home: gsp.sci.0014, label: "Mercury and Heavy Metals", aliases: ["Heavy Metals"], description: "Toxic heavy metals such as mercury, lead, cadmium and arsenic."}
+- {id: ent.con.5127, level: 5, entity_type: concept, home: gsp.sci.0014, label: "Noble Metals", aliases: ["Carat"], description: "Gold, silver and platinum; gold purity measured in carats."}
+- {id: ent.con.5128, level: 5, entity_type: concept, home: gsp.sci.0015, label: "Allotropes of Carbon", aliases: ["Diamond", "Graphite", "Fullerene"], description: "Diamond, graphite, fullerenes, graphene and carbon nanotubes."}
+- {id: ent.con.5129, level: 5, entity_type: concept, home: gsp.sci.0015, label: "Hydrocarbons", aliases: ["Alkanes"], description: "Alkanes, alkenes and alkynes."}
+- {id: ent.con.5130, level: 5, entity_type: concept, home: gsp.sci.0015, label: "Fuels", aliases: ["CNG", "Octane Number"], description: "LPG, CNG, petrol, diesel; calorific value and octane number."}
+- {id: ent.con.5131, level: 5, entity_type: concept, home: gsp.sci.0015, label: "Polymers and Plastics", aliases: ["Nylon", "PVC", "Teflon"], description: "Natural and synthetic polymers such as PVC, nylon, Teflon and Bakelite."}
+- {id: ent.con.5132, level: 5, entity_type: concept, home: gsp.sci.0015, label: "Biodegradable Plastics", description: "Plastics broken down by microbes, such as PLA."}
+- {id: ent.con.5133, level: 5, entity_type: concept, home: gsp.sci.0015, label: "Functional Groups", aliases: ["Ethanol", "Esters"], description: "Alcohols, aldehydes, carboxylic acids and esters."}
+- {id: ent.con.5134, level: 5, entity_type: concept, home: gsp.sci.0016, label: "Soaps and Detergents", aliases: ["Hard Water"], description: "Cleansing agents; hard water and its softening."}
+- {id: ent.con.5135, level: 5, entity_type: concept, home: gsp.sci.0016, label: "Medicines and Drugs", aliases: ["Antibiotics", "Analgesics"], description: "Analgesics, antibiotics, antacids and antiseptics."}
+- {id: ent.con.5136, level: 5, entity_type: concept, home: gsp.sci.0016, label: "Food Additives", aliases: ["Artificial Sweeteners"], description: "Preservatives, artificial sweeteners and colours."}
+- {id: ent.con.5137, level: 5, entity_type: concept, home: gsp.sci.0016, label: "Cement and Glass", aliases: ["Portland Cement"], description: "Building materials; Portland cement and types of glass."}
+- {id: ent.con.5138, level: 5, entity_type: concept, home: gsp.sci.0016, label: "Common Chemical Names", aliases: ["Laughing Gas", "Quicklime", "Dry Ice"], description: "Everyday chemicals and their formulas, such as quicklime and laughing gas."}
+- {id: ent.con.5139, level: 5, entity_type: concept, home: gsp.sci.0016, label: "Fertilisers and Pesticides (Chemistry)", aliases: ["Urea", "DAP"], description: "Nitrogen, phosphate and potash fertilisers; chemical pesticides.", also_in: [gsp.sci.0069]}
+- {id: ent.con.5140, level: 5, entity_type: concept, home: gsp.sci.0016, label: "Explosives and Fire Extinguishers", aliases: ["TNT", "RDX"], description: "TNT, RDX and dynamite; how fire extinguishers work."}

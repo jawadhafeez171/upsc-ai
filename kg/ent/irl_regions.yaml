@@ -1,0 +1,24 @@
+# Entities for International Relations – India & World Regions. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.7301, level: 5, entity_type: concept, home: gsp.irl.0019, label: "Abraham Accords", description: "Normalisation of Israel's ties with the UAE, Bahrain and others in 2020."}
+- {id: ent.con.7302, level: 5, entity_type: concept, home: gsp.irl.0019, label: "IMEC", aliases: ["India-Middle East-Europe Economic Corridor"], description: "India–Middle East–Europe Economic Corridor, announced at the G20 in 2023."}
+- {id: ent.con.7303, level: 5, entity_type: concept, home: gsp.irl.0019, label: "Israel–Palestine Question", aliases: ["Two-State Solution"], description: "India supports a two-state solution while keeping close ties with Israel.", also_in: [gsp.irl.0036]}
+- {id: ent.con.7304, level: 5, entity_type: concept, home: gsp.irl.0019, label: "India–Saudi Strategic Partnership Council", description: "Council set up in 2019."}
+- {id: ent.con.7305, level: 5, entity_type: concept, home: gsp.irl.0019, label: "Gulf Diaspora and Remittances", description: "Millions of Indians work in the Gulf and send money home.", also_in: [gsp.irl.0043]}
+- {id: ent.con.7306, level: 5, entity_type: concept, home: gsp.irl.0019, label: "Iran Nuclear Issue", aliases: ["JCPOA"], description: "JCPOA (2015), US exit in 2018 and later strikes on Iran."}
+- {id: ent.evt.7401, level: 5, entity_type: event, home: gsp.irl.0020, label: "India–Africa Forum Summits", aliases: ["IAFS"], description: "Summits held in 2008, 2011 and 2015."}
+- {id: ent.con.7307, level: 5, entity_type: concept, home: gsp.irl.0020, label: "African Union in the G20", description: "The African Union became a permanent G20 member at the New Delhi summit in 2023."}
+- {id: ent.con.7308, level: 5, entity_type: concept, home: gsp.irl.0020, label: "Pan-African e-Network", description: "Tele-education and telemedicine network for Africa."}
+- {id: ent.con.7309, level: 5, entity_type: concept, home: gsp.irl.0021, label: "ASEAN–India Comprehensive Strategic Partnership", description: "Partnership level since 2022."}
+- {id: ent.con.7310, level: 5, entity_type: concept, home: gsp.irl.0021, label: "South China Sea Dispute", aliases: ["Nine-Dash Line"], description: "Territorial dispute; the 2016 arbitral award rejected China's nine-dash line.", also_in: [gsp.irl.0037]}
+- {id: ent.con.7311, level: 5, entity_type: concept, home: gsp.irl.0021, label: "BrahMos for the Philippines", description: "India's first big defence export deal (2022)."}
+- {id: ent.con.7312, level: 5, entity_type: concept, home: gsp.irl.0022, label: "India–Latin America Relations", aliases: ["Lithium Triangle", "KABIL"], description: "Trade, lithium in the lithium triangle, and ties with Brazil and Mexico."}
+- {id: ent.con.7319, level: 5, entity_type: concept, home: gsp.irl.0022, label: "India–Brazil Strategic Partnership", description: "Partnership since 2006; both are in BRICS, IBSA and the G4."}
+- {id: ent.con.7313, level: 5, entity_type: concept, home: gsp.irl.0023, label: "Colombo Security Conclave", description: "Maritime security grouping of India, Sri Lanka, Maldives, Mauritius and Bangladesh."}
+- {id: ent.con.7314, level: 5, entity_type: concept, home: gsp.irl.0023, label: "Indian Ocean Naval Symposium", aliases: ["IONS"], description: "Forum of Indian Ocean navies started by India in 2008."}
+- {id: ent.con.7315, level: 5, entity_type: concept, home: gsp.irl.0023, label: "Agalega Islands", description: "Mauritian islands with an airstrip and jetty built with Indian help."}
+- {id: ent.con.7316, level: 5, entity_type: concept, home: gsp.irl.0023, label: "Chagos Islands", aliases: ["Diego Garcia"], description: "UK agreed in 2025 to return the islands to Mauritius; Diego Garcia stays a US–UK base."}
+- {id: ent.con.7317, level: 5, entity_type: concept, home: gsp.irl.0023, label: "India–Mauritius Relations", description: "Close ties; India–Mauritius CECPA (2021)."}
+- {id: ent.con.7318, level: 5, entity_type: concept, home: gsp.irl.0023, label: "Information Fusion Centre – Indian Ocean Region", aliases: ["IFC-IOR"], description: "Maritime data centre in Gurugram, from 2018.", also_in: [gsp.sec.0017]}

@@ -1,0 +1,2363 @@
+{
+ "map": "epf",
+ "schema": "kg/SCHEMA.md",
+ "roots": [
+  "epf.acc.0001",
+  "epf.aud.0001",
+  "epf.isr.0001",
+  "epf.lab.0001",
+  "epf.sse.0001",
+  "epf.sta.0001"
+ ],
+ "count": 83,
+ "nodes": {
+  "epf.acc.0001": {
+   "id": "epf.acc.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "General Accounting Principles",
+   "aliases": [
+    "Accounting",
+    "Accountancy"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Accounting concepts and standards, the accounting process, final accounts, depreciation and special accounts.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "epf.acc.0002",
+    "epf.acc.0006",
+    "epf.acc.0011",
+    "epf.acc.0017"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0002": {
+   "id": "epf.acc.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Accounting Framework",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Nature of accounting, concepts and conventions, and standards.",
+   "home": "epf.acc.0001",
+   "ancestors": [
+    "epf.acc.0001"
+   ],
+   "children": [
+    "epf.acc.0003",
+    "epf.acc.0004",
+    "epf.acc.0005"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0003": {
+   "id": "epf.acc.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Nature & Objectives of Accounting",
+   "aliases": [
+    "Book-keeping"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Book-keeping, accounting and users of accounting information.",
+   "home": "epf.acc.0002",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0004": {
+   "id": "epf.acc.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Accounting Concepts & Conventions",
+   "aliases": [
+    "GAAP"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Going concern, accrual, consistency, prudence, matching and materiality.",
+   "home": "epf.acc.0002",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0002"
+   ],
+   "children": [
+    "ent.con.7816",
+    "ent.con.7817"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0005": {
+   "id": "epf.acc.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Accounting Standards & Ind AS",
+   "aliases": [
+    "Ind AS",
+    "Accounting Standards"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "ICAI standards, Ind AS converged with IFRS, and the standard-setting process.",
+   "home": "epf.acc.0002",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0002"
+   ],
+   "children": [
+    "ent.ins.9601",
+    "ent.con.7818"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0006": {
+   "id": "epf.acc.0006",
+   "level": 2,
+   "kind": "area",
+   "label": "Accounting Process",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Double entry, journals, ledgers, subsidiary books, bank reconciliation and trial balance.",
+   "home": "epf.acc.0001",
+   "ancestors": [
+    "epf.acc.0001"
+   ],
+   "children": [
+    "epf.acc.0007",
+    "epf.acc.0008",
+    "epf.acc.0009",
+    "epf.acc.0010"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0007": {
+   "id": "epf.acc.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Double Entry System",
+   "aliases": [
+    "Double Entry"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Debit and credit rules for personal, real and nominal accounts.",
+   "home": "epf.acc.0006",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0006"
+   ],
+   "children": [
+    "ent.con.7819"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0008": {
+   "id": "epf.acc.0008",
+   "level": 3,
+   "kind": "topic",
+   "label": "Journal, Ledger & Subsidiary Books",
+   "aliases": [
+    "Cash Book",
+    "Ledger"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Journal, ledger posting, cash book and other subsidiary books.",
+   "home": "epf.acc.0006",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0009": {
+   "id": "epf.acc.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Bank Reconciliation Statement",
+   "aliases": [
+    "BRS"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Reconciling cash book and pass book balances.",
+   "home": "epf.acc.0006",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0010": {
+   "id": "epf.acc.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Trial Balance & Rectification of Errors",
+   "aliases": [
+    "Suspense Account"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Trial balance, types of errors, suspense account and rectification.",
+   "home": "epf.acc.0006",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0006"
+   ],
+   "children": [
+    "ent.con.7820"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0011": {
+   "id": "epf.acc.0011",
+   "level": 2,
+   "kind": "area",
+   "label": "Final Accounts & Adjustments",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Capital and revenue items, depreciation, inventory and financial statements.",
+   "home": "epf.acc.0001",
+   "ancestors": [
+    "epf.acc.0001"
+   ],
+   "children": [
+    "epf.acc.0012",
+    "epf.acc.0013",
+    "epf.acc.0014",
+    "epf.acc.0015",
+    "epf.acc.0016"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0012": {
+   "id": "epf.acc.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Capital & Revenue Items",
+   "aliases": [
+    "Deferred Revenue Expenditure"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Capital and revenue expenditure and receipts, and deferred revenue expenditure.",
+   "home": "epf.acc.0011",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0013": {
+   "id": "epf.acc.0013",
+   "level": 3,
+   "kind": "topic",
+   "label": "Depreciation, Provisions & Reserves",
+   "aliases": [
+    "Depreciation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Methods of depreciation and difference between provisions and reserves.",
+   "home": "epf.acc.0011",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0011"
+   ],
+   "children": [
+    "ent.con.7821"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0014": {
+   "id": "epf.acc.0014",
+   "level": 3,
+   "kind": "topic",
+   "label": "Valuation of Inventories",
+   "aliases": [
+    "FIFO",
+    "Inventory Valuation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "FIFO, weighted average and the lower of cost or net realisable value.",
+   "home": "epf.acc.0011",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0015": {
+   "id": "epf.acc.0015",
+   "level": 3,
+   "kind": "topic",
+   "label": "Final Accounts",
+   "aliases": [
+    "Balance Sheet",
+    "Profit and Loss Account"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Trading account, profit and loss account and balance sheet with adjustments.",
+   "home": "epf.acc.0011",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0016": {
+   "id": "epf.acc.0016",
+   "level": 3,
+   "kind": "topic",
+   "label": "Accounts of Non-Profit Organisations",
+   "aliases": [
+    "Receipts and Payments Account"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Receipts and payments account, and income and expenditure account.",
+   "home": "epf.acc.0011",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0011"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0017": {
+   "id": "epf.acc.0017",
+   "level": 2,
+   "kind": "area",
+   "label": "Special Accounts",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Bills of exchange, consignment, joint ventures, partnership and company accounts.",
+   "home": "epf.acc.0001",
+   "ancestors": [
+    "epf.acc.0001"
+   ],
+   "children": [
+    "epf.acc.0018",
+    "epf.acc.0019",
+    "epf.acc.0020",
+    "epf.acc.0021"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0018": {
+   "id": "epf.acc.0018",
+   "level": 3,
+   "kind": "topic",
+   "label": "Bills of Exchange & Promissory Notes",
+   "aliases": [
+    "Negotiable Instruments"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Negotiable instruments and their accounting.",
+   "home": "epf.acc.0017",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0019": {
+   "id": "epf.acc.0019",
+   "level": 3,
+   "kind": "topic",
+   "label": "Consignment & Joint Ventures",
+   "aliases": [
+    "Consignment"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Accounting for consignments and joint ventures.",
+   "home": "epf.acc.0017",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0020": {
+   "id": "epf.acc.0020",
+   "level": 3,
+   "kind": "topic",
+   "label": "Partnership Accounts",
+   "aliases": [
+    "Goodwill"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Capital accounts, admission, retirement and dissolution of partners; goodwill.",
+   "home": "epf.acc.0017",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0021": {
+   "id": "epf.acc.0021",
+   "level": 3,
+   "kind": "topic",
+   "label": "Company Accounts & Share Capital",
+   "aliases": [
+    "Share Capital",
+    "Debentures"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Issue, forfeiture and reissue of shares, and debentures.",
+   "home": "epf.acc.0017",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.aud.0001": {
+   "id": "epf.aud.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Auditing",
+   "aliases": [
+    "Audit"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Nature and types of audit, internal control, vouching and verification, company audit and standards on auditing.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "epf.aud.0002",
+    "epf.aud.0005",
+    "epf.aud.0009"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.aud.0002": {
+   "id": "epf.aud.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Basics of Auditing",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Meaning, objectives and types of audit.",
+   "home": "epf.aud.0001",
+   "ancestors": [
+    "epf.aud.0001"
+   ],
+   "children": [
+    "epf.aud.0003",
+    "epf.aud.0004"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.aud.0003": {
+   "id": "epf.aud.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Nature & Objectives of Audit",
+   "aliases": [
+    "Objectives of Audit"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Detection and prevention of errors and frauds; independence of auditors.",
+   "home": "epf.aud.0002",
+   "ancestors": [
+    "epf.aud.0001",
+    "epf.aud.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.aud.0004": {
+   "id": "epf.aud.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Types of Audit",
+   "aliases": [
+    "Internal Audit",
+    "Statutory Audit"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Statutory, internal, continuous, interim, cost, tax, government and social audit.",
+   "home": "epf.aud.0002",
+   "ancestors": [
+    "epf.aud.0001",
+    "epf.aud.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.aud.0005": {
+   "id": "epf.aud.0005",
+   "level": 2,
+   "kind": "area",
+   "label": "Audit Process",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Internal control, vouching, verification and audit evidence.",
+   "home": "epf.aud.0001",
+   "ancestors": [
+    "epf.aud.0001"
+   ],
+   "children": [
+    "epf.aud.0006",
+    "epf.aud.0007",
+    "epf.aud.0008"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.aud.0006": {
+   "id": "epf.aud.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "Internal Control & Internal Check",
+   "aliases": [
+    "Internal Check"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Internal control systems and internal check.",
+   "home": "epf.aud.0005",
+   "ancestors": [
+    "epf.aud.0001",
+    "epf.aud.0005"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.aud.0007": {
+   "id": "epf.aud.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Vouching & Verification",
+   "aliases": [
+    "Vouching",
+    "Verification of Assets"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Checking documentary evidence and verifying assets and liabilities.",
+   "home": "epf.aud.0005",
+   "ancestors": [
+    "epf.aud.0001",
+    "epf.aud.0005"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.aud.0008": {
+   "id": "epf.aud.0008",
+   "level": 3,
+   "kind": "topic",
+   "label": "Audit Evidence, Sampling & Reports",
+   "aliases": [
+    "Audit Report"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Audit evidence, audit sampling, working papers and types of audit reports.",
+   "home": "epf.aud.0005",
+   "ancestors": [
+    "epf.aud.0001",
+    "epf.aud.0005"
+   ],
+   "children": [
+    "ent.con.7822"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.aud.0009": {
+   "id": "epf.aud.0009",
+   "level": 2,
+   "kind": "area",
+   "label": "Company & Government Audit",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Company auditors, standards on auditing and government audit.",
+   "home": "epf.aud.0001",
+   "ancestors": [
+    "epf.aud.0001"
+   ],
+   "children": [
+    "epf.aud.0010",
+    "epf.aud.0011",
+    "epf.aud.0012"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "gsp.pol.0114"
+   ],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.aud.0010": {
+   "id": "epf.aud.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Company Audit",
+   "aliases": [
+    "Company Auditor"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Appointment, rights, duties and rotation of company auditors under the Companies Act, 2013.",
+   "home": "epf.aud.0009",
+   "ancestors": [
+    "epf.aud.0001",
+    "epf.aud.0009"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.aud.0011": {
+   "id": "epf.aud.0011",
+   "level": 3,
+   "kind": "topic",
+   "label": "Standards on Auditing",
+   "aliases": [
+    "SA",
+    "Auditing Standards"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Standards on auditing issued by the ICAI.",
+   "home": "epf.aud.0009",
+   "ancestors": [
+    "epf.aud.0001",
+    "epf.aud.0009"
+   ],
+   "children": [
+    "ent.ins.9602"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.aud.0012": {
+   "id": "epf.aud.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Government Audit",
+   "aliases": [
+    "Performance Audit"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Audit by the Comptroller and Auditor General and performance audit.",
+   "home": "epf.aud.0009",
+   "ancestors": [
+    "epf.aud.0001",
+    "epf.aud.0009"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.isr.0001": {
+   "id": "epf.isr.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Insurance",
+   "aliases": [
+    "Insurance Principles"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Principles of insurance, life, general and health insurance, regulation and government insurance schemes.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "epf.isr.0002",
+    "epf.isr.0005",
+    "epf.isr.0008"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.isr.0002": {
+   "id": "epf.isr.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Principles of Insurance",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Concept, history and legal principles of insurance.",
+   "home": "epf.isr.0001",
+   "ancestors": [
+    "epf.isr.0001"
+   ],
+   "children": [
+    "epf.isr.0003",
+    "epf.isr.0004"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.isr.0003": {
+   "id": "epf.isr.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Concept & History of Insurance",
+   "aliases": [
+    "History of Insurance in India"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Risk pooling, evolution of insurance in India and its economic role.",
+   "home": "epf.isr.0002",
+   "ancestors": [
+    "epf.isr.0001",
+    "epf.isr.0002"
+   ],
+   "children": [
+    "ent.con.7823"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.isr.0004": {
+   "id": "epf.isr.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Legal Principles of Insurance",
+   "aliases": [
+    "Uberrimae Fidei",
+    "Insurable Interest"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Utmost good faith, insurable interest, indemnity, subrogation, contribution and proximate cause.",
+   "home": "epf.isr.0002",
+   "ancestors": [
+    "epf.isr.0001",
+    "epf.isr.0002"
+   ],
+   "children": [
+    "ent.con.7824"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.isr.0005": {
+   "id": "epf.isr.0005",
+   "level": 2,
+   "kind": "area",
+   "label": "Insurance Products",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Life, general and health insurance products and actuarial basics.",
+   "home": "epf.isr.0001",
+   "ancestors": [
+    "epf.isr.0001"
+   ],
+   "children": [
+    "epf.isr.0006",
+    "epf.isr.0007"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.isr.0006": {
+   "id": "epf.isr.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "Life Insurance Products",
+   "aliases": [
+    "Term Insurance",
+    "ULIP"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Term, endowment, whole life, money-back and unit-linked plans; actuarial basics.",
+   "home": "epf.isr.0005",
+   "ancestors": [
+    "epf.isr.0001",
+    "epf.isr.0005"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.isr.0007": {
+   "id": "epf.isr.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "General & Health Insurance",
+   "aliases": [
+    "Health Insurance",
+    "Reinsurance"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Fire, marine, motor, property, crop and health insurance; reinsurance.",
+   "home": "epf.isr.0005",
+   "ancestors": [
+    "epf.isr.0001",
+    "epf.isr.0005"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.isr.0008": {
+   "id": "epf.isr.0008",
+   "level": 2,
+   "kind": "area",
+   "label": "Insurance Regulation & Schemes",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "IRDAI, insurance laws and social insurance schemes.",
+   "home": "epf.isr.0001",
+   "ancestors": [
+    "epf.isr.0001"
+   ],
+   "children": [
+    "epf.isr.0009",
+    "epf.isr.0010"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.isr.0009": {
+   "id": "epf.isr.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "IRDAI & Insurance Laws",
+   "aliases": [
+    "Insurance Act, 1938"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Insurance Act, 1938, IRDA Act, 1999 and the 2025 amendments.",
+   "home": "epf.isr.0008",
+   "ancestors": [
+    "epf.isr.0001",
+    "epf.isr.0008"
+   ],
+   "children": [
+    "ent.law.7618"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "ent.ins.4206"
+   ],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.isr.0010": {
+   "id": "epf.isr.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Social & Micro-Insurance Schemes",
+   "aliases": [
+    "Micro-Insurance"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Government insurance schemes and micro-insurance.",
+   "home": "epf.isr.0008",
+   "ancestors": [
+    "epf.isr.0001",
+    "epf.isr.0008"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0001": {
+   "id": "epf.lab.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Industrial Relations & Labour Laws",
+   "aliases": [
+    "Labour Laws",
+    "IR & Labour Laws"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Industrial relations, trade unions and disputes, the four labour codes, the laws they replaced, and ILO standards.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "epf.lab.0002",
+    "epf.lab.0008",
+    "epf.lab.0013"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0002": {
+   "id": "epf.lab.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Industrial Relations",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Approaches, trade unions, collective bargaining, disputes, participation and tripartism.",
+   "home": "epf.lab.0001",
+   "ancestors": [
+    "epf.lab.0001"
+   ],
+   "children": [
+    "epf.lab.0003",
+    "epf.lab.0004",
+    "epf.lab.0005",
+    "epf.lab.0006",
+    "epf.lab.0007"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0003": {
+   "id": "epf.lab.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Approaches to Industrial Relations",
+   "aliases": [
+    "Dunlop Systems Approach"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Unitary, pluralist, Marxist, systems (Dunlop) and Gandhian approaches.",
+   "home": "epf.lab.0002",
+   "ancestors": [
+    "epf.lab.0001",
+    "epf.lab.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0004": {
+   "id": "epf.lab.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Trade Unions & Collective Bargaining",
+   "aliases": [
+    "Trade Unions",
+    "Collective Bargaining"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Growth of trade unions in India, recognition and collective bargaining.",
+   "home": "epf.lab.0002",
+   "ancestors": [
+    "epf.lab.0001",
+    "epf.lab.0002"
+   ],
+   "children": [
+    "ent.con.7802",
+    "ent.con.7803"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "ent.ins.0416"
+   ],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0005": {
+   "id": "epf.lab.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Industrial Disputes & Settlement",
+   "aliases": [
+    "Industrial Disputes",
+    "Strikes and Lockouts"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Strikes, lockouts, layoff, retrenchment and dispute settlement machinery.",
+   "home": "epf.lab.0002",
+   "ancestors": [
+    "epf.lab.0001",
+    "epf.lab.0002"
+   ],
+   "children": [
+    "ent.con.7804",
+    "ent.con.7805"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0006": {
+   "id": "epf.lab.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "Workers' Participation in Management",
+   "aliases": [
+    "Workers Participation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Works committees, joint management councils and worker directors.",
+   "home": "epf.lab.0002",
+   "ancestors": [
+    "epf.lab.0001",
+    "epf.lab.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0007": {
+   "id": "epf.lab.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Tripartism & ILO Standards",
+   "aliases": [
+    "Tripartism"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Indian Labour Conference, Standing Labour Committee and ILO conventions.",
+   "home": "epf.lab.0002",
+   "ancestors": [
+    "epf.lab.0001",
+    "epf.lab.0002"
+   ],
+   "children": [
+    "ent.con.7806",
+    "ent.con.7807"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "ent.ins.7408"
+   ],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0008": {
+   "id": "epf.lab.0008",
+   "level": 2,
+   "kind": "area",
+   "label": "The Four Labour Codes",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Codes on wages, industrial relations, social security, and safety and working conditions, in force from 21 November 2025.",
+   "home": "epf.lab.0001",
+   "ancestors": [
+    "epf.lab.0001"
+   ],
+   "children": [
+    "epf.lab.0009",
+    "epf.lab.0010",
+    "epf.lab.0011",
+    "epf.lab.0012"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "gsp.eco.0008"
+   ],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0009": {
+   "id": "epf.lab.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Code on Wages, 2019",
+   "aliases": [
+    "Code on Wages"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Minimum wages, payment of wages, bonus and equal remuneration in one code.",
+   "home": "epf.lab.0008",
+   "ancestors": [
+    "epf.lab.0001",
+    "epf.lab.0008"
+   ],
+   "children": [
+    "ent.con.7808",
+    "ent.con.7809"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "ent.law.4001"
+   ],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0010": {
+   "id": "epf.lab.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Industrial Relations Code, 2020",
+   "aliases": [
+    "IR Code"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Trade unions, standing orders and industrial disputes in one code.",
+   "home": "epf.lab.0008",
+   "ancestors": [
+    "epf.lab.0001",
+    "epf.lab.0008"
+   ],
+   "children": [
+    "ent.con.7810",
+    "ent.con.7811"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "ent.law.4001"
+   ],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0011": {
+   "id": "epf.lab.0011",
+   "level": 3,
+   "kind": "topic",
+   "label": "Code on Social Security, 2020",
+   "aliases": [
+    "Social Security Code"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "EPF, ESI, gratuity, maternity, compensation and unorganised, gig and platform workers.",
+   "home": "epf.lab.0008",
+   "ancestors": [
+    "epf.lab.0001",
+    "epf.lab.0008"
+   ],
+   "children": [
+    "ent.con.7812",
+    "ent.con.7813"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "ent.law.4001",
+    "ent.con.9703"
+   ],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0012": {
+   "id": "epf.lab.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "OSH & Working Conditions Code, 2020",
+   "aliases": [
+    "OSH Code"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Safety, health and working conditions, including factories, mines and contract labour.",
+   "home": "epf.lab.0008",
+   "ancestors": [
+    "epf.lab.0001",
+    "epf.lab.0008"
+   ],
+   "children": [
+    "ent.con.7814",
+    "ent.con.7815"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "ent.law.4001"
+   ],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0013": {
+   "id": "epf.lab.0013",
+   "level": 2,
+   "kind": "area",
+   "label": "Laws Subsumed by the Codes",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Older labour Acts, still asked in exams, and the code that replaced each.",
+   "home": "epf.lab.0001",
+   "ancestors": [
+    "epf.lab.0001"
+   ],
+   "children": [
+    "epf.lab.0014",
+    "epf.lab.0015",
+    "epf.lab.0016",
+    "epf.lab.0017",
+    "epf.lab.0018"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0014": {
+   "id": "epf.lab.0014",
+   "level": 3,
+   "kind": "topic",
+   "label": "Industrial Relations Acts",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Trade Unions Act, 1926, Industrial Employment (Standing Orders) Act, 1946 and Industrial Disputes Act, 1947.",
+   "home": "epf.lab.0013",
+   "ancestors": [
+    "epf.lab.0001",
+    "epf.lab.0013"
+   ],
+   "children": [
+    "ent.law.7601",
+    "ent.law.7602",
+    "ent.law.7603"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0015": {
+   "id": "epf.lab.0015",
+   "level": 3,
+   "kind": "topic",
+   "label": "Wage Acts",
+   "aliases": [
+    "Minimum Wages Act"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Payment of Wages Act, 1936, Minimum Wages Act, 1948, Payment of Bonus Act, 1965 and Equal Remuneration Act, 1976.",
+   "home": "epf.lab.0013",
+   "ancestors": [
+    "epf.lab.0001",
+    "epf.lab.0013"
+   ],
+   "children": [
+    "ent.law.7604",
+    "ent.law.7605",
+    "ent.law.7606",
+    "ent.law.7607"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0016": {
+   "id": "epf.lab.0016",
+   "level": 3,
+   "kind": "topic",
+   "label": "Safety & Working Conditions Acts",
+   "aliases": [
+    "Factories Act"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Factories Act, 1948, Mines Act, 1952, Contract Labour Act, 1970 and Inter-State Migrant Workmen Act, 1979.",
+   "home": "epf.lab.0013",
+   "ancestors": [
+    "epf.lab.0001",
+    "epf.lab.0013"
+   ],
+   "children": [
+    "ent.law.7608",
+    "ent.law.7609",
+    "ent.law.7610",
+    "ent.law.7611"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0017": {
+   "id": "epf.lab.0017",
+   "level": 3,
+   "kind": "topic",
+   "label": "Social Security Acts",
+   "aliases": [
+    "EPF Act"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "EPF Act, 1952, ESI Act, 1948, Payment of Gratuity Act, 1972, Maternity Benefit Act, 1961 and Employees' Compensation Act, 1923.",
+   "home": "epf.lab.0013",
+   "ancestors": [
+    "epf.lab.0001",
+    "epf.lab.0013"
+   ],
+   "children": [
+    "ent.law.7612",
+    "ent.law.7613",
+    "ent.law.7614",
+    "ent.law.7615",
+    "ent.law.7616",
+    "ent.law.7619"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.lab.0018": {
+   "id": "epf.lab.0018",
+   "level": 3,
+   "kind": "topic",
+   "label": "Child Labour & Special Sector Acts",
+   "aliases": [
+    "Building and Other Construction Workers Act"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Child labour law and laws for building, plantation, beedi and other workers.",
+   "home": "epf.lab.0013",
+   "ancestors": [
+    "epf.lab.0001",
+    "epf.lab.0013"
+   ],
+   "children": [
+    "ent.law.7617"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.sse.0001": {
+   "id": "epf.sse.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Social Security in India",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Concept and constitutional basis of social security, EPFO and ESIC schemes, schemes for unorganised workers, and international agreements.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "epf.sse.0002",
+    "epf.sse.0005",
+    "epf.sse.0008",
+    "epf.sse.0011"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.sse.0002": {
+   "id": "epf.sse.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Concept & Framework of Social Security",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Meaning, evolution and constitutional mandate.",
+   "home": "epf.sse.0001",
+   "ancestors": [
+    "epf.sse.0001"
+   ],
+   "children": [
+    "epf.sse.0003",
+    "epf.sse.0004"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "gsp.soc.0042"
+   ],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.sse.0003": {
+   "id": "epf.sse.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Concept & Evolution of Social Security",
+   "aliases": [
+    "Social Insurance",
+    "Social Assistance"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Social insurance and social assistance; ILO Convention 102 (1952).",
+   "home": "epf.sse.0002",
+   "ancestors": [
+    "epf.sse.0001",
+    "epf.sse.0002"
+   ],
+   "children": [
+    "ent.con.7825"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.sse.0004": {
+   "id": "epf.sse.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Constitutional Basis of Social Security",
+   "aliases": [
+    "Articles 41 to 43"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Directive principles on work, education, public assistance and living wage.",
+   "home": "epf.sse.0002",
+   "ancestors": [
+    "epf.sse.0001",
+    "epf.sse.0002"
+   ],
+   "children": [
+    "ent.con.7826"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.sse.0005": {
+   "id": "epf.sse.0005",
+   "level": 2,
+   "kind": "area",
+   "label": "EPFO & ESIC Schemes",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Provident fund, pension, insurance and health schemes for organised workers.",
+   "home": "epf.sse.0001",
+   "ancestors": [
+    "epf.sse.0001"
+   ],
+   "children": [
+    "epf.sse.0006",
+    "epf.sse.0007"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.sse.0006": {
+   "id": "epf.sse.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "EPFO & Its Schemes",
+   "aliases": [
+    "EPF",
+    "EPS",
+    "UAN"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "EPF, EPS 1995 and EDLI 1976; UAN; interest rate set by the CBT.",
+   "home": "epf.sse.0005",
+   "ancestors": [
+    "epf.sse.0001",
+    "epf.sse.0005"
+   ],
+   "children": [
+    "ent.ins.9603",
+    "ent.scm.7601",
+    "ent.scm.7602",
+    "ent.con.7827"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.sse.0007": {
+   "id": "epf.sse.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "ESIC & Its Benefits",
+   "aliases": [
+    "ESIC"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Medical, sickness, maternity, disablement and dependants' benefits.",
+   "home": "epf.sse.0005",
+   "ancestors": [
+    "epf.sse.0001",
+    "epf.sse.0005"
+   ],
+   "children": [
+    "ent.ins.9604"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.sse.0008": {
+   "id": "epf.sse.0008",
+   "level": 2,
+   "kind": "area",
+   "label": "Unorganised Sector & Pensions",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Social security for unorganised and gig workers and national pension schemes.",
+   "home": "epf.sse.0001",
+   "ancestors": [
+    "epf.sse.0001"
+   ],
+   "children": [
+    "epf.sse.0009",
+    "epf.sse.0010"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "gsp.eco.0025"
+   ],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.sse.0009": {
+   "id": "epf.sse.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Social Security for Unorganised Workers",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "e-Shram, PM-SYM and welfare boards for unorganised workers.",
+   "home": "epf.sse.0008",
+   "ancestors": [
+    "epf.sse.0001",
+    "epf.sse.0008"
+   ],
+   "children": [
+    "ent.scm.7603"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "ent.scm.4001"
+   ],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.sse.0010": {
+   "id": "epf.sse.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "National Pension Schemes",
+   "aliases": [
+    "Pension Schemes"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "NPS, UPS, Atal Pension Yojana and social assistance pensions.",
+   "home": "epf.sse.0008",
+   "ancestors": [
+    "epf.sse.0001",
+    "epf.sse.0008"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.sse.0011": {
+   "id": "epf.sse.0011",
+   "level": 2,
+   "kind": "area",
+   "label": "International Social Security Agreements",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Bilateral agreements to avoid double contribution for workers abroad.",
+   "home": "epf.sse.0001",
+   "ancestors": [
+    "epf.sse.0001"
+   ],
+   "children": [
+    "epf.sse.0012"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.sse.0012": {
+   "id": "epf.sse.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Social Security Agreements",
+   "aliases": [
+    "SSA",
+    "Totalisation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Agreements with other countries; detachment certificates and totalisation.",
+   "home": "epf.sse.0011",
+   "ancestors": [
+    "epf.sse.0001",
+    "epf.sse.0011"
+   ],
+   "children": [
+    "ent.con.7828"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc",
+    "kea.welfare_officer"
+   ],
+   "status": "draft"
+  },
+  "epf.sta.0001": {
+   "id": "epf.sta.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Applied Statistics",
+   "aliases": [
+    "Business Statistics"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Collection and presentation of data, central tendency, dispersion, correlation and regression, index numbers, time series and probability.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "epf.sta.0002",
+    "epf.sta.0005"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.sta.0002": {
+   "id": "epf.sta.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Data & Central Tendency",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Collection, classification, tabulation and averages.",
+   "home": "epf.sta.0001",
+   "ancestors": [
+    "epf.sta.0001"
+   ],
+   "children": [
+    "epf.sta.0003",
+    "epf.sta.0004"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "gsp.qnt.0034"
+   ],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.sta.0003": {
+   "id": "epf.sta.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Collection, Classification & Tabulation",
+   "aliases": [
+    "Primary and Secondary Data"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Primary and secondary data, sampling and tabulation.",
+   "home": "epf.sta.0002",
+   "ancestors": [
+    "epf.sta.0001",
+    "epf.sta.0002"
+   ],
+   "children": [
+    "ent.con.7829"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.sta.0004": {
+   "id": "epf.sta.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Measures of Central Tendency",
+   "aliases": [
+    "Geometric Mean",
+    "Harmonic Mean"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Mean, median, mode, geometric and harmonic means.",
+   "home": "epf.sta.0002",
+   "ancestors": [
+    "epf.sta.0001",
+    "epf.sta.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.sta.0005": {
+   "id": "epf.sta.0005",
+   "level": 2,
+   "kind": "area",
+   "label": "Dispersion, Correlation & Index Numbers",
+   "aliases": [],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Spread, skewness, correlation, regression, index numbers and time series.",
+   "home": "epf.sta.0001",
+   "ancestors": [
+    "epf.sta.0001"
+   ],
+   "children": [
+    "epf.sta.0006",
+    "epf.sta.0007",
+    "epf.sta.0008",
+    "epf.sta.0009",
+    "epf.sta.0010"
+   ],
+   "also_in": [],
+   "linked_from": [
+    "gsp.qnt.0032"
+   ],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.sta.0006": {
+   "id": "epf.sta.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "Dispersion & Skewness",
+   "aliases": [
+    "Coefficient of Variation",
+    "Skewness"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Range, quartile deviation, mean deviation, standard deviation, coefficient of variation and skewness.",
+   "home": "epf.sta.0005",
+   "ancestors": [
+    "epf.sta.0001",
+    "epf.sta.0005"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.sta.0007": {
+   "id": "epf.sta.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Correlation & Regression",
+   "aliases": [
+    "Correlation",
+    "Regression"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Karl Pearson and Spearman correlation and regression lines.",
+   "home": "epf.sta.0005",
+   "ancestors": [
+    "epf.sta.0001",
+    "epf.sta.0005"
+   ],
+   "children": [
+    "ent.con.7830"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.sta.0008": {
+   "id": "epf.sta.0008",
+   "level": 3,
+   "kind": "topic",
+   "label": "Index Numbers",
+   "aliases": [
+    "Fisher's Ideal Index"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Laspeyres, Paasche and Fisher's ideal index; uses of index numbers.",
+   "home": "epf.sta.0005",
+   "ancestors": [
+    "epf.sta.0001",
+    "epf.sta.0005"
+   ],
+   "children": [
+    "ent.con.7831"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.sta.0009": {
+   "id": "epf.sta.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Time Series",
+   "aliases": [
+    "Moving Averages"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Trend, seasonal, cyclical and irregular components and moving averages.",
+   "home": "epf.sta.0005",
+   "ancestors": [
+    "epf.sta.0001",
+    "epf.sta.0005"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.sta.0010": {
+   "id": "epf.sta.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Probability & Distributions",
+   "aliases": [
+    "Normal Distribution",
+    "Binomial Distribution"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Basic probability and binomial, Poisson and normal distributions.",
+   "home": "epf.sta.0005",
+   "ancestors": [
+    "epf.sta.0001",
+    "epf.sta.0005"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  }
+ }
+}

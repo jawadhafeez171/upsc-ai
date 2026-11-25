@@ -1,0 +1,72 @@
+# GS Prelims map: Quantitative Aptitude & Data Interpretation (subject code: qnt).
+# Covers UPSC CSAT (Paper II) basic numeracy and data interpretation, KAS GS Paper I Section III unit 8, and SSC/banking/state quant.
+# Entities are concepts and question types; worked methods and shortcuts belong to the Teaching graph.
+# Reasoning, data sufficiency of logical type and reading comprehension are in Reasoning & Mental Ability.
+
+map: gsp
+subject: qnt
+nodes:
+
+- id: gsp.qnt.0001
+  level: 1
+  label: "Quantitative Aptitude & Data Interpretation"
+  aliases: [Quantitative Aptitude, Quant, Maths, Numerical Ability, Basic Numeracy]
+  description: "Number system, arithmetic, algebra, geometry and mensuration, trigonometry, counting and probability, statistics, number series and data interpretation."
+  exam_tags: {set: [all_gs_objective]}
+  sources: ["upsc-cse-syllabus: Prelims Paper II – Basic numeracy (numbers and their relations, orders of magnitude, etc.) (Class X level), Data interpretation (charts, graphs, tables, data sufficiency etc.) (Class X level)", "kpsc-kas-mains-syllabus-2021: GS Paper I Section III unit 8 – Data Collection, Analysis, Interpretation; Quantitative Aptitude"]
+
+# ═════════════ NUMBER SYSTEM ═════════════
+- {id: gsp.qnt.0002, level: 2, home: gsp.qnt.0001, label: "Number System & Simplification", aliases: [Numbers], description: "Types of numbers, divisibility, HCF and LCM, powers and roots, and simplification."}
+- {id: gsp.qnt.0003, level: 3, home: gsp.qnt.0002, label: "Number System", aliases: [Numbers and their Relations, Divisibility], description: "Types of numbers, divisibility, remainders, unit digits and factors."}
+- {id: gsp.qnt.0004, level: 3, home: gsp.qnt.0002, label: "HCF & LCM", aliases: [HCF and LCM, GCD], description: "Highest common factor and least common multiple and their word problems."}
+- {id: gsp.qnt.0005, level: 3, home: gsp.qnt.0002, label: "Fractions, Decimals & Simplification", aliases: [Simplification, BODMAS], description: "Fractions, decimals, BODMAS, approximation and orders of magnitude."}
+- {id: gsp.qnt.0006, level: 3, home: gsp.qnt.0002, label: "Powers, Roots & Surds", aliases: [Indices, Square Roots], description: "Laws of indices, squares and cubes, square and cube roots, and surds."}
+
+# ═════════════ ARITHMETIC ═════════════
+- {id: gsp.qnt.0007, level: 2, home: gsp.qnt.0001, label: "Arithmetic", aliases: [Arithmetic Ability], description: "Percentages, ratios, averages, profit and loss, interest, work, speed and related word problems."}
+- {id: gsp.qnt.0008, level: 3, home: gsp.qnt.0007, label: "Percentages", aliases: [Percentage], description: "Percentage change, successive change and percentage applications.", also_in: [tch.hed.0023], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.qnt.0009, level: 3, home: gsp.qnt.0007, label: "Ratio, Proportion & Partnership", aliases: [Ratio and Proportion], description: "Ratios, proportions, variation and sharing profit in partnership.", also_in: [tch.hed.0023], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.qnt.0010, level: 3, home: gsp.qnt.0007, label: "Averages & Ages", aliases: [Average], description: "Averages, weighted averages and problems on ages.", also_in: [tch.hed.0023], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.qnt.0011, level: 3, home: gsp.qnt.0007, label: "Profit, Loss & Discount", aliases: [Profit and Loss, Discount], description: "Cost price, selling price, marked price, discount and dishonest dealer problems.", also_in: [tch.hed.0023], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.qnt.0012, level: 3, home: gsp.qnt.0007, label: "Simple & Compound Interest", description: "Simple interest, compound interest and instalments.", also_in: [tch.hed.0023], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.qnt.0013, level: 3, home: gsp.qnt.0007, label: "Time & Work", aliases: [Time and Work], description: "Work rates, efficiency, wages, and pipes and cisterns."}
+- {id: gsp.qnt.0014, level: 3, home: gsp.qnt.0007, label: "Time, Speed & Distance", aliases: [Speed Distance Time, Trains], description: "Speed, relative speed, trains, boats and streams, and races.", also_in: [tch.hed.0023], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.qnt.0015, level: 3, home: gsp.qnt.0007, label: "Mixtures & Alligation", aliases: [Alligation, Mixtures], description: "Mixing quantities at different prices or strengths."}
+
+# ═════════════ ALGEBRA ═════════════
+- {id: gsp.qnt.0016, level: 2, home: gsp.qnt.0001, label: "Algebra", aliases: [Algebraic Ability], description: "Equations, inequalities, identities, progressions and logarithms."}
+- {id: gsp.qnt.0017, level: 3, home: gsp.qnt.0016, label: "Linear & Quadratic Equations", aliases: [Equations], description: "Linear equations in one and two variables, quadratic equations and their roots."}
+- {id: gsp.qnt.0018, level: 3, home: gsp.qnt.0016, label: "Algebraic Identities & Inequalities", aliases: [Identities], description: "Standard identities, polynomials and inequalities."}
+- {id: gsp.qnt.0019, level: 3, home: gsp.qnt.0016, label: "Progressions", aliases: [AP and GP, Sequences and Series], description: "Arithmetic, geometric and harmonic progressions and their sums."}
+- {id: gsp.qnt.0020, level: 3, home: gsp.qnt.0016, label: "Logarithms", aliases: [Log], description: "Laws of logarithms and their use."}
+
+# ═════════════ GEOMETRY & MENSURATION ═════════════
+- {id: gsp.qnt.0021, level: 2, home: gsp.qnt.0001, label: "Geometry & Mensuration", aliases: [Geometry, Mensuration], description: "Lines and angles, triangles, circles, polygons, coordinate geometry, and areas and volumes."}
+- {id: gsp.qnt.0022, level: 3, home: gsp.qnt.0021, label: "Lines, Angles & Triangles", aliases: [Triangles], description: "Angle properties, types of triangles, congruence, similarity and centres of a triangle."}
+- {id: gsp.qnt.0023, level: 3, home: gsp.qnt.0021, label: "Circles, Quadrilaterals & Polygons", aliases: [Circles], description: "Circle theorems, quadrilateral properties and polygon angles."}
+- {id: gsp.qnt.0024, level: 3, home: gsp.qnt.0021, label: "Coordinate Geometry", aliases: [Coordinate Geometry Basics], description: "Distance, section formula, slope and equation of a line."}
+- {id: gsp.qnt.0025, level: 3, home: gsp.qnt.0021, label: "Mensuration 2D", aliases: [Area and Perimeter], description: "Areas and perimeters of plane figures."}
+- {id: gsp.qnt.0026, level: 3, home: gsp.qnt.0021, label: "Mensuration 3D", aliases: [Volume and Surface Area], description: "Volumes and surface areas of solids."}
+
+# ═════════════ TRIGONOMETRY ═════════════
+- {id: gsp.qnt.0027, level: 2, home: gsp.qnt.0001, label: "Trigonometry", aliases: [Trigonometry Basics], description: "Trigonometric ratios, identities, and heights and distances."}
+- {id: gsp.qnt.0028, level: 3, home: gsp.qnt.0027, label: "Trigonometric Ratios & Identities", description: "Ratios, standard angles and identities."}
+- {id: gsp.qnt.0029, level: 3, home: gsp.qnt.0027, label: "Heights & Distances", aliases: [Angle of Elevation], description: "Angles of elevation and depression in word problems."}
+
+# ═════════════ COUNTING & PROBABILITY ═════════════
+- {id: gsp.qnt.0030, level: 2, home: gsp.qnt.0001, label: "Counting, Probability & Statistics", aliases: [Statistics], description: "Permutations and combinations, probability, sets and Venn diagrams, and basic statistics."}
+- {id: gsp.qnt.0031, level: 3, home: gsp.qnt.0030, label: "Permutations & Combinations", aliases: [Permutation and Combination, Counting], description: "Arrangements, selections and counting principles."}
+- {id: gsp.qnt.0032, level: 3, home: gsp.qnt.0030, label: "Probability", description: "Events, coins, dice, cards and balls problems.", also_in: [epf.sta.0005]}
+- {id: gsp.qnt.0033, level: 3, home: gsp.qnt.0030, label: "Sets & Venn Diagrams (Quantitative)", aliases: [Set Theory], description: "Union, intersection and counting with Venn diagrams."}
+- {id: gsp.qnt.0034, level: 3, home: gsp.qnt.0030, label: "Basic Statistics", aliases: [Mean Median Mode, Statistics Basics], description: "Mean, median, mode, range and standard deviation.", also_in: [epf.sta.0002]}
+
+# ═════════════ SERIES ═════════════
+- {id: gsp.qnt.0035, level: 2, home: gsp.qnt.0001, label: "Number Series", aliases: [Series], description: "Missing-number and wrong-number series."}
+- {id: gsp.qnt.0036, level: 3, home: gsp.qnt.0035, label: "Number Series Patterns", aliases: [Missing Number Series], description: "Series built on differences, ratios, squares, cubes and primes.", also_in: [tch.hed.0023], exam_tags: {add: [teaching_higher]}}
+
+# ═════════════ DATA INTERPRETATION ═════════════
+- {id: gsp.qnt.0037, level: 2, home: gsp.qnt.0001, label: "Data Interpretation", aliases: [DI, Data Analysis], description: "Tables, bar graphs, line graphs, pie charts, caselets and data sufficiency."}
+- {id: gsp.qnt.0038, level: 3, home: gsp.qnt.0037, label: "Tables & Caselets", aliases: [Tabular Data], description: "Data given in tables or paragraphs.", also_in: [tch.hed.0023], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.qnt.0039, level: 3, home: gsp.qnt.0037, label: "Bar & Line Graphs", aliases: [Bar Graph, Line Graph], description: "Single, multiple and stacked bar graphs and line graphs.", also_in: [tch.hed.0023], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.qnt.0040, level: 3, home: gsp.qnt.0037, label: "Pie Charts & Mixed Graphs", aliases: [Pie Chart, Mixed DI], description: "Pie charts and combinations of charts.", also_in: [tch.hed.0023], exam_tags: {add: [teaching_higher]}}
+- {id: gsp.qnt.0041, level: 3, home: gsp.qnt.0037, label: "Data Sufficiency (Quantitative)", aliases: [Data Sufficiency in Statistics], description: "Whether given statements are enough to answer a numerical question."}

@@ -1,0 +1,382 @@
+# Kannada glossary: core terms that every Kannada label must use consistently.
+# Status: draft — for the owner's approval. Mark a term `ok: false` and give `kn` to change it; add `alt` for accepted variants.
+# Sources to prefer when revising: KPSC bilingual papers, Karnataka government (Kannada Development Authority) usage,
+# Karnataka state textbooks.
+status: draft
+terms:
+  # ── Polity & governance ──
+  - {en: Constitution, kn: ಸಂವಿಧಾನ}
+  - {en: Preamble, kn: ಪ್ರಸ್ತಾವನೆ}
+  - {en: Article, kn: ವಿಧಿ, alt: [ಅನುಚ್ಛೇದ]}
+  - {en: Amendment, kn: ತಿದ್ದುಪಡಿ}
+  - {en: Schedule, kn: ಅನುಸೂಚಿ}
+  - {en: Fundamental Rights, kn: ಮೂಲಭೂತ ಹಕ್ಕುಗಳು}
+  - {en: Directive Principles of State Policy, kn: ರಾಜ್ಯ ನೀತಿಯ ನಿರ್ದೇಶಕ ತತ್ವಗಳು}
+  - {en: Fundamental Duties, kn: ಮೂಲಭೂತ ಕರ್ತವ್ಯಗಳು}
+  - {en: Citizenship, kn: ಪೌರತ್ವ}
+  - {en: Basic Structure, kn: ಮೂಲ ರಚನೆ}
+  - {en: Federalism, kn: ಒಕ್ಕೂಟ ವ್ಯವಸ್ಥೆ}
+  - {en: Centre–State Relations, kn: ಕೇಂದ್ರ–ರಾಜ್ಯ ಸಂಬಂಧಗಳು}
+  - {en: Emergency, kn: ತುರ್ತು ಪರಿಸ್ಥಿತಿ}
+  - {en: President, kn: ರಾಷ್ಟ್ರಪತಿ}
+  - {en: Vice-President, kn: ಉಪರಾಷ್ಟ್ರಪತಿ}
+  - {en: Prime Minister, kn: ಪ್ರಧಾನ ಮಂತ್ರಿ}
+  - {en: Council of Ministers, kn: ಮಂತ್ರಿಮಂಡಲ}
+  - {en: Governor, kn: ರಾಜ್ಯಪಾಲ}
+  - {en: Chief Minister, kn: ಮುಖ್ಯಮಂತ್ರಿ}
+  - {en: Parliament, kn: ಸಂಸತ್ತು}
+  - {en: Lok Sabha, kn: ಲೋಕಸಭೆ}
+  - {en: Rajya Sabha, kn: ರಾಜ್ಯಸಭೆ}
+  - {en: Legislative Assembly, kn: ವಿಧಾನಸಭೆ}
+  - {en: Legislative Council, kn: ವಿಧಾನ ಪರಿಷತ್ತು}
+  - {en: Speaker, kn: ಸಭಾಧ್ಯಕ್ಷ}
+  - {en: Bill, kn: ಮಸೂದೆ, alt: [ವಿಧೇಯಕ]}
+  - {en: Act, kn: ಅಧಿನಿಯಮ, alt: [ಕಾಯ್ದೆ]}
+  - {en: Law, kn: ಕಾನೂನು}
+  - {en: Ordinance, kn: ಸುಗ್ರೀವಾಜ್ಞೆ}
+  - {en: Judiciary, kn: ನ್ಯಾಯಾಂಗ}
+  - {en: Legislature, kn: ಶಾಸಕಾಂಗ}
+  - {en: Executive, kn: ಕಾರ್ಯಾಂಗ}
+  - {en: Supreme Court, kn: ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯ}
+  - {en: High Court, kn: ಉಚ್ಚ ನ್ಯಾಯಾಲಯ}
+  - {en: Judicial Review, kn: ನ್ಯಾಯಾಂಗ ಪುನರ್ವಿಮರ್ಶೆ}
+  - {en: Writ, kn: ರಿಟ್}
+  - {en: Election Commission, kn: ಚುನಾವಣಾ ಆಯೋಗ}
+  - {en: Finance Commission, kn: ಹಣಕಾಸು ಆಯೋಗ}
+  - {en: Comptroller and Auditor General, kn: ಮಹಾಲೇಖಪಾಲರು}
+  - {en: Commission, kn: ಆಯೋಗ}
+  - {en: Committee, kn: ಸಮಿತಿ}
+  - {en: Council, kn: ಪರಿಷತ್ತು}
+  - {en: Board, kn: ಮಂಡಳಿ}
+  - {en: Authority, kn: ಪ್ರಾಧಿಕಾರ}
+  - {en: Ministry, kn: ಸಚಿವಾಲಯ}
+  - {en: Department, kn: ಇಲಾಖೆ}
+  - {en: Government, kn: ಸರ್ಕಾರ}
+  - {en: Union, kn: ಒಕ್ಕೂಟ}
+  - {en: State, kn: ರಾಜ್ಯ}
+  - {en: District, kn: ಜಿಲ್ಲೆ}
+  - {en: Taluk, kn: ತಾಲ್ಲೂಕು}
+  - {en: Panchayati Raj, kn: ಪಂಚಾಯತ್ ರಾಜ್}
+  - {en: Local Self-Government, kn: ಸ್ಥಳೀಯ ಸ್ವಯಂ ಆಡಳಿತ}
+  - {en: Municipality, kn: ನಗರಸಭೆ}
+  - {en: Election, kn: ಚುನಾವಣೆ}
+  - {en: Political Party, kn: ರಾಜಕೀಯ ಪಕ್ಷ}
+  - {en: Anti-Defection Law, kn: ಪಕ್ಷಾಂತರ ನಿಷೇಧ ಕಾನೂನು}
+  - {en: Governance, kn: ಆಡಳಿತ}
+  - {en: Good Governance, kn: ಉತ್ತಮ ಆಡಳಿತ}
+  - {en: E-Governance, kn: ಇ-ಆಡಳಿತ}
+  - {en: Civil Services, kn: ನಾಗರಿಕ ಸೇವೆಗಳು}
+  - {en: Right to Information, kn: ಮಾಹಿತಿ ಹಕ್ಕು}
+  - {en: Transparency, kn: ಪಾರದರ್ಶಕತೆ}
+  - {en: Accountability, kn: ಉತ್ತರದಾಯಿತ್ವ}
+  - {en: Lokayukta, kn: ಲೋಕಾಯುಕ್ತ}
+  - {en: Statutory Body, kn: ಶಾಸನಬದ್ಧ ಸಂಸ್ಥೆ}
+  - {en: Constitutional Body, kn: ಸಾಂವಿಧಾನಿಕ ಸಂಸ್ಥೆ}
+  - {en: Reservation, kn: ಮೀಸಲಾತಿ}
+  - {en: Policy, kn: ನೀತಿ}
+  - {en: Scheme, kn: ಯೋಜನೆ}
+  - {en: Mission, kn: ಅಭಿಯಾನ, alt: [ಮಿಷನ್]}
+  - {en: Programme, kn: ಕಾರ್ಯಕ್ರಮ}
+  - {en: Case (court), kn: ಪ್ರಕರಣ}
+  # ── History & culture ──
+  - {en: History, kn: ಇತಿಹಾಸ}
+  - {en: Ancient India, kn: ಪ್ರಾಚೀನ ಭಾರತ}
+  - {en: Medieval India, kn: ಮಧ್ಯಕಾಲೀನ ಭಾರತ}
+  - {en: Modern India, kn: ಆಧುನಿಕ ಭಾರತ}
+  - {en: Freedom Struggle, kn: ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟ}
+  - {en: Indus Valley Civilisation, kn: ಸಿಂಧೂ ಕಣಿವೆ ನಾಗರಿಕತೆ}
+  - {en: Vedic Age, kn: ವೈದಿಕ ಯುಗ}
+  - {en: Dynasty, kn: ರಾಜವಂಶ}
+  - {en: Empire, kn: ಸಾಮ್ರಾಜ್ಯ}
+  - {en: Kingdom, kn: ರಾಜ್ಯ}
+  - {en: Revolt, kn: ದಂಗೆ}
+  - {en: Movement, kn: ಚಳವಳಿ}
+  - {en: Satyagraha, kn: ಸತ್ಯಾಗ್ರಹ}
+  - {en: Reform Movement, kn: ಸುಧಾರಣಾ ಚಳವಳಿ}
+  - {en: Revolution, kn: ಕ್ರಾಂತಿ}
+  - {en: World War, kn: ಮಹಾಯುದ್ಧ}
+  - {en: War, kn: ಯುದ್ಧ}
+  - {en: Battle, kn: ಕದನ}
+  - {en: Treaty, kn: ಒಪ್ಪಂದ}
+  - {en: Colonialism, kn: ವಸಾಹತುಶಾಹಿ}
+  - {en: Nationalism, kn: ರಾಷ್ಟ್ರೀಯತೆ}
+  - {en: Partition, kn: ವಿಭಜನೆ}
+  - {en: Unification of Karnataka, kn: ಕರ್ನಾಟಕ ಏಕೀಕರಣ}
+  - {en: Inscription, kn: ಶಾಸನ}
+  - {en: Temple, kn: ದೇವಾಲಯ}
+  - {en: Architecture, kn: ವಾಸ್ತುಶಿಲ್ಪ}
+  - {en: Sculpture, kn: ಶಿಲ್ಪಕಲೆ}
+  - {en: Painting, kn: ಚಿತ್ರಕಲೆ}
+  - {en: Literature, kn: ಸಾಹಿತ್ಯ}
+  - {en: Music, kn: ಸಂಗೀತ}
+  - {en: Dance, kn: ನೃತ್ಯ}
+  - {en: Folk Arts, kn: ಜಾನಪದ ಕಲೆಗಳು}
+  - {en: Festival, kn: ಹಬ್ಬ}
+  - {en: Religion, kn: ಧರ್ಮ}
+  - {en: Philosophy, kn: ತತ್ವಶಾಸ್ತ್ರ}
+  - {en: Buddhism, kn: ಬೌದ್ಧ ಧರ್ಮ}
+  - {en: Jainism, kn: ಜೈನ ಧರ್ಮ}
+  - {en: Bhakti Movement, kn: ಭಕ್ತಿ ಚಳವಳಿ}
+  - {en: Heritage, kn: ಪರಂಪರೆ}
+  - {en: World Heritage Site, kn: ವಿಶ್ವ ಪರಂಪರೆಯ ತಾಣ}
+  - {en: Culture, kn: ಸಂಸ್ಕೃತಿ}
+  # ── Geography & mapping ──
+  - {en: Geography, kn: ಭೂಗೋಳಶಾಸ್ತ್ರ}
+  - {en: Climate, kn: ವಾಯುಗುಣ, alt: [ಹವಾಮಾನ]}
+  - {en: Weather, kn: ಹವಾಮಾನ}
+  - {en: Monsoon, kn: ಮಾನ್ಸೂನ್, alt: [ಮುಂಗಾರು]}
+  - {en: Rainfall, kn: ಮಳೆ}
+  - {en: River, kn: ನದಿ}
+  - {en: Mountain, kn: ಪರ್ವತ}
+  - {en: Plateau, kn: ಪ್ರಸ್ಥಭೂಮಿ}
+  - {en: Plain, kn: ಮೈದಾನ}
+  - {en: Desert, kn: ಮರುಭೂಮಿ}
+  - {en: Ocean, kn: ಸಾಗರ}
+  - {en: Sea, kn: ಸಮುದ್ರ}
+  - {en: Island, kn: ದ್ವೀಪ}
+  - {en: Coast, kn: ಕರಾವಳಿ}
+  - {en: Lake, kn: ಸರೋವರ, alt: [ಕೆರೆ]}
+  - {en: Dam, kn: ಅಣೆಕಟ್ಟು}
+  - {en: Waterfall, kn: ಜಲಪಾತ}
+  - {en: Pass (mountain), kn: ಕಣಿವೆ ಮಾರ್ಗ}
+  - {en: Port, kn: ಬಂದರು}
+  - {en: Soil, kn: ಮಣ್ಣು}
+  - {en: Forest, kn: ಅರಣ್ಯ}
+  - {en: Natural Vegetation, kn: ನೈಸರ್ಗಿಕ ಸಸ್ಯವರ್ಗ}
+  - {en: Atmosphere, kn: ವಾಯುಮಂಡಲ}
+  - {en: Earthquake, kn: ಭೂಕಂಪ}
+  - {en: Volcano, kn: ಜ್ವಾಲಾಮುಖಿ}
+  - {en: Cyclone, kn: ಚಂಡಮಾರುತ}
+  - {en: Tsunami, kn: ಸುನಾಮಿ}
+  - {en: Ocean Current, kn: ಸಾಗರ ಪ್ರವಾಹ}
+  - {en: Latitude, kn: ಅಕ್ಷಾಂಶ}
+  - {en: Longitude, kn: ರೇಖಾಂಶ}
+  - {en: Map, kn: ನಕ್ಷೆ}
+  - {en: Population, kn: ಜನಸಂಖ್ಯೆ}
+  - {en: Migration, kn: ವಲಸೆ}
+  - {en: Urbanisation, kn: ನಗರೀಕರಣ}
+  - {en: Minerals, kn: ಖನಿಜಗಳು}
+  - {en: Industry, kn: ಕೈಗಾರಿಕೆ}
+  - {en: Transport, kn: ಸಾರಿಗೆ}
+  - {en: Region, kn: ಪ್ರದೇಶ}
+  # ── Economy ──
+  - {en: Economy, kn: ಆರ್ಥಿಕತೆ, alt: [ಅರ್ಥವ್ಯವಸ್ಥೆ]}
+  - {en: National Income, kn: ರಾಷ್ಟ್ರೀಯ ಆದಾಯ}
+  - {en: Gross Domestic Product, kn: ಒಟ್ಟು ದೇಶೀಯ ಉತ್ಪನ್ನ}
+  - {en: Growth, kn: ಬೆಳವಣಿಗೆ}
+  - {en: Development, kn: ಅಭಿವೃದ್ಧಿ}
+  - {en: Inclusive Growth, kn: ಒಳಗೊಳ್ಳುವ ಬೆಳವಣಿಗೆ}
+  - {en: Inflation, kn: ಹಣದುಬ್ಬರ}
+  - {en: Poverty, kn: ಬಡತನ}
+  - {en: Unemployment, kn: ನಿರುದ್ಯೋಗ}
+  - {en: Planning, kn: ಯೋಜನಾ ವ್ಯವಸ್ಥೆ}
+  - {en: Five-Year Plan, kn: ಪಂಚವಾರ್ಷಿಕ ಯೋಜನೆ}
+  - {en: Budget, kn: ಆಯವ್ಯಯ, alt: [ಬಜೆಟ್]}
+  - {en: Fiscal Deficit, kn: ವಿತ್ತೀಯ ಕೊರತೆ}
+  - {en: Tax, kn: ತೆರಿಗೆ}
+  - {en: Goods and Services Tax, kn: ಸರಕು ಮತ್ತು ಸೇವಾ ತೆರಿಗೆ}
+  - {en: Subsidy, kn: ಸಹಾಯಧನ}
+  - {en: Bank, kn: ಬ್ಯಾಂಕ್}
+  - {en: Monetary Policy, kn: ಹಣಕಾಸು ನೀತಿ}
+  - {en: Fiscal Policy, kn: ವಿತ್ತೀಯ ನೀತಿ}
+  - {en: Interest, kn: ಬಡ್ಡಿ}
+  - {en: Insurance, kn: ವಿಮೆ}
+  - {en: Pension, kn: ಪಿಂಚಣಿ}
+  - {en: Agriculture, kn: ಕೃಷಿ}
+  - {en: Irrigation, kn: ನೀರಾವರಿ}
+  - {en: Crop, kn: ಬೆಳೆ}
+  - {en: Land Reforms, kn: ಭೂ ಸುಧಾರಣೆ}
+  - {en: Green Revolution, kn: ಹಸಿರು ಕ್ರಾಂತಿ}
+  - {en: Minimum Support Price, kn: ಕನಿಷ್ಠ ಬೆಂಬಲ ಬೆಲೆ}
+  - {en: Public Distribution System, kn: ಸಾರ್ವಜನಿಕ ಪಡಿತರ ವಿತರಣಾ ವ್ಯವಸ್ಥೆ}
+  - {en: Food Security, kn: ಆಹಾರ ಭದ್ರತೆ}
+  - {en: Rural Development, kn: ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ}
+  - {en: Infrastructure, kn: ಮೂಲಸೌಕರ್ಯ}
+  - {en: Industrial Policy, kn: ಕೈಗಾರಿಕಾ ನೀತಿ}
+  - {en: Services Sector, kn: ಸೇವಾ ವಲಯ}
+  - {en: Foreign Trade, kn: ವಿದೇಶಿ ವ್ಯಾಪಾರ}
+  - {en: Balance of Payments, kn: ಪಾವತಿ ಶಿಲ್ಕು}
+  - {en: Exchange Rate, kn: ವಿನಿಮಯ ದರ}
+  - {en: Foreign Direct Investment, kn: ವಿದೇಶಿ ನೇರ ಹೂಡಿಕೆ}
+  - {en: Disinvestment, kn: ಬಂಡವಾಳ ಹಿಂತೆಗೆತ}
+  - {en: Self-Help Group, kn: ಸ್ವಸಹಾಯ ಗುಂಪು}
+  - {en: Microfinance, kn: ಕಿರುಹಣಕಾಸು}
+  - {en: Welfare, kn: ಕಲ್ಯಾಣ}
+  # ── Environment ──
+  - {en: Environment, kn: ಪರಿಸರ}
+  - {en: Ecology, kn: ಪರಿಸರ ವಿಜ್ಞಾನ}
+  - {en: Ecosystem, kn: ಪರಿಸರ ವ್ಯವಸ್ಥೆ}
+  - {en: Biodiversity, kn: ಜೀವವೈವಿಧ್ಯ}
+  - {en: Conservation, kn: ಸಂರಕ್ಷಣೆ}
+  - {en: National Park, kn: ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ}
+  - {en: Wildlife Sanctuary, kn: ವನ್ಯಜೀವಿ ಧಾಮ}
+  - {en: Tiger Reserve, kn: ಹುಲಿ ಸಂರಕ್ಷಿತ ಪ್ರದೇಶ}
+  - {en: Biosphere Reserve, kn: ಜೀವಗೋಳ ಮೀಸಲು ಪ್ರದೇಶ}
+  - {en: Wetland, kn: ಜೌಗು ಪ್ರದೇಶ}
+  - {en: Endangered Species, kn: ಅಳಿವಿನಂಚಿನ ಪ್ರಭೇದ}
+  - {en: Pollution, kn: ಮಾಲಿನ್ಯ}
+  - {en: Waste Management, kn: ತ್ಯಾಜ್ಯ ನಿರ್ವಹಣೆ}
+  - {en: Climate Change, kn: ಹವಾಮಾನ ಬದಲಾವಣೆ}
+  - {en: Global Warming, kn: ಜಾಗತಿಕ ತಾಪಮಾನ ಏರಿಕೆ}
+  - {en: Greenhouse Gas, kn: ಹಸಿರುಮನೆ ಅನಿಲ}
+  - {en: Renewable Energy, kn: ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ}
+  - {en: Disaster Management, kn: ವಿಪತ್ತು ನಿರ್ವಹಣೆ}
+  - {en: Drought, kn: ಬರ}
+  - {en: Flood, kn: ಪ್ರವಾಹ}
+  - {en: Landslide, kn: ಭೂಕುಸಿತ}
+  # ── Science & technology ──
+  - {en: Science, kn: ವಿಜ್ಞಾನ}
+  - {en: Technology, kn: ತಂತ್ರಜ್ಞಾನ}
+  - {en: Physics, kn: ಭೌತಶಾಸ್ತ್ರ}
+  - {en: Chemistry, kn: ರಸಾಯನಶಾಸ್ತ್ರ}
+  - {en: Biology, kn: ಜೀವಶಾಸ್ತ್ರ}
+  - {en: Cell, kn: ಜೀವಕೋಶ}
+  - {en: Gene, kn: ವಂಶವಾಹಿ}
+  - {en: Heredity, kn: ಅನುವಂಶೀಯತೆ}
+  - {en: Evolution, kn: ವಿಕಾಸ}
+  - {en: Disease, kn: ರೋಗ}
+  - {en: Vaccine, kn: ಲಸಿಕೆ}
+  - {en: Immunity, kn: ರೋಗನಿರೋಧಕ ಶಕ್ತಿ}
+  - {en: Nutrition, kn: ಪೋಷಣೆ}
+  - {en: Vitamin, kn: ಜೀವಸತ್ವ}
+  - {en: Health, kn: ಆರೋಗ್ಯ}
+  - {en: Atom, kn: ಪರಮಾಣು}
+  - {en: Element, kn: ಧಾತು}
+  - {en: Compound, kn: ಸಂಯುಕ್ತ}
+  - {en: Acid, kn: ಆಮ್ಲ}
+  - {en: Base (chemistry), kn: ಪ್ರತ್ಯಾಮ್ಲ}
+  - {en: Metal, kn: ಲೋಹ}
+  - {en: Force, kn: ಬಲ}
+  - {en: Motion, kn: ಚಲನೆ}
+  - {en: Gravitation, kn: ಗುರುತ್ವಾಕರ್ಷಣೆ}
+  - {en: Heat, kn: ಉಷ್ಣ}
+  - {en: Light, kn: ಬೆಳಕು}
+  - {en: Sound, kn: ಧ್ವನಿ}
+  - {en: Electricity, kn: ವಿದ್ಯುತ್}
+  - {en: Magnetism, kn: ಕಾಂತತೆ}
+  - {en: Energy, kn: ಶಕ್ತಿ, alt: [ಇಂಧನ]}
+  - {en: Nuclear, kn: ಪರಮಾಣು}
+  - {en: Space Technology, kn: ಬಾಹ್ಯಾಕಾಶ ತಂತ್ರಜ್ಞಾನ}
+  - {en: Satellite, kn: ಉಪಗ್ರಹ}
+  - {en: Missile, kn: ಕ್ಷಿಪಣಿ}
+  - {en: Defence, kn: ರಕ್ಷಣೆ}
+  - {en: Biotechnology, kn: ಜೈವಿಕ ತಂತ್ರಜ್ಞಾನ}
+  - {en: Artificial Intelligence, kn: ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ}
+  - {en: Computer, kn: ಗಣಕಯಂತ್ರ, alt: [ಕಂಪ್ಯೂಟರ್]}
+  - {en: Internet, kn: ಅಂತರ್ಜಾಲ}
+  - {en: Cyber Security, kn: ಸೈಬರ್ ಭದ್ರತೆ}
+  # ── Society & social justice ──
+  - {en: Society, kn: ಸಮಾಜ}
+  - {en: Caste, kn: ಜಾತಿ}
+  - {en: Tribe, kn: ಬುಡಕಟ್ಟು}
+  - {en: Scheduled Castes, kn: ಪರಿಶಿಷ್ಟ ಜಾತಿಗಳು}
+  - {en: Scheduled Tribes, kn: ಪರಿಶಿಷ್ಟ ಪಂಗಡಗಳು}
+  - {en: Backward Classes, kn: ಹಿಂದುಳಿದ ವರ್ಗಗಳು}
+  - {en: Minorities, kn: ಅಲ್ಪಸಂಖ್ಯಾತರು}
+  - {en: Women Empowerment, kn: ಮಹಿಳಾ ಸಬಲೀಕರಣ}
+  - {en: Children, kn: ಮಕ್ಕಳು}
+  - {en: Persons with Disabilities, kn: ವಿಕಲಚೇತನರು}
+  - {en: Senior Citizens, kn: ಹಿರಿಯ ನಾಗರಿಕರು}
+  - {en: Social Justice, kn: ಸಾಮಾಜಿಕ ನ್ಯಾಯ}
+  - {en: Secularism, kn: ಜಾತ್ಯತೀತತೆ}
+  - {en: Communalism, kn: ಕೋಮುವಾದ}
+  - {en: Regionalism, kn: ಪ್ರಾದೇಶಿಕತೆ}
+  - {en: Globalisation, kn: ಜಾಗತೀಕರಣ}
+  - {en: Education, kn: ಶಿಕ್ಷಣ}
+  - {en: Family, kn: ಕುಟುಂಬ}
+  - {en: Marriage, kn: ವಿವಾಹ}
+  - {en: Kinship, kn: ಬಂಧುತ್ವ}
+  - {en: Village, kn: ಗ್ರಾಮ}
+  - {en: Social Change, kn: ಸಾಮಾಜಿಕ ಬದಲಾವಣೆ}
+  - {en: Dowry, kn: ವರದಕ್ಷಿಣೆ}
+  - {en: Child Marriage, kn: ಬಾಲ್ಯ ವಿವಾಹ}
+  - {en: Malnutrition, kn: ಅಪೌಷ್ಟಿಕತೆ}
+  # ── International relations & security ──
+  - {en: International Relations, kn: ಅಂತರರಾಷ್ಟ್ರೀಯ ಸಂಬಂಧಗಳು}
+  - {en: Foreign Policy, kn: ವಿದೇಶಾಂಗ ನೀತಿ}
+  - {en: United Nations, kn: ವಿಶ್ವಸಂಸ್ಥೆ}
+  - {en: Security Council, kn: ಭದ್ರತಾ ಮಂಡಳಿ}
+  - {en: Neighbours, kn: ನೆರೆಹೊರೆಯ ರಾಷ್ಟ್ರಗಳು}
+  - {en: Indian Diaspora, kn: ಅನಿವಾಸಿ ಭಾರತೀಯರು}
+  - {en: Internal Security, kn: ಆಂತರಿಕ ಭದ್ರತೆ}
+  - {en: Terrorism, kn: ಭಯೋತ್ಪಾದನೆ}
+  - {en: Naxalism, kn: ನಕ್ಸಲ್‌ವಾದ}
+  - {en: Border Management, kn: ಗಡಿ ನಿರ್ವಹಣೆ}
+  - {en: Money Laundering, kn: ಅಕ್ರಮ ಹಣ ವರ್ಗಾವಣೆ}
+  - {en: Organised Crime, kn: ಸಂಘಟಿತ ಅಪರಾಧ}
+  - {en: Police, kn: ಪೊಲೀಸ್}
+  # ── General knowledge ──
+  - {en: Award, kn: ಪ್ರಶಸ್ತಿ}
+  - {en: Sports, kn: ಕ್ರೀಡೆ}
+  - {en: Books and Authors, kn: ಪುಸ್ತಕಗಳು ಮತ್ತು ಲೇಖಕರು}
+  - {en: Important Days, kn: ಪ್ರಮುಖ ದಿನಗಳು}
+  - {en: Headquarters, kn: ಕೇಂದ್ರ ಕಚೇರಿ}
+  - {en: Motto, kn: ಧ್ಯೇಯವಾಕ್ಯ}
+  - {en: Capital (city), kn: ರಾಜಧಾನಿ}
+  - {en: Currency, kn: ಕರೆನ್ಸಿ}
+  # ── Teaching ──
+  - {en: Child Development, kn: ಶಿಶು ವಿಕಾಸ}
+  - {en: Educational Psychology, kn: ಶೈಕ್ಷಣಿಕ ಮನೋವಿಜ್ಞಾನ}
+  - {en: Learning, kn: ಕಲಿಕೆ}
+  - {en: Motivation, kn: ಅಭಿಪ್ರೇರಣೆ}
+  - {en: Intelligence, kn: ಬುದ್ಧಿಶಕ್ತಿ}
+  - {en: Personality, kn: ವ್ಯಕ್ತಿತ್ವ}
+  - {en: Pedagogy, kn: ಬೋಧನಾಶಾಸ್ತ್ರ}
+  - {en: Curriculum, kn: ಪಠ್ಯಕ್ರಮ}
+  - {en: Assessment, kn: ಮೌಲ್ಯಮಾಪನ}
+  - {en: Inclusive Education, kn: ಸಮನ್ವಯ ಶಿಕ್ಷಣ}
+  - {en: Research, kn: ಸಂಶೋಧನೆ}
+  - {en: Communication, kn: ಸಂವಹನ}
+  # ── Aptitude & reasoning ──
+  - {en: Percentage, kn: ಶೇಕಡಾವಾರು}
+  - {en: Ratio and Proportion, kn: ಅನುಪಾತ ಮತ್ತು ಸಮಾನುಪಾತ}
+  - {en: Average, kn: ಸರಾಸರಿ}
+  - {en: Profit and Loss, kn: ಲಾಭ ಮತ್ತು ನಷ್ಟ}
+  - {en: Simple Interest, kn: ಸರಳ ಬಡ್ಡಿ}
+  - {en: Compound Interest, kn: ಚಕ್ರಬಡ್ಡಿ}
+  - {en: Time and Work, kn: ಕಾಲ ಮತ್ತು ಕೆಲಸ}
+  - {en: Time, Speed and Distance, kn: ಕಾಲ, ವೇಗ ಮತ್ತು ದೂರ}
+  - {en: Probability, kn: ಸಂಭವನೀಯತೆ}
+  - {en: Permutations and Combinations, kn: ಕ್ರಮಯೋಜನೆ ಮತ್ತು ವಿಕಲ್ಪ}
+  - {en: Geometry, kn: ರೇಖಾಗಣಿತ}
+  - {en: Mensuration, kn: ಕ್ಷೇತ್ರಗಣಿತ}
+  - {en: Data Interpretation, kn: ದತ್ತಾಂಶ ವಿಶ್ಲೇಷಣೆ}
+  - {en: Number Series, kn: ಸಂಖ್ಯಾ ಸರಣಿ}
+  - {en: Reasoning, kn: ತಾರ್ಕಿಕ ಸಾಮರ್ಥ್ಯ}
+  - {en: Coding–Decoding, kn: ಸಂಕೇತೀಕರಣ–ವಿಸಂಕೇತೀಕರಣ}
+  - {en: Blood Relations, kn: ರಕ್ತ ಸಂಬಂಧಗಳು}
+  - {en: Syllogism, kn: ತರ್ಕವಾಕ್ಯ}
+  - {en: Comprehension, kn: ಗ್ರಹಿಕೆ}
+  # ── Labour, EPFO ──
+  - {en: Labour Laws, kn: ಕಾರ್ಮಿಕ ಕಾನೂನುಗಳು}
+  - {en: Industrial Relations, kn: ಕೈಗಾರಿಕಾ ಸಂಬಂಧಗಳು}
+  - {en: Trade Union, kn: ಕಾರ್ಮಿಕ ಸಂಘ}
+  - {en: Wages, kn: ವೇತನ}
+  - {en: Social Security, kn: ಸಾಮಾಜಿಕ ಭದ್ರತೆ}
+  - {en: Provident Fund, kn: ಭವಿಷ್ಯ ನಿಧಿ}
+  - {en: Gratuity, kn: ಉಪದಾನ}
+  - {en: Accounting, kn: ಲೆಕ್ಕಶಾಸ್ತ್ರ}
+  - {en: Auditing, kn: ಲೆಕ್ಕಪರಿಶೋಧನೆ}
+  - {en: Statistics, kn: ಸಂಖ್ಯಾಶಾಸ್ತ್ರ}
+  # ── Mains, ethics, anthropology ──
+  - {en: Essay, kn: ಪ್ರಬಂಧ}
+  - {en: Ethics, kn: ನೀತಿಶಾಸ್ತ್ರ}
+  - {en: Integrity, kn: ಸಮಗ್ರತೆ}
+  - {en: Aptitude, kn: ಅಭಿಕ್ಷಮತೆ}
+  - {en: Attitude, kn: ಮನೋಭಾವ}
+  - {en: Emotional Intelligence, kn: ಭಾವನಾತ್ಮಕ ಬುದ್ಧಿಮತ್ತೆ}
+  - {en: Probity, kn: ಪ್ರಾಮಾಣಿಕತೆ}
+  - {en: Corruption, kn: ಭ್ರಷ್ಟಾಚಾರ}
+  - {en: Case Study, kn: ಪ್ರಕರಣ ಅಧ್ಯಯನ}
+  - {en: Anthropology, kn: ಮಾನವಶಾಸ್ತ್ರ}
+  # ── Common words in labels ──
+  - {en: India, kn: ಭಾರತ}
+  - {en: Karnataka, kn: ಕರ್ನಾಟಕ}
+  - {en: World, kn: ವಿಶ್ವ}
+  - {en: National, kn: ರಾಷ್ಟ್ರೀಯ}
+  - {en: International, kn: ಅಂತರರಾಷ್ಟ್ರೀಯ}
+  - {en: Rights, kn: ಹಕ್ಕುಗಳು}
+  - {en: Duties, kn: ಕರ್ತವ್ಯಗಳು}
+  - {en: Issues, kn: ಸಮಸ್ಯೆಗಳು}
+  - {en: Reforms, kn: ಸುಧಾರಣೆಗಳು}
+  - {en: Institutions, kn: ಸಂಸ್ಥೆಗಳು}

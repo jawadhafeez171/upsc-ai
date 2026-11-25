@@ -1,0 +1,67 @@
+# Entities for Science & Technology – Space Technology. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.ins.5401, level: 5, entity_type: institution, home: gsp.sci.0031, label: "ISRO", aliases: ["Indian Space Research Organisation"], description: "Indian Space Research Organisation, set up on 15 August 1969; headquarters in Bengaluru.", also_in: [gsp.sci.0084]}
+- {id: ent.ins.5402, level: 5, entity_type: institution, home: gsp.sci.0031, label: "Department of Space", aliases: ["Space Commission"], description: "Set up in 1972 with the Space Commission; ISRO works under it."}
+- {id: ent.ins.5403, level: 5, entity_type: institution, home: gsp.sci.0031, label: "IN-SPACe", description: "Indian National Space Promotion and Authorisation Centre (2020); regulates private space activity."}
+- {id: ent.ins.5404, level: 5, entity_type: institution, home: gsp.sci.0031, label: "NewSpace India Limited", aliases: ["NSIL", "Antrix"], description: "Commercial arm of ISRO set up in 2019."}
+- {id: ent.ins.5405, level: 5, entity_type: institution, home: gsp.sci.0031, label: "INCOSPAR", description: "Indian National Committee for Space Research, set up in 1962 under Vikram Sarabhai."}
+- {id: ent.per.5401, level: 5, entity_type: person, home: gsp.sci.0031, label: "Vikram Sarabhai", description: "Father of the Indian space programme."}
+- {id: ent.per.5402, level: 5, entity_type: person, home: gsp.sci.0031, label: "Satish Dhawan", description: "ISRO chairman (1972–84); the Sriharikota launch centre is named after him."}
+- {id: ent.ins.5406, level: 5, entity_type: institution, home: gsp.sci.0031, label: "ISRO Centres", aliases: ["VSSC", "SDSC SHAR", "Sriharikota"], description: "VSSC (Thiruvananthapuram), URSC (Bengaluru), SAC (Ahmedabad), LPSC and SDSC SHAR (Sriharikota)."}
+- {id: ent.evt.5401, level: 5, entity_type: event, home: gsp.sci.0031, label: "Thumba Launch (1963)", aliases: ["TERLS"], description: "First rocket launch from Thumba, Kerala, on 21 November 1963."}
+- {id: ent.con.5401, level: 5, entity_type: concept, home: gsp.sci.0032, label: "PSLV", aliases: ["Polar Satellite Launch Vehicle"], description: "Polar Satellite Launch Vehicle; four stages; ISRO's workhorse."}
+- {id: ent.con.5402, level: 5, entity_type: concept, home: gsp.sci.0032, label: "GSLV and LVM3", aliases: ["GSLV Mk III", "LVM3", "Bahubali Rocket"], description: "Geosynchronous launch vehicles with cryogenic upper stages; LVM3 is the heaviest."}
+- {id: ent.con.5403, level: 5, entity_type: concept, home: gsp.sci.0032, label: "SSLV", description: "Small Satellite Launch Vehicle, first flown in 2022."}
+- {id: ent.con.5404, level: 5, entity_type: concept, home: gsp.sci.0032, label: "Cryogenic Engine", aliases: ["CE-20"], description: "Engine using liquid hydrogen and liquid oxygen."}
+- {id: ent.con.5405, level: 5, entity_type: concept, home: gsp.sci.0032, label: "Semi-Cryogenic and Scramjet Engines", aliases: ["Scramjet"], description: "Kerosene–oxygen engine in development and air-breathing scramjet tests."}
+- {id: ent.con.5406, level: 5, entity_type: concept, home: gsp.sci.0032, label: "Reusable Launch Vehicle", aliases: ["RLV-TD", "Pushpak"], description: "ISRO's winged reusable vehicle; autonomous landing tests (Pushpak) from 2023."}
+- {id: ent.con.5407, level: 5, entity_type: concept, home: gsp.sci.0032, label: "Next Generation Launch Vehicle", aliases: ["NGLV", "Soorya"], description: "Planned partly reusable heavy-lift rocket."}
+- {id: ent.con.5408, level: 5, entity_type: concept, home: gsp.sci.0032, label: "Private Launch Vehicles", aliases: ["Vikram-S", "Agnibaan", "Skyroot"], description: "Vikram-S (Skyroot, 2022) and Agnibaan (Agnikul, 2024)."}
+- {id: ent.con.5409, level: 5, entity_type: concept, home: gsp.sci.0033, label: "Types of Orbits", aliases: ["Geostationary Orbit", "Sun-Synchronous Orbit", "Lagrange Points"], description: "LEO, MEO, geostationary, sun-synchronous and polar orbits; Lagrange points."}
+- {id: ent.con.5410, level: 5, entity_type: concept, home: gsp.sci.0033, label: "INSAT and GSAT", aliases: ["INSAT", "GSAT"], description: "Communication and weather satellite series."}
+- {id: ent.con.5411, level: 5, entity_type: concept, home: gsp.sci.0033, label: "IRS Series", aliases: ["Indian Remote Sensing", "Cartosat", "Oceansat", "RISAT"], description: "Indian Remote Sensing satellites, from IRS-1A (1988)."}
+- {id: ent.con.5412, level: 5, entity_type: concept, home: gsp.sci.0033, label: "NavIC", aliases: ["IRNSS"], description: "Regional satellite navigation system of India."}
+- {id: ent.con.5413, level: 5, entity_type: concept, home: gsp.sci.0033, label: "EDUSAT", aliases: ["GSAT-3"], description: "Satellite for education, launched in 2004."}
+- {id: ent.con.5414, level: 5, entity_type: concept, home: gsp.sci.0033, label: "Aryabhata (Satellite)", description: "India's first satellite, launched by the Soviet Union in 1975."}
+- {id: ent.con.5415, level: 5, entity_type: concept, home: gsp.sci.0033, label: "SITE (1975–76)", description: "Satellite Instructional Television Experiment for rural education."}
+- {id: ent.con.5416, level: 5, entity_type: concept, home: gsp.sci.0033, label: "Space Applications in Agriculture and Rural Development", aliases: ["FASAL", "Village Resource Centres", "Bhuvan"], description: "Crop estimation, drought monitoring, village resource centres and telemedicine."}
+- {id: ent.con.5417, level: 5, entity_type: concept, home: gsp.sci.0033, label: "NISAR", description: "NASA–ISRO radar imaging satellite launched in July 2025."}
+- {id: ent.con.5418, level: 5, entity_type: concept, home: gsp.sci.0033, label: "GAGAN", description: "GPS-aided geo-augmented navigation for aviation."}
+- {id: ent.con.5419, level: 5, entity_type: concept, home: gsp.sci.0034, label: "Chandrayaan-1", description: "First lunar mission (2008); found evidence of water on the Moon."}
+- {id: ent.con.5420, level: 5, entity_type: concept, home: gsp.sci.0034, label: "Chandrayaan-2", description: "2019 mission; orbiter worked but the Vikram lander crashed."}
+- {id: ent.con.5421, level: 5, entity_type: concept, home: gsp.sci.0034, label: "Chandrayaan-3", aliases: ["Shiv Shakti Point", "National Space Day"], description: "Landed near the lunar south pole on 23 August 2023 (Shiv Shakti point); now National Space Day.", also_in: [gsp.gkn.0021]}
+- {id: ent.con.5422, level: 5, entity_type: concept, home: gsp.sci.0034, label: "Mangalyaan", aliases: ["Mars Orbiter Mission", "MOM"], description: "Mars Orbiter Mission (2013); India reached Mars orbit on its first attempt in 2014."}
+- {id: ent.con.5423, level: 5, entity_type: concept, home: gsp.sci.0034, label: "Aditya-L1", description: "Solar observatory at Lagrange point L1, launched in 2023."}
+- {id: ent.con.5424, level: 5, entity_type: concept, home: gsp.sci.0034, label: "AstroSat and XPoSat", aliases: ["AstroSat", "XPoSat"], description: "Space observatories: AstroSat (2015) and X-ray polarimetry XPoSat (2024)."}
+- {id: ent.con.5425, level: 5, entity_type: concept, home: gsp.sci.0034, label: "Gaganyaan", description: "India's human spaceflight programme; astronauts called gaganyatris."}
+- {id: ent.con.5426, level: 5, entity_type: concept, home: gsp.sci.0034, label: "SpaDeX", description: "Space Docking Experiment; India docked two satellites in January 2025."}
+- {id: ent.con.5427, level: 5, entity_type: concept, home: gsp.sci.0034, label: "Bharatiya Antariksh Station", aliases: ["BAS"], description: "Planned Indian space station."}
+- {id: ent.con.5428, level: 5, entity_type: concept, home: gsp.sci.0034, label: "Future Missions", aliases: ["Chandrayaan-4", "Shukrayaan", "LUPEX"], description: "Chandrayaan-4 sample return, Venus Orbiter Mission and LUPEX with Japan."}
+- {id: ent.per.5403, level: 5, entity_type: person, home: gsp.sci.0034, label: "Rakesh Sharma", description: "First Indian in space (1984, Soyuz T-11).", also_in: [gsp.gkn.0024]}
+- {id: ent.per.5404, level: 5, entity_type: person, home: gsp.sci.0034, label: "Shubhanshu Shukla", description: "First Indian on the International Space Station (Axiom-4, 2025)."}
+- {id: ent.per.5405, level: 5, entity_type: person, home: gsp.sci.0034, label: "Kalpana Chawla", description: "First woman of Indian origin in space; died in the Columbia disaster (2003)."}
+- {id: ent.evt.5402, level: 5, entity_type: event, home: gsp.sci.0035, label: "Sputnik 1 (1957)", description: "First artificial satellite, launched by the Soviet Union."}
+- {id: ent.per.5406, level: 5, entity_type: person, home: gsp.sci.0035, label: "Yuri Gagarin", description: "First human in space (1961)."}
+- {id: ent.evt.5403, level: 5, entity_type: event, home: gsp.sci.0035, label: "Apollo 11 (1969)", aliases: ["Neil Armstrong"], description: "First human Moon landing; Neil Armstrong and Buzz Aldrin."}
+- {id: ent.ins.5407, level: 5, entity_type: institution, home: gsp.sci.0035, label: "International Space Station", aliases: ["ISS"], description: "Space station in low Earth orbit, built by the USA, Russia, Europe, Japan and Canada."}
+- {id: ent.con.5429, level: 5, entity_type: concept, home: gsp.sci.0035, label: "Artemis Programme", aliases: ["Artemis Accords"], description: "NASA programme to return humans to the Moon; India signed the Artemis Accords in 2023."}
+- {id: ent.con.5430, level: 5, entity_type: concept, home: gsp.sci.0035, label: "China's Space Programme", aliases: ["Tiangong", "Chang'e"], description: "Tiangong station and Chang'e Moon missions."}
+- {id: ent.ins.5408, level: 5, entity_type: institution, home: gsp.sci.0035, label: "Space Agencies of the World", aliases: ["ESA", "JAXA", "Roscosmos"], description: "NASA, Roscosmos, ESA, JAXA and CNSA."}
+- {id: ent.con.5431, level: 5, entity_type: concept, home: gsp.sci.0035, label: "Private Spaceflight", aliases: ["SpaceX", "Starlink"], description: "SpaceX, Blue Origin and reusable rockets."}
+- {id: ent.con.5432, level: 5, entity_type: concept, home: gsp.sci.0036, label: "Big Bang Theory", description: "Origin of the universe about 13.8 billion years ago."}
+- {id: ent.con.5433, level: 5, entity_type: concept, home: gsp.sci.0036, label: "Life Cycle of Stars", aliases: ["Supernova", "Neutron Star", "White Dwarf"], description: "Nebula, main sequence, red giant, white dwarf, neutron star and black hole."}
+- {id: ent.con.5434, level: 5, entity_type: concept, home: gsp.sci.0036, label: "Black Holes", aliases: ["Event Horizon"], description: "Regions where gravity stops even light; first image in 2019."}
+- {id: ent.con.5435, level: 5, entity_type: concept, home: gsp.sci.0036, label: "Gravitational Waves", description: "Ripples in space-time, first detected by LIGO in 2015."}
+- {id: ent.con.5436, level: 5, entity_type: concept, home: gsp.sci.0036, label: "Galaxies and the Milky Way", aliases: ["Milky Way"], description: "The Milky Way is a spiral galaxy; Andromeda is its nearest large neighbour."}
+- {id: ent.con.5437, level: 5, entity_type: concept, home: gsp.sci.0036, label: "Dark Matter and Dark Energy", description: "Unseen matter and the force speeding up expansion."}
+- {id: ent.con.5438, level: 5, entity_type: concept, home: gsp.sci.0036, label: "Space Telescopes", aliases: ["Hubble Space Telescope", "James Webb Space Telescope"], description: "Hubble (1990) and James Webb (2021) space telescopes."}
+- {id: ent.con.5439, level: 5, entity_type: concept, home: gsp.sci.0036, label: "Exoplanets", description: "Planets outside the solar system."}
+- {id: ent.con.5440, level: 5, entity_type: concept, home: gsp.sci.0036, label: "Comets, Asteroids and Meteors", aliases: ["Comets", "Asteroids", "Meteorite"], description: "Small bodies of the solar system."}
+- {id: ent.con.5441, level: 5, entity_type: concept, home: gsp.sci.0037, label: "Indian Space Policy, 2023", description: "Policy opening all space activities to private firms."}
+- {id: ent.con.5442, level: 5, entity_type: concept, home: gsp.sci.0037, label: "Space Debris", aliases: ["Kessler Syndrome", "DFSM"], description: "Defunct objects in orbit; Kessler syndrome; India's debris-free mission goal."}
+- {id: ent.evt.5404, level: 5, entity_type: event, home: gsp.sci.0037, label: "Mission Shakti (2019)", aliases: ["ASAT Test"], description: "India's anti-satellite missile test."}
+- {id: ent.txt.5401, level: 5, entity_type: text, home: gsp.sci.0037, label: "Outer Space Treaty (1967)", description: "Basic treaty of space law; bars weapons of mass destruction in orbit.", also_in: [gsp.irl.0037]}
+- {id: ent.con.5443, level: 5, entity_type: concept, home: gsp.sci.0037, label: "Space Startups", aliases: ["Pixxel"], description: "Private Indian space firms such as Skyroot, Agnikul and Pixxel."}
+- {id: ent.con.5444, level: 5, entity_type: concept, home: gsp.sci.0037, label: "Space Situational Awareness", aliases: ["NETRA"], description: "Tracking of objects in orbit; ISRO's NETRA project."}

@@ -1,0 +1,21 @@
+# Entities for Computer Knowledge – Networks & Internet. Generated once from a one-off script; edit this YAML directly.
+map: ent
+subject: "*"
+nodes:
+- {id: ent.con.4971, level: 5, entity_type: concept, home: gsp.cmp.0020, label: "Types of Networks", aliases: ["PAN", "MAN"], description: "PAN, LAN, MAN and WAN by area covered."}
+- {id: ent.con.4972, level: 5, entity_type: concept, home: gsp.cmp.0020, label: "Network Topologies", aliases: ["Star Topology", "Bus Topology", "Mesh Topology"], description: "Bus, star, ring, mesh, tree and hybrid layouts."}
+- {id: ent.con.4973, level: 5, entity_type: concept, home: gsp.cmp.0020, label: "Network Devices", aliases: ["Router", "Modem", "Switch", "Hub"], description: "Hub, switch, router, bridge, gateway, repeater, modem and NIC."}
+- {id: ent.con.4974, level: 5, entity_type: concept, home: gsp.cmp.0020, label: "Transmission Media", aliases: ["Coaxial Cable", "Twisted Pair"], description: "Twisted pair, coaxial cable, optical fibre and wireless."}
+- {id: ent.con.4975, level: 5, entity_type: concept, home: gsp.cmp.0020, label: "Transmission Modes", aliases: ["Full Duplex"], description: "Simplex, half duplex and full duplex."}
+- {id: ent.con.4976, level: 5, entity_type: concept, home: gsp.cmp.0020, label: "MAC Address", description: "48-bit hardware address of a network card."}
+- {id: ent.con.4977, level: 5, entity_type: concept, home: gsp.cmp.0021, label: "OSI Model", aliases: ["OSI Layers"], description: "Seven layers: physical, data link, network, transport, session, presentation and application."}
+- {id: ent.con.4978, level: 5, entity_type: concept, home: gsp.cmp.0021, label: "TCP/IP Model", aliases: ["TCP/IP Suite"], description: "Four-layer model on which the internet runs."}
+- {id: ent.con.4979, level: 5, entity_type: concept, home: gsp.cmp.0021, label: "Common Protocols", aliases: ["HTTP", "HTTPS", "FTP", "SMTP", "DNS", "DHCP"], description: "HTTP and HTTPS (web), FTP (files), SMTP, POP3 and IMAP (email), DNS, DHCP, TCP and UDP."}
+- {id: ent.con.4980, level: 5, entity_type: concept, home: gsp.cmp.0021, label: "IP Addressing", aliases: ["IPv4", "IPv6", "IP Address"], description: "IPv4 (32-bit) and IPv6 (128-bit) addresses."}
+- {id: ent.con.4981, level: 5, entity_type: concept, home: gsp.cmp.0021, label: "Port Numbers", description: "Numbers for services, such as 80 for HTTP and 443 for HTTPS."}
+- {id: ent.con.4982, level: 5, entity_type: concept, home: gsp.cmp.0022, label: "History of the Internet", aliases: ["ARPANET", "VSNL"], description: "ARPANET (1969); public internet in India through VSNL on 15 August 1995."}
+- {id: ent.con.4983, level: 5, entity_type: concept, home: gsp.cmp.0022, label: "Web Browsers and URLs", aliases: ["URL", "Web Browser", "Domain Name"], description: "Browsers (Mosaic, the first popular graphical browser, 1993), URLs and domain names such as .com, .in and .gov.in."}
+- {id: ent.con.4984, level: 5, entity_type: concept, home: gsp.cmp.0022, label: "Search Engines and Websites", aliases: ["HTML", "Search Engine", "Cookies"], description: "Search engines, web pages, HTML, web hosting and cookies."}
+- {id: ent.con.4985, level: 5, entity_type: concept, home: gsp.cmp.0022, label: "Email Basics", aliases: ["CC and BCC", "Spam"], description: "Email (Ray Tomlinson, 1971); To, CC and BCC; attachments; spam."}
+- {id: ent.con.4986, level: 5, entity_type: concept, home: gsp.cmp.0022, label: "Intranet and Extranet", aliases: ["Intranet"], description: "Private networks for an organisation and its partners."}
+- {id: ent.con.4987, level: 5, entity_type: concept, home: gsp.cmp.0022, label: "Internet Service Providers and Broadband", aliases: ["ISP"], description: "ISPs, broadband, Wi-Fi hotspots and data speeds."}
