@@ -1,0 +1,850 @@
+{
+ "schema": "kg/exams.yaml",
+ "languages": {
+  "en": {
+   "name": "English",
+   "native_name": "English"
+  },
+  "hi": {
+   "name": "Hindi",
+   "native_name": "हिन्दी"
+  },
+  "kn": {
+   "name": "Kannada",
+   "native_name": "ಕನ್ನಡ"
+  }
+ },
+ "bodies": {
+  "upsc": {
+   "name": "Union Public Service Commission",
+   "scope": "central",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  "ssc": {
+   "name": "Staff Selection Commission",
+   "scope": "central",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  "bank": {
+   "name": "Banking (IBPS / SBI)",
+   "scope": "central",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  "ctet": {
+   "name": "CTET (CBSE)",
+   "scope": "central",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  "ugcnet": {
+   "name": "UGC-NET (NTA)",
+   "scope": "central",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  "kpsc": {
+   "name": "Karnataka Public Service Commission",
+   "scope": "karnataka",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  "kea": {
+   "name": "Karnataka Examinations Authority",
+   "scope": "karnataka",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  "ksp": {
+   "name": "Karnataka State Police",
+   "scope": "karnataka",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  "kartet": {
+   "name": "KARTET (Karnataka School Education)",
+   "scope": "karnataka",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  "gpstr": {
+   "name": "GPSTR (Karnataka School Education)",
+   "scope": "karnataka",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  "hstr": {
+   "name": "HSTR (Karnataka School Education)",
+   "scope": "karnataka",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  }
+ },
+ "exams": [
+  {
+   "id": "upsc.cse.pre.gs1",
+   "name": "UPSC CSE Prelims – GS Paper I",
+   "body": "upsc",
+   "type": "objective",
+   "maps": [
+    "gsp"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "upsc.cse.pre.csat",
+   "name": "UPSC CSE Prelims – CSAT Paper II",
+   "body": "upsc",
+   "type": "objective",
+   "maps": [
+    "gsp",
+    "lng"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "upsc.cse.mains.essay",
+   "name": "UPSC CSE Mains – Essay",
+   "body": "upsc",
+   "type": "descriptive",
+   "maps": [
+    "gsm"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "upsc.cse.mains.gs1",
+   "name": "UPSC CSE Mains – GS1",
+   "body": "upsc",
+   "type": "descriptive",
+   "maps": [
+    "gsm"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "upsc.cse.mains.gs2",
+   "name": "UPSC CSE Mains – GS2",
+   "body": "upsc",
+   "type": "descriptive",
+   "maps": [
+    "gsm"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "upsc.cse.mains.gs3",
+   "name": "UPSC CSE Mains – GS3",
+   "body": "upsc",
+   "type": "descriptive",
+   "maps": [
+    "gsm"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "upsc.cse.mains.gs4",
+   "name": "UPSC CSE Mains – GS4",
+   "body": "upsc",
+   "type": "descriptive",
+   "maps": [
+    "gsm"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "upsc.cse.opt.anthropology.p1",
+   "name": "UPSC CSE Anthropology – Paper I",
+   "body": "upsc",
+   "type": "descriptive",
+   "maps": [
+    "ant"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "upsc.cse.opt.anthropology.p2",
+   "name": "UPSC CSE Anthropology – Paper II",
+   "body": "upsc",
+   "type": "descriptive",
+   "maps": [
+    "ant"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "upsc.capf.p1",
+   "name": "UPSC CAPF (AC) – Paper I",
+   "body": "upsc",
+   "type": "objective",
+   "maps": [
+    "gsp"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "upsc.epfo.eo_ao",
+   "name": "UPSC EPFO – EO/AO",
+   "body": "upsc",
+   "type": "objective",
+   "maps": [
+    "gsp",
+    "epf"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "upsc.epfo.apfc",
+   "name": "UPSC EPFO – APFC",
+   "body": "upsc",
+   "type": "objective",
+   "maps": [
+    "gsp",
+    "epf"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "kpsc.kas.pre.p1",
+   "name": "KPSC KAS Prelims – Paper I",
+   "body": "kpsc",
+   "type": "objective",
+   "maps": [
+    "gsp"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kpsc.kas.pre.p2",
+   "name": "KPSC KAS Prelims – Paper II",
+   "body": "kpsc",
+   "type": "objective",
+   "maps": [
+    "gsp"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kpsc.kas.mains.kannada",
+   "name": "KPSC KAS Mains – Qualifying Kannada",
+   "body": "kpsc",
+   "type": "descriptive",
+   "maps": [
+    "lng"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kpsc.kas.mains.english",
+   "name": "KPSC KAS Mains – Qualifying English",
+   "body": "kpsc",
+   "type": "descriptive",
+   "maps": [
+    "lng"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kpsc.kas.mains.essay",
+   "name": "KPSC KAS Mains – Essay",
+   "body": "kpsc",
+   "type": "descriptive",
+   "maps": [
+    "gsm"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kpsc.kas.mains.gs1",
+   "name": "KPSC KAS Mains – GS1",
+   "body": "kpsc",
+   "type": "descriptive",
+   "maps": [
+    "gsm"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kpsc.kas.mains.gs2",
+   "name": "KPSC KAS Mains – GS2",
+   "body": "kpsc",
+   "type": "descriptive",
+   "maps": [
+    "gsm"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kpsc.kas.mains.gs3",
+   "name": "KPSC KAS Mains – GS3",
+   "body": "kpsc",
+   "type": "descriptive",
+   "maps": [
+    "gsm"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kpsc.kas.mains.gs4",
+   "name": "KPSC KAS Mains – GS4",
+   "body": "kpsc",
+   "type": "descriptive",
+   "maps": [
+    "gsm"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kpsc.fda_sda",
+   "name": "KPSC FDA / SDA",
+   "body": "kpsc",
+   "type": "objective",
+   "maps": [
+    "gsp",
+    "lng"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kpsc.group_c",
+   "name": "KPSC Group C",
+   "body": "kpsc",
+   "type": "objective",
+   "maps": [
+    "gsp",
+    "lng"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "ksp.psi.p2",
+   "name": "KSP PSI – Paper II (GK)",
+   "body": "ksp",
+   "type": "objective",
+   "maps": [
+    "gsp"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "ksp.pc",
+   "name": "KSP Police Constable (Civil / KSRP / SRPC)",
+   "body": "ksp",
+   "type": "objective",
+   "maps": [
+    "gsp"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kea.fda_sda",
+   "name": "KEA FDA / SDA (incl. boards & corporations)",
+   "body": "kea",
+   "type": "objective",
+   "maps": [
+    "gsp",
+    "lng"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kea.group_ab",
+   "name": "KEA Group A/B – GK paper",
+   "body": "kea",
+   "type": "objective",
+   "maps": [
+    "gsp"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kea.group_c",
+   "name": "KEA Group C",
+   "body": "kea",
+   "type": "objective",
+   "maps": [
+    "gsp",
+    "lng"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kea.ae_je_gk",
+   "name": "KEA AE / JE – GK paper",
+   "body": "kea",
+   "type": "objective",
+   "maps": [
+    "gsp"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kea.vao",
+   "name": "KEA Village Administrative Officer",
+   "body": "kea",
+   "type": "objective",
+   "maps": [
+    "gsp",
+    "lng"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kea.transport",
+   "name": "KEA Transport corporations (BMTC/KKRTC/NWKRTC)",
+   "body": "kea",
+   "type": "objective",
+   "maps": [
+    "gsp",
+    "lng"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kea.legislature",
+   "name": "KEA Karnataka Legislative Council / Assembly Secretariat",
+   "body": "kea",
+   "type": "objective",
+   "maps": [
+    "gsp",
+    "lng"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kea.gfgc_principal",
+   "name": "KEA GFGC Principal",
+   "body": "kea",
+   "type": "objective",
+   "maps": [
+    "gsp",
+    "tch"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kea.rfo",
+   "name": "KEA Range Forest Officer",
+   "body": "kea",
+   "type": "objective",
+   "maps": [
+    "gsp"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kea.welfare_officer",
+   "name": "KEA Welfare Officer / Factory Inspector",
+   "body": "kea",
+   "type": "objective",
+   "maps": [
+    "gsp",
+    "epf"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kea.coaching_entrance",
+   "name": "KEA / Dept. free-coaching entrance tests",
+   "body": "kea",
+   "type": "objective",
+   "maps": [
+    "gsp"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kea.kset.p1",
+   "name": "KSET – Paper 1",
+   "body": "kea",
+   "type": "objective",
+   "maps": [
+    "tch"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kartet.p1",
+   "name": "KARTET – Paper 1",
+   "body": "kartet",
+   "type": "objective",
+   "maps": [
+    "tch",
+    "lng"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "kartet.p2",
+   "name": "KARTET – Paper 2",
+   "body": "kartet",
+   "type": "objective",
+   "maps": [
+    "tch",
+    "lng"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "gpstr",
+   "name": "GPSTR",
+   "body": "gpstr",
+   "type": "objective",
+   "maps": [
+    "tch",
+    "lng"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "hstr",
+   "name": "HSTR",
+   "body": "hstr",
+   "type": "objective",
+   "maps": [
+    "tch",
+    "lng"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "ctet",
+   "name": "CTET",
+   "body": "ctet",
+   "type": "objective",
+   "maps": [
+    "tch",
+    "lng"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "ugcnet.p1",
+   "name": "UGC-NET – Paper 1",
+   "body": "ugcnet",
+   "type": "objective",
+   "maps": [
+    "tch"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "ssc.cgl.ga",
+   "name": "SSC CGL – General Awareness",
+   "body": "ssc",
+   "type": "objective",
+   "maps": [
+    "gsp"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "ssc.chsl.ga",
+   "name": "SSC CHSL – General Awareness",
+   "body": "ssc",
+   "type": "objective",
+   "maps": [
+    "gsp"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  },
+  {
+   "id": "bank.po.ga",
+   "name": "Bank PO – General / Banking Awareness",
+   "body": "bank",
+   "type": "objective",
+   "maps": [
+    "gsp"
+   ],
+   "status": "planned",
+   "languages": [
+    "en",
+    "hi"
+   ]
+  }
+ ],
+ "groups": {
+  "all_gs_objective": [
+   "upsc.cse.pre.gs1",
+   "upsc.capf.p1",
+   "upsc.epfo.eo_ao",
+   "upsc.epfo.apfc",
+   "kpsc.kas.pre.p1",
+   "kpsc.kas.pre.p2",
+   "kpsc.fda_sda",
+   "kpsc.group_c",
+   "ksp.psi.p2",
+   "ksp.pc",
+   "kea.fda_sda",
+   "kea.group_ab",
+   "kea.group_c",
+   "kea.ae_je_gk",
+   "kea.vao",
+   "kea.transport",
+   "kea.legislature",
+   "kea.gfgc_principal",
+   "kea.rfo",
+   "kea.welfare_officer",
+   "kea.coaching_entrance",
+   "ssc.cgl.ga",
+   "ssc.chsl.ga",
+   "bank.po.ga"
+  ],
+  "epfo_exams": [
+   "upsc.epfo.eo_ao",
+   "upsc.epfo.apfc"
+  ],
+  "teaching_school": [
+   "kartet.p1",
+   "kartet.p2",
+   "gpstr",
+   "hstr",
+   "ctet"
+  ],
+  "karnataka_language": [
+   "kpsc.fda_sda",
+   "kpsc.group_c",
+   "kea.fda_sda",
+   "kea.group_c",
+   "kea.vao",
+   "kea.transport",
+   "kea.legislature"
+  ],
+  "teaching_higher": [
+   "kea.kset.p1",
+   "ugcnet.p1"
+  ],
+  "national_only": [
+   "upsc.cse.pre.gs1",
+   "upsc.capf.p1",
+   "upsc.epfo.eo_ao",
+   "upsc.epfo.apfc",
+   "ssc.cgl.ga",
+   "ssc.chsl.ga",
+   "bank.po.ga"
+  ],
+  "karnataka": [
+   "kpsc.kas.pre.p1",
+   "kpsc.kas.pre.p2",
+   "kpsc.fda_sda",
+   "kpsc.group_c",
+   "ksp.psi.p2",
+   "ksp.pc",
+   "kea.fda_sda",
+   "kea.group_ab",
+   "kea.group_c",
+   "kea.ae_je_gk",
+   "kea.vao",
+   "kea.transport",
+   "kea.legislature",
+   "kea.gfgc_principal",
+   "kea.rfo",
+   "kea.welfare_officer",
+   "kea.coaching_entrance"
+  ]
+ }
+}

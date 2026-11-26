@@ -41,19 +41,25 @@ create table if not exists public.ca_stories (
 );
 create index if not exists ca_stories_date on public.ca_stories (story_date desc);
 
+-- One row per story per language. English is written first; hi / kn rows are translations of it.
+-- Languages follow the exam: central exams en + hi, Karnataka exams en + kn (kg/exams.yaml `bodies`).
 create table if not exists public.ca_items (
-  story_id     text primary key references public.ca_stories (story_id) on delete cascade,
+  story_id     text not null references public.ca_stories (story_id) on delete cascade,
+  lang         text not null default 'en' check (lang in ('en', 'hi', 'kn')),
+  translated_from timestamptz,                       -- hi/kn: updated_at of the English row it was translated from
   writeup      jsonb not null,                       -- pipelines/schemas/writeup.schema.json
   model        text not null,
   cost_usd     numeric(10, 5),
   checks       jsonb,                                -- {ok, errors, warnings}
   status       text not null default 'draft' check (status in ('draft', 'published', 'rejected')),
   published_at timestamptz,
-  updated_at   timestamptz not null default now()
+  updated_at   timestamptz not null default now(),
+  primary key (story_id, lang)
 );
 
+-- graph links are the same in every language, so they hang off the story
 create table if not exists public.ca_item_nodes (
-  story_id   text not null references public.ca_items (story_id) on delete cascade,
+  story_id   text not null references public.ca_stories (story_id) on delete cascade,
   node_id    text not null,                          -- frozen knowledge graph ID
   is_primary boolean not null default false,
   primary key (story_id, node_id)
@@ -62,24 +68,29 @@ create index if not exists ca_item_nodes_node on public.ca_item_nodes (node_id);
 
 create table if not exists public.ca_mcqs (
   id          uuid primary key default gen_random_uuid(),
-  story_id    text not null references public.ca_items (story_id) on delete cascade,
+  story_id    text not null,
+  lang        text not null default 'en' check (lang in ('en', 'hi', 'kn')),
   stem        text not null,
   options     jsonb not null,
   answer      smallint not null check (answer between 0 and 3),
   explanation text not null default '',
   status      text not null default 'draft' check (status in ('draft', 'published', 'rejected')),
-  created_at  timestamptz not null default now()
+  created_at  timestamptz not null default now(),
+  foreign key (story_id, lang) references public.ca_items (story_id, lang) on delete cascade
 );
 create index if not exists ca_mcqs_story on public.ca_mcqs (story_id);
 
 -- 3. Live knowledge base ---------------------------------------------------------------------------------------
 create table if not exists public.kb_pages (
-  node_id     text primary key,
+  node_id     text not null,
+  lang        text not null default 'en' check (lang in ('en', 'hi', 'kn')),
+  translated_from timestamptz,                      -- hi/kn: updated_at of the English page it was translated from
   notes_md    text not null default '',
   status      text not null default 'draft' check (status in ('draft', 'approved')),
   version     integer not null default 1,
   updated_at  timestamptz not null default now(),
-  approved_by uuid
+  approved_by uuid,
+  primary key (node_id, lang)
 );
 
 create table if not exists public.kb_facts (
@@ -108,7 +119,8 @@ create table if not exists public.kb_changes (
   id         uuid primary key default gen_random_uuid(),
   kind       text not null check (kind in ('note', 'fact', 'item')),
   target     text not null,                          -- node_id for note/fact, story_id for item
-  payload    jsonb not null default '{}',            -- fact: {fact, new, as_of, source_url, quote}; note: {notes_md}
+  payload    jsonb not null default '{}',            -- fact: {fact, new, as_of, source_url, quote}; note: {notes_md, lang};
+                                                     -- item: {lang} (optional: decide one language only)
   story_id   text references public.ca_stories (story_id) on delete set null,
   status     text not null default 'pending' check (status in ('pending', 'approved', 'rejected')),
   created_at timestamptz not null default now(),
@@ -116,6 +128,33 @@ create table if not exists public.kb_changes (
   decided_by uuid
 );
 create index if not exists kb_changes_pending on public.kb_changes (status, created_at);
+
+-- 4b. Upgrade: add languages to tables created by the first version of this file (no-op on a fresh install) ------
+do $$
+begin
+  if (select array_length(conkey, 1) from pg_constraint where conname = 'ca_items_pkey') = 1 then
+    alter table public.ca_mcqs       drop constraint if exists ca_mcqs_story_id_fkey;
+    alter table public.ca_item_nodes drop constraint if exists ca_item_nodes_story_id_fkey;
+    alter table public.ca_items add column if not exists lang text not null default 'en'
+      check (lang in ('en', 'hi', 'kn'));
+    alter table public.ca_items add column if not exists translated_from timestamptz;
+    alter table public.ca_items drop constraint ca_items_pkey;
+    alter table public.ca_items add primary key (story_id, lang);
+    alter table public.ca_item_nodes add constraint ca_item_nodes_story_id_fkey
+      foreign key (story_id) references public.ca_stories (story_id) on delete cascade;
+    alter table public.ca_mcqs add column if not exists lang text not null default 'en'
+      check (lang in ('en', 'hi', 'kn'));
+    alter table public.ca_mcqs add constraint ca_mcqs_story_id_lang_fkey
+      foreign key (story_id, lang) references public.ca_items (story_id, lang) on delete cascade;
+  end if;
+  if (select array_length(conkey, 1) from pg_constraint where conname = 'kb_pages_pkey') = 1 then
+    alter table public.kb_pages add column if not exists lang text not null default 'en'
+      check (lang in ('en', 'hi', 'kn'));
+    alter table public.kb_pages add column if not exists translated_from timestamptz;
+    alter table public.kb_pages drop constraint kb_pages_pkey;
+    alter table public.kb_pages add primary key (node_id, lang);
+  end if;
+end $$;
 
 -- 5. Row level security ----------------------------------------------------------------------------------------
 alter table public.admins          enable row level security;
@@ -190,20 +229,25 @@ begin
                   nullif(c.payload->>'as_of', '')::date, c.payload->>'source_url', 'approved');
       end if;
     elsif c.kind = 'note' then
-      insert into public.kb_pages (node_id, notes_md, status, approved_by)
-        values (c.target, c.payload->>'notes_md', 'approved', auth.uid())
-      on conflict (node_id) do update
+      insert into public.kb_pages (node_id, lang, notes_md, status, approved_by)
+        values (c.target, coalesce(c.payload->>'lang', 'en'), c.payload->>'notes_md', 'approved', auth.uid())
+      on conflict (node_id, lang) do update
         set notes_md = excluded.notes_md, status = 'approved', version = kb_pages.version + 1,
             updated_at = now(), approved_by = auth.uid();
     elsif c.kind = 'item' then
+      -- payload.lang limits the decision to one language; without it every language of the story is decided
       update public.ca_items set status = 'published', published_at = now(), updated_at = now()
-       where story_id = c.target;
-      update public.ca_mcqs set status = 'published' where story_id = c.target and status = 'draft';
+       where story_id = c.target and (c.payload->>'lang' is null or lang = c.payload->>'lang');
+      update public.ca_mcqs set status = 'published'
+       where story_id = c.target and status = 'draft' and (c.payload->>'lang' is null or lang = c.payload->>'lang');
       update public.ca_stories set status = 'published' where story_id = c.target;
     end if;
   elsif c.kind = 'item' then
-    update public.ca_items set status = 'rejected', updated_at = now() where story_id = c.target;
-    update public.ca_stories set status = 'rejected' where story_id = c.target;
+    update public.ca_items set status = 'rejected', updated_at = now()
+     where story_id = c.target and (c.payload->>'lang' is null or lang = c.payload->>'lang');
+    if c.payload->>'lang' is null then
+      update public.ca_stories set status = 'rejected' where story_id = c.target;
+    end if;
   end if;
 
   update public.kb_changes

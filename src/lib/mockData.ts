@@ -30,7 +30,7 @@ export const EXAMS: Exam[] = [
         name: 'UPSC CDS',
         category: 'defence',
         description: 'Combined Defence Services — Commissioning in Indian Army, Navy & Air Force (IMA, INA, AFA, OTA)',
-        languages: ['en'],
+        languages: ['en', 'hi'],
         negative_marking: 0.33,
         subjects: ['General Knowledge (Science, History, Geography, Polity)', 'English Language', 'Elementary Mathematics'],
         icon: '⚔️',

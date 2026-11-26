@@ -1,0 +1,383 @@
+# Hindi glossary: core terms that every Hindi label must use consistently.
+# Status: draft — for the owner's approval. Mark a term `ok: false` and give `hi` to change it; add `alt` for accepted variants.
+# Mirrors kg/i18n/kn/glossary.yaml term for term.
+# Sources to prefer when revising: UPSC bilingual question papers, NCERT Hindi textbooks, the Commission for Scientific
+# and Technical Terminology (CSTT) glossaries, Government of India (Rajbhasha) usage.
+status: draft
+terms:
+  # ── Polity & governance ──
+  - {en: Constitution, hi: संविधान}
+  - {en: Preamble, hi: उद्देशिका, alt: [प्रस्तावना]}
+  - {en: Article, hi: अनुच्छेद}
+  - {en: Amendment, hi: संशोधन}
+  - {en: Schedule, hi: अनुसूची}
+  - {en: Fundamental Rights, hi: मौलिक अधिकार}
+  - {en: Directive Principles of State Policy, hi: राज्य के नीति निदेशक तत्त्व}
+  - {en: Fundamental Duties, hi: मौलिक कर्तव्य}
+  - {en: Citizenship, hi: नागरिकता}
+  - {en: Basic Structure, hi: मूल ढाँचा}
+  - {en: Federalism, hi: संघवाद}
+  - {en: Centre–State Relations, hi: केंद्र–राज्य संबंध}
+  - {en: Emergency, hi: आपातकाल}
+  - {en: President, hi: राष्ट्रपति}
+  - {en: Vice-President, hi: उपराष्ट्रपति}
+  - {en: Prime Minister, hi: प्रधानमंत्री}
+  - {en: Council of Ministers, hi: मंत्रिपरिषद}
+  - {en: Governor, hi: राज्यपाल}
+  - {en: Chief Minister, hi: मुख्यमंत्री}
+  - {en: Parliament, hi: संसद}
+  - {en: Lok Sabha, hi: लोकसभा}
+  - {en: Rajya Sabha, hi: राज्यसभा}
+  - {en: Legislative Assembly, hi: विधानसभा}
+  - {en: Legislative Council, hi: विधान परिषद}
+  - {en: Speaker, hi: अध्यक्ष, alt: [लोकसभा अध्यक्ष]}
+  - {en: Bill, hi: विधेयक}
+  - {en: Act, hi: अधिनियम}
+  - {en: Law, hi: कानून, alt: [विधि]}
+  - {en: Ordinance, hi: अध्यादेश}
+  - {en: Judiciary, hi: न्यायपालिका}
+  - {en: Legislature, hi: विधायिका}
+  - {en: Executive, hi: कार्यपालिका}
+  - {en: Supreme Court, hi: सर्वोच्च न्यायालय, alt: [उच्चतम न्यायालय]}
+  - {en: High Court, hi: उच्च न्यायालय}
+  - {en: Judicial Review, hi: न्यायिक पुनर्विलोकन, alt: [न्यायिक समीक्षा]}
+  - {en: Writ, hi: रिट, alt: [प्रादेश]}
+  - {en: Election Commission, hi: निर्वाचन आयोग, alt: [चुनाव आयोग]}
+  - {en: Finance Commission, hi: वित्त आयोग}
+  - {en: Comptroller and Auditor General, hi: नियंत्रक एवं महालेखा परीक्षक}
+  - {en: Commission, hi: आयोग}
+  - {en: Committee, hi: समिति}
+  - {en: Council, hi: परिषद}
+  - {en: Board, hi: बोर्ड, alt: [मंडल]}
+  - {en: Authority, hi: प्राधिकरण}
+  - {en: Ministry, hi: मंत्रालय}
+  - {en: Department, hi: विभाग}
+  - {en: Government, hi: सरकार}
+  - {en: Union, hi: संघ}
+  - {en: State, hi: राज्य}
+  - {en: District, hi: ज़िला, alt: [जिला]}
+  - {en: Taluk, hi: तालुका, alt: [तहसील]}
+  - {en: Panchayati Raj, hi: पंचायती राज}
+  - {en: Local Self-Government, hi: स्थानीय स्वशासन}
+  - {en: Municipality, hi: नगरपालिका}
+  - {en: Election, hi: निर्वाचन, alt: [चुनाव]}
+  - {en: Political Party, hi: राजनीतिक दल}
+  - {en: Anti-Defection Law, hi: दल-बदल विरोधी कानून}
+  - {en: Governance, hi: शासन}
+  - {en: Good Governance, hi: सुशासन}
+  - {en: E-Governance, hi: ई-शासन, alt: [ई-गवर्नेंस]}
+  - {en: Civil Services, hi: सिविल सेवाएँ, alt: [लोक सेवाएँ]}
+  - {en: Right to Information, hi: सूचना का अधिकार}
+  - {en: Transparency, hi: पारदर्शिता}
+  - {en: Accountability, hi: जवाबदेही, alt: [उत्तरदायित्व]}
+  - {en: Lokayukta, hi: लोकायुक्त}
+  - {en: Statutory Body, hi: सांविधिक निकाय}
+  - {en: Constitutional Body, hi: संवैधानिक निकाय}
+  - {en: Reservation, hi: आरक्षण}
+  - {en: Policy, hi: नीति}
+  - {en: Scheme, hi: योजना}
+  - {en: Mission, hi: मिशन}
+  - {en: Programme, hi: कार्यक्रम}
+  - {en: Case (court), hi: वाद, alt: [मामला]}
+  # ── History & culture ──
+  - {en: History, hi: इतिहास}
+  - {en: Ancient India, hi: प्राचीन भारत}
+  - {en: Medieval India, hi: मध्यकालीन भारत}
+  - {en: Modern India, hi: आधुनिक भारत}
+  - {en: Freedom Struggle, hi: स्वतंत्रता संग्राम}
+  - {en: Indus Valley Civilisation, hi: सिंधु घाटी सभ्यता}
+  - {en: Vedic Age, hi: वैदिक काल}
+  - {en: Dynasty, hi: राजवंश}
+  - {en: Empire, hi: साम्राज्य}
+  - {en: Kingdom, hi: राज्य, alt: [राजशाही]}
+  - {en: Revolt, hi: विद्रोह}
+  - {en: Movement, hi: आंदोलन}
+  - {en: Satyagraha, hi: सत्याग्रह}
+  - {en: Reform Movement, hi: सुधार आंदोलन}
+  - {en: Revolution, hi: क्रांति}
+  - {en: World War, hi: विश्व युद्ध}
+  - {en: War, hi: युद्ध}
+  - {en: Battle, hi: युद्ध, alt: [लड़ाई]}
+  - {en: Treaty, hi: संधि}
+  - {en: Colonialism, hi: उपनिवेशवाद}
+  - {en: Nationalism, hi: राष्ट्रवाद}
+  - {en: Partition, hi: विभाजन}
+  - {en: Unification of Karnataka, hi: कर्नाटक एकीकरण}
+  - {en: Inscription, hi: अभिलेख, alt: [शिलालेख]}
+  - {en: Temple, hi: मंदिर}
+  - {en: Architecture, hi: वास्तुकला}
+  - {en: Sculpture, hi: मूर्तिकला}
+  - {en: Painting, hi: चित्रकला}
+  - {en: Literature, hi: साहित्य}
+  - {en: Music, hi: संगीत}
+  - {en: Dance, hi: नृत्य}
+  - {en: Folk Arts, hi: लोक कलाएँ}
+  - {en: Festival, hi: त्योहार, alt: [उत्सव, पर्व]}
+  - {en: Religion, hi: धर्म}
+  - {en: Philosophy, hi: दर्शन}
+  - {en: Buddhism, hi: बौद्ध धर्म}
+  - {en: Jainism, hi: जैन धर्म}
+  - {en: Bhakti Movement, hi: भक्ति आंदोलन}
+  - {en: Heritage, hi: विरासत, alt: [धरोहर]}
+  - {en: World Heritage Site, hi: विश्व धरोहर स्थल}
+  - {en: Culture, hi: संस्कृति}
+  # ── Geography & mapping ──
+  - {en: Geography, hi: भूगोल}
+  - {en: Climate, hi: जलवायु}
+  - {en: Weather, hi: मौसम}
+  - {en: Monsoon, hi: मानसून}
+  - {en: Rainfall, hi: वर्षा}
+  - {en: River, hi: नदी}
+  - {en: Mountain, hi: पर्वत}
+  - {en: Plateau, hi: पठार}
+  - {en: Plain, hi: मैदान}
+  - {en: Desert, hi: मरुस्थल, alt: [रेगिस्तान]}
+  - {en: Ocean, hi: महासागर}
+  - {en: Sea, hi: सागर, alt: [समुद्र]}
+  - {en: Island, hi: द्वीप}
+  - {en: Coast, hi: तट}
+  - {en: Lake, hi: झील}
+  - {en: Dam, hi: बाँध}
+  - {en: Waterfall, hi: जलप्रपात}
+  - {en: Pass (mountain), hi: दर्रा}
+  - {en: Port, hi: बंदरगाह, alt: [पत्तन]}
+  - {en: Soil, hi: मृदा, alt: [मिट्टी]}
+  - {en: Forest, hi: वन}
+  - {en: Natural Vegetation, hi: प्राकृतिक वनस्पति}
+  - {en: Atmosphere, hi: वायुमंडल}
+  - {en: Earthquake, hi: भूकंप}
+  - {en: Volcano, hi: ज्वालामुखी}
+  - {en: Cyclone, hi: चक्रवात}
+  - {en: Tsunami, hi: सुनामी}
+  - {en: Ocean Current, hi: महासागरीय धारा}
+  - {en: Latitude, hi: अक्षांश}
+  - {en: Longitude, hi: देशांतर}
+  - {en: Map, hi: मानचित्र}
+  - {en: Population, hi: जनसंख्या}
+  - {en: Migration, hi: प्रवास}
+  - {en: Urbanisation, hi: नगरीकरण, alt: [शहरीकरण]}
+  - {en: Minerals, hi: खनिज}
+  - {en: Industry, hi: उद्योग}
+  - {en: Transport, hi: परिवहन}
+  - {en: Region, hi: क्षेत्र, alt: [प्रदेश]}
+  # ── Economy ──
+  - {en: Economy, hi: अर्थव्यवस्था}
+  - {en: National Income, hi: राष्ट्रीय आय}
+  - {en: Gross Domestic Product, hi: सकल घरेलू उत्पाद}
+  - {en: Growth, hi: संवृद्धि, alt: [वृद्धि]}
+  - {en: Development, hi: विकास}
+  - {en: Inclusive Growth, hi: समावेशी संवृद्धि}
+  - {en: Inflation, hi: मुद्रास्फीति}
+  - {en: Poverty, hi: गरीबी, alt: [निर्धनता]}
+  - {en: Unemployment, hi: बेरोज़गारी}
+  - {en: Planning, hi: नियोजन}
+  - {en: Five-Year Plan, hi: पंचवर्षीय योजना}
+  - {en: Budget, hi: बजट}
+  - {en: Fiscal Deficit, hi: राजकोषीय घाटा}
+  - {en: Tax, hi: कर}
+  - {en: Goods and Services Tax, hi: वस्तु एवं सेवा कर}
+  - {en: Subsidy, hi: सब्सिडी, alt: [आर्थिक सहायता]}
+  - {en: Bank, hi: बैंक}
+  - {en: Monetary Policy, hi: मौद्रिक नीति}
+  - {en: Fiscal Policy, hi: राजकोषीय नीति}
+  - {en: Interest, hi: ब्याज}
+  - {en: Insurance, hi: बीमा}
+  - {en: Pension, hi: पेंशन}
+  - {en: Agriculture, hi: कृषि}
+  - {en: Irrigation, hi: सिंचाई}
+  - {en: Crop, hi: फसल}
+  - {en: Land Reforms, hi: भूमि सुधार}
+  - {en: Green Revolution, hi: हरित क्रांति}
+  - {en: Minimum Support Price, hi: न्यूनतम समर्थन मूल्य}
+  - {en: Public Distribution System, hi: सार्वजनिक वितरण प्रणाली}
+  - {en: Food Security, hi: खाद्य सुरक्षा}
+  - {en: Rural Development, hi: ग्रामीण विकास}
+  - {en: Infrastructure, hi: अवसंरचना, alt: [बुनियादी ढाँचा]}
+  - {en: Industrial Policy, hi: औद्योगिक नीति}
+  - {en: Services Sector, hi: सेवा क्षेत्र}
+  - {en: Foreign Trade, hi: विदेश व्यापार}
+  - {en: Balance of Payments, hi: भुगतान संतुलन}
+  - {en: Exchange Rate, hi: विनिमय दर}
+  - {en: Foreign Direct Investment, hi: प्रत्यक्ष विदेशी निवेश}
+  - {en: Disinvestment, hi: विनिवेश}
+  - {en: Self-Help Group, hi: स्वयं सहायता समूह}
+  - {en: Microfinance, hi: सूक्ष्म वित्त}
+  - {en: Welfare, hi: कल्याण}
+  # ── Environment ──
+  - {en: Environment, hi: पर्यावरण}
+  - {en: Ecology, hi: पारिस्थितिकी}
+  - {en: Ecosystem, hi: पारितंत्र, alt: [पारिस्थितिकी तंत्र]}
+  - {en: Biodiversity, hi: जैव विविधता}
+  - {en: Conservation, hi: संरक्षण}
+  - {en: National Park, hi: राष्ट्रीय उद्यान}
+  - {en: Wildlife Sanctuary, hi: वन्यजीव अभयारण्य}
+  - {en: Tiger Reserve, hi: बाघ अभयारण्य, alt: [टाइगर रिज़र्व]}
+  - {en: Biosphere Reserve, hi: जैवमंडल आरक्षित क्षेत्र, alt: [बायोस्फीयर रिज़र्व]}
+  - {en: Wetland, hi: आर्द्रभूमि}
+  - {en: Endangered Species, hi: संकटग्रस्त प्रजातियाँ}
+  - {en: Pollution, hi: प्रदूषण}
+  - {en: Waste Management, hi: अपशिष्ट प्रबंधन}
+  - {en: Climate Change, hi: जलवायु परिवर्तन}
+  - {en: Global Warming, hi: वैश्विक तापन, alt: [ग्लोबल वार्मिंग]}
+  - {en: Greenhouse Gas, hi: ग्रीनहाउस गैस}
+  - {en: Renewable Energy, hi: नवीकरणीय ऊर्जा}
+  - {en: Disaster Management, hi: आपदा प्रबंधन}
+  - {en: Drought, hi: सूखा}
+  - {en: Flood, hi: बाढ़}
+  - {en: Landslide, hi: भूस्खलन}
+  # ── Science & technology ──
+  - {en: Science, hi: विज्ञान}
+  - {en: Technology, hi: प्रौद्योगिकी}
+  - {en: Physics, hi: भौतिकी}
+  - {en: Chemistry, hi: रसायन विज्ञान}
+  - {en: Biology, hi: जीव विज्ञान}
+  - {en: Cell, hi: कोशिका}
+  - {en: Gene, hi: जीन}
+  - {en: Heredity, hi: आनुवंशिकता}
+  - {en: Evolution, hi: विकास, alt: [क्रमिक विकास]}
+  - {en: Disease, hi: रोग}
+  - {en: Vaccine, hi: टीका, alt: [वैक्सीन]}
+  - {en: Immunity, hi: प्रतिरक्षा}
+  - {en: Nutrition, hi: पोषण}
+  - {en: Vitamin, hi: विटामिन}
+  - {en: Health, hi: स्वास्थ्य}
+  - {en: Atom, hi: परमाणु}
+  - {en: Element, hi: तत्त्व}
+  - {en: Compound, hi: यौगिक}
+  - {en: Acid, hi: अम्ल}
+  - {en: Base (chemistry), hi: क्षार, alt: [क्षारक]}
+  - {en: Metal, hi: धातु}
+  - {en: Force, hi: बल}
+  - {en: Motion, hi: गति}
+  - {en: Gravitation, hi: गुरुत्वाकर्षण}
+  - {en: Heat, hi: ऊष्मा}
+  - {en: Light, hi: प्रकाश}
+  - {en: Sound, hi: ध्वनि}
+  - {en: Electricity, hi: विद्युत, alt: [बिजली]}
+  - {en: Magnetism, hi: चुंबकत्व}
+  - {en: Energy, hi: ऊर्जा}
+  - {en: Nuclear, hi: नाभिकीय, alt: [परमाणु]}
+  - {en: Space Technology, hi: अंतरिक्ष प्रौद्योगिकी}
+  - {en: Satellite, hi: उपग्रह}
+  - {en: Missile, hi: प्रक्षेपास्त्र, alt: [मिसाइल]}
+  - {en: Defence, hi: रक्षा}
+  - {en: Biotechnology, hi: जैव प्रौद्योगिकी}
+  - {en: Artificial Intelligence, hi: कृत्रिम बुद्धिमत्ता}
+  - {en: Computer, hi: कंप्यूटर}
+  - {en: Internet, hi: इंटरनेट}
+  - {en: Cyber Security, hi: साइबर सुरक्षा}
+  # ── Society & social justice ──
+  - {en: Society, hi: समाज}
+  - {en: Caste, hi: जाति}
+  - {en: Tribe, hi: जनजाति}
+  - {en: Scheduled Castes, hi: अनुसूचित जातियाँ}
+  - {en: Scheduled Tribes, hi: अनुसूचित जनजातियाँ}
+  - {en: Backward Classes, hi: पिछड़े वर्ग}
+  - {en: Minorities, hi: अल्पसंख्यक}
+  - {en: Women Empowerment, hi: महिला सशक्तीकरण}
+  - {en: Children, hi: बच्चे, alt: [बालक]}
+  - {en: Persons with Disabilities, hi: दिव्यांगजन}
+  - {en: Senior Citizens, hi: वरिष्ठ नागरिक}
+  - {en: Social Justice, hi: सामाजिक न्याय}
+  - {en: Secularism, hi: पंथनिरपेक्षता, alt: [धर्मनिरपेक्षता]}
+  - {en: Communalism, hi: सांप्रदायिकता}
+  - {en: Regionalism, hi: क्षेत्रवाद}
+  - {en: Globalisation, hi: वैश्वीकरण}
+  - {en: Education, hi: शिक्षा}
+  - {en: Family, hi: परिवार}
+  - {en: Marriage, hi: विवाह}
+  - {en: Kinship, hi: नातेदारी, alt: [बंधुत्व]}
+  - {en: Village, hi: गाँव, alt: [ग्राम]}
+  - {en: Social Change, hi: सामाजिक परिवर्तन}
+  - {en: Dowry, hi: दहेज}
+  - {en: Child Marriage, hi: बाल विवाह}
+  - {en: Malnutrition, hi: कुपोषण}
+  # ── International relations & security ──
+  - {en: International Relations, hi: अंतरराष्ट्रीय संबंध}
+  - {en: Foreign Policy, hi: विदेश नीति}
+  - {en: United Nations, hi: संयुक्त राष्ट्र}
+  - {en: Security Council, hi: सुरक्षा परिषद}
+  - {en: Neighbours, hi: पड़ोसी देश}
+  - {en: Indian Diaspora, hi: भारतीय प्रवासी}
+  - {en: Internal Security, hi: आंतरिक सुरक्षा}
+  - {en: Terrorism, hi: आतंकवाद}
+  - {en: Naxalism, hi: नक्सलवाद}
+  - {en: Border Management, hi: सीमा प्रबंधन}
+  - {en: Money Laundering, hi: धन शोधन, alt: [मनी लॉन्ड्रिंग]}
+  - {en: Organised Crime, hi: संगठित अपराध}
+  - {en: Police, hi: पुलिस}
+  # ── General knowledge ──
+  - {en: Award, hi: पुरस्कार}
+  - {en: Sports, hi: खेल}
+  - {en: Books and Authors, hi: पुस्तकें और लेखक}
+  - {en: Important Days, hi: महत्त्वपूर्ण दिवस}
+  - {en: Headquarters, hi: मुख्यालय}
+  - {en: Motto, hi: आदर्श वाक्य}
+  - {en: Capital (city), hi: राजधानी}
+  - {en: Currency, hi: मुद्रा}
+  # ── Teaching ──
+  - {en: Child Development, hi: बाल विकास}
+  - {en: Educational Psychology, hi: शैक्षिक मनोविज्ञान}
+  - {en: Learning, hi: अधिगम, alt: [सीखना]}
+  - {en: Motivation, hi: अभिप्रेरणा}
+  - {en: Intelligence, hi: बुद्धि}
+  - {en: Personality, hi: व्यक्तित्व}
+  - {en: Pedagogy, hi: शिक्षाशास्त्र}
+  - {en: Curriculum, hi: पाठ्यचर्या, alt: [पाठ्यक्रम]}
+  - {en: Assessment, hi: आकलन, alt: [मूल्यांकन]}
+  - {en: Inclusive Education, hi: समावेशी शिक्षा}
+  - {en: Research, hi: शोध, alt: [अनुसंधान]}
+  - {en: Communication, hi: संप्रेषण, alt: [संचार]}
+  # ── Aptitude & reasoning ──
+  - {en: Percentage, hi: प्रतिशत}
+  - {en: Ratio and Proportion, hi: अनुपात और समानुपात}
+  - {en: Average, hi: औसत}
+  - {en: Profit and Loss, hi: लाभ और हानि}
+  - {en: Simple Interest, hi: साधारण ब्याज}
+  - {en: Compound Interest, hi: चक्रवृद्धि ब्याज}
+  - {en: Time and Work, hi: समय और कार्य}
+  - {en: Time, hi: समय}
+  - {en: Probability, hi: प्रायिकता}
+  - {en: Permutations and Combinations, hi: क्रमचय और संचय}
+  - {en: Geometry, hi: ज्यामिति}
+  - {en: Mensuration, hi: क्षेत्रमिति}
+  - {en: Data Interpretation, hi: आँकड़ा निर्वचन, alt: [डेटा व्याख्या]}
+  - {en: Number Series, hi: संख्या श्रृंखला}
+  - {en: Reasoning, hi: तर्कशक्ति, alt: [तार्किक क्षमता]}
+  - {en: Coding–Decoding, hi: कूटलेखन–कूटवाचन, alt: [कोडिंग–डिकोडिंग]}
+  - {en: Blood Relations, hi: रक्त संबंध}
+  - {en: Syllogism, hi: न्याय निगमन, alt: [सिलोजिज़्म]}
+  - {en: Comprehension, hi: बोधगम्यता, alt: [अवबोध]}
+  # ── Labour, EPFO ──
+  - {en: Labour Laws, hi: श्रम कानून}
+  - {en: Industrial Relations, hi: औद्योगिक संबंध}
+  - {en: Trade Union, hi: श्रमिक संघ, alt: [ट्रेड यूनियन]}
+  - {en: Wages, hi: मज़दूरी, alt: [वेतन]}
+  - {en: Social Security, hi: सामाजिक सुरक्षा}
+  - {en: Provident Fund, hi: भविष्य निधि}
+  - {en: Gratuity, hi: उपदान, alt: [ग्रेच्युटी]}
+  - {en: Accounting, hi: लेखांकन}
+  - {en: Auditing, hi: लेखा परीक्षा}
+  - {en: Statistics, hi: सांख्यिकी}
+  # ── Mains, ethics, anthropology ──
+  - {en: Essay, hi: निबंध}
+  - {en: Ethics, hi: नीतिशास्त्र}
+  - {en: Integrity, hi: सत्यनिष्ठा}
+  - {en: Aptitude, hi: अभिक्षमता}
+  - {en: Attitude, hi: अभिवृत्ति}
+  - {en: Emotional Intelligence, hi: भावनात्मक बुद्धिमत्ता}
+  - {en: Probity, hi: ईमानदारी, alt: [सत्यनिष्ठा]}
+  - {en: Corruption, hi: भ्रष्टाचार}
+  - {en: Case Study, hi: केस स्टडी, alt: [प्रकरण अध्ययन]}
+  - {en: Anthropology, hi: मानवविज्ञान}
+  # ── Common words in labels ──
+  - {en: India, hi: भारत}
+  - {en: Karnataka, hi: कर्नाटक}
+  - {en: World, hi: विश्व}
+  - {en: National, hi: राष्ट्रीय}
+  - {en: International, hi: अंतरराष्ट्रीय}
+  - {en: Rights, hi: अधिकार}
+  - {en: Duties, hi: कर्तव्य}
+  - {en: Issues, hi: मुद्दे}
+  - {en: Reforms, hi: सुधार}
+  - {en: Institutions, hi: संस्थाएँ}

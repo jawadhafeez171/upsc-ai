@@ -9,6 +9,7 @@ import { QUESTIONS } from '@/lib/mockData';
 import { testDurationSeconds, secondsLeft, getMarkingScheme } from '@/lib/marking';
 import { keaPaperCodes, keaPaper, KEA_FAMILIES, keaSubjectNames } from '@/lib/keaPapers';
 import { isValidImageUrl } from '@/lib/imageUtils';
+import { languagesForExam } from '@/lib/languages';
 import '@/app/test/cbt-terminal.css';
 import { InstructionsModal, FullPaperModal, ReportDiscrepancyModal } from '@/components/test/ExamModals';
 import {
@@ -883,9 +884,8 @@ export default function TestPage({ params }: { params: Promise<{ testId: string 
         }
     }, [currentIdx, questions]);
 
-    const isUpsc = activeSession?.config?.exam_id === 'upsc-cse' || activeSession?.config?.exam_id === 'upsc-capf' || activeSession?.config?.exam_id === 'upsc-epfo';
-    const isKarnataka = activeSession?.config?.exam_id?.startsWith('kpsc') || activeSession?.config?.exam_id?.startsWith('kea') || activeSession?.config?.exam_id?.startsWith('ksp');
-    const supportedLangs: ('en' | 'kn' | 'hi')[] = isUpsc ? ['en', 'hi'] : (isKarnataka ? ['en', 'kn'] : ['en']);
+    // Central exams: English + Hindi; Karnataka exams: English + Kannada (see src/lib/languages.ts).
+    const supportedLangs = languagesForExam(activeSession?.config?.exam_id);
 
 
     const marking = getMarkingScheme(activeSession?.config?.exam_id, activeSession?.config?.paper, activeSession?.config?.paper_code);

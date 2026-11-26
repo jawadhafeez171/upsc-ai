@@ -48,15 +48,56 @@ I18N_METHODS = {"wikidata", "rule", "original", "glossary", "draft", "manual"}
 I18N_LABEL_MAX = 90
 
 
+EXAMS_DATA = {}
+
+
 def load_exams():
     data = yaml.safe_load((KG / "exams.yaml").read_text(encoding="utf-8"))
+    EXAMS_DATA.update(data)
     ids = {e["id"] for e in data["exams"]}
     groups = data.get("groups", {})
     for g, members in groups.items():
         unknown = set(members) - ids
         if unknown:
             sys.exit(f"exams.yaml: group {g} has unknown exams {sorted(unknown)}")
+    # languages per exam body (central exams en+hi, Karnataka exams en+kn)
+    languages, bodies = data.get("languages") or {}, data.get("bodies") or {}
+    if "en" not in languages:
+        sys.exit("exams.yaml: languages must include en")
+    for b, info in bodies.items():
+        langs = info.get("languages") or []
+        if not langs or langs[0] != "en":
+            sys.exit(f"exams.yaml: body {b} must list en first in languages")
+        unknown = set(langs) - set(languages)
+        if unknown:
+            sys.exit(f"exams.yaml: body {b} has unknown languages {sorted(unknown)}")
+    missing = sorted({e["id"].split(".")[0] for e in data["exams"]} - set(bodies))
+    if missing:
+        sys.exit(f"exams.yaml: exam bodies not listed under bodies: {missing}")
+    for code in languages:
+        if code != "en" and not (I18N / code / "language.yaml").exists():
+            sys.exit(f"exams.yaml: language {code} has no kg/i18n/{code}/language.yaml")
     return ids, groups
+
+
+def exam_languages():
+    """{exam_id: [lang, ...]} from each exam's body."""
+    bodies = EXAMS_DATA["bodies"]
+    return {e["id"]: bodies[e["id"].split(".")[0]]["languages"] for e in EXAMS_DATA["exams"]}
+
+
+def write_exams():
+    langs = exam_languages()
+    payload = {
+        "schema": "kg/exams.yaml",
+        "languages": EXAMS_DATA["languages"],
+        "bodies": EXAMS_DATA["bodies"],
+        "exams": [{"id": e["id"], "name": e["name"], "body": e["id"].split(".")[0], "type": e["type"],
+                   "maps": e.get("maps", []), "status": e.get("status"), "languages": langs[e["id"]]}
+                  for e in EXAMS_DATA["exams"]],
+        "groups": EXAMS_DATA.get("groups", {}),
+    }
+    (OUT_JSON / "exams.json").write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def load_nodes(errors):
@@ -278,6 +319,8 @@ def load_i18n(nodes, errors):
         return langs
     for ldir in sorted(p for p in I18N.iterdir() if p.is_dir()):
         lang = ldir.name
+        if lang not in (EXAMS_DATA.get("languages") or {}):
+            errors.append(f"kg/i18n/{lang}: language not listed under languages in kg/exams.yaml")
         meta_file = ldir / "language.yaml"
         if not meta_file.exists():
             errors.append(f"kg/i18n/{lang}: missing language.yaml")
@@ -320,12 +363,26 @@ def load_i18n(nodes, errors):
     return langs
 
 
-def write_i18n(langs, nodes):
+def needed_nodes(resolved):
+    """{lang: set(node ids)}: a node needs a language when any exam tagged on it is offered in that language."""
+    ex_langs = exam_languages()
+    need = defaultdict(set)
+    for mnodes in resolved.values():
+        for nid, n in mnodes.items():
+            for t in n.get("exam_tags") or []:
+                for lang in ex_langs.get(t, []):
+                    need[lang].add(nid)
+    return need
+
+
+def write_i18n(langs, nodes, resolved):
     out_dir = OUT_JSON / "i18n"
     out_dir.mkdir(parents=True, exist_ok=True)
+    need = needed_nodes(resolved)
     lines = []
     for lang, L in langs.items():
         entries, total = L["entries"], len(nodes)
+        needed = need.get(lang, set())
         payload, stale = {}, []
         for nid, e in entries.items():
             is_stale = (e.get("source") or "") != nodes[nid]["label"]
@@ -336,7 +393,9 @@ def write_i18n(langs, nodes):
             if e.get("description"):
                 payload[nid]["description"] = e["description"]
         reviewed = sum(1 for e in entries.values() if e["status"] == "reviewed")
-        cov = {"total": total, "translated": len(entries), "reviewed": reviewed, "stale": len(stale)}
+        needed_done = len(needed & set(entries))
+        cov = {"total": total, "translated": len(entries), "reviewed": reviewed, "stale": len(stale),
+               "needed": len(needed), "needed_translated": needed_done}
         (out_dir / f"{lang}.json").write_text(json.dumps(
             {"lang": lang, "name": L["meta"].get("name", lang), "native_name": L["meta"].get("native_name", ""),
              "fallback": "en", "coverage": cov, "entries": payload}, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -347,8 +406,9 @@ def write_i18n(langs, nodes):
                 e = entries[nid]
                 w.writerow([nid, nodes[nid]["label"], e["label"], "; ".join(e.get("aliases", [])), e.get("method"),
                             e["status"], "STALE" if nid in stale else "", ""])
-        pct = 100 * len(entries) / total if total else 0
-        lines.append(f"{lang}: {len(entries)}/{total} ({pct:.0f}%), reviewed {reviewed}, stale {len(stale)}")
+        pct = 100 * needed_done / len(needed) if needed else 0
+        lines.append(f"{lang}: {needed_done}/{len(needed)} needed nodes ({pct:.0f}%), {len(entries)} entries, "
+                     f"reviewed {reviewed}, stale {len(stale)}")
     return lines
 
 
@@ -371,8 +431,9 @@ def main():
         print(f"OK ({summary})")
         return
     write_outputs(resolved, nodes)
+    write_exams()
     print(f"Built ({summary}); {len(warnings)} warning(s).")
-    for line in write_i18n(langs, nodes):
+    for line in write_i18n(langs, nodes, resolved):
         print("i18n", line)
 
 

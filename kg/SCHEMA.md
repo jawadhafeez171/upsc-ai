@@ -299,6 +299,18 @@ src/data/kg/i18n/<lang>.json GENERATED: translations per language, with coverage
 Graph files are English only. Every other language lives in `kg/i18n/<lang>/`, keyed by node ID, so adding a
 language never changes the graph or the schema.
 
+**Languages follow the exam.** `kg/exams.yaml` lists the languages per exam body (`bodies`): central exams (UPSC,
+SSC, banking, CTET, UGC-NET) are English + Hindi; Karnataka exams (KPSC, KEA, KSP, KARTET, GPSTR, HSTR) are
+English + Kannada. An exam's body is the first part of its ID. A node **needs** a language when any exam in its
+resolved `exam_tags` is offered in it; coverage is reported against needed nodes, so Kannada is not counted on
+UPSC-only nodes nor Hindi on Karnataka-only ones. Most GS nodes are shared and need both. The build fails if an exam's
+body is not listed, a body does not list `en` first, or a listed language has no `kg/i18n/<lang>/language.yaml`.
+It writes `src/data/kg/exams.json` (exams with their languages) for the site; `src/lib/languages.ts` reads it.
+Language papers (General Kannada, General English) are written in that language and are not translated.
+The same rule applies outside the graph: current affairs pieces and knowledge base pages have one row per language
+(`lang` in `ca_items`, `ca_mcqs`, `kb_pages`), English first, each translation recording the English version it came
+from (`translated_from`).
+
 ```
 kg/i18n/kn/
   language.yaml   code, name, native_name, script, fallback (en)

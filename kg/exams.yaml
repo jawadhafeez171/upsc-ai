@@ -8,6 +8,30 @@
 #   maps      which maps this paper draws on
 #   status    active (questions exist in src/data) | planned (catalogued, no questions yet)
 #   source    syllabus source (docs/sources/...) where one is stored
+#
+# An exam's body is the first part of its ID (upsc.cse.pre.gs1 → upsc). Every body must be listed under `bodies`.
+
+# Content languages per exam body. English is always first (the primary version; other languages fall back to it).
+# Central exams: English + Hindi. Karnataka exams: English + Kannada. Every language listed here except `en` needs a
+# folder in kg/i18n/. Language papers (General Kannada / General English) are written in that language and are not
+# translated.
+languages:
+  en: {name: English, native_name: English}
+  hi: {name: Hindi,   native_name: हिन्दी}
+  kn: {name: Kannada, native_name: ಕನ್ನಡ}
+
+bodies:
+  upsc:   {name: "Union Public Service Commission",      scope: central,   languages: [en, hi]}
+  ssc:    {name: "Staff Selection Commission",           scope: central,   languages: [en, hi]}
+  bank:   {name: "Banking (IBPS / SBI)",                 scope: central,   languages: [en, hi]}
+  ctet:   {name: "CTET (CBSE)",                          scope: central,   languages: [en, hi]}
+  ugcnet: {name: "UGC-NET (NTA)",                        scope: central,   languages: [en, hi]}
+  kpsc:   {name: "Karnataka Public Service Commission",  scope: karnataka, languages: [en, kn]}
+  kea:    {name: "Karnataka Examinations Authority",     scope: karnataka, languages: [en, kn]}
+  ksp:    {name: "Karnataka State Police",               scope: karnataka, languages: [en, kn]}
+  kartet: {name: "KARTET (Karnataka School Education)",  scope: karnataka, languages: [en, kn]}
+  gpstr:  {name: "GPSTR (Karnataka School Education)",   scope: karnataka, languages: [en, kn]}
+  hstr:   {name: "HSTR (Karnataka School Education)",    scope: karnataka, languages: [en, kn]}
 
 exams:
   # ---------------- UPSC ----------------

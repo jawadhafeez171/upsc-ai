@@ -1,0 +1,7 @@
+# Hindi translation layer. Translations are keyed by node ID; see kg/SCHEMA.md §12a.
+# Used by central exams (UPSC, SSC, CTET, UGC-NET, banking); see `bodies` in kg/exams.yaml.
+code: hi
+name: Hindi
+native_name: हिन्दी
+script: Deva
+fallback: en

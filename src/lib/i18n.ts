@@ -7,7 +7,7 @@ export const translations: Translations = {
     home: { en: 'Home', hi: 'होम', kn: 'ಮನೆ' },
     exams: { en: 'Exams', hi: 'परीक्षाएं', kn: 'ಪರೀಕ್ಷೆಗಳು' },
     currentAffairs: { en: 'Current Affairs', hi: 'समसामयिक', kn: 'ಪ್ರಚಲಿತ ಘಟನೆ' },
-    leaderboard: { en: 'Leaderboard', hi: 'लीडरबोर्ड', kn: 'लीडरबोर्ड' },
+    leaderboard: { en: 'Leaderboard', hi: 'लीडरबोर्ड', kn: 'ಲೀಡರ್‌ಬೋರ್ಡ್' },
     dashboard: { en: 'Dashboard', hi: 'डैशबोर्ड', kn: 'ಡ್ಯಾಶ್‌ಬೋರ್ಡ್' },
     login: { en: 'Login', hi: 'लॉगिन', kn: 'ಲಾಗಿನ್' },
     register: { en: 'Register', hi: 'रजिस्टर', kn: 'ನೋಂದಣಿ' },
@@ -65,7 +65,7 @@ export const translations: Translations = {
     multilingualDesc: { en: 'Tests and solutions in English, Hindi, and Kannada.', hi: 'अंग्रेजी, हिंदी और कन्नड़ में परीक्षण और समाधान।', kn: 'ಇಂಗ್ಲಿಷ್, ಹಿಂದಿ ಮತ್ತು ಕನ್ನಡದಲ್ಲಿ ಪರೀಕ್ಷೆಗಳು ಮತ್ತು ಪರಿಹಾರಗಳು.' },
     detailedAnalytics: { en: 'Detailed Analytics', hi: 'विस्तृत एनालिटिक्स', kn: 'ವಿವರವಾದ ವಿಶ್ಲೇಷಣೆ' },
     analyticsDesc: { en: 'Subject-wise accuracy, difficulty-wise breakdown, score trends.', hi: 'विषय-वार सटीकता, कठिनाई-वार टूटना, स्कोर रुझान।', kn: 'ವಿಷಯ-ವಾರು ನಿಖರತೆ, ಕಷ್ಟದ-ವಾರು ವಿಭಜನೆ, ಅಂಕಗಳ ಪ್ರವೃತ್ತಿಗಳು.' },
-    fullExplanations: { en: 'Full Explanations', hi: 'पूर्ण स्पष्टीकरण', kn: 'ಪೂರ್ಣ ವಿವರणेಗಳು' },
+    fullExplanations: { en: 'Full Explanations', hi: 'पूर्ण स्पष्टीकरण', kn: 'ಪೂರ್ಣ ವಿವರಣೆಗಳು' },
     explanationsDesc: { en: 'Every question has a detailed explanation. Review wrong answers instantly.', hi: 'हर प्रश्न का विस्तृत स्पष्टीकरण है। तुरंत गलत उत्तरों की समीक्षा करें।', kn: 'ಪ್ರತಿ ಪ್ರಶ್ನೆಗೆ ವಿವರವಾದ ವಿವರಣೆಯಿದೆ. ತಪ್ಪಾದ ಉತ್ತರಗಳನ್ನು ತಕ್ಷಣ ಪರಿಶೀಲಿಸಿ.' },
 
     // CTA

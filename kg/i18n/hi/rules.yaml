@@ -1,0 +1,15 @@
+# Pattern rules applied by the Hindi fill script. Status: draft until approved.
+# Style: UPSC Hindi-medium papers and NCERT Hindi textbooks (Rajbhasha terminology).
+status: draft
+article: {pattern: "Article {n}", label: "अनुच्छेद {n}"}
+amendment: {pattern: "{n}{suffix} Amendment ({year})", label: "{n}वाँ संशोधन ({year})", aliases: ["{n}वाँ संविधान संशोधन"]}
+schedule:
+  pattern: "{ordinal} Schedule"
+  label: "{ordinal_hi} अनुसूची"
+  aliases: ["{n}वीं अनुसूची"]
+  ordinals: {First: पहली, Second: दूसरी, Third: तीसरी, Fourth: चौथी, Fifth: पाँचवीं, Sixth: छठी,
+             Seventh: सातवीं, Eighth: आठवीं, Ninth: नौवीं, Tenth: दसवीं, Eleventh: ग्यारहवीं, Twelfth: बारहवीं}
+ordinal_note: "Ordinals agree in gender with the noun: संशोधन (masc.) → पहला/दूसरा/तीसरा/चौथा, then {n}वाँ; अनुसूची (fem.) → पहली/दूसरी/…, then {n}वीं. Amendments 1–4 use पहला, दूसरा, तीसरा, चौथा; 6 is छठा."
+regnal_numbers:
+  note: "Hindi keeps Roman regnal numbers or uses प्रथम/द्वितीय/तृतीय/चतुर्थ after the name, e.g. पुलकेशिन द्वितीय."
+  map: {"I": "प्रथम", "II": "द्वितीय", "III": "तृतीय", "IV": "चतुर्थ"}
