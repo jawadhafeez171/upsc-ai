@@ -1,0 +1,172 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { ArrowLeft, ExternalLink, Star } from 'lucide-react';
+import { DAYS, EXAM_LABELS, excerpt, findItem, formatDate } from '../data';
+import LanguageNotice from '../LanguageNotice';
+import type { CASource } from '../types';
+import { Mcq, TopicChips } from './NoteParts';
+import styles from '../ca.module.css';
+
+function SourceList({ sources }: { sources: CASource[] }) {
+    return (
+        <ul className={styles.plainList}>
+            {sources.map((s) => (
+                <li key={s.link}>
+                    <a href={s.link} target="_blank" rel="noopener noreferrer" className={styles.sourceLink}>
+                        {s.name}
+                        <ExternalLink size={12} aria-hidden="true" />
+                    </a>
+                    {s.official && <div className={styles.official}>Official release</div>}
+                    {s.title && <div className={styles.sourceTitle}>{s.title}</div>}
+                </li>
+            ))}
+        </ul>
+    );
+}
+
+export function generateStaticParams() {
+    return DAYS.flatMap((d) => d.items.map((i) => ({ id: i.id })));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
+    const found = findItem((await params).id);
+    if (!found) return { title: 'Current affairs' };
+    return { title: found.item.headline, description: excerpt(found.item.digest, 160) };
+}
+
+export default async function NotePage({ params }: { params: Promise<{ id: string }> }) {
+    const found = findItem((await params).id);
+    if (!found) notFound();
+    const { day, item, index } = found;
+    const prev = day.items[index - 1];
+    const next = day.items[index + 1];
+    const official = item.sources.filter((s) => s.official);
+    const others = item.sources.filter((s) => !s.official);
+
+    return (
+        <div className={styles.page}>
+            <Link href={`/current-affairs?date=${day.date}`} className={styles.crumb}>
+                <ArrowLeft size={16} aria-hidden="true" />
+                All notes for {formatDate(day.date)}
+            </Link>
+
+            <header className={styles.noteHead}>
+                <div className={styles.badges}>
+                    <span className={styles.subject}>{item.subject_label}</span>
+                    {item.type_label && <span className={styles.noteType}>{item.type_label}</span>}
+                    {item.relevance === 'high' && (
+                        <span className={styles.mustKnow}>
+                            <Star size={12} aria-hidden="true" />
+                            Must know
+                        </span>
+                    )}
+                    <time dateTime={item.date}>{formatDate(item.date)}</time>
+                </div>
+                <h1 className={styles.headline}>{item.headline}</h1>
+                <LanguageNotice />
+            </header>
+
+            <div className={styles.noteGrid}>
+                <article>
+                    {item.facts && item.facts.length > 0 && (
+                        <section className={styles.facts} aria-labelledby="key-facts">
+                            <h2 id="key-facts" className={styles.factsTitle}>Key facts</h2>
+                            <dl className={styles.factList}>
+                                {item.facts.map((f, i) => (
+                                    <div key={i} className={styles.fact}>
+                                        <dt>{f.label}</dt>
+                                        <dd>{f.value}</dd>
+                                    </div>
+                                ))}
+                            </dl>
+                        </section>
+                    )}
+                    <p className={styles.digest}>{item.digest}</p>
+
+                    <section className={styles.section}>
+                        <h2 className={styles.sectionTitle}>Why it matters</h2>
+                        <p className={styles.body}>{item.why}</p>
+                    </section>
+
+                    {item.background && (
+                        <section className={styles.section}>
+                            <h2 className={styles.sectionTitle}>Background</h2>
+                            <p className={styles.body}>{item.background}</p>
+                        </section>
+                    )}
+
+                    {item.mains.length > 0 && (
+                        <section className={styles.section}>
+                            <h2 className={styles.sectionTitle}>Using it in a Mains answer</h2>
+                            {item.mains.map((m) => (
+                                <div key={m.id} className={styles.angle}>
+                                    <p className={styles.angleLine}>
+                                        {m.no && <span className={styles.angleNo}>{m.no}</span>}
+                                        {m.label}
+                                    </p>
+                                    <ul className={styles.points}>
+                                        {m.points.map((p, i) => <li key={i}>{p}</li>)}
+                                    </ul>
+                                </div>
+                            ))}
+                        </section>
+                    )}
+
+                    {item.mcqs.length > 0 && (
+                        <section className={styles.section}>
+                            <h2 className={styles.sectionTitle}>
+                                {item.mcqs.length === 1 ? 'Practice question' : 'Practice questions'}
+                            </h2>
+                            {item.mcqs.map((q, i) => <Mcq key={i} q={q} n={item.mcqs.length > 1 ? i + 1 : null} />)}
+                        </section>
+                    )}
+                </article>
+
+                <aside className={styles.aside} aria-label="About this note">
+                    {item.tags.length > 0 && (
+                        <div className={styles.asideBlock}>
+                            <h2 className={styles.asideTitle}>Syllabus topics</h2>
+                            <TopicChips tags={item.tags} />
+                        </div>
+                    )}
+                    {item.exams.length > 0 && (
+                        <div className={styles.asideBlock}>
+                            <h2 className={styles.asideTitle}>Useful for</h2>
+                            <p className={styles.body} style={{ fontSize: '0.875rem' }}>
+                                {item.exams.map((e) => EXAM_LABELS[e] ?? e).join(', ')}
+                            </p>
+                        </div>
+                    )}
+                    <div className={styles.asideBlock}>
+                        <h2 className={styles.asideTitle}>{item.sources.length === 1 ? 'Source' : 'Sources'}</h2>
+                        <SourceList sources={[...official, ...others.slice(0, 3)]} />
+                        {others.length > 3 && (
+                            <details className={styles.more}>
+                                <summary className={styles.moreSummary}>{others.length - 3} more sources</summary>
+                                <SourceList sources={others.slice(3)} />
+                            </details>
+                        )}
+                    </div>
+                </aside>
+            </div>
+
+            {(prev || next) && (
+                <nav className={styles.pager} aria-label="More notes from this day">
+                    {prev && (
+                        <Link href={`/current-affairs/${prev.id}`} className={styles.pagerLink}>
+                            <span className={styles.pagerDir}>Previous note</span>
+                            <span className={styles.pagerTitle}>{prev.headline}</span>
+                        </Link>
+                    )}
+                    {next && (
+                        <Link href={`/current-affairs/${next.id}`} className={`${styles.pagerLink} ${styles.pagerNext}`}>
+                            <span className={styles.pagerDir}>Next note</span>
+                            <span className={styles.pagerTitle}>{next.headline}</span>
+                        </Link>
+                    )}
+                </nav>
+            )}
+        </div>
+    );
+}
