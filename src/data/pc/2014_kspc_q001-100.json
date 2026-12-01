@@ -36,7 +36,17 @@
       "Geography & Earth Systems",
       "Physical Geography & Earth Systems (Geomorphology)"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 2,
@@ -75,7 +85,17 @@
       "Geography & Earth Systems",
       "Physical Geography & Earth Systems (Geomorphology)"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 3,
@@ -114,7 +134,29 @@
       "International Relations & Global Institutions",
       "Global Institutions, Agreements & Treaties"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0037",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0044",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.7906",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 4,
@@ -153,7 +195,17 @@
       "Geography & Earth Systems",
       "Economic & Resource Geography"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0059",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 5,
@@ -192,7 +244,17 @@
       "Geography & Earth Systems",
       "Physical Geography & Earth Systems (Geomorphology)"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 6,
@@ -231,7 +293,17 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0143",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 7,
@@ -270,7 +342,23 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0149",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0436",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 8,
@@ -309,7 +397,23 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0141",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0438",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 9,
@@ -348,7 +452,23 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0148",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0439",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 10,
@@ -387,7 +507,17 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0145",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 11,
@@ -426,7 +556,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0003",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 12,
@@ -465,7 +605,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0005",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 13,
@@ -504,7 +654,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0005",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 14,
@@ -543,7 +703,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0007",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 15,
@@ -582,7 +752,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0008",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 16,
@@ -621,7 +801,29 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0026",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0207",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0219",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 17,
@@ -660,7 +862,23 @@
       "Art, Culture & Heritage",
       "Martial Arts, Traditional Sports & Indian Calendar Systems"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0054",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.spc.3006",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 18,
@@ -699,7 +917,35 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0901",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0902",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0903",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 19,
@@ -738,7 +984,23 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0185",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0709",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 20,
@@ -777,7 +1039,17 @@
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0034",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 21,
@@ -816,7 +1088,17 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0137",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 22,
@@ -855,7 +1137,17 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0130",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 23,
@@ -894,7 +1186,23 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0148",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0107",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 24,
@@ -933,7 +1241,29 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0140",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0416",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.cmt.0403",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 25,
@@ -972,7 +1302,23 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0142",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0419",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 26,
@@ -1011,7 +1357,17 @@
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0079",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 27,
@@ -1050,7 +1406,17 @@
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0060",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 28,
@@ -1089,7 +1455,17 @@
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0055",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 29,
@@ -1128,7 +1504,29 @@
       "History",
       "Post-Independence India"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0003",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0119",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.8605",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 30,
@@ -1167,7 +1565,17 @@
       "Indian Polity, Constitution & Governance",
       "Indian Judiciary & Judicial System"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0073",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 31,
@@ -1206,7 +1614,17 @@
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0052",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 32,
@@ -1245,7 +1663,17 @@
       "Indian Polity, Constitution & Governance",
       "Statutory, Regulatory & Quasi-Judicial Bodies"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0111",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 33,
@@ -1284,7 +1712,23 @@
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0054",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0093",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 34,
@@ -1323,7 +1767,23 @@
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0055",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0034",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 35,
@@ -1362,7 +1822,23 @@
       "History",
       "Post-Independence India"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0157",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0055",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 36,
@@ -1401,7 +1877,23 @@
       "Art, Culture & Heritage",
       "Martial Arts, Traditional Sports & Indian Calendar Systems"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0004",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1808",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 37,
@@ -1440,7 +1932,29 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0064",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0913",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 38,
@@ -1479,7 +1993,23 @@
       "Indian Society & Social Justice",
       "Welfare Schemes for Vulnerable Sections"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0027",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.law.8901",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 39,
@@ -1518,7 +2048,17 @@
       "International Relations & Global Institutions",
       "Global Institutions, Agreements & Treaties"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0022",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 40,
@@ -1557,7 +2097,23 @@
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0134",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0058",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 41,
@@ -1596,7 +2152,17 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "Computer Knowledge & Literacy"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0022",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 42,
@@ -1635,7 +2201,23 @@
       "History",
       "Post-Independence India"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0038",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0069",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 43,
@@ -1674,7 +2256,29 @@
       "Science, Technology & Defence",
       "Biotechnology, Health & Life Sciences"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0019",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0081",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5207",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 44,
@@ -1713,7 +2317,29 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0050",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5029",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 45,
@@ -1752,7 +2378,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 46,
@@ -1791,7 +2433,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 47,
@@ -1830,7 +2482,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 48,
@@ -1869,7 +2531,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0015",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 49,
@@ -1908,7 +2580,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 50,
@@ -1947,7 +2635,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 51,
@@ -1986,7 +2684,17 @@
       "Geography & Earth Systems",
       "Economic & Resource Geography"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0040",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 52,
@@ -2025,7 +2733,17 @@
       "Indian Economy & Development",
       "Agriculture, Food Management & Subsidies"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0039",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 53,
@@ -2064,7 +2782,17 @@
       "Indian Society & Social Justice",
       "Population Dynamics & Demographic Issues"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0065",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 54,
@@ -2103,7 +2831,17 @@
       "Geography & Earth Systems",
       "Economic & Resource Geography"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0059",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 55,
@@ -2142,7 +2880,29 @@
       "Geography & Earth Systems",
       "Climatology"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0022",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0017",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2103",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 56,
@@ -2181,7 +2941,17 @@
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0015",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 57,
@@ -2220,7 +2990,17 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "Computer Knowledge & Literacy"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0019",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 58,
@@ -2259,7 +3039,29 @@
       "Art, Culture & Heritage",
       "Art, Architecture & Cultural Heritage of Karnataka"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0065",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0068",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0905",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 59,
@@ -2298,7 +3100,17 @@
       "Geography & Earth Systems",
       "Indian Mapping & Spatial Geography"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0002",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 60,
@@ -2337,7 +3149,17 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 61,
@@ -2376,7 +3198,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0015",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 62,
@@ -2415,7 +3247,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0015",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 63,
@@ -2454,7 +3296,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0036",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 64,
@@ -2493,7 +3345,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0011",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 65,
@@ -2532,7 +3394,17 @@
       "Art, Culture & Heritage",
       "Martial Arts, Traditional Sports & Indian Calendar Systems"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0007",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 66,
@@ -2571,7 +3443,17 @@
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0022",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 67,
@@ -2610,7 +3492,23 @@
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0034",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2209",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 68,
@@ -2649,7 +3547,23 @@
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0034",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0040",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 69,
@@ -2688,7 +3602,17 @@
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0036",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 70,
@@ -2727,7 +3651,23 @@
       "Indian Economy & Development",
       "Macroeconomic Fundamentals & National Income Accounting"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4020",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 71,
@@ -2766,7 +3706,23 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0029",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0054",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 72,
@@ -2805,7 +3761,23 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0040",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0125",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 73,
@@ -2844,7 +3816,35 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0053",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0006",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0101",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0147",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 74,
@@ -2883,7 +3883,23 @@
       "History",
       "Medieval India"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0071",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0213",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 75,
@@ -2922,7 +3938,23 @@
       "History",
       "Medieval India"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0091",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0256",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 76,
@@ -2961,7 +3993,23 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0044",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 77,
@@ -3000,7 +4048,29 @@
       "Art, Culture & Heritage",
       "Indian Literature & Languages"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0036",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0048",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0140",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 78,
@@ -3039,7 +4109,17 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 79,
@@ -3078,7 +4158,17 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0023",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 80,
@@ -3117,7 +4207,23 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0033",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0114",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 81,
@@ -3156,7 +4262,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0005",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 82,
@@ -3195,7 +4311,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0014",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 83,
@@ -3234,7 +4360,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0036",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 84,
@@ -3273,7 +4409,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0019",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 85,
@@ -3312,7 +4458,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0010",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 86,
@@ -3351,7 +4507,23 @@
       "Art, Culture & Heritage",
       "Art, Architecture & Cultural Heritage of Karnataka"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0066",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0025",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 87,
@@ -3390,7 +4562,23 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0202",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0203",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 88,
@@ -3429,7 +4617,29 @@
       "Art, Culture & Heritage",
       "Martial Arts, Traditional Sports & Indian Calendar Systems"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0054",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0985",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0414",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 89,
@@ -3468,7 +4678,29 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0081",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0045",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2432",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 90,
@@ -3507,7 +4739,17 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 91,
@@ -3546,7 +4788,17 @@
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0080",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 92,
@@ -3585,7 +4837,23 @@
       "Environment, Ecology & Disaster Management",
       "Hazard Profiles & Disaster Vulnerability in India"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0032",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0020",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 93,
@@ -3624,7 +4892,23 @@
       "Environment, Ecology & Disaster Management",
       "Environmental Pollution, Waste Management & Remediation"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0018",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0040",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 94,
@@ -3663,7 +4947,29 @@
       "Geography & Earth Systems",
       "Economic & Resource Geography"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0006",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0023",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0036",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 95,
@@ -3702,7 +5008,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0019",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 96,
@@ -3741,7 +5063,17 @@
       "Science, Technology & Defence",
       "Biotechnology, Health & Life Sciences"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0026",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 97,
@@ -3780,7 +5112,23 @@
       "Science, Technology & Defence",
       "Biotechnology, Health & Life Sciences"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0018",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5203",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 98,
@@ -3819,7 +5167,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 99,
@@ -3858,7 +5216,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 100,
@@ -3897,6 +5265,22 @@
       "Geography & Earth Systems",
       "Physical Geography & Earth Systems (Geomorphology)"
     ],
-    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014"
+    "exam_name": "Karnataka State Police Constable (Civil) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0003",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   }
 ]

@@ -38,6 +38,28 @@
       "Malnad",
       "Forest Conservation",
       "Karnataka Environment"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0038",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0069",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -78,6 +100,34 @@
       "Biodiversity, Wildlife Conservation & Protected Areas",
       "Coral Bleaching",
       "Marine Ecology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0029",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2145",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2144",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -119,6 +169,22 @@
       "SC/ST Startups",
       "Karnataka Schemes",
       "Social Justice"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0047",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0078",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -160,6 +226,28 @@
       "Padma Shri",
       "Archaeology",
       "Karnataka Personalities"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0033",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0011",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1904",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -200,6 +288,22 @@
       "Welfare Schemes for Vulnerable Sections",
       "Sanitation Workers",
       "Karnataka Schemes"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0047",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0085",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -240,6 +344,22 @@
       "Environmental Pollution, Waste Management & Remediation",
       "EPA 1986",
       "Waste Management"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0018",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0027",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -281,6 +401,28 @@
       "Maternal Nutrition",
       "Karnataka Schemes",
       "Public Health"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0085",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0028",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.4908",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -321,6 +463,16 @@
       "Biodiversity, Wildlife Conservation & Protected Areas",
       "Biodiversity Conservation",
       "Protected Areas"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -361,6 +513,16 @@
       "General Mental Ability & Logical Reasoning",
       "Seating Arrangement",
       "Analytical Reasoning"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0012",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -401,6 +563,16 @@
       "General Mental Ability & Logical Reasoning",
       "Seating Arrangement",
       "Positions"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0012",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -441,6 +613,16 @@
       "General Mental Ability & Logical Reasoning",
       "Seating Arrangement",
       "Occupation Puzzle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0012",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -481,6 +663,28 @@
       "Environmental Pollution, Waste Management & Remediation",
       "Central Ganga Authority",
       "River Conservation"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0016",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0029",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0007",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -521,6 +725,16 @@
       "Social Sector Development (Health & Education)",
       "Karnataka Education",
       "Child Welfare"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0039",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -561,6 +775,22 @@
       "Governance, Administration & Public Policy in Karnataka",
       "Town Municipal Council",
       "Urban Governance"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0136",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.law.0032",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -602,6 +832,22 @@
       "New Species",
       "Karnataka Biodiversity",
       "Herpetology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0039",
+        "role": "primary",
+        "angle": "species",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -643,6 +889,28 @@
       "Dr Vijaya",
       "Kudi Eseru",
       "Kannada Literature"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0057",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0989",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -683,6 +951,16 @@
       "Welfare Schemes for Vulnerable Sections",
       "Housing Schemes",
       "Karnataka Welfare"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0085",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -724,6 +1002,22 @@
       "Slum Free",
       "Urban Housing",
       "Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0014",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0085",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -765,6 +1059,28 @@
       "KSHIP",
       "Karnataka Highways",
       "Infrastructure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0080",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0066",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4704",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -805,6 +1121,16 @@
       "General Mental Ability & Logical Reasoning",
       "Fact Verification",
       "Logical Deduction"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0020",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -845,6 +1171,16 @@
       "General Mental Ability & Logical Reasoning",
       "Fact Verification",
       "Categorical Logic"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0020",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -885,6 +1221,16 @@
       "General Mental Ability & Logical Reasoning",
       "Fact Verification",
       "Syllogism"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0020",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -925,6 +1271,16 @@
       "General Mental Ability & Logical Reasoning",
       "Fact Verification",
       "Quantifiers"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0020",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -965,6 +1321,16 @@
       "General Mental Ability & Logical Reasoning",
       "Fact Verification",
       "Logic"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0020",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1006,6 +1372,16 @@
       "Citizen Services",
       "Karnataka Governance",
       "E-Governance"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0142",
+        "role": "primary",
+        "angle": "initiative",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1047,6 +1423,28 @@
       "Deforestation",
       "Biodiversity Loss",
       "Ecology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2203",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1088,6 +1486,28 @@
       "Health Insurance",
       "Cooperative Sector",
       "Karnataka Schemes"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0085",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0040",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.4914",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1129,6 +1549,16 @@
       "HS Doreswamy",
       "Freedom Fighter",
       "Karnataka Honours"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0033",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1170,6 +1600,22 @@
       "Kannada Scholar",
       "Save Hampi",
       "Karnataka Heritage"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0062",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1211,6 +1657,16 @@
       "Cilia",
       "Smoking Cessation",
       "Biology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0024",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1252,6 +1708,28 @@
       "PARAM",
       "C-DAC",
       "National Supercomputing Mission"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0049",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3706",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1293,6 +1771,16 @@
       "Chandrashekhar Kambar",
       "Dharwad",
       "Kannada Literature"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1334,6 +1822,34 @@
       "Folk Theatre",
       "Rajyotsava Award",
       "Karnataka Culture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0033",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0064",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2905",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1006",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1375,6 +1891,22 @@
       "Desert Lizards",
       "Adaptations",
       "Ecology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0021",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0005",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1416,6 +1948,16 @@
       "Mountaineering",
       "Sports Karnataka",
       "Adventure Sports"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0032",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1457,6 +1999,16 @@
       "IUCAA",
       "Astronomy",
       "Deep Space"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0036",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1497,6 +2049,22 @@
       "Nuclear Technology & Energy",
       "Uranium Enrichment",
       "Physics"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0046",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5610",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1537,6 +2105,16 @@
       "Reading Comprehension & Interpersonal Skills",
       "Legal Reasoning",
       "Lease Agreement"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0020",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1577,6 +2155,16 @@
       "Reading Comprehension & Interpersonal Skills",
       "Legal Reasoning",
       "Restitution"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0020",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1617,6 +2205,16 @@
       "Reading Comprehension & Interpersonal Skills",
       "Critical Reasoning",
       "Speculation"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0020",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1657,6 +2255,16 @@
       "Reading Comprehension & Interpersonal Skills",
       "Legal Reasoning",
       "Guarantee"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0020",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1697,6 +2305,16 @@
       "Reading Comprehension & Interpersonal Skills",
       "Critical Reasoning",
       "Embellishment"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0020",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1738,6 +2356,16 @@
       "Village Swaraj",
       "Cottage Industry",
       "Modern History"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0029",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1779,6 +2407,16 @@
       "Economic Planning",
       "Industrialisation",
       "Indian Economy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0029",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1820,6 +2458,28 @@
       "Geographical Indications",
       "Intellectual Property",
       "Law"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0044",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0080",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0951",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1861,6 +2521,22 @@
       "UAS Dharwad",
       "Research Institutes",
       "Agriculture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0083",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0078",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1902,6 +2578,28 @@
       "Tur Dal",
       "GI Tag",
       "Karnataka Agriculture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0066",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0080",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0951",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1942,6 +2640,16 @@
       "Defence Technology",
       "DRDO",
       "Air-to-Air Missile"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0039",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1984,6 +2692,16 @@
       "Biome",
       "Ecosystem",
       "Ecology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0002",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2025,6 +2743,22 @@
       "Yelahanka",
       "Bengaluru",
       "Defence Exhibition"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0084",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.6201",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2066,6 +2800,22 @@
       "Eisenia fetida",
       "Earthworms",
       "Organic Agriculture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0070",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2107,6 +2857,22 @@
       "GPS Farming",
       "Remote Sensing",
       "Agriculture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0073",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0033",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2148,6 +2914,28 @@
       "Water Conservation",
       "Check Dams",
       "Karnataka Schemes"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0086",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0040",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4907",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2188,6 +2976,16 @@
       "General Mental Ability & Logical Reasoning",
       "Seating Arrangement",
       "Linear Logic"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0012",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2228,6 +3026,16 @@
       "General Mental Ability & Logical Reasoning",
       "Seating Arrangement",
       "Middle Position"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0012",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2268,6 +3076,16 @@
       "General Mental Ability & Logical Reasoning",
       "Seating Arrangement",
       "Neighbors"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0012",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2309,6 +3127,16 @@
       "Swimming",
       "Sports Karnataka",
       "Olympics"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0032",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2350,6 +3178,16 @@
       "IUCN",
       "Endangered Species",
       "Biodiversity"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2391,6 +3229,22 @@
       "Medicinal Plants",
       "Alkaloids",
       "Pharmacognosy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0071",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2432,6 +3286,16 @@
       "HCF",
       "LCM",
       "Number Theory"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0004",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2473,6 +3337,22 @@
       "Bindhumalini",
       "Nathicharami",
       "Playback Singer"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0014",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1912",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2514,6 +3394,16 @@
       "Milk Composition",
       "Animal Husbandry",
       "Biochemistry"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0072",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2555,6 +3445,16 @@
       "Clocks",
       "Opposite Hands",
       "Angle Problems"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0008",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2596,6 +3496,34 @@
       "Karnataka Tigers",
       "NTCA",
       "Wildlife"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0039",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3603",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.3103",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2636,6 +3564,16 @@
       "Quantitative Aptitude & Basic Numeracy",
       "Speed Time Distance",
       "Arithmetic"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0014",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2675,6 +3613,16 @@
       "General Knowledge (Miscellaneous)",
       "Books & Authors",
       "Kannada Literature"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2716,6 +3664,16 @@
       "Percentages",
       "Weighted Average",
       "Examinations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0008",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2757,6 +3715,22 @@
       "Theatre",
       "Performing Arts",
       "Karnataka Honours"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0033",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0064",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2798,6 +3772,22 @@
       "Hutchinson",
       "Habitat",
       "Ecology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3010",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2839,6 +3829,16 @@
       "Soybean Meal",
       "Feed Technology",
       "Agriculture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0072",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2879,6 +3879,22 @@
       "General Mental Ability & Logical Reasoning",
       "Sequence Puzzles",
       "Number Series"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0013",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.qnt.0019",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2919,6 +3935,22 @@
       "Awards & Honours",
       "Cooperation",
       "Karnataka Honours"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0033",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2905",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2960,6 +3992,22 @@
       "Food Security",
       "Agriculture",
       "Crop Production"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0042",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0059",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3001,6 +4049,16 @@
       "Blood Relations",
       "Family Tree",
       "Occupation Puzzle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0005",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3042,6 +4100,28 @@
       "RDPR",
       "Budget Allocation",
       "State Finances"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0076",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0086",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4903",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3083,6 +4163,22 @@
       "Calcium Loss",
       "Bone Density",
       "Space Medicine"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0024",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0035",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3123,6 +4219,16 @@
       "General Mental Ability & Logical Reasoning",
       "Seating Arrangement",
       "Linear Logic"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0012",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3162,6 +4268,22 @@
       "General Knowledge (Miscellaneous)",
       "Awards & Honours",
       "Karnataka Children"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0012",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0033",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3203,6 +4325,16 @@
       "Pielou Index",
       "Shannon Index",
       "Ecology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3244,6 +4376,16 @@
       "Food Web",
       "Trophic Efficiency",
       "Ecology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3285,6 +4427,16 @@
       "Large Intestine",
       "Human Anatomy",
       "Biology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0024",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3325,6 +4477,16 @@
       "General Mental Ability & Logical Reasoning",
       "Scheduling Puzzles",
       "Timetable Logic"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0013",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3366,6 +4528,22 @@
       "Karnataka Budget 2020",
       "Irrigation",
       "State Budget"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0076",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0040",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3407,6 +4585,16 @@
       "Budget Outlay",
       "Fiscal Aggregates",
       "State Finances"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0076",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3448,6 +4636,16 @@
       "Calcium",
       "Magnesium",
       "Chemistry"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0013",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3489,6 +4687,16 @@
       "Abhinav Lohan",
       "Golf",
       "Karnataka Sports"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0032",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3529,6 +4737,22 @@
       "Quantitative Aptitude & Basic Numeracy",
       "Number Problems",
       "Algebra"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0017",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.qnt.0003",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3569,6 +4793,16 @@
       "Case Studies",
       "Crisis Management",
       "Public Administration"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0030",
+        "role": "primary",
+        "angle": "decision making",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3611,6 +4845,16 @@
       "Immunology",
       "Cytokines",
       "Biology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0027",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3652,6 +4896,16 @@
       "Belagavi",
       "Karnataka Monuments",
       "Postal Heritage"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0034",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3693,6 +4947,28 @@
       "Hallikar",
       "Indigenous Cattle",
       "Karnataka Agriculture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0072",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0086",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.6020",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3734,6 +5010,22 @@
       "Farm Mechanization",
       "Tractor Subsidy",
       "Karnataka Schemes"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0085",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0073",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3775,6 +5067,22 @@
       "Centripetal Force",
       "Mechanics",
       "Physics"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5010",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3816,6 +5124,16 @@
       "Train Problems",
       "Relative Speed",
       "Speed Time Distance"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0014",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3857,6 +5175,22 @@
       "Ballari",
       "Prehistory",
       "Archaeology Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0055",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0181",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3898,6 +5232,28 @@
       "Norman Myers",
       "Endemism",
       "Conservation"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3101",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3104",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3939,6 +5295,16 @@
       "Auxin",
       "Plant Physiology",
       "Botany"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3980,6 +5346,16 @@
       "Percentages",
       "Passing Marks",
       "Arithmetic"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0008",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -4022,6 +5398,28 @@
       "Talwara",
       "Nayaka",
       "Karnataka Tribes"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0031",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.8526",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -4063,6 +5461,28 @@
       "Karnataka Sports",
       "Cash Prize",
       "Sports Awards"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0033",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2907",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   }
 ]

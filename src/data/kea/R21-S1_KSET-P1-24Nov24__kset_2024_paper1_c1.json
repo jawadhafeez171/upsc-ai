@@ -32,7 +32,23 @@
     "option_4_kannada": "ಸಾಲು (4)",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Row (4)\n\nExplanation: In row (4), each figure keeps all the lines of the previous one and adds exactly one more line (horizontal and vertical lines alternately), so the figure becomes steadily more complex. In rows (1)–(3), lines are moved or removed between figures rather than consistently added.\n\nNote: this is a visual item read from a photographed booklet, and row (3) is very similar. The English page for Q1–3 is missing from the scan, so the English text is translated from the Kannada.\n\nOptions 1, 2 and 3 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಸಾಲು (4)\n\nವಿವರಣೆ: ಸಾಲು (4) ರಲ್ಲಿ ಪ್ರತಿಯೊಂದು ಆಕೃತಿ ಹಿಂದಿನ ಎಲ್ಲಾ ರೇಖೆಗಳನ್ನು ಉಳಿಸಿಕೊಂಡು ಒಂದು ಹೊಸ ರೇಖೆಯನ್ನು ಸೇರಿಸಿಕೊಳ್ಳುತ್ತದೆ – ಕ್ರಮೇಣ ಸಂಕೀರ್ಣವಾಗುತ್ತದೆ.\n\nಸೂಚನೆ: ಚಿತ್ರಾಧಾರಿತ ಪ್ರಶ್ನೆ; ಸಾಲು (3) ಸಹ ಹೋಲುತ್ತದೆ – ಉತ್ತರ ಖಚಿತವಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಸಾಲು (4)\n\nವಿವರಣೆ: ಸಾಲು (4) ರಲ್ಲಿ ಪ್ರತಿಯೊಂದು ಆಕೃತಿ ಹಿಂದಿನ ಎಲ್ಲಾ ರೇಖೆಗಳನ್ನು ಉಳಿಸಿಕೊಂಡು ಒಂದು ಹೊಸ ರೇಖೆಯನ್ನು ಸೇರಿಸಿಕೊಳ್ಳುತ್ತದೆ – ಕ್ರಮೇಣ ಸಂಕೀರ್ಣವಾಗುತ್ತದೆ.\n\nಸೂಚನೆ: ಚಿತ್ರಾಧಾರಿತ ಪ್ರಶ್ನೆ; ಸಾಲು (3) ಸಹ ಹೋಲುತ್ತದೆ – ಉತ್ತರ ಖಚಿತವಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0020",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.rsn.0024",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 2,
@@ -67,7 +83,23 @@
     "option_4_kannada": "0",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) 5\n\nExplanation: Divisible by 5 and 12 means divisible by 60, so B = 0 (the number must be even and end in 0 or 5). '40' is divisible by 4. For divisibility by 3: 1+2+3+A+4+0 = 10 + A must be a multiple of 3, so A = 2, 5 or 8. A + B can therefore be 2, 5 or 8; of the options only 5 fits.\n\nOptions 2, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 5\n\nವಿವರಣೆ: 5 ಮತ್ತು 12 ರಿಂದ ಭಾಗವಾಗಲು 60 ರಿಂದ ಭಾಗವಾಗಬೇಕು → B = 0; ಅಂಕಗಳ ಮೊತ್ತ 10 + A ಮೂರರ ಗುಣಕ → A = 2, 5, 8; A + B = 5 ಆಯ್ಕೆಯಲ್ಲಿದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 5\n\nವಿವರಣೆ: 5 ಮತ್ತು 12 ರಿಂದ ಭಾಗವಾಗಲು 60 ರಿಂದ ಭಾಗವಾಗಬೇಕು → B = 0; ಅಂಕಗಳ ಮೊತ್ತ 10 + A ಮೂರರ ಗುಣಕ → A = 2, 5, 8; A + B = 5 ಆಯ್ಕೆಯಲ್ಲಿದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0023",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.qnt.0003",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 3,
@@ -102,7 +134,23 @@
     "option_4_kannada": "4/5 ಕಿ.ಮೀ.",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) 2/5 km\n\nExplanation: The relative speed is 2 km/h, and the gap is 0.1 km, so it is closed in 0.05 h. In that time the thief runs 8 × 0.05 = 0.4 km = 2/5 km.\n\nNote: the Kannada text says the thief 'overtakes' the policeman, but the intended meaning is 'before being caught'.\n\nOptions 2, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 2/5 ಕಿ.ಮೀ.\n\nವಿವರಣೆ: ಸಾಪೇಕ್ಷ ವೇಗ 2 ಕಿ.ಮೀ./ಗಂ; 0.1 ಕಿ.ಮೀ. ಅಂತರ ಮುಚ್ಚಲು 0.05 ಗಂ; ಕಳ್ಳ ಓಡಿದ ದೂರ 8 × 0.05 = 0.4 = 2/5 ಕಿ.ಮೀ.\n\nಸೂಚನೆ: ಕನ್ನಡ ಪ್ರಶ್ನೆಯಲ್ಲಿ 'ಹಿಂದಿಕ್ಕುತ್ತಾನೆ' ಎಂದಿದ್ದರೂ ಅರ್ಥ 'ಹಿಡಿಯುವ ಮೊದಲು'.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 2/5 ಕಿ.ಮೀ.\n\nವಿವರಣೆ: ಸಾಪೇಕ್ಷ ವೇಗ 2 ಕಿ.ಮೀ./ಗಂ; 0.1 ಕಿ.ಮೀ. ಅಂತರ ಮುಚ್ಚಲು 0.05 ಗಂ; ಕಳ್ಳ ಓಡಿದ ದೂರ 8 × 0.05 = 0.4 = 2/5 ಕಿ.ಮೀ.\n\nಸೂಚನೆ: ಕನ್ನಡ ಪ್ರಶ್ನೆಯಲ್ಲಿ 'ಹಿಂದಿಕ್ಕುತ್ತಾನೆ' ಎಂದಿದ್ದರೂ ಅರ್ಥ 'ಹಿಡಿಯುವ ಮೊದಲು'.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0023",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.qnt.0014",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 4,
@@ -137,7 +185,23 @@
     "option_4_kannada": "3 3/7 ದಿನಗಳು",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) 3 3/7 days\n\nExplanation: Together they do 1/24 + 1/6 + 1/12 = (1 + 4 + 2)/24 = 7/24 of the work per day, so the work takes 24/7 = 3 3/7 days.\n\nOptions 1, 2 and 3 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) 3 3/7 ದಿನಗಳು\n\nವಿವರಣೆ: 1/24 + 1/6 + 1/12 = 7/24; ಒಟ್ಟು ದಿನಗಳು 24/7 = 3 3/7.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) 3 3/7 ದಿನಗಳು\n\nವಿವರಣೆ: 1/24 + 1/6 + 1/12 = 7/24; ಒಟ್ಟು ದಿನಗಳು 24/7 = 3 3/7.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0023",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.qnt.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 5,
@@ -172,7 +236,23 @@
     "option_4_kannada": "S ಮತ್ತು T G1 ಗುಂಪಿನಲ್ಲಿದೆ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) U, V, P and T are in the group G2\n\nExplanation: With Q in G1, V must be in G2 (ii), and then R must be in G1 (ii). U cannot be with W, so U is in G2 (iv). G1 now has W, Q and R, leaving one place, so the pair P–T must go to G2. G2 is then U, V, P, T, and S completes G1. Condition (iii) is satisfied because U is not with R and S.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) U, V, P ಮತ್ತು T G2 ಗುಂಪಿನಲ್ಲಿದೆ\n\nವಿವರಣೆ: Q G1 ರಲ್ಲಿರುವುದರಿಂದ V G2; ಆದ್ದರಿಂದ R G1; U, W ಜೊತೆ ಇರದು → U G2; G1 ರಲ್ಲಿ ಒಂದೇ ಸ್ಥಳ ಉಳಿದಿರುವುದರಿಂದ P–T ಜೋಡಿ G2; G2 = U, V, P, T; S G1.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) U, V, P ಮತ್ತು T G2 ಗುಂಪಿನಲ್ಲಿದೆ\n\nವಿವರಣೆ: Q G1 ರಲ್ಲಿರುವುದರಿಂದ V G2; ಆದ್ದರಿಂದ R G1; U, W ಜೊತೆ ಇರದು → U G2; G1 ರಲ್ಲಿ ಒಂದೇ ಸ್ಥಳ ಉಳಿದಿರುವುದರಿಂದ P–T ಜೋಡಿ G2; G2 = U, V, P, T; S G1.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0020",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.rsn.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 6,
@@ -207,7 +287,23 @@
     "option_4_kannada": "ಎಲ್ಲಾ ತೀರ್ಮಾನಗಳೂ ಸರಿಯಾಗಿವೆ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) None of the conclusions follow\n\nExplanation: Two 'some' statements sharing the middle term 'round' give no definite conclusion. Conclusions III and IV introduce terms (rectangular, flat) that are not in the premises.\n\nOptions 1, 2 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಯಾವ ತೀರ್ಮಾನವೂ ಸರಿಯಿಲ್ಲ\n\nವಿವರಣೆ: ಎರಡು 'ಹಲವು' ಹೇಳಿಕೆಗಳಿಂದ ಖಚಿತ ತೀರ್ಮಾನ ಸಾಧ್ಯವಿಲ್ಲ; III, IV ಹೇಳಿಕೆಗಳಲ್ಲಿ ಇಲ್ಲದ ವಿಷಯಗಳು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಯಾವ ತೀರ್ಮಾನವೂ ಸರಿಯಿಲ್ಲ\n\nವಿವರಣೆ: ಎರಡು 'ಹಲವು' ಹೇಳಿಕೆಗಳಿಂದ ಖಚಿತ ತೀರ್ಮಾನ ಸಾಧ್ಯವಿಲ್ಲ; III, IV ಹೇಳಿಕೆಗಳಲ್ಲಿ ಇಲ್ಲದ ವಿಷಯಗಳು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0022",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.rsn.0014",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 7,
@@ -242,7 +338,23 @@
     "option_4_kannada": "ಉತ್ತರಕ್ಕೆ 30 ಮೀಟರ್",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) 20 meters to the south\n\nExplanation: He goes 30 m north, 30 m east, 50 m south and 30 m west. The east–west moves cancel, leaving 50 − 30 = 20 m to the south.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ದಕ್ಷಿಣಕ್ಕೆ 20 ಮೀಟರ್\n\nವಿವರಣೆ: ಉತ್ತರ 30, ಪೂರ್ವ 30, ದಕ್ಷಿಣ 50, ಪಶ್ಚಿಮ 30 → ನಿವ್ವಳ ದಕ್ಷಿಣಕ್ಕೆ 20 ಮೀ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ದಕ್ಷಿಣಕ್ಕೆ 20 ಮೀಟರ್\n\nವಿವರಣೆ: ಉತ್ತರ 30, ಪೂರ್ವ 30, ದಕ್ಷಿಣ 50, ಪಶ್ಚಿಮ 30 → ನಿವ್ವಳ ದಕ್ಷಿಣಕ್ಕೆ 20 ಮೀ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0020",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.rsn.0006",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 8,
@@ -277,7 +389,23 @@
     "option_4_kannada": "ಮೇಲಿನ ಎಲ್ಲ ಮೂರನ್ನೂ ಅನುಸರಿಸುವುದು",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Only I and II follow\n\nExplanation: Both I (awareness) and II (incentives) aim directly at increasing the number of donors, which addresses the shortfall. Private blood banks (III) do not by themselves increase the amount of blood donated.\n\nNote: course-of-action items are subjective. Paying donors conflicts with India's policy of voluntary, non-remunerated blood donation, so 'Only I' would also be defensible, but that is not an option.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಕೇವಲ I ಮತ್ತು II ನ್ನು ಅನುಸರಿಸುವುದು\n\nವಿವರಣೆ: I (ಅರಿವು) ಮತ್ತು II (ಪ್ರೋತ್ಸಾಹ) ನೇರವಾಗಿ ರಕ್ತದಾನಿಗಳನ್ನು ಹೆಚ್ಚಿಸುತ್ತವೆ; ಖಾಸಗಿ ರಕ್ತನಿಧಿಗಳು (III) ರಕ್ತದ ಲಭ್ಯತೆ ಹೆಚ್ಚಿಸುವುದಿಲ್ಲ.\n\nಸೂಚನೆ: ರಕ್ತದಾನಕ್ಕೆ ಹಣ ನೀಡುವುದು ಸ್ವಯಂಪ್ರೇರಿತ ರಕ್ತದಾನ ನೀತಿಗೆ ವಿರುದ್ಧವಾದ್ದರಿಂದ ಉತ್ತರ ಚರ್ಚಾಸ್ಪದ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಕೇವಲ I ಮತ್ತು II ನ್ನು ಅನುಸರಿಸುವುದು\n\nವಿವರಣೆ: I (ಅರಿವು) ಮತ್ತು II (ಪ್ರೋತ್ಸಾಹ) ನೇರವಾಗಿ ರಕ್ತದಾನಿಗಳನ್ನು ಹೆಚ್ಚಿಸುತ್ತವೆ; ಖಾಸಗಿ ರಕ್ತನಿಧಿಗಳು (III) ರಕ್ತದ ಲಭ್ಯತೆ ಹೆಚ್ಚಿಸುವುದಿಲ್ಲ.\n\nಸೂಚನೆ: ರಕ್ತದಾನಕ್ಕೆ ಹಣ ನೀಡುವುದು ಸ್ವಯಂಪ್ರೇರಿತ ರಕ್ತದಾನ ನೀತಿಗೆ ವಿರುದ್ಧವಾದ್ದರಿಂದ ಉತ್ತರ ಚರ್ಚಾಸ್ಪದ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0023",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.qnt.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 9,
@@ -312,7 +440,23 @@
     "option_4_kannada": "44",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) 48\n\nExplanation: 19x + 4 = 3(5x + 4) gives 4x = 8, so x = 2. The ages are 38 and 10, which sum to 48.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 48\n\nವಿವರಣೆ: 19x + 4 = 3(5x + 4) → x = 2; 38 + 10 = 48.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 48\n\nವಿವರಣೆ: 19x + 4 = 3(5x + 4) → x = 2; 38 + 10 = 48.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0023",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.qnt.0010",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 10,
@@ -347,7 +491,23 @@
     "option_4_kannada": "3 ∧ 4 > 5 + 8 ∧ 6 ∧ 4",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) 8 < 2 ∧ 6 + 5 ∨ 2 ∧ 6\n\nExplanation: Option 1 decodes to 8 + 2 − 6 = 5 × 2 − 6, i.e. 4 = 4, which is true. Option 2 gives 8 = 28, option 3 gives 4.33 = −66, and option 4 gives 2.2 = −2; none of these is true.\n\nOptions 2, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 8 < 2 ∧ 6 + 5 ∨ 2 ∧ 6\n\nವಿವರಣೆ: ಆಯ್ಕೆ 1: 8 + 2 − 6 = 5 × 2 − 6 → 4 = 4 (ಸರಿ); ಉಳಿದವು ತಪ್ಪು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 8 < 2 ∧ 6 + 5 ∨ 2 ∧ 6\n\nವಿವರಣೆ: ಆಯ್ಕೆ 1: 8 + 2 − 6 = 5 × 2 − 6 → 4 = 4 (ಸರಿ); ಉಳಿದವು ತಪ್ಪು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0020",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.rsn.0009",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 11,
@@ -382,7 +542,23 @@
     "option_4_kannada": "ಕ್ವಿಕ್ ರಿಯಾಕ್ಷನ್ ಕೋಡ್",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Quick Response Code\n\nExplanation: QR stands for Quick Response code, a 2-D barcode invented by Denso Wave (1994).\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಕ್ವಿಕ್ ರಿಸ್ಪೋನ್ಸ್ ಕೋಡ್\n\nವಿವರಣೆ: QR = Quick Response (ಕ್ವಿಕ್ ರಿಸ್ಪಾನ್ಸ್) ಕೋಡ್.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಕ್ವಿಕ್ ರಿಸ್ಪೋನ್ಸ್ ಕೋಡ್\n\nವಿವರಣೆ: QR = Quick Response (ಕ್ವಿಕ್ ರಿಸ್ಪಾನ್ಸ್) ಕೋಡ್.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0025",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 12,
@@ -417,7 +593,23 @@
     "option_4_kannada": "648",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) 864\n\nExplanation: (11% + 13%) × 3600 = 24% × 3600 = 864.\n\nOptions 1, 2 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) 864\n\nವಿವರಣೆ: (11% + 13%) × 3600 = 864.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) 864\n\nವಿವರಣೆ: (11% + 13%) × 3600 = 864.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0023",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.qnt.0040",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 13,
@@ -452,7 +644,23 @@
     "option_4_kannada": "P{ಹೆಡ್} = 2/3, P{ಟೇಲ್} = 1/3",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) P{head} = 2/3, P{tail} = 1/3\n\nExplanation: If P(T) = p, then P(H) = 2p, and 3p = 1 gives p = 1/3. So P(H) = 2/3 and P(T) = 1/3.\n\nOptions 1, 2 and 3 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) P{ಹೆಡ್} = 2/3, P{ಟೇಲ್} = 1/3\n\nವಿವರಣೆ: P(T) = p, P(H) = 2p, 3p = 1 → P(H) = 2/3, P(T) = 1/3.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) P{ಹೆಡ್} = 2/3, P{ಟೇಲ್} = 1/3\n\nವಿವರಣೆ: P(T) = p, P(H) = 2p, 3p = 1 → P(H) = 2/3, P(T) = 1/3.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0023",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.qnt.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 14,
@@ -487,7 +695,23 @@
     "option_4_kannada": "e",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) f\n\nExplanation: Region f lies in B ∩ C but outside A: graduates who are government employees but not clerks.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) f\n\nವಿವರಣೆ: f – B ಮತ್ತು C ಗಳಲ್ಲಿದ್ದು A ಯಲ್ಲಿಲ್ಲದ ಭಾಗ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) f\n\nವಿವರಣೆ: f – B ಮತ್ತು C ಗಳಲ್ಲಿದ್ದು A ಯಲ್ಲಿಲ್ಲದ ಭಾಗ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0022",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.rsn.0015",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 15,
@@ -522,7 +746,23 @@
     "option_4_kannada": "B",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) A\n\nExplanation: E is B's daughter and D is E's sister, so D is also B's child. A is B's brother, so A is D's uncle.\n\nOptions 2, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) A\n\nವಿವರಣೆ: D, B ಯ ಮಗಳು; A, B ಯ ಸಹೋದರ – ಆದ್ದರಿಂದ A, D ಯ ಚಿಕ್ಕಪ್ಪ/ದೊಡ್ಡಪ್ಪ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) A\n\nವಿವರಣೆ: D, B ಯ ಮಗಳು; A, B ಯ ಸಹೋದರ – ಆದ್ದರಿಂದ A, D ಯ ಚಿಕ್ಕಪ್ಪ/ದೊಡ್ಡಪ್ಪ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0020",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.rsn.0005",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 16,
@@ -557,7 +797,23 @@
     "option_4_kannada": "ಇಮೇಲ್ ಮೂಲಕ ಸಂವಹನ ಮಾಡುವ ಬಳಕೆದಾರರು ಒಂದೇ ಸಮಯದಲ್ಲಿ ಲಭ್ಯವಿರುವ ಅಗತ್ಯವಿಲ್ಲ.",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Can send only text documents through email\n\nExplanation: Email can carry attachments of any kind (images, audio, video, PDFs), not only text.\n\nOptions 2, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಇಮೇಲ್ ಮೂಲಕ ಪಠ್ಯ ದಾಖಲೆಗಳನ್ನು ಮಾತ್ರ ಕಳುಹಿಸಬಹುದು.\n\nವಿವರಣೆ: ಇಮೇಲ್ ಮೂಲಕ ಚಿತ್ರ, ಧ್ವನಿ, ವಿಡಿಯೋ ಮುಂತಾದ ಯಾವುದೇ ಲಗತ್ತುಗಳನ್ನು ಕಳುಹಿಸಬಹುದು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಇಮೇಲ್ ಮೂಲಕ ಪಠ್ಯ ದಾಖಲೆಗಳನ್ನು ಮಾತ್ರ ಕಳುಹಿಸಬಹುದು.\n\nವಿವರಣೆ: ಇಮೇಲ್ ಮೂಲಕ ಚಿತ್ರ, ಧ್ವನಿ, ವಿಡಿಯೋ ಮುಂತಾದ ಯಾವುದೇ ಲಗತ್ತುಗಳನ್ನು ಕಳುಹಿಸಬಹುದು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0025",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 17,
@@ -594,7 +850,23 @@
     "option_4_kannada": "a - iii, b - i, c - iv, d - ii",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a-iii, b-i, c-iv, d-ii\n\nExplanation: Web pages use HTTP; voice calls use VoIP; video conferencing typically runs over UDP (real-time streams); and multimedia messaging uses MMS.\n\nOptions 1, 2 and 3 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - iii, b - i, c - iv, d - ii\n\nವಿವರಣೆ: ವೆಬ್ ಪುಟ – HTTP; ಧ್ವನಿ ಕರೆ – VoIP; ವಿಡಿಯೋ ಕಾನ್ಫರೆನ್ಸ್ – UDP; ಸಂದೇಶ – MMS.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - iii, b - i, c - iv, d - ii\n\nವಿವರಣೆ: ವೆಬ್ ಪುಟ – HTTP; ಧ್ವನಿ ಕರೆ – VoIP; ವಿಡಿಯೋ ಕಾನ್ಫರೆನ್ಸ್ – UDP; ಸಂದೇಶ – MMS.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0025",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 18,
@@ -629,7 +901,23 @@
     "option_4_kannada": "ಶೋಧಸಿಂಧು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Swayam Prabha\n\nExplanation: SWAYAM PRABHA is a group of free-to-air DTH educational channels broadcasting 24×7 via GSAT.\n\nOptions 1, 2 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಸ್ವಯಂ ಪ್ರಭಾ\n\nವಿವರಣೆ: ಸ್ವಯಂ ಪ್ರಭಾ – 24×7 ಶೈಕ್ಷಣಿಕ DTH ಚಾನೆಲ್‌ಗಳ ಗುಂಪು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಸ್ವಯಂ ಪ್ರಭಾ\n\nವಿವರಣೆ: ಸ್ವಯಂ ಪ್ರಭಾ – 24×7 ಶೈಕ್ಷಣಿಕ DTH ಚಾನೆಲ್‌ಗಳ ಗುಂಪು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0025",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "tch.edp.0015",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 19,
@@ -664,7 +952,23 @@
     "option_4_kannada": "ಎಫ್.ಟಿ.ಪಿ. ಸರ್ವರ್",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Proxy Server\n\nExplanation: A proxy server sits between the client and websites, forwarding and redirecting requests.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಪ್ರಾಕ್ಸಿ ಸರ್ವರ್\n\nವಿವರಣೆ: ಪ್ರಾಕ್ಸಿ ಸರ್ವರ್ ಕ್ಲೈಂಟ್ ಮತ್ತು ವೆಬ್‌ಸೈಟ್ ನಡುವೆ ವಿನಂತಿಗಳನ್ನು ಮರುನಿರ್ದೇಶಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಪ್ರಾಕ್ಸಿ ಸರ್ವರ್\n\nವಿವರಣೆ: ಪ್ರಾಕ್ಸಿ ಸರ್ವರ್ ಕ್ಲೈಂಟ್ ಮತ್ತು ವೆಬ್‌ಸೈಟ್ ನಡುವೆ ವಿನಂತಿಗಳನ್ನು ಮರುನಿರ್ದೇಶಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0025",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 20,
@@ -699,7 +1003,23 @@
     "option_4_kannada": "ನ್ಯಾಷನಲ್ ಅಕಾಡೆಮಿಕ್ ಡೆಪಾಸಿಟರಿ (ಎನ್.ಎ.ಡಿ.)",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) National Academic Depository (NAD)\n\nExplanation: The National Academic Depository (NAD, now under DigiLocker) is a 24×7 online store of academic awards.\n\nOptions 1, 2 and 3 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ನ್ಯಾಷನಲ್ ಅಕಾಡೆಮಿಕ್ ಡೆಪಾಸಿಟರಿ (ಎನ್.ಎ.ಡಿ.)\n\nವಿವರಣೆ: ನ್ಯಾಷನಲ್ ಅಕಾಡೆಮಿಕ್ ಡೆಪಾಸಿಟರಿ – ಶೈಕ್ಷಣಿಕ ಪ್ರಮಾಣಪತ್ರಗಳ ಆನ್‌ಲೈನ್ ಸಂಗ್ರಹ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ನ್ಯಾಷನಲ್ ಅಕಾಡೆಮಿಕ್ ಡೆಪಾಸಿಟರಿ (ಎನ್.ಎ.ಡಿ.)\n\nವಿವರಣೆ: ನ್ಯಾಷನಲ್ ಅಕಾಡೆಮಿಕ್ ಡೆಪಾಸಿಟರಿ – ಶೈಕ್ಷಣಿಕ ಪ್ರಮಾಣಪತ್ರಗಳ ಆನ್‌ಲೈನ್ ಸಂಗ್ರಹ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0025",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0129",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 21,
@@ -734,7 +1054,23 @@
     "option_4_kannada": "ವಾಯು ಮಾಲಿನ್ಯ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Water Pollution\n\nExplanation: Biochemical Oxygen Demand measures organic pollution in water.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಜಲ ಮಾಲಿನ್ಯ\n\nವಿವರಣೆ: BOD – ನೀರಿನ ಜೈವಿಕ ಮಾಲಿನ್ಯದ ಅಳತೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಜಲ ಮಾಲಿನ್ಯ\n\nವಿವರಣೆ: BOD – ನೀರಿನ ಜೈವಿಕ ಮಾಲಿನ್ಯದ ಅಳತೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0027",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 22,
@@ -769,7 +1105,23 @@
     "option_4_kannada": "ಹೇಳಿಕೆ A ಅಥವಾ B ಎರಡು ಸರಿಯಿಲ್ಲ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Neither statement A nor statement B is correct\n\nExplanation: In many aquatic systems the pyramid of biomass is inverted, because the phytoplankton biomass is smaller than that of the zooplankton it supports; the upright form is the norm on land. Biological magnification is explained by the accumulation of non-degradable toxins along the food chain, not by the energy pyramid.\n\nNote: the statement may be a misprint of the standard UGC-NET item ('may assume inverted'), in which case A would be correct. This answer is low-confidence.\n\nOptions 1, 2 and 3 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೇಳಿಕೆ A ಅಥವಾ B ಎರಡು ಸರಿಯಿಲ್ಲ\n\nವಿವರಣೆ: ಅನೇಕ ಜಲಚರ ವ್ಯವಸ್ಥೆಗಳಲ್ಲಿ ಜೈವಿಕರಾಶಿ ಪಿರಮಿಡ್ ತಲೆಕೆಳಗಾಗಿರುತ್ತದೆ; ಜೈವಿಕ ವರ್ಧನೆ ಆಹಾರ ಸರಪಳಿಯಲ್ಲಿ ವಿಷಗಳ ಸಂಚಯದಿಂದ, ಶಕ್ತಿ ಪಿರಮಿಡ್‌ನಿಂದಲ್ಲ.\n\nಸೂಚನೆ: ಹೇಳಿಕೆ A ಮುದ್ರಣದೋಷವಿರಬಹುದು ('inverted' ಬದಲು 'upright'); ಉತ್ತರ ಖಚಿತವಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೇಳಿಕೆ A ಅಥವಾ B ಎರಡು ಸರಿಯಿಲ್ಲ\n\nವಿವರಣೆ: ಅನೇಕ ಜಲಚರ ವ್ಯವಸ್ಥೆಗಳಲ್ಲಿ ಜೈವಿಕರಾಶಿ ಪಿರಮಿಡ್ ತಲೆಕೆಳಗಾಗಿರುತ್ತದೆ; ಜೈವಿಕ ವರ್ಧನೆ ಆಹಾರ ಸರಪಳಿಯಲ್ಲಿ ವಿಷಗಳ ಸಂಚಯದಿಂದ, ಶಕ್ತಿ ಪಿರಮಿಡ್‌ನಿಂದಲ್ಲ.\n\nಸೂಚನೆ: ಹೇಳಿಕೆ A ಮುದ್ರಣದೋಷವಿರಬಹುದು ('inverted' ಬದಲು 'upright'); ಉತ್ತರ ಖಚಿತವಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0027",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0003",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 23,
@@ -804,7 +1156,23 @@
     "option_4_kannada": "a, c ಮತ್ತು d ಮಾತ್ರ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a, b, c, d and e\n\nExplanation: Benzene is released by vehicle exhaust, cigarette smoke and wood burning, and it is emitted indoors from varnishes, paints and polyurethane/foam products. All five are sources.\n\nOptions 1, 2 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a, b, c, d ಮತ್ತು e\n\nವಿವರಣೆ: ವಾಹನ ನಿಷ್ಕಾಸ, ತಂಬಾಕಿನ ಹೊಗೆ, ಮರ ಸುಡುವಿಕೆ, ವಾರ್ನಿಷ್, ಪಾಲಿಯುರೆಥೇನ್ – ಎಲ್ಲವೂ ಬೆಂಜೀನ್‌ನ ಮೂಲಗಳು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a, b, c, d ಮತ್ತು e\n\nವಿವರಣೆ: ವಾಹನ ನಿಷ್ಕಾಸ, ತಂಬಾಕಿನ ಹೊಗೆ, ಮರ ಸುಡುವಿಕೆ, ವಾರ್ನಿಷ್, ಪಾಲಿಯುರೆಥೇನ್ – ಎಲ್ಲವೂ ಬೆಂಜೀನ್‌ನ ಮೂಲಗಳು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0027",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0015",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 24,
@@ -840,7 +1208,35 @@
     "option_4_kannada": "a - iii, b - iv, c - i, d - ii",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a-iii, b-iv, c-i, d-ii\n\nExplanation: Montreal → phasing out ODS; Paris → (I)NDCs; Kyoto → emissions trading (a flexibility mechanism); Climate Action → by elimination, integrated water resource management.\n\nOptions 1, 2 and 3 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - iii, b - iv, c - i, d - ii\n\nವಿವರಣೆ: ಮಾಂಟ್ರಿಯಲ್ – ಓಝೋನ್ ಸವಕಳಿ ವಸ್ತುಗಳ ನಿಷೇಧ; ಪ್ಯಾರಿಸ್ – INDC; ಕ್ಯೋಟೋ – ಹೊರಸೂಸುವಿಕೆ ವ್ಯಾಪಾರ; ಕ್ಲೈಮೇಟ್ ಆಕ್ಷನ್ – ಉಳಿದ ಜಲಸಂಪನ್ಮೂಲ ನಿರ್ವಹಣೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - iii, b - iv, c - i, d - ii\n\nವಿವರಣೆ: ಮಾಂಟ್ರಿಯಲ್ – ಓಝೋನ್ ಸವಕಳಿ ವಸ್ತುಗಳ ನಿಷೇಧ; ಪ್ಯಾರಿಸ್ – INDC; ಕ್ಯೋಟೋ – ಹೊರಸೂಸುವಿಕೆ ವ್ಯಾಪಾರ; ಕ್ಲೈಮೇಟ್ ಆಕ್ಷನ್ – ಉಳಿದ ಜಲಸಂಪನ್ಮೂಲ ನಿರ್ವಹಣೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0027",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0030",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0023",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 25,
@@ -875,7 +1271,23 @@
     "option_4_kannada": "ವಿದ್ಯುತ್ ಸ್ಥಾವರಗಳು - ಉಷ್ಣ ಮಾಲಿನ್ಯ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Land Erosion – Radioactive material decay\n\nExplanation: Land erosion produces sediment pollution; it has nothing to do with radioactive decay.\n\nOptions 1, 2 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಭೂ ಸವಕಳಿ - ವಿಕಿರಣಶೀಲ ವಸ್ತುವಿನ ಕೊಳೆತ\n\nವಿವರಣೆ: ಭೂಸವಕಳಿಯಿಂದ ಹೂಳು ಮಾಲಿನ್ಯ; ವಿಕಿರಣಶೀಲ ಕೊಳೆತಕ್ಕೆ ಸಂಬಂಧವಿಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಭೂ ಸವಕಳಿ - ವಿಕಿರಣಶೀಲ ವಸ್ತುವಿನ ಕೊಳೆತ\n\nವಿವರಣೆ: ಭೂಸವಕಳಿಯಿಂದ ಹೂಳು ಮಾಲಿನ್ಯ; ವಿಕಿರಣಶೀಲ ಕೊಳೆತಕ್ಕೆ ಸಂಬಂಧವಿಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0027",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 26,
@@ -910,7 +1322,17 @@
     "option_4_kannada": "ಅದರ ವಾರ್ಷಿಕ ಆದಾಯ ಮತ್ತು ಲಾಭ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Their teaching, research and outreach performance\n\nExplanation: NIRF parameters are Teaching-Learning & Resources, Research & Professional Practice, Graduation Outcomes, Outreach & Inclusivity, and Perception.\n\nOptions 1, 2 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಅಲ್ಲಿನ ಬೋಧನೆ, ಸಂಶೋಧನೆ ಮತ್ತು ವಿಸ್ತರಣೆ ಚಟುವಟಿಕೆಗಳ ಕಾರ್ಯಕ್ಷಮತೆ\n\nವಿವರಣೆ: NIRF ನಿಯತಾಂಕಗಳು – ಬೋಧನೆ-ಕಲಿಕೆ ಮತ್ತು ಸಂಪನ್ಮೂಲ, ಸಂಶೋಧನೆ, ಪದವಿ ಫಲಿತಾಂಶ, ವಿಸ್ತರಣೆ ಮತ್ತು ಒಳಗೊಳ್ಳುವಿಕೆ, ಗ್ರಹಿಕೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಅಲ್ಲಿನ ಬೋಧನೆ, ಸಂಶೋಧನೆ ಮತ್ತು ವಿಸ್ತರಣೆ ಚಟುವಟಿಕೆಗಳ ಕಾರ್ಯಕ್ಷಮತೆ\n\nವಿವರಣೆ: NIRF ನಿಯತಾಂಕಗಳು – ಬೋಧನೆ-ಕಲಿಕೆ ಮತ್ತು ಸಂಪನ್ಮೂಲ, ಸಂಶೋಧನೆ, ಪದವಿ ಫಲಿತಾಂಶ, ವಿಸ್ತರಣೆ ಮತ್ತು ಒಳಗೊಳ್ಳುವಿಕೆ, ಗ್ರಹಿಕೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.edp.0012",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 27,
@@ -946,7 +1368,23 @@
     "option_4_kannada": "a - iii, b - i, c - iv, d - ii",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a-iv, b-iii, c-ii, d-i\n\nExplanation: The National Knowledge Commission (2005–09) recommended creating 1,500 universities. The Yashpal Committee recommended a single apex regulator (NCHER). The T. S. R. Subramanian Committee (NEP draft, 2016) stressed vocational education and skills. NIRF is the ranking framework.\n\nOptions 1, 2 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a - iv, b - iii, c - ii, d - i\n\nವಿವರಣೆ: ರಾಷ್ಟ್ರೀಯ ಜ್ಞಾನ ಆಯೋಗ – ವಿಶ್ವವಿದ್ಯಾಲಯಗಳ ಸ್ಥಾಪನೆ; ಯಶ್‌ಪಾಲ್ – ಏಕ ಅತ್ಯುನ್ನತ ನಿಯಂತ್ರಕ; ಸುಬ್ರಹ್ಮಣಿಯನ್ – ವೃತ್ತಿಪರ ಶಿಕ್ಷಣ; NIRF – ಶ್ರೇಯಾಂಕ ವ್ಯವಸ್ಥೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a - iv, b - iii, c - ii, d - i\n\nವಿವರಣೆ: ರಾಷ್ಟ್ರೀಯ ಜ್ಞಾನ ಆಯೋಗ – ವಿಶ್ವವಿದ್ಯಾಲಯಗಳ ಸ್ಥಾಪನೆ; ಯಶ್‌ಪಾಲ್ – ಏಕ ಅತ್ಯುನ್ನತ ನಿಯಂತ್ರಕ; ಸುಬ್ರಹ್ಮಣಿಯನ್ – ವೃತ್ತಿಪರ ಶಿಕ್ಷಣ; NIRF – ಶ್ರೇಯಾಂಕ ವ್ಯವಸ್ಥೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.edp.0014",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "tch.edp.0006",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 28,
@@ -980,7 +1418,23 @@
     "option_4_kannada": "ಆರ್ಥಿಕ ಸುಸ್ಥಿರತೆ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Technological Sustainability\n\nExplanation: Gender equality is SDG 5, and the SDGs rest on the environmental, economic and social pillars of sustainability. 'Technological sustainability' is not an SDG.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ತಂತ್ರಜ್ಞಾನ ಸುಸ್ಥಿರತೆ\n\nವಿವರಣೆ: ಲಿಂಗ ಸಮಾನತೆ SDG 5; ಪರಿಸರ, ಆರ್ಥಿಕ, ಸಾಮಾಜಿಕ ಸುಸ್ಥಿರತೆ SDG ಗಳ ಆಧಾರ; 'ತಂತ್ರಜ್ಞಾನ ಸುಸ್ಥಿರತೆ' SDG ಅಲ್ಲ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ತಂತ್ರಜ್ಞಾನ ಸುಸ್ಥಿರತೆ\n\nವಿವರಣೆ: ಲಿಂಗ ಸಮಾನತೆ SDG 5; ಪರಿಸರ, ಆರ್ಥಿಕ, ಸಾಮಾಜಿಕ ಸುಸ್ಥಿರತೆ SDG ಗಳ ಆಧಾರ; 'ತಂತ್ರಜ್ಞಾನ ಸುಸ್ಥಿರತೆ' SDG ಅಲ್ಲ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0027",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0030",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 29,
@@ -1015,7 +1469,17 @@
     "option_4_kannada": "ವರ್ಧಮಾನ ಮಹಾವೀರ ಮುಕ್ತ ವಿಶ್ವವಿದ್ಯಾಲಯ (VMOU), ಕೋಟಾ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Dr. B.R. Ambedkar Open University (BRAOU), Hyderabad\n\nExplanation: BRAOU (then Andhra Pradesh Open University) was established in 1982, before IGNOU (1985).\n\nOptions 2, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಡಾ|| ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಮುಕ್ತ ವಿಶ್ವವಿದ್ಯಾಲಯ (BRAOU), ಹೈದರಾಬಾದ್\n\nವಿವರಣೆ: BRAOU 1982ರಲ್ಲಿ ಸ್ಥಾಪನೆ – IGNOU (1985) ಗಿಂತ ಮೊದಲು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಡಾ|| ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಮುಕ್ತ ವಿಶ್ವವಿದ್ಯಾಲಯ (BRAOU), ಹೈದರಾಬಾದ್\n\nವಿವರಣೆ: BRAOU 1982ರಲ್ಲಿ ಸ್ಥಾಪನೆ – IGNOU (1985) ಗಿಂತ ಮೊದಲು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.edp.0015",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 30,
@@ -1050,7 +1514,17 @@
     "option_4_kannada": "ಸಂಸ್ಥೆಯು ಒದಗಿಸುವ ತಾಂತ್ರಿಕ ಕಾರ್ಯಕ್ರಮಗಳು",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Technical programmes offered by an institution\n\nExplanation: NBA accredits programmes (e.g. B.Tech, MBA programmes), not whole institutions. NAAC accredits institutions.\n\nOptions 1, 2 and 3 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಸಂಸ್ಥೆಯು ಒದಗಿಸುವ ತಾಂತ್ರಿಕ ಕಾರ್ಯಕ್ರಮಗಳು\n\nವಿವರಣೆ: NBA ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಮಾನ್ಯತೆ ನೀಡುತ್ತದೆ; ಸಂಸ್ಥೆಗಳಿಗೆ NAAC.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಸಂಸ್ಥೆಯು ಒದಗಿಸುವ ತಾಂತ್ರಿಕ ಕಾರ್ಯಕ್ರಮಗಳು\n\nವಿವರಣೆ: NBA ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಮಾನ್ಯತೆ ನೀಡುತ್ತದೆ; ಸಂಸ್ಥೆಗಳಿಗೆ NAAC.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.edp.0012",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 31,
@@ -1085,7 +1559,23 @@
     "option_4_kannada": "ಕಲಿಕಾರ್ಥಿಯು ಪ್ರದರ್ಶಿಸುವ ಚಟುವಟಿಕೆಗಳು",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Intended learning outcomes\n\nExplanation: Learning objectives state the intended learning outcomes of instruction.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಉದ್ದೇಶಪೂರ್ವಕ ಕಲಿಕಾ ಫಲಗಳು\n\nವಿವರಣೆ: ಕಲಿಕಾ ಉದ್ದೇಶಗಳು = ಉದ್ದೇಶಿತ ಕಲಿಕಾ ಫಲಗಳು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಉದ್ದೇಶಪೂರ್ವಕ ಕಲಿಕಾ ಫಲಗಳು\n\nವಿವರಣೆ: ಕಲಿಕಾ ಉದ್ದೇಶಗಳು = ಉದ್ದೇಶಿತ ಕಲಿಕಾ ಫಲಗಳು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "tch.ped.0006",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 32,
@@ -1120,7 +1610,17 @@
     "option_4_kannada": "IV, III, II, I",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) III, IV, II, I\n\nExplanation: The order is sensorimotor (0–2), pre-operational (2–7), concrete operational (7–11), then formal operational (11+).\n\nOptions 1, 2 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) III, IV, II, I\n\nವಿವರಣೆ: ಸಂವೇದನಾಗತಿ → ಕಾರ್ಯಪೂರ್ವ → ಮೂರ್ತ ಕಾರ್ಯ → ಔಪಚಾರಿಕ ಕಾರ್ಯ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) III, IV, II, I\n\nವಿವರಣೆ: ಸಂವೇದನಾಗತಿ → ಕಾರ್ಯಪೂರ್ವ → ಮೂರ್ತ ಕಾರ್ಯ → ಔಪಚಾರಿಕ ಕಾರ್ಯ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.cdp.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 33,
@@ -1155,7 +1655,23 @@
     "option_4_kannada": "(i) ಮತ್ತು (ii)",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) (ii) and (iii)\n\nExplanation: SWAYAM improves access to quality education from school to postgraduate level, and it is linked with the SWAYAM PRABHA DTH channels. Its courses include self-assessment quizzes, so (i) and (iv) are false.\n\nNote: strictly, the DTH channels belong to SWAYAM PRABHA, a sister initiative of SWAYAM. Option 2 is still the best fit.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) (ii) ಮತ್ತು (iii)\n\nವಿವರಣೆ: SWAYAM – ಶಾಲೆಯಿಂದ ಸ್ನಾತಕೋತ್ತರವರೆಗೆ ಗುಣಮಟ್ಟದ ಶಿಕ್ಷಣ; ಸ್ವಯಂ ಪ್ರಭಾ DTH ಚಾನೆಲ್‌ಗಳ ಜೊತೆ; ಸ್ವಮೌಲ್ಯಮಾಪನ ಸಾಧ್ಯ – (ii), (iii) ಸರಿ.\n\nಸೂಚನೆ: DTH ಚಾನೆಲ್‌ಗಳು 'ಸ್ವಯಂ ಪ್ರಭಾ' ದ ಭಾಗ; ಆದರೂ ಆಯ್ಕೆ 2 ಅತ್ಯುತ್ತಮ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) (ii) ಮತ್ತು (iii)\n\nವಿವರಣೆ: SWAYAM – ಶಾಲೆಯಿಂದ ಸ್ನಾತಕೋತ್ತರವರೆಗೆ ಗುಣಮಟ್ಟದ ಶಿಕ್ಷಣ; ಸ್ವಯಂ ಪ್ರಭಾ DTH ಚಾನೆಲ್‌ಗಳ ಜೊತೆ; ಸ್ವಮೌಲ್ಯಮಾಪನ ಸಾಧ್ಯ – (ii), (iii) ಸರಿ.\n\nಸೂಚನೆ: DTH ಚಾನೆಲ್‌ಗಳು 'ಸ್ವಯಂ ಪ್ರಭಾ' ದ ಭಾಗ; ಆದರೂ ಆಯ್ಕೆ 2 ಅತ್ಯುತ್ತಮ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.edp.0015",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "tch.hed.0025",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 34,
@@ -1191,7 +1707,23 @@
     "option_4_kannada": "a – iii, b – iv, c – ii, d – i",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a-iii, b-iv, c-ii, d-i\n\nExplanation: In trial and error (Thorndike), practice reduces errors. Classical conditioning (Pavlov) uses an artificial (conditioned) stimulus. Operant conditioning (Skinner) uses reinforcement. Insight learning (Köhler) uses cognitive abilities.\n\nOptions 1, 2 and 3 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a – iii, b – iv, c – ii, d – i\n\nವಿವರಣೆ: ಪ್ರಯತ್ನ-ಪ್ರಮಾದ – ಅಭ್ಯಾಸದಿಂದ ತಪ್ಪುಗಳು ಕಡಿಮೆ; ಶಾಸ್ತ್ರೀಯ ಅನುಬಂಧ – ಕೃತಕ ಪ್ರಚೋದಕ; ಕ್ರಿಯಾಜನ್ಯ – ಪುನರ್ಬಲನ; ಒಳನೋಟ – ಜ್ಞಾನಾತ್ಮಕ ಸಾಮರ್ಥ್ಯ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a – iii, b – iv, c – ii, d – i\n\nವಿವರಣೆ: ಪ್ರಯತ್ನ-ಪ್ರಮಾದ – ಅಭ್ಯಾಸದಿಂದ ತಪ್ಪುಗಳು ಕಡಿಮೆ; ಶಾಸ್ತ್ರೀಯ ಅನುಬಂಧ – ಕೃತಕ ಪ್ರಚೋದಕ; ಕ್ರಿಯಾಜನ್ಯ – ಪುನರ್ಬಲನ; ಒಳನೋಟ – ಜ್ಞಾನಾತ್ಮಕ ಸಾಮರ್ಥ್ಯ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.lrn.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "tch.lrn.0003",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 35,
@@ -1226,7 +1758,23 @@
     "option_4_kannada": "ಬಿ.ವೋಕ್ ಕೋರ್ಸ್‌ಗಳು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Choice-based Credit System\n\nExplanation: UGC's Choice Based Credit System (2015) introduced core, elective and optional courses with credits.\n\nOptions 1, 2 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಚಾಯ್ಸ್ ಬೇಸ್ಡ್ ಕ್ರೆಡಿಟ್ ಸಿಸ್ಟಮ್\n\nವಿವರಣೆ: UGC ಯ ಚಾಯ್ಸ್ ಬೇಸ್ಡ್ ಕ್ರೆಡಿಟ್ ಸಿಸ್ಟಮ್ (2015) – ಐಚ್ಛಿಕ/ಆಯ್ಕೆ ಕೋರ್ಸ್‌ಗಳಿಂದ ಕ್ರೆಡಿಟ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಚಾಯ್ಸ್ ಬೇಸ್ಡ್ ಕ್ರೆಡಿಟ್ ಸಿಸ್ಟಮ್\n\nವಿವರಣೆ: UGC ಯ ಚಾಯ್ಸ್ ಬೇಸ್ಡ್ ಕ್ರೆಡಿಟ್ ಸಿಸ್ಟಮ್ (2015) – ಐಚ್ಛಿಕ/ಆಯ್ಕೆ ಕೋರ್ಸ್‌ಗಳಿಂದ ಕ್ರೆಡಿಟ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.edp.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "tch.edp.0014",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 36,
@@ -1263,7 +1811,17 @@
     "option_4_kannada": "a – ii, b – iv, c – iii, d – i",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a-iii, b-iv, c-ii, d-i\n\nExplanation: Historical research studies past events; experimental research controls and manipulates variables; the survey method gathers data from many cases at one time; action research solves problems within one's own group.\n\nOptions 1, 2 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iii, b – iv, c – ii, d – i\n\nವಿವರಣೆ: ಐತಿಹಾಸಿಕ – ಹಿಂದಿನ ಘಟನೆಗಳು; ಪ್ರಾಯೋಗಿಕ – ಚಲಕಗಳ ನಿಯಂತ್ರಣ; ಸಮೀಕ್ಷೆ – ಬೃಹತ್ ನಮೂನೆ; ಕ್ರಿಯಾ ಸಂಶೋಧನೆ – ತನ್ನ ಗುಂಪಿನ ಸಮಸ್ಯೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iii, b – iv, c – ii, d – i\n\nವಿವರಣೆ: ಐತಿಹಾಸಿಕ – ಹಿಂದಿನ ಘಟನೆಗಳು; ಪ್ರಾಯೋಗಿಕ – ಚಲಕಗಳ ನಿಯಂತ್ರಣ; ಸಮೀಕ್ಷೆ – ಬೃಹತ್ ನಮೂನೆ; ಕ್ರಿಯಾ ಸಂಶೋಧನೆ – ತನ್ನ ಗುಂಪಿನ ಸಮಸ್ಯೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 37,
@@ -1298,7 +1856,17 @@
     "option_4_kannada": "i, iii, ii, iv",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) III, IV, I, II\n\nExplanation: The sequence is: formulate the research question, review the literature, collect data, then analyse the data.\n\nOptions 1, 2 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) iii, iv, i, ii\n\nವಿವರಣೆ: ಸಂಶೋಧನಾ ಪ್ರಶ್ನೆ → ಸಾಹಿತ್ಯ ಪರಾಮರ್ಶೆ → ದತ್ತಾಂಶ ಸಂಗ್ರಹ → ವಿಶ್ಲೇಷಣೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) iii, iv, i, ii\n\nವಿವರಣೆ: ಸಂಶೋಧನಾ ಪ್ರಶ್ನೆ → ಸಾಹಿತ್ಯ ಪರಾಮರ್ಶೆ → ದತ್ತಾಂಶ ಸಂಗ್ರಹ → ವಿಶ್ಲೇಷಣೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0010",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 38,
@@ -1333,7 +1901,17 @@
     "option_4_kannada": "ಕಾಲಘಟ್ಟವೊಂದರಲ್ಲಿ (ಓವರ್ ಟೈಮ್) ಅದೇ ವಿಷಯಗಳ ಅಧ್ಯಯನ.",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Studying the same subjects over time\n\nExplanation: A longitudinal study follows the same subjects repeatedly over a period of time.\n\nOptions 1, 2 and 3 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಕಾಲಘಟ್ಟವೊಂದರಲ್ಲಿ (ಓವರ್ ಟೈಮ್) ಅದೇ ವಿಷಯಗಳ ಅಧ್ಯಯನ.\n\nವಿವರಣೆ: ಲಂಬ ಅಧ್ಯಯನ – ಅದೇ ವ್ಯಕ್ತಿಗಳನ್ನು ದೀರ್ಘಕಾಲ ಅಧ್ಯಯನ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಕಾಲಘಟ್ಟವೊಂದರಲ್ಲಿ (ಓವರ್ ಟೈಮ್) ಅದೇ ವಿಷಯಗಳ ಅಧ್ಯಯನ.\n\nವಿವರಣೆ: ಲಂಬ ಅಧ್ಯಯನ – ಅದೇ ವ್ಯಕ್ತಿಗಳನ್ನು ದೀರ್ಘಕಾಲ ಅಧ್ಯಯನ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 39,
@@ -1368,7 +1946,17 @@
     "option_4_kannada": "ಬಳಸಿದ ಎಲ್ಲಾ ಸಂಪನ್ಮೂಲಗಳ ಸರಿಯಾದ ಉಲ್ಲೇಖಗಳನ್ನು ಒದಗಿಸುವುದು.",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Using other's ideas and work without proper attribution\n\nExplanation: Plagiarism is presenting others' ideas or work without proper credit.\n\nOptions 2, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಸರಿಯಾದ ಆಟ್ರಿಬ್ಯೂಷನ್ ನೀಡದೇ, ಬೇರೆಯವರ ಆಲೋಚನೆಗಳು ಮತ್ತು ಕಾರ್ಯಗಳನ್ನು ಬಳಸಿಕೊಳ್ಳುವುದು.\n\nವಿವರಣೆ: ಸರಿಯಾದ ಉಲ್ಲೇಖ ನೀಡದೆ ಬೇರೆಯವರ ಕೃತಿ ಬಳಸುವುದು ಕೃತಿಚೌರ್ಯ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಸರಿಯಾದ ಆಟ್ರಿಬ್ಯೂಷನ್ ನೀಡದೇ, ಬೇರೆಯವರ ಆಲೋಚನೆಗಳು ಮತ್ತು ಕಾರ್ಯಗಳನ್ನು ಬಳಸಿಕೊಳ್ಳುವುದು.\n\nವಿವರಣೆ: ಸರಿಯಾದ ಉಲ್ಲೇಖ ನೀಡದೆ ಬೇರೆಯವರ ಕೃತಿ ಬಳಸುವುದು ಕೃತಿಚೌರ್ಯ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 40,
@@ -1404,7 +1992,17 @@
     "option_4_kannada": "ಶ್ರೇಣೀಕೃತ ನಮೂನೆ.",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Snowball Sampling\n\nExplanation: Snowball sampling (referral-based) is a non-probability method.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಸ್ನೋಬಾಲ್ ನಮೂನೆ.\n\nವಿವರಣೆ: ಸ್ನೋಬಾಲ್ ನಮೂನೆ – ಸಂಭವನೀಯವಲ್ಲದ ನಮೂನೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಸ್ನೋಬಾಲ್ ನಮೂನೆ.\n\nವಿವರಣೆ: ಸ್ನೋಬಾಲ್ ನಮೂನೆ – ಸಂಭವನೀಯವಲ್ಲದ ನಮೂನೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0010",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 41,
@@ -1439,7 +2037,17 @@
     "option_4_kannada": "ಆರು",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) four\n\nExplanation: The passage lists First, Second, Third and Fourth: four causes.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ನಾಲ್ಕು\n\nವಿವರಣೆ: ಗದ್ಯಭಾಗದಲ್ಲಿ ಮೊದಲನೆಯ, ಎರಡನೆಯ, ಮೂರನೆಯ, ನಾಲ್ಕನೆಯ – ನಾಲ್ಕು ಕಾರಣಗಳು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ನಾಲ್ಕು\n\nವಿವರಣೆ: ಗದ್ಯಭಾಗದಲ್ಲಿ ಮೊದಲನೆಯ, ಎರಡನೆಯ, ಮೂರನೆಯ, ನಾಲ್ಕನೆಯ – ನಾಲ್ಕು ಕಾರಣಗಳು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0019",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 42,
@@ -1474,7 +2082,17 @@
     "option_4_kannada": "ಉತ್ತರ ಅಮೇರಿಕ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Europe\n\nExplanation: The passage says 'Europe became more aware than formerly of Indian philosophies'.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಯುರೋಪ್\n\nವಿವರಣೆ: 'ಯುರೋಪ್ ... ಭಾರತೀಯ ತತ್ತ್ವಶಾಸ್ತ್ರದ ಬಗ್ಗೆ ಹೆಚ್ಚು ತಿಳುವಳಿಕೆ ಹೊಂದಿತ್ತು'.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಯುರೋಪ್\n\nವಿವರಣೆ: 'ಯುರೋಪ್ ... ಭಾರತೀಯ ತತ್ತ್ವಶಾಸ್ತ್ರದ ಬಗ್ಗೆ ಹೆಚ್ಚು ತಿಳುವಳಿಕೆ ಹೊಂದಿತ್ತು'.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0019",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 43,
@@ -1509,7 +2127,17 @@
     "option_4_kannada": "ಭೌತಿಕ ಪರಿಸರ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Machine Production\n\nExplanation: The passage says 'machine production profoundly altered the social structure'.\n\nOptions 1, 2 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಯಾಂತ್ರಿಕ ಉತ್ಪನ್ನ\n\nವಿವರಣೆ: 'ಯಾಂತ್ರಿಕ ಉತ್ಪಾದನೆಯು ಸಾಮಾಜಿಕ ಸಂರಚನೆಯಲ್ಲಿ ಬದಲಾವಣೆ ಉಂಟುಮಾಡಿತು'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಯಾಂತ್ರಿಕ ಉತ್ಪನ್ನ\n\nವಿವರಣೆ: 'ಯಾಂತ್ರಿಕ ಉತ್ಪಾದನೆಯು ಸಾಮಾಜಿಕ ಸಂರಚನೆಯಲ್ಲಿ ಬದಲಾವಣೆ ಉಂಟುಮಾಡಿತು'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0019",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 44,
@@ -1544,7 +2172,17 @@
     "option_4_kannada": "ನೀತ್ಸೆ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) French philosophers\n\nExplanation: The passage says 'the rationalistic revolt begins with the French philosophers of the revolution'.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಫ್ರೆಂಚ್ ತತ್ವಜ್ಞಾನಿಗಳು\n\nವಿವರಣೆ: 'ವೈಚಾರಿಕ ಕ್ರಾಂತಿ ಫ್ರೆಂಚ್ ತತ್ವಜ್ಞಾನಿಗಳಿಂದ ಪ್ರಾರಂಭವಾಯಿತು'.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಫ್ರೆಂಚ್ ತತ್ವಜ್ಞಾನಿಗಳು\n\nವಿವರಣೆ: 'ವೈಚಾರಿಕ ಕ್ರಾಂತಿ ಫ್ರೆಂಚ್ ತತ್ವಜ್ಞಾನಿಗಳಿಂದ ಪ್ರಾರಂಭವಾಯಿತು'.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0019",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 45,
@@ -1579,7 +2217,17 @@
     "option_4_kannada": "ಇದು ಸ್ಥಾಪಿತ ವ್ಯವಸ್ಥೆ ಮತ್ತು ಸಂಸ್ಥೆಗಳನ್ನು ಬೆಂಬಲಿಸಿದೆ.",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) It had been the chief source of novelty\n\nExplanation: The passage says 'science which had been a chief source of novelty since the 17th century'.\n\nOptions 2, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಇದು ನಾವೀನ್ಯತೆಯ (ನಾವೆಲ್ಟಿಯ) ಪ್ರಧಾನ ಮೂಲವಾಗಿದೆ.\n\nವಿವರಣೆ: '17ನೇ ಶತಮಾನದಿಂದ ನಾವೀನ್ಯತೆಯ ಪ್ರಧಾನ ಮೂಲವಾಗಿದ್ದ ವಿಜ್ಞಾನ'.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಇದು ನಾವೀನ್ಯತೆಯ (ನಾವೆಲ್ಟಿಯ) ಪ್ರಧಾನ ಮೂಲವಾಗಿದೆ.\n\nವಿವರಣೆ: '17ನೇ ಶತಮಾನದಿಂದ ನಾವೀನ್ಯತೆಯ ಪ್ರಧಾನ ಮೂಲವಾಗಿದ್ದ ವಿಜ್ಞಾನ'.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0019",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 46,
@@ -1614,7 +2262,17 @@
     "option_4_kannada": "ಸ್ಪೀಕರ್, ಸಬ್ಜೆಕ್ಟ್ ಮತ್ತು ಆಡಿಯನ್ಸ್",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Speaker, Subject and Audience\n\nExplanation: Aristotle's (rhetorical) model centres on speaker, speech/subject and audience (with occasion and effect). Option 2 is Berlo's SMCR model, and options 1 and 3 are Shannon–Weaver elements.\n\nOptions 1, 2 and 3 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಸ್ಪೀಕರ್, ಸಬ್ಜೆಕ್ಟ್ ಮತ್ತು ಆಡಿಯನ್ಸ್\n\nವಿವರಣೆ: ಅರಿಸ್ಟಾಟಲ್ ಮಾದರಿ – ಭಾಷಣಕಾರ, ವಿಷಯ, ಶ್ರೋತೃಗಳು; ಆಯ್ಕೆ 2 ಬರ್ಲೋ SMCR, ಆಯ್ಕೆ 1/3 ಶ್ಯಾನನ್–ವೀವರ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಸ್ಪೀಕರ್, ಸಬ್ಜೆಕ್ಟ್ ಮತ್ತು ಆಡಿಯನ್ಸ್\n\nವಿವರಣೆ: ಅರಿಸ್ಟಾಟಲ್ ಮಾದರಿ – ಭಾಷಣಕಾರ, ವಿಷಯ, ಶ್ರೋತೃಗಳು; ಆಯ್ಕೆ 2 ಬರ್ಲೋ SMCR, ಆಯ್ಕೆ 1/3 ಶ್ಯಾನನ್–ವೀವರ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 47,
@@ -1649,7 +2307,23 @@
     "option_4_kannada": "38%, 55% ಮತ್ತು 7%",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) 7%, 38% and 55%\n\nExplanation: Mehrabian's 7–38–55 rule gives words 7%, tone 38% and body language 55%.\n\nOptions 1, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 7%, 38% ಮತ್ತು 55%\n\nವಿವರಣೆ: ಮೆಹರಾಬಿಯನ್ ನಿಯಮ: ಪದ 7%, ಧ್ವನಿ 38%, ಆಂಗಿಕ 55%.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 7%, 38% ಮತ್ತು 55%\n\nವಿವರಣೆ: ಮೆಹರಾಬಿಯನ್ ನಿಯಮ: ಪದ 7%, ಧ್ವನಿ 38%, ಆಂಗಿಕ 55%.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0017",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "tch.hed.0015",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 48,
@@ -1684,7 +2358,17 @@
     "option_4_kannada": "ನಿಯಂತ್ರಕ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Regulator\n\nExplanation: In Ekman and Friesen's classification, regulators are nonverbal acts that manage the flow of conversation, such as signalling a wish to speak. Raising a hand in class is a regulator.\n\nNote: some sources classify a raised hand as an emblem, since it has a direct verbal translation. Option 1 is also arguable.\n\nOptions 1, 2 and 3 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ನಿಯಂತ್ರಕ\n\nವಿವರಣೆ: ಸಂಭಾಷಣೆಯ ಹರಿವನ್ನು ನಿಯಂತ್ರಿಸುವ (ಮಾತನಾಡಲು ಅವಕಾಶ ಕೇಳುವ) ಸಂಜ್ಞೆ – ನಿಯಂತ್ರಕ (regulator).\n\nಸೂಚನೆ: ಕೆಲವು ಮೂಲಗಳು ಇದನ್ನು 'ಎಂಬ್ಲಮ್' ಎನ್ನುತ್ತವೆ; ಉತ್ತರ ಚರ್ಚಾಸ್ಪದ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ನಿಯಂತ್ರಕ\n\nವಿವರಣೆ: ಸಂಭಾಷಣೆಯ ಹರಿವನ್ನು ನಿಯಂತ್ರಿಸುವ (ಮಾತನಾಡಲು ಅವಕಾಶ ಕೇಳುವ) ಸಂಜ್ಞೆ – ನಿಯಂತ್ರಕ (regulator).\n\nಸೂಚನೆ: ಕೆಲವು ಮೂಲಗಳು ಇದನ್ನು 'ಎಂಬ್ಲಮ್' ಎನ್ನುತ್ತವೆ; ಉತ್ತರ ಚರ್ಚಾಸ್ಪದ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0015",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 49,
@@ -1719,7 +2403,17 @@
     "option_4_kannada": "ಡೈವರ್ಷನ್",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Surveillance\n\nExplanation: In Lasswell/Wright's functions of mass media, the information function is surveillance of the environment.\n\nOptions 1, 2 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಕಣ್ಗಾವಲು\n\nವಿವರಣೆ: ಲಾಸ್ವೆಲ್ ಪ್ರಕಾರ ಮಾಹಿತಿ ಕಾರ್ಯ = ಪರಿಸರದ ಕಣ್ಗಾವಲು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಕಣ್ಗಾವಲು\n\nವಿವರಣೆ: ಲಾಸ್ವೆಲ್ ಪ್ರಕಾರ ಮಾಹಿತಿ ಕಾರ್ಯ = ಪರಿಸರದ ಕಣ್ಗಾವಲು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0018",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 50,
@@ -1755,6 +2449,16 @@
     "option_4_kannada": "a – iv, b – iii, c – ii, d – i",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a-iv, b-i, c-ii, d-iii\n\nExplanation: The key-style matching is: community radio as traditional/folk-level media, video games as electronic media, posters as outdoor media, and websites as new media.\n\nNote: this is the only option in which posters are outdoor and websites are new media, although classing community radio as 'traditional' is debatable.\n\nOptions 2, 3 and 4 are incorrect.\n\n(No official KEA answer key for this paper was available in the folder, so key_answer is based on independent solving.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – iv, b – i, c – ii, d – iii\n\nವಿವರಣೆ: ಸಮುದಾಯ ಬಾನುಲಿ – ಸಾಂಪ್ರದಾಯಿಕ; ವೀಡಿಯೋಗೇಮ್ – ಎಲೆಕ್ಟ್ರಾನಿಕ್; ಭಿತ್ತಿಪತ್ರ – ಹೊರಾಂಗಣ; ಜಾಲತಾಣ – ನವ ಮಾಧ್ಯಮ.\n\nಸೂಚನೆ: ಭಿತ್ತಿಪತ್ರ–ಹೊರಾಂಗಣ ಮತ್ತು ಜಾಲತಾಣ–ನವಮಾಧ್ಯಮ ಹೊಂದಿರುವ ಏಕೈಕ ಆಯ್ಕೆ ಇದು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – iv, b – i, c – ii, d – iii\n\nವಿವರಣೆ: ಸಮುದಾಯ ಬಾನುಲಿ – ಸಾಂಪ್ರದಾಯಿಕ; ವೀಡಿಯೋಗೇಮ್ – ಎಲೆಕ್ಟ್ರಾನಿಕ್; ಭಿತ್ತಿಪತ್ರ – ಹೊರಾಂಗಣ; ಜಾಲತಾಣ – ನವ ಮಾಧ್ಯಮ.\n\nಸೂಚನೆ: ಭಿತ್ತಿಪತ್ರ–ಹೊರಾಂಗಣ ಮತ್ತು ಜಾಲತಾಣ–ನವಮಾಧ್ಯಮ ಹೊಂದಿರುವ ಏಕೈಕ ಆಯ್ಕೆ ಇದು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "tch.hed.0018",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   }
 ]

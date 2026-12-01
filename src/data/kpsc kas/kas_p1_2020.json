@@ -32,6 +32,22 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Federal Structure, Center-State Relations & Devolution"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0086",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0033",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -67,6 +83,22 @@
       "2020",
       "Indian Society & Social Justice",
       "Social Sector Development (Health & Education)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0039",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0001",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -102,6 +134,16 @@
       "2020",
       "Geography & Earth Systems",
       "Physical Geography & Earth Systems (Geomorphology)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -137,6 +179,22 @@
       "2020",
       "History",
       "Medieval India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0082",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0215",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -172,6 +230,16 @@
       "2020",
       "International Relations & Global Institutions",
       "Indian Diaspora"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0078",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -207,6 +275,16 @@
       "2020",
       "Indian Economy & Development",
       "Fiscal Policy, Public Finance & Taxation"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0031",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -242,6 +320,16 @@
       "2020",
       "Science, Technology & Defence",
       "Space Technology & Astronomy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0035",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -277,6 +365,16 @@
       "2020",
       "Geography & Earth Systems",
       "Physical Geography & Earth Systems (Geomorphology)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -312,6 +410,22 @@
       "2020",
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0103",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -358,6 +472,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.world_mapping_geopolitical_locations.places_in_news_conflict_zones"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0023",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -393,6 +523,22 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0053",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0032",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -428,6 +574,16 @@
       "2020",
       "Indian Economy & Development",
       "Macroeconomic Fundamentals & National Income Accounting"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -463,6 +619,16 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Federal Structure, Center-State Relations & Devolution"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0015",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -498,6 +664,22 @@
       "2020",
       "Environment, Ecology & Disaster Management",
       "Climate Change Science, Carbon Markets & Global Conventions"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0032",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0025",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -533,6 +715,28 @@
       "2020",
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0035",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0034",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2207",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -568,6 +772,22 @@
       "2020",
       "Art, Culture & Heritage",
       "Indian Architecture & Sculpture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0041",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -603,6 +823,22 @@
       "2020",
       "Science, Technology & Defence",
       "Defence Technology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0024",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sec.0005",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -638,6 +874,22 @@
       "2020",
       "Indian Economy & Development",
       "Macroeconomic Fundamentals & National Income Accounting"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4009",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -673,6 +925,22 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Statutory, Regulatory & Quasi-Judicial Bodies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0056",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0035",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -708,6 +976,28 @@
       "2020",
       "International Relations & Global Institutions",
       "Indian Diaspora"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0043",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.law.8001",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7001",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -743,6 +1033,22 @@
       "2020",
       "Geography & Earth Systems",
       "Economic & Resource Geography"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0040",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0069",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -778,6 +1084,22 @@
       "2020",
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0047",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0048",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -813,6 +1135,16 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Statutory, Regulatory & Quasi-Judicial Bodies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0088",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -848,6 +1180,16 @@
       "2020",
       "Indian Economy & Development",
       "Fiscal Policy, Public Finance & Taxation"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0028",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -883,6 +1225,22 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0168",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0108",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -918,6 +1276,16 @@
       "2020",
       "Indian Economy & Development",
       "Agriculture, Food Management & Subsidies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0059",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -953,6 +1321,28 @@
       "2020",
       "History",
       "Ancient India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0053",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0146",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0126",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -988,6 +1378,28 @@
       "2020",
       "Indian Economy & Development",
       "Infrastructure, Energy & Investment Models"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0014",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0017",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1306",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1023,6 +1435,34 @@
       "2020",
       "History",
       "Ancient India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0051",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0047",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0135",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0106",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1058,6 +1498,16 @@
       "2020",
       "Environment, Ecology & Disaster Management",
       "Climate Change Science, Carbon Markets & Global Conventions"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0015",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1104,6 +1554,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.karnataka_mapping_state_geography.agro_climatic_zones_mineral_belts"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0078",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0201",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1139,6 +1605,22 @@
       "2020",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0021",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0074",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1174,6 +1656,28 @@
       "2020",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4211",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4201",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1209,6 +1713,28 @@
       "2020",
       "Indian Economy & Development",
       "Planning, Mobilisation of Resources & Inclusive Growth"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0009",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0119",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0010",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1244,6 +1770,22 @@
       "2020",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0020",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1279,6 +1821,22 @@
       "2020",
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0083",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2208",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1314,6 +1872,22 @@
       "2020",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0182",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0057",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1349,6 +1923,22 @@
       "2020",
       "Indian Economy & Development",
       "Fiscal Policy, Public Finance & Taxation"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0028",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0040",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1395,6 +1985,34 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.river_systems_tributaries_spatial_ordering"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0030",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0021",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0028",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0213",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1430,6 +2048,22 @@
       "2020",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0024",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4235",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1476,6 +2110,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.protected_areas_wildlife_corridors_spatial_layout"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0014",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7410",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1511,6 +2161,22 @@
       "2020",
       "Geography & Earth Systems",
       "Economic & Resource Geography"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0061",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0062",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1546,6 +2212,22 @@
       "2020",
       "History",
       "Ancient India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0016",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0181",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1581,6 +2263,16 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Fundamental Rights, DPSP & Fundamental Duties"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0040",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1616,6 +2308,28 @@
       "2020",
       "Environment, Ecology & Disaster Management",
       "Biodiversity, Wildlife Conservation & Protected Areas"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0021",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0038",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.spc.3001",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1651,6 +2365,22 @@
       "2020",
       "Indian Economy & Development",
       "External Sector, Balance of Payments & Foreign Trade"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0059",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4201",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1686,6 +2416,28 @@
       "2020",
       "Environment, Ecology & Disaster Management",
       "Environmental Legislation, Institutions & EIA in India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0029",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0007",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1721,6 +2473,16 @@
       "2020",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0060",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1756,6 +2518,16 @@
       "2020",
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0034",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1791,6 +2563,40 @@
       "2020",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0188",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0192",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0713",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0721",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0712",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1827,6 +2633,22 @@
       "General Knowledge (Miscellaneous)",
       "Firsts, Records & Superlatives",
       ""
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0024",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sec.0005",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1862,6 +2684,22 @@
       "2020",
       "Indian Society & Social Justice",
       "Role of Women & Women's Movements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0023",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.law.8802",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1897,6 +2735,16 @@
       "2020",
       "Indian Economy & Development",
       "Infrastructure, Energy & Investment Models"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0064",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1932,6 +2780,28 @@
       "2020",
       "General Knowledge (Miscellaneous)",
       "Important Days & Observances"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0022",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0017",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3212",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1967,6 +2837,28 @@
       "2020",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0024",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0120",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4204",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2002,6 +2894,16 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Federal Structure, Center-State Relations & Devolution"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0022",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2037,6 +2939,16 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Statutory, Regulatory & Quasi-Judicial Bodies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0112",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2072,6 +2984,28 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0048",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.9201",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2118,6 +3052,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.protected_areas_wildlife_corridors_spatial_layout"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0012",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0122",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2153,6 +3103,22 @@
       "2020",
       "Indian Economy & Development",
       "Agriculture, Food Management & Subsidies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0040",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.4405",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2188,6 +3154,22 @@
       "2020",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0080",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0075",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2223,6 +3205,16 @@
       "2020",
       "International Relations & Global Institutions",
       "Global Institutions, Agreements & Treaties"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0022",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2269,6 +3261,40 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.river_systems_tributaries_spatial_ordering"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0005",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0053",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0021",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0022",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0023",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2315,6 +3341,28 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.peninsular_hills_plateaus_passes"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0063",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2345",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2310",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2350,6 +3398,16 @@
       "2020",
       "Environment, Ecology & Disaster Management",
       "Environmental Pollution, Waste Management & Remediation"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0015",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2385,6 +3443,22 @@
       "2020",
       "Indian Economy & Development",
       "External Sector, Balance of Payments & Foreign Trade"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0060",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0003",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2420,6 +3494,28 @@
       "2020",
       "Indian Society & Social Justice",
       "Social Sector Development (Health & Education)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0031",
+        "role": "primary",
+        "angle": "initiative",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0039",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.5401",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2455,6 +3551,22 @@
       "2020",
       "Science, Technology & Defence",
       "Space Technology & Astronomy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0035",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.5407",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2490,6 +3602,16 @@
       "2020",
       "History",
       "Modern India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0098",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2525,6 +3647,16 @@
       "2020",
       "Science, Technology & Defence",
       "Space Technology & Astronomy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0035",
+        "role": "primary",
+        "angle": "mission",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2560,6 +3692,22 @@
       "2020",
       "General Knowledge (Miscellaneous)",
       "Awards & Honours"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0011",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1901",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2595,6 +3743,22 @@
       "2020",
       "Indian Economy & Development",
       "Infrastructure, Energy & Investment Models"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0060",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0054",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2630,6 +3794,22 @@
       "2020",
       "History",
       "World History"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0163",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0097",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2665,6 +3845,16 @@
       "2020",
       "General Knowledge (Miscellaneous)",
       "Important Days & Observances"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0022",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2700,6 +3890,22 @@
       "2020",
       "Indian Economy & Development",
       "External Sector, Balance of Payments & Foreign Trade"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0059",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0019",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2735,6 +3941,28 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0049",
+        "role": "primary",
+        "angle": "case law",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0045",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0087",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2770,6 +3998,28 @@
       "2020",
       "Science, Technology & Defence",
       "Defence Technology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0040",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0084",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.4501",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2817,6 +4067,16 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.coastal_features_islands_maritime_channels"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2852,6 +4112,34 @@
       "2020",
       "History",
       "Modern India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0101",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0305",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0304",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0305",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2887,6 +4175,22 @@
       "2020",
       "International Relations & Global Institutions",
       "Regional & Multilateral Groupings"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0016",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7604",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2922,6 +4226,22 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Federal Structure, Center-State Relations & Devolution"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0116",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0071",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2957,6 +4277,16 @@
       "2020",
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0031",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2992,6 +4322,28 @@
       "2020",
       "International Relations & Global Institutions",
       "Global Institutions, Agreements & Treaties"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0042",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0064",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4702",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3027,6 +4379,28 @@
       "2020",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0193",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0080",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0724",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3062,6 +4436,28 @@
       "2020",
       "Environment, Ecology & Disaster Management",
       "Climate Change Science, Carbon Markets & Global Conventions"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0025",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0034",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.3003",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3097,6 +4493,28 @@
       "2020",
       "International Relations & Global Institutions",
       "Global Institutions, Agreements & Treaties"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0017",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0027",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7410",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3132,6 +4550,28 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0055",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0046",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0034",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3167,6 +4607,28 @@
       "2020",
       "Indian Society & Social Justice",
       "Social Sector Development (Health & Education)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0039",
+        "role": "primary",
+        "angle": "initiative",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0129",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5731",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3202,6 +4664,22 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0067",
+        "role": "primary",
+        "angle": "procedure",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0061",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3237,6 +4715,22 @@
       "2020",
       "History",
       "Ancient India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0811",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3272,6 +4766,28 @@
       "2020",
       "International Relations & Global Institutions",
       "India's Foreign Policy & Bilateral Relations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.7108",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3318,6 +4834,16 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.himalayan_mountain_ranges_passes_glaciers"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0004",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3365,6 +4891,16 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.world_mapping_geopolitical_locations.places_in_news_conflict_zones"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0036",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3400,6 +4936,16 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Indian Judiciary & Judicial System"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0074",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3435,6 +4981,22 @@
       "2020",
       "Environment, Ecology & Disaster Management",
       "Biodiversity, Wildlife Conservation & Protected Areas"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0018",
+        "role": "primary",
+        "angle": "initiative",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0015",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3470,6 +5032,28 @@
       "2020",
       "Indian Economy & Development",
       "Planning, Mobilisation of Resources & Inclusive Growth"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0005",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4020",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3505,6 +5089,16 @@
       "2020",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0017",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3540,6 +5134,22 @@
       "2020",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0200",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0141",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3575,6 +5185,16 @@
       "2020",
       "Indian Economy & Development",
       "External Sector, Balance of Payments & Foreign Trade"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0060",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3610,6 +5230,34 @@
       "2020",
       "Indian Economy & Development",
       "Infrastructure, Energy & Investment Models"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0062",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0022",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0023",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   }
 ]

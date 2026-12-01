@@ -32,7 +32,17 @@
     "option_4_kannada": "From the museum",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Antique jewellery\n\nExplanation: As per the key, the error is in 'Antique jewellery': the sentence refers to a specific collection (the jewellery of the museum), so it needs the definite article, 'The antique jewellery was stolen from the museum.'\n\nOptions 1, 2 and 4 are incorrect as per the key: 'was stolen' agrees with the uncountable noun 'jewellery', and 'from the museum' is correct. (Note: the answer follows the KEA key; without the article the sentence is still acceptable as a general statement.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Antique jewellery\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ದೋಷ 'Antique jewellery' ಭಾಗದಲ್ಲಿದೆ – ನಿರ್ದಿಷ್ಟ ಆಭರಣಗಳನ್ನು ಸೂಚಿಸುವುದರಿಂದ 'The antique jewellery' ಆಗಬೇಕು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಕೀ ಪ್ರಕಾರ ತಪ್ಪಾಗಿವೆ: 'was stolen' ಎಣಿಸಲಾಗದ ನಾಮಪದಕ್ಕೆ ಹೊಂದುತ್ತದೆ. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ.)"
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Antique jewellery\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ದೋಷ 'Antique jewellery' ಭಾಗದಲ್ಲಿದೆ – ನಿರ್ದಿಷ್ಟ ಆಭರಣಗಳನ್ನು ಸೂಚಿಸುವುದರಿಂದ 'The antique jewellery' ಆಗಬೇಕು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಕೀ ಪ್ರಕಾರ ತಪ್ಪಾಗಿವೆ: 'was stolen' ಎಣಿಸಲಾಗದ ನಾಮಪದಕ್ಕೆ ಹೊಂದುತ್ತದೆ. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ.)",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0019",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 2,
@@ -67,7 +77,17 @@
     "option_4_kannada": "He said, \"Rama had written a letter that day\".",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) He said, \"Rama was writing a letter yesterday\".\n\nExplanation: Converting indirect to direct speech reverses the backshift: past perfect continuous 'had been writing' → past continuous 'was writing', and 'the previous day' → 'yesterday'. So: He said, \"Rama was writing a letter yesterday.\"\n\nOptions 2, 3 and 4 are incorrect: they use the wrong tense, a passive form, or the wrong time expression.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) He said, \"Rama was writing a letter yesterday\".\n\nವಿವರಣೆ: ಪರೋಕ್ಷದಿಂದ ಪ್ರತ್ಯಕ್ಷ ಕಥನಕ್ಕೆ – 'had been writing' → 'was writing', 'the previous day' → 'yesterday'.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಕಾಲ/ಪ್ಯಾಸಿವ್/ಕಾಲಸೂಚಕ ತಪ್ಪು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) He said, \"Rama was writing a letter yesterday\".\n\nವಿವರಣೆ: ಪರೋಕ್ಷದಿಂದ ಪ್ರತ್ಯಕ್ಷ ಕಥನಕ್ಕೆ – 'had been writing' → 'was writing', 'the previous day' → 'yesterday'.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಕಾಲ/ಪ್ಯಾಸಿವ್/ಕಾಲಸೂಚಕ ತಪ್ಪು.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 3,
@@ -102,7 +122,17 @@
     "option_4_kannada": "He asked me where I was going.",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) He asked me where I was going.\n\nExplanation: This is an indirect (reported) question, which is a statement, so it ends with a full stop, not a question mark.\n\nOptions 1, 2 and 3 are incorrect: an indirect question takes neither a question mark nor an exclamation mark, and a comma cannot end a sentence.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) He asked me where I was going.\n\nವಿವರಣೆ: ಇದು ಪರೋಕ್ಷ ಪ್ರಶ್ನೆ – ಹೇಳಿಕೆ ವಾಕ್ಯವಾದ್ದರಿಂದ ಪೂರ್ಣವಿರಾಮ ಬೇಕು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) He asked me where I was going.\n\nವಿವರಣೆ: ಇದು ಪರೋಕ್ಷ ಪ್ರಶ್ನೆ – ಹೇಳಿಕೆ ವಾಕ್ಯವಾದ್ದರಿಂದ ಪೂರ್ಣವಿರಾಮ ಬೇಕು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0010",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 4,
@@ -136,7 +166,17 @@
     "option_4_kannada": "(d) only",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) (c) only\n\nExplanation: 'Hurrah' (joy), 'Alas' (sorrow) and 'Hush' (a call for silence) are interjections. 'Yes' is an adverb of affirmation, so (c) only is not an interjection.\n\nOptions 1, 3 and 4 are incorrect: they list true interjections.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) (c) only\n\nವಿವರಣೆ: Hurrah (ಸಂತೋಷ), Alas (ದುಃಖ), Hush (ಮೌನಕ್ಕೆ ಕರೆ) – ಭಾವಸೂಚಕಗಳು. 'Yes' ದೃಢೀಕರಣದ ಕ್ರಿಯಾವಿಶೇಷಣ – ಆದ್ದರಿಂದ (c) ಮಾತ್ರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) (c) only\n\nವಿವರಣೆ: Hurrah (ಸಂತೋಷ), Alas (ದುಃಖ), Hush (ಮೌನಕ್ಕೆ ಕರೆ) – ಭಾವಸೂಚಕಗಳು. 'Yes' ದೃಢೀಕರಣದ ಕ್ರಿಯಾವಿಶೇಷಣ – ಆದ್ದರಿಂದ (c) ಮಾತ್ರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 5,
@@ -171,7 +211,17 @@
     "option_4_kannada": "(a) and (b)",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) (a) and (c)\n\nExplanation: 'Formula' has two accepted plurals: the Latin 'formulae' (used in science) and the English 'formulas'.\n\nOptions 1, 2 and 4 are incorrect: 'formuli' is not a word and 'formula' is the singular.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (a) and (c)\n\nವಿವರಣೆ: 'Formula' ಗೆ ಎರಡು ಬಹುವಚನ ರೂಪಗಳು – formulae ಮತ್ತು formulas.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: formuli ಪದವೇ ಅಲ್ಲ; formula ಏಕವಚನ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (a) and (c)\n\nವಿವರಣೆ: 'Formula' ಗೆ ಎರಡು ಬಹುವಚನ ರೂಪಗಳು – formulae ಮತ್ತು formulas.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: formuli ಪದವೇ ಅಲ್ಲ; formula ಏಕವಚನ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 6,
@@ -206,7 +256,17 @@
     "option_4_kannada": "Hyperbole",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Metaphor\n\nExplanation: The camel is directly called 'the ship of the desert' without 'like' or 'as', so it is a metaphor.\n\nOptions 1, 2 and 4 are incorrect: no human qualities are given (personification), no 'like/as' is used (simile), and there is no exaggeration (hyperbole).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Metaphor\n\nವಿವರಣೆ: 'like/as' ಇಲ್ಲದೆ ಒಂಟೆಯನ್ನು ನೇರವಾಗಿ 'ಮರುಭೂಮಿಯ ಹಡಗು' ಎನ್ನಲಾಗಿದೆ – ರೂಪಕ (metaphor).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Metaphor\n\nವಿವರಣೆ: 'like/as' ಇಲ್ಲದೆ ಒಂಟೆಯನ್ನು ನೇರವಾಗಿ 'ಮರುಭೂಮಿಯ ಹಡಗು' ಎನ್ನಲಾಗಿದೆ – ರೂಪಕ (metaphor).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0027",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 7,
@@ -241,7 +301,17 @@
     "option_4_kannada": "Invincible",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Omnipotent\n\nExplanation: 'Omnipotent' means all-powerful.\n\nOptions 2, 3 and 4 are incorrect: omniscient means all-knowing, omnipresent means present everywhere, and invincible means unconquerable.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Omnipotent\n\nವಿವರಣೆ: Omnipotent = ಸರ್ವಶಕ್ತ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: omniscient – ಸರ್ವಜ್ಞ, omnipresent – ಸರ್ವವ್ಯಾಪಿ, invincible – ಅಜೇಯ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Omnipotent\n\nವಿವರಣೆ: Omnipotent = ಸರ್ವಶಕ್ತ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: omniscient – ಸರ್ವಜ್ಞ, omnipresent – ಸರ್ವವ್ಯಾಪಿ, invincible – ಅಜೇಯ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0013",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 8,
@@ -276,7 +346,17 @@
     "option_4_kannada": "hare",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) heir\n\nExplanation: As per the key, the homophone 'heir' is intended, forming 'heir loom' (heirloom – an article handed down through generations).\n\nOptions 1, 3 and 4 are incorrect as per the key: 'hair', 'air' and 'hare' do not form a meaningful compound with 'loom'. (Note: the answer follows the KEA key; the sentence as framed is awkward, since 'heirloom' is not an industry – the intended phrase may have been 'handloom'.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) heir\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಸಮೋಚ್ಚಾರ ಪದ 'heir' – 'heir loom' (heirloom – ಪೀಳಿಗೆಯಿಂದ ಪೀಳಿಗೆಗೆ ಬರುವ ವಸ್ತು).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ಕೀ ಪ್ರಕಾರ ತಪ್ಪಾಗಿವೆ. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ; ವಾಕ್ಯ ರಚನೆ ಅಸ್ಪಷ್ಟ – 'handloom' ಉದ್ದೇಶಿತವಾಗಿರಬಹುದು.)"
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) heir\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಸಮೋಚ್ಚಾರ ಪದ 'heir' – 'heir loom' (heirloom – ಪೀಳಿಗೆಯಿಂದ ಪೀಳಿಗೆಗೆ ಬರುವ ವಸ್ತು).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ಕೀ ಪ್ರಕಾರ ತಪ್ಪಾಗಿವೆ. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ; ವಾಕ್ಯ ರಚನೆ ಅಸ್ಪಷ್ಟ – 'handloom' ಉದ್ದೇಶಿತವಾಗಿರಬಹುದು.)",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 9,
@@ -311,7 +391,17 @@
     "option_4_kannada": "a – ii, b – iii, c – iv, d – i",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a – ii, b – iv, c – i, d – iii\n\nExplanation: The pairs are antonyms: convince × dissuade (ii), alight (get off) × embark (get on) (iv), refuse × grant (i), divulge (reveal) × conceal (iii). So a-ii, b-iv, c-i, d-iii.\n\nOptions 1, 2 and 4 are incorrect: they mismatch the pairs.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – ii, b – iv, c – i, d – iii\n\nವಿವರಣೆ: ವಿರುದ್ಧಾರ್ಥಕ ಜೋಡಿಗಳು – convince × dissuade, alight × embark, refuse × grant, divulge × conceal – a-ii, b-iv, c-i, d-iii.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – ii, b – iv, c – i, d – iii\n\nವಿವರಣೆ: ವಿರುದ್ಧಾರ್ಥಕ ಜೋಡಿಗಳು – convince × dissuade, alight × embark, refuse × grant, divulge × conceal – a-ii, b-iv, c-i, d-iii.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 10,
@@ -347,7 +437,17 @@
     "option_4_kannada": "ensuite",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) incite\n\nExplanation: 'Incite' means to provoke or stir up (violence), which fits the sentence.\n\nOptions 1, 3 and 4 are incorrect: 'insight' means understanding, 'ensite' is not a word, and 'ensuite' refers to an attached bathroom.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) incite\n\nವಿವರಣೆ: 'Incite' = ಪ್ರಚೋದಿಸು (ಹಿಂಸೆ).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: insight – ಒಳನೋಟ; ensite ಪದವಲ್ಲ; ensuite – ಜೋಡಿಸಿದ ಸ್ನಾನಗೃಹ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) incite\n\nವಿವರಣೆ: 'Incite' = ಪ್ರಚೋದಿಸು (ಹಿಂಸೆ).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: insight – ಒಳನೋಟ; ensite ಪದವಲ್ಲ; ensuite – ಜೋಡಿಸಿದ ಸ್ನಾನಗೃಹ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 11,
@@ -382,7 +482,17 @@
     "option_4_kannada": "experimental",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) efficient\n\nExplanation: 'A system that is more efficient and targeted' – subsidy reform aims at efficiency, and 'efficient' pairs naturally with 'targeted'.\n\nOptions 2, 3 and 4 are incorrect: 'universal' contradicts 'targeted', 'expensive' is not a reform goal, and 'experimental' does not fit.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) efficient\n\nವಿವರಣೆ: ಸಬ್ಸಿಡಿ ಸುಧಾರಣೆಯ ಗುರಿ ಹೆಚ್ಚು 'efficient' (ದಕ್ಷ) ಮತ್ತು ಗುರಿಯಾಧಾರಿತ ವ್ಯವಸ್ಥೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) efficient\n\nವಿವರಣೆ: ಸಬ್ಸಿಡಿ ಸುಧಾರಣೆಯ ಗುರಿ ಹೆಚ್ಚು 'efficient' (ದಕ್ಷ) ಮತ್ತು ಗುರಿಯಾಧಾರಿತ ವ್ಯವಸ್ಥೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0021",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 12,
@@ -417,7 +527,17 @@
     "option_4_kannada": "predicting",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) encouraging\n\nExplanation: 'The current structure promotes inefficiencies by encouraging consumption rather than incentivizing productivity.' The contrast with 'incentivizing productivity' requires 'encouraging'.\n\nOptions 1, 3 and 4 are incorrect: controlling or restricting consumption would not create inefficiency, and 'predicting' does not fit.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) encouraging\n\nವಿವರಣೆ: ಉತ್ಪಾದಕತೆಗೆ ಉತ್ತೇಜನ ನೀಡುವ ಬದಲು ಬಳಕೆಯನ್ನು 'encouraging' (ಪ್ರೋತ್ಸಾಹಿಸುವ) ಮೂಲಕ ಅದಕ್ಷತೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) encouraging\n\nವಿವರಣೆ: ಉತ್ಪಾದಕತೆಗೆ ಉತ್ತೇಜನ ನೀಡುವ ಬದಲು ಬಳಕೆಯನ್ನು 'encouraging' (ಪ್ರೋತ್ಸಾಹಿಸುವ) ಮೂಲಕ ಅದಕ್ಷತೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0021",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 13,
@@ -452,7 +572,17 @@
     "option_4_kannada": "mobility",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) uncertainty\n\nExplanation: '...abrupt changes could lead to uncertainty among vulnerable groups.' Sudden changes cause insecurity.\n\nOptions 1, 3 and 4 are incorrect: autonomy, resilience and mobility are positive outcomes that do not fit the caution.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) uncertainty\n\nವಿವರಣೆ: ಹಠಾತ್ ಬದಲಾವಣೆಗಳು ದುರ್ಬಲ ವರ್ಗಗಳಲ್ಲಿ 'uncertainty' (ಅನಿಶ್ಚಿತತೆ) ಉಂಟುಮಾಡಬಹುದು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) uncertainty\n\nವಿವರಣೆ: ಹಠಾತ್ ಬದಲಾವಣೆಗಳು ದುರ್ಬಲ ವರ್ಗಗಳಲ್ಲಿ 'uncertainty' (ಅನಿಶ್ಚಿತತೆ) ಉಂಟುಮಾಡಬಹುದು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0021",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 14,
@@ -487,7 +617,17 @@
     "option_4_kannada": "palatable",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) insipid\n\nExplanation: The antonym of 'tasty' is 'insipid' (lacking flavour), which also fits the contrast introduced by 'but'.\n\nOptions 1, 2 and 4 are incorrect: delicious, delectable and palatable are synonyms of 'tasty'.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) insipid\n\nವಿವರಣೆ: 'tasty' ಯ ವಿರುದ್ಧಾರ್ಥಕ 'insipid' (ರುಚಿಹೀನ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಇವು ಸಮಾನಾರ್ಥಕಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) insipid\n\nವಿವರಣೆ: 'tasty' ಯ ವಿರುದ್ಧಾರ್ಥಕ 'insipid' (ರುಚಿಹೀನ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಇವು ಸಮಾನಾರ್ಥಕಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 15,
@@ -522,7 +662,17 @@
     "option_4_kannada": "She said that she had been waiting for two hours and that she couldn't stay any longer.",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) She said that she had been waiting for two hours and that she couldn't stay any longer.\n\nExplanation: With a past reporting verb, 'have been waiting' → 'had been waiting' and 'can't' → 'couldn't'; 'that' is repeated for the second clause.\n\nOptions 1, 2 and 3 are incorrect: they fail to backshift one or both verbs.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) She said that she had been waiting for two hours and that she couldn't stay any longer.\n\nವಿವರಣೆ: ಭೂತಕಾಲದ ವರದಿ ಕ್ರಿಯಾಪದದಿಂದ 'have been waiting' → 'had been waiting', 'can't' → 'couldn't'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) She said that she had been waiting for two hours and that she couldn't stay any longer.\n\nವಿವರಣೆ: ಭೂತಕಾಲದ ವರದಿ ಕ್ರಿಯಾಪದದಿಂದ 'have been waiting' → 'had been waiting', 'can't' → 'couldn't'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 16,
@@ -557,7 +707,17 @@
     "option_4_kannada": "Accommodation was difficult to find.",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Her indispensible contributions were noted.\n\nExplanation: The correct spelling is 'indispensable' (-able), so 'indispensible' is misspelt.\n\nOptions 2, 3 and 4 are incorrect: embarrassment, occurrence and accommodation are spelt correctly.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Her indispensible contributions were noted.\n\nವಿವರಣೆ: ಸರಿಯಾದ ಕಾಗುಣಿತ 'indispensable'; 'indispensible' ತಪ್ಪು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ಸರಿಯಾದ ಕಾಗುಣಿತಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Her indispensible contributions were noted.\n\nವಿವರಣೆ: ಸರಿಯಾದ ಕಾಗುಣಿತ 'indispensable'; 'indispensible' ತಪ್ಪು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ಸರಿಯಾದ ಕಾಗುಣಿತಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 17,
@@ -592,7 +752,17 @@
     "option_4_kannada": "(B)(A)(C)(D)",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) (B)(A)(D)(C)\n\nExplanation: B introduces the topic (child labour). A adds to it ('Along with missing their education...'). D mentions the laws framed to curb 'this evil'. C ('However... reinforce these laws') must follow D. So B-A-D-C.\n\nOptions 2, 3 and 4 are incorrect: C cannot precede D, since 'these laws' refers back to D.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) (B)(A)(D)(C)\n\nವಿವರಣೆ: B ವಿಷಯ ಪರಿಚಯ; A ಅದಕ್ಕೆ ಪೂರಕ; D ಕಾನೂನುಗಳು; C 'these laws' ಎಂದು D ಯನ್ನು ಅನುಸರಿಸುತ್ತದೆ – B-A-D-C.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) (B)(A)(D)(C)\n\nವಿವರಣೆ: B ವಿಷಯ ಪರಿಚಯ; A ಅದಕ್ಕೆ ಪೂರಕ; D ಕಾನೂನುಗಳು; C 'these laws' ಎಂದು D ಯನ್ನು ಅನುಸರಿಸುತ್ತದೆ – B-A-D-C.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0022",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 18,
@@ -627,7 +797,17 @@
     "option_4_kannada": "Past perfect continuous",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Past perfect continuous\n\nExplanation: 'Had been + verb-ing' is the past perfect continuous tense.\n\nOptions 1, 2 and 3 are incorrect: present perfect uses 'has/have + past participle', present perfect continuous 'has/have been + -ing', and past perfect 'had + past participle'.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) Past perfect continuous\n\nವಿವರಣೆ: 'had been + -ing' – ಪಾಸ್ಟ್ ಪರ್ಫೆಕ್ಟ್ ಕಂಟಿನ್ಯೂಯಸ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) Past perfect continuous\n\nವಿವರಣೆ: 'had been + -ing' – ಪಾಸ್ಟ್ ಪರ್ಫೆಕ್ಟ್ ಕಂಟಿನ್ಯೂಯಸ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 19,
@@ -662,7 +842,17 @@
     "option_4_kannada": "had been visited",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) had visited\n\nExplanation: As per the key, 'had visited' is taken as the answer, since a past time expression ('last year') rules out the present perfect forms. (Note: the answer follows the KEA key; strictly, a single completed action with 'last year' takes the simple past 'visited', which is not among the options.)\n\nOptions 1, 3 and 4 are incorrect: the present perfect cannot be used with 'last year', and 'had been visited' is passive.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) had visited\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ 'had visited' – 'last year' ಇರುವುದರಿಂದ ಪ್ರೆಸೆಂಟ್ ಪರ್ಫೆಕ್ಟ್ ಬಳಸಲಾಗದು. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ; ನಿಖರವಾಗಿ ಸಿಂಪಲ್ ಪಾಸ್ಟ್ 'visited' ಸೂಕ್ತ, ಅದು ಆಯ್ಕೆಗಳಲ್ಲಿಲ್ಲ.)\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) had visited\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ 'had visited' – 'last year' ಇರುವುದರಿಂದ ಪ್ರೆಸೆಂಟ್ ಪರ್ಫೆಕ್ಟ್ ಬಳಸಲಾಗದು. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ; ನಿಖರವಾಗಿ ಸಿಂಪಲ್ ಪಾಸ್ಟ್ 'visited' ಸೂಕ್ತ, ಅದು ಆಯ್ಕೆಗಳಲ್ಲಿಲ್ಲ.)\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 20,
@@ -696,7 +886,17 @@
     "option_4_kannada": "does he?",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) does he?\n\nExplanation: 'Never' makes the statement negative, so the tag is positive; the simple present 'turns' takes 'does': '..., does he?'\n\nOptions 1, 2 and 3 are incorrect: a negative tag does not suit a negative statement, and 'did' is the wrong tense.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) does he?\n\nವಿವರಣೆ: 'never' ನಕಾರಾತ್ಮಕ – ಧನಾತ್ಮಕ ಟ್ಯಾಗ್; ಸಿಂಪಲ್ ಪ್ರೆಸೆಂಟ್ – 'does he?'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) does he?\n\nವಿವರಣೆ: 'never' ನಕಾರಾತ್ಮಕ – ಧನಾತ್ಮಕ ಟ್ಯಾಗ್; ಸಿಂಪಲ್ ಪ್ರೆಸೆಂಟ್ – 'does he?'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 21,
@@ -732,7 +932,17 @@
     "option_4_kannada": "ಪರಿಮಾಣವಾಚಕ - ಎಳೆಯನ್, ಪೊಲ್ಲನ್, ಪೆಱತು",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) ಪರಿಮಾಣವಾಚಕ (quantitative) - ಎಳೆಯನ್, ಪೊಲ್ಲನ್, ಪೆಱತು\n\nExplanation: ಎಳೆಯನ್ (a young one), ಪೊಲ್ಲನ್ (a bad one) and ಪೆಱತು (another thing) describe quality or kind, not quantity, so labelling them Parimanavachaka is wrong.\n\nOptions 1, 2 and 3 are correctly matched: ಒಳ್ಳಿದನ್/ಒಳ್ಳಿದಳ್/ಒಳ್ಳಿತು are qualitative forms in the three genders, ಅದು/ಅವನ್/ಅವಳ್ are pronouns, and ಒಂದು/ಒರ್ವನ್/ಒರ್ವಳ್ are numeral forms.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಪರಿಮಾಣವಾಚಕ - ಎಳೆಯನ್, ಪೊಲ್ಲನ್, ಪೆಱತು\n\nವಿವರಣೆ: ಎಳೆಯನ್, ಪೊಲ್ಲನ್, ಪೆಱತು – ಇವು ಗುಣ/ಪ್ರಕಾರ ಸೂಚಕಗಳು, ಪರಿಮಾಣ ಸೂಚಕಗಳಲ್ಲ; ಆದ್ದರಿಂದ ಆಯ್ಕೆ 4 ಹೊಂದಾಣಿಕೆಯಾಗಿಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ಸರಿಯಾಗಿ ಹೊಂದಿಕೆಯಾಗಿವೆ: ಒಳ್ಳಿದನ್/ಒಳ್ಳಿದಳ್/ಒಳ್ಳಿತು – ಗುಣವಾಚಕ; ಅದು/ಅವನ್/ಅವಳ್ – ಸರ್ವನಾಮ; ಒಂದು/ಒರ್ವನ್/ಒರ್ವಳ್ – ಸಂಖ್ಯಾವಾಚಕ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಪರಿಮಾಣವಾಚಕ - ಎಳೆಯನ್, ಪೊಲ್ಲನ್, ಪೆಱತು\n\nವಿವರಣೆ: ಎಳೆಯನ್, ಪೊಲ್ಲನ್, ಪೆಱತು – ಇವು ಗುಣ/ಪ್ರಕಾರ ಸೂಚಕಗಳು, ಪರಿಮಾಣ ಸೂಚಕಗಳಲ್ಲ; ಆದ್ದರಿಂದ ಆಯ್ಕೆ 4 ಹೊಂದಾಣಿಕೆಯಾಗಿಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ಸರಿಯಾಗಿ ಹೊಂದಿಕೆಯಾಗಿವೆ: ಒಳ್ಳಿದನ್/ಒಳ್ಳಿದಳ್/ಒಳ್ಳಿತು – ಗುಣವಾಚಕ; ಅದು/ಅವನ್/ಅವಳ್ – ಸರ್ವನಾಮ; ಒಂದು/ಒರ್ವನ್/ಒರ್ವಳ್ – ಸಂಖ್ಯಾವಾಚಕ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 22,
@@ -768,7 +978,17 @@
     "option_4_kannada": "ಧಾತು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) ಪ್ರಕೃತಿ (stem/base)\n\nExplanation: In Kannada, gender depends on meaning (ಅರ್ಥಾನುಸಾರಿ ಲಿಂಗ), so it is inherent in the noun stem (ಪ್ರಕೃತಿ) itself rather than being marked by a suffix. For example, ಅರಸ is masculine and ಮರ is neuter by meaning.\n\nOptions 1, 2 and 4 are incorrect: gender is not decided basically by the suffix, and ಧಾತು refers to verb roots.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಪ್ರಕೃತಿ\n\nವಿವರಣೆ: ಕನ್ನಡದಲ್ಲಿ ಲಿಂಗ ಅರ್ಥಾನುಸಾರಿ; ಆದ್ದರಿಂದ ಅದು ಮೂಲತಃ ನಾಮಪ್ರಕೃತಿಯಲ್ಲೇ ಅಡಕವಾಗಿರುತ್ತದೆ (ಉದಾ: ಅರಸ – ಪುಲ್ಲಿಂಗ, ಮರ – ನಪುಂಸಕಲಿಂಗ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಪ್ರತ್ಯಯದಿಂದ ಮೂಲತಃ ನಿರ್ಧಾರವಾಗುವುದಿಲ್ಲ; ಧಾತು ಕ್ರಿಯಾಮೂಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಪ್ರಕೃತಿ\n\nವಿವರಣೆ: ಕನ್ನಡದಲ್ಲಿ ಲಿಂಗ ಅರ್ಥಾನುಸಾರಿ; ಆದ್ದರಿಂದ ಅದು ಮೂಲತಃ ನಾಮಪ್ರಕೃತಿಯಲ್ಲೇ ಅಡಕವಾಗಿರುತ್ತದೆ (ಉದಾ: ಅರಸ – ಪುಲ್ಲಿಂಗ, ಮರ – ನಪುಂಸಕಲಿಂಗ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಪ್ರತ್ಯಯದಿಂದ ಮೂಲತಃ ನಿರ್ಧಾರವಾಗುವುದಿಲ್ಲ; ಧಾತು ಕ್ರಿಯಾಮೂಲ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 23,
@@ -804,7 +1024,17 @@
     "option_4_kannada": "ಬಿನ್ನ ಬೇದ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) ಭಿನ್ನ ಭೇಧ\n\nExplanation: 'ಭಿನ್ನ' (different) is written with the aspirated ಭ. Among the options, only option 1 has ಭಿನ್ನ correctly, so the key takes option 1.\n\nOptions 2, 3 and 4 are incorrect: they begin with ಬಿನ್ನ (unaspirated ಬ). (Note: the answer follows the KEA key; the fully correct form is 'ಭಿನ್ನ ಭೇದ', with ದ, not ಧ.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಭಿನ್ನ ಭೇಧ\n\nವಿವರಣೆ: 'ಭಿನ್ನ' ಮಹಾಪ್ರಾಣ 'ಭ' ದಿಂದ; ಆಯ್ಕೆಗಳಲ್ಲಿ ಆಯ್ಕೆ 1 ರಲ್ಲಿ ಮಾತ್ರ 'ಭಿನ್ನ' ಸರಿಯಾಗಿದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 'ಬಿನ್ನ' ಅಲ್ಪಪ್ರಾಣ. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ; ಸಂಪೂರ್ಣ ಶುದ್ಧರೂಪ 'ಭಿನ್ನ ಭೇದ'.)"
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಭಿನ್ನ ಭೇಧ\n\nವಿವರಣೆ: 'ಭಿನ್ನ' ಮಹಾಪ್ರಾಣ 'ಭ' ದಿಂದ; ಆಯ್ಕೆಗಳಲ್ಲಿ ಆಯ್ಕೆ 1 ರಲ್ಲಿ ಮಾತ್ರ 'ಭಿನ್ನ' ಸರಿಯಾಗಿದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 'ಬಿನ್ನ' ಅಲ್ಪಪ್ರಾಣ. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ; ಸಂಪೂರ್ಣ ಶುದ್ಧರೂಪ 'ಭಿನ್ನ ಭೇದ'.)",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 24,
@@ -840,7 +1070,17 @@
     "option_4_kannada": "(b), (a), (c), (d)",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) (b), (c), (a), (d)\n\nExplanation: The proverb is 'ದಂತ ಹೋದರೂ ಪಂಥ ಬಿಡ' (he won't give up his obstinacy even if he loses his teeth) = (b), (c), (a), (d).\n\nOptions 1, 2 and 4 are incorrect: they do not form the proverb.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (b), (c), (a), (d)\n\nವಿವರಣೆ: ಗಾದೆ – 'ದಂತ ಹೋದರೂ ಪಂಥ ಬಿಡ' = (b), (c), (a), (d).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (b), (c), (a), (d)\n\nವಿವರಣೆ: ಗಾದೆ – 'ದಂತ ಹೋದರೂ ಪಂಥ ಬಿಡ' = (b), (c), (a), (d).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 25,
@@ -875,7 +1115,17 @@
     "option_4_kannada": "(a), (b), (c), (e), (d)",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) (c), (e), (a), (b), (d)\n\nExplanation: 'ಕನ್ನಡ ನಾಡಿನಲ್ಲಿ ಕನ್ನಡವೇ ರಾಜ-ರಾಣಿ ಎಲ್ಲವೂ' (In the Kannada land, Kannada is king, queen and everything) = (c), (e), (a), (b), (d).\n\nOptions 2, 3 and 4 are incorrect: they do not give a meaningful sentence.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) (c), (e), (a), (b), (d)\n\nವಿವರಣೆ: 'ಕನ್ನಡ ನಾಡಿನಲ್ಲಿ ಕನ್ನಡವೇ ರಾಜ-ರಾಣಿ ಎಲ್ಲವೂ' = (c), (e), (a), (b), (d).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) (c), (e), (a), (b), (d)\n\nವಿವರಣೆ: 'ಕನ್ನಡ ನಾಡಿನಲ್ಲಿ ಕನ್ನಡವೇ ರಾಜ-ರಾಣಿ ಎಲ್ಲವೂ' = (c), (e), (a), (b), (d).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0010",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 26,
@@ -909,7 +1159,17 @@
     "option_4_kannada": "೧೬೯೯ ಮತ್ತು ೧೬೯೬",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) ೧೯೬೯ ಮತ್ತು ೧೬೯೬\n\nExplanation: Kannada numerals: ೧ = 1, ೬ = 6, ೯ = 9. So 1969 = ೧೯೬೯ and 1696 = ೧೬೯೬, in that order.\n\nOptions 1, 3 and 4 are incorrect: they reverse or jumble the digits 6 and 9. (The printed options are reproduced in the figure.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ೧೯೬೯ ಮತ್ತು ೧೬೯೬\n\nವಿವರಣೆ: ಕನ್ನಡ ಅಂಕಿಗಳು: ೧ = 1, ೬ = 6, ೯ = 9. ಆದ್ದರಿಂದ 1969 = ೧೯೬೯, 1696 = ೧೬೯೬.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 6 ಮತ್ತು 9 ಅಂಕಿಗಳು ಅದಲುಬದಲಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ೧೯೬೯ ಮತ್ತು ೧೬೯೬\n\nವಿವರಣೆ: ಕನ್ನಡ ಅಂಕಿಗಳು: ೧ = 1, ೬ = 6, ೯ = 9. ಆದ್ದರಿಂದ 1969 = ೧೯೬೯, 1696 = ೧೬೯೬.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 6 ಮತ್ತು 9 ಅಂಕಿಗಳು ಅದಲುಬದಲಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 27,
@@ -946,7 +1206,17 @@
     "option_4_kannada": "ಬಿ ಮತ್ತು ಸಿ ಸರಿ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) B and C correct\n\nExplanation: The yogavahas, anusvara (ಂ) and visarga (ಃ), cannot be pronounced on their own. They are sounded only after a vowel (ಅಂ, ಅಃ), so B and C are correct.\n\nA is incorrect because they are not independent, and D is incorrect because they attach to a vowel sound.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಬಿ ಮತ್ತು ಸಿ ಸರಿ\n\nವಿವರಣೆ: ಯೋಗವಾಹಗಳು (ಅನುಸ್ವಾರ ಂ, ವಿಸರ್ಗ ಃ) ಸ್ವತಂತ್ರವಾಗಿ ಉಚ್ಚರಿಸಲ್ಪಡುವುದಿಲ್ಲ; ಸ್ವರದೊಂದಿಗೆ ಮಾತ್ರ (ಅಂ, ಅಃ) ಉಚ್ಚರಿಸಲ್ಪಡುತ್ತವೆ – ಬಿ ಮತ್ತು ಸಿ ಸರಿ.\n\nಹೇಳಿಕೆ ಎ ಮತ್ತು ಡಿ ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಬಿ ಮತ್ತು ಸಿ ಸರಿ\n\nವಿವರಣೆ: ಯೋಗವಾಹಗಳು (ಅನುಸ್ವಾರ ಂ, ವಿಸರ್ಗ ಃ) ಸ್ವತಂತ್ರವಾಗಿ ಉಚ್ಚರಿಸಲ್ಪಡುವುದಿಲ್ಲ; ಸ್ವರದೊಂದಿಗೆ ಮಾತ್ರ (ಅಂ, ಅಃ) ಉಚ್ಚರಿಸಲ್ಪಡುತ್ತವೆ – ಬಿ ಮತ್ತು ಸಿ ಸರಿ.\n\nಹೇಳಿಕೆ ಎ ಮತ್ತು ಡಿ ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 28,
@@ -982,7 +1252,17 @@
     "option_4_kannada": "ಹೇಳಿಕೆ-I ಸರಿ ಮತ್ತು ಹೇಳಿಕೆ-II ತಪ್ಪು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Statement-I is wrong, Statement-II is correct\n\nExplanation:\n\nStatement I is wrong: mahaprana letters are not native to Dravidian languages; they entered Kannada through Sanskrit and Prakrit loanwords.\n\nStatement II is correct: it is customary to use them in borrowed Sanskrit/Prakrit words and, for emotional intensity, in onomatopoeic words (e.g., ಧಗಧಗ, ಝಳಝಳ).\n\nHence Statement I is wrong and Statement II is correct.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ-I ತಪ್ಪು, ಹೇಳಿಕೆ-II ಸರಿ\n\nವಿವರಣೆ:\n\nಹೇಳಿಕೆ-I ತಪ್ಪಾಗಿದೆ: ಮಹಾಪ್ರಾಣಗಳು ದ್ರಾವಿಡ ಭಾಷೆಗಳಿಗೆ ಸ್ವಾಭಾವಿಕವಲ್ಲ; ಸಂಸ್ಕೃತ-ಪ್ರಾಕೃತ ಪದಗಳ ಮೂಲಕ ಬಂದಿವೆ.\n\nಹೇಳಿಕೆ-II ಸರಿಯಾಗಿದೆ: ಸಂಸ್ಕೃತ-ಪ್ರಾಕೃತ ಶಬ್ದಗಳಲ್ಲಿ ಮತ್ತು ಭಾವತೀವ್ರತೆಗಾಗಿ ಅನುಕರಣ ಶಬ್ದಗಳಲ್ಲಿ (ಧಗಧಗ, ಝಳಝಳ) ಅವುಗಳ ಬಳಕೆ ರೂಢಿಯಲ್ಲಿದೆ.\n\nಆದ್ದರಿಂದ ಹೇಳಿಕೆ-I ತಪ್ಪು, ಹೇಳಿಕೆ-II ಸರಿ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ-I ತಪ್ಪು, ಹೇಳಿಕೆ-II ಸರಿ\n\nವಿವರಣೆ:\n\nಹೇಳಿಕೆ-I ತಪ್ಪಾಗಿದೆ: ಮಹಾಪ್ರಾಣಗಳು ದ್ರಾವಿಡ ಭಾಷೆಗಳಿಗೆ ಸ್ವಾಭಾವಿಕವಲ್ಲ; ಸಂಸ್ಕೃತ-ಪ್ರಾಕೃತ ಪದಗಳ ಮೂಲಕ ಬಂದಿವೆ.\n\nಹೇಳಿಕೆ-II ಸರಿಯಾಗಿದೆ: ಸಂಸ್ಕೃತ-ಪ್ರಾಕೃತ ಶಬ್ದಗಳಲ್ಲಿ ಮತ್ತು ಭಾವತೀವ್ರತೆಗಾಗಿ ಅನುಕರಣ ಶಬ್ದಗಳಲ್ಲಿ (ಧಗಧಗ, ಝಳಝಳ) ಅವುಗಳ ಬಳಕೆ ರೂಢಿಯಲ್ಲಿದೆ.\n\nಆದ್ದರಿಂದ ಹೇಳಿಕೆ-I ತಪ್ಪು, ಹೇಳಿಕೆ-II ಸರಿ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 29,
@@ -1018,7 +1298,17 @@
     "option_4_kannada": "ಹೇಳಿಕೆ-I ಸರಿ ಮತ್ತು ಹೇಳಿಕೆ-II ತಪ್ಪು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Both Statement-I and Statement-II correct\n\nExplanation:\n\nStatement I is correct: a formal (official) letter carries a subject line.\n\nStatement II is correct: personal (informal) letters do not need a subject line.\n\nHence both are correct.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ-I ಮತ್ತು ಹೇಳಿಕೆ-II ಎರಡೂ ಸರಿ\n\nವಿವರಣೆ:\n\nಹೇಳಿಕೆ-I ಸರಿಯಾಗಿದೆ: ಔಪಚಾರಿಕ ಪತ್ರದಲ್ಲಿ 'ವಿಷಯ' ಬರೆಯಬೇಕು.\n\nಹೇಳಿಕೆ-II ಸರಿಯಾಗಿದೆ: ಅನೌಪಚಾರಿಕ ಪತ್ರಗಳಿಗೆ ವಿಷಯ ಅಗತ್ಯವಿಲ್ಲ.\n\nಆದ್ದರಿಂದ ಎರಡೂ ಸರಿ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ-I ಮತ್ತು ಹೇಳಿಕೆ-II ಎರಡೂ ಸರಿ\n\nವಿವರಣೆ:\n\nಹೇಳಿಕೆ-I ಸರಿಯಾಗಿದೆ: ಔಪಚಾರಿಕ ಪತ್ರದಲ್ಲಿ 'ವಿಷಯ' ಬರೆಯಬೇಕು.\n\nಹೇಳಿಕೆ-II ಸರಿಯಾಗಿದೆ: ಅನೌಪಚಾರಿಕ ಪತ್ರಗಳಿಗೆ ವಿಷಯ ಅಗತ್ಯವಿಲ್ಲ.\n\nಆದ್ದರಿಂದ ಎರಡೂ ಸರಿ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 30,
@@ -1054,7 +1344,17 @@
     "option_4_kannada": "ಯಮಕ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) ಅಪಹ್ನುತಿ (Apahnuti)\n\nExplanation: In Apahnuti alankara, the real object (upameya) is denied and the object of comparison (upamana) is asserted in its place: 'this is NOT a school, it IS a temple of learning.'\n\nOptions 1, 2 and 4 are incorrect: Rupaka identifies the two without denial, Drishtanta gives a parallel example, and Yamaka repeats the same syllables with different meanings.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಅಪಹ್ನುತಿ\n\nವಿವರಣೆ: ಉಪಮೇಯವನ್ನು ನಿರಾಕರಿಸಿ (ಶಾಲೆಯಲ್ಲ) ಉಪಮಾನವನ್ನು ಸ್ಥಾಪಿಸುವುದು (ವಿದ್ಯಾ ದೇಗುಲ) ಅಪಹ್ನುತಿ ಅಲಂಕಾರ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ರೂಪಕದಲ್ಲಿ ನಿರಾಕರಣೆ ಇಲ್ಲ; ದೃಷ್ಟಾಂತದಲ್ಲಿ ಸಮಾನ ಉದಾಹರಣೆ; ಯಮಕದಲ್ಲಿ ಅಕ್ಷರಗಳ ಪುನರಾವೃತ್ತಿ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಅಪಹ್ನುತಿ\n\nವಿವರಣೆ: ಉಪಮೇಯವನ್ನು ನಿರಾಕರಿಸಿ (ಶಾಲೆಯಲ್ಲ) ಉಪಮಾನವನ್ನು ಸ್ಥಾಪಿಸುವುದು (ವಿದ್ಯಾ ದೇಗುಲ) ಅಪಹ್ನುತಿ ಅಲಂಕಾರ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ರೂಪಕದಲ್ಲಿ ನಿರಾಕರಣೆ ಇಲ್ಲ; ದೃಷ್ಟಾಂತದಲ್ಲಿ ಸಮಾನ ಉದಾಹರಣೆ; ಯಮಕದಲ್ಲಿ ಅಕ್ಷರಗಳ ಪುನರಾವೃತ್ತಿ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 31,
@@ -1089,7 +1389,17 @@
     "option_4_kannada": "ನಿಷ್ಪತ್ತಿ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) ವ್ಯುತ್ಪತ್ತಿ\n\nExplanation: The correct word is ವ್ಯುತ್ಪತ್ತಿ (ವಿ + ಉತ್ಪತ್ತಿ, yan sandhi), meaning etymology or learning, written with the short ು.\n\nOptions 1, 2 and 4 are incorrect: ಹ್ಯೂತ್ಪತ್ತಿ and ವ್ಯೂತ್ಪತ್ತಿ are misspellings, and ನಿಷ್ಪತ್ತಿ (accomplishment) is a different word.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ವ್ಯುತ್ಪತ್ತಿ\n\nವಿವರಣೆ: ಸರಿಯಾದ ರೂಪ 'ವ್ಯುತ್ಪತ್ತಿ' (ವಿ + ಉತ್ಪತ್ತಿ – ಯಣ್ ಸಂಧಿ), ಹ್ರಸ್ವ 'ು'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಹ್ಯೂತ್ಪತ್ತಿ, ವ್ಯೂತ್ಪತ್ತಿ ತಪ್ಪು ಕಾಗುಣಿತ; ನಿಷ್ಪತ್ತಿ ಬೇರೆ ಅರ್ಥದ ಪದ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ವ್ಯುತ್ಪತ್ತಿ\n\nವಿವರಣೆ: ಸರಿಯಾದ ರೂಪ 'ವ್ಯುತ್ಪತ್ತಿ' (ವಿ + ಉತ್ಪತ್ತಿ – ಯಣ್ ಸಂಧಿ), ಹ್ರಸ್ವ 'ು'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಹ್ಯೂತ್ಪತ್ತಿ, ವ್ಯೂತ್ಪತ್ತಿ ತಪ್ಪು ಕಾಗುಣಿತ; ನಿಷ್ಪತ್ತಿ ಬೇರೆ ಅರ್ಥದ ಪದ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 32,
@@ -1124,7 +1434,17 @@
     "option_4_kannada": "ಕಣಿವೆ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) ಜಲಪಾತ (waterfall)\n\nExplanation: ತಡಸಲು (also ಅಬ್ಬಿ, ಜೋಗ) means a waterfall (ಜಲಪಾತ).\n\nOptions 1, 2 and 4 are incorrect: ghat, precipice and valley are different landforms.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಜಲಪಾತ\n\nವಿವರಣೆ: 'ತಡಸಲು' ಎಂದರೆ ಜಲಪಾತ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಜಲಪಾತ\n\nವಿವರಣೆ: 'ತಡಸಲು' ಎಂದರೆ ಜಲಪಾತ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 33,
@@ -1159,7 +1479,17 @@
     "option_4_kannada": "ಎಳವಳ್ಳಿ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) ಕಣ್ಬೇಟ\n\nExplanation: As per the key, ಕಣ್ಬೇಟ (ಕಣ್ + ಬೇಟ) is not an example. The two members simply join without any consonant change, whereas the others show Adesha: ನೀರ್ + ತೊವಲ್ → ನೀರ್ದೊವಲ್ (ತ → ದ), ನುಣ್ + ಕರ → ನುಣ್ಗರ (ಕ → ಗ), ಎಳ + ಬಳ್ಳಿ → ಎಳವಳ್ಳಿ (ಬ → ವ).\n\nOptions 1, 3 and 4 are incorrect: they are examples of Kannada consonant (Adesha) sandhi.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಕಣ್ಬೇಟ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ 'ಕಣ್ಬೇಟ' (ಕಣ್ + ಬೇಟ) – ವ್ಯಂಜನ ಬದಲಾವಣೆ ಇಲ್ಲ. ಇತರವುಗಳಲ್ಲಿ ಆದೇಶ: ನೀರ್ + ತೊವಲ್ → ನೀರ್ದೊವಲ್ (ತ → ದ), ನುಣ್ + ಕರ → ನುಣ್ಗರ (ಕ → ಗ), ಎಳ + ಬಳ್ಳಿ → ಎಳವಳ್ಳಿ (ಬ → ವ).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಕಣ್ಬೇಟ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ 'ಕಣ್ಬೇಟ' (ಕಣ್ + ಬೇಟ) – ವ್ಯಂಜನ ಬದಲಾವಣೆ ಇಲ್ಲ. ಇತರವುಗಳಲ್ಲಿ ಆದೇಶ: ನೀರ್ + ತೊವಲ್ → ನೀರ್ದೊವಲ್ (ತ → ದ), ನುಣ್ + ಕರ → ನುಣ್ಗರ (ಕ → ಗ), ಎಳ + ಬಳ್ಳಿ → ಎಳವಳ್ಳಿ (ಬ → ವ).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 34,
@@ -1194,7 +1524,17 @@
     "option_4_kannada": "(b) ಮತ್ತು (c)",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) (b) and (c)\n\nExplanation: In ಬಾಯ್ಸವಿ (ಬಾಯ್ + ಸವಿ) and ಬೆಳ್ಸರಿ (ಬೆಳ್ + ಸರಿ), the words just join without any sound change, so no sandhi operation takes place.\n\n(a) and (d) show Adesha sandhi: ಮೆಲ್ + ಪಾಸು → ಮೆಲ್ವಾಸು (ಪ → ವ) and ಪೊನ್ + ಚುರಿಗೆ → ಪೊಂಜುರಿಗೆ (ಚ → ಜ).\n\nHence (b) and (c).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) (b) ಮತ್ತು (c)\n\nವಿವರಣೆ: ಬಾಯ್ + ಸವಿ = ಬಾಯ್ಸವಿ, ಬೆಳ್ + ಸರಿ = ಬೆಳ್ಸರಿ – ಯಾವ ಧ್ವನಿ ಬದಲಾವಣೆಯೂ ಇಲ್ಲ; ಸಂಧಿಕಾರ್ಯವಿಲ್ಲ.\n\n(a) ಮೆಲ್ + ಪಾಸು → ಮೆಲ್ವಾಸು (ಪ → ವ), (d) ಪೊನ್ + ಚುರಿಗೆ → ಪೊಂಜುರಿಗೆ (ಚ → ಜ) – ಆದೇಶ ಸಂಧಿ.\n\nಆದ್ದರಿಂದ (b) ಮತ್ತು (c)."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) (b) ಮತ್ತು (c)\n\nವಿವರಣೆ: ಬಾಯ್ + ಸವಿ = ಬಾಯ್ಸವಿ, ಬೆಳ್ + ಸರಿ = ಬೆಳ್ಸರಿ – ಯಾವ ಧ್ವನಿ ಬದಲಾವಣೆಯೂ ಇಲ್ಲ; ಸಂಧಿಕಾರ್ಯವಿಲ್ಲ.\n\n(a) ಮೆಲ್ + ಪಾಸು → ಮೆಲ್ವಾಸು (ಪ → ವ), (d) ಪೊನ್ + ಚುರಿಗೆ → ಪೊಂಜುರಿಗೆ (ಚ → ಜ) – ಆದೇಶ ಸಂಧಿ.\n\nಆದ್ದರಿಂದ (b) ಮತ್ತು (c).",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 35,
@@ -1231,7 +1571,17 @@
     "option_4_kannada": "a – ii, b – iii, c – iv, d – i",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a – iv, b – iii, c – i, d – ii\n\nExplanation:\n(a) Jashtva → ಅಜಾದಿ (ಅಚ್ + ಆದಿ, ಚ → ಜ) (iv).\n(b) Shchutva → ಮನಶ್ಚಪಲ (ಮನಸ್ + ಚಪಲ, ಸ → ಶ) (iii).\n(c) Anunasika → ಕಮ್ಮನಿ (a nasal-assimilated form) (i).\n(d) Prakriti bhava (no change) → ಸತ್ಸಂಗ (ಸತ್ + ಸಂಗ) (ii).\nSo a-iv, b-iii, c-i, d-ii.\n\nOptions 2, 3 and 4 are incorrect: they mismatch the sandhis.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – iv, b – iii, c – i, d – ii\n\nವಿವರಣೆ:\n(a) ಜಶ್ತ್ವ → ಅಜಾದಿ (ಅಚ್ + ಆದಿ) (iv).\n(b) ಶ್ಚುತ್ವ → ಮನಶ್ಚಪಲ (ಮನಸ್ + ಚಪಲ) (iii).\n(c) ಅನುನಾಸಿಕ → ಕಮ್ಮನಿ (i).\n(d) ಪ್ರಕೃತಿ ಭಾವ → ಸತ್ಸಂಗ (ii).\nಅಂದರೆ a-iv, b-iii, c-i, d-ii.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – iv, b – iii, c – i, d – ii\n\nವಿವರಣೆ:\n(a) ಜಶ್ತ್ವ → ಅಜಾದಿ (ಅಚ್ + ಆದಿ) (iv).\n(b) ಶ್ಚುತ್ವ → ಮನಶ್ಚಪಲ (ಮನಸ್ + ಚಪಲ) (iii).\n(c) ಅನುನಾಸಿಕ → ಕಮ್ಮನಿ (i).\n(d) ಪ್ರಕೃತಿ ಭಾವ → ಸತ್ಸಂಗ (ii).\nಅಂದರೆ a-iv, b-iii, c-i, d-ii.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 36,
@@ -1267,7 +1617,17 @@
     "option_4_kannada": "ನದ್ಯ + ಉದಕ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) ನದಿ + ಉದಕ\n\nExplanation: ನದಿ + ಉದಕ = ನದ್ಯುದಕ: in Yan sandhi, ಇ followed by a dissimilar vowel becomes ಯ್.\n\nOptions 1, 2 and 4 are incorrect: they do not give the original words.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ನದಿ + ಉದಕ\n\nವಿವರಣೆ: ನದಿ + ಉದಕ = ನದ್ಯುದಕ – ಯಣ್ ಸಂಧಿ (ಇ → ಯ್).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ನದಿ + ಉದಕ\n\nವಿವರಣೆ: ನದಿ + ಉದಕ = ನದ್ಯುದಕ – ಯಣ್ ಸಂಧಿ (ಇ → ಯ್).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 37,
@@ -1302,7 +1662,17 @@
     "option_4_kannada": "(c) ಮತ್ತು (d)",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) (b) and (c)\n\nExplanation:\n\n(b) ಪ್ರಾಗೈತಿಹಾಸ = ಪ್ರಾಕ್ + ಐತಿಹಾಸ (ಕ → ಗ) is Jashtva, a consonant sandhi.\n\n(c) ಹೃನ್ಮಂದಿರ = ಹೃತ್ + ಮಂದಿರ (ತ → ನ) is Anunasika, a consonant sandhi.\n\n(a) ಗ್ರಾಮ + ಉದ್ಧಾರ is Guna sandhi and (d) ಪ್ರಥಮ + ಏಕಾದಶಿ is Vriddhi sandhi – both vowel sandhis.\n\nHence (b) and (c).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (b) ಮತ್ತು (c)\n\nವಿವರಣೆ:\n\n(b) ಪ್ರಾಕ್ + ಐತಿಹಾಸ – ಜಶ್ತ್ವ (ವ್ಯಂಜನ ಸಂಧಿ).\n\n(c) ಹೃತ್ + ಮಂದಿರ – ಅನುನಾಸಿಕ (ವ್ಯಂಜನ ಸಂಧಿ).\n\n(a) ಗ್ರಾಮ + ಉದ್ಧಾರ – ಗುಣ; (d) ಪ್ರಥಮ + ಏಕಾದಶಿ – ವೃದ್ಧಿ – ಸ್ವರ ಸಂಧಿಗಳು.\n\nಆದ್ದರಿಂದ (b) ಮತ್ತು (c)."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (b) ಮತ್ತು (c)\n\nವಿವರಣೆ:\n\n(b) ಪ್ರಾಕ್ + ಐತಿಹಾಸ – ಜಶ್ತ್ವ (ವ್ಯಂಜನ ಸಂಧಿ).\n\n(c) ಹೃತ್ + ಮಂದಿರ – ಅನುನಾಸಿಕ (ವ್ಯಂಜನ ಸಂಧಿ).\n\n(a) ಗ್ರಾಮ + ಉದ್ಧಾರ – ಗುಣ; (d) ಪ್ರಥಮ + ಏಕಾದಶಿ – ವೃದ್ಧಿ – ಸ್ವರ ಸಂಧಿಗಳು.\n\nಆದ್ದರಿಂದ (b) ಮತ್ತು (c).",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 38,
@@ -1337,7 +1707,17 @@
     "option_4_kannada": "a – iv, b – ii, c – i, d – iii",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a – iv, b – ii, c – i, d – iii\n\nExplanation: ಅವನು – third person singular (iv); ಅವು – third person plural (ii); ನಾನು – first person singular (i); ನೀವು – second person plural (iii). So a-iv, b-ii, c-i, d-iii.\n\nOptions 1, 2 and 3 are incorrect: they mismatch the pronouns.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a – iv, b – ii, c – i, d – iii\n\nವಿವರಣೆ: ಅವನು – ಪ್ರಥಮ ಪುರುಷ ಏಕವಚನ; ಅವು – ಪ್ರಥಮ ಪುರುಷ ಬಹುವಚನ; ನಾನು – ಉತ್ತಮ ಪುರುಷ ಏಕವಚನ; ನೀವು – ಮಧ್ಯಮ ಪುರುಷ ಬಹುವಚನ – a-iv, b-ii, c-i, d-iii.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a – iv, b – ii, c – i, d – iii\n\nವಿವರಣೆ: ಅವನು – ಪ್ರಥಮ ಪುರುಷ ಏಕವಚನ; ಅವು – ಪ್ರಥಮ ಪುರುಷ ಬಹುವಚನ; ನಾನು – ಉತ್ತಮ ಪುರುಷ ಏಕವಚನ; ನೀವು – ಮಧ್ಯಮ ಪುರುಷ ಬಹುವಚನ – a-iv, b-ii, c-i, d-iii.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 39,
@@ -1373,7 +1753,17 @@
     "option_4_kannada": "a – ii, b – i, c – iv, d – iii",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a – iii, b – i, c – iv, d – ii\n\nExplanation: ಕೆಲವು (some) – quantitative (iii); ಎಂಥ (what kind) – kind (i); ಎಡ (left) – directional (iv); ಮರ (tree) – object noun (ii). So a-iii, b-i, c-iv, d-ii.\n\nOptions 2, 3 and 4 are incorrect: they mismatch the words.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – iii, b – i, c – iv, d – ii\n\nವಿವರಣೆ: ಕೆಲವು – ಪರಿಮಾಣವಾಚಕ; ಎಂಥ – ಪ್ರಕಾರವಾಚಕ; ಎಡ – ದಿಗ್ವಾಚಕ; ಮರ – ವಸ್ತುವಾಚಕ – a-iii, b-i, c-iv, d-ii.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – iii, b – i, c – iv, d – ii\n\nವಿವರಣೆ: ಕೆಲವು – ಪರಿಮಾಣವಾಚಕ; ಎಂಥ – ಪ್ರಕಾರವಾಚಕ; ಎಡ – ದಿಗ್ವಾಚಕ; ಮರ – ವಸ್ತುವಾಚಕ – a-iii, b-i, c-iv, d-ii.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 40,
@@ -1409,7 +1799,17 @@
     "option_4_kannada": "(d) ಮಾತ್ರ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) (d) only\n\nExplanation: (d) is mismatched: ಒಡೆಯ (master) is a noun formed with a taddhita suffix; it is not a negative (ಪ್ರತಿಷೇಧಾರ್ಥ) verb form such as ಮಾಡನು.\n\n(a) ಕಲಿ + ತನ = ಕಲಿತನ (valour) is a taddhita abstract noun; (b) ಕೆಳದಿ (female companion) takes the feminine suffix -ದಿ; (c) ಪೋಗಿಮ್ (go – plural, imperative) is an old-Kannada vidhyartha form.\n\nHence (d) only.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) (d) ಮಾತ್ರ\n\nವಿವರಣೆ: (d) ಹೊಂದಾಣಿಕೆಯಾಗಿಲ್ಲ: 'ಒಡೆಯ' ನಾಮಪದ; ಪ್ರತಿಷೇಧಾರ್ಥಕ ಕ್ರಿಯಾರೂಪವಲ್ಲ (ಉದಾ: ಮಾಡನು).\n\n(a) ಕಲಿ + ತನ – ತದ್ಧಿತ ಭಾವನಾಮ; (b) ಕೆಳದಿ – ಸ್ತ್ರೀಲಿಂಗ ಪ್ರತ್ಯಯ 'ದಿ'; (c) ಪೋಗಿಮ್ – ಹಳಗನ್ನಡ ವಿಧ್ಯರ್ಥ ರೂಪ.\n\nಆದ್ದರಿಂದ (d) ಮಾತ್ರ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) (d) ಮಾತ್ರ\n\nವಿವರಣೆ: (d) ಹೊಂದಾಣಿಕೆಯಾಗಿಲ್ಲ: 'ಒಡೆಯ' ನಾಮಪದ; ಪ್ರತಿಷೇಧಾರ್ಥಕ ಕ್ರಿಯಾರೂಪವಲ್ಲ (ಉದಾ: ಮಾಡನು).\n\n(a) ಕಲಿ + ತನ – ತದ್ಧಿತ ಭಾವನಾಮ; (b) ಕೆಳದಿ – ಸ್ತ್ರೀಲಿಂಗ ಪ್ರತ್ಯಯ 'ದಿ'; (c) ಪೋಗಿಮ್ – ಹಳಗನ್ನಡ ವಿಧ್ಯರ್ಥ ರೂಪ.\n\nಆದ್ದರಿಂದ (d) ಮಾತ್ರ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 41,
@@ -1445,7 +1845,23 @@
     "option_4_kannada": "ಮಳೆ, ಬೆಳೆ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) ಆಡು, ಕಾಡು\n\nExplanation: ಆಡು is a noun (goat) and a verb (to play); ಕಾಡು is a noun (forest) and a verb (to trouble). Both words work as nouns and as verbs.\n\nOptions 2, 3 and 4 are incorrect: in each pair at least one word does not serve both functions (ಗರಿ is only a noun (feather), ಹಾಳು is 'ruin' (noun/adjective), ಮಳೆ is only a noun).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಆಡು, ಕಾಡು\n\nವಿವರಣೆ: ಆಡು – ನಾಮ (ಮೇಕೆ) ಮತ್ತು ಕ್ರಿಯಾ (ಆಟವಾಡು); ಕಾಡು – ನಾಮ (ಅರಣ್ಯ) ಮತ್ತು ಕ್ರಿಯಾ (ಪೀಡಿಸು).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಗರಿ, ಮಳೆ ನಾಮಪದಗಳು ಮಾತ್ರ; ಹಾಳು ಕ್ರಿಯಾಧಾತುವಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಆಡು, ಕಾಡು\n\nವಿವರಣೆ: ಆಡು – ನಾಮ (ಮೇಕೆ) ಮತ್ತು ಕ್ರಿಯಾ (ಆಟವಾಡು); ಕಾಡು – ನಾಮ (ಅರಣ್ಯ) ಮತ್ತು ಕ್ರಿಯಾ (ಪೀಡಿಸು).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಗರಿ, ಮಳೆ ನಾಮಪದಗಳು ಮಾತ್ರ; ಹಾಳು ಕ್ರಿಯಾಧಾತುವಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 42,
@@ -1480,7 +1896,17 @@
     "option_4_kannada": "ನಾಲ್ಕು",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Four\n\nExplanation: The colloquial forms are ಒಂದ್ಸಲ (ಒಂದು ಸಲ), ಜನ್ರೆಲ್ಲಾ (ಜನರೆಲ್ಲಾ), ಕಟ್ತಾ (ಕಟ್ಟುತ್ತಾ) and ಇದ್ರು (ಇದ್ದರು) – four in all.\n\nOptions 1, 2 and 3 are incorrect counts.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ನಾಲ್ಕು\n\nವಿವರಣೆ: ಗ್ರಾಮ್ಯ ರೂಪಗಳು – ಒಂದ್ಸಲ (ಒಂದು ಸಲ), ಜನ್ರೆಲ್ಲಾ (ಜನರೆಲ್ಲಾ), ಕಟ್ತಾ (ಕಟ್ಟುತ್ತಾ), ಇದ್ರು (ಇದ್ದರು) – ಒಟ್ಟು ನಾಲ್ಕು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ನಾಲ್ಕು\n\nವಿವರಣೆ: ಗ್ರಾಮ್ಯ ರೂಪಗಳು – ಒಂದ್ಸಲ (ಒಂದು ಸಲ), ಜನ್ರೆಲ್ಲಾ (ಜನರೆಲ್ಲಾ), ಕಟ್ತಾ (ಕಟ್ಟುತ್ತಾ), ಇದ್ರು (ಇದ್ದರು) – ಒಟ್ಟು ನಾಲ್ಕು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0025",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 43,
@@ -1515,7 +1941,17 @@
     "option_4_kannada": "“ಅಯ್ಯೋ ನನಗೆ ತಾಳಲಾರದ ಹಸಿವು” ಇಲ್ಲಿ ನನ್ನ ಹಸಿವನ್ನು ಹಿಂಗಿಸುವವರು ಯಾರೂ ಇಲ್ಲವೆ? ಎಂದು ಕೂಗಿದನು",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) “ಅಯ್ಯೋ! ನನಗೆ ತಾಳಲಾರದ ಹಸಿವು. ಇಲ್ಲಿ ನನ್ನ ಹಸಿವನ್ನು ಹಿಂಗಿಸುವವರು ಯಾರೂ ಇಲ್ಲವೆ?” ಎಂದು ಕೂಗಿದನು.\n\nExplanation: The direct speech is enclosed in quotation marks, the interjection ಅಯ್ಯೋ takes an exclamation mark, the first statement ends with a full stop, and the question 'ಯಾರೂ ಇಲ್ಲವೆ' takes a question mark, followed by 'ಎಂದು ಕೂಗಿದನು.' – as in option 1.\n\nOptions 2, 3 and 4 are incorrect: they omit quotation marks or the exclamation/question marks, or place them wrongly.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) “ಅಯ್ಯೋ! ನನಗೆ ತಾಳಲಾರದ ಹಸಿವು. ಇಲ್ಲಿ ನನ್ನ ಹಸಿವನ್ನು ಹಿಂಗಿಸುವವರು ಯಾರೂ ಇಲ್ಲವೆ?” ಎಂದು ಕೂಗಿದನು.\n\nವಿವರಣೆ: ಉದ್ಧರಣ ಚಿಹ್ನೆಯೊಳಗೆ ನೇರ ಮಾತು, 'ಅಯ್ಯೋ!' ಗೆ ಭಾವಸೂಚಕ ಚಿಹ್ನೆ, ಹೇಳಿಕೆಗೆ ಪೂರ್ಣವಿರಾಮ, 'ಯಾರೂ ಇಲ್ಲವೆ?' ಗೆ ಪ್ರಶ್ನಾರ್ಥಕ ಚಿಹ್ನೆ – ಆಯ್ಕೆ 1.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) “ಅಯ್ಯೋ! ನನಗೆ ತಾಳಲಾರದ ಹಸಿವು. ಇಲ್ಲಿ ನನ್ನ ಹಸಿವನ್ನು ಹಿಂಗಿಸುವವರು ಯಾರೂ ಇಲ್ಲವೆ?” ಎಂದು ಕೂಗಿದನು.\n\nವಿವರಣೆ: ಉದ್ಧರಣ ಚಿಹ್ನೆಯೊಳಗೆ ನೇರ ಮಾತು, 'ಅಯ್ಯೋ!' ಗೆ ಭಾವಸೂಚಕ ಚಿಹ್ನೆ, ಹೇಳಿಕೆಗೆ ಪೂರ್ಣವಿರಾಮ, 'ಯಾರೂ ಇಲ್ಲವೆ?' ಗೆ ಪ್ರಶ್ನಾರ್ಥಕ ಚಿಹ್ನೆ – ಆಯ್ಕೆ 1.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0010",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 44,
@@ -1551,7 +1987,23 @@
     "option_4_kannada": "ಕಲ್ಲನಾಗರ ಕಂಡರೆ ಹಾಲೆರೆ ಎಂಬರು",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) ಇಳೆ ನಿಮ್ಮ ದಾನ, ಬೆಳೆ ನಿಮ್ಮ ದಾನ\n\nExplanation: As per the key, 'ಇಳೆ ನಿಮ್ಮ ದಾನ, ಬೆಳೆ ನಿಮ್ಮ ದಾನ' is not Basavanna's vachana. 'ಉಳ್ಳವರು ಶಿವಾಲಯವ ಮಾಡುವರು', 'ಮರ್ತ್ಯಲೋಕವೆಂಬುದು ಕರ್ತಾರನ ಕಮ್ಮಟ' and 'ಕಲ್ಲನಾಗರ ಕಂಡರೆ ಹಾಲೆರೆ ಎಂಬರು' are well-known vachanas of Basavanna (signature Kudalasangamadeva). (Note: the answer follows the KEA key; some anthologies also attribute the 'ಇಳೆ ನಿಮ್ಮ ದಾನ' vachana to Basavanna.)\n\nOptions 1, 3 and 4 are incorrect: they are Basavanna's lines.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಇಳೆ ನಿಮ್ಮ ದಾನ, ಬೆಳೆ ನಿಮ್ಮ ದಾನ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ 'ಇಳೆ ನಿಮ್ಮ ದಾನ, ಬೆಳೆ ನಿಮ್ಮ ದಾನ' ಬಸವಣ್ಣನವರದಲ್ಲ. 'ಉಳ್ಳವರು ಶಿವಾಲಯವ ಮಾಡುವರು', 'ಮರ್ತ್ಯಲೋಕವೆಂಬುದು ಕರ್ತಾರನ ಕಮ್ಮಟ', 'ಕಲ್ಲನಾಗರ ಕಂಡರೆ ಹಾಲೆರೆ ಎಂಬರು' – ಬಸವಣ್ಣನವರ ಪ್ರಸಿದ್ಧ ವಚನಗಳು. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ; ಕೆಲವು ಸಂಕಲನಗಳು 'ಇಳೆ ನಿಮ್ಮ ದಾನ' ವಚನವನ್ನೂ ಬಸವಣ್ಣನವರದೆಂದು ನೀಡುತ್ತವೆ.)\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಇಳೆ ನಿಮ್ಮ ದಾನ, ಬೆಳೆ ನಿಮ್ಮ ದಾನ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ 'ಇಳೆ ನಿಮ್ಮ ದಾನ, ಬೆಳೆ ನಿಮ್ಮ ದಾನ' ಬಸವಣ್ಣನವರದಲ್ಲ. 'ಉಳ್ಳವರು ಶಿವಾಲಯವ ಮಾಡುವರು', 'ಮರ್ತ್ಯಲೋಕವೆಂಬುದು ಕರ್ತಾರನ ಕಮ್ಮಟ', 'ಕಲ್ಲನಾಗರ ಕಂಡರೆ ಹಾಲೆರೆ ಎಂಬರು' – ಬಸವಣ್ಣನವರ ಪ್ರಸಿದ್ಧ ವಚನಗಳು. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ; ಕೆಲವು ಸಂಕಲನಗಳು 'ಇಳೆ ನಿಮ್ಮ ದಾನ' ವಚನವನ್ನೂ ಬಸವಣ್ಣನವರದೆಂದು ನೀಡುತ್ತವೆ.)\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0022",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0196",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 45,
@@ -1588,7 +2040,17 @@
     "option_4_kannada": "a – iv, b – i, c – ii, d – iii",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a – iv, b – ii, c – i, d – iii\n\nExplanation:\n(a) Bhamini shatpadi – 3 4 3 4 groups (iv).\n(b) Vardhaka shatpadi – 5-matra groups, four per short line (ii).\n(c) Kusuma shatpadi – 5-matra groups, two per short line (i).\n(d) Bhoga shatpadi – 3-matra groups (iii).\nSo a-iv, b-ii, c-i, d-iii.\n\nOptions 1, 2 and 4 are incorrect: they mismatch the metres.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iv, b – ii, c – i, d – iii\n\nವಿವರಣೆ:\n(a) ಭಾಮಿನಿ – 3 4 3 4 ಗಣಗಳು (iv).\n(b) ವಾರ್ಧಕ – ಪ್ರತಿ ಸಣ್ಣ ಸಾಲಿನಲ್ಲಿ ನಾಲ್ಕು ಪಂಚಮಾತ್ರಾ ಗಣಗಳು (ii).\n(c) ಕುಸುಮ – ಪ್ರತಿ ಸಣ್ಣ ಸಾಲಿನಲ್ಲಿ ಎರಡು ಪಂಚಮಾತ್ರಾ ಗಣಗಳು (i).\n(d) ಭೋಗ – ತ್ರಿಮಾತ್ರಾ ಗಣಗಳು (iii).\nಅಂದರೆ a-iv, b-ii, c-i, d-iii.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iv, b – ii, c – i, d – iii\n\nವಿವರಣೆ:\n(a) ಭಾಮಿನಿ – 3 4 3 4 ಗಣಗಳು (iv).\n(b) ವಾರ್ಧಕ – ಪ್ರತಿ ಸಣ್ಣ ಸಾಲಿನಲ್ಲಿ ನಾಲ್ಕು ಪಂಚಮಾತ್ರಾ ಗಣಗಳು (ii).\n(c) ಕುಸುಮ – ಪ್ರತಿ ಸಣ್ಣ ಸಾಲಿನಲ್ಲಿ ಎರಡು ಪಂಚಮಾತ್ರಾ ಗಣಗಳು (i).\n(d) ಭೋಗ – ತ್ರಿಮಾತ್ರಾ ಗಣಗಳು (iii).\nಅಂದರೆ a-iv, b-ii, c-i, d-iii.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 46,
@@ -1623,7 +2085,17 @@
     "option_4_kannada": "ತಿನ್ನುತ್ತಿರಬಹುದು",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) ತಿಂದಿದ್ದಾನೆ\n\nExplanation: ತಿಂದಿದ್ದಾನೆ (has eaten) – the action is complete and its result is relevant now, which is the present perfect.\n\nOptions 1, 3 and 4 are incorrect: ತಿಂದಿರುವನು is a future/presumptive perfect, ತಿಂದಿದ್ದನು is past perfect, and ತಿನ್ನುತ್ತಿರಬಹುದು expresses possibility.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ತಿಂದಿದ್ದಾನೆ\n\nವಿವರಣೆ: 'ತಿಂದಿದ್ದಾನೆ' – ಪೂರ್ಣ ವರ್ತಮಾನ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ತಿಂದಿರುವನು – ಪೂರ್ಣ ಭವಿಷ್ಯತ್; ತಿಂದಿದ್ದನು – ಪೂರ್ಣ ಭೂತ; ತಿನ್ನುತ್ತಿರಬಹುದು – ಸಂಭಾವನೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ತಿಂದಿದ್ದಾನೆ\n\nವಿವರಣೆ: 'ತಿಂದಿದ್ದಾನೆ' – ಪೂರ್ಣ ವರ್ತಮಾನ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ತಿಂದಿರುವನು – ಪೂರ್ಣ ಭವಿಷ್ಯತ್; ತಿಂದಿದ್ದನು – ಪೂರ್ಣ ಭೂತ; ತಿನ್ನುತ್ತಿರಬಹುದು – ಸಂಭಾವನೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 47,
@@ -1659,7 +2131,17 @@
     "option_4_kannada": "ದ್ವಿತೀಯಾ, ಚತುರ್ಥೀ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) ಷಷ್ಠೀ, ಸಂಬೋಧನಾ\n\nExplanation: The six karakas (karta, karma, karana, sampradana, apadana, adhikarana) relate nouns to the verb. The Shashthi (genitive) expresses a noun–noun relation (ಸಂಬಂಧ), and the Sambodhana (vocative) is only an address, so neither is a karaka.\n\nOptions 1, 3 and 4 are incorrect: those cases express karaka relations.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಷಷ್ಠೀ, ಸಂಬೋಧನಾ\n\nವಿವರಣೆ: ಆರು ಕಾರಕಗಳು ನಾಮಪದವನ್ನು ಕ್ರಿಯೆಗೆ ಸಂಬಂಧಿಸುತ್ತವೆ. ಷಷ್ಠೀ ನಾಮ-ನಾಮ ಸಂಬಂಧ; ಸಂಬೋಧನೆ ಕರೆಯುವಿಕೆ ಮಾತ್ರ – ಇವು ಕಾರಕಗಳಲ್ಲ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಷಷ್ಠೀ, ಸಂಬೋಧನಾ\n\nವಿವರಣೆ: ಆರು ಕಾರಕಗಳು ನಾಮಪದವನ್ನು ಕ್ರಿಯೆಗೆ ಸಂಬಂಧಿಸುತ್ತವೆ. ಷಷ್ಠೀ ನಾಮ-ನಾಮ ಸಂಬಂಧ; ಸಂಬೋಧನೆ ಕರೆಯುವಿಕೆ ಮಾತ್ರ – ಇವು ಕಾರಕಗಳಲ್ಲ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 48,
@@ -1694,7 +2176,17 @@
     "option_4_kannada": "a – iv, b – ii, c – i, d – iii",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a – iii, b – iv, c – i, d – ii\n\nExplanation:\n(a) ಕೇಸಕ್ಕಿ = ಕೆಂಪಾದ + ಅಕ್ಕಿ (red rice) – Karmadharaya (iii).\n(b) ಕುತ್ತಡಿ = one with a pointed foot (ಕುತ್ತು + ಅಡಿ), referring to something else – Bahuvrihi (iv).\n(c) ಪ್ರಿಯಂನುಡಿ = ಪ್ರಿಯವನ್ನು + ನುಡಿ (speak kindly) – Kriya samasa (i).\n(d) ನಾಲ್ಮೊಗ = ನಾಲ್ಕು + ಮೊಗ (four faces) – Dvigu (ii).\nSo a-iii, b-iv, c-i, d-ii.\n\nOptions 1, 2 and 4 are incorrect: they mismatch the compounds.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iii, b – iv, c – i, d – ii\n\nವಿವರಣೆ:\n(a) ಕೇಸಕ್ಕಿ = ಕೆಂಪಾದ + ಅಕ್ಕಿ – ಕರ್ಮಧಾರಯ (iii).\n(b) ಕುತ್ತಡಿ – ಅನ್ಯಪದಾರ್ಥ ಪ್ರಧಾನ – ಬಹುವ್ರೀಹಿ (iv).\n(c) ಪ್ರಿಯಂನುಡಿ = ಪ್ರಿಯವನ್ನು + ನುಡಿ – ಕ್ರಿಯಾ ಸಮಾಸ (i).\n(d) ನಾಲ್ಮೊಗ = ನಾಲ್ಕು + ಮೊಗ – ದ್ವಿಗು (ii).\nಅಂದರೆ a-iii, b-iv, c-i, d-ii.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iii, b – iv, c – i, d – ii\n\nವಿವರಣೆ:\n(a) ಕೇಸಕ್ಕಿ = ಕೆಂಪಾದ + ಅಕ್ಕಿ – ಕರ್ಮಧಾರಯ (iii).\n(b) ಕುತ್ತಡಿ – ಅನ್ಯಪದಾರ್ಥ ಪ್ರಧಾನ – ಬಹುವ್ರೀಹಿ (iv).\n(c) ಪ್ರಿಯಂನುಡಿ = ಪ್ರಿಯವನ್ನು + ನುಡಿ – ಕ್ರಿಯಾ ಸಮಾಸ (i).\n(d) ನಾಲ್ಮೊಗ = ನಾಲ್ಕು + ಮೊಗ – ದ್ವಿಗು (ii).\nಅಂದರೆ a-iii, b-iv, c-i, d-ii.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 49,
@@ -1729,7 +2221,17 @@
     "option_4_kannada": "(b) ಮತ್ತು (d)",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) (a) and (b)\n\nExplanation:\n\n(a) is correct: ಪಾವನ (holy) × ಪಾತಕ (sinful).\n\n(b) is correct: ಸ್ವಾರ್ಥ (self-interest) × ಪರಾರ್ಥ (for others).\n\n(c) and (d) are incorrect: ನಿರವರ್ತ and ಆಲಂಘನ are not the accepted antonyms of ಆವರ್ತ and ಲಂಘನ (the antonym of ಲಂಘನ is ಅಲಂಘನ).\n\nHence (a) and (b).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) (a) ಮತ್ತು (b)\n\nವಿವರಣೆ:\n\nಜೋಡಿ (a) ಸರಿಯಾಗಿದೆ: ಪಾವನ × ಪಾತಕ.\n\nಜೋಡಿ (b) ಸರಿಯಾಗಿದೆ: ಸ್ವಾರ್ಥ × ಪರಾರ್ಥ.\n\n(c) ಮತ್ತು (d) ತಪ್ಪಾಗಿವೆ: ನಿರವರ್ತ, ಆಲಂಘನ ಅಂಗೀಕೃತ ವಿರುದ್ಧಾರ್ಥಕಗಳಲ್ಲ (ಲಂಘನ × ಅಲಂಘನ).\n\nಆದ್ದರಿಂದ (a) ಮತ್ತು (b)."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) (a) ಮತ್ತು (b)\n\nವಿವರಣೆ:\n\nಜೋಡಿ (a) ಸರಿಯಾಗಿದೆ: ಪಾವನ × ಪಾತಕ.\n\nಜೋಡಿ (b) ಸರಿಯಾಗಿದೆ: ಸ್ವಾರ್ಥ × ಪರಾರ್ಥ.\n\n(c) ಮತ್ತು (d) ತಪ್ಪಾಗಿವೆ: ನಿರವರ್ತ, ಆಲಂಘನ ಅಂಗೀಕೃತ ವಿರುದ್ಧಾರ್ಥಕಗಳಲ್ಲ (ಲಂಘನ × ಅಲಂಘನ).\n\nಆದ್ದರಿಂದ (a) ಮತ್ತು (b).",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0013",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 50,
@@ -1764,7 +2266,17 @@
     "option_4_kannada": "a – ii, b – iv, c – i, d – iii",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a – iv, b – iii, c – i, d – ii\n\nExplanation: ಅಂಗಾರ (ember) → ಇಂಗಳ (iv); ಕುಡ್ಯ (wall) → ಗೋಡೆ (iii); ವಲ್ಲಿ (creeper) → ಬಳ್ಳಿ (i); ವೀಟಿಕೆ (betel roll) → ವೀಳ್ಯ (ii). So a-iv, b-iii, c-i, d-ii.\n\nOptions 1, 2 and 4 are incorrect: they mismatch the pairs.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iv, b – iii, c – i, d – ii\n\nವಿವರಣೆ: ಅಂಗಾರ → ಇಂಗಳ; ಕುಡ್ಯ → ಗೋಡೆ; ವಲ್ಲಿ → ಬಳ್ಳಿ; ವೀಟಿಕೆ → ವೀಳ್ಯ – a-iv, b-iii, c-i, d-ii.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iv, b – iii, c – i, d – ii\n\nವಿವರಣೆ: ಅಂಗಾರ → ಇಂಗಳ; ಕುಡ್ಯ → ಗೋಡೆ; ವಲ್ಲಿ → ಬಳ್ಳಿ; ವೀಟಿಕೆ → ವೀಳ್ಯ – a-iv, b-iii, c-i, d-ii.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 51,
@@ -1800,7 +2312,17 @@
     "option_4_kannada": "ವಿಧ್ಯರ್ಥಕ ಕ್ರಿಯಾಪದ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) ಸಕರ್ಮಕ ಕ್ರಿಯಾಪದ (transitive)\n\nExplanation: ತಿನ್ನುತ್ತಾನೆ takes an object (ಹಣ್ಣನ್ನು), so it is a transitive (ಸಕರ್ಮಕ) verb.\n\nOptions 1, 3 and 4 are incorrect: it has an object, is affirmative, and is not a command.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಸಕರ್ಮಕ ಕ್ರಿಯಾಪದ\n\nವಿವರಣೆ: 'ತಿನ್ನುತ್ತಾನೆ' ಕ್ರಿಯೆಗೆ ಕರ್ಮ (ಹಣ್ಣನ್ನು) ಇರುವುದರಿಂದ ಸಕರ್ಮಕ ಕ್ರಿಯಾಪದ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಸಕರ್ಮಕ ಕ್ರಿಯಾಪದ\n\nವಿವರಣೆ: 'ತಿನ್ನುತ್ತಾನೆ' ಕ್ರಿಯೆಗೆ ಕರ್ಮ (ಹಣ್ಣನ್ನು) ಇರುವುದರಿಂದ ಸಕರ್ಮಕ ಕ್ರಿಯಾಪದ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0010",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 52,
@@ -1835,7 +2357,17 @@
     "option_4_kannada": "(c) ಮತ್ತು (d)",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) (c) and (d)\n\nExplanation:\n\n(c) is wrong: the correct form is ವಿಜ್ಞಾಪನೆ (request), not ವಿಙ್ಞಪನೆ.\n\n(d) is wrong: the correct form is ಬಿನ್ನವತ್ತಳೆ (petition/memorial), not ಭಿನ್ನವತ್ತಳೆ.\n\n(a) ವಿದ್ಯಾರ್ಥಿಗಳು and (b) ಉಪಾಧ್ಯಾಯರ are spelt correctly.\n\nHence (c) and (d).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) (c) ಮತ್ತು (d)\n\nವಿವರಣೆ:\n\n(c) ತಪ್ಪಾಗಿದೆ: ಸರಿಯಾದ ರೂಪ 'ವಿಜ್ಞಾಪನೆ'.\n\n(d) ತಪ್ಪಾಗಿದೆ: ಸರಿಯಾದ ರೂಪ 'ಬಿನ್ನವತ್ತಳೆ'.\n\n(a) ಮತ್ತು (b) ಸರಿಯಾಗಿವೆ.\n\nಆದ್ದರಿಂದ (c) ಮತ್ತು (d)."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) (c) ಮತ್ತು (d)\n\nವಿವರಣೆ:\n\n(c) ತಪ್ಪಾಗಿದೆ: ಸರಿಯಾದ ರೂಪ 'ವಿಜ್ಞಾಪನೆ'.\n\n(d) ತಪ್ಪಾಗಿದೆ: ಸರಿಯಾದ ರೂಪ 'ಬಿನ್ನವತ್ತಳೆ'.\n\n(a) ಮತ್ತು (b) ಸರಿಯಾಗಿವೆ.\n\nಆದ್ದರಿಂದ (c) ಮತ್ತು (d).",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 53,
@@ -1871,7 +2403,23 @@
     "option_4_kannada": "ಒಂದೇ ಜಾತಿಯ ಮಹಾ ಪ್ರಾಣಗಳು ಸೇರುವುದಕ್ಕೆ ದ್ವಿತ್ವವೆನ್ನುವರು.",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) The joining of two consonants of the same kind is called dvitva.\n\nExplanation: Dvitva is the doubling of the same consonant, e.g., ಅಮ್ಮ (ಮ್ + ಮ), ಅಕ್ಕ (ಕ್ + ಕ).\n\nOptions 2, 3 and 4 are incorrect: vowels do not form dvitva, and 'conjunct letters' or 'mahapranas' are not the definition.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಒಂದೇ ಜಾತಿಯ ಎರಡು ವ್ಯಂಜನಗಳು ಸೇರುವುದಕ್ಕೆ ದ್ವಿತ್ವವೆನ್ನುವರು.\n\nವಿವರಣೆ: ಒಂದೇ ವ್ಯಂಜನ ಇಮ್ಮಡಿಯಾಗುವುದು ದ್ವಿತ್ವ (ಉದಾ: ಅಮ್ಮ, ಅಕ್ಕ).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಒಂದೇ ಜಾತಿಯ ಎರಡು ವ್ಯಂಜನಗಳು ಸೇರುವುದಕ್ಕೆ ದ್ವಿತ್ವವೆನ್ನುವರು.\n\nವಿವರಣೆ: ಒಂದೇ ವ್ಯಂಜನ ಇಮ್ಮಡಿಯಾಗುವುದು ದ್ವಿತ್ವ (ಉದಾ: ಅಮ್ಮ, ಅಕ್ಕ).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0004",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 54,
@@ -1907,7 +2455,17 @@
     "option_4_kannada": "(a) ಮತ್ತು (d)",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) (a) and (c)\n\nExplanation:\n\n(a) is correct: ಕಲ್ಯಾಣ means marriage, auspiciousness and welfare.\n\n(c) is correct: ಗತಿ means movement, condition and salvation.\n\n(b) is incorrect: ಕಾಡು means to trouble and forest, but not water (ಜಲ).\n\n(d) is incorrect: ನರ means man, Arjuna and nerve, but not demon (ರಾಕ್ಷಸ).\n\nHence (a) and (c).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (a) ಮತ್ತು (c)\n\nವಿವರಣೆ:\n\n(a) ಸರಿ: ಕಲ್ಯಾಣ – ಮದುವೆ, ಮಂಗಳ, ಕ್ಷೇಮ.\n\n(c) ಸರಿ: ಗತಿ – ಚಲನೆ, ಸ್ಥಿತಿ, ಮೋಕ್ಷ.\n\n(b) ತಪ್ಪು: ಕಾಡು – ಪೀಡಿಸು, ಅರಣ್ಯ; 'ಜಲ' ಅರ್ಥವಿಲ್ಲ.\n\n(d) ತಪ್ಪು: ನರ – ಮನುಷ್ಯ, ಅರ್ಜುನ, ನರ; 'ರಾಕ್ಷಸ' ಅರ್ಥವಿಲ್ಲ.\n\nಆದ್ದರಿಂದ (a) ಮತ್ತು (c)."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (a) ಮತ್ತು (c)\n\nವಿವರಣೆ:\n\n(a) ಸರಿ: ಕಲ್ಯಾಣ – ಮದುವೆ, ಮಂಗಳ, ಕ್ಷೇಮ.\n\n(c) ಸರಿ: ಗತಿ – ಚಲನೆ, ಸ್ಥಿತಿ, ಮೋಕ್ಷ.\n\n(b) ತಪ್ಪು: ಕಾಡು – ಪೀಡಿಸು, ಅರಣ್ಯ; 'ಜಲ' ಅರ್ಥವಿಲ್ಲ.\n\n(d) ತಪ್ಪು: ನರ – ಮನುಷ್ಯ, ಅರ್ಜುನ, ನರ; 'ರಾಕ್ಷಸ' ಅರ್ಥವಿಲ್ಲ.\n\nಆದ್ದರಿಂದ (a) ಮತ್ತು (c).",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0013",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 55,
@@ -1944,7 +2502,17 @@
     "option_4_kannada": "a – iii, b – iv, c – ii, d – i",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a – ii, b – iv, c – i, d – iii\n\nExplanation:\n(a) ಬಹು + ಊರ್ಜಿತ = ಬಹೂರ್ಜಿತ (ಉ + ಊ) – Savarna deergha (ii).\n(b) ಕಾಳ + ಉರಗ = ಕಾಳೋರಗ (ಅ + ಉ = ಓ) – Guna (iv).\n(c) ಹಿತ + ಐಷ್ಟ = ಹಿತೈಷ್ಟ (ಅ + ಐ = ಐ) – Vriddhi (i).\n(d) ಭ್ರಾತೃ + ಅಂಶ = ಭ್ರಾತ್ರಂಶ (ಋ → ರ್) – Yan (iii).\nSo a-ii, b-iv, c-i, d-iii.\n\nOptions 1, 3 and 4 are incorrect: they mismatch the sandhis.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – ii, b – iv, c – i, d – iii\n\nವಿವರಣೆ:\n(a) ಬಹು + ಊರ್ಜಿತ – ಸವರ್ಣದೀರ್ಘ (ii).\n(b) ಕಾಳ + ಉರಗ – ಗುಣ (iv).\n(c) ಹಿತ + ಐಷ್ಟ – ವೃದ್ಧಿ (i).\n(d) ಭ್ರಾತೃ + ಅಂಶ – ಯಣ್ (iii).\nಅಂದರೆ a-ii, b-iv, c-i, d-iii.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – ii, b – iv, c – i, d – iii\n\nವಿವರಣೆ:\n(a) ಬಹು + ಊರ್ಜಿತ – ಸವರ್ಣದೀರ್ಘ (ii).\n(b) ಕಾಳ + ಉರಗ – ಗುಣ (iv).\n(c) ಹಿತ + ಐಷ್ಟ – ವೃದ್ಧಿ (i).\n(d) ಭ್ರಾತೃ + ಅಂಶ – ಯಣ್ (iii).\nಅಂದರೆ a-ii, b-iv, c-i, d-iii.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 56,
@@ -1979,7 +2547,17 @@
     "option_4_kannada": "Rescind",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Corporeal\n\nExplanation: 'Tangible' means physical or material; the intended sense (physical punishment) is 'corporeal'.\n\nOptions 1, 2 and 4 are incorrect: fierce and strong describe intensity, and 'rescind' is a verb meaning to cancel.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Corporeal\n\nವಿವರಣೆ: 'tangible' = ಭೌತಿಕ/ಸ್ಪರ್ಶ್ಯ; ಸಮಾನಾರ್ಥಕ 'corporeal' (ದೈಹಿಕ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Corporeal\n\nವಿವರಣೆ: 'tangible' = ಭೌತಿಕ/ಸ್ಪರ್ಶ್ಯ; ಸಮಾನಾರ್ಥಕ 'corporeal' (ದೈಹಿಕ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 57,
@@ -2014,7 +2592,17 @@
     "option_4_kannada": "a – iii, b – iv, c – i, d – ii",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a – ii, b – iii, c – i, d – iv\n\nExplanation: Above board → fair and honest (ii); by fits and starts → irregularly (iii); eke out → supplement income (i); fly in the face of → to defy (iv). So a-ii, b-iii, c-i, d-iv.\n\nOptions 2, 3 and 4 are incorrect: they mismatch the idioms.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – ii, b – iii, c – i, d – iv\n\nವಿವರಣೆ: Above board – ಪ್ರಾಮಾಣಿಕ; by fits and starts – ಅನಿಯಮಿತವಾಗಿ; eke out – ಆದಾಯ ಪೂರೈಸು; fly in the face of – ಧಿಕ್ಕರಿಸು – a-ii, b-iii, c-i, d-iv.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – ii, b – iii, c – i, d – iv\n\nವಿವರಣೆ: Above board – ಪ್ರಾಮಾಣಿಕ; by fits and starts – ಅನಿಯಮಿತವಾಗಿ; eke out – ಆದಾಯ ಪೂರೈಸು; fly in the face of – ಧಿಕ್ಕರಿಸು – a-ii, b-iii, c-i, d-iv.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 58,
@@ -2049,7 +2637,17 @@
     "option_4_kannada": "RQPS",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) RSPQ\n\nExplanation: 'Scientists think (R) that life began (S) on the earth about twenty (P) million centuries ago (Q).' So RSPQ.\n\nOptions 1, 2 and 4 are incorrect: they do not give a grammatical sentence.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) RSPQ\n\nವಿವರಣೆ: 'Scientists think (R) that life began (S) on the earth about twenty (P) million centuries ago (Q).' – RSPQ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) RSPQ\n\nವಿವರಣೆ: 'Scientists think (R) that life began (S) on the earth about twenty (P) million centuries ago (Q).' – RSPQ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0022",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 59,
@@ -2084,7 +2682,17 @@
     "option_4_kannada": "diplomatic",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) diplomatic\n\nExplanation: De-escalating a tense situation requires tactful conduct, so 'diplomatic' fits.\n\nOptions 1, 2 and 3 are incorrect: abrasive, belligerent and tactless behaviour would aggravate tension.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) diplomatic\n\nವಿವರಣೆ: ಉದ್ವಿಗ್ನತೆ ತಗ್ಗಿಸಲು ಚಾತುರ್ಯದ ನಡೆ – 'diplomatic'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ಇವು ಉದ್ವಿಗ್ನತೆ ಹೆಚ್ಚಿಸುತ್ತವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) diplomatic\n\nವಿವರಣೆ: ಉದ್ವಿಗ್ನತೆ ತಗ್ಗಿಸಲು ಚಾತುರ್ಯದ ನಡೆ – 'diplomatic'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ಇವು ಉದ್ವಿಗ್ನತೆ ಹೆಚ್ಚಿಸುತ್ತವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 60,
@@ -2119,7 +2727,17 @@
     "option_4_kannada": "a bird in hand is worth two in the bush",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a bad workman blames his tools\n\nExplanation: Blaming poor tools for one's own shortcomings is described by 'a bad workman blames his tools'.\n\nOptions 1, 2 and 4 are incorrect: they express different ideas (desperation, true friendship, valuing what one has).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a bad workman blames his tools\n\nವಿವರಣೆ: ತನ್ನ ಕೊರತೆಗೆ ಸಾಧನಗಳನ್ನು ದೂರುವುದು – 'a bad workman blames his tools'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a bad workman blames his tools\n\nವಿವರಣೆ: ತನ್ನ ಕೊರತೆಗೆ ಸಾಧನಗಳನ್ನು ದೂರುವುದು – 'a bad workman blames his tools'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 61,
@@ -2153,7 +2771,17 @@
     "option_4_kannada": "a – iv, b – iii, c – ii, d – i",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a – ii, b – iv, c – i, d – iii\n\nExplanation: 'How do you do?' – greeting (ii); 'Could you please pass...' – requesting (iv); 'You look beautiful...' – complimenting (i); 'Meet my friend Ratan' – introducing (iii). So a-ii, b-iv, c-i, d-iii.\n\nOptions 1, 3 and 4 are incorrect: they mismatch the functions.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – ii, b – iv, c – i, d – iii\n\nವಿವರಣೆ: How do you do – ಶುಭಾಶಯ; Could you please... – ವಿನಂತಿ; You look beautiful... – ಪ್ರಶಂಸೆ; Meet my friend – ಪರಿಚಯ – a-ii, b-iv, c-i, d-iii.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – ii, b – iv, c – i, d – iii\n\nವಿವರಣೆ: How do you do – ಶುಭಾಶಯ; Could you please... – ವಿನಂತಿ; You look beautiful... – ಪ್ರಶಂಸೆ; Meet my friend – ಪರಿಚಯ – a-ii, b-iv, c-i, d-iii.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0023",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 62,
@@ -2188,7 +2816,17 @@
     "option_4_kannada": "towards, beside",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) towards, over\n\nExplanation: 'Towards' shows movement in the direction of someone, and 'over' shows movement across the top of the fence: 'When the bull ran towards me, I jumped over the fence.'\n\nOptions 1, 2 and 4 are incorrect: 'beside/next to' indicate position, not movement across.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) towards, over\n\nವಿವರಣೆ: 'towards' – ದಿಕ್ಕಿನತ್ತ ಚಲನೆ; 'over' – ಬೇಲಿಯ ಮೇಲಿಂದ ದಾಟುವುದು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) towards, over\n\nವಿವರಣೆ: 'towards' – ದಿಕ್ಕಿನತ್ತ ಚಲನೆ; 'over' – ಬೇಲಿಯ ಮೇಲಿಂದ ದಾಟುವುದು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 63,
@@ -2223,7 +2861,17 @@
     "option_4_kannada": "most interesting",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) most interesting\n\nExplanation: Comparing with all the films one has seen needs the superlative with 'the': 'the most interesting film I have seen'.\n\nOptions 1, 2 and 3 are incorrect: positive, comparative and 'much interesting' do not fit a superlative comparison.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) most interesting\n\nವಿವರಣೆ: ನೋಡಿದ ಎಲ್ಲಾ ಚಲನಚಿತ್ರಗಳೊಂದಿಗೆ ಹೋಲಿಕೆ – ಸೂಪರ್‌ಲೇಟಿವ್ 'the most interesting'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) most interesting\n\nವಿವರಣೆ: ನೋಡಿದ ಎಲ್ಲಾ ಚಲನಚಿತ್ರಗಳೊಂದಿಗೆ ಹೋಲಿಕೆ – ಸೂಪರ್‌ಲೇಟಿವ್ 'the most interesting'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 64,
@@ -2258,7 +2906,17 @@
     "option_4_kannada": "a – ii, b – i, c – iii, d – iv",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a – iv, b – iii, c – ii, d – i\n\nExplanation: 'Along' – movement (walk along the road) (iv); 'into' – direction (go into the room) (iii); 'in' – time (in May) (ii); 'of' – possession (the book of Ram) (i). So a-iv, b-iii, c-ii, d-i.\n\nOptions 1, 3 and 4 are incorrect: they mismatch the usages.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – iv, b – iii, c – ii, d – i\n\nವಿವರಣೆ: along – ಚಲನೆ; into – ದಿಕ್ಕು; in – ಕಾಲ; of – ಸ್ವಾಮ್ಯ – a-iv, b-iii, c-ii, d-i.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – iv, b – iii, c – ii, d – i\n\nವಿವರಣೆ: along – ಚಲನೆ; into – ದಿಕ್ಕು; in – ಕಾಲ; of – ಸ್ವಾಮ್ಯ – a-iv, b-iii, c-ii, d-i.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 65,
@@ -2294,7 +2952,17 @@
     "option_4_kannada": "Quicker",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) More quickly\n\nExplanation: The word modifies the verb 'cut' and a comparison is made ('than last time'), so the comparative adverb 'more quickly' is needed.\n\nOptions 1, 2 and 4 are incorrect: 'quick' and 'quicker' are adjectives (informal as adverbs), and 'more quick' is ungrammatical.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) More quickly\n\nವಿವರಣೆ: 'cut' ಕ್ರಿಯಾಪದವನ್ನು ವಿಶೇಷಿಸುವ ಹೋಲಿಕೆ – 'more quickly'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) More quickly\n\nವಿವರಣೆ: 'cut' ಕ್ರಿಯಾಪದವನ್ನು ವಿಶೇಷಿಸುವ ಹೋಲಿಕೆ – 'more quickly'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 66,
@@ -2329,7 +2997,17 @@
     "option_4_kannada": "Bacon says, \"reading makes a full man, writing an exact man – speaking a ready man.\"",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Bacon says: \"Reading makes a full man, writing an exact man, speaking a ready man.\"\n\nExplanation: The quotation is introduced by a colon, enclosed in double quotation marks, begins with a capital letter, and uses commas between the parallel parts: Bacon says: \"Reading makes a full man, writing an exact man, speaking a ready man.\"\n\nOptions 1, 2 and 4 are incorrect: they lack quotation marks, use single quotes, or have a lower-case start and a dash.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Bacon says: \"Reading makes a full man, writing an exact man, speaking a ready man.\"\n\nವಿವರಣೆ: ಉದ್ಧರಣಕ್ಕೆ ಮುನ್ನ ಕೋಲನ್, ದ್ವಿ ಉದ್ಧರಣ ಚಿಹ್ನೆ, ದೊಡ್ಡಕ್ಷರದ ಆರಂಭ, ಸಮಾನಾಂತರ ಭಾಗಗಳ ನಡುವೆ ಅಲ್ಪವಿರಾಮ – ಆಯ್ಕೆ 3.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Bacon says: \"Reading makes a full man, writing an exact man, speaking a ready man.\"\n\nವಿವರಣೆ: ಉದ್ಧರಣಕ್ಕೆ ಮುನ್ನ ಕೋಲನ್, ದ್ವಿ ಉದ್ಧರಣ ಚಿಹ್ನೆ, ದೊಡ್ಡಕ್ಷರದ ಆರಂಭ, ಸಮಾನಾಂತರ ಭಾಗಗಳ ನಡುವೆ ಅಲ್ಪವಿರಾಮ – ಆಯ್ಕೆ 3.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0010",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 67,
@@ -2364,7 +3042,17 @@
     "option_4_kannada": "Oxymoron",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Personification\n\nExplanation: In John Donne's line, Death is addressed as a person who can feel pride, which is personification (with apostrophe).\n\nOptions 1, 3 and 4 are incorrect: there is no comparison using like/as, no implied comparison, and no contradictory pair of words.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Personification\n\nವಿವರಣೆ: ಜಾನ್ ಡನ್‌ನ ಸಾಲು – ಸಾವನ್ನು ಮನುಷ್ಯನಂತೆ (ಅಹಂಕಾರ ಪಡುವಂತೆ) ಸಂಬೋಧಿಸಲಾಗಿದೆ – ವ್ಯಕ್ತೀಕರಣ (personification).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Personification\n\nವಿವರಣೆ: ಜಾನ್ ಡನ್‌ನ ಸಾಲು – ಸಾವನ್ನು ಮನುಷ್ಯನಂತೆ (ಅಹಂಕಾರ ಪಡುವಂತೆ) ಸಂಬೋಧಿಸಲಾಗಿದೆ – ವ್ಯಕ್ತೀಕರಣ (personification).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0027",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 68,
@@ -2399,7 +3087,17 @@
     "option_4_kannada": "Undo",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Under\n\nExplanation: In 'under', 'un' is part of the root word, not a prefix meaning 'not/reverse'.\n\nOptions 1, 3 and 4 are incorrect: in unlock, unethical and undo, 'un-' is a prefix.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Under\n\nವಿವರಣೆ: 'Under' ನಲ್ಲಿ 'un' ಮೂಲಪದದ ಭಾಗ, ಪೂರ್ವಪ್ರತ್ಯಯವಲ್ಲ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಇವುಗಳಲ್ಲಿ 'un-' ಪೂರ್ವಪ್ರತ್ಯಯ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Under\n\nವಿವರಣೆ: 'Under' ನಲ್ಲಿ 'un' ಮೂಲಪದದ ಭಾಗ, ಪೂರ್ವಪ್ರತ್ಯಯವಲ್ಲ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಇವುಗಳಲ್ಲಿ 'un-' ಪೂರ್ವಪ್ರತ್ಯಯ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 69,
@@ -2434,7 +3132,17 @@
     "option_4_kannada": "Mahesh sells milk fifty rupees litre.",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Mahesh sells milk fifty rupees a litre.\n\nExplanation: 'A' is used in the distributive sense of 'per': 'fifty rupees a litre'.\n\nOptions 2, 3 and 4 are incorrect: 'the litre' is not the standard rate expression here, 'an' is wrong before a consonant sound, and an article is needed.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Mahesh sells milk fifty rupees a litre.\n\nವಿವರಣೆ: 'ಪ್ರತಿ' ಎಂಬ ಅರ್ಥದಲ್ಲಿ 'a' – 'fifty rupees a litre'.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Mahesh sells milk fifty rupees a litre.\n\nವಿವರಣೆ: 'ಪ್ರತಿ' ಎಂಬ ಅರ್ಥದಲ್ಲಿ 'a' – 'fifty rupees a litre'.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 70,
@@ -2469,7 +3177,17 @@
     "option_4_kannada": "a, a",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a, a\n\nExplanation: Keats's line is 'A thing of beauty is a joy for ever.' Both nouns are singular countable and begin with consonant sounds, so 'a, a'.\n\nOptions 1, 2 and 3 are incorrect: 'an' is used before vowel sounds, and 'the' would make the nouns specific.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a, a\n\nವಿವರಣೆ: ಕೀಟ್ಸ್‌ನ ಸಾಲು – 'A thing of beauty is a joy for ever' – 'a, a'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a, a\n\nವಿವರಣೆ: ಕೀಟ್ಸ್‌ನ ಸಾಲು – 'A thing of beauty is a joy for ever' – 'a, a'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.eng.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 71,
@@ -2505,7 +3223,17 @@
     "option_4_kannada": "ಫ್ಲೋಟಿಂಗ್ ಪಾಯಿಂಟ್ ಆಪರೇಷನ್ಸ್ ಪರ್ ಸಿಸ್ಟಮ್",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Floating Point Operations Per Second\n\nExplanation: FLOPS = Floating Point Operations Per Second, a measure of computer (especially supercomputer) performance.\n\nOptions 1, 3 and 4 are incorrect expansions.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಫ್ಲೋಟಿಂಗ್ ಪಾಯಿಂಟ್ ಆಪರೇಷನ್ಸ್ ಪರ್ ಸೆಕೆಂಡ್\n\nವಿವರಣೆ: FLOPS = Floating Point Operations Per Second – ಕಂಪ್ಯೂಟರ್ (ವಿಶೇಷವಾಗಿ ಸೂಪರ್‌ಕಂಪ್ಯೂಟರ್) ಕಾರ್ಯಕ್ಷಮತೆಯ ಅಳತೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪು ವಿಸ್ತರಣೆಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಫ್ಲೋಟಿಂಗ್ ಪಾಯಿಂಟ್ ಆಪರೇಷನ್ಸ್ ಪರ್ ಸೆಕೆಂಡ್\n\nವಿವರಣೆ: FLOPS = Floating Point Operations Per Second – ಕಂಪ್ಯೂಟರ್ (ವಿಶೇಷವಾಗಿ ಸೂಪರ್‌ಕಂಪ್ಯೂಟರ್) ಕಾರ್ಯಕ್ಷಮತೆಯ ಅಳತೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪು ವಿಸ್ತರಣೆಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0026",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 72,
@@ -2541,7 +3269,17 @@
     "option_4_kannada": "ಡಿಕೋಡ್ → ಎಕ್ಸಿಕ್ಯೂಟ್ → ಫೆಚ್ → ಸ್ಟೋರ್",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Fetch → Decode → Execute → Store\n\nExplanation: The machine cycle is Fetch (instruction from memory) → Decode → Execute → Store (write back the result).\n\nOptions 1, 2 and 4 are incorrect: an instruction must be fetched before it is decoded, and executed before its result is stored.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಫೆಚ್ → ಡಿಕೋಡ್ → ಎಕ್ಸಿಕ್ಯೂಟ್ → ಸ್ಟೋರ್\n\nವಿವರಣೆ: ಯಂತ್ರ ಚಕ್ರ – ಫೆಚ್ → ಡಿಕೋಡ್ → ಎಕ್ಸಿಕ್ಯೂಟ್ → ಸ್ಟೋರ್ (ಫಲಿತಾಂಶ ಸಂಗ್ರಹ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಫೆಚ್ → ಡಿಕೋಡ್ → ಎಕ್ಸಿಕ್ಯೂಟ್ → ಸ್ಟೋರ್\n\nವಿವರಣೆ: ಯಂತ್ರ ಚಕ್ರ – ಫೆಚ್ → ಡಿಕೋಡ್ → ಎಕ್ಸಿಕ್ಯೂಟ್ → ಸ್ಟೋರ್ (ಫಲಿತಾಂಶ ಸಂಗ್ರಹ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 73,
@@ -2577,7 +3315,17 @@
     "option_4_kannada": "(a) ತಪ್ಪು, (b) ತಪ್ಪು, (c) ತಪ್ಪು",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) (a) true, (b) false, (c) true\n\nExplanation:\n\n(a) is true: RAM is volatile and is directly accessed by the processor.\n\n(b) is false: RAM is not non-volatile.\n\n(c) is taken as true as per the key: ROM is non-volatile. (Note: the answer follows the KEA key; in practice the CPU can read ROM directly, so the second half of (c) is debatable.)\n\nHence (a) true, (b) false, (c) true.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) (a) ಸರಿ, (b) ತಪ್ಪು, (c) ಸರಿ\n\nವಿವರಣೆ:\n\nಹೇಳಿಕೆ (a) ಸರಿ: RAM ವೋಲಟೈಲ್, ಪ್ರೊಸೆಸರ್ ನೇರವಾಗಿ ಬಳಸುತ್ತದೆ.\n\nಹೇಳಿಕೆ (b) ತಪ್ಪು: RAM ನಾನ್-ವೋಲಟೈಲ್ ಅಲ್ಲ.\n\nಹೇಳಿಕೆ (c) ಕೀ ಪ್ರಕಾರ ಸರಿ: ROM ನಾನ್-ವೋಲಟೈಲ್. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ; ಪ್ರೊಸೆಸರ್ ROM ಅನ್ನು ನೇರವಾಗಿ ಓದಬಲ್ಲದು, ಆದ್ದರಿಂದ (c) ಯ ಎರಡನೇ ಭಾಗ ಚರ್ಚಾಸ್ಪದ.)\n\nಆದ್ದರಿಂದ (a) ಸರಿ, (b) ತಪ್ಪು, (c) ಸರಿ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) (a) ಸರಿ, (b) ತಪ್ಪು, (c) ಸರಿ\n\nವಿವರಣೆ:\n\nಹೇಳಿಕೆ (a) ಸರಿ: RAM ವೋಲಟೈಲ್, ಪ್ರೊಸೆಸರ್ ನೇರವಾಗಿ ಬಳಸುತ್ತದೆ.\n\nಹೇಳಿಕೆ (b) ತಪ್ಪು: RAM ನಾನ್-ವೋಲಟೈಲ್ ಅಲ್ಲ.\n\nಹೇಳಿಕೆ (c) ಕೀ ಪ್ರಕಾರ ಸರಿ: ROM ನಾನ್-ವೋಲಟೈಲ್. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ; ಪ್ರೊಸೆಸರ್ ROM ಅನ್ನು ನೇರವಾಗಿ ಓದಬಲ್ಲದು, ಆದ್ದರಿಂದ (c) ಯ ಎರಡನೇ ಭಾಗ ಚರ್ಚಾಸ್ಪದ.)\n\nಆದ್ದರಿಂದ (a) ಸರಿ, (b) ತಪ್ಪು, (c) ಸರಿ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0008",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 74,
@@ -2613,7 +3361,17 @@
     "option_4_kannada": "(a) ತಪ್ಪು, (b) ತಪ್ಪು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) (a) false, (b) true\n\nExplanation:\n\n(a) is false: a Viewer can only view (and download/print if allowed); they cannot edit, comment or share.\n\n(b) is true: an Editor can edit and share but cannot transfer ownership or permanently delete the owner's file.\n\nHence (a) false, (b) true.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (a) ತಪ್ಪು, (b) ಸರಿ\n\nವಿವರಣೆ:\n\nಹೇಳಿಕೆ (a) ತಪ್ಪು: ವ್ಯೂವರ್ ಕೇವಲ ನೋಡಬಹುದು; ಎಡಿಟ್/ಕಮೆಂಟ್/ಶೇರ್ ಸಾಧ್ಯವಿಲ್ಲ.\n\nಹೇಳಿಕೆ (b) ಸರಿ: ಎಡಿಟರ್ ಮಾಲೀಕತ್ವ ಬದಲಿಸಲು ಅಥವಾ ಫೈಲ್ ಅಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.\n\nಆದ್ದರಿಂದ (a) ತಪ್ಪು, (b) ಸರಿ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (a) ತಪ್ಪು, (b) ಸರಿ\n\nವಿವರಣೆ:\n\nಹೇಳಿಕೆ (a) ತಪ್ಪು: ವ್ಯೂವರ್ ಕೇವಲ ನೋಡಬಹುದು; ಎಡಿಟ್/ಕಮೆಂಟ್/ಶೇರ್ ಸಾಧ್ಯವಿಲ್ಲ.\n\nಹೇಳಿಕೆ (b) ಸರಿ: ಎಡಿಟರ್ ಮಾಲೀಕತ್ವ ಬದಲಿಸಲು ಅಥವಾ ಫೈಲ್ ಅಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.\n\nಆದ್ದರಿಂದ (a) ತಪ್ಪು, (b) ಸರಿ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0022",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 75,
@@ -2648,7 +3406,17 @@
     "option_4_kannada": "a – iii, b – iv, c – ii, d – i",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a – ii, b – iii, c – iv, d – i\n\nExplanation: In ER diagrams, a rectangle = entity (ii), a diamond = relationship (iii), an ellipse with underlined text = key attribute (iv), and a double ellipse = multivalued attribute (i). So a-ii, b-iii, c-iv, d-i.\n\nOptions 1, 2 and 4 are incorrect: they mismatch the symbols.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – ii, b – iii, c – iv, d – i\n\nವಿವರಣೆ: ER ರೇಖಾಚಿತ್ರದಲ್ಲಿ ಆಯತ – ಎನ್‌ಟಿಟಿ; ವಜ್ರ – ರಿಲೇಷನ್‌ಶಿಪ್; ಅಡಿಗೆರೆಯ ದೀರ್ಘವೃತ್ತ – ಕೀ ಅಟ್ರಿಬ್ಯೂಟ್; ಎರಡು ಗೆರೆಯ ದೀರ್ಘವೃತ್ತ – ಮಲ್ಟಿವ್ಯಾಲ್ಯೂಡ್ ಅಟ್ರಿಬ್ಯೂಟ್ – a-ii, b-iii, c-iv, d-i.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – ii, b – iii, c – iv, d – i\n\nವಿವರಣೆ: ER ರೇಖಾಚಿತ್ರದಲ್ಲಿ ಆಯತ – ಎನ್‌ಟಿಟಿ; ವಜ್ರ – ರಿಲೇಷನ್‌ಶಿಪ್; ಅಡಿಗೆರೆಯ ದೀರ್ಘವೃತ್ತ – ಕೀ ಅಟ್ರಿಬ್ಯೂಟ್; ಎರಡು ಗೆರೆಯ ದೀರ್ಘವೃತ್ತ – ಮಲ್ಟಿವ್ಯಾಲ್ಯೂಡ್ ಅಟ್ರಿಬ್ಯೂಟ್ – a-ii, b-iii, c-iv, d-i.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0024",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 76,
@@ -2684,7 +3452,23 @@
     "option_4_kannada": "ಓ.ಆರ್. [OR]",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) XOR\n\nExplanation: The symbol is an OR-shaped gate with an extra curved line at the input side, and its output is A ⊕ B. This is the Exclusive-OR (XOR) gate, whose output is 1 when the inputs differ.\n\nOptions 1, 3 and 4 are incorrect: AND has a D-shape, XNOR has a bubble at the output, and OR lacks the extra input curve.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಎಕ್ಸ್.ಓ.ಆರ್. [XOR]\n\nವಿವರಣೆ: ಇನ್‌ಪುಟ್ ಭಾಗದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ವಕ್ರರೇಖೆಯುಳ್ಳ OR ಆಕಾರ, ಔಟ್‌ಪುಟ್ A ⊕ B – ಇದು XOR ಗೇಟ್ (ಇನ್‌ಪುಟ್‌ಗಳು ಬೇರೆಯಾದಾಗ 1).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಎಕ್ಸ್.ಓ.ಆರ್. [XOR]\n\nವಿವರಣೆ: ಇನ್‌ಪುಟ್ ಭಾಗದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ವಕ್ರರೇಖೆಯುಳ್ಳ OR ಆಕಾರ, ಔಟ್‌ಪುಟ್ A ⊕ B – ಇದು XOR ಗೇಟ್ (ಇನ್‌ಪುಟ್‌ಗಳು ಬೇರೆಯಾದಾಗ 1).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0005",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 77,
@@ -2719,7 +3503,23 @@
     "option_4_kannada": "(b) ಮತ್ತು (d) ಸರಿಯಾಗಿವೆ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) (a) and (c) are true\n\nExplanation: In Boolean algebra, AND corresponds to logical multiplication (A·B) and OR to logical addition (A + B). So (a) and (c) are true.\n\n(b) and (d) are false: NAND and NOR are the complements (inverted outputs) of these operations.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) (a) ಮತ್ತು (c) ಸರಿಯಾಗಿವೆ\n\nವಿವರಣೆ: ಬೂಲಿಯನ್ ಬೀಜಗಣಿತದಲ್ಲಿ AND – ಗುಣಾಕಾರ (A·B), OR – ಸಂಕಲನ (A + B); ಆದ್ದರಿಂದ (a) ಮತ್ತು (c) ಸರಿ.\n\n(b) ಮತ್ತು (d) ತಪ್ಪು: NAND, NOR ಇವುಗಳ ವಿಲೋಮ ರೂಪಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) (a) ಮತ್ತು (c) ಸರಿಯಾಗಿವೆ\n\nವಿವರಣೆ: ಬೂಲಿಯನ್ ಬೀಜಗಣಿತದಲ್ಲಿ AND – ಗುಣಾಕಾರ (A·B), OR – ಸಂಕಲನ (A + B); ಆದ್ದರಿಂದ (a) ಮತ್ತು (c) ಸರಿ.\n\n(b) ಮತ್ತು (d) ತಪ್ಪು: NAND, NOR ಇವುಗಳ ವಿಲೋಮ ರೂಪಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0005",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 78,
@@ -2755,7 +3555,17 @@
     "option_4_kannada": "(a), (b), (c) ಮತ್ತು (d)",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) (a) and (b) only\n\nExplanation: Incognito (private) mode does not save browsing history, cookies or form data (a). Because it uses a separate session, it lets you log into a second account on the same device (b).\n\n(c) and (d) are incorrect: it gives no antivirus protection and does not hide your IP address from websites or the ISP.\n\nHence (a) and (b) only.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (a) ಮತ್ತು (b) ಮಾತ್ರ\n\nವಿವರಣೆ: ಇನ್‌ಕಾಗ್ನಿಟೋ ಮೋಡ್ ಬ್ರೌಸಿಂಗ್ ಹಿಸ್ಟರಿ, ಕುಕೀಸ್ ಉಳಿಸುವುದಿಲ್ಲ (a); ಪ್ರತ್ಯೇಕ ಸೆಷನ್ ಆದ್ದರಿಂದ ಒಂದೇ ಸಾಧನದಲ್ಲಿ ಇನ್ನೊಂದು ಖಾತೆಗೆ ಲಾಗಿನ್ ಸಾಧ್ಯ (b).\n\n(c) ಮತ್ತು (d) ತಪ್ಪು: ವೈರಸ್ ರಕ್ಷಣೆ ನೀಡುವುದಿಲ್ಲ, IP ವಿಳಾಸ ಮರೆಮಾಚುವುದಿಲ್ಲ.\n\nಆದ್ದರಿಂದ (a) ಮತ್ತು (b) ಮಾತ್ರ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (a) ಮತ್ತು (b) ಮಾತ್ರ\n\nವಿವರಣೆ: ಇನ್‌ಕಾಗ್ನಿಟೋ ಮೋಡ್ ಬ್ರೌಸಿಂಗ್ ಹಿಸ್ಟರಿ, ಕುಕೀಸ್ ಉಳಿಸುವುದಿಲ್ಲ (a); ಪ್ರತ್ಯೇಕ ಸೆಷನ್ ಆದ್ದರಿಂದ ಒಂದೇ ಸಾಧನದಲ್ಲಿ ಇನ್ನೊಂದು ಖಾತೆಗೆ ಲಾಗಿನ್ ಸಾಧ್ಯ (b).\n\n(c) ಮತ್ತು (d) ತಪ್ಪು: ವೈರಸ್ ರಕ್ಷಣೆ ನೀಡುವುದಿಲ್ಲ, IP ವಿಳಾಸ ಮರೆಮಾಚುವುದಿಲ್ಲ.\n\nಆದ್ದರಿಂದ (a) ಮತ್ತು (b) ಮಾತ್ರ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0022",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 79,
@@ -2790,7 +3600,17 @@
     "option_4_kannada": "a – iii, b – iv, c – ii, d – i",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a – iii, b – iv, c – i, d – ii\n\nExplanation: Twisted pair → two bunches (pairs) of thin copper wires (iii); co-axial cable → a central copper conductor (i). As per the key, satellite communication → microwave relay (the satellite acts as a relay station in space) (iv), and the microwave system → very high frequency radio signals (ii). So a-iii, b-iv, c-i, d-ii.\n\nOptions 1, 2 and 4 are incorrect: they mismatch the twisted pair or the co-axial cable. (Note: the answer follows the KEA key; terrestrial microwave links are also described as using relay towers.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iii, b – iv, c – i, d – ii\n\nವಿವರಣೆ: ಟ್ವಿಸ್ಟೆಡ್ ಪೇರ್ – ತೆಳು ತಾಮ್ರದ ತಂತಿಗಳ ಜೋಡಿಗಳು (iii); ಕೋ-ಆಕ್ಸಿಯಲ್ – ಕೇಂದ್ರ ತಾಮ್ರ ತಂತಿ (i); ಕೀ ಪ್ರಕಾರ ಉಪಗ್ರಹ ಸಂವಹನ – ರಿಲೇ ಸ್ಟೇಷನ್ (ಉಪಗ್ರಹವೇ ಆಕಾಶದಲ್ಲಿನ ರಿಲೇ) (iv); ಮೈಕ್ರೋವೇವ್ – ಅತಿ ಹೆಚ್ಚಿನ ಆವರ್ತನ ರೇಡಿಯೋ ಸಿಗ್ನಲ್ (ii). ಅಂದರೆ a-iii, b-iv, c-i, d-ii.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ.)"
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iii, b – iv, c – i, d – ii\n\nವಿವರಣೆ: ಟ್ವಿಸ್ಟೆಡ್ ಪೇರ್ – ತೆಳು ತಾಮ್ರದ ತಂತಿಗಳ ಜೋಡಿಗಳು (iii); ಕೋ-ಆಕ್ಸಿಯಲ್ – ಕೇಂದ್ರ ತಾಮ್ರ ತಂತಿ (i); ಕೀ ಪ್ರಕಾರ ಉಪಗ್ರಹ ಸಂವಹನ – ರಿಲೇ ಸ್ಟೇಷನ್ (ಉಪಗ್ರಹವೇ ಆಕಾಶದಲ್ಲಿನ ರಿಲೇ) (iv); ಮೈಕ್ರೋವೇವ್ – ಅತಿ ಹೆಚ್ಚಿನ ಆವರ್ತನ ರೇಡಿಯೋ ಸಿಗ್ನಲ್ (ii). ಅಂದರೆ a-iii, b-iv, c-i, d-ii.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ.)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0020",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 80,
@@ -2825,7 +3645,17 @@
     "option_4_kannada": "ಅನ್‌ಶೀಲ್ಡೆಡ್ ಟ್ವಿಸ್ಟೆಡ್ ಪೇರ್ → ಕೋ-ಆಕ್ಸಿಯಲ್ ಕೇಬಲ್ → ರೇಡಿಯೋ ವೇವ್ಸ್ → ಫೈಬರ್ ಆಪ್ಟಿಕ್ ಕೇಬಲ್",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Unshielded Twisted Pair → Co-axial Cable → Radio Waves → Fiber Optic Cable\n\nExplanation: In increasing order of speed: Unshielded Twisted Pair (lowest) → Co-axial Cable → Radio Waves → Fiber Optic Cable (highest bandwidth).\n\nOptions 1, 2 and 3 are incorrect: they place fibre optics or UTP in the wrong position.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಅನ್‌ಶೀಲ್ಡೆಡ್ ಟ್ವಿಸ್ಟೆಡ್ ಪೇರ್ → ಕೋ-ಆಕ್ಸಿಯಲ್ ಕೇಬಲ್ → ರೇಡಿಯೋ ವೇವ್ಸ್ → ಫೈಬರ್ ಆಪ್ಟಿಕ್ ಕೇಬಲ್\n\nವಿವರಣೆ: ವೇಗದ ಏರಿಕೆ ಕ್ರಮ – ಅನ್‌ಶೀಲ್ಡೆಡ್ ಟ್ವಿಸ್ಟೆಡ್ ಪೇರ್ → ಕೋ-ಆಕ್ಸಿಯಲ್ → ರೇಡಿಯೋ ವೇವ್ಸ್ → ಫೈಬರ್ ಆಪ್ಟಿಕ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಅನ್‌ಶೀಲ್ಡೆಡ್ ಟ್ವಿಸ್ಟೆಡ್ ಪೇರ್ → ಕೋ-ಆಕ್ಸಿಯಲ್ ಕೇಬಲ್ → ರೇಡಿಯೋ ವೇವ್ಸ್ → ಫೈಬರ್ ಆಪ್ಟಿಕ್ ಕೇಬಲ್\n\nವಿವರಣೆ: ವೇಗದ ಏರಿಕೆ ಕ್ರಮ – ಅನ್‌ಶೀಲ್ಡೆಡ್ ಟ್ವಿಸ್ಟೆಡ್ ಪೇರ್ → ಕೋ-ಆಕ್ಸಿಯಲ್ → ರೇಡಿಯೋ ವೇವ್ಸ್ → ಫೈಬರ್ ಆಪ್ಟಿಕ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0020",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 81,
@@ -2861,7 +3691,17 @@
     "option_4_kannada": "(a), (b) ಮತ್ತು (c)",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) (a) and (c)\n\nExplanation: Octal (base 8 = 2^3) groups 3 binary digits and hexadecimal (base 16 = 2^4) groups 4 bits, so both are compact shorthand for binary.\n\nOptions 1, 3 and 4 are incorrect: decimal (base 10) is not a power of 2 and does not map directly to groups of bits.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) (a) ಮತ್ತು (c)\n\nವಿವರಣೆ: ಆಕ್ಟಲ್ (8 = 2^3) 3 ಬಿಟ್‌ಗಳನ್ನು, ಹೆಕ್ಸಾಡೆಸಿಮಲ್ (16 = 2^4) 4 ಬಿಟ್‌ಗಳನ್ನು ಗುಂಪುಗೂಡಿಸುತ್ತವೆ – ಬೈನರಿಯ ಸಂಕ್ಷಿಪ್ತ ರೂಪಗಳು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಡೆಸಿಮಲ್ 2 ರ ಘಾತವಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) (a) ಮತ್ತು (c)\n\nವಿವರಣೆ: ಆಕ್ಟಲ್ (8 = 2^3) 3 ಬಿಟ್‌ಗಳನ್ನು, ಹೆಕ್ಸಾಡೆಸಿಮಲ್ (16 = 2^4) 4 ಬಿಟ್‌ಗಳನ್ನು ಗುಂಪುಗೂಡಿಸುತ್ತವೆ – ಬೈನರಿಯ ಸಂಕ್ಷಿಪ್ತ ರೂಪಗಳು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಡೆಸಿಮಲ್ 2 ರ ಘಾತವಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0005",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 82,
@@ -2897,7 +3737,23 @@
     "option_4_kannada": "ರಿಕ್ವೈರ್‌ಮೆಂಟ್ ಸ್ಪೆಸಿಫಿಕೇಷನ್",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) System Analysis\n\nExplanation: System Analysis is the SDLC phase in which the analyst studies the existing system, its requirements and its environment to understand what the new system must do.\n\nOptions 1, 2 and 4 are incorrect: feasibility analysis checks viability, system study is a preliminary survey, and requirement specification documents the requirements after analysis.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಸಿಸ್ಟಮ್ ಅನಾಲಿಸಿಸ್\n\nವಿವರಣೆ: ಸಿಸ್ಟಮ್ ಅನಾಲಿಸಿಸ್ – ಅವಶ್ಯಕತೆಗಳು ಮತ್ತು ಪರಿಸರವನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ SDLC ಹಂತ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಸಿಸ್ಟಮ್ ಅನಾಲಿಸಿಸ್\n\nವಿವರಣೆ: ಸಿಸ್ಟಮ್ ಅನಾಲಿಸಿಸ್ – ಅವಶ್ಯಕತೆಗಳು ಮತ್ತು ಪರಿಸರವನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ SDLC ಹಂತ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0036",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 83,
@@ -2933,7 +3789,17 @@
     "option_4_kannada": "ಮಾಡಿಫೈ (Modify)",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) attrib\n\nExplanation: In DOS/Windows, the attrib command sets or removes file attributes such as read-only, hidden and system, which control file access.\n\nOptions 2, 3 and 4 are incorrect: fdisk partitions disks, and 'change'/'modify' are not standard permission commands.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಅಟ್ರಿಬ್ (attrib)\n\nವಿವರಣೆ: DOS/Windows ನಲ್ಲಿ 'attrib' ಆಜ್ಞೆ ಫೈಲ್‌ನ read-only, hidden ಮುಂತಾದ ಗುಣಲಕ್ಷಣಗಳನ್ನು ಬದಲಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: fdisk – ಡಿಸ್ಕ್ ವಿಭಜನೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಅಟ್ರಿಬ್ (attrib)\n\nವಿವರಣೆ: DOS/Windows ನಲ್ಲಿ 'attrib' ಆಜ್ಞೆ ಫೈಲ್‌ನ read-only, hidden ಮುಂತಾದ ಗುಣಲಕ್ಷಣಗಳನ್ನು ಬದಲಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: fdisk – ಡಿಸ್ಕ್ ವಿಭಜನೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 84,
@@ -2970,7 +3836,17 @@
     "option_4_kannada": "a – iii, b – iv, c – i, d – ii",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a – iii, b – i, c – iv, d – ii\n\nExplanation: Beast is a Trojan horse (iii); Zango is spyware/adware (i); Randex is a resident virus (iv); Elkern is a polymorphic virus (ii). So a-iii, b-i, c-iv, d-ii.\n\nOptions 2, 3 and 4 are incorrect: they mismatch the malware examples.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – iii, b – i, c – iv, d – ii\n\nವಿವರಣೆ: Beast – ಟ್ರೋಜನ್; Zango – ಸ್ಪೈವೇರ್; Randex – ರೆಸಿಡೆಂಟ್ ವೈರಸ್; Elkern – ಪಾಲಿಮಾರ್ಫಿಕ್ ವೈರಸ್ – a-iii, b-i, c-iv, d-ii.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – iii, b – i, c – iv, d – ii\n\nವಿವರಣೆ: Beast – ಟ್ರೋಜನ್; Zango – ಸ್ಪೈವೇರ್; Randex – ರೆಸಿಡೆಂಟ್ ವೈರಸ್; Elkern – ಪಾಲಿಮಾರ್ಫಿಕ್ ವೈರಸ್ – a-iii, b-i, c-iv, d-ii.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0025",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 85,
@@ -3006,7 +3882,23 @@
     "option_4_kannada": "ಸೈಬರ್ ಭಯೋತ್ಪಾದನೆ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Hacking\n\nExplanation: Section 66 of the IT Act, 2000 penalises computer-related offences (acts under Section 43 done dishonestly or fraudulently), commonly known as hacking.\n\nOptions 1, 3 and 4 are incorrect: obscene material is covered by Section 67, and cyber terrorism by Section 66F; spamming has no dedicated section.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಹ್ಯಾಕಿಂಗ್\n\nವಿವರಣೆ: ಐಟಿ ಕಾಯ್ದೆ 2000 ರ ಸೆಕ್ಷನ್ 66 – ಕಂಪ್ಯೂಟರ್ ಸಂಬಂಧಿತ ಅಪರಾಧಗಳು (ಹ್ಯಾಕಿಂಗ್).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಅಶ್ಲೀಲ ವಿಷಯ – ಸೆಕ್ಷನ್ 67; ಸೈಬರ್ ಭಯೋತ್ಪಾದನೆ – 66F."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಹ್ಯಾಕಿಂಗ್\n\nವಿವರಣೆ: ಐಟಿ ಕಾಯ್ದೆ 2000 ರ ಸೆಕ್ಷನ್ 66 – ಕಂಪ್ಯೂಟರ್ ಸಂಬಂಧಿತ ಅಪರಾಧಗಳು (ಹ್ಯಾಕಿಂಗ್).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಅಶ್ಲೀಲ ವಿಷಯ – ಸೆಕ್ಷನ್ 67; ಸೈಬರ್ ಭಯೋತ್ಪಾದನೆ – 66F.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0019",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0025",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 86,
@@ -3042,7 +3934,17 @@
     "option_4_kannada": "ಅಸೆಂಬ್ಲರ್",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Loader\n\nExplanation: A loader places the object program in main memory, performs relocation and prepares it for execution.\n\nOptions 1, 2 and 4 are incorrect: the compiler and assembler produce the object code, and the linker combines object modules into one executable.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಲೋಡರ್\n\nವಿವರಣೆ: ಲೋಡರ್ ಆಬ್ಜೆಕ್ಟ್ ಪ್ರೋಗ್ರಾಂ ಅನ್ನು ಮುಖ್ಯ ಮೆಮೊರಿಗೆ ಲೋಡ್ ಮಾಡಿ ಕಾರ್ಯಗತಗೊಳಿಸಲು ಸಿದ್ಧಪಡಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಕಂಪೈಲರ್/ಅಸೆಂಬ್ಲರ್ ಆಬ್ಜೆಕ್ಟ್ ಕೋಡ್ ರಚಿಸುತ್ತವೆ; ಲಿಂಕರ್ ಮಾಡ್ಯೂಲ್‌ಗಳನ್ನು ಜೋಡಿಸುತ್ತದೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಲೋಡರ್\n\nವಿವರಣೆ: ಲೋಡರ್ ಆಬ್ಜೆಕ್ಟ್ ಪ್ರೋಗ್ರಾಂ ಅನ್ನು ಮುಖ್ಯ ಮೆಮೊರಿಗೆ ಲೋಡ್ ಮಾಡಿ ಕಾರ್ಯಗತಗೊಳಿಸಲು ಸಿದ್ಧಪಡಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಕಂಪೈಲರ್/ಅಸೆಂಬ್ಲರ್ ಆಬ್ಜೆಕ್ಟ್ ಕೋಡ್ ರಚಿಸುತ್ತವೆ; ಲಿಂಕರ್ ಮಾಡ್ಯೂಲ್‌ಗಳನ್ನು ಜೋಡಿಸುತ್ತದೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0013",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 87,
@@ -3077,7 +3979,23 @@
     "option_4_kannada": "(a) ತಪ್ಪು, (b) ಸರಿ, (c) ತಪ್ಪು, (d) ಸರಿ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) (a) True, (b) False, (c) False, (d) True\n\nExplanation:\n\n(a) is true: the proxy forwards requests on the client's behalf, hiding its IP address.\n\n(b) is false: a proxy alone does not provide complete network security.\n\n(c) is false: a VPN encrypts all traffic at the network level, while a proxy usually just relays application traffic.\n\n(d) is true: caching proxies store frequently accessed content to speed up access.\n\nHence (a) True, (b) False, (c) False, (d) True.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) (a) ಸರಿ, (b) ತಪ್ಪು, (c) ತಪ್ಪು, (d) ಸರಿ\n\nವಿವರಣೆ:\n\nಹೇಳಿಕೆ (a) ಸರಿ: ಪ್ರಾಕ್ಸಿ ಕ್ಲೈಂಟ್ ಪರವಾಗಿ ವಿನಂತಿ ಕಳುಹಿಸಿ IP ಮರೆಮಾಡುತ್ತದೆ.\n\nಹೇಳಿಕೆ (b) ತಪ್ಪು: ಸಂಪೂರ್ಣ ಭದ್ರತೆ ನೀಡುವುದಿಲ್ಲ.\n\nಹೇಳಿಕೆ (c) ತಪ್ಪು: VPN ಎಲ್ಲಾ ಟ್ರಾಫಿಕ್ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡುತ್ತದೆ; ಪ್ರಾಕ್ಸಿ ಅಲ್ಲ.\n\nಹೇಳಿಕೆ (d) ಸರಿ: ಕ್ಯಾಶಿಂಗ್‌ನಿಂದ ವೇಗ ಹೆಚ್ಚುತ್ತದೆ.\n\nಆದ್ದರಿಂದ (a) ಸರಿ, (b) ತಪ್ಪು, (c) ತಪ್ಪು, (d) ಸರಿ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) (a) ಸರಿ, (b) ತಪ್ಪು, (c) ತಪ್ಪು, (d) ಸರಿ\n\nವಿವರಣೆ:\n\nಹೇಳಿಕೆ (a) ಸರಿ: ಪ್ರಾಕ್ಸಿ ಕ್ಲೈಂಟ್ ಪರವಾಗಿ ವಿನಂತಿ ಕಳುಹಿಸಿ IP ಮರೆಮಾಡುತ್ತದೆ.\n\nಹೇಳಿಕೆ (b) ತಪ್ಪು: ಸಂಪೂರ್ಣ ಭದ್ರತೆ ನೀಡುವುದಿಲ್ಲ.\n\nಹೇಳಿಕೆ (c) ತಪ್ಪು: VPN ಎಲ್ಲಾ ಟ್ರಾಫಿಕ್ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡುತ್ತದೆ; ಪ್ರಾಕ್ಸಿ ಅಲ್ಲ.\n\nಹೇಳಿಕೆ (d) ಸರಿ: ಕ್ಯಾಶಿಂಗ್‌ನಿಂದ ವೇಗ ಹೆಚ್ಚುತ್ತದೆ.\n\nಆದ್ದರಿಂದ (a) ಸರಿ, (b) ತಪ್ಪು, (c) ತಪ್ಪು, (d) ಸರಿ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0025",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 88,
@@ -3115,7 +4033,17 @@
     "option_4_kannada": "i – b, ii – d, iii – a, iv – c",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) i – c, ii – d, iii – b, iv – a\n\nExplanation: TCP – the standard protocol for reliably delivering data across networks (c); SSH – a secure encrypted connection over an insecure network (d); FTP – file transfer between hosts (b); TELNET – remote login (a). So i-c, ii-d, iii-b, iv-a.\n\nOptions 1, 3 and 4 are incorrect: they mismatch the protocols.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) i – c, ii – d, iii – b, iv – a\n\nವಿವರಣೆ: TCP – ಡೇಟಾ ವಿತರಣೆಯ ಪ್ರಮಾಣಿತ ಪ್ರೋಟೋಕಾಲ್ (c); SSH – ಸುರಕ್ಷಿತ ಎನ್‌ಕ್ರಿಪ್ಟೆಡ್ ಸಂಪರ್ಕ (d); FTP – ಫೈಲ್ ವರ್ಗಾವಣೆ (b); TELNET – ರಿಮೋಟ್ ಲಾಗಿನ್ (a) – i-c, ii-d, iii-b, iv-a.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) i – c, ii – d, iii – b, iv – a\n\nವಿವರಣೆ: TCP – ಡೇಟಾ ವಿತರಣೆಯ ಪ್ರಮಾಣಿತ ಪ್ರೋಟೋಕಾಲ್ (c); SSH – ಸುರಕ್ಷಿತ ಎನ್‌ಕ್ರಿಪ್ಟೆಡ್ ಸಂಪರ್ಕ (d); FTP – ಫೈಲ್ ವರ್ಗಾವಣೆ (b); TELNET – ರಿಮೋಟ್ ಲಾಗಿನ್ (a) – i-c, ii-d, iii-b, iv-a.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 89,
@@ -3151,7 +4079,17 @@
     "option_4_kannada": "ಕೋಲನ್ (:)",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Dollar ($)\n\nExplanation: The dollar sign fixes the column and/or row in a reference, e.g., $A$1, so it does not change when the formula is copied.\n\nOptions 1, 3 and 4 are incorrect: '=' begins a formula and ':' denotes a range.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಡಾಲರ್ ($)\n\nವಿವರಣೆ: '$' ಚಿಹ್ನೆ ಕಾಲಂ/ಸಾಲು ಉಲ್ಲೇಖವನ್ನು ಸ್ಥಿರಗೊಳಿಸುತ್ತದೆ (ಉದಾ: $A$1).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: '=' ಫಾರ್ಮುಲಾ ಆರಂಭ, ':' ಶ್ರೇಣಿ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಡಾಲರ್ ($)\n\nವಿವರಣೆ: '$' ಚಿಹ್ನೆ ಕಾಲಂ/ಸಾಲು ಉಲ್ಲೇಖವನ್ನು ಸ್ಥಿರಗೊಳಿಸುತ್ತದೆ (ಉದಾ: $A$1).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: '=' ಫಾರ್ಮುಲಾ ಆರಂಭ, ':' ಶ್ರೇಣಿ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0016",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 90,
@@ -3186,7 +4124,17 @@
     "option_4_kannada": "ಸೈಫರ್‌ಟೆಕ್ಸ್ಟ್ ಆ್ಯಂಡ್ ಪಬ್ಲಿಕ್ ಕೀ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Ciphertext, matching key\n\nExplanation: Decryption takes the ciphertext and the matching key (the same secret key in symmetric encryption, or the corresponding private key in asymmetric encryption) and recovers the plaintext.\n\nOptions 1, 3 and 4 are incorrect: plaintext is the output, not the input, and a public key alone cannot decrypt public-key-encrypted data.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಸೈಫರ್‌ಟೆಕ್ಸ್ಟ್ ಆ್ಯಂಡ್ ಮ್ಯಾಚಿಂಗ್ ಕೀ\n\nವಿವರಣೆ: ಡಿಕ್ರಿಪ್ಷನ್ – ಸೈಫರ್‌ಟೆಕ್ಸ್ಟ್ ಮತ್ತು ಹೊಂದಾಣಿಕೆಯ ಕೀ (ಸಮಮಿತಿಯಲ್ಲಿ ಅದೇ ಕೀ, ಅಸಮಮಿತಿಯಲ್ಲಿ ಪ್ರೈವೇಟ್ ಕೀ) ಬಳಸಿ ಪ್ಲೇನ್‌ಟೆಕ್ಸ್ಟ್ ಪಡೆಯುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಸೈಫರ್‌ಟೆಕ್ಸ್ಟ್ ಆ್ಯಂಡ್ ಮ್ಯಾಚಿಂಗ್ ಕೀ\n\nವಿವರಣೆ: ಡಿಕ್ರಿಪ್ಷನ್ – ಸೈಫರ್‌ಟೆಕ್ಸ್ಟ್ ಮತ್ತು ಹೊಂದಾಣಿಕೆಯ ಕೀ (ಸಮಮಿತಿಯಲ್ಲಿ ಅದೇ ಕೀ, ಅಸಮಮಿತಿಯಲ್ಲಿ ಪ್ರೈವೇಟ್ ಕೀ) ಬಳಸಿ ಪ್ಲೇನ್‌ಟೆಕ್ಸ್ಟ್ ಪಡೆಯುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0025",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 91,
@@ -3222,7 +4170,17 @@
     "option_4_kannada": "a – ii, b – iv, c – i, d – iii",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a – iii, b – i, c – iv, d – ii\n\nExplanation: First generation – magnetic drum and tape (iii); second – magnetic core (i); third – semiconductor memory (iv); fourth – silicon (VLSI) RAM chips (ii). So a-iii, b-i, c-iv, d-ii.\n\nOptions 1, 3 and 4 are incorrect: they mismatch the generations.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – iii, b – i, c – iv, d – ii\n\nವಿವರಣೆ: ಮೊದಲ ತಲೆಮಾರು – ಮ್ಯಾಗ್ನೆಟಿಕ್ ಡ್ರಮ್/ಟೇಪ್; ಎರಡನೇ – ಮ್ಯಾಗ್ನೆಟಿಕ್ ಕೋರ್; ಮೂರನೇ – ಸೆಮಿಕಂಡಕ್ಟರ್; ನಾಲ್ಕನೇ – ಸಿಲಿಕಾನ್ RAM – a-iii, b-i, c-iv, d-ii.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – iii, b – i, c – iv, d – ii\n\nವಿವರಣೆ: ಮೊದಲ ತಲೆಮಾರು – ಮ್ಯಾಗ್ನೆಟಿಕ್ ಡ್ರಮ್/ಟೇಪ್; ಎರಡನೇ – ಮ್ಯಾಗ್ನೆಟಿಕ್ ಕೋರ್; ಮೂರನೇ – ಸೆಮಿಕಂಡಕ್ಟರ್; ನಾಲ್ಕನೇ – ಸಿಲಿಕಾನ್ RAM – a-iii, b-i, c-iv, d-ii.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0003",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 92,
@@ -3257,7 +4215,17 @@
     "option_4_kannada": "(a), (b), (c) ಮತ್ತು (d) ಸರಿಯಾಗಿವೆ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) (a), (b) and (c) are true\n\nExplanation: As per the key, (a), (b) and (c) are supercomputers: 'Fitan' (printed for Titan, Oak Ridge), Summit (Oak Ridge National Laboratory) and Trinity (Los Alamos/Sandia). 'Sia' is not a supercomputer.\n\nOptions 2, 3 and 4 are incorrect: they omit Summit or Trinity, or include Sia. (Note: the answer follows the KEA key.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) (a), (b) ಮತ್ತು (c) ಸರಿಯಾಗಿವೆ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ (a), (b), (c) ಸೂಪರ್‌ಕಂಪ್ಯೂಟರ್‌ಗಳು – 'ಫಿಟಾನ್' (ಟೈಟಾನ್ ಎಂದಿರಬೇಕು), ಸಮ್ಮಿಟ್, ಟ್ರಿನಿಟಿ; 'ಸಿಯಾ' ಅಲ್ಲ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ.)"
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) (a), (b) ಮತ್ತು (c) ಸರಿಯಾಗಿವೆ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ (a), (b), (c) ಸೂಪರ್‌ಕಂಪ್ಯೂಟರ್‌ಗಳು – 'ಫಿಟಾನ್' (ಟೈಟಾನ್ ಎಂದಿರಬೇಕು), ಸಮ್ಮಿಟ್, ಟ್ರಿನಿಟಿ; 'ಸಿಯಾ' ಅಲ್ಲ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ. (ಗಮನಿಸಿ: ಉತ್ತರ KEA ಕೀ ಪ್ರಕಾರ.)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0004",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 93,
@@ -3291,7 +4259,17 @@
     "option_4_kannada": "a – ii, b – i, c – iii, d – iv",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a – iv, b – i, c – ii, d – iii\n\nExplanation: Clockify – free time tracker (iv); Trello – visual (Kanban board) project organisation (i); Zoom – video conferencing (ii); ClickUp – to-do lists with time blocking (iii). So a-iv, b-i, c-ii, d-iii.\n\nOptions 1, 3 and 4 are incorrect: they mismatch the tools.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – iv, b – i, c – ii, d – iii\n\nವಿವರಣೆ: Clockify – ಉಚಿತ ಟೈಮ್ ಟ್ರ್ಯಾಕರ್; Trello – ದೃಶ್ಯ (ಕಾನ್‌ಬಾನ್) ಪ್ರಾಜೆಕ್ಟ್ ನಿರ್ವಹಣೆ; Zoom – ವಿಡಿಯೋ ಕಾನ್ಫರೆನ್ಸ್; ClickUp – ಟು-ಡು ಲಿಸ್ಟ್ ಟೈಮ್ ಬ್ಲಾಕಿಂಗ್ – a-iv, b-i, c-ii, d-iii.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – iv, b – i, c – ii, d – iii\n\nವಿವರಣೆ: Clockify – ಉಚಿತ ಟೈಮ್ ಟ್ರ್ಯಾಕರ್; Trello – ದೃಶ್ಯ (ಕಾನ್‌ಬಾನ್) ಪ್ರಾಜೆಕ್ಟ್ ನಿರ್ವಹಣೆ; Zoom – ವಿಡಿಯೋ ಕಾನ್ಫರೆನ್ಸ್; ClickUp – ಟು-ಡು ಲಿಸ್ಟ್ ಟೈಮ್ ಬ್ಲಾಕಿಂಗ್ – a-iv, b-i, c-ii, d-iii.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0011",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 94,
@@ -3326,7 +4304,17 @@
     "option_4_kannada": "ಪ್ರಾಫಿಟ್ ಮಾರ್ಜಿನ್",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Profit Margin\n\nExplanation: A KPI is a measurable value showing how effectively objectives are met; profit margin is a classic KPI.\n\nOptions 1, 2 and 3 are incorrect: Excel, Asana and Bitrix are software tools, not performance metrics.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಪ್ರಾಫಿಟ್ ಮಾರ್ಜಿನ್\n\nವಿವರಣೆ: KPI ಎಂದರೆ ಗುರಿ ಸಾಧನೆಯ ಅಳೆಯಬಹುದಾದ ಸೂಚಕ; ಲಾಭಾಂಶ (profit margin) ಒಂದು KPI.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ಇವು ತಂತ್ರಾಂಶಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಪ್ರಾಫಿಟ್ ಮಾರ್ಜಿನ್\n\nವಿವರಣೆ: KPI ಎಂದರೆ ಗುರಿ ಸಾಧನೆಯ ಅಳೆಯಬಹುದಾದ ಸೂಚಕ; ಲಾಭಾಂಶ (profit margin) ಒಂದು KPI.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ಇವು ತಂತ್ರಾಂಶಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0011",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 95,
@@ -3361,7 +4349,23 @@
     "option_4_kannada": "a – iv, b – ii, c – iii, d – i",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a – iii, b – i, c – ii, d – iv\n\nExplanation: Ctrl + Shift + > increases font size (iii); Ctrl + Shift + F6 switches to another open document (i); Ctrl + 5 sets 1.5 line spacing (ii); Shift + F12 saves the document (iv). So a-iii, b-i, c-ii, d-iv.\n\nOptions 1, 2 and 4 are incorrect: they mismatch the shortcuts.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iii, b – i, c – ii, d – iv\n\nವಿವರಣೆ: Ctrl + Shift + > – ಪಠ್ಯ ಗಾತ್ರ ಹೆಚ್ಚಳ; Ctrl + Shift + F6 – ಇನ್ನೊಂದು ಡಾಕ್ಯುಮೆಂಟ್‌ಗೆ ಬದಲಾವಣೆ; Ctrl + 5 – 1.5 ಸಾಲಿನ ಅಂತರ; Shift + F12 – ಸೇವ್ – a-iii, b-i, c-ii, d-iv.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iii, b – i, c – ii, d – iv\n\nವಿವರಣೆ: Ctrl + Shift + > – ಪಠ್ಯ ಗಾತ್ರ ಹೆಚ್ಚಳ; Ctrl + Shift + F6 – ಇನ್ನೊಂದು ಡಾಕ್ಯುಮೆಂಟ್‌ಗೆ ಬದಲಾವಣೆ; Ctrl + 5 – 1.5 ಸಾಲಿನ ಅಂತರ; Shift + F12 – ಸೇವ್ – a-iii, b-i, c-ii, d-iv.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0018",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0015",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 96,
@@ -3396,7 +4400,17 @@
     "option_4_kannada": "a – iv, b – iii, c – i, d – ii",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a – iii, b – iv, c – ii, d – i\n\nExplanation: Publisher – desktop publishing such as newspaper layouts (iii); Access – database program (iv); Visio – diagrams and shapes (ii); FrontPage – HTML web-page editor (i). So a-iii, b-iv, c-ii, d-i.\n\nOptions 2, 3 and 4 are incorrect: they mismatch the applications.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – iii, b – iv, c – ii, d – i\n\nವಿವರಣೆ: Publisher – ಪತ್ರಿಕಾ ವಿನ್ಯಾಸ; Access – ಡೇಟಾಬೇಸ್; Visio – ಆಕೃತಿ/ರೇಖಾಚಿತ್ರ; FrontPage – HTML ವೆಬ್‌ಪುಟ – a-iii, b-iv, c-ii, d-i.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – iii, b – iv, c – ii, d – i\n\nವಿವರಣೆ: Publisher – ಪತ್ರಿಕಾ ವಿನ್ಯಾಸ; Access – ಡೇಟಾಬೇಸ್; Visio – ಆಕೃತಿ/ರೇಖಾಚಿತ್ರ; FrontPage – HTML ವೆಬ್‌ಪುಟ – a-iii, b-iv, c-ii, d-i.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0017",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 97,
@@ -3432,7 +4446,17 @@
     "option_4_kannada": "ಕ್ಲಿಕ್ → ಹೋಲ್ಡ್ → ಡ್ರ್ಯಾಗ್ → ಡ್ರಾಪ್",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) click → hold → drag → drop\n\nExplanation: Drag-and-drop: click on the selection, hold the mouse button, drag to the new place, and drop (release).\n\nOptions 1, 2 and 3 are incorrect: you cannot hold before clicking or drag before holding.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಕ್ಲಿಕ್ → ಹೋಲ್ಡ್ → ಡ್ರ್ಯಾಗ್ → ಡ್ರಾಪ್\n\nವಿವರಣೆ: ಕ್ಲಿಕ್ → ಹೋಲ್ಡ್ → ಡ್ರ್ಯಾಗ್ → ಡ್ರಾಪ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಕ್ಲಿಕ್ → ಹೋಲ್ಡ್ → ಡ್ರ್ಯಾಗ್ → ಡ್ರಾಪ್\n\nವಿವರಣೆ: ಕ್ಲಿಕ್ → ಹೋಲ್ಡ್ → ಡ್ರ್ಯಾಗ್ → ಡ್ರಾಪ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0015",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 98,
@@ -3467,7 +4491,17 @@
     "option_4_kannada": "(a), (b), (c) ಮತ್ತು (d) ಸರಿಯಾಗಿವೆ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) (a), (b) and (d) are true\n\nExplanation: In PowerPoint, clip art adds pictures (a), animation adds motion (b), and sound effects add sounds (d).\n\n(c) is incorrect as per the key: 'automation' is not a standard PowerPoint presentation feature.\n\nHence (a), (b) and (d).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (a), (b) ಮತ್ತು (d) ಸರಿಯಾಗಿವೆ\n\nವಿವರಣೆ: PowerPoint ನಲ್ಲಿ ಕ್ಲಿಪ್‌ಆರ್ಟ್ – ಚಿತ್ರ (a), ಅನಿಮೇಷನ್ – ಚಲನೆ (b), ಧ್ವನಿ ಪರಿಣಾಮ – ಶಬ್ದ (d).\n\nಹೇಳಿಕೆ (c) ಕೀ ಪ್ರಕಾರ ತಪ್ಪು: 'ಯಾಂತ್ರೀಕರಣ' PowerPoint ನ ಪ್ರಮಾಣಿತ ಸೌಲಭ್ಯವಲ್ಲ.\n\nಆದ್ದರಿಂದ (a), (b), (d)."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (a), (b) ಮತ್ತು (d) ಸರಿಯಾಗಿವೆ\n\nವಿವರಣೆ: PowerPoint ನಲ್ಲಿ ಕ್ಲಿಪ್‌ಆರ್ಟ್ – ಚಿತ್ರ (a), ಅನಿಮೇಷನ್ – ಚಲನೆ (b), ಧ್ವನಿ ಪರಿಣಾಮ – ಶಬ್ದ (d).\n\nಹೇಳಿಕೆ (c) ಕೀ ಪ್ರಕಾರ ತಪ್ಪು: 'ಯಾಂತ್ರೀಕರಣ' PowerPoint ನ ಪ್ರಮಾಣಿತ ಸೌಲಭ್ಯವಲ್ಲ.\n\nಆದ್ದರಿಂದ (a), (b), (d).",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0017",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 99,
@@ -3503,7 +4537,23 @@
     "option_4_kannada": "(a) ತಪ್ಪು, (b) ತಪ್ಪು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) (a) True, (b) True\n\nExplanation:\n\n(a) is true: legacy BIOS boots more slowly, runs in 16-bit mode and supports limited hardware (e.g., MBR disks up to 2 TB).\n\n(b) is true: UEFI offers faster boot, GPT support for large disks, Secure Boot and better support for modern hardware.\n\nHence both are true.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (a) ಸರಿ, (b) ಸರಿ\n\nವಿವರಣೆ:\n\nಹೇಳಿಕೆ (a) ಸರಿ: ಹಳೆಯ BIOS ನಿಧಾನ ಬೂಟ್, ಸೀಮಿತ ಹಾರ್ಡ್‌ವೇರ್ ಬೆಂಬಲ.\n\nಹೇಳಿಕೆ (b) ಸರಿ: UEFI ವೇಗವಾದ ಬೂಟ್, GPT, Secure Boot, ಆಧುನಿಕ ಹಾರ್ಡ್‌ವೇರ್ ಬೆಂಬಲ.\n\nಆದ್ದರಿಂದ ಎರಡೂ ಸರಿ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (a) ಸರಿ, (b) ಸರಿ\n\nವಿವರಣೆ:\n\nಹೇಳಿಕೆ (a) ಸರಿ: ಹಳೆಯ BIOS ನಿಧಾನ ಬೂಟ್, ಸೀಮಿತ ಹಾರ್ಡ್‌ವೇರ್ ಬೆಂಬಲ.\n\nಹೇಳಿಕೆ (b) ಸರಿ: UEFI ವೇಗವಾದ ಬೂಟ್, GPT, Secure Boot, ಆಧುನಿಕ ಹಾರ್ಡ್‌ವೇರ್ ಬೆಂಬಲ.\n\nಆದ್ದರಿಂದ ಎರಡೂ ಸರಿ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0011",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 100,
@@ -3539,6 +4589,16 @@
     "option_4_kannada": "a – iii, b – ii, c – i",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a – iii, b – i, c – ii\n\nExplanation: A dot matrix printer strikes an inked ribbon, so it is an impact printer (iii); a laser printer is non-impact (i); a scanner is an input device (ii). So a-iii, b-i, c-ii.\n\nOptions 1, 3 and 4 are incorrect: they mismatch the devices.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – iii, b – i, c – ii\n\nವಿವರಣೆ: ಡಾಟ್ ಮ್ಯಾಟ್ರಿಕ್ಸ್ – ಇಂಪ್ಯಾಕ್ಟ್; ಲೇಸರ್ – ನಾನ್-ಇಂಪ್ಯಾಕ್ಟ್; ಸ್ಕ್ಯಾನರ್ – ಇನ್‌ಪುಟ್ ಸಾಧನ – a-iii, b-i, c-ii.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – iii, b – i, c – ii\n\nವಿವರಣೆ: ಡಾಟ್ ಮ್ಯಾಟ್ರಿಕ್ಸ್ – ಇಂಪ್ಯಾಕ್ಟ್; ಲೇಸರ್ – ನಾನ್-ಇಂಪ್ಯಾಕ್ಟ್; ಸ್ಕ್ಯಾನರ್ – ಇನ್‌ಪುಟ್ ಸಾಧನ – a-iii, b-i, c-ii.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0009",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   }
 ]

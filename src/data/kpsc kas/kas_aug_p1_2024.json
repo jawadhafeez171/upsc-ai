@@ -33,7 +33,23 @@
       "History",
       "History of Karnataka"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0202",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0200",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 2,
@@ -69,7 +85,17 @@
       "History",
       "History of Karnataka"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0200",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 3,
@@ -105,7 +131,23 @@
       "History",
       "History of Karnataka"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0199",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0740",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 4,
@@ -141,7 +183,17 @@
       "History",
       "Medieval India"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0091",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 5,
@@ -177,7 +229,23 @@
       "Indian Society & Social Justice",
       "Social Empowerment, Communalism, Regionalism & Secularism"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0035",
+        "role": "primary",
+        "angle": "case law",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 6,
@@ -213,7 +281,17 @@
       "Indian Economy & Development",
       "Fiscal Policy, Public Finance & Taxation"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0028",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 7,
@@ -249,7 +327,23 @@
       "Indian Economy & Development",
       "Macroeconomic Fundamentals & National Income Accounting"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4025",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 8,
@@ -285,7 +379,23 @@
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0019",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4202",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 9,
@@ -321,7 +431,43 @@
       "Indian Economy & Development",
       "External Sector, Balance of Payments & Foreign Trade"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0059",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0024",
+        "role": "secondary",
+        "statements": "2",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0028",
+        "role": "secondary",
+        "statements": "3",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4204",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4201",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 10,
@@ -357,7 +503,23 @@
       "Indian Economy & Development",
       "Macroeconomic Fundamentals & National Income Accounting"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0029",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 11,
@@ -393,7 +555,35 @@
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4208",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4210",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4213",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 12,
@@ -429,7 +619,23 @@
       "Environment, Ecology & Disaster Management",
       "Risk Reduction, Resilience & Global Conventions"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0034",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.3205",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 13,
@@ -465,7 +671,17 @@
       "Indian Polity, Constitution & Governance",
       "E-Governance Models & Digital Public Infrastructure"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0050",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 14,
@@ -501,7 +717,47 @@
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0020",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4201",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4202",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4221",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4208",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 15,
@@ -537,7 +793,29 @@
       "Indian Society & Social Justice",
       "Social Sector Development (Health & Education)"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0039",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0030",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.law.8904",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 16,
@@ -573,7 +851,29 @@
       "International Relations & Global Institutions",
       "Global Institutions, Agreements & Treaties"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0067",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0008",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4703",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 17,
@@ -609,7 +909,35 @@
       "Indian Economy & Development",
       "Fiscal Policy, Public Finance & Taxation"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0029",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4308",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4309",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.law.4301",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 18,
@@ -645,7 +973,29 @@
       "Indian Economy & Development",
       "Industrial Policy, Manufacturing & Services"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0060",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0078",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.4502",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 19,
@@ -681,7 +1031,43 @@
       "Indian Economy & Development",
       "Industrial Policy, Manufacturing & Services"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0057",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0056",
+        "role": "secondary",
+        "statements": "2",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0059",
+        "role": "secondary",
+        "statements": "3",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4707",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.4508",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 20,
@@ -717,7 +1103,17 @@
       "Indian Economy & Development",
       "Industrial Policy, Manufacturing & Services"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0053",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 21,
@@ -753,7 +1149,41 @@
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0030",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.amd.0011",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0013",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0026",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0029",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 22,
@@ -789,7 +1219,23 @@
       "Indian Polity, Constitution & Governance",
       "Indian Judiciary & Judicial System"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0073",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0132",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 23,
@@ -825,7 +1271,17 @@
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0014",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 24,
@@ -861,7 +1317,41 @@
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0089",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0052",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0084",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0085",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0086",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 25,
@@ -897,7 +1387,29 @@
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0048",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.amd.0021",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0061",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 26,
@@ -933,7 +1445,23 @@
       "Indian Polity, Constitution & Governance",
       "Statutory, Regulatory & Quasi-Judicial Bodies"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0114",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0051",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 27,
@@ -969,7 +1497,23 @@
       "Indian Polity, Constitution & Governance",
       "Indian Judiciary & Judicial System"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0029",
+        "role": "primary",
+        "angle": "case law",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0037",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 28,
@@ -1005,7 +1549,29 @@
       "Indian Polity, Constitution & Governance",
       "Historical Background & Making of the Constitution"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0010",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0002",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0984",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 29,
@@ -1041,7 +1607,23 @@
       "Indian Polity, Constitution & Governance",
       "Statutory, Regulatory & Quasi-Judicial Bodies"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0108",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0046",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 30,
@@ -1077,7 +1659,17 @@
       "Indian Polity, Constitution & Governance",
       "Indian Judiciary & Judicial System"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0077",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 31,
@@ -1113,7 +1705,17 @@
       "Indian Polity, Constitution & Governance",
       "Federal Structure, Center-State Relations & Devolution"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0094",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 32,
@@ -1149,7 +1751,23 @@
       "Indian Polity, Constitution & Governance",
       "Fundamental Rights, DPSP & Fundamental Duties"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0025",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0003",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 33,
@@ -1185,7 +1803,29 @@
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0043",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.8002",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.law.0003",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 34,
@@ -1221,7 +1861,29 @@
       "Indian Polity, Constitution & Governance",
       "Federal Structure, Center-State Relations & Devolution"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0010",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0096",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1210",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 35,
@@ -1257,7 +1919,23 @@
       "Indian Society & Social Justice",
       "Salient Features of Indian Society & Diversity"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0011",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.1108",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 36,
@@ -1293,7 +1971,29 @@
       "Indian Polity, Constitution & Governance",
       "Statutory, Regulatory & Quasi-Judicial Bodies"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0111",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0078",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0017",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 37,
@@ -1329,7 +2029,23 @@
       "International Relations & Global Institutions",
       "Regional & Multilateral Groupings"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0032",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7602",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 38,
@@ -1365,7 +2081,49 @@
       "Indian Polity, Constitution & Governance",
       "Federal Structure, Center-State Relations & Devolution"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0088",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0052",
+        "role": "secondary",
+        "statements": "2",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0084",
+        "role": "secondary",
+        "statements": "3",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.cmt.0005",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0031",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sch.0007",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 39,
@@ -1401,7 +2159,17 @@
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0051",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 40,
@@ -1448,6 +2216,34 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.karnataka_mapping_state_geography.river_basins_waterfalls_reservoirs"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0026",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0077",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0222",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0223",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1495,6 +2291,34 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.river_systems_tributaries_spatial_ordering"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0026",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0077",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0024",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0211",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1531,7 +2355,29 @@
       "Geography & Earth Systems",
       "Economic & Resource Geography"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0080",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0039",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2220",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 43,
@@ -1567,7 +2413,17 @@
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0051",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 44,
@@ -1603,7 +2459,23 @@
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0037",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2216",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 45,
@@ -1639,7 +2511,17 @@
       "Geography & Earth Systems",
       "Economic & Resource Geography"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0039",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 46,
@@ -1687,6 +2569,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.world_mapping_geopolitical_locations.places_in_news_conflict_zones"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0069",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1735,6 +2633,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.world_mapping_geopolitical_locations.international_land_borders_disputed_territories"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0022",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0183",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1771,7 +2685,17 @@
       "Geography & Earth Systems",
       "Climatology"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0019",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 49,
@@ -1807,7 +2731,29 @@
       "Geography & Earth Systems",
       "Climatology"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0022",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2205",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 50,
@@ -1843,7 +2789,17 @@
       "Geography & Earth Systems",
       "Economic & Resource Geography"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0040",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 51,
@@ -1891,6 +2847,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.world_mapping_geopolitical_locations.enclosed_seas_bordering_nations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0074",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0019",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1927,7 +2899,29 @@
       "Geography & Earth Systems",
       "Physical Geography & Earth Systems (Geomorphology)"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0005",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2021",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 53,
@@ -1975,6 +2969,40 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.himalayan_mountain_ranges_passes_glaciers"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0009",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0050",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0051",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0058",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0059",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2011,7 +3039,31 @@
       "Environment, Ecology & Disaster Management",
       "Biodiversity, Wildlife Conservation & Protected Areas"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0014",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0008",
+        "role": "secondary",
+        "statements": "1",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0011",
+        "role": "secondary",
+        "statements": "4",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 55,
@@ -2058,6 +3110,29 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.peninsular_hills_plateaus_passes"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0061",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0062",
+        "role": "secondary",
+        "statements": "4",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5906",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2094,7 +3169,17 @@
       "Geography & Earth Systems",
       "Economic & Resource Geography"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0061",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 57,
@@ -2130,7 +3215,17 @@
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0057",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 58,
@@ -2177,6 +3272,28 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.river_systems_tributaries_spatial_ordering"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0053",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0005",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0028",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2225,6 +3342,28 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.peninsular_hills_plateaus_passes"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0046",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2304",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2305",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2261,7 +3400,23 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0076",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 61,
@@ -2309,6 +3464,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.peninsular_hills_plateaus_passes"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0010",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0048",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2345,7 +3516,35 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0082",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0080",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4920",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0131",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 63,
@@ -2381,7 +3580,23 @@
       "Environment, Ecology & Disaster Management",
       "Climate Change Science, Carbon Markets & Global Conventions"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0022",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2103",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 64,
@@ -2417,7 +3632,23 @@
       "International Relations & Global Institutions",
       "India's Foreign Policy & Bilateral Relations"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0068",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0011",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 65,
@@ -2453,7 +3684,17 @@
       "Geography & Earth Systems",
       "Physical Geography & Earth Systems (Geomorphology)"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 66,
@@ -2489,7 +3730,23 @@
       "Indian Society & Social Justice",
       "Role of Women & Women's Movements"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0024",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0018",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 67,
@@ -2536,6 +3793,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.protected_areas_wildlife_corridors_spatial_layout"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0013",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3014",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2572,7 +3845,23 @@
       "General Knowledge (Miscellaneous)",
       "Firsts, Records & Superlatives"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0024",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2702",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 69,
@@ -2608,7 +3897,23 @@
       "Art, Culture & Heritage",
       "Fairs, Festivals, Crafts & UNESCO Heritage"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0044",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0951",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 70,
@@ -2644,7 +3949,23 @@
       "Science, Technology & Defence",
       "Information & Communication Technology (ICT), AI & Cyber Security"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0054",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 71,
@@ -2680,7 +4001,23 @@
       "Indian Economy & Development",
       "External Sector, Balance of Payments & Foreign Trade"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0016",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0062",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 72,
@@ -2716,7 +4053,17 @@
       "International Relations & Global Institutions",
       "India's Foreign Policy & Bilateral Relations"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0015",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 73,
@@ -2752,7 +4099,23 @@
       "International Relations & Global Institutions",
       "Global Institutions, Agreements & Treaties"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0026",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7402",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 74,
@@ -2800,6 +4163,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.world_mapping_geopolitical_locations.places_in_news_conflict_zones"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0036",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0155",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2836,7 +4215,35 @@
       "Science, Technology & Defence",
       "Biotechnology, Health & Life Sciences"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0015",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0027",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1915",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5328",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 76,
@@ -2872,7 +4279,35 @@
       "Art, Culture & Heritage",
       "Fairs, Festivals, Crafts & UNESCO Heritage"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0066",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0044",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1017",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0203",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 77,
@@ -2908,7 +4343,23 @@
       "Art, Culture & Heritage",
       "Schools of Indian Philosophy"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0041",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0040",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 78,
@@ -2944,7 +4395,41 @@
       "Art, Culture & Heritage",
       "Indian Literature & Languages"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0036",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0824",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0811",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0129",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0150",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 79,
@@ -2980,7 +4465,23 @@
       "Art, Culture & Heritage",
       "Indian Paintings & Visual Arts"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0021",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0811",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 80,
@@ -3016,7 +4517,17 @@
       "Art, Culture & Heritage",
       "Schools of Indian Philosophy"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0034",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 81,
@@ -3052,7 +4563,36 @@
       "Art, Culture & Heritage",
       "Indian Architecture & Sculpture"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0009",
+        "role": "secondary",
+        "statements": "3",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0812",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0813",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 82,
@@ -3088,7 +4628,35 @@
       "History",
       "History of Karnataka"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0060",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0167",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0128",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 83,
@@ -3124,7 +4692,23 @@
       "Art, Culture & Heritage",
       "Indian Architecture & Sculpture"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0010",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 84,
@@ -3160,7 +4744,29 @@
       "Art, Culture & Heritage",
       "Schools of Indian Philosophy"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0031",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0140",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0142",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 85,
@@ -3196,7 +4802,41 @@
       "Indian Society & Social Justice",
       "Population Dynamics & Demographic Issues"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0040",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0083",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.rep.8701",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.8703",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.8704",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 86,
@@ -3232,7 +4872,17 @@
       "History",
       "Ancient India"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0025",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 87,
@@ -3268,7 +4918,35 @@
       "Art, Culture & Heritage",
       "Indian Literature & Languages"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0005",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0171",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0201",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 88,
@@ -3304,7 +4982,29 @@
       "History",
       "Ancient India"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0041",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0125",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0150",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 89,
@@ -3340,7 +5040,36 @@
       "History",
       "Ancient India"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0035",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0045",
+        "role": "secondary",
+        "statements": "1",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0131",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0117",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 90,
@@ -3376,7 +5105,23 @@
       "History",
       "Medieval India"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0083",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0238",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 91,
@@ -3412,7 +5157,29 @@
       "History",
       "Medieval India"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0087",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0088",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0255",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 92,
@@ -3448,7 +5215,23 @@
       "History",
       "History of Karnataka"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0189",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0716",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 93,
@@ -3484,7 +5267,23 @@
       "Indian Society & Social Justice",
       "Social Institutions (Family, Marriage, Caste & Tribe)"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0106",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0005",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 94,
@@ -3520,7 +5319,17 @@
       "History",
       "History of Karnataka"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0190",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 95,
@@ -3556,7 +5365,29 @@
       "History",
       "History of Karnataka"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0205",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0182",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0063",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 96,
@@ -3592,7 +5423,29 @@
       "History",
       "Modern India"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0116",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0023",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.8608",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 97,
@@ -3628,7 +5481,23 @@
       "Indian Economy & Development",
       "Agriculture, Food Management & Subsidies"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0080",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0059",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 98,
@@ -3664,7 +5533,41 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0200",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0131",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0415",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0742",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0744",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 99,
@@ -3700,7 +5603,17 @@
       "History",
       "History of Karnataka"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0200",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 100,
@@ -3736,6 +5649,16 @@
       "History",
       "History of Karnataka"
     ],
-    "image_url": ""
+    "image_url": "",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0200",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   }
 ]

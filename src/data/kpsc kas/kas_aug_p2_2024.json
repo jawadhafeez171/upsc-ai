@@ -37,6 +37,16 @@
       "Biodiversity, Wildlife Conservation & Protected Areas",
       "Big Cats",
       "Wildlife Conservation"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0012",
+        "role": "primary",
+        "angle": "initiative",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -78,6 +88,28 @@
       "GIB",
       "Critically Endangered",
       "Wildlife"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0011",
+        "role": "primary",
+        "angle": "species",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0039",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.spc.3003",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -119,6 +151,22 @@
       "BS-VI",
       "SCR Technology",
       "Emissions"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0015",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -160,6 +208,16 @@
       "Hardy-Weinberg",
       "Evolution",
       "Biology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0019",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -201,6 +259,22 @@
       "Half-Life",
       "Nuclear Physics",
       "Isotopes"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0046",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -242,6 +316,16 @@
       "10 Percent Law",
       "Ecology",
       "Food Chain"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -283,6 +367,16 @@
       "Research Institutes",
       "Agriculture",
       "NBFGR"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0074",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -324,6 +418,34 @@
       "COP26",
       "Climate Change",
       "Environment"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0025",
+        "role": "primary",
+        "angle": "initiative",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0023",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.3303",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.3003",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -365,6 +487,28 @@
       "Eco-Sensitive Zone",
       "EPA 1986",
       "Conservation"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0009",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0027",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3111",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -405,6 +549,16 @@
       "General Mental Ability & Logical Reasoning",
       "Blood Relations",
       "Kinship"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0005",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -445,6 +599,16 @@
       "General Mental Ability & Logical Reasoning",
       "BODMAS",
       "Operator Substitution"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0009",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -485,6 +649,16 @@
       "Quantitative Aptitude & Basic Numeracy",
       "Percentages",
       "Arithmetic"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0008",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -525,6 +699,16 @@
       "Quantitative Aptitude & Basic Numeracy",
       "Averages",
       "Linear Equations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0010",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -565,6 +749,16 @@
       "Quantitative Aptitude & Basic Numeracy",
       "Probability",
       "Combinations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0032",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -605,6 +799,16 @@
       "Quantitative Aptitude & Basic Numeracy",
       "Permutations & Combinations",
       "Ball Selection"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0031",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -645,6 +849,16 @@
       "Quantitative Aptitude & Basic Numeracy",
       "Probability",
       "Selection"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0032",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -685,6 +899,16 @@
       "Quantitative Aptitude & Basic Numeracy",
       "Probability",
       "Divisibility"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0032",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -725,6 +949,16 @@
       "Quantitative Aptitude & Basic Numeracy",
       "Linear Equations",
       "Algebra"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0017",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -765,6 +999,16 @@
       "General Mental Ability & Logical Reasoning",
       "Syllogism",
       "Deductive Logic"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0014",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -805,6 +1049,16 @@
       "General Mental Ability & Logical Reasoning",
       "Seating Arrangement",
       "Linear Logic"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0012",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -845,6 +1099,16 @@
       "Reading Comprehension & Interpersonal Skills",
       "GMA",
       "Inferences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0029",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -884,6 +1148,16 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Reading Comprehension & Interpersonal Skills",
       "GMA"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0029",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -924,6 +1198,16 @@
       "Reading Comprehension & Interpersonal Skills",
       "Vocabulary",
       "GMA"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0029",
+        "role": "primary",
+        "angle": "vocabulary",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -963,6 +1247,16 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Reading Comprehension & Interpersonal Skills",
       "GMA"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0029",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1002,6 +1296,16 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Reading Comprehension & Interpersonal Skills",
       "GMA"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0029",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1041,6 +1345,16 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Reading Comprehension & Interpersonal Skills",
       "GMA"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0029",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1080,6 +1394,16 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Reading Comprehension & Interpersonal Skills",
       "GMA"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0029",
+        "role": "primary",
+        "angle": "inference",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1120,6 +1444,22 @@
       "Welfare Schemes for Vulnerable Sections",
       "Shepherd Welfare",
       "Karnataka Schemes"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0085",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0043",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1161,6 +1501,22 @@
       "Shivanasamudra",
       "Sharavathi",
       "Karnataka Geography"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0081",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0209",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1202,6 +1558,22 @@
       "Koppal",
       "Karnataka Wildlife",
       "Conservation"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0028",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0039",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1243,6 +1615,16 @@
       "Karnataka Economy",
       "Sectoral Share",
       "Macroeconomics"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0076",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1284,6 +1666,22 @@
       "SC/ST Welfare",
       "Entrepreneurship",
       "Karnataka Schemes"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0085",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0077",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1325,6 +1723,22 @@
       "Karnataka Budget 2024",
       "Shivamogga",
       "Agro Processing"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0076",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0044",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1366,6 +1780,34 @@
       "Bidar",
       "Karnataka History",
       "Hydraulic Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0070",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0189",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0714",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0203",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1407,6 +1849,34 @@
       "KKRDB",
       "Kalyana Karnataka",
       "Regional Development"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0134",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0081",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0104",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4904",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1448,6 +1918,16 @@
       "Hampi",
       "Hornbills",
       "Wildlife"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0039",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1488,6 +1968,16 @@
       "Industrial Policy, Manufacturing & Services",
       "Roadshow",
       "Tourism Marketing"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0078",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1529,6 +2019,22 @@
       "Ganga Kalyana",
       "SC Welfare",
       "Karnataka Schemes"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0047",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.4909",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1570,6 +2076,22 @@
       "Pancha Guarantees",
       "Karnataka Schemes",
       "Youth Welfare"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0084",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.4906",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1610,6 +2132,28 @@
       "Economy & Development of Karnataka",
       "Agriculture Schemes",
       "Farmer Welfare"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0085",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0077",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.6010",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1650,6 +2194,22 @@
       "Economy & Development of Karnataka",
       "Agricultural Prices",
       "Karnataka Agriculture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0077",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0041",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1691,6 +2251,34 @@
       "Bennithora",
       "Irrigation Projects",
       "Karnataka Geography"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0077",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0023",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0213",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1731,6 +2319,16 @@
       "Economy & Development of Karnataka",
       "IT Infrastructure",
       "Karnataka PSU"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0078",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1772,6 +2370,54 @@
       "Bengaluru Kambala",
       "Folk Sports",
       "Karnataka Culture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0080",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "secondary",
+        "statements": "2",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0065",
+        "role": "secondary",
+        "statements": "4",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1013",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4921",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.4906",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0732",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1813,6 +2459,28 @@
       "CAMPA",
       "Forest Monitoring",
       "MoEFCC"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0046",
+        "role": "primary",
+        "angle": "initiative",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0027",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.law.3108",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1854,6 +2522,52 @@
       "UNESCO World Heritage",
       "Belur",
       "Halebidu"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0061",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0045",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0909",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0708",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0709",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0710",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7410",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1894,6 +2608,16 @@
       "Major Sports, Tournaments & Achievements",
       "BCCI",
       "Women Cricket"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0005",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1935,6 +2659,28 @@
       "Ankola",
       "GI Tag",
       "Karnataka Horticulture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0066",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0080",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0951",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1976,6 +2722,22 @@
       "Dharwad Bench",
       "Kalaburagi Bench",
       "Judiciary"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0073",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0132",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2017,6 +2779,22 @@
       "Eye Care",
       "Public Health",
       "Karnataka Schemes"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0047",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0040",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2057,6 +2835,34 @@
       "Awards & Honours",
       "Kannada Literature",
       "Literary Awards"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0033",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2906",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0907",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2098,6 +2904,28 @@
       "Mahadayi",
       "River Diversion",
       "Karnataka Geography"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0040",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0054",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0212",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2138,6 +2966,22 @@
       "Economy & Development of Karnataka",
       "Rural Roads",
       "Karnataka Budget 2024"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0086",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0076",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2178,6 +3022,22 @@
       "Economy & Development of Karnataka",
       "Karnataka Infrastructure",
       "State Budget"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0080",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0131",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2218,6 +3078,22 @@
       "Economy & Development of Karnataka",
       "Beyond Bengaluru",
       "Innovation"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0078",
+        "role": "primary",
+        "angle": "policy",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4910",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2259,6 +3135,22 @@
       "MNRE",
       "Renewable Energy",
       "Solar Power"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0064",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0081",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2300,6 +3192,16 @@
       "Animation",
       "Gaming",
       "Karnataka IT"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0078",
+        "role": "primary",
+        "angle": "policy",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2340,6 +3242,22 @@
       "Governance, Administration & Public Policy in Karnataka",
       "Revenue Reforms",
       "Karnataka Administration"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0076",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2381,6 +3299,28 @@
       "Article 243I",
       "Local Governance",
       "Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0102",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0135",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4102",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2422,6 +3362,34 @@
       "NIMHANS",
       "Brain Health",
       "Karnataka Health"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0040",
+        "role": "primary",
+        "angle": "initiative",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0047",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.6207",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.9805",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2462,6 +3430,16 @@
       "Governance, Administration & Public Policy in Karnataka",
       "Civil Service Rules",
       "Karnataka Administration"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0047",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2503,6 +3481,22 @@
       "Labour Reforms",
       "Women Workers",
       "Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0008",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0078",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2544,6 +3538,28 @@
       "Millets Fair",
       "Bengaluru",
       "Karnataka Agriculture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0077",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0080",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2332",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2585,6 +3601,22 @@
       "Land Records",
       "KSRSAC",
       "Karnataka Governance"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0144",
+        "role": "primary",
+        "angle": "initiative",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0143",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2626,6 +3658,22 @@
       "Data Sharing",
       "Consent Architecture",
       "Karnataka IT"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0143",
+        "role": "primary",
+        "angle": "initiative",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sec.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2667,6 +3715,28 @@
       "Western Ghats",
       "Sharavathi",
       "Endangered"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0039",
+        "role": "primary",
+        "angle": "species",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0011",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.spc.3010",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2707,6 +3777,16 @@
       "Economy & Development of Karnataka",
       "Karnataka Economy",
       "Manufacturing"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0079",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2748,6 +3828,28 @@
       "Misinformation",
       "Karnataka Governance",
       "Cyber Security"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0020",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1404",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2789,6 +3891,22 @@
       "Yuva Puraskar",
       "Shruthi BR",
       "Kannada Literature"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0057",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0813",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2830,6 +3948,34 @@
       "NITI Aayog",
       "Raichur",
       "Yadgir"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0081",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.4101",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0008",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2871,6 +4017,28 @@
       "WHO",
       "Vaccines",
       "Infectious Diseases"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0026",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0029",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7407",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2913,6 +4081,16 @@
       "Thymus",
       "Spleen",
       "Biology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0027",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2954,6 +4132,16 @@
       "Nutrition",
       "Biochemistry",
       "Biology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0025",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2995,6 +4183,22 @@
       "Curie",
       "Sievert",
       "Nuclear Physics"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0009",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3036,6 +4240,16 @@
       "Continuity Equation",
       "Bernoulli",
       "Physics"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3077,6 +4291,16 @@
       "Polarization",
       "Polaroid",
       "Physics"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3117,6 +4341,22 @@
       "Nuclear Technology & Energy",
       "Fission",
       "Physics"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0046",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0054",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3158,6 +4398,16 @@
       "Omega 3",
       "Biochemistry",
       "Lipids"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0025",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3199,6 +4449,28 @@
       "Nanotechnology",
       "Cryogenics",
       "Physics"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0067",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0052",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5922",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3240,6 +4512,22 @@
       "Omega 3",
       "Fatty Acids",
       "Biochemistry"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0025",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0015",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3281,6 +4569,22 @@
       "Root Pressure",
       "Transpiration",
       "Botany"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5217",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3322,6 +4626,22 @@
       "Radioactive Pollution",
       "Toxicology",
       "Environment"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0043",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0046",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3363,6 +4683,22 @@
       "Second Messenger",
       "Cell Biology",
       "Signal Transduction"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0018",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0024",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3404,6 +4740,22 @@
       "Radio Waves",
       "Atmospheric Structure",
       "Physics"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0017",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0050",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3445,6 +4797,22 @@
       "Lead Tin Alloy",
       "Physics",
       "Electrical Circuits"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0014",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3486,6 +4854,16 @@
       "Nanotechnology",
       "Quantum Confinement",
       "Materials Science"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0067",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3527,6 +4905,16 @@
       "Insulators",
       "Graphite",
       "Physics"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3568,6 +4956,34 @@
       "Evaporative Cooling",
       "Botany",
       "Thermodynamics"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0020",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5217",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5017",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3609,6 +5025,28 @@
       "Bakelite",
       "Teflon",
       "Chemistry"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0015",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5131",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3650,6 +5088,16 @@
       "Secondary Rainbow",
       "Optics",
       "Refraction"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3690,6 +5138,16 @@
       "Applied & Fundamental Sciences",
       "Methyl Salicylate",
       "Pharmaceutical Chemistry"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3731,6 +5189,34 @@
       "Lagrange Point 1",
       "ISRO",
       "Solar Mission"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0034",
+        "role": "primary",
+        "angle": "mission",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0033",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5423",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5409",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3772,6 +5258,22 @@
       "VELC",
       "Coronal Heating",
       "ISRO"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0034",
+        "role": "primary",
+        "angle": "mission",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5423",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3814,7 +5316,23 @@
       "X-ray Spectrometer",
       "ISRO"
     ],
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0034",
+        "role": "primary",
+        "angle": "mission",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5420",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 95,
@@ -3855,6 +5373,22 @@
       "CPU Registers",
       "Cache Memory",
       "Computer Science"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3809",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3896,6 +5430,22 @@
       "Distributed Ledger",
       "Immutability",
       "ICT"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0054",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5722",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3938,6 +5488,28 @@
       "Monochromatic",
       "Optics",
       "Physics"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5049",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3979,6 +5551,22 @@
       "BEAMS",
       "Coastal Management",
       "Environment"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0018",
+        "role": "primary",
+        "angle": "initiative",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0029",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -4020,6 +5608,28 @@
       "Ethanol Blending",
       "E20 Target",
       "Energy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0066",
+        "role": "primary",
+        "angle": "policy",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.5901",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5917",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -4061,6 +5671,40 @@
       "Endangered Species",
       "Wildlife Conservation",
       "MoEFCC"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0012",
+        "role": "primary",
+        "angle": "species",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0011",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.spc.3013",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.spc.3014",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.spc.3018",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   }
 ]

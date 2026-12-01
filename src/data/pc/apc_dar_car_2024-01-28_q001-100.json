@@ -36,6 +36,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Economy & Development",
       "Agriculture, Food Management & Subsidies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0069",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -75,6 +91,28 @@
       "apc_dar_car_2024-01-28_q001-100",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0183",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0702",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -114,6 +152,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "History",
       "Indian Freedom Struggle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0123",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0130",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -153,6 +207,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Art, Culture & Heritage",
       "Art, Architecture & Cultural Heritage of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0066",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -192,6 +256,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -231,6 +305,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Geography & Earth Systems",
       "Geography of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0026",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0077",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -270,6 +360,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Economy & Development",
       "Economy & Development of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0082",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0064",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -309,6 +415,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Economy & Development",
       "Economy & Development of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0080",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0071",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -348,6 +470,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Geography & Earth Systems",
       "Indian Mapping & Spatial Geography"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0044",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -387,6 +525,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Geography & Earth Systems",
       "World Mapping & Geopolitical Locations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0017",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -426,6 +574,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0014",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -465,6 +623,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Internal Security",
       "Security Forces, Intelligence Agencies & Statutory Mandates"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0005",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0024",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -504,6 +678,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Environment, Ecology & Disaster Management",
       "Climate Change Science, Carbon Markets & Global Conventions"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0021",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0059",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -543,6 +733,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0007",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -582,6 +782,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Polity, Constitution & Governance",
       "E-Governance Models & Digital Public Infrastructure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0146",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0055",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -621,6 +837,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Society & Social Justice",
       "Social Empowerment, Communalism, Regionalism & Secularism"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -660,6 +886,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Geography & Earth Systems",
       "Geography of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0079",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -699,6 +935,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0008",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.rsn.0006",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -738,6 +990,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "History",
       "Post-Independence India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0043",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0038",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -777,6 +1045,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0025",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -816,6 +1094,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Nuclear Technology & Energy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0062",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0044",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -855,6 +1149,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Biotechnology, Health & Life Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0026",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -894,6 +1198,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Society & Social Justice",
       "Role of Women & Women's Movements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0023",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -933,6 +1247,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -972,6 +1296,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Geography & Earth Systems",
       "World Mapping & Geopolitical Locations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0019",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0036",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1011,6 +1351,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0024",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1050,6 +1406,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Biotechnology, Health & Life Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0019",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1089,6 +1461,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0020",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0099",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1128,6 +1516,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1167,6 +1571,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Geography & Earth Systems",
       "World Mapping & Geopolitical Locations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0017",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sec.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1206,6 +1626,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Art, Culture & Heritage",
       "Martial Arts, Traditional Sports & Indian Calendar Systems"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0003",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1245,6 +1675,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Geography & Earth Systems",
       "Indian Mapping & Spatial Geography"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0094",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1284,6 +1724,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0061",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1323,6 +1773,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1362,6 +1822,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0181",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0010",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1401,6 +1877,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Polity, Constitution & Governance",
       "Federal Structure, Center-State Relations & Devolution"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0084",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sch.0007",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1440,6 +1932,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Economy & Development",
       "Macroeconomic Fundamentals & National Income Accounting"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1479,6 +1981,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "History",
       "Post-Independence India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0038",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0069",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1518,6 +2036,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1557,6 +2085,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Environment, Ecology & Disaster Management",
       "Biodiversity, Wildlife Conservation & Protected Areas"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0021",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1596,6 +2134,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Environment, Ecology & Disaster Management",
       "Climate Change Science, Carbon Markets & Global Conventions"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0028",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7417",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1635,6 +2189,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0046",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0019",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1674,6 +2244,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0013",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1713,6 +2293,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Geography & Earth Systems",
       "Climatology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0017",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1752,6 +2342,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Society & Social Justice",
       "Social Sector Development (Health & Education)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0040",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0055",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1791,6 +2397,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1830,6 +2446,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "History",
       "World History"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0025",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7402",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1869,6 +2501,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Environment, Ecology & Disaster Management",
       "Climate Change Science, Carbon Markets & Global Conventions"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0021",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1908,6 +2550,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Geography & Earth Systems",
       "Economic & Resource Geography"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0064",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0062",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1947,6 +2605,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1986,6 +2654,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Space Technology & Astronomy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0033",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5412",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2025,6 +2709,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Geography & Earth Systems",
       "World Mapping & Geopolitical Locations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0030",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0019",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2064,6 +2764,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Economy & Development",
       "Macroeconomic Fundamentals & National Income Accounting"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2103,6 +2813,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Environment, Ecology & Disaster Management",
       "Hazard Profiles & Disaster Vulnerability in India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0020",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0031",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2142,6 +2868,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2181,6 +2917,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2220,6 +2966,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Internal Security",
       "Terrorism, Insurgencies & Cross-Border Security"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2259,6 +3015,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Biotechnology, Health & Life Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0026",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2298,6 +3064,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Geography & Earth Systems",
       "Karnataka Mapping & Spatial Geography"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0027",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2337,6 +3113,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0091",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2376,6 +3162,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Economy & Development",
       "Infrastructure, Energy & Investment Models"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0064",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0062",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2415,6 +3217,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Biotechnology, Health & Life Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2454,6 +3266,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0022",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0061",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2493,6 +3321,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Geography & Earth Systems",
       "Geography of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0026",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2532,6 +3370,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0024",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2571,6 +3419,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2610,6 +3468,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "History",
       "Post-Independence India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0160",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0015",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2649,6 +3523,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0011",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2688,6 +3578,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Information & Communication Technology (ICT), AI & Cyber Security"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0051",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2727,6 +3627,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "History",
       "Indian Freedom Struggle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0136",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2766,6 +3676,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Internal Security",
       "Security Forces, Intelligence Agencies & Statutory Mandates"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0004",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sec.0005",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2805,6 +3731,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0051",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0024",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2844,6 +3786,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0055",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0078",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2883,6 +3841,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Polity, Constitution & Governance",
       "Fundamental Rights, DPSP & Fundamental Duties"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0035",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2922,6 +3890,28 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0047",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0019",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.amd.0004",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2961,6 +3951,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0079",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0057",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3000,6 +4006,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3039,6 +4055,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3078,6 +4104,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3117,6 +4153,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Internal Security",
       "Security Forces, Intelligence Agencies & Statutory Mandates"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0005",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3156,6 +4202,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0062",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3195,6 +4251,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Art, Culture & Heritage",
       "Art, Architecture & Cultural Heritage of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0058",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.55,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3234,6 +4300,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0006",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3273,6 +4349,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0010",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3312,6 +4398,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0014",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3351,6 +4447,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "Computer Knowledge & Literacy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0022",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3390,6 +4496,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Ethics, Integrity & Aptitude",
       "Case Studies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0031",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3429,6 +4545,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Ethics, Integrity & Aptitude",
       "Case Studies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0031",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3468,6 +4594,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Art, Culture & Heritage",
       "Martial Arts, Traditional Sports & Indian Calendar Systems"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0007",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3507,6 +4643,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "International Relations & Global Institutions",
       "Regional & Multilateral Groupings"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0031",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3546,6 +4692,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0052",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0030",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3585,6 +4747,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Indian Society & Social Justice",
       "Poverty, Inequality & Developmental Challenges"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3624,6 +4796,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3663,6 +4845,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3702,6 +4894,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0086",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0071",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3741,6 +4949,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0022",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3780,6 +4998,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3819,6 +5053,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0025",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3858,6 +5102,16 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0024",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3897,6 +5151,22 @@
       "apc_dar_car_2024-01-28_q001-100",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0017",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   }
 ]

@@ -35,6 +35,22 @@
             "Demographics",
             "Geography & Earth Systems",
             "Human Geography & Population Settlements"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.geo.0083",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.geo.0065",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -73,6 +89,22 @@
             "Iron and Steel Plants",
             "Geography & Earth Systems",
             "Economic & Resource Geography"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.geo.0063",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0049",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -112,6 +144,22 @@
             "Agriculture",
             "Geography & Earth Systems",
             "Karnataka Mapping & Spatial Geography"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.geo.0078",
+                "role": "primary",
+                "angle": "location",
+                "confidence": 0.7,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.geo.0080",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -150,6 +198,22 @@
             "Desalination",
             "Science, Technology & Defence",
             "Applied & Fundamental Sciences"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.geo.0084",
+                "role": "primary",
+                "angle": "technology",
+                "confidence": 0.65,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0070",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -188,6 +252,22 @@
             "Culture",
             "Geography & Earth Systems",
             "Human Geography & Population Settlements"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.art.0035",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.art.0037",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -226,6 +306,22 @@
             "Geomorphology",
             "Geography & Earth Systems",
             "Indian Physical Geography & Monsoon Architecture"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.geo.0045",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.geo.0056",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -265,6 +361,22 @@
             "Fiscal Federalism",
             "Indian Polity, Constitution & Governance",
             "Federal Structure, Center-State Relations & Devolution"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.pol.0086",
+                "role": "primary",
+                "angle": "provision",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0032",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -303,6 +415,16 @@
             "Parliaments",
             "Indian Polity, Constitution & Governance",
             "Salient Features, Amendments & Basic Structure"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.gkn.0030",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -341,6 +463,22 @@
             "Minerals",
             "Geography & Earth Systems",
             "Economic & Resource Geography"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.geo.0062",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.geo.0061",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -379,6 +517,16 @@
             "Current Affairs",
             "International Relations & Global Institutions",
             "Regional & Multilateral Groupings"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.irl.0031",
+                "role": "primary",
+                "angle": "institution",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -417,6 +565,22 @@
             "Schedules of Constitution",
             "Indian Polity, Constitution & Governance",
             "Parliament & State Legislatures"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.pol.0107",
+                "role": "primary",
+                "angle": "provision",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "ent.sch.0010",
+                "role": "entity",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -455,6 +619,28 @@
             "State Executive",
             "Indian Polity, Constitution & Governance",
             "Union Executive & State Executive"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.pol.0078",
+                "role": "primary",
+                "angle": "provision",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.pol.0079",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "ent.arl.0054",
+                "role": "entity",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -493,6 +679,28 @@
             "High Court",
             "Indian Polity, Constitution & Governance",
             "Indian Judiciary & Judicial System"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.pol.0074",
+                "role": "primary",
+                "angle": "provision",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.pol.0073",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "ent.arl.0094",
+                "role": "entity",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -531,6 +739,22 @@
             "Union and its Territory",
             "Indian Polity, Constitution & Governance",
             "Salient Features, Amendments & Basic Structure"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.pol.0022",
+                "role": "primary",
+                "angle": "provision",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "ent.arl.0001",
+                "role": "entity",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -569,6 +793,22 @@
             "Parliamentary Conventions",
             "Indian Polity, Constitution & Governance",
             "Parliament & State Legislatures"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.pol.0061",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.pol.0108",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -607,6 +847,22 @@
             "Article 75",
             "Indian Polity, Constitution & Governance",
             "Union Executive & State Executive"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.pol.0055",
+                "role": "primary",
+                "angle": "provision",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "ent.arl.0033",
+                "role": "entity",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -646,6 +902,28 @@
             "Veto Powers",
             "Indian Polity, Constitution & Governance",
             "Union Executive & State Executive"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.pol.0079",
+                "role": "primary",
+                "angle": "provision",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.pol.0063",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "ent.arl.0056",
+                "role": "entity",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -683,6 +961,16 @@
             "Sources of the Constitution",
             "Indian Polity, Constitution & Governance",
             "Salient Features, Amendments & Basic Structure"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.pol.0014",
+                "role": "primary",
+                "angle": "provision",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -721,6 +1009,22 @@
             "OCI Card",
             "Indian Polity, Constitution & Governance",
             "Salient Features, Amendments & Basic Structure"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.pol.0023",
+                "role": "primary",
+                "angle": "provision",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.irl.0043",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -759,6 +1063,22 @@
             "Gandhian Principles",
             "Indian Polity, Constitution & Governance",
             "Fundamental Rights, DPSP & Fundamental Duties"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.pol.0041",
+                "role": "primary",
+                "angle": "provision",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.pol.0040",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -797,6 +1117,22 @@
             "Housing",
             "Indian Polity, Constitution & Governance",
             "Governance, Administration & Public Policy in Karnataka"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.eco.0085",
+                "role": "primary",
+                "angle": "current",
+                "confidence": 0.55,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.pol.0143",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -835,6 +1171,22 @@
             "Women and Child Development",
             "Indian Society & Social Justice",
             "Welfare Schemes for Vulnerable Sections"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.soc.0028",
+                "role": "primary",
+                "angle": "scheme",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0086",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -873,6 +1225,22 @@
             "Literature",
             "History",
             "History of Karnataka"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.art.0067",
+                "role": "primary",
+                "angle": "personality",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.his.0078",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -911,6 +1279,16 @@
             "Humayun",
             "History",
             "Medieval India"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0086",
+                "role": "primary",
+                "angle": "personality",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -949,6 +1327,16 @@
             "Shivaji",
             "History",
             "Medieval India"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0093",
+                "role": "primary",
+                "angle": "event",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -987,6 +1375,22 @@
             "Revenue Administration",
             "History",
             "History of Karnataka"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0187",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.his.0110",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1025,6 +1429,16 @@
             "Chronology",
             "Indian Polity, Constitution & Governance",
             "Union Executive & State Executive"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.pol.0051",
+                "role": "primary",
+                "angle": "chronology",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1063,6 +1477,16 @@
             "Indian Polity",
             "Indian Polity, Constitution & Governance",
             "Historical Background & Making of the Constitution"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.pol.0006",
+                "role": "primary",
+                "angle": "provision",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1100,6 +1524,22 @@
             "Literature",
             "Ethics, Integrity & Aptitude",
             "Emotional Intelligence & Moral Thinkers"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.gkn.0018",
+                "role": "primary",
+                "angle": "personality",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.his.0168",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1138,6 +1578,16 @@
             "Babur",
             "History",
             "Medieval India"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0086",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1176,6 +1626,22 @@
             "Buddhist Literature",
             "History",
             "Ancient India"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0025",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.his.0005",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1214,6 +1680,16 @@
             "Chronology",
             "History",
             "Ancient India"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0046",
+                "role": "primary",
+                "angle": "chronology",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1252,6 +1728,28 @@
             "Kannada Literature",
             "History",
             "History of Karnataka"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.art.0067",
+                "role": "primary",
+                "angle": "personality",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.his.0184",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "ent.txt.0128",
+                "role": "entity",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1290,6 +1788,22 @@
             "Lord Cornwallis",
             "History",
             "Modern India"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0108",
+                "role": "primary",
+                "angle": "personality",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.his.0107",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1328,6 +1842,22 @@
             "Portuguese",
             "History",
             "Modern India"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0098",
+                "role": "primary",
+                "angle": "personality",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.his.0101",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1366,6 +1896,22 @@
             "Numismatics",
             "Art, Culture & Heritage",
             "Cultural Institutions, Numismatics & Heritage Governance"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0053",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.his.0004",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1404,6 +1950,16 @@
             "Capitals",
             "History",
             "History of Karnataka"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0184",
+                "role": "primary",
+                "angle": "chronology",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1442,6 +1998,22 @@
             "Personalities",
             "Art, Culture & Heritage",
             "Performing Arts (Dance, Music, Theatre & Puppetry)"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.gkn.0026",
+                "role": "primary",
+                "angle": "personality",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.art.0034",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1480,6 +2052,16 @@
             "Dutch East India Company",
             "History",
             "Modern India"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0098",
+                "role": "primary",
+                "angle": "event",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1518,6 +2100,16 @@
             "Individual Satyagraha",
             "History",
             "Indian Freedom Struggle"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0148",
+                "role": "primary",
+                "angle": "event",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1556,6 +2148,22 @@
             "Buddhist Councils",
             "History",
             "Ancient India"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0030",
+                "role": "primary",
+                "angle": "event",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "ent.evt.0102",
+                "role": "entity",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1594,6 +2202,22 @@
             "Terminology",
             "History",
             "Ancient India"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0022",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.his.0021",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1632,6 +2256,16 @@
             "Mallakhamb",
             "Art, Culture & Heritage",
             "Martial Arts, Traditional Sports & Indian Calendar Systems"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.gkn.0002",
+                "role": "primary",
+                "angle": "current",
+                "confidence": 0.65,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1670,6 +2304,22 @@
             "Nicknames",
             "Art, Culture & Heritage",
             "Martial Arts, Traditional Sports & Indian Calendar Systems"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.gkn.0026",
+                "role": "primary",
+                "angle": "personality",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.gkn.0005",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1708,6 +2358,22 @@
             "NITI Aayog",
             "Indian Economy & Development",
             "Industrial Policy, Manufacturing & Services"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.eco.0051",
+                "role": "primary",
+                "angle": "scheme",
+                "confidence": 0.75,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0013",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1746,6 +2412,16 @@
             "Labor Economics",
             "Indian Economy & Development",
             "Industrial Policy, Manufacturing & Services"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.eco.0008",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1785,6 +2461,16 @@
             "CACP",
             "Indian Economy & Development",
             "Agriculture, Food Management & Subsidies"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.eco.0041",
+                "role": "primary",
+                "angle": "institution",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1823,6 +2509,16 @@
             "Newspapers",
             "History",
             "Indian Freedom Struggle"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0113",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1861,6 +2557,16 @@
             "Persian Literature",
             "History",
             "Medieval India"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.gkn.0018",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1899,6 +2605,16 @@
             "Acids and Bases",
             "Science, Technology & Defence",
             "Applied & Fundamental Sciences"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0013",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1937,6 +2653,22 @@
             "General Science",
             "Environment, Ecology & Disaster Management",
             "Environmental Pollution, Waste Management & Remediation"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.env.0022",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0016",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -1975,6 +2707,22 @@
             "General Science",
             "Science, Technology & Defence",
             "Applied & Fundamental Sciences"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0008",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0016",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2013,6 +2761,22 @@
             "Digestive System",
             "Science, Technology & Defence",
             "Applied & Fundamental Sciences"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0026",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0024",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2051,6 +2815,22 @@
             "Agriculture",
             "Science, Technology & Defence",
             "Biotechnology, Health & Life Sciences"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0059",
+                "role": "primary",
+                "angle": "technology",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0057",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2089,6 +2869,22 @@
             "Indian Geography",
             "Geography & Earth Systems",
             "Indian Physical Geography & Monsoon Architecture"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.geo.0057",
+                "role": "primary",
+                "angle": "provision",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0027",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2127,6 +2923,16 @@
             "Aquatic Habitats",
             "Environment, Ecology & Disaster Management",
             "Biodiversity, Wildlife Conservation & Protected Areas"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0021",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2165,6 +2971,16 @@
             "Carbon Compounds",
             "Science, Technology & Defence",
             "Applied & Fundamental Sciences"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0016",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2203,6 +3019,16 @@
             "Automobile Engineering",
             "Indian Economy & Development",
             "Infrastructure, Energy & Investment Models"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0066",
+                "role": "primary",
+                "angle": "technology",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2240,6 +3066,16 @@
             "Calendar Reasoning",
             "General Mental Ability, Quantitative Aptitude & Comprehension",
             "General Mental Ability & Logical Reasoning"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0008",
+                "role": "primary",
+                "angle": "reasoning",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2278,6 +3114,16 @@
             "Arithmetic",
             "General Mental Ability, Quantitative Aptitude & Comprehension",
             "Quantitative Aptitude & Basic Numeracy"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0010",
+                "role": "primary",
+                "angle": "calculation",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2316,6 +3162,16 @@
             "Surds and Radicals",
             "General Mental Ability, Quantitative Aptitude & Comprehension",
             "Quantitative Aptitude & Basic Numeracy"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0006",
+                "role": "primary",
+                "angle": "calculation",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2354,6 +3210,16 @@
             "Commercial Arithmetic",
             "General Mental Ability, Quantitative Aptitude & Comprehension",
             "Quantitative Aptitude & Basic Numeracy"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0008",
+                "role": "primary",
+                "angle": "calculation",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2392,6 +3258,16 @@
             "Logical Reasoning",
             "General Mental Ability, Quantitative Aptitude & Comprehension",
             "General Mental Ability & Logical Reasoning"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0007",
+                "role": "primary",
+                "angle": "reasoning",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2430,6 +3306,16 @@
             "Decimals",
             "General Mental Ability, Quantitative Aptitude & Comprehension",
             "Quantitative Aptitude & Basic Numeracy"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0005",
+                "role": "primary",
+                "angle": "calculation",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2469,6 +3355,16 @@
             "Spatial Reasoning",
             "General Mental Ability, Quantitative Aptitude & Comprehension",
             "General Mental Ability & Logical Reasoning"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0026",
+                "role": "primary",
+                "angle": "reasoning",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2507,6 +3403,16 @@
             "Sex Determination",
             "Science, Technology & Defence",
             "Biotechnology, Health & Life Sciences"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0019",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2546,6 +3452,16 @@
             "Pattern Recognition",
             "General Mental Ability, Quantitative Aptitude & Comprehension",
             "General Mental Ability & Logical Reasoning"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0036",
+                "role": "primary",
+                "angle": "reasoning",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2584,6 +3500,16 @@
             "Modular Arithmetic",
             "General Mental Ability, Quantitative Aptitude & Comprehension",
             "General Mental Ability & Logical Reasoning"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0008",
+                "role": "primary",
+                "angle": "reasoning",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2622,6 +3548,16 @@
             "Alphabet Positions",
             "General Mental Ability, Quantitative Aptitude & Comprehension",
             "General Mental Ability & Logical Reasoning"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0004",
+                "role": "primary",
+                "angle": "reasoning",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2660,6 +3596,16 @@
             "Deciphering",
             "General Mental Ability, Quantitative Aptitude & Comprehension",
             "General Mental Ability & Logical Reasoning"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0004",
+                "role": "primary",
+                "angle": "reasoning",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2699,6 +3645,16 @@
             "Set Theory",
             "General Mental Ability, Quantitative Aptitude & Comprehension",
             "General Mental Ability & Logical Reasoning"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0015",
+                "role": "primary",
+                "angle": "reasoning",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2738,6 +3694,16 @@
             "Set Theory",
             "General Mental Ability, Quantitative Aptitude & Comprehension",
             "General Mental Ability & Logical Reasoning"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0015",
+                "role": "primary",
+                "angle": "reasoning",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2776,6 +3742,22 @@
             "Materials Science",
             "Science, Technology & Defence",
             "Applied & Fundamental Sciences"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0008",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0014",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2814,6 +3796,22 @@
             "Satellites",
             "Science, Technology & Defence",
             "Space Technology & Astronomy"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0035",
+                "role": "primary",
+                "angle": "chronology",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0033",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2852,6 +3850,16 @@
             "General Science",
             "Science, Technology & Defence",
             "Space Technology & Astronomy"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.geo.0003",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2890,6 +3898,16 @@
             "Friction",
             "Science, Technology & Defence",
             "Applied & Fundamental Sciences"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0004",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2928,6 +3946,16 @@
             "Pascal's Law",
             "Science, Technology & Defence",
             "Applied & Fundamental Sciences"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0004",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -2966,6 +3994,22 @@
             "Toxicology",
             "Environment, Ecology & Disaster Management",
             "Environmental Pollution, Waste Management & Remediation"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.env.0043",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0016",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3004,6 +4048,22 @@
             "General Knowledge",
             "Environment, Ecology & Disaster Management",
             "Environmental Legislation, Institutions & EIA in India"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0079",
+                "role": "primary",
+                "angle": "institution",
+                "confidence": 0.6,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0007",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3042,6 +4102,16 @@
             "Normative Ethics",
             "Ethics, Integrity & Aptitude",
             "Ethics & Human Interface"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0031",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.6,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3080,6 +4150,22 @@
             "Code of Conduct",
             "Ethics, Integrity & Aptitude",
             "Probity in Governance & Public Service Values"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0031",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.6,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.pol.0130",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3118,6 +4204,16 @@
             "Weightlessness",
             "Science, Technology & Defence",
             "Applied & Fundamental Sciences"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0004",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3156,6 +4252,16 @@
             "General Science",
             "Science, Technology & Defence",
             "Applied & Fundamental Sciences"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.sci.0053",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3194,6 +4300,16 @@
             "Role of Family and Society",
             "Ethics, Integrity & Aptitude",
             "Ethics & Human Interface"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0031",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.6,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3232,6 +4348,16 @@
             "Government Initiatives",
             "Indian Economy & Development",
             "Agriculture, Food Management & Subsidies"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.eco.0040",
+                "role": "primary",
+                "angle": "current",
+                "confidence": 0.5,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3270,6 +4396,22 @@
             "Karnataka Culture",
             "Communication Paper (General Kannada, General English & Computer Knowledge)",
             "General Kannada"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.gkn.0019",
+                "role": "primary",
+                "angle": "personality",
+                "confidence": 0.7,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.art.0067",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3308,6 +4450,16 @@
             "FIFA World Cup",
             "Art, Culture & Heritage",
             "Martial Arts, Traditional Sports & Indian Calendar Systems"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.gkn.0006",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3346,6 +4498,22 @@
             "Decision Making",
             "Ethics, Integrity & Aptitude",
             "Case Studies"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0031",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.6,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.soc.0022",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3384,6 +4552,16 @@
             "Public Service",
             "Ethics, Integrity & Aptitude",
             "Emotional Intelligence & Moral Thinkers"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0031",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.6,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3422,6 +4600,16 @@
             "Current Affairs",
             "International Relations & Global Institutions",
             "India's Foreign Policy & Bilateral Relations"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.gkn.0030",
+                "role": "primary",
+                "angle": "current",
+                "confidence": 0.55,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3460,6 +4648,16 @@
             "Grace Hopper",
             "Communication Paper (General Kannada, General English & Computer Knowledge)",
             "Computer Knowledge & Literacy"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.cmp.0003",
+                "role": "primary",
+                "angle": "current",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3498,6 +4696,16 @@
             "State Leadership",
             "Indian Polity, Constitution & Governance",
             "Union Executive & State Executive"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.pol.0080",
+                "role": "primary",
+                "angle": "current",
+                "confidence": 0.55,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3536,6 +4744,22 @@
             "Hydroelectric Projects",
             "Geography & Earth Systems",
             "Geography of Karnataka"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.his.0194",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.geo.0081",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3574,6 +4798,16 @@
             "Distinguished Personalities",
             "Art, Culture & Heritage",
             "Cultural Institutions, Numismatics & Heritage Governance"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.gkn.0011",
+                "role": "primary",
+                "angle": "current",
+                "confidence": 0.6,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3612,6 +4846,16 @@
             "Tribes of the World",
             "Geography & Earth Systems",
             "Human Geography & Population Settlements"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.geo.0037",
+                "role": "primary",
+                "angle": "location",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3649,6 +4893,22 @@
             "Isolines",
             "Geography & Earth Systems",
             "Climatology"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.geo.0016",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.geo.0019",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3687,6 +4947,16 @@
             "Wildlife Sanctuaries",
             "Geography & Earth Systems",
             "Geography of Karnataka"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.map.0028",
+                "role": "primary",
+                "angle": "location",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3725,6 +4995,22 @@
             "Faulting",
             "Geography & Earth Systems",
             "Physical Geography & Earth Systems (Geomorphology)"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.geo.0006",
+                "role": "primary",
+                "angle": "concept",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.geo.0010",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3763,6 +5049,16 @@
             "International Awards",
             "Art, Culture & Heritage",
             "Cultural Institutions, Numismatics & Heritage Governance"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.gkn.0015",
+                "role": "primary",
+                "angle": "current",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
         ]
     },
     {
@@ -3801,6 +5097,22 @@
             "Handicrafts",
             "Art, Culture & Heritage",
             "Fairs, Festivals, Crafts & UNESCO Heritage"
+        ],
+        "kg_tags": [
+            {
+                "node_id": "gsp.gkn.0026",
+                "role": "primary",
+                "angle": "personality",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.his.0148",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
         ]
     }
 ]

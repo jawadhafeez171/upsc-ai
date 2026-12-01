@@ -30,6 +30,28 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "geography_earth_systems.human_geography_population_settlements.tribal_demographics_and_cultural_anthropology.particularly_vulnerable_tribal_groups_pvtgs_and_rights"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0102",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0031",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.law.0008",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -60,7 +82,17 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0061",
+        "role": "primary",
+        "angle": "devices",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 3,
@@ -93,6 +125,34 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "environment_ecology_disaster_management.environmental_legislation_institutions_eia_in_india.core_environmental_legislation"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0029",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0080",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.3102",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.law.3106",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -126,6 +186,34 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "environment_ecology_disaster_management.environmental_legislation_institutions_eia_in_india.environmental_institutions_statutory_bodies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0029",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0029",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0012",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0012",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -156,7 +244,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0025",
+        "role": "primary",
+        "angle": "mission",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0060",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 6,
@@ -186,7 +290,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0040",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0024",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0025",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 7,
@@ -219,6 +345,28 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "indian_polity_constitution_governance.statutory_regulatory_quasi-judicial_bodies.constitutional_bodies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0058",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0111",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0036",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -249,7 +397,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0088",
+        "role": "primary",
+        "angle": "consumer rights",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0061",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 9,
@@ -279,7 +443,17 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0060",
+        "role": "primary",
+        "angle": "presiding officers",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 10,
@@ -309,7 +483,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0072",
+        "role": "primary",
+        "angle": "jurisdiction",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0048",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 11,
@@ -339,7 +529,35 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0069",
+        "role": "primary",
+        "angle": "biopesticides",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5231",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5233",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 12,
@@ -369,7 +587,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0066",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0064",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 13,
@@ -399,7 +633,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "primary",
+        "angle": "water purification",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 14,
@@ -429,7 +679,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0067",
+        "role": "primary",
+        "angle": "materials",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5922",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 15,
@@ -459,7 +725,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0015",
+        "role": "primary",
+        "angle": "pollution",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 16,
@@ -489,7 +771,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0058",
+        "role": "primary",
+        "angle": "stem cells",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5808",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 17,
@@ -522,6 +820,22 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "environment_ecology_disaster_management.climate_change_science_carbon_markets_global_conventions.multilateral_environmental_agreements_meas"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0022",
+        "role": "primary",
+        "angle": "ozone",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3304",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -552,7 +866,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0009",
+        "role": "primary",
+        "angle": "anti-matter",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0048",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 19,
@@ -582,7 +912,17 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0036",
+        "role": "primary",
+        "angle": "cosmology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 20,
@@ -612,7 +952,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0017",
+        "role": "primary",
+        "angle": "magnetosphere",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0036",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 21,
@@ -642,7 +998,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0050",
+        "role": "primary",
+        "angle": "science history",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0049",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0842",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 22,
@@ -675,6 +1053,28 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "history.ancient_india.religious_movements_jainism"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0036",
+        "role": "primary",
+        "angle": "comparison",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0029",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0034",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -708,6 +1108,22 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "indian_polity_constitution_governance.good_governance_administrative_reforms.good_governance_principles"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0125",
+        "role": "primary",
+        "angle": "governance",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0015",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -738,7 +1154,35 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0008",
+        "role": "primary",
+        "angle": "temple styles",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0009",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0010",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0011",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 25,
@@ -771,6 +1215,28 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "history.indian_freedom_struggle.constitutional_impasse_1937_elections_pre-war_politics.1937_provincial_elections_congress_ministries"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0145",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0174",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0409",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -801,7 +1267,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0029",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0040",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.5301",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 27,
@@ -834,6 +1322,22 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "indian_polity_constitution_governance.historical_background_making_of_the_constitution.government_of_india_acts"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0006",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0020",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -864,7 +1368,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0114",
+        "role": "primary",
+        "angle": "organisation",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0129",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 29,
@@ -894,7 +1414,17 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0147",
+        "role": "primary",
+        "angle": "organisations",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 30,
@@ -924,7 +1454,35 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0058",
+        "role": "primary",
+        "angle": "powers",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0084",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0065",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0075",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 31,
@@ -954,7 +1512,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0070",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0072",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.4802",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 32,
@@ -984,7 +1564,35 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0007",
+        "role": "primary",
+        "angle": "index",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4034",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7414",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 33,
@@ -1014,7 +1622,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0113",
+        "role": "primary",
+        "angle": "recommendations",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 34,
@@ -1044,7 +1668,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0047",
+        "role": "primary",
+        "angle": "policy",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0046",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 35,
@@ -1077,6 +1717,28 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "indian_economy_development.fiscal_policy_public_finance_taxation.union_budget_public_finance_architecture_contingency_fund_article_267_public_account_article_266_revenue_receipts_vs_capital_receipts_revenue_expenditure_vs_capital_expenditure_capex_multiplier_effect"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0065",
+        "role": "primary",
+        "angle": "budget",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0066",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0043",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1107,7 +1769,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0144",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0426",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0427",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 37,
@@ -1137,7 +1821,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0110",
+        "role": "primary",
+        "angle": "land revenue",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0308",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0318",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 38,
@@ -1167,7 +1873,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0018",
+        "role": "primary",
+        "angle": "demography",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0034",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.8702",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 39,
@@ -1197,7 +1925,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0047",
+        "role": "primary",
+        "angle": "index",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4504",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 40,
@@ -1230,6 +1980,40 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "indian_polity_constitution_governance.federal_structure_center-state_relations_devolution.legislative_administrative_relations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0039",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0040",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sch.0005",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sch.0006",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sch.0007",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1260,7 +2044,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0020",
+        "role": "primary",
+        "angle": "plants",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0017",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3212",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 42,
@@ -1290,7 +2096,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0039",
+        "role": "primary",
+        "angle": "farming systems",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0070",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2222",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 43,
@@ -1328,6 +2156,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.himalayan_mountain_ranges_passes_glaciers"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0044",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0057",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1358,7 +2202,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0069",
+        "role": "primary",
+        "angle": "crops",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0059",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 45,
@@ -1388,7 +2248,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0027",
+        "role": "primary",
+        "angle": "ocean currents",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2110",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 46,
@@ -1418,7 +2294,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0006",
+        "role": "primary",
+        "angle": "wetlands",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 47,
@@ -1448,7 +2340,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0059",
+        "role": "primary",
+        "angle": "crops",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0039",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 48,
@@ -1486,6 +2394,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.himalayan_mountain_ranges_passes_glaciers"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0046",
+        "role": "primary",
+        "angle": "landforms",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0052",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1516,7 +2440,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0017",
+        "role": "primary",
+        "angle": "temperature",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0018",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 50,
@@ -1549,6 +2489,28 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "environment_ecology_disaster_management.climate_change_science_carbon_markets_global_conventions.climate_change_science_global_warming"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0029",
+        "role": "primary",
+        "angle": "ocean acidification",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2143",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1579,7 +2541,17 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0114",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 52,
@@ -1609,7 +2581,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0024",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0029",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 53,
@@ -1639,7 +2627,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0055",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0034",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 54,
@@ -1672,6 +2676,22 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "indian_polity_constitution_governance.parliament_state_legislatures.structure_composition"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0105",
+        "role": "primary",
+        "angle": "delimitation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0017",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1702,7 +2722,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0042",
+        "role": "primary",
+        "angle": "social security",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 56,
@@ -1735,6 +2771,28 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "indian_polity_constitution_governance.statutory_regulatory_quasi-judicial_bodies.constitutional_bodies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0053",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0113",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0114",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1765,7 +2823,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0064",
+        "role": "primary",
+        "angle": "procedure",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0045",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0041",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 58,
@@ -1798,6 +2878,22 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "indian_polity_constitution_governance.local_governance.devolution_decentralisation_issues"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0069",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0070",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1828,7 +2924,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0043",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0029",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 60,
@@ -1858,7 +2970,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0070",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0071",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0046",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 61,
@@ -1888,7 +3022,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0046",
+        "role": "primary",
+        "angle": "nuclear fuel",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0045",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5607",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 62,
@@ -1921,6 +3077,22 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "geography_earth_systems.climatology_atmospheric_dynamics.atmosphere_structure_heat_budget.solar_insolation_heat_budget_albedo"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0021",
+        "role": "primary",
+        "angle": "greenhouse effect",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0018",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1951,7 +3123,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0019",
+        "role": "primary",
+        "angle": "origin of life",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0011",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 64,
@@ -1981,7 +3169,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0059",
+        "role": "primary",
+        "angle": "GM crops",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0062",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 65,
@@ -2011,7 +3215,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0059",
+        "role": "primary",
+        "angle": "GM crops",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5813",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5818",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 66,
@@ -2044,6 +3270,28 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "history.modern_india.economic_impact_of_british_rule.drain_of_wealth_famine_dynamics"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0112",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0129",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0319",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2074,7 +3322,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0031",
+        "role": "primary",
+        "angle": "music",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0878",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 68,
@@ -2104,7 +3368,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0028",
+        "role": "primary",
+        "angle": "dance",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0861",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0864",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 69,
@@ -2134,7 +3420,17 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0084",
+        "role": "primary",
+        "angle": "practices",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 70,
@@ -2164,7 +3460,17 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0137",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 71,
@@ -2194,7 +3500,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0142",
+        "role": "primary",
+        "angle": "session",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0418",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 72,
@@ -2224,7 +3546,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0007",
+        "role": "primary",
+        "angle": "iconography",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0028",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0112",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 73,
@@ -2254,7 +3598,17 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0021",
+        "role": "primary",
+        "angle": "religion",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 74,
@@ -2284,7 +3638,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0115",
+        "role": "primary",
+        "angle": "reform",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0305",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0321",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 75,
@@ -2314,7 +3690,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0020",
+        "role": "primary",
+        "angle": "functions",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4201",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 76,
@@ -2344,7 +3736,17 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0031",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 77,
@@ -2374,7 +3776,35 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0019",
+        "role": "primary",
+        "angle": "money supply",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0020",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4202",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4332",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 78,
@@ -2404,7 +3834,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0061",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4715",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4716",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 79,
@@ -2434,7 +3886,17 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0059",
+        "role": "primary",
+        "angle": "exchange rate",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 80,
@@ -2464,7 +3926,29 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0023",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0072",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4223",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 81,
@@ -2494,7 +3978,35 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0086",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0087",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0091",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0251",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 82,
@@ -2524,7 +4036,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0054",
+        "role": "primary",
+        "angle": "guilds",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0042",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 83,
@@ -2557,6 +4085,28 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "indian_polity_constitution_governance.federal_structure_center-state_relations_devolution.legislative_administrative_relations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0084",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sch.0007",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2587,7 +4137,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0062",
+        "role": "primary",
+        "angle": "coal",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0054",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 85,
@@ -2617,7 +4183,17 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0004",
+        "role": "primary",
+        "angle": "direction",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 86,
@@ -2650,6 +4226,28 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "geography_earth_systems.geography_of_the_world.regional_geography_china_east_asia.china_economic_geography_and_industrial_regions"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0040",
+        "role": "primary",
+        "angle": "minerals",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2225",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2688,6 +4286,28 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.protected_areas_wildlife_corridors_spatial_layout"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0012",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0014",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3109",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2724,7 +4344,17 @@
       "category": "Physical",
       "spatial_skill": "Location Identification"
     },
-    "secondary_node_ids": []
+    "secondary_node_ids": [],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0055",
+        "role": "primary",
+        "angle": "monsoon",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 89,
@@ -2754,7 +4384,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0022",
+        "role": "primary",
+        "angle": "climate",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 90,
@@ -2784,7 +4430,17 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0009",
+        "role": "primary",
+        "angle": "protected areas",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 91,
@@ -2814,7 +4470,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0020",
+        "role": "primary",
+        "angle": "pollination",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 92,
@@ -2844,7 +4516,35 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0011",
+        "role": "primary",
+        "angle": "species",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.spc.3003",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.spc.3005",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.spc.3012",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 93,
@@ -2874,7 +4574,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0004",
+        "role": "primary",
+        "angle": "capillarity",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0005",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 94,
@@ -2904,7 +4620,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0008",
+        "role": "primary",
+        "angle": "ecosystem services",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0003",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 95,
@@ -2934,7 +4666,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0021",
+        "role": "primary",
+        "angle": "species",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0011",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 96,
@@ -2964,7 +4712,23 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0008",
+        "role": "primary",
+        "angle": "threats",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 97,
@@ -3000,7 +4764,29 @@
       "category": "Environmental",
       "spatial_skill": "Location Identification"
     },
-    "secondary_node_ids": []
+    "secondary_node_ids": [],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0011",
+        "role": "primary",
+        "angle": "species",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0057",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.spc.3005",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 98,
@@ -3033,6 +4819,28 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "indian_economy_development.agriculture_food_management_subsidies.cropping_patterns_agrarian_systems"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0070",
+        "role": "primary",
+        "angle": "carbon sequestration",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0044",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.6013",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3066,6 +4874,22 @@
     "is_mapping": false,
     "secondary_node_ids": [
       "environment_ecology_disaster_management.fundamental_ecology_ecosystem_dynamics.biogeochemical_cycles"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0003",
+        "role": "primary",
+        "angle": "phytoplankton",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0029",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3096,6 +4920,22 @@
     "month": "",
     "paper": 1,
     "image_url": null,
-    "is_mapping": false
+    "is_mapping": false,
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0011",
+        "role": "primary",
+        "angle": "species",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0072",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   }
 ]

@@ -35,7 +35,23 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) 1 and 2 only\nExplanation: The passage explicitly states that current production models rely heavily on fossil fuels and that this is unsustainable because resources are finite. Therefore, heavy dependence on fossil fuels (Statement 1) and limited availability of resources (Statement 2) are direct causes of unsustainability in production patterns.\nStatement 3 is incorrect. Expansion of recycling is mentioned as a corrective step initiated by developed nations to alleviate environmental damage, not as a cause of unsustainability.",
         "explanation_hindi": "Correct Answer: (a) केवल 1 और 2\nExplanation: परिच्छेद में स्पष्ट रूप से कहा गया है कि वर्तमान उत्पादन मॉडल जीवाश्म ईंधनों पर अत्यधिक निर्भर हैं और यह स्वरूप इसलिए अधारणीय है क्योंकि ये संसाधन सीमित हैं। अतः जीवाश्म ईंधनों पर भारी निर्भरता (कथन 1) और संसाधनों की सीमित उपलब्धता (कथन 2) उत्पादन के स्वरूप में अधारणीयता के प्रत्यक्ष कारण हैं।\nकथन 3 गलत है। पुनर्चक्रण (रीसाइक्लिंग) का प्रसार दुष्प्रभावों को कम करने के लिए विकसित देशों द्वारा शुरू किया गया एक सुधारात्मक उपाय है, न कि अधारणीयता का कारण।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "detail",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0015",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 2,
@@ -73,7 +89,23 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: (b) 1 and 2 only\nExplanation: The passage notes that developing countries face barriers due to high costs and low availability of clean energy, whereas developed countries have mitigated effects by investing in public transport and infrastructure. Thus, providing affordable clean energy (Statement 1) and concessional financing for public transport (Statement 2) represent actionable support measures aligned with the text.\nStatement 3 is incorrect. Mere encouragement to change patterns does not alleviate the structural capital and technological constraints highlighted by the author.",
         "explanation_hindi": "Correct Answer: (b) केवल 1 और 2\nExplanation: परिच्छेद में उल्लेख है कि विकासशील देश स्वच्छ ऊर्जा स्रोतों की ऊँची लागत और न्यून उपलब्धता के कारण पीछे हैं, जबकि विकसित देशों ने सार्वजनिक परिवहन और अवसंरचना में निवेश कर प्रभाव कम किया है। अतः कम लागत पर स्वच्छ ऊर्जा उपलब्ध कराना (कथन 1) और सार्वजनिक परिवहन हेतु आसान ऋण देना (कथन 2) परिच्छेद के अनुरूप ठोस सहायता उपाय हैं।\nकथन 3 गलत है। केवल स्वरूप बदलने के लिए प्रोत्साहित करना विकासशील देशों की वित्तीय और तकनीकी बाधाओं को दूर नहीं करता।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "detail",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0015",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 3,
@@ -111,7 +143,23 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) 1 and 3 only\nExplanation: The author explicitly warns that unchecked deforestation causes severe soil erosion by wind and water (Statement 1) and turns perennial streams and springs dry, making agriculture impossible due to water scarcity (Statement 3).\nStatement 2 is incorrect. The passage does not discuss or imply a shortage of land for the common man.",
         "explanation_hindi": "Correct Answer: (c) केवल 1 और 3\nExplanation: परिच्छेद में स्पष्ट रूप से चेतावनी दी गई है कि वनोन्मूलन से वायु और जल द्वारा भू-क्षरण में वृद्धि होगी (कथन 1) तथा बारहमासी जलस्रोत सूख जाएँगे जिससे कृषि कार्य हेतु जल की कमी होगी (कथन 3)।\nकथन 2 गलत है। परिच्छेद में आम आदमी के लिए जमीन या आवास योग्य भूमि की कमी का कोई उल्लेख नहीं है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "detail",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0017",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 4,
@@ -148,7 +196,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) 225\nExplanation: The sequence follows a pattern where each term is multiplied by a factor increasing by 0.5 at each successive step:\n$20 \\times 0.5 = 10$\n$10 \\times 1.0 = 10$\n$10 \\times 1.5 = 15$\n$15 \\times 2.0 = 30$\n$30 \\times 2.5 = 75$\n$75 \\times 3.0 = 225$\nHence, the value of $X$ is 225.\nOptions (a), (b), and (c) are incorrect as they do not adhere to this continuous progression.",
         "explanation_hindi": "Correct Answer: (d) 225\nExplanation: इस अनुक्रम में प्रत्येक अगला पद पिछले पद को 0.5 बढ़ते हुए गुणक से गुणा करने पर आता है:\n$20 \\times 0.5 = 10$\n$10 \\times 1.0 = 10$\n$10 \\times 1.5 = 15$\n$15 \\times 2.0 = 30$\n$30 \\times 2.5 = 75$\n$75 \\times 3.0 = 225$\nअतः $X$ का मान 225 है।\nविकल्प (a), (b) और (c) गलत हैं क्योंकि वे इस नियम के अनुकूल नहीं हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0036",
+                "role": "primary",
+                "angle": "missing number",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 5,
@@ -185,7 +243,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) 8\nExplanation: Let the 7-digit number be $d_1 d_2 d_3 d_4 d_5 d_6 d_7$ from $\\{1, 2, 4, 5, 7, 8, 9\\}$.\n1. Deleting 2 digits leaves a 5-digit number divisible by 5, so $d_5 = 5$.\n2. Even-positioned digits $d_2, d_4, d_6$ must be even, selected from $\\{2, 4, 8\\}$.\n3. $d_1 d_2 d_3 d_4$ is divisible by 4, meaning the 2-digit number $d_3 d_4$ is divisible by 4. Since $d_3$ must be odd from $\\{1, 7, 9\\}$, an odd tens digit requires $d_4 = 2$ for divisibility by 4.\n4. Thus, $d_4 = 2$ and $d_5 = 5$. The middle three digits are $d_3, d_4, d_5$, whose sum is $d_3 + 2 + 5 = d_3 + 7$.\n5. For $d_3 = 1$, the sum is $1 + 7 = 8$. This yields the complete valid number $7412589$, which satisfies all stated divisibility rules.\nOptions (b), (c), and (d) are incorrect as they do not permit a valid digit assignment meeting all conditions simultaneously.",
         "explanation_hindi": "Correct Answer: (a) 8\nExplanation: मान लीजिए 7 अंकों की संख्या $d_1 d_2 d_3 d_4 d_5 d_6 d_7$ है जो $\\{1, 2, 4, 5, 7, 8, 9\\}$ से बनी है।\n1. दाहिने से 2 अंक हटाने पर संख्या 5 से विभाज्य है, अतः 5वाँ अंक $d_5 = 5$ होगा।\n2. सम स्थानों के अंक $d_2, d_4, d_6$ सम होने चाहिए, जो $\\{2, 4, 8\\}$ में से होंगे।\n3. प्रथम 4 अंकों की संख्या 4 से विभाज्य है, अतः $d_3 d_4$ को 4 से कटना चाहिए। चूँकि $d_3$ एक विषम अंक है, अतः $d_4$ केवल 2 हो सकता है (विषम अंक के बाद 2 आने पर ही संख्या 4 से विभाजित होती है)।\n4. अतः $d_4 = 2$ और $d_5 = 5$ निश्चित हैं। बीच के तीन अंकों का योग $= d_3 + 2 + 5 = d_3 + 7$ होगा।\n5. यदि $d_3 = 1$ लेते हैं, तो योग $1 + 7 = 8$ आता है। इससे पूरी संख्या $7412589$ बनती है जो सभी विभाज्यता नियमों को संतुष्ट करती है।\nविकल्प (b), (c) और (d) गलत हैं क्योंकि वे दी गई शर्तों को संतुष्ट करने वाली मान्य संख्या नहीं बनाते।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0003",
+                "role": "primary",
+                "angle": "divisibility",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 6,
@@ -222,7 +290,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) 100 m\nExplanation: Let the starting point be $(0, 0)$ and the initial direction be North along the positive y-axis to $(0, 50)$:\n- X turns right (East) 60 m to $(60, 50)$, then turns left (North) 50 m to reach $(60, 100)$.\n- Y turns left (West) 40 m to $(-40, 50)$, then turns right (North) 50 m to reach $(-40, 100)$.\nBoth runners share the same y-coordinate ($100\\text{ m}$). The distance between them is the difference in x-coordinates: $60 - (-40) = 100\\text{ m}$.\nOptions (b), (c), and (d) are incorrect due to improper subtraction or directional calculation.",
         "explanation_hindi": "Correct Answer: (a) 100 m\nExplanation: मान लीजिए दोनों मित्र प्रारंभिक बिंदु $(0, 0)$ से उत्तर दिशा में 50 m दौड़कर $(0, 50)$ पर पहुँचते हैं:\n- X दाएँ (पूर्व) 60 m मुड़कर $(60, 50)$ और फिर बाएँ (उत्तर) 50 m जाकर $(60, 100)$ पर पहुँचता है।\n- Y बाएँ (पश्चिम) 40 m मुड़कर $(-40, 50)$ और फिर दाएँ (उत्तर) 50 m जाकर $(-40, 100)$ पर पहुँचता है।\nदोनों मित्र एक ही क्षैतिज रेखा ($y = 100$) पर स्थित हैं। उनके बीच की दूरी $= 60 - (-40) = 100\\text{ m}$ है।\nविकल्प (b), (c) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0006",
+                "role": "primary",
+                "angle": "distance",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 7,
@@ -259,7 +337,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) 7\nExplanation: Let us determine the day of the week on 1st June 2099:\n1. 2000 completed years contain 0 odd days.\n2. Years 2001 to 2098 comprise 98 years, including 24 leap years and 74 ordinary years.\nOdd days $= (24 \\times 2) + (74 \\times 1) = 48 + 74 = 122 \\equiv 3\\pmod 7$.\n3. Days in 2099 up to June 1: Jan (3) + Feb (0) + Mar (3) + Apr (2) + May (3) + June 1 (1) $= 12 \\equiv 5\\pmod 7$.\nTotal odd days $= 3 + 5 = 8 \\equiv 1\\pmod 7$, which corresponds to Monday.\nSince June 1, 2099 is Monday, the following Sunday occurs on $1 + 6 = \\text{June 7}$.\nOptions (a), (b), and (c) correspond to Thursday, Friday, and Saturday respectively.",
         "explanation_hindi": "Correct Answer: (d) 7\nExplanation: 1 जून 2099 का दिन ज्ञात करने के लिए:\n1. 2000 वर्षों में विषम दिन = 0 होते हैं।\n2. 2001 से 2098 तक 98 वर्षों में 24 लीप वर्ष और 74 सामान्य वर्ष होते हैं।\nविषम दिन $= 24 \\times 2 + 74 \\times 1 = 122 \\equiv 3\\pmod 7$ दिन।\n3. वर्ष 2099 में 1 जून तक के दिन: जनवरी (3) + फरवरी (0) + मार्च (3) + अप्रैल (2) + मई (3) + 1 जून (1) $= 12 \\equiv 5\\pmod 7$ दिन।\nकुल विषम दिन $= 3 + 5 = 8 \\equiv 1\\pmod 7$, जिसका अर्थ है कि 1 जून 2099 को सोमवार है।\nअतः जून 2099 का पहला रविवार $1 + 6 = 7$ जून को होगा।\nविकल्प (a), (b) और (c) क्रमशः गुरुवार, शुक्रवार और शनिवार हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0008",
+                "role": "primary",
+                "angle": "calendars",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "ent.con.8121",
+                "role": "entity",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 8,
@@ -296,7 +390,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) 1, 2 and 3\nExplanation: Let $x, y, z$ be the counts of ₹50, ₹20, and ₹10 notes respectively.\n$x + y + z = 50$\n$50x + 20y + 10z = 1840 \\implies 5x + 2y + z = 184$\nSubtracting gives $4x + y = 134 \\implies y = 134 - 4x$, and $z = 3x - 84$.\nFor non-negative integers, $x$ must lie in the range $[28, 33]$.\nStatement 1 is incorrect. Setting $x = 25$ yields $z = 3(25) - 84 = -9$, which is impossible.\nStatement 2 is incorrect. Setting $y = 35$ yields $4x = 99 \\implies x = 24.75$, which is not an integer.\nStatement 3 is incorrect. Setting $z = 20$ yields $3x = 104 \\implies x = 34.67$, which is not an integer.\nSince all three statements are incorrect, option (d) is the required response.",
         "explanation_hindi": "Correct Answer: (d) 1, 2 और 3\nExplanation: मान लीजिए ₹50, ₹20 और ₹10 के नोटों की संख्या क्रमशः $x, y, z$ है।\nसमीकरण: $x + y + z = 50$\nतथा $50x + 20y + 10z = 1840 \\implies 5x + 2y + z = 184$\nहल करने पर: $4x + y = 134 \\implies y = 134 - 4x$ तथा $z = 3x - 84$ प्राप्त होता है।\nअऋणात्मक पूर्णांकों के लिए $x$ का मान 28 से 33 के बीच होना चाहिए।\nकथन 1 गलत है: यदि $x = 25$ हो, तो $z = 75 - 84 = -9$ (असंभव)।\nकथन 2 गलत है: यदि $y = 35$ हो, तो $4x = 99 \\implies x = 24.75$ (पूर्णांक नहीं)।\nकथन 3 गलत है: यदि $z = 20$ हो, तो $3x = 104 \\implies x = 34.67$ (पूर्णांक नहीं)।\nचूँकि तीनों कथन गलत हैं, अतः सही उत्तर विकल्प (d) है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0017",
+                "role": "primary",
+                "angle": "linear equations",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 9,
@@ -333,7 +437,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: (b) $3^{21}$\nExplanation: Express terms with powers of 2:\n$4^{18} = (2²)^{18} = 2^{36}$\n$8^{12} = (2³)^{12} = 2^{36}$\n$2^{40} > 2^{36}$\nNow compare $3^{21}$ and $2^{36}$ by raising them to the common root index 3:\n$3^{21} = (3⁷)³ = (2187)³$\n$2^{36} = (2^{12})³ = (4096)³$\nSince $2187 < 4096$, it follows that $(2187)³ < (4096)³$, hence $3^{21} < 2^{36}$.\nTherefore, $3^{21}$ is the smallest number.",
         "explanation_hindi": "Correct Answer: (b) $3^{21}$\nExplanation: आधार 2 वाली संख्याओं को सरल करने पर:\n$4^{18} = (2^2)^{18} = 2^{36}$\n$8^{12} = (2^3)^{12} = 2^{36}$\n$2^{40} > 2^{36}$\nअब $3^{21}$ और $2^{36}$ की तुलना करने के लिए दोनों को घात 3 के रूप में व्यक्त करते हैं:\n$3^{21} = (3^7)^3 = (2187)^3$\n$2^{36} = (2^{12})^3 = (4096)^3$\nचूँकि $2187 < 4096$ है, इसलिए $(2187)^3 < (4096)^3$ होगा, अर्थात $3^{21} < 2^{36}$।\nअतः दी गई संख्याओं में सबसे छोटी संख्या $3^{21}$ है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0006",
+                "role": "primary",
+                "angle": "comparing powers",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 10,
@@ -371,7 +485,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) 2\nExplanation: Let the first row number be $N$. Then row 2 is $2N$ and row 3 is $3N$. Because $3N < 1000$, $N \\le 333$. $N$ must be formed using 3 digits chosen from $\\{2, 3, 7, 9\\}$, which restricts the hundreds digit of $N$ to 2 or 3.\nTesting valid permutations:\n1. For $N = 273$: $2N = 546$, $3N = 819$. Digits used are $\\{2,7,3\\}$, $\\{5,4,6\\}$, and $\\{8,1,9\\}$, using each digit from 1 to 9 exactly once.\n2. For $N = 327$: $2N = 654$, $3N = 981$. Digits used are $\\{3,2,7\\}$, $\\{6,5,4\\}$, and $\\{9,8,1\\}$, using each digit from 1 to 9 exactly once.\nAll other permutations of $\\{2, 3, 7, 9\\}$ lead to repeated digits.\nHence, exactly 2 such combinations are possible.",
         "explanation_hindi": "Correct Answer: (c) 2\nExplanation: मान लीजिए पहली पंक्ति की संख्या $N$ है। तब दूसरी पंक्ति की संख्या $2N$ और तीसरी पंक्ति की संख्या $3N$ होगी। चूँकि $3N < 1000$ होना चाहिए, अतः $N \\le 333$ होगा। पहली पंक्ति के अंक केवल $\\{2, 3, 7, 9\\}$ में से होने चाहिए, इसलिए सैकड़े का अंक 2 या 3 ही हो सकता है।\nसंभावनाओं की जाँच करने पर:\n1. $N = 273$ के लिए: $2N = 546$ तथा $3N = 819$। इसमें सभी 9 अंक $\\{1, 2, 3, 4, 5, 6, 7, 8, 9\\}$ बिना किसी दोहराव के प्रयुक्त होते हैं।\n2. $N = 327$ के लिए: $2N = 654$ तथा $3N = 981$। इसमें भी सभी 9 अंक बिना दोहराव के प्रयुक्त होते हैं।\nअन्य संख्याओं में अंकों की पुनरावृत्ति हो जाती है।\nअतः ऐसे कुल 2 संयोजन ही संभव हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0003",
+                "role": "primary",
+                "angle": "digit puzzle",
+                "confidence": 0.75,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 11,
@@ -409,7 +533,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) We need to devise a method of barring incompetence from public office.\nExplanation: The author uses the analogies of shoe-making and medicine to illustrate that specialized competence is required for essential functions, yet politics erroneously assumes that vote-getting ability equates to governing ability. The underlying message is that society must prevent unqualified individuals from holding public office and ensure governance is steered by the wisest and best.\nOption (a) is incorrect because it describes the prevailing flaw rather than the author's primary message.\nOption (b) is incorrect because the passage advocates for the guidance of the wisest and best, not necessarily formal bureaucratic training.\nOption (d) is incorrect as it directly contradicts the author's argument.",
         "explanation_hindi": "Correct Answer: (c) हमें कोई ऐसी पद्धति सोच निकालने की जरूरत है, जिससे सार्वजनिक पद से अयोग्यता को दूर रखा जा सके।\nExplanation: लेखक जूते बनाने और चिकित्सा के उदाहरणों द्वारा यह रेखांकित करता है कि जिस तरह वहाँ तकनीकी योग्यता आवश्यक है, उसी प्रकार केवल मत प्राप्त कर लेने से कोई शासन चलाने योग्य नहीं हो जाता। लेखक का मुख्य संदेश यह है कि सार्वजनिक पदों पर अयोग्य व्यक्तियों को रोकने और योग्यतम व्यक्तियों का मार्गदर्शन सुनिश्चित करने की व्यवस्था होनी चाहिए।\nविकल्प (a) गलत है क्योंकि यह केवल वर्तमान दोषपूर्ण धारणा को व्यक्त करता है, लेखक का संदेश नहीं।\nविकल्प (b) गलत है क्योंकि लेखक प्रशासनिक डिग्री की अपेक्षा बुद्धिमत्ता और योग्यता पर बल देता है।\nविकल्प (d) परिच्छेद के मूल विचार के पूर्णतः विपरीत है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "main idea",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 12,
@@ -447,7 +581,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) It is based on the proposition of poverty as meagre income or buying capacity.\nExplanation: The passage directly attributes the debatable and unsatisfactory nature of the methodology to its fundamental premise: \"It exclusively relies on the notion of poverty as insufficient income or insufficient purchasing power.\"\nOptions (a), (b), and (c) are incorrect because they are not stated in the passage as the underlying reason why the methodology is debatable.",
         "explanation_hindi": "Correct Answer: (d) यह गरीबी को अपर्याप्त आय या अपर्याप्त क्रयशक्ति के रूप में प्रस्तुत करने पर आधारित है।\nExplanation: परिच्छेद में स्पष्ट लिखा है कि यह क्रिया-पद्धति इसलिए विवादास्पद और असंतोषजनक है क्योंकि \"यह गरीबी को अपर्याप्त आय या अपर्याप्त क्रयशक्ति के रूप में समझने पर अनन्य रूप से निर्भर है।\"\nविकल्प (a), (b) और (c) गलत हैं क्योंकि परिच्छेद में इन्हें पद्धति के विवादास्पद होने का कारण नहीं बताया गया है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "detail",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0007",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 13,
@@ -485,7 +635,23 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) It talks of only one kind of deprivation ignoring all others.\nExplanation: The author explains that poverty is fundamentally about deprivations affecting human well-being, whereas income poverty isolates only financial deprivation, omitting capability and opportunity deprivations.\nOption (b) is incorrect because material lack does influence capability restrictions.\nOptions (c) and (d) are incorrect because temporal fluctuations are not the author's critique.",
         "explanation_hindi": "Correct Answer: (a) यह अन्य सभी की उपेक्षा कर केवल एक प्रकार के वंचन की बात करती है।\nExplanation: लेखक का मत है कि गरीबी मानव कल्याण को प्रभावित करने वाली विभिन्न वंचनाओं से संबंधित है, जबकि आय-निर्धनता केवल वित्तीय वंचन को दर्शाती है और सामाजिक तथा वास्तविक अवसरों से जुड़ी अन्य वंचनाओं की अनदेखी करती है।\nविकल्प (b) गलत है क्योंकि क्रयशक्ति का संबंध अन्य वंचनाओं से होता है।\nविकल्प (c) और (d) गलत हैं क्योंकि परिच्छेद में समय-सीमा या अस्थायी प्रकृति की बात नहीं की गई है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "detail",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0007",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 14,
@@ -523,7 +689,23 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) All deprivations in a human life which stem not only from lack of income but lack of real opportunities\nExplanation: The author defines \"poverty of a life\" as extending beyond mere living conditions to encompass the lack of real opportunity to lead different, valued lives due to social barriers and personal constraints.\nOption (b) is incorrect because it restricts the definition to physical material poverty.\nOption (c) is incomplete as it focuses solely on personal circumstances.\nOption (d) is incorrect because the passage does not claim choices are restricted permanently.",
         "explanation_hindi": "Correct Answer: (a) मानव-जीवन में वे सभी वंचनाएँ जो केवल आय की कमी से ही नहीं, बल्कि वास्तविक अवसरों की कमी से उत्पन्न होती हैं\nExplanation: परिच्छेद के अनुसार जीवन-निर्धनता केवल कंगाली की स्थिति तक सीमित नहीं है, बल्कि यह सामाजिक और व्यक्तिगत बाधाओं के कारण जीवन के मूल्यवान विकल्प चुनने के वास्तविक अवसरों के अभाव से भी उत्पन्न होती है।\nविकल्प (b) संकीर्ण है क्योंकि यह केवल भौतिक कंगाली की बात करता है।\nविकल्प (c) अपूर्ण है।\nविकल्प (d) गलत है क्योंकि इसमें 'स्थायी' रूप से सीमित होने का दावा किया गया है जो परिच्छेद में नहीं है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "meaning",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0007",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 15,
@@ -560,7 +742,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: (b) 3\nExplanation: Total race distance $= 3\\text{ km} = 3000\\text{ m}$. Lap length $= 300\\text{ m}$.\nWhen the faster runner X completes the $3000\\text{ m}$ course, Y (with speed ratio $2/3$) has run:\n$3000 \\times \\frac{2}{3} = 2000\\text{ m}$.\nThe total distance gained by X over Y during the race is $3000 - 2000 = 1000\\text{ m}$.\nX passes Y every time X gains a full lap of $300\\text{ m}$.\nNumber of passes $= \\lfloor 1000 / 300 \\rfloor = 3$ times (at relative leads of $300\\text{ m}$, $600\\text{ m}$, and $900\\text{ m}$).\nOptions (a), (c), and (d) are incorrect due to miscalculation of the lap passes.",
         "explanation_hindi": "Correct Answer: (b) 3\nExplanation: दौड़ की कुल दूरी $= 3\\text{ km} = 3000\\text{ m}$ तथा वृत्ताकार पथ की लम्बाई $= 300\\text{ m}$ है।\nजब तेज धावक X अपनी $3000\\text{ m}$ की दौड़ पूरी करता है, तब $3 : 2$ के अनुपात में धावक Y द्वारा तय दूरी:\n$3000 \\times \\frac{2}{3} = 2000\\text{ m}$ होगी।\nX द्वारा Y पर बनाई गई कुल दूरी की बढ़त $= 3000 - 2000 = 1000\\text{ m}$ है।\nX प्रत्येक $300\\text{ m}$ की बढ़त पर Y से आगे निकलता है।\nअतः पास करने की कुल संख्या $= \\lfloor 1000 / 300 \\rfloor = 3$ बार होगी।\nविकल्प (a), (c) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0014",
+                "role": "primary",
+                "angle": "circular track",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 16,
@@ -597,7 +789,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) OFXPMLD\nExplanation: When the alphabet is reversed, a letter at standard position $n$ is replaced by the letter at position $27 - n$:\n- L (12) $\\rightarrow 27 - 12 = 15 \\rightarrow$ O\n- U (21) $\\rightarrow 27 - 21 = 6 \\rightarrow$ F\n- C (3) $\\rightarrow 27 - 3 = 24 \\rightarrow$ X\n- K (11) $\\rightarrow 27 - 11 = 16 \\rightarrow$ P\n- N (14) $\\rightarrow 27 - 14 = 13 \\rightarrow$ M\n- O (15) $\\rightarrow 27 - 15 = 12 \\rightarrow$ L\n- W (23) $\\rightarrow 27 - 23 = 4 \\rightarrow$ D\nCombining these yields OFXPMLD.\nOptions (a), (b), and (c) contain incorrect letter mappings at indices 2, 4, or 7.",
         "explanation_hindi": "Correct Answer: (d) OFXPMLD\nExplanation: वर्णमाला को विपरीत क्रम में लिखने पर स्थिति $n$ का अक्षर $27 - n$वें अक्षर द्वारा प्रतिस्थापित होता है:\n- L (12) $\\rightarrow 27 - 12 = 15 \\rightarrow$ O\n- U (21) $\\rightarrow 27 - 21 = 6 \\rightarrow$ F\n- C (3) $\\rightarrow 27 - 3 = 24 \\rightarrow$ X\n- K (11) $\\rightarrow 27 - 11 = 16 \\rightarrow$ P\n- N (14) $\\rightarrow 27 - 14 = 13 \\rightarrow$ M\n- O (15) $\\rightarrow 27 - 15 = 12 \\rightarrow$ L\n- W (23) $\\rightarrow 27 - 23 = 4 \\rightarrow$ D\nअतः 'LUCKNOW' का परिवर्तित कोड OFXPMLD होगा।\nविकल्प (a), (b) और (c) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0004",
+                "role": "primary",
+                "angle": "reverse alphabet",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 17,
@@ -634,7 +836,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) 149\nExplanation: In a single-elimination tournament without ties, each match results in exactly one participant being eliminated. To leave 1 undefeated winner out of 150 participants, exactly $150 - 1 = 149$ players must be eliminated. Hence, 149 matches must be played.\nOptions (a), (b), and (d) are incorrect because an $N$-player single-elimination tournament always requires exactly $N - 1$ matches.",
         "explanation_hindi": "Correct Answer: (c) 149\nExplanation: बिना बराबरी (टाई) वाले नॉकआउट टूर्नामेंट में प्रत्येक मैच के साथ ठीक एक खिलाड़ी बाहर होता है। 150 खिलाड़ियों में से 1 विजेता निर्धारित करने के लिए $150 - 1 = 149$ खिलाड़ियों को बाहर करना होगा। अतः टूर्नामेंट में कुल 149 मैच खेले जाएँगे।\nविकल्प (a), (b) और (d) गलत हैं क्योंकि $N$ खिलाड़ियों के नॉकआउट टूर्नामेंट में सदैव $N - 1$ मैच होते हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0031",
+                "role": "primary",
+                "angle": "knockout matches",
+                "confidence": 0.7,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 18,
@@ -672,7 +884,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: (b) 12\nExplanation: The set of odd digits is $\\{1, 3, 5, 7, 9\\}$.\n1. For the number to be divisible by 5, its units digit must be 0 or 5. Since all digits must be odd, the units place must be 5 (1 choice).\n2. The hundreds place can be filled by any remaining odd digit from $\\{1, 3, 7, 9\\}$ (4 choices).\n3. The tens place can be filled by any of the remaining 3 odd digits (3 choices).\nTotal count $= 4 \\times 3 \\times 1 = 12$.\nOptions (a), (c), and (d) are incorrect due to miscounting the available permutations.",
         "explanation_hindi": "Correct Answer: (b) 12\nExplanation: विषम अंकों का समुच्चय $\\{1, 3, 5, 7, 9\\}$ है।\n1. संख्या के 5 से विभाज्य होने के लिए इकाई का अंक 0 या 5 होना चाहिए। चूँकि सभी अंक विषम हैं, इकाई का अंक केवल 5 हो सकता है (1 विकल्प)।\n2. सैकड़े के स्थान पर 5 को छोड़कर शेष 4 विषम अंकों में से कोई भी अंक आ सकता है (4 विकल्प)।\n3. दहाई के स्थान पर शेष 3 विषम अंकों में से कोई अंक आ सकता है (3 विकल्प)।\nकुल संख्याएँ $= 4 \\times 3 \\times 1 = 12$ होंगी।\nविकल्प (a), (c) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0031",
+                "role": "primary",
+                "angle": "counting",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 19,
@@ -709,7 +931,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) Both Statement-1 and Statement-2 are not sufficient to answer the Question\nExplanation: Combining both statements:\n- Let $x = 1$: $x/3 = 1/3$ (not an integer) and $3x = 3$ (an integer). Here, $x$ is an integer.\n- Let $x = 1/3$: $x/3 = 1/9$ (not an integer) and $3x = 1$ (an integer). Here, $x$ is not an integer.\nSince $x$ can be an integer or a non-integer while satisfying both conditions, the two statements together are insufficient to answer the question.\nOptions (a), (b), and (c) are incorrect because neither statement alone nor both together determine whether $x$ is an integer.",
         "explanation_hindi": "Correct Answer: (d) कथन-1 और कथन-2, दोनों, प्रश्न का उत्तर देने के लिए पर्याप्त नहीं हैं\nExplanation: दोनों कथनों को एक साथ देखने पर:\n- यदि $x = 1$ लें: $x/3 = 1/3$ (पूर्णांक नहीं) और $3x = 3$ (पूर्णांक है)। यहाँ $x$ एक पूर्णांक है।\n- यदि $x = 1/3$ लें: $x/3 = 1/9$ (पूर्णांक नहीं) और $3x = 1$ (पूर्णांक है)। यहाँ $x$ पूर्णांक नहीं है।\nचूँकि दोनों कथनों के सत्य होने पर भी $x$ पूर्णांक हो भी सकता है और नहीं भी, अतः दोनों कथन मिलकर भी प्रश्न का निश्चित उत्तर देने के लिए पर्याप्त नहीं हैं।\nविकल्प (a), (b) और (c) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0041",
+                "role": "primary",
+                "angle": "data sufficiency",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0003",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 20,
@@ -747,7 +985,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: (b) 10%\nExplanation: Let the initial price be 100.\n1. A 25% increase results in: $100 \\times 1.25 = 125$.\n2. A subsequent 20% decrease results in: $125 \\times (1 - 0.20) = 125 \\times 0.80 = 100$.\n3. A further 10% increase results in: $100 \\times 1.10 = 110$.\nResultant increase $= 110 - 100 = 10\\%$.\nOptions (a), (c), and (d) are incorrect due to miscalculating sequential percentage changes.",
         "explanation_hindi": "Correct Answer: (b) 10%\nExplanation: मान लीजिए वस्तु का प्रारंभिक मूल्य 100 है।\n1. 25% की वृद्धि के बाद मूल्य $= 100 \\times 1.25 = 125$\n2. तत्पश्चात् 20% की कमी के बाद मूल्य $= 125 \\times 0.80 = 100$\n3. फिर 10% की वृद्धि के बाद मूल्य $= 100 \\times 1.10 = 110$\nपरिणामी कुल वृद्धि $= 110 - 100 = 10\\%$ है।\nविकल्प (a), (c) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0008",
+                "role": "primary",
+                "angle": "successive change",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 21,
@@ -785,7 +1033,29 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) Neither 1 nor 2\nExplanation: The passage states that \"Much of this change is brought about by affluent farmers in the West/Americas,\" which does not mean it is strictly confined to developed nations. Furthermore, the passage explicitly notes that \"Techniques developed in the West are being adapted in some places to make tropical crops more productive,\" directly contradicting the claim that agricultural technology is not adapted in developing countries.\nAssumption 1 is invalid because stating that 'much' change originates in the West does not imply that development is exclusively confined to developed countries.\nAssumption 2 is invalid because the text confirms that Western techniques are indeed being adapted in tropical and developing regions.",
         "explanation_hindi": "Correct Answer: (d) न तो 1 और न ही 2\nExplanation: परिच्छेद में कहा गया है कि इस परिवर्तन का \"बहुत-सा\" भाग पश्चिमी जगत्/अमरीका के संपन्न किसानों द्वारा लाया जा रहा है, जिसका अर्थ यह कदापि नहीं है कि यह केवल विकसित देशों तक सीमित है। साथ ही, परिच्छेद में स्पष्ट लिखा है कि \"पश्चिम में विकसित तकनीकें कुछ स्थानों पर उष्णकटिबंधीय फसलों को अधिक उत्पादक बनाने के लिए अपनाई जा रही हैं\", जिससे यह धारणा असत्य सिद्ध होती है कि विकासशील देशों में तकनीक नहीं अपनाई गई है।\nपूर्वधारणा 1 अवैध है क्योंकि 'बहुत-सा परिवर्तन' होना केवल विकसित देशों तक सीमित होने को सिद्ध नहीं करता।\nपूर्वधारणा 2 अवैध है क्योंकि परिच्छेद के अनुसार तकनीकें विकासशील/उष्णकटिबंधीय क्षेत्रों में अपनाई जा रही हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "assumption",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0038",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 22,
@@ -823,7 +1093,29 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) 1 only\nExplanation: The passage emphasizes that extending modern agricultural practices (like fertilizer management) to smallholders in Africa and Asia, and adapting existing techniques, is crucial for increasing food availability. Hence, Assumption 1 is valid.\nAssumption 2 is invalid because while the passage mentions that better roads and storage reduce wastage, it makes no comparative claim that developed countries waste less food than developing ones.",
         "explanation_hindi": "Correct Answer: (a) केवल 1\nExplanation: परिच्छेद में स्पष्ट कहा गया है कि विकासशील देशों के छोटे व निर्वाह किसानों तक श्रेष्ठतम कृषि पद्धतियाँ पहुँचाने और वर्तमान कृषि तकनीकों को अनुकूलित करने से खाद्यान्न उपलब्धता बढ़ेगी। अतः पूर्वधारणा 1 पूर्णतः वैध है।\nपूर्वधारणा 2 अवैध है क्योंकि परिच्छेद में बेहतर सड़कों व भंडारण से बर्बादी कम होने की बात तो है, परंतु यह तुलनात्मक दावा कहीं नहीं किया गया है कि विकसित देश कम खाद्यान्न बर्बाद करते हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "assumption",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0038",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 23,
@@ -861,7 +1153,29 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) 1 only\nExplanation: The passage clearly indicates that staple crop productivity has plateaued, unfarmed fertile land is scarce, and rising global temperatures threaten agricultural suitability. These compounding constraints validate Assumption 1 that feeding future generations will be challenging.\nAssumption 2 is invalid because corporate farming is nowhere mentioned or advocated in the passage; the text focuses instead on smallholders and subsistence farmers.",
         "explanation_hindi": "Correct Answer: (a) केवल 1\nExplanation: परिच्छेद के आरंभ में ही बताया गया है कि मुख्य खाद्यान्नों की उत्पादकता स्थिर हो चुकी है, नई कृषि योग्य भूमि सीमित है और वैश्विक तापमान वृद्धि से कई क्षेत्र अनुपयुक्त हो जाएँगे। ये तथ्य स्पष्ट करते हैं कि भविष्य में खाद्यान्न उत्पादन एक बड़ी चुनौती होगी (पूर्वधारणा 1 वैध है)।\nपूर्वधारणा 2 अवैध है क्योंकि परिच्छेद में 'कॉर्पोरेट कृषि' का कोई उल्लेख नहीं है; इसके विपरीत छोटे और निर्वाह किसानों के सशक्तिकरण पर बल दिया गया है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "assumption",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0042",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 24,
@@ -898,7 +1212,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) 24\nExplanation: Let there be 5 linear positions: 1, 2, 3, 4, 5.\nFor exactly two letters to exist between A and E, their positions must be either {1, 4} or {2, 5}.\n1. Number of position pairs for {A, E} = 2 pairs.\n2. In each pair, A and E can be arranged among themselves in $2! = 2$ ways (A before E, or E before A).\n3. The remaining 3 positions must be occupied by the letters B, C, and D, which can be permuted in $3! = 6$ ways.\nTotal possible arrangements $= 2 \\times 2 \\times 6 = 24$.\nOptions (a), (b), and (d) are incorrect due to miscalculating the available positions or permutations.",
         "explanation_hindi": "Correct Answer: (c) 24\nExplanation: मान लीजिए 5 स्थान हैं: 1, 2, 3, 4, 5।\nA और E के बीच ठीक दो वर्ण होने के लिए उनके स्थान या तो {1, 4} हो सकते हैं या {2, 5}।\n1. {A, E} के लिए स्थानों के युग्म = 2 युग्म।\n2. प्रत्येक युग्म में A और E आपस में $2! = 2$ प्रकार से व्यवस्थित हो सकते हैं।\n3. शेष 3 स्थानों पर B, C और D को $3! = 6$ प्रकार से रखा जा सकता है।\nकुल संभव व्यवस्थाएँ $= 2 \\times 2 \\times 6 = 24$ होंगी।\nविकल्प (a), (b) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0031",
+                "role": "primary",
+                "angle": "arrangements",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 25,
@@ -936,7 +1260,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) Both Statement-1 and Statement-2 are not sufficient to answer the Question\nExplanation: Statement-1 tells us that X is male and brother of Y, and Y is male and brother of Z. This confirms X, Y, and Z are siblings, but does not disclose the gender of Z (Z could be a male or a female).\nStatement-2 simply states that X, Y, and Z are siblings, which again leaves the gender of Z unknown.\nCombining both statements, Z's gender remains undetermined; Z could be the brother or the sister of X. Hence, both statements combined are insufficient to answer the question.\nOptions (a), (b), and (c) are incorrect because knowing Z's gender is mandatory to determine if Z is a brother.",
         "explanation_hindi": "Correct Answer: (d) कथन-1 और कथन-2, दोनों, प्रश्न का उत्तर देने के लिए पर्याप्त नहीं हैं\nExplanation: कथन-1 से ज्ञात होता है कि X पुरुष है और Y का भाई है, तथा Y पुरुष है और Z का भाई है। इससे यह तो पता चलता है कि X, Y और Z आपस में भाई-बहन हैं, लेकिन Z का लिंग (पुरुष या महिला) स्पष्ट नहीं होता।\nकथन-2 केवल यह बताता है कि वे सहोदर हैं, जिससे भी Z का लिंग निर्धारित नहीं होता।\nदोनों कथनों को मिलाने पर भी Z भाई हो सकता है या बहन। अतः प्रश्न का निश्चित उत्तर नहीं दिया जा सकता।\nविकल्प (a), (b) और (c) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0016",
+                "role": "primary",
+                "angle": "data sufficiency",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0005",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 26,
@@ -973,7 +1313,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: (b) 40.4 m\nExplanation: Total road length $= 1.01\\text{ km} = 1010\\text{ m}$.\nWhen 101 plants are planted from end to end at equal distances, they divide the road into $101 - 1 = 100$ equal intervals.\nLength of each interval $= \\frac{1010\\text{ m}}{100} = 10.1\\text{ m}$.\nBetween 5 consecutive plants, there are $5 - 1 = 4$ intervals.\nTotal distance $= 4 \\times 10.1\\text{ m} = 40.4\\text{ m}$.\nOptions (a), (c), and (d) are incorrect due to counting 5 intervals instead of 4 or dividing by 101.",
         "explanation_hindi": "Correct Answer: (b) 40.4 m\nExplanation: सड़क की कुल लम्बाई $= 1.01\\text{ km} = 1010\\text{ m}$ है।\n101 पौधों के बीच कुल अंतरालों की संख्या $= 101 - 1 = 100$ होगी।\nप्रत्येक अंतराल की दूरी $= \\frac{1010\\text{ m}}{100} = 10.1\\text{ m}$।\n5 क्रमागत पौधों के बीच अंतरालों की संख्या $= 5 - 1 = 4$ होगी।\nअतः 5 क्रमागत पौधों के बीच की कुल दूरी $= 4 \\times 10.1\\text{ m} = 40.4\\text{ m}$ है।\nविकल्प (a), (c) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0005",
+                "role": "primary",
+                "angle": "spacing",
+                "confidence": 0.7,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 27,
@@ -1011,7 +1361,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) 15\nExplanation: A person can travel from A to C either directly or via place B:\n1. Direct routes from A to C = 3 ways.\n2. Routes from A to C via B = (Ways from A to B) $\\times$ (Ways from B to C) $= 3 \\times 4 = 12$ ways.\nTotal number of ways $= 3 + 12 = 15$.\nOptions (a), (b), and (d) are incorrect due to misapplying additive and multiplicative counting principles.",
         "explanation_hindi": "Correct Answer: (c) 15\nExplanation: कोई व्यक्ति A से C तक दो प्रकार से जा सकता है—सीधे या B से होकर:\n1. A से C के सीधे रास्ते = 3 प्रकार।\n2. A से B होकर C तक जाने के रास्ते = (A से B के रास्ते) $\\times$ (B से C के रास्ते) $= 3 \\times 4 = 12$ प्रकार।\nकुल भिन्न मार्गों की संख्या $= 3 + 12 = 15$ होगी।\nविकल्प (a), (b) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0031",
+                "role": "primary",
+                "angle": "routes",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 28,
@@ -1048,7 +1408,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) 52\nExplanation: The smallest two-digit number is 10, so D receives 10 coins.\nLet us work backwards:\n- Coins received by D from C: $\\frac{C}{2} + 2 = 10 \\implies \\frac{C}{2} = 8 \\implies C = 16$.\n- Coins received by C from B: $\\frac{B}{2} + 2 = 16 \\implies \\frac{B}{2} = 14 \\implies B = 28$.\n- Coins received by B from A: $\\frac{A}{2} + 2 = 28 \\implies \\frac{A}{2} = 26 \\implies A = 52$.\nTherefore, A had 52 coins in the beginning.\nOptions (a), (b), and (c) do not lead to D having 10 coins.",
         "explanation_hindi": "Correct Answer: (d) 52\nExplanation: दो अंकों की लघुतम संख्या 10 होती है, अतः D के पास 10 सिक्के हैं।\nपीछे से गणना करने पर:\n- C ने D को सिक्के दिए: $\\frac{C}{2} + 2 = 10 \\implies \\frac{C}{2} = 8 \\implies C = 16$\n- B ने C को सिक्के दिए: $\\frac{B}{2} + 2 = 16 \\implies \\frac{B}{2} = 14 \\implies B = 28$\n- A ने B को सिक्के दिए: $\\frac{A}{2} + 2 = 28 \\implies \\frac{A}{2} = 26 \\implies A = 52$\nअतः शुरू में A के पास 52 सिक्के थे।\nविकल्प (a), (b) और (c) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0017",
+                "role": "primary",
+                "angle": "working backwards",
+                "confidence": 0.75,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 29,
@@ -1085,7 +1455,23 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) I\nExplanation: The pattern consists of blocks of increasing lengths:\nBlock 1: A (1 letter)\nBlock 2: AB (2 letters)\nBlock 3: ABC (3 letters)\nBlock $n$ contains $n$ letters.\nThe total number of letters in the first $n$ blocks is given by $\\frac{n(n+1)}{2}$.\nFor $n = 13$: $\\frac{13 \\times 14}{2} = 91$ letters.\nThus, the 91st letter is the last letter of the 13th block.\nThe 100th letter falls in the 14th block (which starts with A, B, C...).\nPosition within the 14th block $= 100 - 91 = 9$.\nThe 9th letter of the English alphabet is I.\nOptions (a), (b), and (d) correspond to the 7th, 8th, and 10th positions respectively.",
         "explanation_hindi": "Correct Answer: (c) I\nExplanation: यह श्रेणी क्रमशः बढ़ते हुए खंडों से बनी है:\nखंड 1: A (1 अक्षर)\nखंड 2: AB (2 अक्षर)\nखंड 3: ABC (3 अक्षर)\nखंड $n$ में $n$ अक्षर हैं।\nप्रथम $n$ खंडों में कुल अक्षरों की संख्या $= \\frac{n(n+1)}{2}$ होती है।\n$n = 13$ के लिए: $\\frac{13 \\times 14}{2} = 91$ अक्षर।\nअतः 91वाँ अक्षर 13वें खंड का अंतिम अक्षर है।\n100वाँ अक्षर 14वें खंड में आएगा।\n14वें खंड में स्थान $= 100 - 91 = 9$वाँ अक्षर।\nवर्णमाला का 9वाँ अक्षर 'I' होता है।\nविकल्प (a), (b) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0007",
+                "role": "primary",
+                "angle": "letter series",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0019",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 30,
@@ -1123,7 +1509,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) 22\nExplanation: Let positions in the queue be numbered from front to back: $1, 2, 3, \\dots$\nSince there are 11 persons ahead of C, C is at position 12.\nTo minimize the total length of the queue, place B and A in an overlapping arrangement ahead of or near C:\n1. Place B ahead of C: With 7 persons between B and C, the position of B is $12 - (7 + 1) = 4$.\n2. Place A behind B: With 4 persons between A and B, the position of A is $4 + (4 + 1) = 9$.\nNotice that A is at position 9, which is between B (4) and C (12), maintaining exactly 7 persons between B and C (positions 5 to 11, with A occupying position 9).\n3. There are 13 persons behind A. Since A is at position 9, the total number of persons in the queue is $9 + 13 = 22$.\nAll conditions are satisfied: 11 ahead of C (C is at 12, $12 \\le 22$), 4 between A and B, 7 between B and C, and 13 behind A.\nTherefore, the minimum number of persons is 22.\nOptions (b), (c), and (d) represent non-minimal or non-overlapping configurations.",
         "explanation_hindi": "Correct Answer: (a) 22\nExplanation: मान लीजिए पंक्ति में आगे से स्थान $1, 2, 3, \\dots$ हैं।\nC के आगे 11 व्यक्ति हैं, अतः C का स्थान = 12वाँ है।\nव्यक्तियों की न्यूनतम संख्या प्राप्त करने के लिए B और A को परस्पर आच्छादित (ओवरलैप) स्थिति में रखते हैं:\n1. B को C से आगे रखने पर: B और C के बीच 7 व्यक्ति हैं, अतः B का स्थान $= 12 - (7 + 1) = 4$वाँ होगा।\n2. A को B के पीछे रखने पर: A और B के बीच 4 व्यक्ति हैं, अतः A का स्थान $= 4 + (4 + 1) = 9$वाँ होगा (यह C से पहले आता है)।\n3. A के पीछे 13 व्यक्ति हैं। चूँकि A का स्थान 9वाँ है, अतः पंक्ति में कुल न्यूनतम व्यक्ति $= 9 + 13 = 22$ होंगे।\nयह व्यवस्था सभी शर्तों को पूरी तरह संतुष्ट करती है।\nविकल्प (b), (c) और (d) गलत हैं क्योंकि वे न्यूनतम मान नहीं देते।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0007",
+                "role": "primary",
+                "angle": "queue position",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 31,
@@ -1161,7 +1557,23 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) 1, 3 and 4\nExplanation: Statements 1, 3, and 4 are directly supported by the text: species not fully prepared face extinction, genomic inability to withstand changes drives extinction, and extinction of species has been a major/common feature in evolution.\nStatement 2 is incorrect because the passage nowhere asserts that 'all' existing species will go extinct; it only refers to those species whose inheritance deems them ill-equipped.",
         "explanation_hindi": "Correct Answer: (c) 1, 3 और 4\nExplanation: कथन 1, 3 और 4 परिच्छेद द्वारा सीधे समर्थित हैं: जो प्रजातियाँ तैयार नहीं हैं वे विलुप्त हो जाती हैं, जीनोम की अक्षमता विलोपन लाती है, तथा विलोपन जैव विकास का एक प्रमुख व सामान्य लक्षण रहा है।\nकथन 2 गलत है क्योंकि परिच्छेद यह दावा नहीं करता कि 'सभी' वर्तमान प्रजातियाँ विलुप्त हो जाएँगी, बल्कि केवल वे प्रजातियाँ विलुप्त होती हैं जो पर्यावरणीय प्रतिकूलताओं को झेलने में असमर्थ हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "detail",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0019",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 32,
@@ -1199,7 +1611,23 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: (b) extinction is a function of environment and biological assaults\nExplanation: The author specifically links the conclusion that Darwinism is not merely a theory directly to the preceding causal sentence: \"organisms go extinct as a function of environmental or biological assaults for which their inheritance deems them ill-equipped. Therefore, the so-called Darwinian theory of evolution is not a theory at all. Evolution happens—this is a fact.\"\nOption (a) is incorrect because failing creationist doctrine does not validate evolution as a fact.\nOption (c) is incorrect because although the passage mentions no evidence refutes it, syntactically the direct justification given for 'not a theory at all' is that extinction is an observable function of environmental/biological assaults.\nOption (d) is incorrect as it contradicts the evolutionary thesis.",
         "explanation_hindi": "Correct Answer: (b) विलोपन, पर्यावरणीय और जैविक हमलों की क्रिया है\nExplanation: परिच्छेद में निष्कर्ष 'डार्विनवादी सिद्धांत वास्तव में सिद्धांत है ही नहीं' ठीक इस वाक्य के बाद 'इसलिए (Therefore)' से जुड़ा है: \"जीवों का जीवन उन पर्यावरणीय या जैविक हमलों की क्रिया के रूप में विलुप्त हो जाता है, जिनके सामने उनका वंशानुक्रम उनको पर्याप्त रूप से तैयार नहीं समझता है। इसलिए, तथाकथित डार्विनवादी विकास सिद्धांत वास्तव में सिद्धांत है ही नहीं।\"\nविकल्प (a) गलत है क्योंकि सृष्टि-शून्यवादी सिद्धांत को संतुष्ट न करना इसका कारण नहीं है।\nविकल्प (c) यद्यपि परिच्छेद में वर्णित है, परंतु 'सिद्धांत न होकर तथ्य होने' का तात्कालिक तार्किक कारण विकल्प (b) है।\nविकल्प (d) गलत है क्योंकि यह परिच्छेद के विपरीत है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "detail",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0019",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 33,
@@ -1237,7 +1665,29 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) 1 only\nExplanation: The text states that extinction is the outcome for those species which cannot overcome environmental adversity; hence only those able to overcome catastrophes will survive and perpetuate (Assumption 1 is valid).\nAssumption 2 is invalid because the text says more than 90% of species that have ever lived are already extinct, not that 90% of currently existing species are in danger of extinction.\nAssumption 3 is invalid because the text compares Darwinian laws to physical laws of Copernicus and Newton as natural laws of the universe, but does not claim Darwin's theory alone explains all natural phenomena.",
         "explanation_hindi": "Correct Answer: (a) केवल 1\nExplanation: परिच्छेद में स्पष्ट है कि जो प्रजातियाँ पर्यावरणीय प्रतिकूलता को पार नहीं कर पातीं वे समाप्त हो जाती हैं, अर्थात केवल वही प्रजातियाँ जीवित रहेंगी जिनमें महाविपत्तियों को सहने की क्षमता होगी (पूर्वधारणा 1 वैध है)।\nपूर्वधारणा 2 अवैध है क्योंकि 90% प्रजातियाँ जो पृथ्वी पर 'कभी थीं वे पहले ही विलुप्त हो चुकी हैं', न कि वर्तमान जीवित प्रजातियों में से 90% खतरे में हैं।\nपूर्वधारणा 3 अवैध है क्योंकि डार्विन का सिद्धांत 'सभी' प्राकृतिक घटनाओं की व्याख्या नहीं करता।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "assumption",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0019",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 34,
@@ -1275,7 +1725,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) Water management practices in India need to change dramatically in the coming years.\nExplanation: The passage traces how middle-class growth leads directly to protein-rich diets (which consume vastly more water) and rising electrical/energy use (which also requires significant water). The central bottleneck highlighted in both shifts is the escalating demand for water, making a dramatic overhaul of water management practices the primary takeaway.\nOptions (a), (b), and (c) are incorrect because they focus on peripheral issues without addressing the central resource crisis (water) that ties the entire passage together.",
         "explanation_hindi": "Correct Answer: (d) आने वाले वर्षों में भारत में जल प्रबंधन प्रणालियों में नाटकीय बदलाव लाने की आवश्यकता है।\nExplanation: परिच्छेद दर्शाता है कि मध्यम वर्ग के विस्तार से उच्च प्रोटीन आहार और ऊर्जा उपयोग दोनों में तीव्र वृद्धि हुई है, और इन दोनों ही गतिविधियों के लिए भारी मात्रा में 'जल' की आवश्यकता होती है। अतः परिच्छेद का मूल मर्म यह है कि भारत में जल की भारी माँग को संभालने के लिए जल प्रबंधन में व्यापक बदलाव जरूरी है।\nविकल्प (a), (b) और (c) अपूर्ण हैं क्योंकि वे मुख्य संकट (जल की कमी) को संबोधित नहीं करते।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "main idea",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0070",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 35,
@@ -1312,7 +1778,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) 694861x\nExplanation: Convert each unit of time into seconds:\n- $x\\text{ weeks} = x \\times 7 \\times 24 \\times 60 \\times 60 = 604800x\\text{ seconds}$\n- $x\\text{ days} = x \\times 24 \\times 60 \\times 60 = 86400x\\text{ seconds}$\n- $x\\text{ hours} = x \\times 60 \\times 60 = 3600x\\text{ seconds}$\n- $x\\text{ minutes} = x \\times 60 = 60x\\text{ seconds}$\n- $x\\text{ seconds} = 1x\\text{ seconds}$\nSumming all seconds together:\nTotal $= (604800 + 86400 + 3600 + 60 + 1)x = 694861x$.\nOptions (a), (b), and (c) are incorrect due to calculation errors or omitting the single seconds unit.",
         "explanation_hindi": "Correct Answer: (d) 694861x\nExplanation: प्रत्येक समय इकाई को सेकण्ड में बदलने पर:\n- $x\\text{ सप्ताह} = x \\times 7 \\times 24 \\times 3600 = 604800x\\text{ सेकण्ड}$\n- $x\\text{ दिन} = x \\times 24 \\times 3600 = 86400x\\text{ सेकण्ड}$\n- $x\\text{ घण्टे} = x \\times 3600 = 3600x\\text{ सेकण्ड}$\n- $x\\text{ मिनट} = x \\times 60 = 60x\\text{ सेकण्ड}$\n- $x\\text{ सेकण्ड} = 1x\\text{ सेकण्ड}$\nकुल योग $= (604800 + 86400 + 3600 + 60 + 1)x = 694861x$ सेकण्ड।\nविकल्प (a), (b) और (c) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0005",
+                "role": "primary",
+                "angle": "unit conversion",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 36,
@@ -1350,7 +1826,17 @@
         "key_answer": "X",
         "explanation_english": "Correct Answer: (x) Cancelled by UPSC\nExplanation: In English, P is the son of Q and R, and T is the daughter of P and U. Since T is female, T is clearly the granddaughter of Q, making option (d) correct in English. However, in the Hindi version of the paper, option (d) was incorrectly translated as 'T, Q की प्रपौत्री/दौहित्री है' (great-granddaughter / daughter's daughter) instead of 'पौत्री' (son's daughter). Due to this linguistic and translation error across languages, UPSC officially dropped/cancelled this question (marked 'X').\nOptions (a) and (b) are indeterminate because the genders of Q and R are not specified (one is father/mother, the other spouse).\nOption (c) cannot be determined as R's gender is unknown.",
         "explanation_hindi": "Correct Answer: (x) UPSC द्वारा निरस्त (Cancelled)\nExplanation: अंग्रेजी प्रश्न के अनुसार, P, Q और R का पुत्र है तथा T, P और U की पुत्री है। अतः T निश्चित रूप से Q की पोती (granddaughter) है, जिससे अंग्रेजी में विकल्प (d) सही होता है। किन्तु हिन्दी अनुवाद में विकल्प (d) को 'प्रपौत्री/दौहित्री' लिख दिया गया, जबकि सही संबंध 'पौत्री' था। इस अनुवाद त्रुटि के कारण UPSC द्वारा इस प्रश्न को आधिकारिक उत्तर कुंजी में निरस्त ('X') कर दिया गया।\nविकल्प (a) और (b) अनिर्धारित हैं क्योंकि Q का लिंग स्पष्ट नहीं है।\nविकल्प (c) अनिर्धारित है क्योंकि R के लिंग का उल्लेख नहीं है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0005",
+                "role": "primary",
+                "angle": "family tree",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 37,
@@ -1387,7 +1873,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) Both Statement-1 and Statement-2 are not sufficient to answer the Question\nExplanation: Statement-1 gives the distance $QR = 18\\text{ km}$, and Statement-2 gives the distance $PR = 43\\text{ km}$.\nHowever, the relative positions, collinearity, or angles between the vectors $\\vec{RQ}$ and $\\vec{RP}$ are completely unknown. The distance between P and Q could be any value in the range $[43 - 18, 43 + 18] = [25\\text{ km}, 61\\text{ km}]$.\nThus, both statements together are insufficient to determine the exact distance between P and Q.\nOptions (a), (b), and (c) are incorrect because spatial direction is missing.",
         "explanation_hindi": "Correct Answer: (d) कथन-1 और कथन-2, दोनों, प्रश्न का उत्तर देने के लिए पर्याप्त नहीं हैं\nExplanation: कथन-1 से $QR = 18\\text{ km}$ और कथन-2 से $PR = 43\\text{ km}$ ज्ञात होता है।\nपरंतु इन तीनों शहरों की सापेक्ष दिशाओं या उनके बीच के कोण का कोई उल्लेख नहीं है। शहर P और Q के बीच की दूरी $43 - 18 = 25\\text{ km}$ से लेकर $43 + 18 = 61\\text{ km}$ तक कुछ भी हो सकती है।\nअतः दोनों कथन मिलकर भी निश्चित दूरी बताने के लिए पर्याप्त नहीं हैं।\nविकल्प (a), (b) और (c) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0016",
+                "role": "primary",
+                "angle": "data sufficiency",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0006",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 38,
@@ -1425,7 +1927,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) None of the Conclusions follows\nExplanation: Let us analyze using Venn diagrams:\n- 'All pens are books' implies $Pens \\subseteq Books$.\n- 'No chair is a pen' implies $Chairs \\cap Pens = \\emptyset$.\n1. Conclusion-I ('All chairs are books') does not follow, as chairs may be completely outside books.\n2. Conclusion-II ('Some chairs are pens') contradicts Statement-2 directly.\n3. Conclusion-III ('All books are chairs') does not follow because pens are books, but no pens can be chairs.\n4. Conclusion-IV ('No chair is a book') does not necessarily follow; chairs can intersect with books in the region outside pens.\nSince none of the four conclusions is definitively guaranteed, option (d) is correct.",
         "explanation_hindi": "Correct Answer: (d) इन निष्कर्षों में से कोई भी अनुगमित नहीं होता\nExplanation: वेन आरेख द्वारा विश्लेषण करने पर:\n- 'सभी कलमें, किताबें हैं' अर्थात कलम $\\subseteq$ किताब।\n- 'कोई कुर्सी, कलम नहीं है' अर्थात कुर्सी और कलम का कोई संबंध नहीं है।\n1. निष्कर्ष-I (सभी कुर्सियाँ, किताबें हैं) अनुगमित नहीं होता क्योंकि कुर्सियाँ किताबों से पूर्णतः बाहर हो सकती हैं।\n2. निष्कर्ष-II (कुछ कुर्सियाँ, कलमें हैं) कथन-2 का सीधा खंडन करता है।\n3. निष्कर्ष-III (सभी किताबें, कुर्सियाँ हैं) गलत है क्योंकि कलम कभी कुर्सी नहीं हो सकती।\n4. निष्कर्ष-IV (कोई भी कुर्सी, किताब नहीं है) निश्चित नहीं है; कुर्सियाँ किताबों के उस भाग से जुड़ सकती हैं जो कलम नहीं है।\nअतः कोई भी निष्कर्ष निश्चित रूप से मान्य नहीं है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0014",
+                "role": "primary",
+                "angle": "syllogism",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 39,
@@ -1463,7 +1975,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) Both Conclusion-I and Conclusion-III\nExplanation: Combining the statements:\n1. 'Some doctors are teachers' and 'All teachers are engineers' $\\implies$ the doctors who are teachers are also engineers. Hence, 'Some engineers are doctors' (Conclusion-III definitely follows).\n2. 'All engineers are scientists', and since some engineers are doctors, those same individuals are also scientists. Hence, 'Some scientists are doctors' (Conclusion-I definitely follows).\nConclusion-II is incorrect because only 'some' engineers (those who are teachers) are known to be doctors, not 'all'.\nTherefore, both Conclusion-I and Conclusion-III follow.",
         "explanation_hindi": "Correct Answer: (c) निष्कर्ष-I और निष्कर्ष-III दोनों\nExplanation: कथनों का तार्किक संयोजन:\n1. 'कुछ डॉक्टर, शिक्षक हैं' तथा 'सभी शिक्षक, इंजीनियर हैं' $\\implies$ जो डॉक्टर शिक्षक हैं, वे इंजीनियर भी हैं। अतः 'कुछ इंजीनियर, डॉक्टर हैं' (निष्कर्ष-III निश्चित रूप से सही है)।\n2. 'सभी इंजीनियर, वैज्ञानिक हैं', अतः जो इंजीनियर डॉक्टर हैं वे वैज्ञानिक भी होंगे। इससे 'कुछ वैज्ञानिक, डॉक्टर हैं' सिद्ध होता है (निष्कर्ष-I निश्चित रूप से सही है)।\nनिष्कर्ष-II गलत है क्योंकि केवल कुछ इंजीनियर ही डॉक्टर हैं, 'सभी' नहीं।\nअतः निष्कर्ष-I और निष्कर्ष-III दोनों अनुगमित होते हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0014",
+                "role": "primary",
+                "angle": "syllogism",
+                "confidence": 0.95,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 40,
@@ -1500,7 +2022,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) None of the above\nExplanation: Let the 8 circular positions be numbered 1 to 8 clockwise. A must be between E and D (block D-A-E or E-A-D), and F must be between B and H (block B-F-H or H-F-B). B and D cannot sit adjacent or opposite to C.\nConsider the valid clockwise seating arrangement:\nPosition 1: D\nPosition 2: A\nPosition 3: E\nPosition 4: B\nPosition 5: F\nPosition 6: H\nPosition 7: C\nPosition 8: G\nChecking all constraints:\n- A is between E and D (positions 3, 2, 1).\n- F is between B and H (positions 4, 5, 6).\n- Neighbors of C (pos 7) are H and G (neither B nor D).\n- Opposite C (pos 7) is E (pos 3), which is neither B nor D.\nIn this valid arrangement:\n- Option (a) is false: B is between E and F, not between A and G.\n- Option (b) is false: C (pos 7) sits opposite to E (pos 3), not opposite to G (pos 8).\n- Option (c) is false: E (pos 3) sits opposite to C (pos 7), not opposite to F (pos 5).\nBecause valid seating configurations exist where options (a), (b), and (c) all fail, none of them is definitely correct. Hence, (d) is the correct answer.",
         "explanation_hindi": "Correct Answer: (d) उपर्युक्त में से कोई नहीं\nExplanation: वृत्ताकार मेज पर 8 स्थान (1 से 8 दक्षिणावर्त) मान लेते हैं। E और D के बीच A बैठा है, तथा B और H के बीच F बैठा है। B और D न तो C के पड़ोसी हैं और न ही C के सम्मुख हैं।\nएक मान्य दक्षिणावर्त व्यवस्था पर विचार करते हैं:\nस्थान 1: D, स्थान 2: A, स्थान 3: E, स्थान 4: B, स्थान 5: F, स्थान 6: H, स्थान 7: C, स्थान 8: G\nशर्तों की जाँच:\n- A, D और E के बीच है।\n- F, B और H के बीच है।\n- C के पड़ोसी H और G हैं (B या D नहीं)।\n- C (स्थान 7) के सामने E (स्थान 3) है (B या D नहीं)।\nइस मान्य व्यवस्था में:\n- विकल्प (a) असत्य है: B, E और F के बीच है, A और G के बीच नहीं।\n- विकल्प (b) असत्य है: C के सामने E है, G नहीं (G तो C का पड़ोसी है)।\n- विकल्प (c) असत्य है: E के सामने C है, F नहीं।\nचूँकि ऐसी मान्य व्यवस्था संभव है जिसमें तीनों विकल्प असत्य सिद्ध होते हैं, अतः इनमें से कोई भी निश्चित रूप से सही नहीं है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0012",
+                "role": "primary",
+                "angle": "circular seating",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 41,
@@ -1538,7 +2070,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: (b) the great evil of our age is overstrain\nExplanation: The central thesis of the author is that excessive work ('an excessive amount of labour is rule today in every circle of society') and relentless overstrain prevent human beings from flourishing spiritually, leaving them unable to engage in serious reflection or thoughtful leisure.\nOption (a) is incorrect because the author does not advocate against hard work in general, but critiques excessive, debilitating overstrain.\nOption (c) is incorrect because the inability to think deeply is presented as a consequence of systemic exhaustion, not an inherent human incapacity.\nOption (d) is incorrect because it states an absolute inability, whereas the passage argues that overstrain suppresses the spiritual element.",
         "explanation_hindi": "Correct Answer: (b) हमारे युग की सबसे बड़ी बुराई अत्यधिक कार्य-तनाव है\nExplanation: परिच्छेद का मुख्य भाव यह है कि समाज के प्रत्येक वर्ग में अत्यधिक श्रम व कार्य-तनाव (overstrain) एक नियम बन गया है, जिसके कारण व्यक्ति केवल एक कामगार बनकर रह गया है और उसके आध्यात्मिक व बौद्धिक तत्त्व का विकास अवरुद्ध हो गया है।\nविकल्प (a) गलत है क्योंकि लेखक सामान्य कठिन परिश्रम का विरोध नहीं कर रहा, बल्कि अत्यधिक तनावपूर्ण कार्यप्रणाली की आलोचना करता है।\nविकल्प (c) गलत है क्योंकि मनन न कर पाना अत्यधिक थकान का परिणाम है, न कि मनुष्य की स्वाभाविक अक्षमता।\nविकल्प (d) गलत है क्योंकि यह एकतरफा और अत्यधिक सामान्यीकृत निष्कर्ष निकालता है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "main idea",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 42,
@@ -1576,7 +2118,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) loves amusement and is mentally idle\nExplanation: The author directly states the exact psychological condition: \"He seeks not self-improvement, but entertainment which would enable him to be mentally idle and to forget his usual activities.\" This makes option (d) a direct paraphrase of the text.\nOption (a) is incorrect because the passage does not question man's innate intellectual capacity.\nOption (b) is incorrect because the passage notes he has \"little leisure\" and chooses how to spend it, rather than having absolutely zero time.\nOption (c) is incorrect because materialism is not referenced in the text as the explicit cause.",
         "explanation_hindi": "Correct Answer: (d) उसे मनोरंजन प्रिय है और वह मानसिक रूप से खाली है\nExplanation: परिच्छेद में स्पष्ट रूप से कहा गया है: \"वह तलाश करता है, पर आत्मोन्नति की नहीं बल्कि मनोरंजन की, जो उसे इस लायक बनाता है कि वह मानसिक रूप से खाली हो और अपनी सामान्य गतिविधियों को भूल जाए।\" अतः विकल्प (d) मूल पाठ का सीधा निरूपण है।\nविकल्प (a) गलत है क्योंकि लेखक व्यक्ति की अंतर्निहित बौद्धिक क्षमता पर सवाल नहीं उठाता।\nविकल्प (b) गलत है क्योंकि परिच्छेद यह कहता है कि उसके पास \"थोड़ा अवकाश-समय\" होता है, न कि समय का सर्वथा अभाव।\nविकल्प (c) गलत है क्योंकि भौतिकवाद का परिच्छेद में कोई उल्लेख नहीं है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "detail",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 43,
@@ -1614,7 +2166,23 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: (b) 2 only\nExplanation: The passage defines demographic dividend as \"basically a swelling in the working age population, which conversely means that the relative ratio of very young and very old will, for a while, be on the decline.\" Thus, Statement 2 is an invariable demographic outcome by definition.\nStatement 1 is incorrect because the passage emphasizes that education must be actively improved to reap the benefits; illiteracy does not automatically decrease on its own.\nStatement 3 is incorrect because a rapid stabilization of population growth rate is neither stated nor guaranteed by the onset of a demographic dividend.",
         "explanation_hindi": "Correct Answer: (b) केवल 2\nExplanation: परिच्छेद के अनुसार, जनांकिकीय लाभांश का अर्थ ही कार्यकारी आयु जनसंख्या में वृद्धि है, जिसका सीधा और अनिवार्य परिणाम यह होता है कि \"अति युवा और अति वृद्ध आयु का सापेक्ष अनुपात, कुछ समय के लिए, गिरावट पर रहेगा\" (कथन 2 सही है)।\nकथन 1 गलत है क्योंकि निरक्षरता स्वतः कम नहीं होती; इसके लिए शिक्षा और कौशल में प्रयास करने की बात कही गई है।\nकथन 3 गलत है क्योंकि जनसंख्या वृद्धि दर का शीघ्र स्थिर होना अनिवार्य रूप से घटित होने वाला तथ्य नहीं है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.soc.0019",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 44,
@@ -1652,7 +2220,29 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) Neither 1 nor 2\nExplanation: The passage describes demographic dividend as a \"great window of opportunity\" that \"can be\" an engine of growth, but never characterizes it as an \"essential condition\" (sine qua non) without which growth is impossible. Hence, Inference 1 is incorrect.\nInference 2 is incorrect because while the passage notes that the benefits depend on education and skills, it does not mandate \"higher education\" specifically as an indispensable condition for rapid growth.",
         "explanation_hindi": "Correct Answer: (d) न तो 1 और न ही 2\nExplanation: परिच्छेद में जनांकिकीय लाभांश को एक \"अवसर\" बताया गया है जो आर्थिक संवृद्धि में सहायक हो सकता है, परंतु इसे तीव्र संवृद्धि के लिए 'अनिवार्य शर्त' नहीं कहा गया है (अनुमान 1 गलत है)।\nअनुमान 2 गलत है क्योंकि परिच्छेद सामान्य शिक्षा, कौशल और मानव पूँजी की बात करता है, विशेष रूप से 'उच्च शिक्षा' को तीव्र आर्थिक संवृद्धि की अनिवार्य शर्त के रूप में प्रस्तुत नहीं करता।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0020",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.soc.0019",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 45,
@@ -1689,7 +2279,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) ₹2,600\nExplanation: From statements 2 and 3:\n$P + Q = 21$ and $P - Q = 5$.\nAdding these gives $2P = 26 \\implies P = 13$, and $Q = 8$.\nFrom statement 5:\n$P = X + 5 \\implies 13 = X + 5 \\implies X = 8$.\nFrom statement 1:\n$Z = X + 8 = 8 + 8 = 16$.\nFrom statement 4:\n$X + Y = 28 \\implies 8 + Y = 28 \\implies Y = 20$.\nTotal notebooks purchased $= P + Q + X + Y + Z = 13 + 8 + 8 + 20 + 16 = 65$.\nTotal cost $= 65 \\times ₹40 = ₹2,600$.\nOptions (b), (c), and (d) are incorrect due to calculation errors.",
         "explanation_hindi": "Correct Answer: (a) ₹2,600\nExplanation: कथन 2 और 3 से:\n$P + Q = 21$ तथा $P - Q = 5$\nदोनों को जोड़ने पर: $2P = 26 \\implies P = 13$ तथा $Q = 8$।\nकथन 5 से:\n$P = X + 5 \\implies 13 = X + 5 \\implies X = 8$।\nकथन 1 से:\n$Z = X + 8 = 8 + 8 = 16$।\nकथन 4 से:\n$X + Y = 28 \\implies 8 + Y = 28 \\implies Y = 20$।\nकुल खरीदी गई नोटबुक $= P + Q + X + Y + Z = 13 + 8 + 8 + 20 + 16 = 65$ नोटबुक।\nकुल लागत $= 65 \\times ₹40 = ₹2,600$।\nविकल्प (b), (c) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0017",
+                "role": "primary",
+                "angle": "linear equations",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 46,
@@ -1726,7 +2326,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) 5 minutes fast\nExplanation: Total time elapsed according to the home clock $= 16:00 - 14:30 = 90\\text{ minutes}$.\nTime spent staying at the village $= 25\\text{ minutes}$.\nTotal driving time $= 90 - 25 = 65\\text{ minutes}$.\nLet the outbound distance be $D$ and speed be $S$. Outbound travel time $T_1 = \\frac{D}{S}$.\nReturn distance $= 1.25D$ and speed $= 2S$. Return travel time $T_2 = \\frac{1.25D}{2S} = \\frac{5}{8} \\left(\\frac{D}{S}\\right) = \\frac{5}{8} T_1$.\n$T_1 + T_2 = T_1 + \\frac{5}{8} T_1 = \\frac{13}{8} T_1 = 65\\text{ minutes} \\implies T_1 = 40\\text{ minutes}$.\nSince he left home at 14:30, the actual arrival time at the village by the home clock was $14:30 + 40\\text{ minutes} = 15:10$.\nThe village clock showed 15:15, which means it is $15:15 - 15:10 = 5\\text{ minutes fast}$.\nOptions (a), (b), and (c) are incorrect due to miscalculating the travel time ratio.",
         "explanation_hindi": "Correct Answer: (d) 5 मिनट तेज है\nExplanation: घर की घड़ी के अनुसार कुल बीता समय $= 16:00 - 14:30 = 90$ मिनट।\nगाँव में ठहरने का समय $= 25$ मिनट।\nकुल यात्रा (आने-जाने) का समय $= 90 - 25 = 65$ मिनट।\nमान लीजिए जाने की दूरी $D$ और चाल $S$ है। जाने का समय $T_1 = \\frac{D}{S}$।\nलौटने की दूरी $= 1.25D$ और चाल $= 2S$। लौटने का समय $T_2 = \\frac{1.25D}{2S} = \\frac{5}{8} T_1$।\nकुल यात्रा समय: $T_1 + \\frac{5}{8} T_1 = \\frac{13}{8} T_1 = 65 \\implies T_1 = 40$ मिनट।\nअतः घर की घड़ी के अनुसार गाँव पहुँचने का वास्तविक समय $= 14:30 + 40\\text{ मिनट} = 15:10$ था।\nगाँव की घड़ी 15:15 दिखा रही थी, अतः गाँव की घड़ी $15:15 - 15:10 = 5$ मिनट तेज है।\nविकल्प (a), (b) और (c) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0014",
+                "role": "primary",
+                "angle": "speed and clocks",
+                "confidence": 0.75,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0008",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 47,
@@ -1763,7 +2379,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) 294\nExplanation: We are given $A = 2B = 3C = 4D = 5E = 6F$.\nTaking $\\text{LCM}(1, 2, 3, 4, 5, 6) = 60$, let $A = 60k$.\nThen $B = 30k$, $C = 20k$, $D = 15k$, $E = 12k$, and $F = 10k$.\nFor each child to receive an even number of pens, $D = 15k$ must be even, which requires $k$ to be an even integer. The smallest positive even integer is $k = 2$.\nTotal pens $= 60k + 30k + 20k + 15k + 12k + 10k = 147k$.\nFor $k = 2$, total pens $= 147 \\times 2 = 294$.\nOption (a) is incorrect because $k = 1$ makes $D = 15$, which is odd.\nOptions (b) and (d) do not satisfy the proportionality constraints.",
         "explanation_hindi": "Correct Answer: (c) 294\nExplanation: दी गई शर्त के अनुसार: $A = 2B = 3C = 4D = 5E = 6F$।\n$\\text{LCM}(1, 2, 3, 4, 5, 6) = 60$ लेने पर, मान लीजिए $A = 60k$।\nतब $B = 30k$, $C = 20k$, $D = 15k$, $E = 12k$ तथा $F = 10k$ प्राप्त होता है।\nप्रत्येक बच्चे को सम संख्या में कलम मिलने के लिए $D = 15k$ का सम होना आवश्यक है, जिससे $k$ का एक सम संख्या होना अनिवार्य हो जाता है। $k$ का न्यूनतम मान $2$ होगा।\nकुल कलमों की संख्या $= (60 + 30 + 20 + 15 + 12 + 10)k = 147k$।\n$k = 2$ रखने पर, न्यूनतम कुल कलमें $= 147 \\times 2 = 294$।\nविकल्प (a) गलत है क्योंकि $k = 1$ रखने पर $D = 15$ (विषम) हो जाता है।\nविकल्प (b) और (d) अनुपातों को संतुष्ट नहीं करते।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0004",
+                "role": "primary",
+                "angle": "LCM",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 48,
@@ -1800,7 +2426,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) Both Statement-1 and Statement-2 are not sufficient to answer the Question\nExplanation: Let the 6 positions be numbered 1 to 6 clockwise. Facing the center, moving clockwise corresponds to moving to the left.\nFrom Statement-1: Opposite pairs are (B, C), (D, E), and therefore the remaining pair opposite each other must be (A, F).\nFrom Statement-2: F sits on the immediate left of B. If B is placed at position 1, F sits at position 2.\nSince A is opposite F, A must sit at position 5.\nSince C is opposite B, C must sit at position 4.\nThis leaves positions 3 and 6 for D and E, who are opposite each other.\n- If D is at 6 and E is at 3, the person on the immediate left of A (position 5 clockwise to 6) is D.\n- If E is at 6 and D is at 3, the person on the immediate left of A is E.\nBecause the relative placement of D and E cannot be uniquely resolved, both statements combined are insufficient.\nOptions (a), (b), and (c) are incorrect.",
         "explanation_hindi": "Correct Answer: (d) कथन-1 और कथन-2, दोनों, प्रश्न का उत्तर देने के लिए पर्याप्त नहीं हैं\nExplanation: वृत्ताकार मेज पर 6 स्थान (1 से 6 दक्षिणावर्त) मान लेते हैं। केन्द्र की ओर मुख होने पर दक्षिणावर्त दिशा बायीं ओर होती है।\nकथन-1 के अनुसार: सम्मुख युग्म (B, C) तथा (D, E) हैं, अतः शेष बचा युग्म (A, F) भी एक-दूसरे के सम्मुख होगा।\nकथन-2 के अनुसार: B के ठीक बाईं ओर F है। यदि B स्थान 1 पर है, तो F स्थान 2 पर होगा।\nF के सामने A है, अतः A स्थान 5 पर होगा। B के सामने C है, अतः C स्थान 4 पर होगा।\nअब D और E के लिए स्थान 3 और 6 बचते हैं:\n- यदि स्थान 6 पर D है, तो A के ठीक बाईं ओर D होगा।\n- यदि स्थान 6 पर E है, तो A के ठीक बाईं ओर E होगा।\nचूँकि D और E की स्थिति निश्चित नहीं हो पाती, अतः दोनों कथन मिलकर भी उत्तर देने के लिए पर्याप्त नहीं हैं।\nविकल्प (a), (b) और (c) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0016",
+                "role": "primary",
+                "angle": "data sufficiency",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0012",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 49,
@@ -1837,7 +2479,23 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) Both Statement-1 and Statement-2 are sufficient to answer the Question\nExplanation: Let Manisha's present age be $M$ and her mother's age be $W$.\nFrom Statement-1: $W - M = 24$. This single equation with two unknowns is insufficient alone.\nFrom Statement-2: $\\frac{M + 5}{W + 5} = \\frac{3}{5} \\implies 5M + 25 = 3W + 15 \\implies 3W - 5M = 10$. This is also insufficient alone.\nCombining both statements:\nSubstitute $W = M + 24$ into the second equation:\n$3(M + 24) - 5M = 10 \\implies 3M + 72 - 5M = 10 \\implies 2M = 62 \\implies M = 31$.\nSince a unique age for Manisha is determined, both statements together are sufficient.\nOptions (a), (b), and (d) are incorrect.",
         "explanation_hindi": "Correct Answer: (c) कथन-1 और कथन-2, दोनों, प्रश्न का उत्तर देने के लिए पर्याप्त हैं\nExplanation: मान लीजिए मनीषा की वर्तमान आयु $M$ तथा उसकी माँ की आयु $W$ है।\nकथन-1 से: $W - M = 24$ (अकेले अपर्याप्त)।\nकथन-2 से: $\\frac{M + 5}{W + 5} = \\frac{3}{5} \\implies 3W - 5M = 10$ (अकेले अपर्याप्त)।\nदोनों कथनों को मिलाने पर:\n$W = M + 24$ का मान दूसरे समीकरण में रखने पर:\n$3(M + 24) - 5M = 10 \\implies 3M + 72 - 5M = 10 \\implies 2M = 62 \\implies M = 31$ वर्ष।\nअतः दोनों कथन मिलकर मनीषा की निश्चित आयु ज्ञात करने के लिए पर्याप्त हैं।\nविकल्प (a), (b) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0041",
+                "role": "primary",
+                "angle": "data sufficiency",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0010",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 50,
@@ -1874,7 +2532,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) Both Statement-1 and Statement-2 are not sufficient to answer the Question\nExplanation: The 6 one-hour periods are: 1 (8-9), 2 (9-10), 3 (10-11), 4 (11-12), 5 (12-1), and 6 (1-2).\nFrom Statement-1: The sequence A-F-C occurs as a consecutive block.\nFrom Statement-2: Lecture B is scheduled in the last period (Period 6).\nCombining both statements:\nThe block A-F-C can occupy:\n- Periods 1, 2, 3 (making C the 3rd period lecture)\n- Periods 2, 3, 4 (making F the 3rd period lecture)\n- Periods 3, 4, 5 (making A the 3rd period lecture)\nBecause the lecture in the 3rd period could be C, F, or A, both statements together are not sufficient to provide a unique answer.\nOptions (a), (b), and (c) are incorrect.",
         "explanation_hindi": "Correct Answer: (d) कथन-1 और कथन-2, दोनों, प्रश्न का उत्तर देने के लिए पर्याप्त नहीं हैं\nExplanation: कुल 6 अवधियाँ हैं: 1 (8-9), 2 (9-10), 3 (10-11), 4 (11-12), 5 (12-1), और 6 (1-2)।\nकथन-1 के अनुसार: A-F-C का एक निरंतर क्रम है।\nकथन-2 के अनुसार: व्याख्यान B अंतिम अवधि (पीरियड 6) में है।\nदोनों को मिलाने पर A-F-C खंड निम्नलिखित स्थानों पर हो सकता है:\n- अवधि 1, 2, 3 में (जिससे तीसरी अवधि में C होगा)\n- अवधि 2, 3, 4 में (जिससे तीसरी अवधि में F होगा)\n- अवधि 3, 4, 5 में (जिससे तीसरी अवधि में A होगा)\nचूँकि तीसरी अवधि में C, F या A में से कोई भी हो सकता है, अतः दोनों कथन मिलकर भी प्रश्न का निश्चित उत्तर देने के लिए पर्याप्त नहीं हैं।\nविकल्प (a), (b) और (c) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0016",
+                "role": "primary",
+                "angle": "data sufficiency",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0013",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 51,
@@ -1912,7 +2586,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) Only an educated population can best make use of the benefits of economic progress.\nExplanation: The author argues that machine productivity brings leisure (the fruit of economic progress), but leisure becomes tedious unless people possess intellectual pursuits. Thus, for a leisured population to truly benefit and be happy, it must be an educated population educated for enjoyment as well as technical utility.\nOption (b) is incorrect because the author does not propose leisure as the sole objective of all economic growth.\nOption (c) is too generalized and misses the critical link between machine productivity, leisure, and meaningful utilization.\nOption (d) is incorrect because promoting machines without educating the populace would merely result in widespread boredom.",
         "explanation_hindi": "Correct Answer: (a) केवल शिक्षित जनसंख्या ही आर्थिक प्रगति के लाभों का सर्वोत्तम उपयोग कर सकती है।\nExplanation: लेखक का तर्क है कि मशीनों की उत्पादकता से प्राप्त फुरसत (आर्थिक प्रगति का लाभ) बौद्धिक गतिविधियों के बिना उबाऊ हो जाती है। फुरसत के जीवन को सुखद बनाने के लिए जनसंख्या का शिक्षित होना अनिवार्य है ताकि वे प्रगति के लाभों का सार्थक उपयोग कर सकें।\nविकल्प (b) गलत है क्योंकि लेखक फुरसत के निर्माण को सभी आर्थिक विकास का एकमात्र लक्ष्य नहीं बताता।\nविकल्प (c) अधूरा है क्योंकि यह मशीनों की उत्पादकता और फुरसत के सही उपयोग के संदर्भ को छोड़ देता है।\nविकल्प (d) गलत है क्योंकि बिना शिक्षा के मशीनीकरण केवल निरर्थक और उबाऊ फुरसत को जन्म देगा।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "tone",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 52,
@@ -1950,7 +2634,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: (b) There can be more than one reason why adults feel less thrilled by presents.\nExplanation: The author explicitly outlines multiple plausible reasons in the opening sentence: \"perhaps it is because we have too much already; or perhaps it is because we have lost the fullness of the joy of giving, and with it the fullness of the joy of receiving.\" Thus, more than one reason is provided.\nOption (a) is incorrect because the passage says 'less thrill', not that it is entirely impossible.\nOption (c) is incorrect because the author offers deliberate, insightful reflections rather than expressing ignorance.\nOption (d) is incorrect because the passage discusses the joy of giving and receiving presents, not the broader capacity for loving or being loved.",
         "explanation_hindi": "Correct Answer: (b) उपहारों से वयस्कों के कम रोमांचित महसूस करने के एक से अधिक कारण हो सकते हैं।\nExplanation: लेखक प्रथम वाक्य में ही एक से अधिक संभावित कारणों का उल्लेख करता है: \"शायद यह इसलिए है कि हमारे पास पहले से ही बहुत कुछ है; या शायद यह इसलिए है कि हम देने के आनंद की पूर्णता को, और इसके साथ ही पाने के आनंद की पूर्णता को भी, खो चुके हैं।\"\nविकल्प (a) गलत है क्योंकि परिच्छेद 'कम रोमांच' की बात करता है, 'असंभव' होने की नहीं।\nविकल्प (c) गलत है क्योंकि लेखक ठोस अंतर्दृष्टि और कारण प्रस्तुत कर रहा है।\nविकल्प (d) गलत है क्योंकि परिच्छेद उपहारों के संदर्भ में है, प्रेम करने या किए जाने की क्षमता के संदर्भ में नहीं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "detail",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 53,
@@ -1988,7 +2682,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) worrying too much about the past and future\nExplanation: The author praises children because \"they do not look too forward nor too far backward\" and laments that adults are \"too cautious, too anxious, too sceptical,\" urging that cares would shrink if we thought less and embraced happiness in the present moment.\nOptions (b), (c), and (d) are incorrect because the author's primary philosophical objection is directed at excessive brooding over the past and anxiety about the future.",
         "explanation_hindi": "Correct Answer: (a) अतीत और भविष्य के बारे में अत्यधिक चिन्ता करना\nExplanation: लेखक बच्चों की प्रशंसा करते हुए कहता है कि वे न तो बहुत आगे देखते हैं और न ही बहुत पीछे। इसके विपरीत वयस्क अत्यधिक संशयग्रस्त और आशंकित रहते हैं। लेखक सुझाव देता है कि चिंताओं को कम करके वर्तमान में मिलने वाली खुशी का एकनिष्ठ आनंद लेना चाहिए।\nविकल्प (b), (c) और (d) गलत हैं क्योंकि लेखक की मुख्य आपत्ति अतीत और भविष्य की अत्यधिक चिंता करने पर है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "author's view",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 54,
@@ -2025,7 +2729,23 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) 1 only\nExplanation: There are $3! = 6$ possible 3-digit numbers formed by distinct non-zero digits A, B, and C. Each digit appears twice in the hundreds, tens, and units place:\n$x = 222(A + B + C)$.\nSince A, B, C are distinct non-zero digits, their minimum possible sum is $1 + 2 + 3 = 6$.\nThus, the least possible value of $x$ is $222 \\times 6 = 1332$, which is a 4-digit number. Hence, Statement 1 is correct.\nBecause the minimum possible value of $x$ is 1332, $x$ can never be a 3-digit number. Hence, Statement 2 is incorrect.\nTherefore, Statement 1 alone is correct.",
         "explanation_hindi": "Correct Answer: (a) केवल 1\nExplanation: भिन्न शून्येतर अंकों A, B और C से कुल $3! = 6$ संख्याएँ बनती हैं। प्रत्येक अंक सैकड़े, दहाई और इकाई के स्थान पर 2 बार आता है:\n$x = 222(A + B + C)$।\nचूँकि A, B, C भिन्न शून्येतर अंक हैं, अतः इनका न्यूनतम योग $1 + 2 + 3 = 6$ होगा।\nअतः $x$ का न्यूनतम संभव मान $= 222 \\times 6 = 1332$ है, जो कि 4 अंकों की संख्या है। इसलिए कथन 1 सही है।\nचूँकि $x$ का न्यूनतम मान ही 1332 है, अतः $x$ का कोई भी मान 3 अंकों का नहीं हो सकता। इसलिए कथन 2 असत्य है।\nअतः केवल कथन 1 सही है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0031",
+                "role": "primary",
+                "angle": "sum of arrangements",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0003",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 55,
@@ -2062,7 +2782,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) 10\nExplanation: Let the 3-digit PIN be $d_1 d_2 d_3$ using digits from $\\{1, 2, 3, 4, 5, 6, 7\\}$ with $d_1 - d_2 \\ge 2$ and $d_2 - d_3 \\ge 2$.\nListing all valid combinations:\n- For $d_1 = 7$:\n  - If $d_2 = 5$, $d_3 \\in \\{3, 2, 1\\} \\implies$ 3 PINs (753, 752, 751)\n  - If $d_2 = 4$, $d_3 \\in \\{2, 1\\} \\implies$ 2 PINs (742, 741)\n  - If $d_2 = 3$, $d_3 \\in \\{1\\} \\implies$ 1 PIN (731)\n- For $d_1 = 6$:\n  - If $d_2 = 4$, $d_3 \\in \\{2, 1\\} \\implies$ 2 PINs (642, 641)\n  - If $d_2 = 3$, $d_3 \\in \\{1\\} \\implies$ 1 PIN (631)\n- For $d_1 = 5$:\n  - If $d_2 = 3$, $d_3 \\in \\{1\\} \\implies$ 1 PIN (531)\nFor $d_1 \\le 4$, no valid triple exists since $d_3$ would be $\\le 0$.\nTotal valid PIN combinations $= 3 + 2 + 1 + 2 + 1 + 1 = 10$.\nHence, at most 10 attempts are required to find the PIN with certainty.\nOptions (a), (b), and (d) are incorrect due to missed combinations.",
         "explanation_hindi": "Correct Answer: (c) 10\nExplanation: मान लीजिए पिन $d_1 d_2 d_3$ है जहाँ अंक $\\{1, 2, 3, 4, 5, 6, 7\\}$ से हैं तथा $d_1 - d_2 \\ge 2$ और $d_2 - d_3 \\ge 2$ है।\nसभी संभव संयोजनों की सूची:\n- $d_1 = 7$ के लिए:\n  - यदि $d_2 = 5$, तो $d_3 \\in \\{3, 2, 1\\} \\implies 3$ पिन (753, 752, 751)\n  - यदि $d_2 = 4$, तो $d_3 \\in \\{2, 1\\} \\implies 2$ पिन (742, 741)\n  - यदि $d_2 = 3$, तो $d_3 \\in \\{1\\} \\implies 1$ पिन (731)\n- $d_1 = 6$ के लिए:\n  - यदि $d_2 = 4$, तो $d_3 \\in \\{2, 1\\} \\implies 2$ पिन (642, 641)\n  - यदि $d_2 = 3$, तो $d_3 \\in \\{1\\} \\implies 1$ पिन (631)\n- $d_1 = 5$ के लिए:\n  - यदि $d_2 = 3$, तो $d_3 \\in \\{1\\} \\implies 1$ पिन (531)\n$d_1 \\le 4$ के लिए कोई मान्य संयोजन नहीं है क्योंकि $d_3 \\le 0$ हो जाएगा।\nकुल मान्य पिन संख्याएँ $= 3 + 2 + 1 + 2 + 1 + 1 = 10$।\nअतः निश्चितता से पिन जानने के लिए अधिकतम 10 प्रयासों की आवश्यकता होगी।\nविकल्प (a), (b) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0031",
+                "role": "primary",
+                "angle": "counting",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 56,
@@ -2100,7 +2830,23 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) 24\nExplanation: With 8 equidistant points on a circle, there are $\\frac{8}{2} = 4$ pairs of diametrically opposite points, forming 4 diameters.\nBy Thales's theorem, an angle subtended by a diameter at any point on the circle is a right angle ($90^\\circ$).\nFor each of the 4 diameters, any of the remaining $8 - 2 = 6$ points on the circle can serve as the third vertex to form a distinct right-angled triangle.\nTotal right-angled triangles $= 4 \\times 6 = 24$.\nOptions (b), (c), and (d) are incorrect due to undercounting the diameters or available vertices.",
         "explanation_hindi": "Correct Answer: (a) 24\nExplanation: वृत्त पर स्थित 8 समान दूरी वाले बिंदुओं से कुल $\\frac{8}{2} = 4$ व्यास बनते हैं।\nथेल्स के प्रमेय के अनुसार, किसी व्यास द्वारा वृत्त की परिधि के किसी बिंदु पर बना कोण समकोण ($90^\\circ$) होता है।\nप्रत्येक व्यास के लिए, शेष बचे $8 - 2 = 6$ बिंदुओं में से किसी भी बिंदु को तीसरे शीर्ष के रूप में चुनकर एक समकोण त्रिभुज बनाया जा सकता है।\nअतः कुल समकोण त्रिभुजों की संख्या $= 4 \\times 6 = 24$ होगी।\nविकल्प (b), (c) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0031",
+                "role": "primary",
+                "angle": "counting triangles",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0023",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 57,
@@ -2138,7 +2884,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) Data is inadequate to draw any conclusion\nExplanation: Total work is given by $W = 30(24m + 12w)$, where $m$ and $w$ are the daily work efficiencies of a man and a woman respectively.\nWe need to find the number of days $D$ such that $D(12m + 24w) = W$, giving $D = 30 \\times \\frac{24m + 12w}{12m + 24w}$.\nBecause the relative efficiency ratio between a man and a woman ($m/w$) is not specified:\n- If $m = w$, $D = 30$ days.\n- If $m > w$, $24m + 12w > 12m + 24w \\implies D > 30$ days.\n- If $m < w$, $24m + 12w < 12m + 24w \\implies D < 30$ days.\nWithout additional data, no definitive conclusion can be drawn.\nOptions (a), (b), and (c) assume specific efficiency conditions not provided in the problem.",
         "explanation_hindi": "Correct Answer: (d) कोई निष्कर्ष निकालने के लिए आँकड़े अपर्याप्त हैं\nExplanation: कुल कार्य $= 30(24m + 12w)$ है, जहाँ $m$ और $w$ क्रमशः एक पुरुष और एक महिला की कार्यकुशलता हैं।\n12 पुरुषों और 24 महिलाओं द्वारा लिया गया समय $D = 30 \\times \\frac{24m + 12w}{12m + 24w}$ दिन होगा।\nचूँकि पुरुष और महिला की व्यक्तिगत या सापेक्ष कार्यकुशलता का अनुपात ज्ञात नहीं है:\n- यदि $m = w$ हो, तो $D = 30$ दिन।\n- यदि $m > w$ हो, तो $D > 30$ दिन।\n- यदि $m < w$ हो, तो $D < 30$ दिन।\nअतः किसी निश्चित निष्कर्ष तक पहुँचने के लिए आँकड़े अपर्याप्त हैं।\nविकल्प (a), (b) और (c) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0013",
+                "role": "primary",
+                "angle": "work rates",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 58,
@@ -2176,7 +2932,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) 0\nExplanation: Factoring the divisor 1261:\n$1261 = 13 \\times 97$, where both 13 and 97 are prime numbers.\nExamining the factors in the given product $P = 91 \\times 92 \\times 93 \\times 94 \\times 95 \\times 96 \\times 97 \\times 98 \\times 99$:\n1. $91 = 13 \\times 7$, so 13 divides $P$.\n2. The factor 97 is explicitly present in the product, so 97 divides $P$.\nBecause $\\gcd(13, 97) = 1$, the product is completely divisible by $13 \\times 97 = 1261$.\nTherefore, the remainder is 0.\nOptions (a), (b), and (c) are incorrect.",
         "explanation_hindi": "Correct Answer: (d) 0\nExplanation: भाजक 1261 का अभाज्य गुणनखंड करने पर:\n$1261 = 13 \\times 97$, जहाँ 13 और 97 दोनों अभाज्य संख्याएँ हैं।\nदी गई गुणनफल शृंखला $P = 91 \\times 92 \\times 93 \\times 94 \\times 95 \\times 96 \\times 97 \\times 98 \\times 99$ में:\n1. $91 = 13 \\times 7$ होने के कारण 13 इस गुणनफल को विभाजित करता है।\n2. संख्या 97 स्वयं इस गुणनफल का एक पद है, अतः 97 भी इसे विभाजित करता है।\nचूँकि 13 और 97 सह-अभाज्य हैं, अतः इनका गुणनफल $13 \\times 97 = 1261$ भी इस पूरी संख्या को पूर्णतः विभाजित करेगा।\nअतः शेषफल 0 प्राप्त होगा।\nविकल्प (a), (b) और (c) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0003",
+                "role": "primary",
+                "angle": "remainders",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 59,
@@ -2214,7 +2980,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) Both 1 and 2\nExplanation: Total area of the rectangular sheet $= 20 \\times 8 = 160\\text{ cm}²$.\nStatement 1 is correct: Cut two squares of size $8\\text{ cm} \\times 8\\text{ cm}$ from the sheet (total area $= 64 + 64 = 128\\text{ cm}²$). This leaves a remaining strip of dimensions $4\\text{ cm} \\times 8\\text{ cm}$, which can be cut into two squares of size $4\\text{ cm} \\times 4\\text{ cm}$ (area $= 16 + 16 = 32\\text{ cm}²$). Thus, the sheet is cut exactly into $2 + 2 = 4$ square sheets without waste.\nStatement 2 is correct: Divide the length of 20 cm into 5 equal segments of 4 cm, dividing the sheet into 5 smaller rectangles of size $4\\text{ cm} \\times 8\\text{ cm}$ (area $= 32\\text{ cm}²$ each). Cutting each along its diagonal yields 2 right-angled triangles of area $\\frac{1}{2} \\times 4 \\times 8 = 16\\text{ cm}²$. Thus, $5 \\times 2 = 10$ triangular sheets of equal area are formed.\nHence, both statements 1 and 2 are correct.",
         "explanation_hindi": "Correct Answer: (c) 1 और 2 दोनों\nExplanation: आयताकार चादर का कुल क्षेत्रफल $= 20 \\times 8 = 160\\text{ cm}^2$ है।\nकथन 1 सही है: चादर से $8\\text{ cm} \\times 8\\text{ cm}$ के 2 वर्ग काटे जा सकते हैं (क्षेत्रफल $= 64 + 64 = 128\\text{ cm}^2$)। इसके बाद $4\\text{ cm} \\times 8\\text{ cm}$ की एक पट्टी बचेगी, जिसे $4\\text{ cm} \\times 4\\text{ cm}$ के 2 वर्गों में काटा जा सकता है (क्षेत्रफल $= 16 + 16 = 32\\text{ cm}^2$)। इस प्रकार कुल ठीक $2 + 2 = 4$ वर्ग प्राप्त होते हैं।\nकथन 2 सही है: चादर की 20 cm लम्बाई को 4 cm के 5 बराबर भागों में बाँटकर $4\\text{ cm} \\times 8\\text{ cm}$ के 5 आयत बनाए जा सकते हैं। प्रत्येक आयत को विकर्ण से काटने पर समान क्षेत्रफल ($16\\text{ cm}^2$) वाले 2 समकोण त्रिभुज बनते हैं। इस प्रकार कुल $5 \\times 2 = 10$ समान क्षेत्रफल वाले त्रिभुज प्राप्त होते हैं।\nअतः कथन 1 और 2 दोनों सही हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0025",
+                "role": "primary",
+                "angle": "cutting shapes",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 60,
@@ -2251,7 +3027,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) $z < x < y$\nExplanation: From the first condition:\n$0.70x + y = 1.65y \\implies 0.70x = 0.65y \\implies y = \\frac{0.70}{0.65}x = \\frac{14}{13}x$.\nSince $\\frac{14}{13} > 1$, we have $y > x$ (or $x < y$).\nFrom the second condition:\n$0.60x + z = 1.65z \\implies 0.60x = 0.65z \\implies z = \\frac{0.60}{0.65}x = \\frac{12}{13}x$.\nSince $\\frac{12}{13} < 1$, we have $z < x$.\nCombining both inequalities:\n$z < x < y$.\nOptions (b), (c), and (d) are incorrect.",
         "explanation_hindi": "Correct Answer: (a) $z < x < y$\nExplanation: पहली शर्त के अनुसार:\n$0.70x + y = 1.65y \\implies 0.70x = 0.65y \\implies y = \\frac{0.70}{0.65}x = \\frac{14}{13}x$\nचूँकि $\\frac{14}{13} > 1$, अतः $y > x$ (या $x < y$)।\nदूसरी शर्त के अनुसार:\n$0.60x + z = 1.65z \\implies 0.60x = 0.65z \\implies z = \\frac{0.60}{0.65}x = \\frac{12}{13}x$\nचूँकि $\\frac{12}{13} < 1$, अतः $z < x$।\nदोनों को मिलाने पर:\n$z < x < y$ प्राप्त होता है।\nविकल्प (b), (c) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0008",
+                "role": "primary",
+                "angle": "percentages",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 61,
@@ -2289,7 +3075,23 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) There are people who fail to accumulate money for their needs.\nExplanation: The opening clause 'The majority of people who fail to accumulate money sufficient for their needs...' logically implies and presupposes the existence of people who fail to accumulate sufficient money.\nOption (a) is incorrect because the passage refers to the majority among those who fail, not that the majority of all people fail.\nOption (b) is incorrect as it makes an unsupported absolute claim about most people never failing.\nOption (d) is incorrect because the passage never suggests that accumulating money is unnecessary.",
         "explanation_hindi": "Correct Answer: (c) ऐसे लोग भी हैं जो अपनी जरूरतों के लिए धन संचित करने में असफल रह जाते हैं।\nExplanation: परिच्छेद का आरंभिक वाक्य 'अधिकांश लोग, जो अपनी जरूरतों के लिए पर्याप्त धन संचित करने में असफल रहते हैं...' तार्किक रूप से यह उपलक्षित करता है कि ऐसे लोग समाज में मौजूद हैं जो अपनी आवश्यकताओं के लिए पर्याप्त धन संचित करने में असफल होते हैं।\nविकल्प (a) गलत है क्योंकि परिच्छेद 'असफल रहने वाले लोगों में से अधिकांश' की बात करता है, न कि कुल जनसंख्या के अधिकांश लोगों की।\nविकल्प (b) गलत है क्योंकि यह एक निराधार दावा करता है।\nविकल्प (d) गलत है क्योंकि परिच्छेद धन संचय की आवश्यकता को नकारता नहीं है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "implication",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0020",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 62,
@@ -2327,7 +3129,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) People should not be influenced by the opinions of others.\nExplanation: The central argument throughout the passage is that being swayed by the opinions of others impairs independent decision-making and leads to failure in one's undertakings. Thus, people must avoid being influenced by others' opinions.\nOption (b) is incorrect because wealth accumulation is merely an introductory example, not the central message.\nOption (c) is incorrect because the passage warns against being influenced when making decisions, rather than forbidding the giving or receiving of advice.\nOption (d) is incorrect because rejecting opinions does not automatically guarantee success in every endeavor.",
         "explanation_hindi": "Correct Answer: (a) लोगों को दूसरों की राय से प्रभावित नहीं होना चाहिए।\nExplanation: परिच्छेद का मुख्य केंद्रीय विचार यह है कि दूसरों की राय से प्रभावित होकर निर्णय लेने वाले लोग अपने उपक्रमों में कभी सफल नहीं होते। अतः व्यक्ति को अपने निर्णय स्वयं लेने चाहिए और दूसरों की राय से प्रभावित नहीं होना चाहिए।\nविकल्प (b) गलत है क्योंकि धन संचय केवल एक परिचयात्मक उदाहरण है, मुख्य संदेश नहीं।\nविकल्प (c) गलत है क्योंकि लेखक राय देने या लेने पर पूर्ण प्रतिबंध लगाने की बात नहीं करता।\nविकल्प (d) गलत है क्योंकि यह एक अतिवादी दावा करता है कि राय न लेने से सफलता निश्चित हो जाएगी।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "main idea",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 63,
@@ -2365,7 +3177,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) Both 1 and 2\nExplanation: The passage states that social order is the basis of all other rights (meaning other rights can only exist and be exercised within a social order, validating Statement 2) and that this right does not come from nature but is founded on conventions, making conventions the ultimate source and foundation of rights (validating Statement 1).\nTherefore, both Statement 1 and Statement 2 are correct.",
         "explanation_hindi": "Correct Answer: (c) 1 और 2 दोनों\nExplanation: परिच्छेद के अनुसार सामाजिक व्यवस्था एक ऐसा अधिकार है जो अन्य सभी अधिकारों का आधार है (अर्थात मनुष्य के अधिकारों का प्रयोग सामाजिक व्यवस्था के अंतर्गत ही संभव है, कथन 2 सही है)। साथ ही, यह अधिकार प्रकृति से नहीं आता बल्कि परिपाटियों पर आधारित होता है, जिससे परिपाटियाँ इन अधिकारों का आधार/स्रोत बनती हैं (कथन 1 सही है)।\nअतः कथन 1 और 2 दोनों सही हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "detail",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 64,
@@ -2402,7 +3224,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) 15000\nExplanation: Let the total number of voters in the voters list be $V$.\nVotes cast $= 80\\% \\text{ of } V = 0.80V$.\nX secured $56\\%$ of the votes cast, which means Y received $100\\% - 56\\% = 44\\%$ of the votes cast.\nWinning margin $= 56\\% - 44\\% = 12\\%$ of the votes cast.\nGiven that the margin is 1440 votes:\n$0.12 \\times (0.80V) = 1440$\n$0.096V = 1440 \\implies V = \\frac{1440}{0.096} = 15000$.\nHence, the total number of voters in the list is 15000.\nOptions (b), (c), and (d) are incorrect due to miscalculating the percentage of total registered voters.",
         "explanation_hindi": "Correct Answer: (a) 15000\nExplanation: मान लीजिए मतदाता सूची में मतदाताओं की कुल संख्या $V$ है।\nडाले गए कुल मत $= V$ का $80\\% = 0.80V$।\nX को डाले गए मतों का $56\\%$ मिला, अतः Y को $100\\% - 56\\% = 44\\%$ मत मिले।\nजीत का अंतर $= 56\\% - 44\\% = 12\\%$ (डाले गए मतों का)।\nप्रश्नानुसार:\n$0.12 \\times 0.80V = 1440$\n$0.096V = 1440 \\implies V = \\frac{1440}{0.096} = 15000$।\nअतः मतदाता सूची में कुल 15000 मतदाता हैं।\nविकल्प (b), (c) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0008",
+                "role": "primary",
+                "angle": "election percentages",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 65,
@@ -2440,7 +3272,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) 1083\nExplanation: Any number that leaves a remainder of 3 when divided by 6, 9, 12, 15, 18 is of the form $k \\times \\text{LCM}(6, 9, 12, 15, 18) + 3$.\nFinding the LCM:\n$6 = 2 \\times 3$\n$9 = 3²$\n$12 = 2² \\times 3$\n$15 = 3 \\times 5$\n$18 = 2 \\times 3²$\n$\\text{LCM}(6, 9, 12, 15, 18) = 2² \\times 3² \\times 5 = 4 \\times 9 \\times 5 = 180$.\nWe need the smallest multiple of 180 such that $180k + 3 > 1000$:\nFor $k = 5$: $180 \\times 5 = 900 < 1000$.\nFor $k = 6$: $180 \\times 6 = 1080 > 1000$.\nAdding the remainder of 3 gives: $1080 + 3 = 1083$.\nOptions (a), (b), and (d) do not leave a remainder of 3 upon division by 180.",
         "explanation_hindi": "Correct Answer: (c) 1083\nExplanation: 6, 9, 12, 15, 18 से भाग देने पर 3 शेषफल छोड़ने वाली संख्या $k \\times \\text{LCM}(6, 9, 12, 15, 18) + 3$ के रूप में होगी।\nलघुतम समापवर्त्य (LCM) ज्ञात करने पर:\n$\\text{LCM}(6, 9, 12, 15, 18) = 180$।\n1000 से बड़ा 180 का सबसे छोटा गुणज ज्ञात करते हैं:\n$180 \\times 5 = 900$\n$180 \\times 6 = 1080$ (1000 से बड़ा सबसे छोटा गुणज)।\nशेषफल 3 जोड़ने पर: $1080 + 3 = 1083$।\nअतः अभीष्ट लघुतम संख्या 1083 है।\nविकल्प (a), (b) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0004",
+                "role": "primary",
+                "angle": "LCM remainder",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 66,
@@ -2477,7 +3319,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) 9\nExplanation: Let $p = 10a + b$ and $q = 10b + a$, where $a$ and $b$ are non-zero digits.\nTheir product is $p \\times q = 2430$.\nSince the product ends in 0, the product of units digits $a \\times b$ must end in 0. Since $a, b \\in \\{1, \\dots, 9\\}$, one of the digits must be 5 and the other must be an even digit.\nLet one digit be 5. Then one number is $50 + d$ and the other is $10d + 5$.\nTesting possible even values for $d$:\n- If $d = 4$: The numbers are 45 and 54.\nCheck product: $45 \\times 54 = 2430$, which matches perfectly.\nThe difference between $p$ and $q$ is $|54 - 45| = 9$.\nOptions (a), (b), and (c) are incorrect.",
         "explanation_hindi": "Correct Answer: (d) 9\nExplanation: मान लीजिए $p = 10a + b$ तथा $q = 10b + a$, जहाँ $a$ और $b$ शून्येतर अंक हैं।\nउनका गुणनफल $p \\times q = 2430$ है।\nचूँकि गुणनफल के अंत में 0 है, अतः इकाई के अंकों का गुणनफल $a \\times b$ भी 0 पर समाप्त होना चाहिए। इसके लिए एक अंक 5 और दूसरा कोई सम अंक होना आवश्यक है।\nयदि एक अंक 5 हो, तो संख्याएँ $50 + d$ और $10d + 5$ होंगी।\n$d = 4$ रखने पर संख्याएँ 45 और 54 प्राप्त होती हैं।\nगुणनफल की जाँच: $45 \\times 54 = 2430$।\nअतः $p$ और $q$ के बीच का अंतर $= |54 - 45| = 9$ है।\nविकल्प (a), (b) और (c) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0003",
+                "role": "primary",
+                "angle": "reversed digits",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 67,
@@ -2515,7 +3367,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) 1, 2 and 3\nExplanation: Let us evaluate each statement with valid examples:\n1. Statement 1: Let prime $p = 3$ and composite $q = 9$. Then $p \\times q = 3 \\times 9 = 27$, which is an odd number. Hence, Statement 1 is correct.\n2. Statement 2: Let composite $q = 4$ and prime $p = 2$. Then $q/p = 4/2 = 2$, which is a prime number (or $q = 9, p = 3 \\implies q/p = 3$). Hence, Statement 2 is correct.\n3. Statement 3: Let prime $p = 3$ and composite $q = 4$. Then $p + q = 3 + 4 = 7$, which is a prime number (or $p = 2, q = 9 \\implies 11$). Hence, Statement 3 is correct.\nBecause all three statements are possible, option (d) is correct.",
         "explanation_hindi": "Correct Answer: (d) 1, 2 और 3\nExplanation: प्रत्येक कथन की उपयुक्त उदाहरणों से जाँच करने पर:\n1. कथन 1: मान लीजिए अभाज्य संख्या $p = 3$ और भाज्य संख्या $q = 9$ है। तब $p \\times q = 3 \\times 9 = 27$ (विषम संख्या)। अतः कथन 1 सही है।\n2. कथन 2: मान लीजिए भाज्य संख्या $q = 4$ और अभाज्य संख्या $p = 2$ है। तब $q/p = 4/2 = 2$ (अभाज्य संख्या)। अतः कथन 2 सही है।\n3. कथन 3: मान लीजिए अभाज्य संख्या $p = 3$ और भाज्य संख्या $q = 4$ है। तब $p + q = 3 + 4 = 7$ (अभाज्य संख्या)। अतः कथन 3 सही है।\nचूँकि तीनों कथन सत्य हो सकते हैं, अतः विकल्प (d) सही उत्तर है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0003",
+                "role": "primary",
+                "angle": "primes",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 68,
@@ -2552,7 +3414,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) Both 1 and 2\nExplanation: Let us verify both statements:\n1. Statement 1: At 3:00, the minute hand is 15 minute-spaces behind the hour hand. The relative speed of the minute hand over the hour hand is $\\frac{11}{12}$ spaces per minute. The hands coincide after $\\frac{15}{11/12} = \\frac{180}{11} = 16\\frac{4}{11}\\text{ minutes}$. Since $16 < 16\\frac{4}{11} < 17$, they coincide between 3:16 p.m. and 3:17 p.m. Hence, Statement 1 is correct.\n2. Statement 2: The second hand completes a full $360^\\circ$ circle every minute, sweeping through every position from 0 to 60 seconds. The minute hand is positioned between the 58th and 59th minute marks during the interval from 4:58 p.m. to 4:59 p.m. The second hand sweeps across the 58th minute mark within this minute interval, overtaking the minute hand exactly once. Hence, Statement 2 is correct.\nTherefore, both Statement 1 and Statement 2 are correct.",
         "explanation_hindi": "Correct Answer: (c) 1 और 2 दोनों\nExplanation: दोनों कथनों का सत्यापन करने पर:\n1. कथन 1: अपराह्न 3:00 बजे मिनट की सूई घंटे की सूई से 15 मिनट की दूरी पीछे होती है। दोनों सूइयों की सापेक्ष चाल से मिलने का समय $= \\frac{15}{11/12} = \\frac{180}{11} = 16\\frac{4}{11}$ मिनट होगा। यह समय ठीक 3:16 और 3:17 के बीच पड़ता है। अतः कथन 1 सही है।\n2. कथन 2: सेकण्ड की सूई प्रत्येक एक मिनट में डायल का पूरा चक्कर ($360^\\circ$) लगाती है। 4:58 और 4:59 के बीच मिनट की सूई 58वें और 59वें मिनट के निशान के बीच होती है। इस 1 मिनट के दौरान सेकण्ड की सूई उस निशान को पार करते हुए मिनट की सूई के ऊपर से एक बार अवश्य गुजरती है। अतः कथन 2 सही है।\nअतः कथन 1 और 2 दोनों सही हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0008",
+                "role": "primary",
+                "angle": "clocks",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 69,
@@ -2589,7 +3461,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) $m = n$\nExplanation: Track the contents step by step:\n- Initially: X has 100 ml milk; Y has 100 ml water.\n- Step 1: Transfer 20 ml milk from X to Y.\n  - X now contains 80 ml milk.\n  - Y now contains 100 ml water and 20 ml milk (Total $= 120\\text{ ml}$). Ratio in Y $= 5 \\text{ parts water} : 1 \\text{ part milk}$.\n- Step 2: Transfer 20 ml of the mixture from Y back to X.\n  - Amount of milk in 20 ml mixture $= 20 \\times \\frac{1}{6} = \\frac{10}{3}\\text{ ml}$.\n  - Amount of water in 20 ml mixture $= 20 \\times \\frac{5}{6} = \\frac{50}{3}\\text{ ml}$.\n- Final contents in X (Total $= 100\\text{ ml}$):\n  - Milk in X $= 80 + \\frac{10}{3} = \\frac{250}{3}\\text{ ml}$.\n  - Proportion of milk in X ($m$) $= \\frac{250/3}{100} = \\frac{5}{6}$.\n- Final contents in Y (Total $= 100\\text{ ml}$):\n  - Water in Y $= 100 - \\frac{50}{3} = \\frac{250}{3}\\text{ ml}$.\n  - Proportion of water in Y ($n$) $= \\frac{250/3}{100} = \\frac{5}{6}$.\nTherefore, $m = n$.\nOptions (b), (c), and (d) are incorrect.",
         "explanation_hindi": "Correct Answer: (a) $m = n$\nExplanation: चरणबद्ध गणना करने पर:\n- प्रारंभ में: X में 100 ml दूध; Y में 100 ml पानी है।\n- चरण 1: X से 20 ml दूध Y में डालने पर:\n  - X में 80 ml दूध बचा।\n  - Y में 100 ml पानी + 20 ml दूध $= 120\\text{ ml}$ मिश्रण बना। इसमें पानी और दूध का अनुपात $5 : 1$ है।\n- चरण 2: Y से 20 ml मिश्रण वापस X में डालने पर:\n  - 20 ml में दूध की मात्रा $= 20 \\times \\frac{1}{6} = \\frac{10}{3}\\text{ ml}$।\n  - 20 ml में पानी की मात्रा $= 20 \\times \\frac{5}{6} = \\frac{50}{3}\\text{ ml}$।\n- X में अंतिम स्थिति (कुल आयतन $= 100\\text{ ml}$):\n  - X में दूध $= 80 + \\frac{10}{3} = \\frac{250}{3}\\text{ ml}$। अतः दूध का अनुपात $m = \\frac{250/3}{100} = \\frac{5}{6}$।\n- Y में अंतिम स्थिति (कुल आयतन $= 100\\text{ ml}$):\n  - Y में शेष पानी $= 100 - \\frac{50}{3} = \\frac{250}{3}\\text{ ml}$। अतः पानी का अनुपात $n = \\frac{250/3}{100} = \\frac{5}{6}$।\nअतः $m = n$।\nविकल्प (b), (c) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0015",
+                "role": "primary",
+                "angle": "mixtures",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 70,
@@ -2627,7 +3509,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) $\\frac{250}{9}$\nExplanation: The total angle in a pie chart is $360^\\circ$.\nSum of angles for items B, C, D, and E:\n$90^\\circ + 50^\\circ + 45^\\circ + 75^\\circ = 260^\\circ$.\nTherefore, the central angle corresponding to item A is:\n$360^\\circ - 260^\\circ = 100^\\circ$.\nPercentage of expenditure on item A is:\n$\\frac{100^\\circ}{360^\\circ} \\times 100 = \\frac{10}{36} \\times 100 = \\frac{5}{18} \\times 100 = \\frac{500}{18} = \\frac{250}{9}\\%$.\nOptions (a), (b), and (c) are incorrect.",
         "explanation_hindi": "Correct Answer: (d) $\\frac{250}{9}$\nExplanation: किसी वृत्तारेख का कुल केंद्रीय कोण $360^\\circ$ होता है।\nमद B, C, D और E के कोणों का योग:\n$90^\\circ + 50^\\circ + 45^\\circ + 75^\\circ = 260^\\circ$।\nअतः मद A का संगत केंद्रीय कोण:\n$360^\\circ - 260^\\circ = 100^\\circ$।\nमद A पर व्यय का प्रतिशत:\n$\\frac{100^\\circ}{360^\\circ} \\times 100 = \\frac{5}{18} \\times 100 = \\frac{250}{9}\\%$।\nविकल्प (a), (b) और (c) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0040",
+                "role": "primary",
+                "angle": "pie chart",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 71,
@@ -2665,7 +3557,23 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) it is never without some value\nExplanation: The author directly states: 'Scientific research is probably never completely valueless.' Saying that it is never completely valueless means it always retains at least some value, making option (c) a direct reflection of the author's stance.\nOptions (a), (b), and (d) distort the author's nuanced assertion by introducing extreme terms like 'never very valuable' or 'always very valuable'.",
         "explanation_hindi": "Correct Answer: (c) यह कभी भी कुछ-न-कुछ मूल्य के बिना नहीं होता\nExplanation: परिच्छेद में लेखक स्पष्ट रूप से कहता है कि 'वैज्ञानिक अनुसंधान संभवतः कभी भी पूरी तरह मूल्यहीन नहीं होता।' पूरी तरह मूल्यहीन न होने का सीधा अर्थ यह है कि इसमें सदैव कुछ-न-कुछ मूल्य अवश्य निहित होता है।\nविकल्प (a), (b) और (d) गलत हैं क्योंकि वे लेखक के इस कथन को अतिवादी स्वरूप देते हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "assumption",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 72,
@@ -2703,7 +3611,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) any research result can be of value to an intelligent investigator\nExplanation: The text states: 'there is always a chance that the results may be of value to the investigator of talent, who can use the facts collected for him by uninspired but industrious researchers as the basis of some fruitful generalization.' The phrase 'there is always a chance' expresses possibility ('can be of value') for any research result.\nOption (a) is incorrect because it is unnecessarily pessimistic.\nOptions (b) and (d) are incorrect because they convert a possibility ('always a chance') into an absolute certainty ('always valuable' or 'must always be').",
         "explanation_hindi": "Correct Answer: (c) किसी प्रबुद्ध अन्वेषक के लिए कोई भी अनुसंधान परिणाम महत्त्व का हो सकता है\nExplanation: परिच्छेद में कहा गया है कि 'एक ऐसा मौका हमेशा ही रहता है कि प्रतिभा के अन्वेषक के लिए उसके परिणाम महत्त्व के हों'। यहाँ 'हमेशा एक मौका रहना' संभावना (महत्त्व का हो सकता है) को दर्शाता है।\nविकल्प (a) गलत है क्योंकि यह नकारात्मक धारणा प्रस्तुत करता है।\nविकल्प (b) और (d) गलत हैं क्योंकि वे संभावना को अनिवार्यता ('हमेशा ही महत्त्व का होता है' या 'होना ही चाहिए') में बदल देते हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "detail",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 73,
@@ -2741,7 +3659,29 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) Buffer stocking of water through dams and recharging aquifers\nExplanation: Passage-2 emphasizes that the primary challenge is the temporal mismatch in precipitation (75% of rainfall received in 120 days, and scarce water during the remaining 245 days). Regulating and managing consumption throughout the year directly requires storing excess monsoon water via surface reservoirs (dams) and underground replenishment (aquifer recharge) to create a dependable buffer stock.\nOption (a) is practically unviable and ecologically unsound on a nationwide scale.\nOption (b) does not address the foundational need to regulate year-round water availability for all sectors.\nOption (c) deals primarily with spatial distribution rather than solving the temporal seasonality of precipitation.",
         "explanation_hindi": "Correct Answer: (d) बाँधों और जलभरों के जरिए जल का सुरक्षित भण्डार (बफर) रखना\nExplanation: परिच्छेद-2 में भारत में जल की उपलब्धता की मौसमी विषमता (120 दिनों में 75% वर्षा तथा शेष 245 दिनों में जल का अभाव) को रेखांकित किया गया है। वर्ष भर जल उपभोग को संतुलित करने के लिए मानसून के अधिशेष जल को बाँधों (सतही भंडारण) और भूजल जलभरों के पुनर्भरण (भूगर्भीय भंडारण) द्वारा बफर स्टॉक के रूप में संचित करना सबसे तर्कसंगत, व्यावहारिक व टिकाऊ उपाय है।\nविकल्प (a) पूरे देश में कंक्रीट की टंकियाँ बनाना व्यावहारिक नहीं है।\nविकल्प (b) बुनियादी जल भंडारण की समस्या का समाधान नहीं करता।\nविकल्प (c) स्थानिक विषमता से संबंधित है, मौसमी विषमता के दीर्घकालिक भंडारण से नहीं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "solution",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0021",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0032",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 74,
@@ -2779,7 +3719,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: (b) 6\nExplanation: The given expression is $15!$. To find the maximum value of $m$, we determine the highest power of the prime number 3 that divides $15!$ using Legendre's formula:\n$E_3(15!) = \\left\\lfloor \\frac{15}{3} \\right\\rfloor + \\left\\lfloor \\frac{15}{3²} \\right\\rfloor = \\left\\lfloor \\frac{15}{3} \\right\\rfloor + \\left\\lfloor \\frac{15}{9} \\right\\rfloor = 5 + 1 = 6$.\n(Alternatively, counting multiples of 3 in $15!$: 3 contributes one, 6 contributes one, 9 contributes two, 12 contributes one, and 15 contributes one; total $= 1 + 1 + 2 + 1 + 1 = 6$).\nTherefore, the maximum value of $m$ is 6.\nOptions (a), (c), and (d) are incorrect.",
         "explanation_hindi": "Correct Answer: (b) 6\nExplanation: दिया गया व्यंजक $15!$ है। $m$ का महत्तम मान ज्ञात करने के लिए लेजेंड्रे के सूत्र (Legendre's Formula) द्वारा $15!$ में अभाज्य संख्या 3 की उच्चतम घात ज्ञात करते हैं:\n$E_3(15!) = \\left\\lfloor \\frac{15}{3} \\right\\rfloor + \\left\\lfloor \\frac{15}{9} \\right\\rfloor = 5 + 1 = 6$।\n(अथवा 3 के गुणजों में गणना करने पर: 3 में एक 3, 6 में एक 3, 9 में दो 3, 12 में एक 3 और 15 में एक 3; कुल $= 1 + 1 + 2 + 1 + 1 = 6$)।\nअतः $m$ का महत्तम मान 6 है।\nविकल्प (a), (c) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0003",
+                "role": "primary",
+                "angle": "power of a prime in a factorial",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 75,
@@ -2816,7 +3766,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: (b) 252\nExplanation: The general term of the sequence is given by $T_n = n³ + n² = n²(n + 1)$:\n- $n = 1: 1³ + 1² = 1 + 1 = 2$\n- $n = 2: 2³ + 2² = 8 + 4 = 12$\n- $n = 3: 3³ + 3² = 27 + 9 = 36$\n- $n = 4: 4³ + 4² = 64 + 16 = 80$\n- $n = 5: 5³ + 5² = 125 + 25 = 150$\n- $n = 6: 6³ + 6² = 216 + 36 = 252$.\nHence, $X = 252$.\nOptions (a), (c), and (d) are incorrect.",
         "explanation_hindi": "Correct Answer: (b) 252\nExplanation: इस अनुक्रम का व्यापक पद $T_n = n^3 + n^2 = n^2(n + 1)$ है:\n- $n = 1: 1^3 + 1^2 = 1 + 1 = 2$\n- $n = 2: 2^3 + 2^2 = 8 + 4 = 12$\n- $n = 3: 3^3 + 3^2 = 27 + 9 = 36$\n- $n = 4: 4^3 + 4^2 = 64 + 16 = 80$\n- $n = 5: 5^3 + 5^2 = 125 + 25 = 150$\n- $n = 6: 6^3 + 6^2 = 216 + 36 = 252$।\nअतः $X$ का मान 252 है।\nविकल्प (a), (c) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0036",
+                "role": "primary",
+                "angle": "missing number",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 76,
@@ -2853,7 +3813,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) 945\nExplanation: Each password must consist of exactly 3 characters in the fixed positional order: [Vowel] [Non-zero Digit] [Consonant].\n1. Number of choices for the first character (Vowel) $= 5$ (A, E, I, O, U).\n2. Number of choices for the middle character (Non-zero Digit) $= 9$ (1, 2, 3, 4, 5, 6, 7, 8, 9).\n3. Number of choices for the last character (Consonant) $= 26 - 5 = 21$.\nBy the fundamental counting principle, total number of passwords $= 5 \\times 9 \\times 21 = 945$.\nOptions (a), (b), and (d) are incorrect.",
         "explanation_hindi": "Correct Answer: (c) 945\nExplanation: प्रत्येक पासवर्ड 3 वर्णों से बनेगा जिसका निश्चित क्रम होगा: [स्वर] [शून्येतर अंक] [व्यंजन]।\n1. पहले स्थान (स्वर) के लिए कुल विकल्प $= 5$ (A, E, I, O, U)।\n2. मध्य स्थान (शून्येतर अंक) के लिए कुल विकल्प $= 9$ (1 से 9 तक)।\n3. अंतिम स्थान (व्यंजन) के लिए कुल विकल्प $= 26 - 5 = 21$।\nगणना के मूलभूत सिद्धांत से कुल पासवर्डों की संख्या $= 5 \\times 9 \\times 21 = 945$ होगी।\nविकल्प (a), (b) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0031",
+                "role": "primary",
+                "angle": "passwords",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 77,
@@ -2891,7 +3861,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: (d) 81\nExplanation: The 9 cups are placed in a $3 \\times 3$ grid. An arrangement is uniquely determined by selecting 3 of the 9 positions for the tea cups (the remaining 6 positions will hold coffee cups).\nTotal ways to place the 3 tea cups in the 9 positions $= \\binom{9}{3} = \\frac{9 \\times 8 \\times 7}{3 \\times 2 \\times 1} = 84$.\nA row contains NO coffee cup if and only if all 3 cups in that row are tea cups.\nSince there are only 3 tea cups in total, at most one row can consist entirely of tea cups. There are 3 rows, so there are exactly 3 unfavorable arrangements:\n- Row 1 filled with tea cups (1 way)\n- Row 2 filled with tea cups (1 way)\n- Row 3 filled with tea cups (1 way)\nNumber of valid arrangements where every row has at least one coffee cup $= 84 - 3 = 81$.\nOptions (a), (b), and (c) are incorrect.",
         "explanation_hindi": "Correct Answer: (d) 81\nExplanation: 9 प्यालों को $3 \\times 3$ की ग्रिड में रखा गया है। 9 स्थानों में से 3 चाय के प्यालों के लिए स्थान चुनते ही शेष 6 स्थानों पर स्वतः कॉफी के प्याले आ जाएँगे।\n9 स्थानों में 3 चाय के प्याले रखने के कुल तरीके $= \\binom{9}{3} = \\frac{9 \\times 8 \\times 7}{3 \\times 2 \\times 1} = 84$।\nकिसी पंक्ति में एक भी कॉफी का प्याला न होने की स्थिति तभी संभव है जब उस पूरी पंक्ति में केवल चाय के 3 प्याले हों।\nचूँकि चाय के कुल 3 ही प्याले हैं, अतः ऐसी केवल 3 प्रतिकूल स्थितियाँ हो सकती हैं:\n- केवल पंक्ति 1 में तीनों चाय के प्याले हों (1 तरीका)\n- केवल पंक्ति 2 में तीनों चाय के प्याले हों (1 तरीका)\n- केवल पंक्ति 3 में तीनों चाय के प्याले हों (1 तरीका)\nअतः प्रत्येक पंक्ति में कम-से-कम एक कॉफी का प्याला होने के तरीके $= 84 - 3 = 81$।\nविकल्प (a), (b) और (c) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0031",
+                "role": "primary",
+                "angle": "arrangements",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 78,
@@ -2929,7 +3909,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) Only three\nExplanation: Let the three consecutive integers be $x - 1, x, x + 1$.\nTheir sum is: $(x - 1) + x + (x + 1) = 3x$.\nTheir product is: $(x - 1)(x)(x + 1) = x(x² - 1) = x³ - x$.\nSetting the sum equal to the product:\n$3x = x³ - x \\implies x³ - 4x = 0 \\implies x(x² - 4) = 0 \\implies x(x - 2)(x + 2) = 0$.\nThis gives three distinct integer values for $x$:\n1. $x = 0 \\implies$ integers are $\\{-1, 0, 1\\}$ (Sum $= 0$, Product $= 0$)\n2. $x = 2 \\implies$ integers are $\\{1, 2, 3\\}$ (Sum $= 6$, Product $= 6$)\n3. $x = -2 \\implies$ integers are $\\{-3, -2, -1\\}$ (Sum $= -6$, Product $= -6$).\nTherefore, there are exactly three such possibilities.\nOptions (a), (b), and (d) are incorrect.",
         "explanation_hindi": "Correct Answer: (c) केवल तीन\nExplanation: मान लीजिए तीन क्रमागत पूर्णांक $x - 1, x, x + 1$ हैं।\nउनका योग $= (x - 1) + x + (x + 1) = 3x$।\nउनका गुणनफल $= (x - 1)(x)(x + 1) = x(x^2 - 1)$।\nप्रश्नानुसार:\n$3x = x(x^2 - 1) \\implies x^3 - 4x = 0 \\implies x(x - 2)(x + 2) = 0$।\nइससे $x$ के तीन पूर्णांक मान प्राप्त होते हैं:\n1. $x = 0 \\implies$ पूर्णांक $\\{-1, 0, 1\\}$ हैं (योग $= 0$, गुणनफल $= 0$)\n2. $x = 2 \\implies$ पूर्णांक $\\{1, 2, 3\\}$ हैं (योग $= 6$, गुणनफल $= 6$)\n3. $x = -2 \\implies$ पूर्णांक $\\{-3, -2, -1\\}$ हैं (योग $= -6$, गुणनफल $= -6$)।\nअतः ऐसी कुल तीन संभावनाएँ हैं।\nविकल्प (a), (b) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0017",
+                "role": "primary",
+                "angle": "equations",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 79,
@@ -2966,7 +3956,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: (a) 72\nExplanation: The non-zero digits are $\\{1, 2, 3, 4, 5, 6, 7, 8, 9\\}$ (total of 9 digits).\n1. Digit $X$ can be chosen from any of the 9 non-zero digits (9 choices).\n2. Digit $Y$ must be a non-zero digit distinct from $X$, leaving $9 - 1 = 8$ choices.\nTotal number of such numbers $= 9 \\times 8 = 72$.\nOption (b) is incorrect because $9 \\times 9 = 81$ includes cases where $X = Y$.\nOptions (c) and (d) are incorrect because they include the digit zero.",
         "explanation_hindi": "Correct Answer: (a) 72\nExplanation: शून्येतर अंक $\\{1, 2, 3, 4, 5, 6, 7, 8, 9\\}$ होते हैं (कुल 9 अंक)।\n1. $X$ के लिए 9 शून्येतर अंकों में से कोई भी चुना जा सकता है (9 विकल्प)।\n2. $Y$ के लिए $X$ से भिन्न शेष 8 शून्येतर अंकों में से कोई एक चुना जा सकता है (8 विकल्प)।\nअतः कुल संख्याओं की संख्या $= 9 \\times 8 = 72$ होगी।\nविकल्प (b) गलत है क्योंकि $9 \\times 9 = 81$ में $X = Y$ वाली स्थितियाँ भी शामिल हो जाती हैं।\nविकल्प (c) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0031",
+                "role": "primary",
+                "angle": "counting",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 80,
@@ -3004,6 +4004,16 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: (c) 41 kg\nExplanation: Total weight of A, B, and C: $A + B + C = 3 \\times 40 = 120\\text{ kg}$.\nTotal weight of B, D, and E: $B + D + E = 3 \\times 42 = 126\\text{ kg}$.\nAdding the two equations together:\n$(A + B + C) + (B + D + E) = 120 + 126 = 246\\text{ kg}$.\n$A + B + C + D + E + B = 246\\text{ kg}$.\nSince the weight of F is given to be equal to B ($F = B$), we substitute $F$ for the second $B$:\n$A + B + C + D + E + F = 246\\text{ kg}$.\nThe average weight of the six persons A, B, C, D, E, and F is:\n$\\text{Average} = \\frac{A + B + C + D + E + F}{6} = \\frac{246}{6} = 41\\text{ kg}$.\nOptions (a), (b), and (d) are incorrect.",
         "explanation_hindi": "Correct Answer: (c) 41 kg\nExplanation: A, B और C का कुल भार: $A + B + C = 3 \\times 40 = 120\\text{ kg}$।\nB, D और E का कुल भार: $B + D + E = 3 \\times 42 = 126\\text{ kg}$।\nदोनों समीकरणों को जोड़ने पर:\n$(A + B + C) + (B + D + E) = 120 + 126 = 246\\text{ kg}$।\n$A + B + C + D + E + B = 246\\text{ kg}$।\nचूँकि F का भार B के भार के बराबर है ($F = B$), अतः दूसरे B के स्थान पर F रखने पर:\n$A + B + C + D + E + F = 246\\text{ kg}$।\nअतः छहों व्यक्तियों A, B, C, D, E और F का औसत भार:\n$\\text{औसत} = \\frac{246}{6} = 41\\text{ kg}$।\nविकल्प (a), (b) और (d) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0010",
+                "role": "primary",
+                "angle": "averages",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     }
 ]

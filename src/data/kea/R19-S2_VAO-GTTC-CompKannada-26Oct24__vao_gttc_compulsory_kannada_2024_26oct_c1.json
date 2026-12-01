@@ -33,7 +33,23 @@
     "option_4_kannada": "ಹೇಳಿಕೆ 1 ಮತ್ತು ಹೇಳಿಕೆ 2 ತಪ್ಪು",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Statement 1 is wrong\n\nExplanation: Statement 1 is wrong because 'Garbhagudi' is not a Karanth novel (Chomanadudi, Alida Mele and Bettada Jeeva are). Statement 2 is correct: 'Huchchu Manassina Hattu Mukhagalu' is Karanth's autobiography. Statement 3 is correct: 'Baala Prapancha' is his children's encyclopedia.\n\nOptions 2, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಹೇಳಿಕೆ 1 ತಪ್ಪು\n\nವಿವರಣೆ: 'ಗರ್ಭಗುಡಿ' ಕಾರಂತರ ಕಾದಂಬರಿಯಲ್ಲವಾದ್ದರಿಂದ ಹೇಳಿಕೆ 1 ತಪ್ಪು; 'ಹುಚ್ಚು ಮನಸ್ಸಿನ ಹತ್ತು ಮುಖಗಳು' ಆತ್ಮಕಥೆ ಮತ್ತು 'ಬಾಲ ಪ್ರಪಂಚ' ಮಕ್ಕಳ ವಿಶ್ವಕೋಶ – ಸರಿ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಹೇಳಿಕೆ 1 ತಪ್ಪು\n\nವಿವರಣೆ: 'ಗರ್ಭಗುಡಿ' ಕಾರಂತರ ಕಾದಂಬರಿಯಲ್ಲವಾದ್ದರಿಂದ ಹೇಳಿಕೆ 1 ತಪ್ಪು; 'ಹುಚ್ಚು ಮನಸ್ಸಿನ ಹತ್ತು ಮುಖಗಳು' ಆತ್ಮಕಥೆ ಮತ್ತು 'ಬಾಲ ಪ್ರಪಂಚ' ಮಕ್ಕಳ ವಿಶ್ವಕೋಶ – ಸರಿ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 2,
@@ -69,7 +85,23 @@
     "option_4_kannada": "ಜನ್ನ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Ranna\n\nExplanation: Ranna proudly called himself the one who broke open the seal of Saraswati's treasury ('Sarasvatiya bhandaarada mudreyonnodeda'), one of his many titles along with 'Kavichakravarti' and 'Ubhayakavi'.\n\nOptions 1, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ರನ್ನ\n\nವಿವರಣೆ: ರನ್ನನು ತನ್ನನ್ನು 'ಸರಸ್ವತಿಯ ಭಂಡಾರದ ಮುದ್ರೆಯನ್ನೊಡೆದ' ಕವಿ ಎಂದು ಹೇಳಿಕೊಂಡಿದ್ದಾನೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ರನ್ನ\n\nವಿವರಣೆ: ರನ್ನನು ತನ್ನನ್ನು 'ಸರಸ್ವತಿಯ ಭಂಡಾರದ ಮುದ್ರೆಯನ್ನೊಡೆದ' ಕವಿ ಎಂದು ಹೇಳಿಕೊಂಡಿದ್ದಾನೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0023",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 3,
@@ -104,7 +136,17 @@
     "option_4_kannada": "ತದ್ಧಿತ ಪ್ರತ್ಯಯಗಳು",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Vibhakti pratyayas (case suffixes)\n\nExplanation: 'Mamminkeyadadol' is the traditional mnemonic (from Old Kannada grammar) for the seven case suffixes: m, am, im, ke, attam, a, ol.\n\nOptions 1, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯಗಳು\n\nವಿವರಣೆ: 'ಮಮಿಂಕೆಯದದೊಳ್' – ಹಳಗನ್ನಡದ ಏಳು ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯಗಳ (ಮ್, ಅಮ್, ಇಂ, ಕೆ, ಅತ್ತಣಿಂ, ಅ, ಒಳ್) ಸೂತ್ರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯಗಳು\n\nವಿವರಣೆ: 'ಮಮಿಂಕೆಯದದೊಳ್' – ಹಳಗನ್ನಡದ ಏಳು ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯಗಳ (ಮ್, ಅಮ್, ಇಂ, ಕೆ, ಅತ್ತಣಿಂ, ಅ, ಒಳ್) ಸೂತ್ರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 4,
@@ -139,7 +181,23 @@
     "option_4_kannada": "ಶ್ರೀಪಾದರಾಜ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Kanakadasa\n\nExplanation: 'Nee maayeyolago ninnolu maayeyo' is a famous philosophical kirtane by Kanakadasa.\n\nOptions 2, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಕನಕದಾಸ\n\nವಿವರಣೆ: 'ನೀ ಮಾಯೆಯೊಳಗೊ ನಿನ್ನೊಳು ಮಾಯೆಯೊ' – ಕನಕದಾಸರ ಪ್ರಸಿದ್ಧ ಕೀರ್ತನೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಕನಕದಾಸ\n\nವಿವರಣೆ: 'ನೀ ಮಾಯೆಯೊಳಗೊ ನಿನ್ನೊಳು ಮಾಯೆಯೊ' – ಕನಕದಾಸರ ಪ್ರಸಿದ್ಧ ಕೀರ್ತನೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0197",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 5,
@@ -175,7 +233,23 @@
     "option_4_kannada": "a - v, b - iv, c - i, d - iii",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a-v, b-iv, c-i, d-iii\n\nExplanation: Honnamma's 'Hadibadeya Dharma' is in saangatya metre; Singararya's 'Mitravindaa Govinda' is the first Kannada play; Muddanna's 'Raamaashvamedha' is in prose; and Shadakshari's 'Raajashekhara Vilaasa' is a champu.\n\nOptions 1, 2 and 3 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - v, b - iv, c - i, d - iii\n\nವಿವರಣೆ: ಹದಿಬದೆಯ ಧರ್ಮ (ಹೊನ್ನಮ್ಮ) – ಸಾಂಗತ್ಯ; ಮಿತ್ರವಿಂದಾ ಗೋವಿಂದ (ಸಿಂಗರಾರ್ಯ) – ನಾಟಕ; ರಾಮಾಶ್ವಮೇಧ (ಮುದ್ದಣ) – ಗದ್ಯ; ರಾಜಶೇಖರ ವಿಳಾಸ (ಷಡಕ್ಷರಿ) – ಚಂಪೂ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - v, b - iv, c - i, d - iii\n\nವಿವರಣೆ: ಹದಿಬದೆಯ ಧರ್ಮ (ಹೊನ್ನಮ್ಮ) – ಸಾಂಗತ್ಯ; ಮಿತ್ರವಿಂದಾ ಗೋವಿಂದ (ಸಿಂಗರಾರ್ಯ) – ನಾಟಕ; ರಾಮಾಶ್ವಮೇಧ (ಮುದ್ದಣ) – ಗದ್ಯ; ರಾಜಶೇಖರ ವಿಳಾಸ (ಷಡಕ್ಷರಿ) – ಚಂಪೂ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 6,
@@ -210,7 +284,23 @@
     "option_4_kannada": "ಕೃದಂತ ಭಾವನಾಮಗಳು",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Taddhita pratyayas\n\nExplanation: -tana, -ike, -pu and -me are taddhita suffixes added to nouns or adjectives to form abstract nouns (hiri-tana, bili-pu, oḷḷe-ya-tana).\n\nOptions 1, 3 and 4 are incorrect: options 1 and 4 name the resulting words, not the suffixes.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ತದ್ಧಿತ ಪ್ರತ್ಯಯಗಳು\n\nವಿವರಣೆ: ತನ, ಇಕೆ, ಪು, ಮೆ – ನಾಮಪದಗಳಿಗೆ ಸೇರಿ ಭಾವನಾಮ ರೂಪಿಸುವ ತದ್ಧಿತ ಪ್ರತ್ಯಯಗಳು (ಹಿರಿತನ, ಬಿಳುಪು).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ತದ್ಧಿತ ಪ್ರತ್ಯಯಗಳು\n\nವಿವರಣೆ: ತನ, ಇಕೆ, ಪು, ಮೆ – ನಾಮಪದಗಳಿಗೆ ಸೇರಿ ಭಾವನಾಮ ರೂಪಿಸುವ ತದ್ಧಿತ ಪ್ರತ್ಯಯಗಳು (ಹಿರಿತನ, ಬಿಳುಪು).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0006",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 7,
@@ -245,7 +335,17 @@
     "option_4_kannada": "ಮಹೀಧರ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Maheedhara\n\nExplanation: Mahee (earth) + dhara (bearer) = maheedhara (mountain), with a long 'ee' and aspirated 'dh'.\n\nOptions 1, 2 and 3 are incorrect spellings.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಮಹೀಧರ\n\nವಿವರಣೆ: ಮಹೀ + ಧರ = ಮಹೀಧರ (ಪರ್ವತ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಮಹೀಧರ\n\nವಿವರಣೆ: ಮಹೀ + ಧರ = ಮಹೀಧರ (ಪರ್ವತ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 8,
@@ -280,7 +380,17 @@
     "option_4_kannada": "ಅರ್ಜಿ, ರೈತ, ಕಾಗದ, ಬಂದೂಕ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Arji, raita, kaagada, bandooka\n\nExplanation: Groups 1–3 are native (deshya) Kannada words. Arji, raita, kaagada and bandooka are Persian/Arabic loanwords (anyadeshya).\n\nOptions 1, 2 and 3 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಅರ್ಜಿ, ರೈತ, ಕಾಗದ, ಬಂದೂಕ\n\nವಿವರಣೆ: 1–3 ಗುಂಪುಗಳು ದೇಶ್ಯ ಪದಗಳು; ಅರ್ಜಿ, ರೈತ, ಕಾಗದ, ಬಂದೂಕ – ಅನ್ಯದೇಶ್ಯ (ಪಾರ್ಸಿ/ಅರಬ್ಬಿ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಅರ್ಜಿ, ರೈತ, ಕಾಗದ, ಬಂದೂಕ\n\nವಿವರಣೆ: 1–3 ಗುಂಪುಗಳು ದೇಶ್ಯ ಪದಗಳು; ಅರ್ಜಿ, ರೈತ, ಕಾಗದ, ಬಂದೂಕ – ಅನ್ಯದೇಶ್ಯ (ಪಾರ್ಸಿ/ಅರಬ್ಬಿ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 9,
@@ -316,7 +426,17 @@
     "option_4_kannada": "ಪ್ರಕಾರವಾಚಕ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Sankhyeyavaachaka (ordinal)\n\nExplanation: 'Mooraneya' (third) indicates position in a sequence, so it is sankhyeyavaachaka (ordinal). 'Mooru' (three) would be sankhyaavaachaka.\n\nOptions 1, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಸಂಖ್ಯೇಯವಾಚಕ\n\nವಿವರಣೆ: 'ಮೂರನೆಯ' – ಕ್ರಮವನ್ನು ಸೂಚಿಸುವ ಸಂಖ್ಯೇಯವಾಚಕ; 'ಮೂರು' ಸಂಖ್ಯಾವಾಚಕ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಸಂಖ್ಯೇಯವಾಚಕ\n\nವಿವರಣೆ: 'ಮೂರನೆಯ' – ಕ್ರಮವನ್ನು ಸೂಚಿಸುವ ಸಂಖ್ಯೇಯವಾಚಕ; 'ಮೂರು' ಸಂಖ್ಯಾವಾಚಕ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 10,
@@ -351,7 +471,17 @@
     "option_4_kannada": "ಮಹಾದ್ವಾರ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Mahattara\n\nExplanation: Mahatvaakaankshe, mahaatma and mahaadvaara are compounds (samaasa). 'Mahattara' is mahat + tara, formed with the comparative suffix -tara (a taddhitaanta, not a compound), so it does not belong.\n\nOptions 1, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಮಹತ್ತರ\n\nವಿವರಣೆ: ಮಹತ್ವಾಕಾಂಕ್ಷೆ, ಮಹಾತ್ಮ, ಮಹಾದ್ವಾರ – ಸಮಾಸ ಪದಗಳು; 'ಮಹತ್ತರ' (ಮಹತ್ + ತರ) ತರತಮ ಪ್ರತ್ಯಯದಿಂದಾದ ಪದ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಮಹತ್ತರ\n\nವಿವರಣೆ: ಮಹತ್ವಾಕಾಂಕ್ಷೆ, ಮಹಾತ್ಮ, ಮಹಾದ್ವಾರ – ಸಮಾಸ ಪದಗಳು; 'ಮಹತ್ತರ' (ಮಹತ್ + ತರ) ತರತಮ ಪ್ರತ್ಯಯದಿಂದಾದ ಪದ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 11,
@@ -387,7 +517,23 @@
     "option_4_kannada": "ನೀವು",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Naanu (I)\n\nExplanation: The verb 'kelidenu' has the first-person singular ending '-enu', so the implied subject is 'naanu'.\n\nOptions 2, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ನಾನು\n\nವಿವರಣೆ: 'ಕೇಳಿದೆನು' – ಉತ್ತಮ ಪುರುಷ ಏಕವಚನ ಪ್ರತ್ಯಯ; ಅಧ್ಯಾಹೃತ ಕರ್ತೃ 'ನಾನು'.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ನಾನು\n\nವಿವರಣೆ: 'ಕೇಳಿದೆನು' – ಉತ್ತಮ ಪುರುಷ ಏಕವಚನ ಪ್ರತ್ಯಯ; ಅಧ್ಯಾಹೃತ ಕರ್ತೃ 'ನಾನು'.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 12,
@@ -422,7 +568,17 @@
     "option_4_kannada": "a - iii, b - v, c - i, d - ii",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a-iii, b-v, c-i, d-ii\n\nExplanation: Palatal sounds use the palate (davade); cerebral (moordhanya) sounds use the raised upper part of the tongue; labial sounds use the lips; guttural sounds use the throat.\n\nOptions 1, 2 and 3 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - iii, b - v, c - i, d - ii\n\nವಿವರಣೆ: ತಾಲವ್ಯ – ದವಡೆ/ತಾಲು; ಮೂರ್ಧನ್ಯ – ನಾಲಗೆಯ ಮೇಲ್ಭಾಗ; ಓಷ್ಠ್ಯ – ತುಟಿ; ಕಂಠ್ಯ – ಕಂಠ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - iii, b - v, c - i, d - ii\n\nವಿವರಣೆ: ತಾಲವ್ಯ – ದವಡೆ/ತಾಲು; ಮೂರ್ಧನ್ಯ – ನಾಲಗೆಯ ಮೇಲ್ಭಾಗ; ಓಷ್ಠ್ಯ – ತುಟಿ; ಕಂಠ್ಯ – ಕಂಠ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 13,
@@ -457,7 +613,17 @@
     "option_4_kannada": "ಅವನು–ಅವರು",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Taanu–taavu\n\nExplanation: Naanu, neenu and avanu are purushaarthaka pronouns (first, second and third person). 'Taanu–taavu' is the reflexive (aatmaarthaka) pronoun, so it does not belong.\n\nOptions 1, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ತಾನು–ತಾವು\n\nವಿವರಣೆ: ನಾನು, ನೀನು, ಅವನು – ಪುರುಷಾರ್ಥಕ ಸರ್ವನಾಮಗಳು; 'ತಾನು–ತಾವು' ಆತ್ಮಾರ್ಥಕ ಸರ್ವನಾಮ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ತಾನು–ತಾವು\n\nವಿವರಣೆ: ನಾನು, ನೀನು, ಅವನು – ಪುರುಷಾರ್ಥಕ ಸರ್ವನಾಮಗಳು; 'ತಾನು–ತಾವು' ಆತ್ಮಾರ್ಥಕ ಸರ್ವನಾಮ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 14,
@@ -492,7 +658,17 @@
     "option_4_kannada": "ಪಲ್ಲಕ್ಕಿ ಏರಿದವರಿಗೆಲ್ಲಾ ಮೋಕ್ಷ ಪ್ರಾಪ್ತಿಯಾಗುತ್ತದೆ.",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) If everyone acts important, there must be someone to do the work\n\nExplanation: The saying means that if everyone wants to be a leader, no one is left to do the work.\n\nOptions 1, 2 and 4 are incorrect: they are literal readings.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಎಲ್ಲರೂ ಹಿರಿತನ ಮಾಡಿದರೆ ದುಡಿಯುವವರು ಬೇಕಲ್ಲ\n\nವಿವರಣೆ: ಎಲ್ಲರೂ ಹಿರಿಯರಾಗಲು ಬಯಸಿದರೆ ಕೆಲಸ ಮಾಡುವವರು ಯಾರು ಎಂಬುದು ವಿಶೇಷಾರ್ಥ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಎಲ್ಲರೂ ಹಿರಿತನ ಮಾಡಿದರೆ ದುಡಿಯುವವರು ಬೇಕಲ್ಲ\n\nವಿವರಣೆ: ಎಲ್ಲರೂ ಹಿರಿಯರಾಗಲು ಬಯಸಿದರೆ ಕೆಲಸ ಮಾಡುವವರು ಯಾರು ಎಂಬುದು ವಿಶೇಷಾರ್ಥ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 15,
@@ -527,7 +703,17 @@
     "option_4_kannada": "ಪುರುಷಾರ್ಥಗಳ ಸಾಧನೆಗೆ ಸ್ವಧರ್ಮಾಚರಣೆ ಅತ್ಯಾವಶ್ಯಕ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) ಪುರುಷಾರ್ಥಗಳ ಸಾಧನೆಗೆ ಸ್ವಧರ್ಮಾಚರಣೆ ಅತ್ಯಾವಶ್ಯಕ\n\nExplanation: The correct spellings are 'saadhane' (with dh), 'svadharmaacharane' (with dh) and 'atyaavashyaka' (ati + aavashyaka, yan sandhi).\n\nOptions 1, 2 and 3 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಪುರುಷಾರ್ಥಗಳ ಸಾಧನೆಗೆ ಸ್ವಧರ್ಮಾಚರಣೆ ಅತ್ಯಾವಶ್ಯಕ\n\nವಿವರಣೆ: ಸರಿಯಾದ ರೂಪಗಳು: ಸಾಧನೆ, ಸ್ವಧರ್ಮಾಚರಣೆ, ಅತ್ಯಾವಶ್ಯಕ (ಅತಿ + ಆವಶ್ಯಕ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಪುರುಷಾರ್ಥಗಳ ಸಾಧನೆಗೆ ಸ್ವಧರ್ಮಾಚರಣೆ ಅತ್ಯಾವಶ್ಯಕ\n\nವಿವರಣೆ: ಸರಿಯಾದ ರೂಪಗಳು: ಸಾಧನೆ, ಸ್ವಧರ್ಮಾಚರಣೆ, ಅತ್ಯಾವಶ್ಯಕ (ಅತಿ + ಆವಶ್ಯಕ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 16,
@@ -563,7 +749,23 @@
     "option_4_kannada": "ಕಾವ್ಯಗೌರವ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Kaavyagaurava\n\nExplanation: 'Sambhaavane' is the felicitation volume presented to B. M. Shrikantaiah. The corresponding felicitation volume for D. S. Karki is 'Kaavyagaurava'. ('Nakshatragaana' and 'Geetagaurava' are Karki's own poetry collections.)\n\nOptions 1, 2 and 3 are incorrect according to the key.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಕಾವ್ಯಗೌರವ\n\nವಿವರಣೆ: 'ಸಂಭಾವನೆ' – ಬಿ.ಎಂ.ಶ್ರೀ ಅವರಿಗೆ ಅರ್ಪಿಸಿದ ಅಭಿನಂದನ ಗ್ರಂಥ; ಅದೇ ರೀತಿ ಡಿ.ಎಸ್. ಕರ್ಕಿ ಅವರ ಅಭಿನಂದನ ಗ್ರಂಥ 'ಕಾವ್ಯಗೌರವ'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಕಾವ್ಯಗೌರವ\n\nವಿವರಣೆ: 'ಸಂಭಾವನೆ' – ಬಿ.ಎಂ.ಶ್ರೀ ಅವರಿಗೆ ಅರ್ಪಿಸಿದ ಅಭಿನಂದನ ಗ್ರಂಥ; ಅದೇ ರೀತಿ ಡಿ.ಎಸ್. ಕರ್ಕಿ ಅವರ ಅಭಿನಂದನ ಗ್ರಂಥ 'ಕಾವ್ಯಗೌರವ'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0023",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 17,
@@ -598,7 +800,17 @@
     "option_4_kannada": "ಸಾಮಾನ್ಯಾರ್ಥಕ ಅವ್ಯಯ – ಅವನೇ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Saamaanyaarthaka avyaya – avane\n\nExplanation: 'Avane' is the pronoun 'avanu' with the emphatic '-e' (avadhaaranaarthaka), not a saamaanyaarthaka avyaya (general indeclinables are words like mella, bega, meele).\n\nOptions 1, 2 and 3 are incorrect: they are correct pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಸಾಮಾನ್ಯಾರ್ಥಕ ಅವ್ಯಯ – ಅವನೇ\n\nವಿವರಣೆ: 'ಅವನೇ' – ಸರ್ವನಾಮಕ್ಕೆ ಅವಧಾರಣಾರ್ಥಕ 'ಏ' ಸೇರಿದ ರೂಪ; ಸಾಮಾನ್ಯಾರ್ಥಕ ಅವ್ಯಯವಲ್ಲ (ಉದಾ: ಮೆಲ್ಲಗೆ, ಬೇಗ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಸಾಮಾನ್ಯಾರ್ಥಕ ಅವ್ಯಯ – ಅವನೇ\n\nವಿವರಣೆ: 'ಅವನೇ' – ಸರ್ವನಾಮಕ್ಕೆ ಅವಧಾರಣಾರ್ಥಕ 'ಏ' ಸೇರಿದ ರೂಪ; ಸಾಮಾನ್ಯಾರ್ಥಕ ಅವ್ಯಯವಲ್ಲ (ಉದಾ: ಮೆಲ್ಲಗೆ, ಬೇಗ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 18,
@@ -633,7 +845,17 @@
     "option_4_kannada": "a - v, b - iii, c - i, d - iv",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a-iii, b-v, c-i, d-ii\n\nExplanation: Anger: 'Kallaa kallaa...'; surprise: 'Abbabbaa! enthaa ramya nota'; objection: 'Beda beda...'; enthusiasm: 'Haudu haudu naane gedde'.\n\nOptions 2, 3 and 4 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a - iii, b - v, c - i, d - ii\n\nವಿವರಣೆ: ಕೋಪ – ಕಳ್ಳಾ ಕಳ್ಳಾ; ಆಶ್ಚರ್ಯ – ಅಬ್ಬಬ್ಬಾ; ಆಕ್ಷೇಪ – ಬೇಡ ಬೇಡ; ಉತ್ಸಾಹ – ಹೌದು ಹೌದು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a - iii, b - v, c - i, d - ii\n\nವಿವರಣೆ: ಕೋಪ – ಕಳ್ಳಾ ಕಳ್ಳಾ; ಆಶ್ಚರ್ಯ – ಅಬ್ಬಬ್ಬಾ; ಆಕ್ಷೇಪ – ಬೇಡ ಬೇಡ; ಉತ್ಸಾಹ – ಹೌದು ಹೌದು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0015",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 19,
@@ -668,7 +890,17 @@
     "option_4_kannada": "ಇಸ್ವಾಸ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Vishvaasa (trust)\n\nExplanation: The colloquial 'isavaasa' corresponds to the standard 'vishvaasa' (trust, faith).\n\nOptions 1, 2 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ವಿಶ್ವಾಸ\n\nವಿವರಣೆ: ಆಡುಮಾತಿನ 'ಇಸವಾಸ' – ಗ್ರಾಂಥಿಕ ರೂಪ 'ವಿಶ್ವಾಸ'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ವಿಶ್ವಾಸ\n\nವಿವರಣೆ: ಆಡುಮಾತಿನ 'ಇಸವಾಸ' – ಗ್ರಾಂಥಿಕ ರೂಪ 'ವಿಶ್ವಾಸ'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0025",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 20,
@@ -704,7 +936,23 @@
     "option_4_kannada": "ಖುಲಾಸೆ–ಸರ್ವೆ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Ottuvari – atikramana\n\nExplanation: Encroachment (unauthorised occupation of land) is 'ottuvari' or 'atikramana' in Kannada administrative usage.\n\nOptions 2, 3 and 4 are incorrect: they mean regularisation, transfer/purchase and acquittal/survey.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಒತ್ತುವರಿ – ಅತಿಕ್ರಮಣ\n\nವಿವರಣೆ: Encroachment = ಒತ್ತುವರಿ / ಅತಿಕ್ರಮಣ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಒತ್ತುವರಿ – ಅತಿಕ್ರಮಣ\n\nವಿವರಣೆ: Encroachment = ಒತ್ತುವರಿ / ಅತಿಕ್ರಮಣ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0021",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0011",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 21,
@@ -739,7 +987,17 @@
     "option_4_kannada": "ನಡುನಡುವೆ – ದೇವರುಗೀವರು",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Nadunaduve – devarugeevaru\n\nExplanation: Saalasola, huluhuppadi, battebare, makkalumari, soppusade and kaayikasaru are all jodunudi (paired words). 'Nadunaduve' is a dvirukti (repetition) and 'devarugeevaru' is an echo word, so pair 4 does not match.\n\nOptions 1, 2 and 3 are incorrect: they are matching pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ನಡುನಡುವೆ – ದೇವರುಗೀವರು\n\nವಿವರಣೆ: ಮೊದಲ ಮೂರು ಜೋಡಿಗಳೂ ಜೋಡುನುಡಿಗಳು; 'ನಡುನಡುವೆ' ದ್ವಿರುಕ್ತಿ, 'ದೇವರುಗೀವರು' ಅನುಕರಣ ಪದ – ಹೊಂದಾಣಿಕೆಯಾಗದು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ನಡುನಡುವೆ – ದೇವರುಗೀವರು\n\nವಿವರಣೆ: ಮೊದಲ ಮೂರು ಜೋಡಿಗಳೂ ಜೋಡುನುಡಿಗಳು; 'ನಡುನಡುವೆ' ದ್ವಿರುಕ್ತಿ, 'ದೇವರುಗೀವರು' ಅನುಕರಣ ಪದ – ಹೊಂದಾಣಿಕೆಯಾಗದು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0015",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 22,
@@ -774,7 +1032,17 @@
     "option_4_kannada": "ವಿಶೇಷಣ ಪ್ರಧಾನವಾದುದು",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) That in which bhaava (the verbal idea) is predominant\n\nExplanation: Following Yaska's classical definition 'bhaavapradhaanam aakhyaatam', aakhyaata (the finite verb) is that in which bhaava (becoming, the verbal idea) is predominant.\n\nNote: option 1 ('kriyaapradhaana') expresses almost the same idea in modern terms. The official key gives option 2.\n\nOptions 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಭಾವಪ್ರಧಾನವಾದುದು\n\nವಿವರಣೆ: ಯಾಸ್ಕನ 'ಭಾವಪ್ರಧಾನಮಾಖ್ಯಾತಮ್' ಎಂಬ ವ್ಯಾಖ್ಯೆಯಂತೆ ಆಖ್ಯಾತ ಭಾವಪ್ರಧಾನವಾದುದು.\n\nಸೂಚನೆ: ಆಯ್ಕೆ 1 ಸಹ ಹತ್ತಿರದ ಅರ್ಥ ನೀಡುತ್ತದೆ; ಅಧಿಕೃತ ಕೀ ಆಯ್ಕೆ 2.\n\nಆಯ್ಕೆ 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಭಾವಪ್ರಧಾನವಾದುದು\n\nವಿವರಣೆ: ಯಾಸ್ಕನ 'ಭಾವಪ್ರಧಾನಮಾಖ್ಯಾತಮ್' ಎಂಬ ವ್ಯಾಖ್ಯೆಯಂತೆ ಆಖ್ಯಾತ ಭಾವಪ್ರಧಾನವಾದುದು.\n\nಸೂಚನೆ: ಆಯ್ಕೆ 1 ಸಹ ಹತ್ತಿರದ ಅರ್ಥ ನೀಡುತ್ತದೆ; ಅಧಿಕೃತ ಕೀ ಆಯ್ಕೆ 2.\n\nಆಯ್ಕೆ 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 23,
@@ -809,7 +1077,23 @@
     "option_4_kannada": "ಸಾಮಾನ್ಯ ವಾಕ್ಯ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Mishra vaakya (complex)\n\nExplanation: A main clause ('aa vartakanige tiliyitu') contains a dependent clause joined by 'endu' ('tanna hadagu ... odeyitu'), so it is a mishra (complex) sentence.\n\nOptions 1, 2 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಮಿಶ್ರ ವಾಕ್ಯ\n\nವಿವರಣೆ: ಪ್ರಧಾನ ವಾಕ್ಯ ('ವರ್ತಕನಿಗೆ ತಿಳಿಯಿತು') + 'ಎಂದು' ಮೂಲಕ ಸೇರಿದ ಅಧೀನ ವಾಕ್ಯ – ಮಿಶ್ರ ವಾಕ್ಯ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಮಿಶ್ರ ವಾಕ್ಯ\n\nವಿವರಣೆ: ಪ್ರಧಾನ ವಾಕ್ಯ ('ವರ್ತಕನಿಗೆ ತಿಳಿಯಿತು') + 'ಎಂದು' ಮೂಲಕ ಸೇರಿದ ಅಧೀನ ವಾಕ್ಯ – ಮಿಶ್ರ ವಾಕ್ಯ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0010",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 24,
@@ -844,7 +1128,17 @@
     "option_4_kannada": "ನಿತ್ಯನಪುಂಸಕಲಿಂಗ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Vaachyalinga\n\nExplanation: Words that take the gender of whatever they refer to, such as neenu, naanu, olleya and doddadu, are vaachyalinga.\n\nOptions 2, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ವಾಚ್ಯಲಿಂಗ\n\nವಿವರಣೆ: ಸೂಚಿಸುವ ವಸ್ತುವಿನ ಲಿಂಗವನ್ನೇ ಪಡೆಯುವ, ಮೂರೂ ಲಿಂಗಗಳಲ್ಲಿ ಬಳಕೆಯಾಗುವ ಶಬ್ದಗಳು ವಾಚ್ಯಲಿಂಗ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ವಾಚ್ಯಲಿಂಗ\n\nವಿವರಣೆ: ಸೂಚಿಸುವ ವಸ್ತುವಿನ ಲಿಂಗವನ್ನೇ ಪಡೆಯುವ, ಮೂರೂ ಲಿಂಗಗಳಲ್ಲಿ ಬಳಕೆಯಾಗುವ ಶಬ್ದಗಳು ವಾಚ್ಯಲಿಂಗ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 25,
@@ -879,7 +1173,17 @@
     "option_4_kannada": "a - iii, b - v, c - ii, d - i",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a-iii, b-i, c-iv, d-v\n\nExplanation: Hirime (greatness) ↔ kirime (smallness); hommu (to spring forth) ↔ murutu (to shrivel); jada (inert) ↔ chetana (conscious); naaka (heaven) ↔ naraka (hell).\n\nOptions 1, 3 and 4 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a - iii, b - i, c - iv, d - v\n\nವಿವರಣೆ: ಹಿರಿಮೆ × ಕಿರಿಮೆ; ಹೊಮ್ಮು × ಮುರುಟು; ಜಡ × ಚೇತನ; ನಾಕ × ನರಕ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a - iii, b - i, c - iv, d - v\n\nವಿವರಣೆ: ಹಿರಿಮೆ × ಕಿರಿಮೆ; ಹೊಮ್ಮು × ಮುರುಟು; ಜಡ × ಚೇತನ; ನಾಕ × ನರಕ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0013",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 26,
@@ -914,7 +1218,17 @@
     "option_4_kannada": "ಡಾ|| ಎಂ. ಚಿದಾನಂದಮೂರ್ತಿ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Hiremagaluru Kannan\n\nExplanation: 'Nudi Pooje' is by Hiremagaluru Kannan, a Kannada scholar and popular speaker known for his devotion to Kannada.\n\nOptions 1, 2 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹಿರೇಮಗಳೂರು ಕಣ್ಣನ್\n\nವಿವರಣೆ: 'ನುಡಿ ಪೂಜೆ' – ಹಿರೇಮಗಳೂರು ಕಣ್ಣನ್ ಅವರ ಕೃತಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹಿರೇಮಗಳೂರು ಕಣ್ಣನ್\n\nವಿವರಣೆ: 'ನುಡಿ ಪೂಜೆ' – ಹಿರೇಮಗಳೂರು ಕಣ್ಣನ್ ಅವರ ಕೃತಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 27,
@@ -949,7 +1263,17 @@
     "option_4_kannada": "ಹೇಳಿಕೆ 2 ಮತ್ತು ಹೇಳಿಕೆ 3 ತಪ್ಪು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Statement 3 is wrong\n\nExplanation: Statement 1 correctly defines prakritibhaava. Statement 2 is correct: after interjections such as 'aha', 'ayyo' and 'aa', no sandhi occurs (e.g. 'aha idenu'). Statement 3 is not a rule of prakritibhaava, so it is wrong.\n\nOptions 1, 2 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ 3 ತಪ್ಪು\n\nವಿವರಣೆ: ಹೇಳಿಕೆ 1 ಪ್ರಕೃತಿಭಾವದ ಸರಿಯಾದ ವ್ಯಾಖ್ಯೆ; ಭಾವಸೂಚಕಾವ್ಯಯಗಳ ಮುಂದೆ ಸಂಧಿಯಾಗದು (ಅಹಾ ಇದೇನು) – ಹೇಳಿಕೆ 2 ಸರಿ; ಹೇಳಿಕೆ 3 ನಿಯಮವಲ್ಲ – ತಪ್ಪು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ 3 ತಪ್ಪು\n\nವಿವರಣೆ: ಹೇಳಿಕೆ 1 ಪ್ರಕೃತಿಭಾವದ ಸರಿಯಾದ ವ್ಯಾಖ್ಯೆ; ಭಾವಸೂಚಕಾವ್ಯಯಗಳ ಮುಂದೆ ಸಂಧಿಯಾಗದು (ಅಹಾ ಇದೇನು) – ಹೇಳಿಕೆ 2 ಸರಿ; ಹೇಳಿಕೆ 3 ನಿಯಮವಲ್ಲ – ತಪ್ಪು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 28,
@@ -984,7 +1308,17 @@
     "option_4_kannada": "ನಿಯಮ 1 ಮತ್ತು ನಿಯಮ 3 ತಪ್ಪು",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Rules 2 and 4 are wrong\n\nExplanation: In shchutva sandhi, 's' or 't' next to 'sh' or a palatal ('cha' group) becomes 'sh' or 'cha' respectively (e.g. manas + shuddhi = manashshuddhi; sat + chitta = sachchitta). Rules 1 and 3 state this correctly. Rules 2 and 4 say the sound stays the same, which is wrong.\n\nOptions 1, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ನಿಯಮ 2 ಮತ್ತು ನಿಯಮ 4 ತಪ್ಪು\n\nವಿವರಣೆ: ಶ್ಚುತ್ವದಲ್ಲಿ 'ಸ', 'ತ' ಗಳಿಗೆ ಶ/ಚ ವರ್ಗ ಪರವಾದಾಗ 'ಶ', 'ಚ' ಆದೇಶ (ಮನಶ್ಶುದ್ಧಿ, ಸಚ್ಚಿತ್ತ); ನಿಯಮ 1, 3 ಸರಿ; 2 ಮತ್ತು 4 ತಪ್ಪು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ನಿಯಮ 2 ಮತ್ತು ನಿಯಮ 4 ತಪ್ಪು\n\nವಿವರಣೆ: ಶ್ಚುತ್ವದಲ್ಲಿ 'ಸ', 'ತ' ಗಳಿಗೆ ಶ/ಚ ವರ್ಗ ಪರವಾದಾಗ 'ಶ', 'ಚ' ಆದೇಶ (ಮನಶ್ಶುದ್ಧಿ, ಸಚ್ಚಿತ್ತ); ನಿಯಮ 1, 3 ಸರಿ; 2 ಮತ್ತು 4 ತಪ್ಪು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 29,
@@ -1019,7 +1353,17 @@
     "option_4_kannada": "ಹೇಳಿಕೆ 3 ಮಾತ್ರ ಸರಿ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Statements 1 and 2 are correct\n\nExplanation: The key treats Statements 1 and 2 as correct. Statement 3 is wrong: if the enunciative 'u' was added only for ease of pronunciation, dropping it does not damage the root.\n\nNote: many grammarians instead regard the final 'u' as an enunciative vowel that is not part of the root, which conflicts with Statement 2. The answer follows the official key.\n\nOptions 1, 2 and 4 are incorrect according to the key.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ 1 ಮತ್ತು ಹೇಳಿಕೆ 2 ಸರಿ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಹೇಳಿಕೆ 1 ಮತ್ತು 2 ಸರಿ; ಉಚ್ಚಾರಣೆಗಾಗಿ ಬಂದ 'ಉ' ಲೋಪವಾದರೆ ಮೂಲರೂಪಕ್ಕೆ ಹಾನಿಯಿಲ್ಲವಾದ್ದರಿಂದ ಹೇಳಿಕೆ 3 ತಪ್ಪು.\n\nಸೂಚನೆ: ಶಬ್ದಾಂತ್ಯದ 'ಉ' ಮೂಲಪ್ರಕೃತಿಗೆ ಸೇರಿದುದಲ್ಲ ಎಂಬ ಅಭಿಪ್ರಾಯವೂ ಇದೆ; ಉತ್ತರ ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ 1 ಮತ್ತು ಹೇಳಿಕೆ 2 ಸರಿ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಹೇಳಿಕೆ 1 ಮತ್ತು 2 ಸರಿ; ಉಚ್ಚಾರಣೆಗಾಗಿ ಬಂದ 'ಉ' ಲೋಪವಾದರೆ ಮೂಲರೂಪಕ್ಕೆ ಹಾನಿಯಿಲ್ಲವಾದ್ದರಿಂದ ಹೇಳಿಕೆ 3 ತಪ್ಪು.\n\nಸೂಚನೆ: ಶಬ್ದಾಂತ್ಯದ 'ಉ' ಮೂಲಪ್ರಕೃತಿಗೆ ಸೇರಿದುದಲ್ಲ ಎಂಬ ಅಭಿಪ್ರಾಯವೂ ಇದೆ; ಉತ್ತರ ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 30,
@@ -1054,7 +1398,17 @@
     "option_4_kannada": "ಹೇಳಿಕೆ 1 ಮತ್ತು ಹೇಳಿಕೆ 2 ಸರಿ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Statements 2 and 3 are correct\n\nExplanation: Statement 1 is wrong: dvandva members are in the prathama (nominative) case, not dvitiya. Statement 2 is correct: every member is predominant. Statement 3 is correct: the three types are itaretara, samaahaara and ekashesha.\n\nOptions 1, 2 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ 2 ಮತ್ತು ಹೇಳಿಕೆ 3 ಸರಿ\n\nವಿವರಣೆ: ದ್ವಂದ್ವದಲ್ಲಿ ಪ್ರಥಮಾಂತ ಪದಗಳು ಸೇರುವುದರಿಂದ ಹೇಳಿಕೆ 1 ತಪ್ಪು; ಎಲ್ಲಾ ಪದಗಳ ಅರ್ಥ ಪ್ರಧಾನ (ಹೇಳಿಕೆ 2 ಸರಿ); ಇತರೇತರ, ಸಮಾಹಾರ, ಏಕಶೇಷ ಮೂರು ಪ್ರಕಾರಗಳು (ಹೇಳಿಕೆ 3 ಸರಿ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ 2 ಮತ್ತು ಹೇಳಿಕೆ 3 ಸರಿ\n\nವಿವರಣೆ: ದ್ವಂದ್ವದಲ್ಲಿ ಪ್ರಥಮಾಂತ ಪದಗಳು ಸೇರುವುದರಿಂದ ಹೇಳಿಕೆ 1 ತಪ್ಪು; ಎಲ್ಲಾ ಪದಗಳ ಅರ್ಥ ಪ್ರಧಾನ (ಹೇಳಿಕೆ 2 ಸರಿ); ಇತರೇತರ, ಸಮಾಹಾರ, ಏಕಶೇಷ ಮೂರು ಪ್ರಕಾರಗಳು (ಹೇಳಿಕೆ 3 ಸರಿ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 31,
@@ -1089,7 +1443,17 @@
     "option_4_kannada": "೪೮೬೯೧",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) ೪೮೯೧೬\n\nExplanation: 4 = ೪, 8 = ೮, 9 = ೯, 1 = ೧, 6 = ೬, so 48916 = ೪೮೯೧೬.\n\nOptions 1, 3 and 4 are incorrect: the digits are in the wrong order.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ೪೮೯೧೬\n\nವಿವರಣೆ: 48916 = ೪೮೯೧೬.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ೪೮೯೧೬\n\nವಿವರಣೆ: 48916 = ೪೮೯೧೬.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 32,
@@ -1124,7 +1488,17 @@
     "option_4_kannada": "52736",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) 52736\n\nExplanation: ೫ = 5, ೨ = 2, ೭ = 7, ೩ = 3, ೬ = 6, so the number is 52736.\n\nOptions 1, 2 and 3 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) 52736\n\nವಿವರಣೆ: ೫೨೭೩೬ = 52736.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) 52736\n\nವಿವರಣೆ: ೫೨೭೩೬ = 52736.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 33,
@@ -1159,7 +1533,17 @@
     "option_4_kannada": "ಬಟಾಟೆ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Khaavinda (husband/master)\n\nExplanation: Kandeelu, kaadatoos and bataate came into Kannada through Portuguese (candil, cartucho, batata). 'Khaavinda' comes from Persian (khaavand), so it does not belong.\n\nOptions 1, 2 and 4 are incorrect: they all belong to the Portuguese group.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಖಾವಿಂದ\n\nವಿವರಣೆ: ಕಂದೀಲು, ಕಾಡತೂಸ್, ಬಟಾಟೆ – ಪೋರ್ಚುಗೀಸ್ ಮೂಲ; 'ಖಾವಿಂದ' ಪಾರ್ಸಿ ಮೂಲ, ಆದ್ದರಿಂದ ಗುಂಪಿಗೆ ಸೇರದು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಖಾವಿಂದ\n\nವಿವರಣೆ: ಕಂದೀಲು, ಕಾಡತೂಸ್, ಬಟಾಟೆ – ಪೋರ್ಚುಗೀಸ್ ಮೂಲ; 'ಖಾವಿಂದ' ಪಾರ್ಸಿ ಮೂಲ, ಆದ್ದರಿಂದ ಗುಂಪಿಗೆ ಸೇರದು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 34,
@@ -1195,7 +1579,17 @@
     "option_4_kannada": "ಉತ್ಪಲಂ – ಸ್ರಗ್ಧರೆ – ಶಾರ್ದೂಲಂ – ಮತ್ತೇಭ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Utpalam – shaardoolam – sragdhare – mattebha\n\nExplanation: Each metre is identified by its opening syllables. Utpalamaale starts with one guru (bha-gana). Shaardoola starts with three gurus (ma-gana). Sragdhare starts with four gurus. Mattebha starts with two laghus and two gurus (sa-gana plus a guru).\n\nOptions 1, 2 and 4 are incorrect: they give the metres in the wrong order.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಉತ್ಪಲಂ – ಶಾರ್ದೂಲಂ – ಸ್ರಗ್ಧರೆ – ಮತ್ತೇಭ\n\nವಿವರಣೆ: ಉತ್ಪಲಮಾಲೆ – ಆದಿಯಲ್ಲಿ ಒಂದು ಗುರು; ಶಾರ್ದೂಲ – ಮೊದಲ ಮೂರು ಗುರು; ಸ್ರಗ್ಧರೆ – ನಾಲ್ಕು ಗುರು; ಮತ್ತೇಭ – ಎರಡು ಲಘು ಎರಡು ಗುರು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಉತ್ಪಲಂ – ಶಾರ್ದೂಲಂ – ಸ್ರಗ್ಧರೆ – ಮತ್ತೇಭ\n\nವಿವರಣೆ: ಉತ್ಪಲಮಾಲೆ – ಆದಿಯಲ್ಲಿ ಒಂದು ಗುರು; ಶಾರ್ದೂಲ – ಮೊದಲ ಮೂರು ಗುರು; ಸ್ರಗ್ಧರೆ – ನಾಲ್ಕು ಗುರು; ಮತ್ತೇಭ – ಎರಡು ಲಘು ಎರಡು ಗುರು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 35,
@@ -1230,7 +1624,17 @@
     "option_4_kannada": "ಮೂರು + ಗಾವುದ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Mooru + gaavuda\n\nExplanation: Mooru (three) + gaavuda (a measure of distance) = moogaavuda. This is a dvigu samaasa, because its first member is a numeral.\n\nOptions 1, 2 and 3 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಮೂರು + ಗಾವುದ\n\nವಿವರಣೆ: ಮೂರು + ಗಾವುದ = ಮೂಗಾವುದ (ದ್ವಿಗು ಸಮಾಸ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಮೂರು + ಗಾವುದ\n\nವಿವರಣೆ: ಮೂರು + ಗಾವುದ = ಮೂಗಾವುದ (ದ್ವಿಗು ಸಮಾಸ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 36,
@@ -1265,7 +1669,17 @@
     "option_4_kannada": "ಸಪ್ತಗಳು + ಸ್ವರಗಳು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Saptagalaada + svaragalu\n\nExplanation: The key takes the dvigu vigraha as 'saptagalaada svaragalu' (the notes that are seven), in which the numeral acts as a qualifier of the second member.\n\nOptions 1, 2 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಸಪ್ತಗಳಾದ + ಸ್ವರಗಳು\n\nವಿವರಣೆ: ದ್ವಿಗು ಸಮಾಸದ ವಿಗ್ರಹ: 'ಸಪ್ತಗಳಾದ ಸ್ವರಗಳು' (ಸಂಖ್ಯಾವಾಚಕ ವಿಶೇಷಣ ರೂಪದಲ್ಲಿ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಸಪ್ತಗಳಾದ + ಸ್ವರಗಳು\n\nವಿವರಣೆ: ದ್ವಿಗು ಸಮಾಸದ ವಿಗ್ರಹ: 'ಸಪ್ತಗಳಾದ ಸ್ವರಗಳು' (ಸಂಖ್ಯಾವಾಚಕ ವಿಶೇಷಣ ರೂಪದಲ್ಲಿ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 37,
@@ -1300,7 +1714,17 @@
     "option_4_kannada": "ವಿರಾಡ್ + ರೂಪ = ಜಶ್ತ್ವ ಸಂಧಿ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Viraat + roopa = jashtva sandhi\n\nExplanation: Viraat + roopa = viraadroopa. The hard 't' becomes the soft 'd' of the same class, which is jashtva sandhi.\n\nOptions 1, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ವಿರಾಟ್ + ರೂಪ = ಜಶ್ತ್ವ ಸಂಧಿ\n\nವಿವರಣೆ: ವಿರಾಟ್ + ರೂಪ = ವಿರಾಡ್ರೂಪ; 'ಟ' ಕಾರಕ್ಕೆ 'ಡ' ಕಾರ – ಜಶ್ತ್ವ ಸಂಧಿ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ವಿರಾಟ್ + ರೂಪ = ಜಶ್ತ್ವ ಸಂಧಿ\n\nವಿವರಣೆ: ವಿರಾಟ್ + ರೂಪ = ವಿರಾಡ್ರೂಪ; 'ಟ' ಕಾರಕ್ಕೆ 'ಡ' ಕಾರ – ಜಶ್ತ್ವ ಸಂಧಿ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 38,
@@ -1335,7 +1759,17 @@
     "option_4_kannada": "ಹೊಟ್ಟೆಯುರಿ – ಹೊಟ್ಟೆನೋವು, ಹೊಟ್ಟೆ ಉರಿವುದು",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Hotteyuri – stomach ache, burning of the stomach\n\nExplanation: As an idiom, 'hotteyuri' means jealousy (asooye). Giving its literal meaning, stomach burn or ache, is wrong.\n\nOptions 1, 2 and 3 are incorrect: they are correct pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೊಟ್ಟೆಯುರಿ – ಹೊಟ್ಟೆನೋವು, ಹೊಟ್ಟೆ ಉರಿವುದು\n\nವಿವರಣೆ: 'ಹೊಟ್ಟೆಯುರಿ' ನುಡಿಗಟ್ಟಿನ ಅರ್ಥ ಅಸೂಯೆ; ಹೊಟ್ಟೆನೋವು ಎಂಬುದು ಅಕ್ಷರಾರ್ಥ ಮಾತ್ರ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೊಟ್ಟೆಯುರಿ – ಹೊಟ್ಟೆನೋವು, ಹೊಟ್ಟೆ ಉರಿವುದು\n\nವಿವರಣೆ: 'ಹೊಟ್ಟೆಯುರಿ' ನುಡಿಗಟ್ಟಿನ ಅರ್ಥ ಅಸೂಯೆ; ಹೊಟ್ಟೆನೋವು ಎಂಬುದು ಅಕ್ಷರಾರ್ಥ ಮಾತ್ರ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 39,
@@ -1370,7 +1804,17 @@
     "option_4_kannada": "a - iv, b - v, c - i, d - ii",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a-iv, b-v, c-i, d-ii\n\nExplanation: The proverbs are: 'Aachaara kettaroo aakaara kedabaaradu'; 'Ayyo andare are aayassu'; 'Adharakke kahi udarakke sihi'; 'Udara nimittam bahukrita vesham'.\n\nOptions 1, 2 and 3 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - iv, b - v, c - i, d - ii\n\nವಿವರಣೆ: ಆಚಾರ ಕೆಟ್ಟರೂ ಆಕಾರ ಕೆಡಬಾರದು; ಅಯ್ಯೋ ಅಂದರೆ ಅರೆ ಆಯಸ್ಸು; ಅಧರಕ್ಕೆ ಕಹಿ ಉದರಕ್ಕೆ ಸಿಹಿ; ಉದರ ನಿಮಿತ್ತಂ ಬಹುಕೃತ ವೇಷಂ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - iv, b - v, c - i, d - ii\n\nವಿವರಣೆ: ಆಚಾರ ಕೆಟ್ಟರೂ ಆಕಾರ ಕೆಡಬಾರದು; ಅಯ್ಯೋ ಅಂದರೆ ಅರೆ ಆಯಸ್ಸು; ಅಧರಕ್ಕೆ ಕಹಿ ಉದರಕ್ಕೆ ಸಿಹಿ; ಉದರ ನಿಮಿತ್ತಂ ಬಹುಕೃತ ವೇಷಂ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 40,
@@ -1405,7 +1849,17 @@
     "option_4_kannada": "ತೃತೀಯಾ ತತ್ಪುರುಷ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Shashthi tatpurusha\n\nExplanation: The key takes the vigraha as 'marada kaalu' (a leg of wood), with the genitive (shashthi) case, so it is shashthi tatpurusha.\n\nNote: a reading as 'maradinda maadida kaalu' (a leg made of wood, tritiya tatpurusha) is also possible. The answer follows the official key.\n\nOptions 1, 3 and 4 are incorrect according to the key.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಷಷ್ಠೀ ತತ್ಪುರುಷ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ವಿಗ್ರಹ 'ಮರದ ಕಾಲು' – ಷಷ್ಠೀ ತತ್ಪುರುಷ.\n\nಸೂಚನೆ: 'ಮರದಿಂದ ಮಾಡಿದ ಕಾಲು' (ತೃತೀಯಾ ತತ್ಪುರುಷ) ಎಂದೂ ಬಿಡಿಸಬಹುದು; ಉತ್ತರ ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಷಷ್ಠೀ ತತ್ಪುರುಷ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ವಿಗ್ರಹ 'ಮರದ ಕಾಲು' – ಷಷ್ಠೀ ತತ್ಪುರುಷ.\n\nಸೂಚನೆ: 'ಮರದಿಂದ ಮಾಡಿದ ಕಾಲು' (ತೃತೀಯಾ ತತ್ಪುರುಷ) ಎಂದೂ ಬಿಡಿಸಬಹುದು; ಉತ್ತರ ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 41,
@@ -1440,7 +1894,17 @@
     "option_4_kannada": "a - v, b - iv, c - ii, d - iii",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a-v, b-iv, c-ii, d-iii\n\nExplanation: Vrita means chosen or surrounded; vrata means a vow or rite; vrithaa means in vain; vedhe means pain or trouble.\n\nOptions 1, 2 and 3 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - v, b - iv, c - ii, d - iii\n\nವಿವರಣೆ: ವೃತ – ವರಿಸಿದ/ಆವರಿಸಿದ; ವ್ರತ – ನಿಯಮ/ಯಜ್ಞ; ವೃಥಾ – ವ್ಯರ್ಥ; ವೇಧೆ – ಕಷ್ಟ/ತೊಂದರೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - v, b - iv, c - ii, d - iii\n\nವಿವರಣೆ: ವೃತ – ವರಿಸಿದ/ಆವರಿಸಿದ; ವ್ರತ – ನಿಯಮ/ಯಜ್ಞ; ವೃಥಾ – ವ್ಯರ್ಥ; ವೇಧೆ – ಕಷ್ಟ/ತೊಂದರೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 42,
@@ -1475,7 +1939,17 @@
     "option_4_kannada": "ಕಾರು – ಮಳೆಗಾಲ, ಕಾರಿಕೊಳ್ಳು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Uri – overflow, wear\n\nExplanation: 'Uri' means to burn or blaze. Its meanings are not 'ukku' (overflow) or 'udu' (wear), so this pair is wrong.\n\nOptions 1, 2 and 4 are incorrect: they are correct pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಉರಿ – ಉಕ್ಕು, ಉಡು\n\nವಿವರಣೆ: 'ಉರಿ' ಎಂದರೆ ಸುಡು/ಜ್ವಾಲೆ; 'ಉಕ್ಕು, ಉಡು' ಅದರ ಅರ್ಥಗಳಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಉರಿ – ಉಕ್ಕು, ಉಡು\n\nವಿವರಣೆ: 'ಉರಿ' ಎಂದರೆ ಸುಡು/ಜ್ವಾಲೆ; 'ಉಕ್ಕು, ಉಡು' ಅದರ ಅರ್ಥಗಳಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0013",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 43,
@@ -1510,7 +1984,17 @@
     "option_4_kannada": "a - i, b - iv, c - iii, d - ii",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a-iii, b-v, c-i, d-ii\n\nExplanation: The opposite pairs are: vaiphalya ↔ saaphalya; sandhyaakaala ↔ praatahkaala; langhana ↔ alanghana; shleela ↔ ashleela.\n\nOptions 1, 2 and 4 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a - iii, b - v, c - i, d - ii\n\nವಿವರಣೆ: ವೈಫಲ್ಯ × ಸಾಫಲ್ಯ; ಸಂಧ್ಯಾಕಾಲ × ಪ್ರಾತಃಕಾಲ; ಲಂಘನ × ಅಲಂಘನ; ಶ್ಲೀಲ × ಅಶ್ಲೀಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a - iii, b - v, c - i, d - ii\n\nವಿವರಣೆ: ವೈಫಲ್ಯ × ಸಾಫಲ್ಯ; ಸಂಧ್ಯಾಕಾಲ × ಪ್ರಾತಃಕಾಲ; ಲಂಘನ × ಅಲಂಘನ; ಶ್ಲೀಲ × ಅಶ್ಲೀಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0013",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 44,
@@ -1545,7 +2029,17 @@
     "option_4_kannada": "ಗುಂಪು, ಸಮೂಹ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Bagehariyuvike, ityartha (settlement, disposal)\n\nExplanation: 'Nikaale' (from Hindustani 'nikaal') means disposal or settlement of a matter, i.e. bagehariyuvike, ityartha.\n\nOptions 1, 2 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಬಗೆಹರಿಯುವಿಕೆ, ಇತ್ಯರ್ಥ\n\nವಿವರಣೆ: 'ನಿಕಾಲೆ' (ನಿಕಾಲ್) = ವಿಷಯದ ಇತ್ಯರ್ಥ, ಬಗೆಹರಿಯುವಿಕೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಬಗೆಹರಿಯುವಿಕೆ, ಇತ್ಯರ್ಥ\n\nವಿವರಣೆ: 'ನಿಕಾಲೆ' (ನಿಕಾಲ್) = ವಿಷಯದ ಇತ್ಯರ್ಥ, ಬಗೆಹರಿಯುವಿಕೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0013",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 45,
@@ -1580,7 +2074,17 @@
     "option_4_kannada": "ನಿಮಿತ್ತ, ಬಾಣ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Arrow, porcupine quill\n\nExplanation: 'Kane' means an arrow, and also the quill of a porcupine.\n\nOptions 1, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಬಾಣ, ಮುಳ್ಳುಹಂದಿಯ ಮುಳ್ಳು\n\nವಿವರಣೆ: 'ಕಣೆ' = ಬಾಣ; ಮುಳ್ಳುಹಂದಿಯ ಮುಳ್ಳು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಬಾಣ, ಮುಳ್ಳುಹಂದಿಯ ಮುಳ್ಳು\n\nವಿವರಣೆ: 'ಕಣೆ' = ಬಾಣ; ಮುಳ್ಳುಹಂದಿಯ ಮುಳ್ಳು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0013",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 46,
@@ -1615,7 +2119,17 @@
     "option_4_kannada": "ಒಪ್ಪು, ಸಮ್ಮತಿಸು",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Agree, consent\n\nExplanation: 'Saigodu' is sai (approval, 'yes') + kodu (give), so it means to agree or consent (oppu, sammatisu).\n\nOptions 1, 2 and 3 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಒಪ್ಪು, ಸಮ್ಮತಿಸು\n\nವಿವರಣೆ: 'ಸೈ' (ಒಪ್ಪಿಗೆ) + ಕೊಡು = ಸೈಗೊಡು – ಒಪ್ಪು, ಸಮ್ಮತಿಸು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಒಪ್ಪು, ಸಮ್ಮತಿಸು\n\nವಿವರಣೆ: 'ಸೈ' (ಒಪ್ಪಿಗೆ) + ಕೊಡು = ಸೈಗೊಡು – ಒಪ್ಪು, ಸಮ್ಮತಿಸು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0013",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 47,
@@ -1650,7 +2164,17 @@
     "option_4_kannada": "a - v, b - iv, c - i, d - ii",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a-v, b-iv, c-i, d-ii\n\nExplanation: Hattisu (to light a fire) ↔ aarisu (to put it out); rappu (export) ↔ aamadu (import); dhanika (rich man) ↔ tiruka (beggar); smriti (memory) ↔ vismriti (forgetting).\n\nOptions 1, 2 and 3 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - v, b - iv, c - i, d - ii\n\nವಿವರಣೆ: ಹತ್ತಿಸು × ಆರಿಸು; ರಫ್ತು × ಆಮದು; ಧನಿಕ × ತಿರುಕ; ಸ್ಮೃತಿ × ವಿಸ್ಮೃತಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - v, b - iv, c - i, d - ii\n\nವಿವರಣೆ: ಹತ್ತಿಸು × ಆರಿಸು; ರಫ್ತು × ಆಮದು; ಧನಿಕ × ತಿರುಕ; ಸ್ಮೃತಿ × ವಿಸ್ಮೃತಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0013",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 48,
@@ -1685,7 +2209,17 @@
     "option_4_kannada": "ಗಾವುಂಡ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Gaavunda\n\nExplanation: The tadbhava of graamaneeṇa / graameeṇa is 'gaavunda', the village headman (later gauda).\n\nOptions 1, 2 and 3 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಗಾವುಂಡ\n\nವಿವರಣೆ: ಗ್ರಾಮಣೀ/ಗ್ರಾಮೀಣ – ತದ್ಭವ 'ಗಾವುಂಡ' (ಗ್ರಾಮದ ಮುಖ್ಯಸ್ಥ, ಗೌಡ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಗಾವುಂಡ\n\nವಿವರಣೆ: ಗ್ರಾಮಣೀ/ಗ್ರಾಮೀಣ – ತದ್ಭವ 'ಗಾವುಂಡ' (ಗ್ರಾಮದ ಮುಖ್ಯಸ್ಥ, ಗೌಡ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 49,
@@ -1720,7 +2254,17 @@
     "option_4_kannada": "ಸಿರಿವತ್ಸಲಕ್ಕಣ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Sirivachchalachchana\n\nExplanation: Shree → siri, vatsa → vachcha and laanchhana → lachchana, which gives 'sirivachchalachchana'.\n\nOptions 1, 3 and 4 are incorrect: they keep tatsama elements.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಸಿರಿವಚ್ಚಲಚ್ಚಣ\n\nವಿವರಣೆ: ಶ್ರೀ → ಸಿರಿ, ವತ್ಸ → ವಚ್ಚ, ಲಾಂಛನ → ಲಚ್ಚಣ = ಸಿರಿವಚ್ಚಲಚ್ಚಣ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಸಿರಿವಚ್ಚಲಚ್ಚಣ\n\nವಿವರಣೆ: ಶ್ರೀ → ಸಿರಿ, ವತ್ಸ → ವಚ್ಚ, ಲಾಂಛನ → ಲಚ್ಚಣ = ಸಿರಿವಚ್ಚಲಚ್ಚಣ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 50,
@@ -1755,7 +2299,17 @@
     "option_4_kannada": "(b) ಮತ್ತು (d)",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) (a) and (c)\n\nExplanation: All the words in (a) and (c) are Sanskrit words used unchanged. Group (b) has the tadbhavas sisu and pakki. Group (d) has Kannada-adapted forms ending in -e.\n\nOptions 2, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) (a) ಮತ್ತು (c)\n\nವಿವರಣೆ: (a), (c) ಗುಂಪುಗಳ ಎಲ್ಲಾ ಪದಗಳು ತತ್ಸಮ; (b) ಯಲ್ಲಿ ಸಿಸು, ಪಕ್ಕಿ ತದ್ಭವ; (d) ಕನ್ನಡೀಕೃತ ರೂಪಗಳು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) (a) ಮತ್ತು (c)\n\nವಿವರಣೆ: (a), (c) ಗುಂಪುಗಳ ಎಲ್ಲಾ ಪದಗಳು ತತ್ಸಮ; (b) ಯಲ್ಲಿ ಸಿಸು, ಪಕ್ಕಿ ತದ್ಭವ; (d) ಕನ್ನಡೀಕೃತ ರೂಪಗಳು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 51,
@@ -1789,7 +2343,17 @@
     "option_4_kannada": "a - iii, b - i, c - v, d - iv",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a-iii, b-iv, c-ii, d-i\n\nExplanation: Kshut → kuttu; pishuna → hisuna; pativrate → hadibade; vyaaghra → bagga.\n\nOptions 1, 2 and 4 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a - iii, b - iv, c - ii, d - i\n\nವಿವರಣೆ: ಕ್ಷುತ್ – ಕುತ್ತು; ಪಿಶುನ – ಹಿಸುಣ; ಪತಿವ್ರತೆ – ಹದಿಬದೆ; ವ್ಯಾಘ್ರ – ಬಗ್ಗ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a - iii, b - iv, c - ii, d - i\n\nವಿವರಣೆ: ಕ್ಷುತ್ – ಕುತ್ತು; ಪಿಶುನ – ಹಿಸುಣ; ಪತಿವ್ರತೆ – ಹದಿಬದೆ; ವ್ಯಾಘ್ರ – ಬಗ್ಗ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 52,
@@ -1823,7 +2387,17 @@
     "option_4_kannada": "(a), (b) ಮತ್ತು (c) ಸರಿಯಾಗಿವೆ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) (a), (b) and (c) are correct\n\nExplanation: The key accepts (a) daatru → daataara, (b) gunabhaaj → gunabhaaja and (c) yugma → juguma as tatsama–tadbhava pairs.\n\nNote: shaana → saana (d) also looks like a regular sha → sa change, and options 1–3 all contain it too. The answer follows the official key.\n\nOptions 1, 2 and 3 are incorrect according to the key.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) (a), (b) ಮತ್ತು (c) ಸರಿಯಾಗಿವೆ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ (a) ದಾತೃ–ದಾತಾರ, (b) ಗುಣಭಾಜ್–ಗುಣಭಾಜ, (c) ಯುಗ್ಮ–ಜುಗುಮ ಸರಿ.\n\nಸೂಚನೆ: (d) ಶಾಣ–ಸಾಣ ಕೂಡ ಶ→ಸ ಬದಲಾವಣೆಯ ತದ್ಭವದಂತೆ ಕಾಣುತ್ತದೆ; ಉತ್ತರ ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) (a), (b) ಮತ್ತು (c) ಸರಿಯಾಗಿವೆ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ (a) ದಾತೃ–ದಾತಾರ, (b) ಗುಣಭಾಜ್–ಗುಣಭಾಜ, (c) ಯುಗ್ಮ–ಜುಗುಮ ಸರಿ.\n\nಸೂಚನೆ: (d) ಶಾಣ–ಸಾಣ ಕೂಡ ಶ→ಸ ಬದಲಾವಣೆಯ ತದ್ಭವದಂತೆ ಕಾಣುತ್ತದೆ; ಉತ್ತರ ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 53,
@@ -1858,7 +2432,23 @@
     "option_4_kannada": "ಕರ್ತೃವಿಶೇಷಣ – ಕರ್ತೃಪದ – ಕರ್ಮವಿಶೇಷಣ – ಕರ್ಮಪದ – ಕ್ರಿಯಾವಿಶೇಷಣ – ಕ್ರಿಯಾಪದ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Subject qualifier – subject – object qualifier – object – adverb – verb\n\nExplanation: The parts are: halliya (subject qualifier), mudukanu (subject), olagidda (object qualifier), hendatiyannu (object), joraagi (adverb), karedanu (verb).\n\nOptions 1, 2 and 3 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಕರ್ತೃವಿಶೇಷಣ – ಕರ್ತೃಪದ – ಕರ್ಮವಿಶೇಷಣ – ಕರ್ಮಪದ – ಕ್ರಿಯಾವಿಶೇಷಣ – ಕ್ರಿಯಾಪದ\n\nವಿವರಣೆ: ಹಳ್ಳಿಯ (ಕರ್ತೃವಿಶೇಷಣ) ಮುದುಕನು (ಕರ್ತೃ) ಒಳಗಿದ್ದ (ಕರ್ಮವಿಶೇಷಣ) ಹೆಂಡತಿಯನ್ನು (ಕರ್ಮ) ಜೋರಾಗಿ (ಕ್ರಿಯಾವಿಶೇಷಣ) ಕರೆದನು (ಕ್ರಿಯಾಪದ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಕರ್ತೃವಿಶೇಷಣ – ಕರ್ತೃಪದ – ಕರ್ಮವಿಶೇಷಣ – ಕರ್ಮಪದ – ಕ್ರಿಯಾವಿಶೇಷಣ – ಕ್ರಿಯಾಪದ\n\nವಿವರಣೆ: ಹಳ್ಳಿಯ (ಕರ್ತೃವಿಶೇಷಣ) ಮುದುಕನು (ಕರ್ತೃ) ಒಳಗಿದ್ದ (ಕರ್ಮವಿಶೇಷಣ) ಹೆಂಡತಿಯನ್ನು (ಕರ್ಮ) ಜೋರಾಗಿ (ಕ್ರಿಯಾವಿಶೇಷಣ) ಕರೆದನು (ಕ್ರಿಯಾಪದ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0010",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0006",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 54,
@@ -1893,7 +2483,17 @@
     "option_4_kannada": "ಹೇಳಿಕೆ 3 ಮಾತ್ರ ತಪ್ಪು",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Only Statement 3 is wrong\n\nExplanation: Statements 1 and 2 are correct. Statement 3 is wrong: school grammar lists four main types of verb by meaning (kaalaarthaka, vidhyarthaka, nishedhaarthaka and sambhaavanaarthaka/samshayaarthaka), not six.\n\nOptions 1, 2 and 3 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೇಳಿಕೆ 3 ಮಾತ್ರ ತಪ್ಪು\n\nವಿವರಣೆ: ಹೇಳಿಕೆ 1, 2 ಸರಿ; ಕ್ರಿಯಾಪದಗಳು ಕಾಲಾರ್ಥಕ, ವಿಧ್ಯರ್ಥಕ, ನಿಷೇಧಾರ್ಥಕ, ಸಂಭಾವನಾರ್ಥಕ – ನಾಲ್ಕು ಪ್ರಕಾರ; ಆದ್ದರಿಂದ ಹೇಳಿಕೆ 3 ತಪ್ಪು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೇಳಿಕೆ 3 ಮಾತ್ರ ತಪ್ಪು\n\nವಿವರಣೆ: ಹೇಳಿಕೆ 1, 2 ಸರಿ; ಕ್ರಿಯಾಪದಗಳು ಕಾಲಾರ್ಥಕ, ವಿಧ್ಯರ್ಥಕ, ನಿಷೇಧಾರ್ಥಕ, ಸಂಭಾವನಾರ್ಥಕ – ನಾಲ್ಕು ಪ್ರಕಾರ; ಆದ್ದರಿಂದ ಹೇಳಿಕೆ 3 ತಪ್ಪು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 55,
@@ -1928,7 +2528,17 @@
     "option_4_kannada": "ಹೇಳಿಕೆ 1 ಮತ್ತು ಹೇಳಿಕೆ 2 ಸರಿ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Statements 1 and 3 are correct\n\nExplanation: In the passive the object is predominant (Statement 1 is correct), and 'al padu' is added (kollu + al padu + itu = kollalpattitu; Statement 3 is correct). Statement 2 reverses the cases: the subject is in the tritiya case and the object in the prathama case.\n\nOptions 1, 2 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ 1 ಮತ್ತು ಹೇಳಿಕೆ 3 ಸರಿ\n\nವಿವರಣೆ: ಕರ್ಮಣಿಯಲ್ಲಿ ಕರ್ಮ ಪ್ರಧಾನ (ಹೇಳಿಕೆ 1 ಸರಿ); 'ಅಲ್ ಪಡು' ಸೇರುತ್ತದೆ (ಹೇಳಿಕೆ 3 ಸರಿ); ಕರ್ತೃ ತೃತೀಯಾ, ಕರ್ಮ ಪ್ರಥಮಾ – ಹೇಳಿಕೆ 2 ತಪ್ಪು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ 1 ಮತ್ತು ಹೇಳಿಕೆ 3 ಸರಿ\n\nವಿವರಣೆ: ಕರ್ಮಣಿಯಲ್ಲಿ ಕರ್ಮ ಪ್ರಧಾನ (ಹೇಳಿಕೆ 1 ಸರಿ); 'ಅಲ್ ಪಡು' ಸೇರುತ್ತದೆ (ಹೇಳಿಕೆ 3 ಸರಿ); ಕರ್ತೃ ತೃತೀಯಾ, ಕರ್ಮ ಪ್ರಥಮಾ – ಹೇಳಿಕೆ 2 ತಪ್ಪು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 56,
@@ -1963,7 +2573,17 @@
     "option_4_kannada": "ಪಾಶವೀವೃತ್ತಿ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Paashaveevritti\n\nExplanation: Paashavee (beastly, from pashu with a taddhita change) + vritti (conduct) = 'paashaveevritti' (bestial behaviour), with a long 'ee'.\n\nOptions 1, 2 and 3 are incorrect spellings.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಪಾಶವೀವೃತ್ತಿ\n\nವಿವರಣೆ: ಪಾಶವೀ (ಪಶು → ಪಾಶವ) + ವೃತ್ತಿ = ಪಾಶವೀವೃತ್ತಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಪಾಶವೀವೃತ್ತಿ\n\nವಿವರಣೆ: ಪಾಶವೀ (ಪಶು → ಪಾಶವ) + ವೃತ್ತಿ = ಪಾಶವೀವೃತ್ತಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 57,
@@ -1998,7 +2618,17 @@
     "option_4_kannada": "ಹುರುಳು = ತಿರುಳು, ಸತ್ವ, ಕೆಳಕ್ಕೆ ಬೀಳು",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Age = sprout, seedling, garden\n\nExplanation: The key accepts 'age' = sprout, seedling, garden (age means a young shoot or seedling). The other sets contain a wrong meaning: 'hoo' for haralu, 'elubu' (bone, which is asthi) for asti, and 'fall down' for hurulu.\n\nOptions 2, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಅಗೆ = ಮೊಳಕೆ, ಸಸಿ, ತೋಟ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ 'ಅಗೆ = ಮೊಳಕೆ, ಸಸಿ, ತೋಟ' ಸರಿ; ಉಳಿದವುಗಳಲ್ಲಿ ತಪ್ಪು ಅರ್ಥ ಸೇರಿದೆ (ಹರಳು–ಹೂ, ಅಸ್ತಿ–ಎಲುಬು (ಅಸ್ಥಿ), ಹುರುಳು–ಕೆಳಕ್ಕೆ ಬೀಳು).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಅಗೆ = ಮೊಳಕೆ, ಸಸಿ, ತೋಟ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ 'ಅಗೆ = ಮೊಳಕೆ, ಸಸಿ, ತೋಟ' ಸರಿ; ಉಳಿದವುಗಳಲ್ಲಿ ತಪ್ಪು ಅರ್ಥ ಸೇರಿದೆ (ಹರಳು–ಹೂ, ಅಸ್ತಿ–ಎಲುಬು (ಅಸ್ಥಿ), ಹುರುಳು–ಕೆಳಕ್ಕೆ ಬೀಳು).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0013",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 58,
@@ -2032,7 +2662,17 @@
     "option_4_kannada": "ಅರಿಕೆ – ಭಿನ್ನಹ, ವಿಜ್ಞಾಪನೆ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Avakandi – so much, impossible\n\nExplanation: 'Avakandi' does not mean 'so much, impossible', so this pair is wrong. Parpaatu (confusion), asavali (exhaustion) and arike (petition) are correctly glossed.\n\nOptions 1, 3 and 4 are incorrect: they are correct pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಅವಕಂದಿ – ಅಷ್ಟೊಂದು, ಅಸಾಧ್ಯ\n\nವಿವರಣೆ: 'ಅವಕಂದಿ' ಗೆ 'ಅಷ್ಟೊಂದು, ಅಸಾಧ್ಯ' ಅರ್ಥವಲ್ಲ; ಉಳಿದವು ಸರಿ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಅವಕಂದಿ – ಅಷ್ಟೊಂದು, ಅಸಾಧ್ಯ\n\nವಿವರಣೆ: 'ಅವಕಂದಿ' ಗೆ 'ಅಷ್ಟೊಂದು, ಅಸಾಧ್ಯ' ಅರ್ಥವಲ್ಲ; ಉಳಿದವು ಸರಿ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 59,
@@ -2067,7 +2707,17 @@
     "option_4_kannada": "ಕಾಲಸೂಚಕ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Dhaatu (verb root)\n\nExplanation: A dhaatu (verb root, e.g. maadu, hogu) denotes an action by itself, before any aakhyaata suffix is added.\n\nOptions 1, 2 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಧಾತು\n\nವಿವರಣೆ: ಆಖ್ಯಾತ ಪ್ರತ್ಯಯ ಸೇರದೇ ಕ್ರಿಯೆಯನ್ನು ಸೂಚಿಸುವ ಮೂಲರೂಪ ಧಾತು (ಮಾಡು, ಹೋಗು).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಧಾತು\n\nವಿವರಣೆ: ಆಖ್ಯಾತ ಪ್ರತ್ಯಯ ಸೇರದೇ ಕ್ರಿಯೆಯನ್ನು ಸೂಚಿಸುವ ಮೂಲರೂಪ ಧಾತು (ಮಾಡು, ಹೋಗು).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 60,
@@ -2102,7 +2752,17 @@
     "option_4_kannada": "ಸಾಪೇಕ್ಷಾರ್ಥ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Sambhaavanaartha (possibility)\n\nNote: the answer follows the official KEA key (option 2, sambhaavanaartha), which reads 'hachchevu' (-evu / -eevu, as in 'bandevu', 'maadevu') as a possibility form. I would have chosen vidhyartha (option 3), since in D. S. Karki's song the line is a resolve or exhortation ('let us light').\n\nOptions 1 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಸಂಭಾವನಾರ್ಥ\n\nಸೂಚನೆ: ಉತ್ತರವನ್ನು KEA ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ (ಆಯ್ಕೆ 2, ಸಂಭಾವನಾರ್ಥ) ನೀಡಲಾಗಿದೆ – 'ಹಚ್ಚೇವು' (ಬಂದೇವು, ಮಾಡೇವು ಮಾದರಿಯ) ಸಂಭಾವನಾರ್ಥಕ ರೂಪ. ಡಿ.ಎಸ್. ಕರ್ಕಿಯವರ ಗೀತೆಯಲ್ಲಿ ಇದು 'ಹಚ್ಚೋಣ' ಎಂಬ ಪ್ರೇರಣಾರ್ಥದಲ್ಲಿರುವುದರಿಂದ ವಿಧ್ಯರ್ಥ (ಆಯ್ಕೆ 3) ಎಂದೂ ಹೇಳಬಹುದು.\n\nಆಯ್ಕೆ 1 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಸಂಭಾವನಾರ್ಥ\n\nಸೂಚನೆ: ಉತ್ತರವನ್ನು KEA ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ (ಆಯ್ಕೆ 2, ಸಂಭಾವನಾರ್ಥ) ನೀಡಲಾಗಿದೆ – 'ಹಚ್ಚೇವು' (ಬಂದೇವು, ಮಾಡೇವು ಮಾದರಿಯ) ಸಂಭಾವನಾರ್ಥಕ ರೂಪ. ಡಿ.ಎಸ್. ಕರ್ಕಿಯವರ ಗೀತೆಯಲ್ಲಿ ಇದು 'ಹಚ್ಚೋಣ' ಎಂಬ ಪ್ರೇರಣಾರ್ಥದಲ್ಲಿರುವುದರಿಂದ ವಿಧ್ಯರ್ಥ (ಆಯ್ಕೆ 3) ಎಂದೂ ಹೇಳಬಹುದು.\n\nಆಯ್ಕೆ 1 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 61,
@@ -2137,7 +2797,17 @@
     "option_4_kannada": "ಗುಡಿ, ಹೆಂಗಸು, ಮನೆ, ಕಾಯಿ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Krishna, naayi, ettu, muduka\n\nExplanation: Krishna, dog, ox and old man are all living beings.\n\nOptions 2, 3 and 4 are incorrect: they include inanimate things.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಕೃಷ್ಣ, ನಾಯಿ, ಎತ್ತು, ಮುದುಕ\n\nವಿವರಣೆ: ಕೃಷ್ಣ, ನಾಯಿ, ಎತ್ತು, ಮುದುಕ – ಎಲ್ಲವೂ ಚೇತನ ವಸ್ತುಗಳು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಕೃಷ್ಣ, ನಾಯಿ, ಎತ್ತು, ಮುದುಕ\n\nವಿವರಣೆ: ಕೃಷ್ಣ, ನಾಯಿ, ಎತ್ತು, ಮುದುಕ – ಎಲ್ಲವೂ ಚೇತನ ವಸ್ತುಗಳು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 62,
@@ -2173,7 +2843,17 @@
     "option_4_kannada": "ಪಟ್ಟಣ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Vidvaamsa\n\nExplanation: 'Vidvaamsa' (scholar) names a person by a quality (learning), so it is an anvarthanaama.\n\nOptions 1, 2 and 4 are incorrect: Shankara is an ankitanaama, and parvata and pattana are roodhanaamas.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ವಿದ್ವಾಂಸ\n\nವಿವರಣೆ: 'ವಿದ್ವಾಂಸ' – ಗುಣವನ್ನು ಆಧರಿಸಿದ ಅನ್ವರ್ಥನಾಮ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ವಿದ್ವಾಂಸ\n\nವಿವರಣೆ: 'ವಿದ್ವಾಂಸ' – ಗುಣವನ್ನು ಆಧರಿಸಿದ ಅನ್ವರ್ಥನಾಮ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 63,
@@ -2208,7 +2888,17 @@
     "option_4_kannada": "RTQSP",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) SPRTQ\n\nExplanation: 'Bisineeru snaana namagellaa appaayamaana, aadare kattige abhaava' (A hot-water bath is pleasing to all of us, but firewood is scarce) gives S P R T Q.\n\nOptions 1, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) SPRTQ\n\nವಿವರಣೆ: 'ಬಿಸಿನೀರು ಸ್ನಾನ ನಮಗೆಲ್ಲಾ ಅಪ್ಯಾಯಮಾನ ಆದರೆ ಕಟ್ಟಿಗೆ ಅಭಾವ' – SPRTQ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) SPRTQ\n\nವಿವರಣೆ: 'ಬಿಸಿನೀರು ಸ್ನಾನ ನಮಗೆಲ್ಲಾ ಅಪ್ಯಾಯಮಾನ ಆದರೆ ಕಟ್ಟಿಗೆ ಅಭಾವ' – SPRTQ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0010",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 64,
@@ -2244,7 +2934,17 @@
     "option_4_kannada": "a - iv, b - ii, c - v, d - iii",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a-v, b-iv, c-i, d-ii\n\nExplanation: Hirime (hiri + me) is a taddhitaanta bhaavanaama; chikka is a gunavaachaka; maata (maadu + ta) is a kridanta bhaavanaama; anthaddu is a prakaaravaachaka.\n\nOptions 2, 3 and 4 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a - v, b - iv, c - i, d - ii\n\nವಿವರಣೆ: ಹಿರಿಮೆ – ತದ್ಧಿತಾಂತ ಭಾವನಾಮ; ಚಿಕ್ಕ – ಗುಣವಾಚಕ; ಮಾಟ – ಕೃದಂತ ಭಾವನಾಮ; ಅಂಥದ್ದು – ಪ್ರಕಾರವಾಚಕ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a - v, b - iv, c - i, d - ii\n\nವಿವರಣೆ: ಹಿರಿಮೆ – ತದ್ಧಿತಾಂತ ಭಾವನಾಮ; ಚಿಕ್ಕ – ಗುಣವಾಚಕ; ಮಾಟ – ಕೃದಂತ ಭಾವನಾಮ; ಅಂಥದ್ದು – ಪ್ರಕಾರವಾಚಕ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 65,
@@ -2279,7 +2979,23 @@
     "option_4_kannada": "ಹೇಳಿಕೆ 1, 2 ಮತ್ತು 3 ಸರಿ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Statements 1, 2 and 3 are correct\n\nExplanation: All three statements describe upasargas as presented in school grammar: they are mostly used with Sanskrit words, are added before words to change their meaning, and include forms such as abhi, ni and sat.\n\nOptions 1, 2 and 3 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೇಳಿಕೆ 1, 2 ಮತ್ತು 3 ಸರಿ\n\nವಿವರಣೆ: ಮೂರೂ ಹೇಳಿಕೆಗಳು ಉಪಸರ್ಗಗಳ ಬಗ್ಗೆ ಸರಿಯಾದ ವಿವರಣೆ ನೀಡುತ್ತವೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೇಳಿಕೆ 1, 2 ಮತ್ತು 3 ಸರಿ\n\nವಿವರಣೆ: ಮೂರೂ ಹೇಳಿಕೆಗಳು ಉಪಸರ್ಗಗಳ ಬಗ್ಗೆ ಸರಿಯಾದ ವಿವರಣೆ ನೀಡುತ್ತವೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 66,
@@ -2314,7 +3030,23 @@
     "option_4_kannada": "ಲಿಂಗಗಳು",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Pronouns (sarvanaamas)\n\nExplanation: Pronouns form a small, closed set that is native to each language and is rarely borrowed. Nouns, adjectives and even verb roots are borrowed freely.\n\nOptions 2, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಸರ್ವನಾಮಗಳು\n\nವಿವರಣೆ: ಸರ್ವನಾಮಗಳು ಭಾಷೆಯ ಮೂಲಭೂತ, ಸ್ಥಿರ ಅಂಶ; ಅನ್ಯಭಾಷೆಗಳಿಂದ ಎರವಲು ಪಡೆಯಲಾಗದು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಸರ್ವನಾಮಗಳು\n\nವಿವರಣೆ: ಸರ್ವನಾಮಗಳು ಭಾಷೆಯ ಮೂಲಭೂತ, ಸ್ಥಿರ ಅಂಶ; ಅನ್ಯಭಾಷೆಗಳಿಂದ ಎರವಲು ಪಡೆಯಲಾಗದು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0006",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 67,
@@ -2349,7 +3081,17 @@
     "option_4_kannada": "ಸಂಬಂಧಾರ್ಥಕ ಸರ್ವನಾಮಗಳು",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Sambandhaarthaka (relative)\n\nExplanation: Kannada has personal (naanu), reflexive (taanu) and interrogative (yaaru) pronouns, but no relative pronouns (like English 'who/which'). Relative clauses are formed with participles instead.\n\nOptions 1, 2 and 3 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಸಂಬಂಧಾರ್ಥಕ ಸರ್ವನಾಮಗಳು\n\nವಿವರಣೆ: ಕನ್ನಡದಲ್ಲಿ ಪುರುಷಾರ್ಥಕ, ಆತ್ಮಾರ್ಥಕ, ಪ್ರಶ್ನಾರ್ಥಕ ಸರ್ವನಾಮಗಳಿವೆ; ಸಂಬಂಧಾರ್ಥಕ ಸರ್ವನಾಮಗಳಿಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಸಂಬಂಧಾರ್ಥಕ ಸರ್ವನಾಮಗಳು\n\nವಿವರಣೆ: ಕನ್ನಡದಲ್ಲಿ ಪುರುಷಾರ್ಥಕ, ಆತ್ಮಾರ್ಥಕ, ಪ್ರಶ್ನಾರ್ಥಕ ಸರ್ವನಾಮಗಳಿವೆ; ಸಂಬಂಧಾರ್ಥಕ ಸರ್ವನಾಮಗಳಿಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 68,
@@ -2384,7 +3126,23 @@
     "option_4_kannada": "ಅನಿತು – ಇನಿತು",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Tukaaraanta – dukaaraanta\n\nExplanation: The key gives the tukaaraanta and dukaaraanta gunavaachakas (Old Kannada forms such as 'kiridu', 'piridu') as the ones now rarely used.\n\nOptions 1, 3 and 4 are incorrect according to the key.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ತುಕಾರಾಂತ – ದುಕಾರಾಂತ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ತುಕಾರಾಂತ–ದುಕಾರಾಂತ ಗುಣವಾಚಕಗಳು ಹೊಸಗನ್ನಡದಲ್ಲಿ ಕಡಿಮೆ ಬಳಕೆಯಲ್ಲಿವೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ತುಕಾರಾಂತ – ದುಕಾರಾಂತ\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ತುಕಾರಾಂತ–ದುಕಾರಾಂತ ಗುಣವಾಚಕಗಳು ಹೊಸಗನ್ನಡದಲ್ಲಿ ಕಡಿಮೆ ಬಳಕೆಯಲ್ಲಿವೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 69,
@@ -2419,7 +3177,17 @@
     "option_4_kannada": "ಹೇಳಿಕೆ 1 ಮತ್ತು ಹೇಳಿಕೆ 3 ತಪ್ಪು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Only Statement 3 is wrong\n\nExplanation: The key treats Statement 3 as the only wrong statement: the 'vu' aagama is not restricted to the masculine plural (it occurs in neuter forms such as avu, ivu and halavu).\n\nNote: Statement 2 is also questionable, because '-ndiru' occurs with masculine nouns too (annandiru). The answer follows the official key.\n\nOptions 1, 2 and 4 are incorrect according to the key.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ 3 ಮಾತ್ರ ತಪ್ಪು\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಹೇಳಿಕೆ 3 ಮಾತ್ರ ತಪ್ಪು – 'ವು' ಆಗಮ ಪುಲ್ಲಿಂಗ ಬಹುವಚನಕ್ಕೆ ಮಾತ್ರ ಸೀಮಿತವಲ್ಲ (ಅವು, ಇವು, ಹಲವು).\n\nಸೂಚನೆ: 'ಂದಿರು' ಪುಲ್ಲಿಂಗದಲ್ಲೂ ಬರುವುದರಿಂದ (ಅಣ್ಣಂದಿರು) ಹೇಳಿಕೆ 2 ಸಹ ಚರ್ಚಾಸ್ಪದ; ಉತ್ತರ ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ 3 ಮಾತ್ರ ತಪ್ಪು\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಹೇಳಿಕೆ 3 ಮಾತ್ರ ತಪ್ಪು – 'ವು' ಆಗಮ ಪುಲ್ಲಿಂಗ ಬಹುವಚನಕ್ಕೆ ಮಾತ್ರ ಸೀಮಿತವಲ್ಲ (ಅವು, ಇವು, ಹಲವು).\n\nಸೂಚನೆ: 'ಂದಿರು' ಪುಲ್ಲಿಂಗದಲ್ಲೂ ಬರುವುದರಿಂದ (ಅಣ್ಣಂದಿರು) ಹೇಳಿಕೆ 2 ಸಹ ಚರ್ಚಾಸ್ಪದ; ಉತ್ತರ ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 70,
@@ -2454,7 +3222,17 @@
     "option_4_kannada": "a - ii, b - iii, c - i, d - iv",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a-iv, b-v, c-i, d-ii\n\nExplanation: 'Praamaanika' (honest) is a quality; 'saakashtu' (enough) is a quantity; 'namma' (our) shows relation; 'Gaandhijiyavara' (Gandhiji's) refers to a person.\n\nOptions 2, 3 and 4 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a - iv, b - v, c - i, d - ii\n\nವಿವರಣೆ: ಪ್ರಾಮಾಣಿಕ – ಗುಣವಾಚಕ; ಸಾಕಷ್ಟು – ಪರಿಮಾಣವಾಚಕ; ನಮ್ಮ – ಸಂಬಂಧವಾಚಕ; ಗಾಂಧೀಜಿಯವರ – ವ್ಯಕ್ತಿವಾಚಕ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a - iv, b - v, c - i, d - ii\n\nವಿವರಣೆ: ಪ್ರಾಮಾಣಿಕ – ಗುಣವಾಚಕ; ಸಾಕಷ್ಟು – ಪರಿಮಾಣವಾಚಕ; ನಮ್ಮ – ಸಂಬಂಧವಾಚಕ; ಗಾಂಧೀಜಿಯವರ – ವ್ಯಕ್ತಿವಾಚಕ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 71,
@@ -2489,7 +3267,17 @@
     "option_4_kannada": "a - iv, b - ii, c - iii, d - i",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a-iii, b-iv, c-v, d-i\n\nExplanation: Naanu, ellaa and olleya take the gender of the referent (vaachyalinga). Jana, koosu and dandu are always neuter (nityanapumsaka). Shani, soorya and mangala are masculine but take neuter verbs (pumnapumsaka). Devate, Sarasvati and Lakshmi are feminine but take neuter verbs (streenapumsaka).\n\nOptions 1, 3 and 4 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a - iii, b - iv, c - v, d - i\n\nವಿವರಣೆ: ನಾನು, ಎಲ್ಲಾ, ಒಳ್ಳೆಯ – ವಾಚ್ಯಲಿಂಗ; ಜನ, ಕೂಸು, ದಂಡು – ನಿತ್ಯನಪುಂಸಕ; ಶನಿ, ಸೂರ್ಯ, ಮಂಗಳ – ಪುನ್ನಪುಂಸಕ; ದೇವತೆ, ಸರಸ್ವತಿ, ಲಕ್ಷ್ಮೀ – ಸ್ತ್ರೀನಪುಂಸಕ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a - iii, b - iv, c - v, d - i\n\nವಿವರಣೆ: ನಾನು, ಎಲ್ಲಾ, ಒಳ್ಳೆಯ – ವಾಚ್ಯಲಿಂಗ; ಜನ, ಕೂಸು, ದಂಡು – ನಿತ್ಯನಪುಂಸಕ; ಶನಿ, ಸೂರ್ಯ, ಮಂಗಳ – ಪುನ್ನಪುಂಸಕ; ದೇವತೆ, ಸರಸ್ವತಿ, ಲಕ್ಷ್ಮೀ – ಸ್ತ್ರೀನಪುಂಸಕ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 72,
@@ -2525,7 +3313,23 @@
     "option_4_kannada": "ನಾಗಚಂದ್ರ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Keshiraja\n\nExplanation: Keshiraja, in 'Shabdamanidarpana', describes nine kinds of gender, of which masculine, feminine and neuter are the three main ones.\n\nOptions 2, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಕೇಶೀರಾಜ\n\nವಿವರಣೆ: ಕೇಶೀರಾಜನು 'ಶಬ್ದಮಣಿದರ್ಪಣ'ದಲ್ಲಿ ಒಂಬತ್ತು ಲಿಂಗಗಳನ್ನು ಹೇಳಿ, ಅವುಗಳಲ್ಲಿ ಮೂರು ಪ್ರಸಿದ್ಧವೆಂದಿದ್ದಾನೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಕೇಶೀರಾಜ\n\nವಿವರಣೆ: ಕೇಶೀರಾಜನು 'ಶಬ್ದಮಣಿದರ್ಪಣ'ದಲ್ಲಿ ಒಂಬತ್ತು ಲಿಂಗಗಳನ್ನು ಹೇಳಿ, ಅವುಗಳಲ್ಲಿ ಮೂರು ಪ್ರಸಿದ್ಧವೆಂದಿದ್ದಾನೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 73,
@@ -2560,7 +3364,17 @@
     "option_4_kannada": "ಹೇಳಿಕೆ 1, ಹೇಳಿಕೆ 2 ಮತ್ತು ಹೇಳಿಕೆ 3 ಸರಿ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Statements 1, 2 and 3 are correct\n\nExplanation: All three statements match Keshiraja's rules on plural suffixes. Gal/kal are mainly neuter (maragal) but also occur with masculine and feminine words (gurugal, taayigal). Ar/ir/dir/vir form masculine and feminine plurals (arasar, annandir).\n\nOptions 1, 2 and 3 are incorrect: they leave out correct statements.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೇಳಿಕೆ 1, ಹೇಳಿಕೆ 2 ಮತ್ತು ಹೇಳಿಕೆ 3 ಸರಿ\n\nವಿವರಣೆ: ಗಳ್/ಕಳ್ ಮುಖ್ಯವಾಗಿ ನಪುಂಸಕ (ಮರಗಳ್), ಕೆಲವೊಮ್ಮೆ ಪುಂ/ಸ್ತ್ರೀ (ಗುರುಗಳ್); ಅರ್, ಇರ್, ದಿರ್, ವಿರ್ ಪುಂ/ಸ್ತ್ರೀ ಬಹುವಚನ – ಮೂರೂ ಸರಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೇಳಿಕೆ 1, ಹೇಳಿಕೆ 2 ಮತ್ತು ಹೇಳಿಕೆ 3 ಸರಿ\n\nವಿವರಣೆ: ಗಳ್/ಕಳ್ ಮುಖ್ಯವಾಗಿ ನಪುಂಸಕ (ಮರಗಳ್), ಕೆಲವೊಮ್ಮೆ ಪುಂ/ಸ್ತ್ರೀ (ಗುರುಗಳ್); ಅರ್, ಇರ್, ದಿರ್, ವಿರ್ ಪುಂ/ಸ್ತ್ರೀ ಬಹುವಚನ – ಮೂರೂ ಸರಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 74,
@@ -2595,7 +3409,17 @@
     "option_4_kannada": "ಸರಸರ, ದಡದಡ, ಥಳಥಳ, ಅಕಟಕಟಾ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Sarasara, dadadada, thalathala, akatakataa\n\nExplanation: Groups 1–3 are forms of dvirukti (repetition of meaningful words or parts of words). Group 4 contains anukaranaavyayas (onomatopoeic sound words), so it does not belong.\n\nOptions 1, 2 and 3 are incorrect: they are dvirukti groups.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಸರಸರ, ದಡದಡ, ಥಳಥಳ, ಅಕಟಕಟಾ\n\nವಿವರಣೆ: 1–3 ಗುಂಪುಗಳು ದ್ವಿರುಕ್ತಿ ರೂಪಗಳು; 4ನೇ ಗುಂಪು ಅನುಕರಣಾವ್ಯಯಗಳು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಸರಸರ, ದಡದಡ, ಥಳಥಳ, ಅಕಟಕಟಾ\n\nವಿವರಣೆ: 1–3 ಗುಂಪುಗಳು ದ್ವಿರುಕ್ತಿ ರೂಪಗಳು; 4ನೇ ಗುಂಪು ಅನುಕರಣಾವ್ಯಯಗಳು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 75,
@@ -2630,7 +3454,17 @@
     "option_4_kannada": "a - ii, b - v, c - i, d - iii",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a-v, b-iii, c-iv, d-i\n\nExplanation: The key matches: proximity – 'ide ide' (right here); joy – 'kudu kudu' (give, give); pain – 'puli puli' (tiger, tiger, a cry of fear); excess – 'lesu lesu' (good, very good).\n\nNote: 'tutta tudi' (the very tip) is also a proximity/extremity form. The answer follows the official key.\n\nOptions 1, 3 and 4 are incorrect according to the key.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a - v, b - iii, c - iv, d - i\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ: ಸಾಮೀಪ್ಯ – ಇದೆ ಇದೆ; ಸಂಭ್ರಮ – ಕುಡು ಕುಡು; ಬಾಧೆ – ಪುಲಿ ಪುಲಿ; ಆಧಿಕ್ಯ – ಲೇಸು ಲೇಸು.\n\nಸೂಚನೆ: 'ತುತ್ತ ತುದಿ' ಕೂಡ ಸಾಮೀಪ್ಯ/ಅತಿಶಯ ರೂಪ; ಉತ್ತರ ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a - v, b - iii, c - iv, d - i\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ: ಸಾಮೀಪ್ಯ – ಇದೆ ಇದೆ; ಸಂಭ್ರಮ – ಕುಡು ಕುಡು; ಬಾಧೆ – ಪುಲಿ ಪುಲಿ; ಆಧಿಕ್ಯ – ಲೇಸು ಲೇಸು.\n\nಸೂಚನೆ: 'ತುತ್ತ ತುದಿ' ಕೂಡ ಸಾಮೀಪ್ಯ/ಅತಿಶಯ ರೂಪ; ಉತ್ತರ ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0015",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 76,
@@ -2665,7 +3499,23 @@
     "option_4_kannada": "ದ, ದಪ, ಗಾರ, ಕಾರ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Gaara, adiga, ali, ara\n\nExplanation: -gaara (balegaara), -aadiga (haavaadiga), -ali and -ara are taddhita suffixes that form nouns from nouns.\n\nOptions 2, 3 and 4 are incorrect: option 2 lists case suffixes, and the others mix in non-taddhita elements.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಗಾರ, ಆಡಿಗ, ಅಳಿ, ಅರ\n\nವಿವರಣೆ: ಗಾರ (ಬಳೆಗಾರ), ಆಡಿಗ (ಹಾವಾಡಿಗ), ಅಳಿ, ಅರ – ತದ್ಧಿತ ಪ್ರತ್ಯಯಗಳು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಗಾರ, ಆಡಿಗ, ಅಳಿ, ಅರ\n\nವಿವರಣೆ: ಗಾರ (ಬಳೆಗಾರ), ಆಡಿಗ (ಹಾವಾಡಿಗ), ಅಳಿ, ಅರ – ತದ್ಧಿತ ಪ್ರತ್ಯಯಗಳು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 77,
@@ -2700,7 +3550,23 @@
     "option_4_kannada": "ಮಾಡಿವ – ನಿಷೇಧಾರ್ಥಕ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Balegaara – taddhitaanta\n\nExplanation: Bale + gaara = balegaara (bangle seller), a taddhitaanta noun.\n\nOptions 2, 3 and 4 are incorrect: badatana is a taddhitaanta bhaavanaama, maaduttaane is a finite verb, and maadiva is not a negative form.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಬಳೆಗಾರ – ತದ್ಧಿತಾಂತ\n\nವಿವರಣೆ: ಬಳೆ + ಗಾರ = ಬಳೆಗಾರ – ತದ್ಧಿತಾಂತ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಬಳೆಗಾರ – ತದ್ಧಿತಾಂತ\n\nವಿವರಣೆ: ಬಳೆ + ಗಾರ = ಬಳೆಗಾರ – ತದ್ಧಿತಾಂತ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 78,
@@ -2735,7 +3601,23 @@
     "option_4_kannada": "ಹತ್ತನೆಯ, ಕಂಬಾರ, ಮಡಿವಾಳ, ಓಲೆಕಾರ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Heggadati, lekkiga, hanavanta, manegaagi\n\nExplanation: 'Manegaagi' (mane + ge + aagi) is a noun with a case suffix and a postposition, not a taddhitaanta, so group 3 is not entirely taddhitaanta.\n\nOptions 1, 2 and 4 are incorrect: all their words are taddhitaantas.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೆಗ್ಗಡತಿ, ಲೆಕ್ಕಿಗ, ಹಣವಂತ, ಮನೆಗಾಗಿ\n\nವಿವರಣೆ: 'ಮನೆಗಾಗಿ' – ವಿಭಕ್ತಿಪ್ರತ್ಯಯ ಸೇರಿದ ರೂಪ, ತದ್ಧಿತಾಂತವಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೆಗ್ಗಡತಿ, ಲೆಕ್ಕಿಗ, ಹಣವಂತ, ಮನೆಗಾಗಿ\n\nವಿವರಣೆ: 'ಮನೆಗಾಗಿ' – ವಿಭಕ್ತಿಪ್ರತ್ಯಯ ಸೇರಿದ ರೂಪ, ತದ್ಧಿತಾಂತವಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 79,
@@ -2770,7 +3652,17 @@
     "option_4_kannada": "ಚತುರ್ಥಿ, ತೃತೀಯ, ಸಪ್ತಮಿ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Tritiya, chaturthi, shashthi\n\nExplanation: The tritiya (-im/-inda), chaturthi (-ke/-ge) and shashthi (-a) suffixes have remained essentially the same through the three stages. Prathama (-m/-u), dvitiya (-am/-annu) and saptami (-ol/-alli) changed.\n\nOptions 2, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ತೃತೀಯ, ಚತುರ್ಥಿ, ಷಷ್ಠಿ\n\nವಿವರಣೆ: ತೃತೀಯ (ಇಂ/ಇಂದ), ಚತುರ್ಥಿ (ಕೆ/ಗೆ), ಷಷ್ಠಿ (ಅ) ಮೂರು ಹಂತಗಳಲ್ಲೂ ಹೆಚ್ಚುಕಡಿಮೆ ಹಾಗೆಯೇ ಉಳಿದಿವೆ; ಪ್ರಥಮಾ, ದ್ವಿತೀಯಾ, ಸಪ್ತಮಿ ಬದಲಾಗಿವೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ತೃತೀಯ, ಚತುರ್ಥಿ, ಷಷ್ಠಿ\n\nವಿವರಣೆ: ತೃತೀಯ (ಇಂ/ಇಂದ), ಚತುರ್ಥಿ (ಕೆ/ಗೆ), ಷಷ್ಠಿ (ಅ) ಮೂರು ಹಂತಗಳಲ್ಲೂ ಹೆಚ್ಚುಕಡಿಮೆ ಹಾಗೆಯೇ ಉಳಿದಿವೆ; ಪ್ರಥಮಾ, ದ್ವಿತೀಯಾ, ಸಪ್ತಮಿ ಬದಲಾಗಿವೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 80,
@@ -2805,7 +3697,17 @@
     "option_4_kannada": "ಸಂಬೋಧನಾ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Saptami\n\nExplanation: '-ol' is the Old Kannada saptami (locative) suffix: samshayadol = samshayadalli.\n\nOptions 1, 2 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಸಪ್ತಮಿ\n\nವಿವರಣೆ: 'ಒಳ್' – ಹಳಗನ್ನಡ ಸಪ್ತಮೀ ಪ್ರತ್ಯಯ (ಸಂಶಯದೊಳ್ = ಸಂಶಯದಲ್ಲಿ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಸಪ್ತಮಿ\n\nವಿವರಣೆ: 'ಒಳ್' – ಹಳಗನ್ನಡ ಸಪ್ತಮೀ ಪ್ರತ್ಯಯ (ಸಂಶಯದೊಳ್ = ಸಂಶಯದಲ್ಲಿ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 81,
@@ -2840,7 +3742,17 @@
     "option_4_kannada": "a - ii, b - iii, c - i, d - v",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a-ii, b-iii, c-i, d-v\n\nExplanation: Bandige hattidanu = bandiyannu (dvitiya sense); manege yajamaana = maneya (shashthi sense); hallakke biddanu = halladalli (saptami sense); aataninda kedaayitu = aatanattanim (panchami sense, expressed with tritiya).\n\nOptions 1, 2 and 3 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - ii, b - iii, c - i, d - v\n\nವಿವರಣೆ: ಬಂಡಿಗೆ = ಬಂಡಿಯನ್ನು (ದ್ವಿತೀಯಾರ್ಥ); ಮನೆಗೆ = ಮನೆಯ (ಷಷ್ಠ್ಯರ್ಥ); ಹಳ್ಳಕ್ಕೆ = ಹಳ್ಳದಲ್ಲಿ (ಸಪ್ತಮ್ಯರ್ಥ); ಆತನಿಂದ = ಪಂಚಮ್ಯರ್ಥದಲ್ಲಿ ತೃತೀಯ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - ii, b - iii, c - i, d - v\n\nವಿವರಣೆ: ಬಂಡಿಗೆ = ಬಂಡಿಯನ್ನು (ದ್ವಿತೀಯಾರ್ಥ); ಮನೆಗೆ = ಮನೆಯ (ಷಷ್ಠ್ಯರ್ಥ); ಹಳ್ಳಕ್ಕೆ = ಹಳ್ಳದಲ್ಲಿ (ಸಪ್ತಮ್ಯರ್ಥ); ಆತನಿಂದ = ಪಂಚಮ್ಯರ್ಥದಲ್ಲಿ ತೃತೀಯ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 82,
@@ -2876,7 +3788,23 @@
     "option_4_kannada": "50",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) 47\n\nExplanation: Keshiraja lists 47 letters for achchagannada (pure Kannada), excluding the Sanskrit-only sounds, out of 57 letters in total including them.\n\nOptions 2, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 47\n\nವಿವರಣೆ: ಕೇಶೀರಾಜನ ಪ್ರಕಾರ ಅಚ್ಚಗನ್ನಡ ವರ್ಣಮಾಲೆಯಲ್ಲಿ 47 ಅಕ್ಷರಗಳು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 47\n\nವಿವರಣೆ: ಕೇಶೀರಾಜನ ಪ್ರಕಾರ ಅಚ್ಚಗನ್ನಡ ವರ್ಣಮಾಲೆಯಲ್ಲಿ 47 ಅಕ್ಷರಗಳು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 83,
@@ -2911,7 +3839,17 @@
     "option_4_kannada": "ಸವಿಯಿಲ್ಲದ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Oppavillada (without grace)\n\nExplanation: The proverb is 'Oppavillada maatu tuppavillada oota': speech without grace or elegance is like a meal without ghee.\n\nOptions 1, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಒಪ್ಪವಿಲ್ಲದ\n\nವಿವರಣೆ: 'ಒಪ್ಪವಿಲ್ಲದ ಮಾತು ತುಪ್ಪವಿಲ್ಲದ ಊಟ'.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಒಪ್ಪವಿಲ್ಲದ\n\nವಿವರಣೆ: 'ಒಪ್ಪವಿಲ್ಲದ ಮಾತು ತುಪ್ಪವಿಲ್ಲದ ಊಟ'.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 84,
@@ -2946,7 +3884,17 @@
     "option_4_kannada": "a - ii, b - iii, c - i, d - v",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a-iii, b-v, c-ii, d-i\n\nExplanation: Hallukisi means to grin sheepishly (pechchaagu); raamabaana means infallible; mukha kappaagu means to be disgraced; gantalu kattu means to be choked with emotion.\n\nOptions 1, 2 and 4 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a - iii, b - v, c - ii, d - i\n\nವಿವರಣೆ: ಹಲ್ಲುಕಿಸಿ – ಪೆಚ್ಚಾಗು; ರಾಮಬಾಣ – ವಿಫಲವಾಗದ್ದು; ಮುಖ ಕಪ್ಪಾಗು – ಅವಮಾನ ಹೊಂದು; ಗಂಟಲು ಕಟ್ಟು – ಗದ್ಗದಿತನಾಗು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a - iii, b - v, c - ii, d - i\n\nವಿವರಣೆ: ಹಲ್ಲುಕಿಸಿ – ಪೆಚ್ಚಾಗು; ರಾಮಬಾಣ – ವಿಫಲವಾಗದ್ದು; ಮುಖ ಕಪ್ಪಾಗು – ಅವಮಾನ ಹೊಂದು; ಗಂಟಲು ಕಟ್ಟು – ಗದ್ಗದಿತನಾಗು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 85,
@@ -2981,7 +3929,17 @@
     "option_4_kannada": "ಸಲುವಾಗಿ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Vanta\n\nExplanation: Ante, osuga, tanaka and saluvaagi are indeclinables (avyayas) used after words to mean like, for, until and for the sake of. '-vanta' (as in hanavanta) is a taddhita suffix, so it does not belong.\n\nOptions 1, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ವಂತ\n\nವಿವರಣೆ: ಅಂತೆ, ಓಸುಗ, ತನಕ, ಸಲುವಾಗಿ – ಅವ್ಯಯಗಳು; 'ವಂತ' ತದ್ಧಿತ ಪ್ರತ್ಯಯ (ಹಣವಂತ).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ವಂತ\n\nವಿವರಣೆ: ಅಂತೆ, ಓಸುಗ, ತನಕ, ಸಲುವಾಗಿ – ಅವ್ಯಯಗಳು; 'ವಂತ' ತದ್ಧಿತ ಪ್ರತ್ಯಯ (ಹಣವಂತ).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 86,
@@ -3016,7 +3974,17 @@
     "option_4_kannada": "\"ಕರ್ಣ, ಹಾಗೆಯೇ ಆಗಲಿ, ಅಂತು ಕೌರವರು ಕ್ಷಯ ಹೊಂದುತ್ತಾರೆ. ಏನು ಮಾಡುವುದು? ದೈವ ಬಲವಾದದ್ದು; ನಿನಗೆ ಶುಭವಾಗಲಿ\"",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) \"Karna! Let it be so; the Kauravas will thus perish; what can be done? Fate is strong! May good befall you!\"\n\nExplanation: The key's option 3 marks the vocative 'Karna!', separates the related clauses with semicolons, and ends the exclamations 'Fate is strong!' and 'May good befall you!' with exclamation marks.\n\nNote: option 1 is also well punctuated. The answer follows the official key.\n\nOptions 2 and 4 are incorrect: they omit the vocative mark or misuse commas.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) \"ಕರ್ಣ! ಹಾಗೆಯೇ ಆಗಲಿ; ಅಂತು ಕೌರವರು ಕ್ಷಯ ಹೊಂದುತ್ತಾರೆ; ಏನು ಮಾಡುವುದು? ದೈವ ಬಲವಾದದ್ದು! ನಿನಗೆ ಶುಭವಾಗಲಿ!\"\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಆಯ್ಕೆ 3 – ಸಂಬೋಧನೆ 'ಕರ್ಣ!', ಅರ್ಧವಿರಾಮಗಳು, ಹಾಗೂ ಭಾವಸೂಚಕ ಚಿಹ್ನೆಗಳು ಸರಿಯಾಗಿ ಬಳಕೆಯಾಗಿವೆ.\n\nಸೂಚನೆ: ಆಯ್ಕೆ 1 ಸಹ ಬಹುಮಟ್ಟಿಗೆ ಸರಿಯಾಗಿದೆ; ಉತ್ತರ ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ.\n\nಆಯ್ಕೆ 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) \"ಕರ್ಣ! ಹಾಗೆಯೇ ಆಗಲಿ; ಅಂತು ಕೌರವರು ಕ್ಷಯ ಹೊಂದುತ್ತಾರೆ; ಏನು ಮಾಡುವುದು? ದೈವ ಬಲವಾದದ್ದು! ನಿನಗೆ ಶುಭವಾಗಲಿ!\"\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಆಯ್ಕೆ 3 – ಸಂಬೋಧನೆ 'ಕರ್ಣ!', ಅರ್ಧವಿರಾಮಗಳು, ಹಾಗೂ ಭಾವಸೂಚಕ ಚಿಹ್ನೆಗಳು ಸರಿಯಾಗಿ ಬಳಕೆಯಾಗಿವೆ.\n\nಸೂಚನೆ: ಆಯ್ಕೆ 1 ಸಹ ಬಹುಮಟ್ಟಿಗೆ ಸರಿಯಾಗಿದೆ; ಉತ್ತರ ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ.\n\nಆಯ್ಕೆ 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0010",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 87,
@@ -3051,7 +4019,17 @@
     "option_4_kannada": "\"ಉಪ್ಪಿನಕಾಯಿ ಭೋ ಚೆಂದಾಗಿದೆ\" ಎಂದ, ಇನ್ನೊಬ್ಬ. \"ಇನ್ನೂ ಹಾಕ್ಲೇನಪ್ಪ?\" ಎಂದರು ಪುಟ್ಟಮ್ಮ, \"ಕೇಳೂದ್ಯಾಕೆ ಹಾಕು ಜಲ್ದಿ\" ಎಂದ ನಂಜ.",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) \"Uppinakaayi bho chendaagide\" enda innobba. \"Innoo haaklenappa?\" endaru Puttamma. \"Keloodyaake haaku jaldi\" enda Nanja.\n\nExplanation: Option 3 ends each speaker's sentence with a full stop and marks Puttamma's question with '?'.\n\nNote: option 1 additionally marks 'Keloodyaake?' as a question, which is arguably better. The answer follows the official key.\n\nOptions 2 and 4 are incorrect: they misplace commas and omit the question mark.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) \"ಉಪ್ಪಿನಕಾಯಿ ಭೋ ಚೆಂದಾಗಿದೆ\" ಎಂದ ಇನ್ನೊಬ್ಬ. \"ಇನ್ನೂ ಹಾಕ್ಲೇನಪ್ಪ?\" ಎಂದರು ಪುಟ್ಟಮ್ಮ. \"ಕೇಳೂದ್ಯಾಕೆ ಹಾಕು ಜಲ್ದಿ\" ಎಂದ ನಂಜ.\n\nವಿವರಣೆ: ಆಯ್ಕೆ 3 – ಪ್ರತಿ ಮಾತಿನ ನಂತರ ಪೂರ್ಣವಿರಾಮ, ಪುಟ್ಟಮ್ಮನ ಪ್ರಶ್ನೆಗೆ '?' ಸರಿಯಾಗಿ ಬಳಕೆಯಾಗಿದೆ.\n\nಸೂಚನೆ: ಆಯ್ಕೆ 1 ನಲ್ಲಿ 'ಕೇಳೂದ್ಯಾಕೆ?' ಪ್ರಶ್ನಾರ್ಥಕ ಚಿಹ್ನೆಯೂ ಇದ್ದು ಚರ್ಚಾಸ್ಪದ; ಉತ್ತರ ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ.\n\nಆಯ್ಕೆ 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) \"ಉಪ್ಪಿನಕಾಯಿ ಭೋ ಚೆಂದಾಗಿದೆ\" ಎಂದ ಇನ್ನೊಬ್ಬ. \"ಇನ್ನೂ ಹಾಕ್ಲೇನಪ್ಪ?\" ಎಂದರು ಪುಟ್ಟಮ್ಮ. \"ಕೇಳೂದ್ಯಾಕೆ ಹಾಕು ಜಲ್ದಿ\" ಎಂದ ನಂಜ.\n\nವಿವರಣೆ: ಆಯ್ಕೆ 3 – ಪ್ರತಿ ಮಾತಿನ ನಂತರ ಪೂರ್ಣವಿರಾಮ, ಪುಟ್ಟಮ್ಮನ ಪ್ರಶ್ನೆಗೆ '?' ಸರಿಯಾಗಿ ಬಳಕೆಯಾಗಿದೆ.\n\nಸೂಚನೆ: ಆಯ್ಕೆ 1 ನಲ್ಲಿ 'ಕೇಳೂದ್ಯಾಕೆ?' ಪ್ರಶ್ನಾರ್ಥಕ ಚಿಹ್ನೆಯೂ ಇದ್ದು ಚರ್ಚಾಸ್ಪದ; ಉತ್ತರ ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ.\n\nಆಯ್ಕೆ 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0010",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 88,
@@ -3086,7 +4064,23 @@
     "option_4_kannada": "a - ii, b - v, c - i, d - iii",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a-ii, b-v, c-i, d-iii\n\nExplanation: The key matches: kridanta dhaatu – 'chu'; krinnaama (verbal adjective/noun) – da, ada, va, uva (maadida, maaduva); krid bhaavanaama – ike (nambike); kridantaavyaya – utta/uttaa (maaduttaa).\n\nOptions 1, 2 and 3 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - ii, b - v, c - i, d - iii\n\nವಿವರಣೆ: ಕೃದಂತ ಧಾತು – ಚು; ಕೃನ್ನಾಮ – ದ, ಅದ, ವ, ಉವ (ಮಾಡಿದ, ಮಾಡುವ); ಕೃದ್ ಭಾವನಾಮ – ಇಕೆ (ನಂಬಿಕೆ); ಕೃದಂತಾವ್ಯಯ – ಉತ್ತ/ಉತ್ತಾ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - ii, b - v, c - i, d - iii\n\nವಿವರಣೆ: ಕೃದಂತ ಧಾತು – ಚು; ಕೃನ್ನಾಮ – ದ, ಅದ, ವ, ಉವ (ಮಾಡಿದ, ಮಾಡುವ); ಕೃದ್ ಭಾವನಾಮ – ಇಕೆ (ನಂಬಿಕೆ); ಕೃದಂತಾವ್ಯಯ – ಉತ್ತ/ಉತ್ತಾ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "lng.kan.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 89,
@@ -3121,7 +4115,17 @@
     "option_4_kannada": "a - ii, b - v, c - i, d - iv",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a-v, b-iii, c-i, d-ii\n\nExplanation: 'Haadu haadidaru' = haadannu (dvitiya replaced by prathama); 'raatri jaagarane' = raatriyalli (saptami replaced by prathama); 'pravaasa maadidevu' is matched by the key to shashthi in place of dvitiya; 'adharmakke hesidenu' = adharmadinda (panchami/tritiya sense expressed with chaturthi).\n\nOptions 2, 3 and 4 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a - v, b - iii, c - i, d - ii\n\nವಿವರಣೆ: ಹಾಡು ಹಾಡಿದರು = ಹಾಡನ್ನು (ದ್ವಿತೀಯ → ಪ್ರಥಮ); ರಾತ್ರಿ = ರಾತ್ರಿಯಲ್ಲಿ (ಸಪ್ತಮಿ → ಪ್ರಥಮ); ಪ್ರವಾಸ ಮಾಡಿದೆವು – ಕೀ ಪ್ರಕಾರ ದ್ವಿತೀಯದ ಸ್ಥಳದಲ್ಲಿ ಷಷ್ಠೀ; ಅಧರ್ಮಕ್ಕೆ = ಅಧರ್ಮದಿಂದ (ಪಂಚಮಿ → ಚತುರ್ಥಿ).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a - v, b - iii, c - i, d - ii\n\nವಿವರಣೆ: ಹಾಡು ಹಾಡಿದರು = ಹಾಡನ್ನು (ದ್ವಿತೀಯ → ಪ್ರಥಮ); ರಾತ್ರಿ = ರಾತ್ರಿಯಲ್ಲಿ (ಸಪ್ತಮಿ → ಪ್ರಥಮ); ಪ್ರವಾಸ ಮಾಡಿದೆವು – ಕೀ ಪ್ರಕಾರ ದ್ವಿತೀಯದ ಸ್ಥಳದಲ್ಲಿ ಷಷ್ಠೀ; ಅಧರ್ಮಕ್ಕೆ = ಅಧರ್ಮದಿಂದ (ಪಂಚಮಿ → ಚತುರ್ಥಿ).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 90,
@@ -3156,7 +4160,17 @@
     "option_4_kannada": "a - ii, b - i, c - iv, d - iii",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a-iii, b-i, c-iv, d-ii\n\nExplanation: From the mnemonic 'm, am, im, ke, attam, a, ol': m is prathama, am is dvitiya, att(anim) is panchami and ol is saptami.\n\nOptions 2, 3 and 4 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a - iii, b - i, c - iv, d - ii\n\nವಿವರಣೆ: ಮ್ – ಪ್ರಥಮಾ; ಅಮ್ – ದ್ವಿತೀಯಾ; ಅತ್ (ಅತ್ತಣಿಂ) – ಪಂಚಮೀ; ಒಳ್ – ಸಪ್ತಮೀ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a - iii, b - i, c - iv, d - ii\n\nವಿವರಣೆ: ಮ್ – ಪ್ರಥಮಾ; ಅಮ್ – ದ್ವಿತೀಯಾ; ಅತ್ (ಅತ್ತಣಿಂ) – ಪಂಚಮೀ; ಒಳ್ – ಸಪ್ತಮೀ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 91,
@@ -3191,7 +4205,17 @@
     "option_4_kannada": "ಷಡಾನನ, ಸದಾನಂದ, ಅಬ್ಧಿ, ಅಜಂತ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Devendra, ekona, maharshi, vaalmeeki\n\nExplanation: Group 2 is uniformly vriddhi sandhi, group 3 yan sandhi and group 4 jashtva sandhi. Group 1 is meant to be guna sandhi, but 'vaalmeeki' is not a guna sandhi word (it is a taddhita derivative of valmeeka), so the group is not uniform and does not belong.\n\nOptions 2, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ದೇವೇಂದ್ರ, ಏಕೋನ, ಮಹರ್ಷಿ, ವಾಲ್ಮೀಕಿ\n\nವಿವರಣೆ: 2ನೇ ಗುಂಪು ವೃದ್ಧಿ, 3ನೇ ಯಣ್, 4ನೇ ಜಶ್ತ್ವ ಸಂಧಿ; 1ನೇ ಗುಂಪಿನಲ್ಲಿ 'ವಾಲ್ಮೀಕಿ' ಗುಣಸಂಧಿಯಲ್ಲ, ಆದ್ದರಿಂದ ಅದು ಗುಂಪಿಗೆ ಸೇರದು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ದೇವೇಂದ್ರ, ಏಕೋನ, ಮಹರ್ಷಿ, ವಾಲ್ಮೀಕಿ\n\nವಿವರಣೆ: 2ನೇ ಗುಂಪು ವೃದ್ಧಿ, 3ನೇ ಯಣ್, 4ನೇ ಜಶ್ತ್ವ ಸಂಧಿ; 1ನೇ ಗುಂಪಿನಲ್ಲಿ 'ವಾಲ್ಮೀಕಿ' ಗುಣಸಂಧಿಯಲ್ಲ, ಆದ್ದರಿಂದ ಅದು ಗುಂಪಿಗೆ ಸೇರದು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 92,
@@ -3226,7 +4250,17 @@
     "option_4_kannada": "ಷಣ್ಮುಖ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Manashchanchala\n\nExplanation: Sanmaana (sat + maana), ammaya (ap + maya) and shanmukha (shat + mukha) are anunaasika sandhi. Manashchanchala (manas + chanchala) is shchutva sandhi.\n\nOptions 2, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಮನಶ್ಚಂಚಲ\n\nವಿವರಣೆ: ಸನ್ಮಾನ, ಅಮ್ಮಯ, ಷಣ್ಮುಖ – ಅನುನಾಸಿಕ ಸಂಧಿ; ಮನಶ್ಚಂಚಲ – ಶ್ಚುತ್ವ ಸಂಧಿ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಮನಶ್ಚಂಚಲ\n\nವಿವರಣೆ: ಸನ್ಮಾನ, ಅಮ್ಮಯ, ಷಣ್ಮುಖ – ಅನುನಾಸಿಕ ಸಂಧಿ; ಮನಶ್ಚಂಚಲ – ಶ್ಚುತ್ವ ಸಂಧಿ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 93,
@@ -3261,7 +4295,17 @@
     "option_4_kannada": "ಹೇಳಿಕೆ 1 ಮತ್ತು ಹೇಳಿಕೆ 2 ತಪ್ಪು",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Statement 1 is wrong\n\nExplanation: Statement 1 is wrong because it includes 'o' and 'oo', which take 'va' aagama, not 'ya'. Statement 2 follows the rule that after 'ee' (the demonstrative) both 'ya' and 'va' are found (e.g. eeyoor / eevoor). Statement 3 correctly gives the 'va' aagama.\n\nOptions 2, 3 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಹೇಳಿಕೆ 1 ತಪ್ಪು\n\nವಿವರಣೆ: ಹೇಳಿಕೆ 1 ತಪ್ಪು – ಒ, ಓ ಗಳ ಮುಂದೆ 'ವ' ಆಗಮ; ಹೇಳಿಕೆ 2 ಮತ್ತು 3 ಸರಿ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಹೇಳಿಕೆ 1 ತಪ್ಪು\n\nವಿವರಣೆ: ಹೇಳಿಕೆ 1 ತಪ್ಪು – ಒ, ಓ ಗಳ ಮುಂದೆ 'ವ' ಆಗಮ; ಹೇಳಿಕೆ 2 ಮತ್ತು 3 ಸರಿ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 94,
@@ -3296,7 +4340,17 @@
     "option_4_kannada": "a - ii, b - iv, c - v, d - i",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a-ii, b-iv, c-v, d-i\n\nExplanation: Mel + maatu = melvaatu ('ma' → 'va'); kadu + bellu = kaduvellu ('ba' → 'va'); neer + ponal = neervonal ('pa' → 'va'); mai + tole = maidole ('ta' → 'da').\n\nOptions 1, 2 and 3 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - ii, b - iv, c - v, d - i\n\nವಿವರಣೆ: ಮೆಲ್ + ಮಾತು = ಮೆಲ್ವಾತು (ಮ → ವ); ಕಡು + ಬೆಳ್ಪು = ಕಡುವೆಳ್ಪು (ಬ → ವ); ನೀರ್ + ಪೊನಲ್ = ನೀರ್ವೊನಲ್ (ಪ → ವ); ಮೈ + ತೊಳೆ = ಮೈದೊಳೆ (ತ → ದ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - ii, b - iv, c - v, d - i\n\nವಿವರಣೆ: ಮೆಲ್ + ಮಾತು = ಮೆಲ್ವಾತು (ಮ → ವ); ಕಡು + ಬೆಳ್ಪು = ಕಡುವೆಳ್ಪು (ಬ → ವ); ನೀರ್ + ಪೊನಲ್ = ನೀರ್ವೊನಲ್ (ಪ → ವ); ಮೈ + ತೊಳೆ = ಮೈದೊಳೆ (ತ → ದ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 95,
@@ -3331,7 +4385,17 @@
     "option_4_kannada": "ಚಿದಾನಂದ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Ajaadi\n\nNote: the answer follows the official KEA key (option 2, 'ajaadi'). Vaagdevi (vaak + devi) and chidaananda (chit + aananda) are Sanskrit jashtva sandhi, and 'ajaadi' (ach + aadi) is also jashtva. 'Meredappu' (mere + tappu, t → d) is a Kannada aadesha sandhi, so I would have picked option 3 as the odd one.\n\nOptions 1 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಅಜಾದಿ\n\nಸೂಚನೆ: ಉತ್ತರವನ್ನು KEA ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ (ಆಯ್ಕೆ 2, 'ಅಜಾದಿ') ನೀಡಲಾಗಿದೆ. ವಾಗ್ದೇವಿ, ಚಿದಾನಂದ, ಅಜಾದಿ (ಅಚ್ + ಆದಿ) ಜಶ್ತ್ವ ಸಂಧಿಗಳು; 'ಮೇರೆದಪ್ಪು' (ಮೇರೆ + ತಪ್ಪು) ಕನ್ನಡ ಆದೇಶ ಸಂಧಿಯಾದ್ದರಿಂದ ಆಯ್ಕೆ 3 ಗುಂಪಿಗೆ ಸೇರದು ಎನ್ನಬಹುದು.\n\nಆಯ್ಕೆ 1 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಅಜಾದಿ\n\nಸೂಚನೆ: ಉತ್ತರವನ್ನು KEA ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ (ಆಯ್ಕೆ 2, 'ಅಜಾದಿ') ನೀಡಲಾಗಿದೆ. ವಾಗ್ದೇವಿ, ಚಿದಾನಂದ, ಅಜಾದಿ (ಅಚ್ + ಆದಿ) ಜಶ್ತ್ವ ಸಂಧಿಗಳು; 'ಮೇರೆದಪ್ಪು' (ಮೇರೆ + ತಪ್ಪು) ಕನ್ನಡ ಆದೇಶ ಸಂಧಿಯಾದ್ದರಿಂದ ಆಯ್ಕೆ 3 ಗುಂಪಿಗೆ ಸೇರದು ಎನ್ನಬಹುದು.\n\nಆಯ್ಕೆ 1 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 96,
@@ -3366,7 +4430,17 @@
     "option_4_kannada": "ಮೈದಡವಿ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Kanderedanu\n\nNote: the answer follows the official KEA key (option 2, 'kanderedanu'). Taledoogidanu, maidadavi and kanderedanu all have a noun in the dvitiya case plus a verb (taleyannu doogidanu, maiyannu dadavi, kannannu teredanu). 'Hinbaalisu' (hin + baalisu) has an adverbial first member, not a dvitiya noun, so I would have picked option 3.\n\nOptions 1 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಕಣ್ದೆರೆದನು\n\nಸೂಚನೆ: ಉತ್ತರವನ್ನು KEA ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ (ಆಯ್ಕೆ 2, 'ಕಣ್ದೆರೆದನು') ನೀಡಲಾಗಿದೆ. ತಲೆದೂಗಿದನು, ಮೈದಡವಿ, ಕಣ್ದೆರೆದನು – ದ್ವಿತೀಯಾಂತ ನಾಮ + ಕ್ರಿಯಾಪದ; 'ಹಿಂಬಾಲಿಸು' ದ್ವಿತೀಯಾಂತವಲ್ಲವಾದ್ದರಿಂದ ಆಯ್ಕೆ 3 ಗುಂಪಿಗೆ ಸೇರದು ಎನ್ನಬಹುದು.\n\nಆಯ್ಕೆ 1 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಕಣ್ದೆರೆದನು\n\nಸೂಚನೆ: ಉತ್ತರವನ್ನು KEA ಅಧಿಕೃತ ಕೀ ಪ್ರಕಾರ (ಆಯ್ಕೆ 2, 'ಕಣ್ದೆರೆದನು') ನೀಡಲಾಗಿದೆ. ತಲೆದೂಗಿದನು, ಮೈದಡವಿ, ಕಣ್ದೆರೆದನು – ದ್ವಿತೀಯಾಂತ ನಾಮ + ಕ್ರಿಯಾಪದ; 'ಹಿಂಬಾಲಿಸು' ದ್ವಿತೀಯಾಂತವಲ್ಲವಾದ್ದರಿಂದ ಆಯ್ಕೆ 3 ಗುಂಪಿಗೆ ಸೇರದು ಎನ್ನಬಹುದು.\n\nಆಯ್ಕೆ 1 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 97,
@@ -3401,7 +4475,17 @@
     "option_4_kannada": "ಮುದ್ದೆಚ್ಚು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Balagechchu (more kin)\n\nExplanation: The proverb is 'Taayidre tavarechchu, tandidre balagechchu': while the mother lives the maternal home is dear, and while the father lives the wider family circle holds together.\n\nOptions 1, 2 and 4 are incorrect.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಬಳಗೆಚ್ಚು\n\nವಿವರಣೆ: 'ತಾಯಿದ್ರೆ ತವರೆಚ್ಚು, ತಂದಿದ್ರೆ ಬಳಗೆಚ್ಚು'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಬಳಗೆಚ್ಚು\n\nವಿವರಣೆ: 'ತಾಯಿದ್ರೆ ತವರೆಚ್ಚು, ತಂದಿದ್ರೆ ಬಳಗೆಚ್ಚು'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 98,
@@ -3437,7 +4521,17 @@
     "option_4_kannada": "a - iii, b - v, c - i, d - iv",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a-ii, b-v, c-iv, d-i\n\nExplanation: 'She is an apsara' identifies the two, which is roopaka. 'His house seems to be Nandagokula' is an imaginative fancy, which is utpreksha. 'Sumana' (flowers / gods) is a pun, which is shlesha. The general truth 'truth always wins' supports the particular case of the Pandavas, which is arthaantaranyaasa.\n\nOptions 1, 3 and 4 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a - ii, b - v, c - iv, d - i\n\nವಿವರಣೆ: ಅಪ್ಸರೆ – ರೂಪಕ; ನಂದಗೋಕುಲ ಎನಿಸುತ್ತದೆ – ಉತ್ಪ್ರೇಕ್ಷೆ; ಸುಮನ (ಹೂ/ದೇವತೆ) – ಶ್ಲೇಷ; ಸತ್ಯಕ್ಕೆ ಜಯ... ಪಾಂಡವರು – ಅರ್ಥಾಂತರನ್ಯಾಸ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a - ii, b - v, c - iv, d - i\n\nವಿವರಣೆ: ಅಪ್ಸರೆ – ರೂಪಕ; ನಂದಗೋಕುಲ ಎನಿಸುತ್ತದೆ – ಉತ್ಪ್ರೇಕ್ಷೆ; ಸುಮನ (ಹೂ/ದೇವತೆ) – ಶ್ಲೇಷ; ಸತ್ಯಕ್ಕೆ ಜಯ... ಪಾಂಡವರು – ಅರ್ಥಾಂತರನ್ಯಾಸ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 99,
@@ -3473,7 +4567,17 @@
     "option_4_kannada": "a - iv, b - iii, c - ii, d - i",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a-ii, b-iv, c-v, d-iii\n\nExplanation: 'Idu laakshaagehadaahakkidu...' (Ranna) is in mahaasragdharaa. Pampa's 'Kogileyaagi puttuvudu... banavaasi deshadol' is in utpalamaalaa. 'Kadedode paalgadal...' is in champakamaalaa. 'Pasivindam bahubaadheyim...' is in mattebhavikreedita.\n\nOptions 1, 2 and 4 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a - ii, b - iv, c - v, d - iii\n\nವಿವರಣೆ: ಇದು ಲಾಕ್ಷಾಗೇಹ... – ಮಹಾಸ್ರಗ್ಧರಾ; ಕೋಗಿಲೆಯಾಗಿ ಪುಟ್ಟುವುದು... (ಪಂಪ) – ಉತ್ಪಲಮಾಲಾ; ಕಡೆದೊಡೆ ಪಾಲ್ಗಡಲ್... – ಚಂಪಕಮಾಲಾ; ಪಸಿವಿಂದಂ... – ಮತ್ತೇಭವಿಕ್ರೀಡಿತ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a - ii, b - iv, c - v, d - iii\n\nವಿವರಣೆ: ಇದು ಲಾಕ್ಷಾಗೇಹ... – ಮಹಾಸ್ರಗ್ಧರಾ; ಕೋಗಿಲೆಯಾಗಿ ಪುಟ್ಟುವುದು... (ಪಂಪ) – ಉತ್ಪಲಮಾಲಾ; ಕಡೆದೊಡೆ ಪಾಲ್ಗಡಲ್... – ಚಂಪಕಮಾಲಾ; ಪಸಿವಿಂದಂ... – ಮತ್ತೇಭವಿಕ್ರೀಡಿತ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 100,
@@ -3509,6 +4613,16 @@
     "option_4_kannada": "a - iii, b - i, c - ii, d - v",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a-iii, b-i, c-ii, d-v\n\nExplanation: Ja-gana is U — U; ra-gana is — U —; sa-gana is U U —; ta-gana is — — U.\n\nOptions 1, 2 and 3 are incorrect because they mismatch these pairs.\n\n(Translated from the Kannada original; this paper is printed in Kannada only.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - iii, b - i, c - ii, d - v\n\nವಿವರಣೆ: ಜಗಣ – ∪ — ∪; ರಗಣ – — ∪ —; ಸಗಣ – ∪ ∪ —; ತಗಣ – — — ∪.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a - iii, b - i, c - ii, d - v\n\nವಿವರಣೆ: ಜಗಣ – ∪ — ∪; ರಗಣ – — ∪ —; ಸಗಣ – ∪ ∪ —; ತಗಣ – — — ∪.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "lng.kan.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   }
 ]

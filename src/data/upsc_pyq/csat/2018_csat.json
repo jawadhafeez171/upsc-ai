@@ -35,7 +35,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (20)\nExplanation: The given figure is an icosahedron, a regular polyhedron with 20 equilateral triangular faces. Hence the figure contains 20 triangles.\nOption A (18) is incorrect as it undercounts the triangular faces.\nOption C (22) is incorrect.\nOption D (24) is incorrect.",
         "explanation_hindi": "सही उत्तर: B (20)\nव्याख्या: दिया गया चित्र एक विंशतिफलक (icosahedron) है, जो एक नियमित बहुफलक है जिसमें 20 समबाहु त्रिभुजीय फलक होते हैं। अतः चित्र में 20 त्रिभुज हैं।\nविकल्प A (18) गलत है।\nविकल्प C (22) गलत है।\nविकल्प D (24) गलत है।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_1.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_1.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0027",
+                "role": "primary",
+                "angle": "counting triangles",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 2,
@@ -72,7 +82,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (8)\nExplanation: Let • = x. The sum becomes x + (10 + x) + (20 + x) + (10x + 3) + (10x + 1) = 210 + x (since 21• = 210 + x).\nLHS = 23x + 34. RHS = 210 + x.\nSo 23x + 34 = 210 + x => 22x = 176 => x = 8.\nVerification: 8 + 18 + 28 + 83 + 81 = 218 = 21• (with • = 8).\nOption A (4): 4+14+24+43+41=126 ≠ 214. Incorrect.\nOption B (5): 5+15+25+53+51=149 ≠ 215. Incorrect.\nOption C (6): 6+16+26+63+61=172 ≠ 216. Incorrect.",
         "explanation_hindi": "सही उत्तर: D (8)\nव्याख्या: मान लीजिए • = x। योग बनता है: x + (10+x) + (20+x) + (10x+3) + (10x+1) = 210 + x।\nबायाँ पक्ष = 23x + 34, दायाँ पक्ष = 210 + x।\n23x + 34 = 210 + x => 22x = 176 => x = 8।\nसत्यापन: 8+18+28+83+81 = 218 = 21• (जहाँ • = 8)।\nविकल्प A (4), B (5), C (6) गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0003",
+                "role": "primary",
+                "angle": "digit puzzle",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 3,
@@ -109,7 +129,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (17)\nExplanation: The pattern is: (Row 1) − (Row 2) + (Row 3) = (Row 4).\nColumn 1: 8 − 6 + 4 = 6. Column 2: 10 − 5 + 6 = 11. Column 3: 15 − 7 + 8 = 16. Column 4: 13 − 4 + 8 = 17.\nHence ? = 17.\nOption B (19), C (21), D (23) are incorrect.",
         "explanation_hindi": "सही उत्तर: A (17)\nव्याख्या: प्रतिरूप है: (पंक्ति 1) − (पंक्ति 2) + (पंक्ति 3) = (पंक्ति 4)।\nस्तंभ 4: 13 − 4 + 8 = 17।\nअतः ? = 17।\nविकल्प B, C, D गलत हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_3.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_3.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0036",
+                "role": "primary",
+                "angle": "number pattern",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 4,
@@ -146,7 +176,23 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (20)\nExplanation: Number of diagonals of a polygon with n sides = n(n − 3)/2.\nFor an octagon, n = 8. Diagonals = 8 × 5/2 = 20.\nOption B (24), C (28), D (64) are incorrect.",
         "explanation_hindi": "सही उत्तर: A (20)\nव्याख्या: n भुजाओं वाले बहुभुज के विकर्णों की संख्या = n(n − 3)/2।\nअष्टभुज के लिए n = 8। विकर्ण = 8 × 5/2 = 20।\nविकल्प B, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0031",
+                "role": "primary",
+                "angle": "diagonals",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0023",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 5,
@@ -183,7 +229,23 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (3 : 4)\nExplanation: Distance = area under the velocity-time graph.\nVehicle B moves at constant velocity V_B, so its distance in time OL = L × V_B (rectangle O-C-D-L).\nVehicle A's velocity rises linearly from 0 to V_A(max) at time L, so its distance = (1/2) × L × V_A(max) (area of triangle OKP).\nD lies directly below P (same time-coordinate as P, i.e. at time L). PD is the vertical gap between A's velocity and B's velocity at time L, i.e. PD = V_A(max) − V_B. LD is simply V_B (the height of the horizontal line CKD at time L).\nGiven PD = (1/2) LD: V_A(max) − V_B = (1/2) V_B => V_A(max) = 1.5 V_B.\nDistance A = (1/2) × L × 1.5 V_B = 0.75 × L × V_B.\nDistance B = L × V_B.\nRatio A : B = 0.75 : 1 = 3 : 4.\nOptions A (1:2), B (2:3), D (1:1) are incorrect.",
         "explanation_hindi": "सही उत्तर: C (3 : 4)\nव्याख्या: दूरी = वेग-समय ग्राफ के अंतर्गत क्षेत्रफल।\nवाहन B स्थिर वेग V_B से चलता है, अतः OL समय में उसकी दूरी = L × V_B।\nवाहन A का वेग समय L तक रैखिक रूप से 0 से V_A(अधिकतम) तक बढ़ता है, अतः उसकी दूरी = (1/2) × L × V_A(अधिकतम) (त्रिभुज OKP का क्षेत्रफल)।\nD, P के ठीक नीचे स्थित है (समय L पर)। PD समय L पर A और B के वेगों के बीच का अंतर है, अर्थात् PD = V_A(अधिकतम) − V_B। LD केवल V_B है (समय L पर क्षैतिज रेखा CKD की ऊँचाई)।\nदिया है PD = (1/2) LD: V_A(अधिकतम) − V_B = (1/2) V_B => V_A(अधिकतम) = 1.5 V_B।\nदूरी A = (1/2) × L × 1.5 V_B = 0.75 × L × V_B। दूरी B = L × V_B।\nअनुपात A : B = 0.75 : 1 = 3 : 4।\nविकल्प A, B, D गलत हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_5.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_5.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0014",
+                "role": "primary",
+                "angle": "velocity graph",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0039",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 6,
@@ -221,7 +283,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (18)\nExplanation: Speed = 40 km/h = 40 × (5/18) m/s = 100/9 m/s.\nTime = Distance/Speed = 200 / (100/9) = 18 seconds.\nOption A (12), B (15), C (16) are incorrect.",
         "explanation_hindi": "सही उत्तर: D (18)\nव्याख्या: चाल = 40 किमी/घंटा = 100/9 मी/से।\nसमय = दूरी/चाल = 200 / (100/9) = 18 सेकंड।\nविकल्प A, B, C गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0014",
+                "role": "primary",
+                "angle": "trains",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 7,
@@ -259,7 +331,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (Prosperity of agriculture sector is of critical importance to India.)\nExplanation: The passage highlights that nearly 47% of India's population depends on agriculture, and even by 2030, around 42% will still depend on it. This implies that the prosperity of the agriculture sector is critically important for India because such a large section of the population relies on it for their livelihood.\nOption B is not a safe inference — the passage is about population dependency, not GDP dependency; India's economy (GDP) is not primarily agriculture-driven even though its population is.\nOption C is not supported by the passage; it does not recommend population control measures.\nOption D is not suggested by the passage; it only states the current and projected dependence on agriculture.",
         "explanation_hindi": "सही उत्तर: A (कृषि क्षेत्र की समृद्धता भारत के लिए क्रांतिक महत्त्व की है।)\nव्याख्या: परिच्छेद बताता है कि भारत की लगभग 47% जनसंख्या कृषि पर निर्भर है, और 2030 तक भी लगभग 42% निर्भर रहेगी। इससे निष्कर्ष निकलता है कि कृषि क्षेत्र की समृद्धता भारत के लिए अत्यंत महत्वपूर्ण है।\nविकल्प B सुरक्षित निष्कर्ष नहीं है — परिच्छेद जनसंख्या निर्भरता के बारे में है, जीडीपी निर्भरता के बारे में नहीं।\nविकल्प C, D परिच्छेद से समर्थित नहीं हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.75,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 8,
@@ -297,7 +379,23 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (With more options for food come more risks.)\nExplanation: The passage states that rapid globalization of food production increases consumers' vulnerability by making food harder to regulate and trace. This logically leads to the corollary that with more options for food (due to globalization), more risks arise.\nOption B is too absolute; the passage does not say all foodborne illnesses come from processing.\nOption C is a prescription not supported by the passage.\nOption D is an extreme recommendation not directly warranted by the passage.",
         "explanation_hindi": "सही उत्तर: A (खाद्य के विकल्प अधिक होने के कारण जोखिम अधिक आते हैं।)\nव्याख्या: परिच्छेद कहता है कि खाद्य उत्पादन के तीव्र वैश्वीकरण से खाद्य को नियंत्रित और अनुरेखित करना कठिन हो जाता है, जिससे उपभोक्ता की भेद्यता बढ़ती है।\nविकल्प B अति निरपेक्ष है। विकल्प C, D समर्थित नहीं हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0061",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 9,
@@ -335,7 +433,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (Science and faith can be mutually complementary if their proper domains are understood.)\nExplanation: The author, a scientist, states that science cannot answer some fundamental questions, and in those domains faith provides a better path. He also finds it anachronistic to treat science and faith as mutually exclusive. This implies science and faith can be complementary if their proper domains are understood.\nOption A is incorrect — the author does not say faith can solve all problems.\nOption C is incorrect — the author says faith provides answers in those domains.\nOption D is not supported.",
         "explanation_hindi": "सही उत्तर: B (यदि विज्ञान और आस्था के उचित क्षेत्रों को समझा जाए, तो वे परस्पर पूरक हो सकते हैं।)\nव्याख्या: लेखक विज्ञान को कुछ मूलभूत प्रश्नों का उत्तर देने में असमर्थ बताता है, और उन क्षेत्रों में आस्था बेहतर मार्ग प्रदान करती है। वह विज्ञान और आस्था को परस्पर अनन्य मानने को कालदोषयुक्त पाता है।\nविकल्प A, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 10,
@@ -373,7 +481,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (they obstruct her physical and spiritual growth)\nExplanation: The passage states the author wants India to rid herself of shackles that \"bind and contain her and divide her people, and suppress vast numbers of them, and prevent the free development of the body and the spirit\". Thus the bonds obstruct India's physical and spiritual growth.\nOption A is incorrect as the author values the past.\nOption B is incorrect as the author is proud of the inheritance.\nOption C is incorrect as the author values the unbroken chain of history.",
         "explanation_hindi": "सही उत्तर: D (वे उसके शारीरिक और आध्यात्मिक विकास में बाधा डालते हैं)\nव्याख्या: लेखक कहता है कि भारत उन बंधनों से मुक्त हो जाए जो \"शरीर और आत्मा के मुक्त विकास को रोकते हैं\"।\nविकल्प A, B, C गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.his.0155",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 11,
@@ -411,7 +535,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (19)\nExplanation: From the bar graph for the first three months (January, February, March):\nSheet steel imports: Jan ≈ 40, Feb ≈ 37, Mar ≈ 36 (thousand tons). Total ≈ 113.\nCoil steel imports: Jan ≈ 30, Feb ≈ 31, Mar ≈ 33. Total ≈ 94.\nDifference ≈ 113 − 94 = 19.\nOptions A, B, D are incorrect.",
         "explanation_hindi": "सही उत्तर: C (19)\nव्याख्या: प्रथम तीन महीनों के लिए दंड आलेख से: शीट स्टील आयात ≈ 113 हजार टन; कोइल स्टील आयात ≈ 94 हजार टन। अंतर ≈ 19।\nविकल्प A, B, D गलत हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_11.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_11.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0039",
+                "role": "primary",
+                "angle": "line graph",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 12,
@@ -449,7 +583,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (55,550)\nExplanation: Total sheet steel imports over six months ≈ 40+37+36+36+35+38 = 222 thousand tons.\nAverage cost per ton of sheet steel = $256.\nTotal value ≈ 222 × 256 ≈ 56,832 (thousand dollars), closest to option C (55,550) among the given choices.\nOptions A, B, D are incorrect.",
         "explanation_hindi": "सही उत्तर: C (55,550)\nव्याख्या: छह महीनों में कुल शीट स्टील आयात ≈ 222 हजार टन। प्रति टन औसत लागत = $256। कुल मूल्य ≈ 222 × 256 ≈ 56,832 हजार डॉलर, जो विकल्पों में C के निकटतम है।\nविकल्प A, B, D गलत हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_11.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_11.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0039",
+                "role": "primary",
+                "angle": "line graph",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 13,
@@ -487,7 +631,23 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (1.2 : 1)\nExplanation: Sheet steel imports (Jan-Mar) ≈ 40+37+36 = 113 thousand tons.\nScrap steel imports (Jan-Mar) ≈ 33+34+33 = 100 thousand tons.\nRatio ≈ 113 : 100 ≈ 1.13 : 1, approximately 1.2 : 1.\nOptions A, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: B (1.2 : 1)\nव्याख्या: शीट स्टील आयात ≈ 113 हजार टन; स्क्रैप स्टील आयात ≈ 100 हजार टन। अनुपात ≈ 1.13:1, लगभग 1.2:1।\nविकल्प A, C, D गलत हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_11.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_11.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0039",
+                "role": "primary",
+                "angle": "line graph",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0009",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 14,
@@ -525,7 +685,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (Three dots)\nExplanation: Comparing the four rotated views, symbols that never appear together in the same view must be on opposite faces. Tracking common faces across figures I-IV shows the opposite pairs are: 1 dot ↔ 3 dots, 2 dots ↔ 4 dots, line ↔ cross.\nHence the face opposite the single dot is the face with three dots.\nOptions A, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: B (तीन बिन्दु)\nव्याख्या: चारों घूर्णित चित्रों की तुलना करने पर, जो प्रतीक कभी एक साथ नहीं दिखते वे विपरीत फलकों पर होने चाहिए। विश्लेषण से विपरीत युग्म हैं: 1 बिन्दु ↔ 3 बिन्दु, 2 बिन्दु ↔ 4 बिन्दु, रेखा ↔ क्रॉस।\nविकल्प A, C, D गलत हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_14.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_14.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0026",
+                "role": "primary",
+                "angle": "dice",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 15,
@@ -563,7 +733,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (Four dots)\nExplanation: From the analysis of the rotated positions, the opposite pairs are: 1 dot ↔ 3 dots, 2 dots ↔ 4 dots, line ↔ cross.\nHence the face opposite the face with two dots is the face with four dots.\nOptions A, B, D are incorrect.",
         "explanation_hindi": "सही उत्तर: C (चार बिन्दु)\nव्याख्या: घूर्णित स्थितियों के विश्लेषण से विपरीत युग्म हैं: 1 बिन्दु ↔ 3 बिन्दु, 2 बिन्दु ↔ 4 बिन्दु, रेखा ↔ क्रॉस।\nविकल्प A, B, D गलत हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_14.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_14.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0026",
+                "role": "primary",
+                "angle": "dice",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 16,
@@ -601,7 +781,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (Line)\nExplanation: From the analysis of the rotated positions, the opposite pairs are: 1 dot ↔ 3 dots, 2 dots ↔ 4 dots, line ↔ cross.\nHence the face opposite the cross is the face with the line.\nOptions A, B, D are incorrect.",
         "explanation_hindi": "सही उत्तर: C (रेखा)\nव्याख्या: घूर्णित स्थितियों के विश्लेषण से विपरीत युग्म हैं: 1 बिन्दु ↔ 3 बिन्दु, 2 बिन्दु ↔ 4 बिन्दु, रेखा ↔ क्रॉस।\nविकल्प A, B, D गलत हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_14.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_14.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0026",
+                "role": "primary",
+                "angle": "dice",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 17,
@@ -639,7 +829,23 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (3 only)\nExplanation: The passage emphasizes that the right to education goes beyond free and compulsory education to include quality education, calling for a massive programme of curricular reform for a child-friendly learning system. Thus curricular reforms (Statement 3) are of paramount importance.\nStatement 1 (parents sending children) and Statement 2 (physical infrastructure) are described as prerequisites but the passage explicitly says they are insufficient on their own.\nHence only 3 is of paramount importance.",
         "explanation_hindi": "सही उत्तर: C (केवल 3)\nव्याख्या: परिच्छेद इस बात पर जोर देता है कि शिक्षा का अधिकार निःशुल्क और अनिवार्य शिक्षा से आगे बढ़कर गुणवत्तापूर्ण शिक्षा को शामिल करता है, और पाठ्यचर्या सुधार के व्यापक कार्यक्रम की आवश्यकता है। अतः कथन 3 सर्वोपरि है।\nकथन 1 और 2 आवश्यक पूर्वापेक्षाएँ हैं किन्तु परिच्छेद स्पष्ट रूप से कहता है कि वे अपर्याप्त हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.pol.0030",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 18,
@@ -677,7 +883,29 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (1 only)\nExplanation: The passage states that \"Teacher accountability systems and processes must ensure that children are learning\" — this presupposes the Right to Education mandates such accountability. Assumption 1 is valid.\nAssumption 2 is invalid: the passage's central argument is that mere availability of schooling does NOT guarantee attendance or enrolment (\"the school may be there, but children may not attend\") — this directly contradicts the idea of a guarantee.\nAssumption 3 is invalid: demographic dividend is never mentioned in the passage.\nHence only Assumption 1 is valid.",
         "explanation_hindi": "सही उत्तर: A (केवल 1)\nव्याख्या: परिच्छेद कहता है कि \"शिक्षक उत्तरदायित्व प्रणालियों को यह सुनिश्चित करना चाहिए कि बच्चे सीख रहे हैं\" — यह पूर्वधारणा 1 का समर्थन करता है।\nपूर्वधारणा 2 अवैध है: परिच्छेद का मुख्य तर्क यह है कि केवल विद्यालय उपलब्ध होना उपस्थिति या नामांकन की गारंटी नहीं देता।\nपूर्वधारणा 3 अवैध है: जनसांख्यिकीय लाभांश का कोई उल्लेख नहीं है।\nअतः केवल पूर्वधारणा 1 वैध है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "assumption",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.pol.0030",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 19,
@@ -715,7 +943,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (Inculcating learning through activities and discovery)\nExplanation: The passage states that the Right of Children to Free and Compulsory Education Act lays down that the curriculum should provide for learning through activities, exploration and discovery — this is critical for bringing quality in education.\nOption A is a prerequisite but not the specific quality-factor named.\nOption B is not mentioned.\nOption C is mentioned in the context of barriers, not specifically as the quality lever.",
         "explanation_hindi": "सही उत्तर: D (कार्यकलापों और खोज के माध्यम से सीखने को प्रेरित करना)\nव्याख्या: परिच्छेद कहता है कि पाठ्यचर्या में कार्यकलाप, अन्वेषण और खोज के माध्यम से शिक्षा प्राप्ति का प्रावधान होना चाहिए। यह शिक्षा में गुणवत्ता के लिए महत्वपूर्ण है।\nविकल्प A, B, C गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.soc.0039",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 20,
@@ -753,7 +997,23 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (The Right to Free and Compulsory Education should include quality education for all.)\nExplanation: The passage's central message is that the right to education goes beyond free and compulsory education to include quality education for all; quality is described as an integral part of the right to education.\nOption A is not the focus; fundamental rights status is not discussed.\nOption B is a partial aspect.\nOption D is not the central message.",
         "explanation_hindi": "सही उत्तर: C (निःशुल्क और अनिवार्य शिक्षा के अधिकार में सभी के लिए गुणवत्तापूर्ण शिक्षा शामिल होनी चाहिए।)\nव्याख्या: परिच्छेद का केंद्रीय संदेश यह है कि शिक्षा का अधिकार निःशुल्क और अनिवार्य शिक्षा से आगे बढ़कर सभी के लिए गुणवत्तापूर्ण शिक्षा को शामिल करता है।\nविकल्प A, B, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "main idea",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.soc.0039",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 21,
@@ -791,7 +1051,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (CCIDD)\nExplanation: MUMBAI → LSJXVC follows successive backward shifts of −1, −2, −3, −4, −5, −6.\nM(13)→L(12): −1; U(21)→S(19): −2; M(13)→J(10): −3; B(2)→X(24): −4 (wrap); A(1)→V(22): −5 (wrap); I(9)→C(3): −6.\nApplying the same to DELHI: D(4)→C(3): −1; E(5)→C(3): −2; L(12)→I(9): −3; H(8)→D(4): −4; I(9)→D(4): −5.\nHence DELHI = CCIDD.\nOptions B, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: A (CCIDD)\nव्याख्या: MUMBAI → LSJXVC में क्रमिक स्थानांतरण −1, −2, −3, −4, −5, −6 है। इसी प्रकार DELHI पर लागू करने पर: CCIDD प्राप्त होता है।\nविकल्प B, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0004",
+                "role": "primary",
+                "angle": "coding",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 22,
@@ -829,7 +1099,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (92323)\nExplanation: From RAMON = 12345: R=1, A=2, M=3, O=4, N=5.\nFrom DINESH = 675849: D=6, I=7, N=5, E=8, S=4, H=9.\nSo HAMAM: H=9, A=2, M=3, A=2, M=3 → 92323.\nOptions A, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: B (92323)\nव्याख्या: RAMON = 12345 से R=1, A=2, M=3, O=4, N=5। DINESH = 675849 से D=6, I=7, N=5, E=8, S=4, H=9।\nअतः HAMAM: 92323।\nविकल्प A, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0004",
+                "role": "primary",
+                "angle": "coding",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 23,
@@ -866,7 +1146,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (0 and 9)\nExplanation: X is between −3 and −1, so X² is between 1 and 9.\nY is between −1 and 1, so Y² is between 0 and 1.\nTherefore X² − Y² lies between (1−1)=0 and (9−0)=9.\nOptions A, B, C are incorrect.",
         "explanation_hindi": "सही उत्तर: D (0 और 9)\nव्याख्या: X, −3 और −1 के बीच है, अतः X², 1 और 9 के बीच है। Y, −1 और 1 के बीच है, अतः Y², 0 और 1 के बीच है। अतः X² − Y², 0 और 9 के बीच है।\nविकल्प A, B, C गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0018",
+                "role": "primary",
+                "angle": "inequalities",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 24,
@@ -904,7 +1194,23 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (XY)\nExplanation: Since X, Y ≥ 2 and Y > X, take X=2, Y=3: XY=6, X/Y≈0.67, Y/X=1.5, (X+Y)/XY≈0.83.\nXY is clearly the largest.\nOptions B, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: A (XY)\nव्याख्या: उदाहरण X=2, Y=3: XY=6, X/Y=0.67, Y/X=1.5, (X+Y)/XY=0.83। XY सबसे बड़ा है।\nविकल्प B, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0006",
+                "role": "primary",
+                "angle": "powers",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 25,
@@ -942,7 +1248,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C\nExplanation: From the given conditions, the arrangement is:\nLeft side (from entrance): D (L1), A (L2), F (L3).\nRight side (from entrance): C (R1), E (R2), B (R3).\n(B, C on the right; A on the left; C and D face each other so D is opposite C at L1; F is further down than A on the same side, so F is at L3; E does not have a corner office so E is R2; E and F are on opposite sides not facing each other, consistent with E at R2 facing F at L3.)\nE is at R2 and faces the corridor. His left points towards R3, i.e. C's office.\nOptions A, B, D are incorrect.",
         "explanation_hindi": "सही उत्तर: C\nव्याख्या: दी गई शर्तों से व्यवस्था है: बायीं ओर: D, A, F; दायीं ओर: C, E, B। E, R2 पर है और गलियारे की ओर मुँह करता है। उसकी बायीं ओर C का कार्यालय है।\nविकल्प A, B, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0012",
+                "role": "primary",
+                "angle": "office layout",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 26,
@@ -980,7 +1296,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (A only)\nExplanation: The arrangement is: Left side: D (L1), A (L2), F (L3); Right side: C (R1), E (R2), B (R3).\nF is at L3, and the only adjacent office on the same side is A at L2. Hence F's immediate neighbour is A only.\nOptions B, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: A (केवल A)\nव्याख्या: व्यवस्था है: बायीं ओर: D, A, F; दायीं ओर: C, E, B। F, L3 पर है, उसी पार्श्व में उसका एकमात्र निकटतम कार्यालय A (L2) है।\nविकल्प B, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0012",
+                "role": "primary",
+                "angle": "office layout",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 27,
@@ -1018,7 +1344,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (1, 2, 3 and 4)\nExplanation: The passage supports all four: erosive losses (topsoil), drying up of smaller rivers, decline in food/fodder yields (agricultural production), and declining moisture retention/underground springs (groundwater).\nHence all four are consequences.",
         "explanation_hindi": "सही उत्तर: D (1, 2, 3 और 4)\nव्याख्या: परिच्छेद चारों का समर्थन करता है: अपरदनकारी हानियाँ (ऊपरी मृदा), छोटी नदियों का सूखना, खाद्य/चारा उत्पादन में ह्रास, और भूजल/झरनों का घटना।\nअतः चारों परिणाम हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0017",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 28,
@@ -1056,7 +1398,23 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (1 only)\nExplanation: Inference 1 is correct: the passage mentions the \"changing course of the river system\" due to deforestation-related siltation.\nInference 2 is incorrect: the passage describes salinization in specific 'green revolution' areas but never states it happens ONLY due to human activities — that is an unwarranted absolute claim.\nInference 3 is incorrect: intense monoculture is linked to site quality decline specifically on Indian plains, not asserted as the major reason for desertification across Tropical Asia, Africa and South America.\nHence only 1 is correct.",
         "explanation_hindi": "सही उत्तर: A (केवल 1)\nव्याख्या: निष्कर्ष 1 सही है: परिच्छेद में \"नदीतंत्र के बदलते मार्ग\" का उल्लेख है।\nनिष्कर्ष 2 गलत है: परिच्छेद यह नहीं कहता कि लवणीभवन केवल मानवीय गतिविधियों से होता है।\nनिष्कर्ष 3 गलत है: गहन एकधान्य कृषि भारतीय मैदानों की स्थल गुणता ह्रास से जुड़ी है, विश्वव्यापी मरुभवन के प्रमुख कारण के रूप में नहीं।\nअतः केवल 1 सही है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0017",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 29,
@@ -1094,7 +1452,29 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (Neither 1 nor 2)\nExplanation: Assumption 1 is invalid: the passage explicitly says desertification is often linked to arid/semi-arid/sub-humid ecosystems and even humid tropics — not tropical areas only.\nAssumption 2 is invalid: the word \"invariably\" is the trap. The passage says consequences of deforestation \"invariably arise out of site degradation through erosive losses\", but it never claims deforestation invariably (i.e. always, without exception) leads specifically to floods and desertification — that is an overclaim beyond what the text supports.\nHence neither assumption is valid.",
         "explanation_hindi": "सही उत्तर: D (न तो 1 और न ही 2)\nव्याख्या: पूर्वधारणा 1 अवैध है: परिच्छेद कहता है कि यह शुष्क, अर्धशुष्क, अल्पार्द्र और आर्द्र उष्णकटिबंधों में भी होता है, केवल उष्णकटिबंधीय क्षेत्रों में नहीं।\nपूर्वधारणा 2 अवैध है: \"अनिवार्य\" शब्द एक जाल है। परिच्छेद यह नहीं कहता कि वनोन्मूलन सदैव बाढ़ और मरुभवन की ओर ले जाता है।\nअतः कोई भी पूर्वधारणा वैध नहीं है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "assumption",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0017",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 30,
@@ -1132,7 +1512,23 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (1, 2 and 4 only)\nExplanation: 1. Conservation of natural water sources is supported by the reference to forested catchments, mangroves, and wetlands buffering climate impacts.\n2. Conservation of wider gene pool is directly supported by \"accelerated breeding programmes... to conserve a wider pool of genetic resources\".\n3. Existing crop management practices are explicitly criticized in the passage as favouring homogeneity, which is unhelpful — not supportive.\n4. Migration corridors are directly supported.\nHence 1, 2 and 4.",
         "explanation_hindi": "सही उत्तर: B (केवल 1, 2 और 4)\nव्याख्या: 1 और 2 सीधे समर्थित हैं। 3 (विद्यमान पद्धतियाँ) परिच्छेद में एकरूपता को बढ़ावा देने वाली बताई गई हैं, जो सहायक नहीं है। 4 प्रवासन गलियारे समर्थित हैं।\nअतः 1, 2 और 4।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0025",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 31,
@@ -1170,7 +1566,29 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (Both 1 and 2)\nExplanation: Assumption 1 is valid: the passage's core theme is a \"diversity of natural assets\" spanning agriculture, forestry and fisheries — diversification of livelihood sectors as a coping mechanism.\nAssumption 2 is valid: the passage says the current farmer/private-sector-led process favours homogeneity (i.e. monocropping-type uniformity) and that breeding programmes are needed specifically to conserve genetic resources \"and their wild relatives\", implying the current homogenizing trend threatens those wild relatives and varieties.\nHence both assumptions are valid.",
         "explanation_hindi": "सही उत्तर: C (1 और 2 दोनों)\nव्याख्या: पूर्वधारणा 1 वैध है: परिच्छेद कृषि, वानिकी और मत्स्यपालन में विविधता पर आधारित है, जो जीविका विविधीकरण दर्शाता है।\nपूर्वधारणा 2 वैध है: वर्तमान एकरूपता (एकधान्य) की प्रवृत्ति वन्य संबंधियों सहित आनुवंशिक संसाधनों के लिए खतरा है।\nअतः दोनों वैध हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "assumption",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0025",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 32,
@@ -1208,7 +1626,23 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (Reducing our consumerism is very much in our own interest.)\nExplanation: The passage contrasts frugal aspirations with viewing the planet as a giant shopping mall, urging us to get beyond the fascination with glitter. This implies reducing consumerism is in our own interest.\nOption A is too restrictive.\nOption B is not mentioned.\nOption D is extreme.",
         "explanation_hindi": "सही उत्तर: C (हमारे लिए उपभोक्तावाद को कम करना अपने ही हित में है।)\nव्याख्या: परिच्छेद मितव्ययी आकांक्षाओं और शॉपिंग मॉल दृष्टिकोण की तुलना करता है, चमक-दमक से परे जाने की सलाह देता है।\nविकल्प A, B, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0021",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 33,
@@ -1246,7 +1680,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (leadership can be acquired as well as taught)\nExplanation: The passage states \"the art of leadership can be acquired and can indeed be taught.\"\nOption A is incorrect — war is only where the discovery was made, not the only teaching method.\nOption C is not stated.\nOption D is contrary to the passage.",
         "explanation_hindi": "सही उत्तर: B (नेतृत्व को अर्जित भी किया जा सकता है साथ ही सिखाया भी जा सकता है)\nव्याख्या: परिच्छेद कहता है: \"नेतृत्व की कला अर्जित की जा सकती है और सिखाई भी जा सकती है।\"\nविकल्प A, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 34,
@@ -1283,7 +1727,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (2)\nExplanation: Let the number be 100a + c, where a + c = 4 (middle digit 0).\nInterchanging gives 100c + a. Given: (100c+a) − (100a+c) = 198 => 99(c−a)=198 => c−a=2.\nWith a+c=4: c=3, a=1. Difference = 2.\nOptions A, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: B (2)\nव्याख्या: मान लीजिए संख्या 100a + c है, जहाँ a + c = 4। विनिमय पर 100c + a। दिया है 99(c−a)=198 => c−a=2।\nविकल्प A, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0003",
+                "role": "primary",
+                "angle": "digits",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 35,
@@ -1320,7 +1774,23 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (12)\nExplanation: For a cube of side n, the number of small cubes with exactly two painted faces = 12(n − 2).\nHere n=3, so number = 12(1)=12.\nOptions B, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: A (12)\nव्याख्या: n भुजा वाले घन के लिए, ठीक दो रंगे फलक वाले छोटे घनों की संख्या 12(n − 2)। यहाँ n=3, अतः 12।\nविकल्प B, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0026",
+                "role": "primary",
+                "angle": "painted cubes",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0026",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 36,
@@ -1357,7 +1827,23 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (85)\nExplanation: For hundreds digit a=7: need b>c with b<7 (b from 0-6); count of valid (b,c) pairs = sum for b=0..6 of b = 0+1+2+3+4+5+6=21.\nFor a=8: b from 0-7; sum = 0+1+...+7=28.\nFor a=9: b from 0-8; sum = 0+1+...+8=36.\nTotal = 21+28+36 = 85.\nOptions A, B, D are incorrect.",
         "explanation_hindi": "सही उत्तर: C (85)\nव्याख्या: 700-799: योग=21। 800-899: योग=28। 900-999: योग=36। कुल=85।\nविकल्प A, B, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0003",
+                "role": "primary",
+                "angle": "counting",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0031",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 37,
@@ -1394,7 +1880,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (Pen < Book)\nExplanation: Given Pen < Pencil and Pencil < Book, by transitivity Pen < Book is always true.\nThe relation between Pen/Pencil and Cap is not determined (Book > Cap alone does not fix Pen or Pencil vs Cap).\nOptions A, C, D are not always true.",
         "explanation_hindi": "सही उत्तर: B (लेखनी < पुस्तक)\nव्याख्या: लेखनी < पेंसिल और पेंसिल < पुस्तक से संक्रामकता द्वारा लेखनी < पुस्तक सदैव सत्य है।\nविकल्प A, C, D सदैव सत्य नहीं हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0009",
+                "role": "primary",
+                "angle": "inequalities",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 38,
@@ -1431,7 +1927,23 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (3ax + 8)\nExplanation: Total = a·x + (a+2)(x+2) + (a−2)(x−2) = ax + (ax+2a+2x+4) + (ax−2a−2x+4) = 3ax + 8.\nOptions A, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: B (3ax + 8)\nव्याख्या: कुल = ax + (ax+2a+2x+4) + (ax−2a−2x+4) = 3ax + 8।\nविकल्प A, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0017",
+                "role": "primary",
+                "angle": "equations",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0011",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 39,
@@ -1468,7 +1980,23 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (4/7)\nExplanation: Red (15): numbered 1 = 20%×15=3; numbered 3 = 40%×15=6; numbered 2 = 15−3−6=6.\nBlack (20): numbered 2 = 45%×20=9; numbered 3 = 30%×20=6; numbered 1 = 20−9−6=5.\nWinning cases: red&3 (6) + black&(1 or 2) (5+9=14) = 20. Total balls = 35.\nProbability = 20/35 = 4/7.\nOptions A, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: B (4/7)\nव्याख्या: जीतने की स्थितियाँ = लाल&3 (6) + काली&(1 या 2) (14) = 20। कुल गेंदें = 35। प्रायिकता = 20/35 = 4/7।\nविकल्प A, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0008",
+                "role": "primary",
+                "angle": "percentage",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0032",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 40,
@@ -1506,7 +2034,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (6 : 5)\nExplanation: When A covers 180° (diametrically opposite point), B (starting 30° ahead) must have covered 180° − 30° = 150° to be met at that point.\nRatio of speeds = ratio of distances in same time = 180 : 150 = 6 : 5.\nOptions B, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: A (6 : 5)\nव्याख्या: A, 180° तय करता है; B, 150° तय करता है (150 = 180−30)। अनुपात = 180:150 = 6:5।\nविकल्प B, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0014",
+                "role": "primary",
+                "angle": "circular track",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 41,
@@ -1543,7 +2081,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (150)\nExplanation: Pass marks = 30 + 30 = 60. Pass marks = 40% of maximum marks M.\n0.4M = 60 => M = 150.\nOptions A, B, D are incorrect.",
         "explanation_hindi": "सही उत्तर: C (150)\nव्याख्या: पास अंक = 30 + 30 = 60 = M का 40%। M = 150।\nविकल्प A, B, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0008",
+                "role": "primary",
+                "angle": "pass marks",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 42,
@@ -1580,7 +2128,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (6)\nExplanation: Total = 19. Shirts = 11, Pants = 14. Every boy wears at least one item.\nBoth = (11+14) − 19 = 6.\nOptions A, B, D are incorrect.",
         "explanation_hindi": "सही उत्तर: C (6)\nव्याख्या: दोनों पहने लड़के = (11+14) − 19 = 6।\nविकल्प A, B, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0033",
+                "role": "primary",
+                "angle": "sets",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 43,
@@ -1618,7 +2176,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (Gujarat)\nExplanation: Arts college = city S = Rajasthan. D is in Assam, so D is not Arts (Rajasthan) or Science (Kerala); since A already has Commerce, D must be Engineering — so Engineering = Assam.\nB is in city Q; since Arts is tied to city S, B cannot be Arts, so B = Science (Kerala), meaning city Q = Kerala.\nRemaining college for C is Arts (Rajasthan, city S).\nStates used: Assam (D/Engineering), Rajasthan (C/Arts), Kerala (B/Science) — leaving Gujarat for A/Commerce.\nHence A studies in Gujarat.\nOptions A, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: B (गुजरात में)\nव्याख्या: आर्ट्स=शहर S=राजस्थान। D असम में है, अतः D इंजीनियरिंग है (असम)। B, शहर Q में है और आर्ट्स नहीं हो सकता, अतः B=साइंस(केरल), शहर Q=केरल। शेष C=आर्ट्स(राजस्थान)। शेष राज्य गुजरात, A/कॉमर्स के लिए है।\nविकल्प A, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0013",
+                "role": "primary",
+                "angle": "matching",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 44,
@@ -1656,7 +2224,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (city Q)\nExplanation: B is in city Q. Since Arts is in city S and B cannot be Arts, B must be Science. Hence Science college is in city Q.\nOptions B, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: A (शहर Q में)\nव्याख्या: B शहर Q में है और आर्ट्स नहीं हो सकता, अतः B साइंस है। साइंस कॉलेज शहर Q में है।\nविकल्प B, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0013",
+                "role": "primary",
+                "angle": "matching",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 45,
@@ -1694,7 +2272,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (Rajasthan)\nExplanation: The remaining college for C is Arts, located in city S, Rajasthan. Hence C studies in Rajasthan.\nOptions A, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: B (राजस्थान में)\nव्याख्या: C के लिए शेष कॉलेज आर्ट्स है, जो शहर S, राजस्थान में है।\nविकल्प A, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0013",
+                "role": "primary",
+                "angle": "matching",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 46,
@@ -1732,7 +2320,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (D is not studying in city S.)\nExplanation: D is in Engineering, Assam, and city S belongs to C (Arts/Rajasthan) — so D is not in city S. Statement A is correct.\nA is in Commerce, Gujarat, not Science/Kerala. Engineering is in Assam, not Gujarat. Hence B, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: A (D शहर S में नहीं पढ़ रहा है।)\nव्याख्या: D इंजीनियरिंग, असम में है; शहर S, C (आर्ट्स/राजस्थान) का है।\nविकल्प B, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0013",
+                "role": "primary",
+                "angle": "matching",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 47,
@@ -1770,7 +2368,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (D is studying there.)\nExplanation: D is in Engineering college, located in Assam. Hence D is correct.\nC is in Arts, B is in Science, and Engineering is in Assam, not Gujarat. Hence A, B, C are incorrect.",
         "explanation_hindi": "सही उत्तर: D (D वहाँ पढ़ रहा है।)\nव्याख्या: D इंजीनियरिंग कॉलेज, असम में है।\nविकल्प A, B, C गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0013",
+                "role": "primary",
+                "angle": "matching",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 48,
@@ -1808,7 +2416,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (Engineering college is located in Assam.)\nExplanation: Engineering college is in Assam (D studies there). Statement A is correct.\nCity Q is in Kerala. C is in Rajasthan. B is in Kerala, not Gujarat. Hence B, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: A (इंजीनियरी कॉलेज असम में स्थित है।)\nव्याख्या: इंजीनियरी कॉलेज असम में है (D वहाँ पढ़ रहा है)।\nविकल्प B, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0013",
+                "role": "primary",
+                "angle": "matching",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 49,
@@ -1846,7 +2464,29 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (2 and 3 only)\nExplanation: Assumption 1 is invalid: the passage does not say climate change is not a challenge for developed countries; it only says developing countries like India would be hardest hit.\nAssumption 2 is valid: the passage treats climate change as a policy issue tied to development finance needs.\nAssumption 3 is valid: the passage emphasizes funding for developing countries to design and implement adaptation/mitigation plans.\nHence 2 and 3.",
         "explanation_hindi": "सही उत्तर: C (केवल 2 और 3)\nव्याख्या: पूर्वधारणा 1 अवैध है। पूर्वधारणा 2, 3 वैध हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "assumption",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0021",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 50,
@@ -1884,7 +2524,29 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (Access to cooking gas can reduce premature deaths in poor households.)\nExplanation: The passage highlights that polluting cooking fuels cause over 10 lakh premature deaths annually in poor households, while clean fuels like LPG are gradually increasing. The logical inference is that providing access to cooking gas can reduce premature deaths.\nOption A is not supported — the number using solid fuels has remained stagnant.\nOption B is too absolute.\nOption C is a policy suggestion not directly inferred.",
         "explanation_hindi": "सही उत्तर: D (निर्धन घरों में खाना बनाने की गैस तक उनकी पहुँच बनाकर असामयिक मृत्यु को कम किया जा सकता है।)\nव्याख्या: प्रदूषक ईंधन से मृत्यु होती है; स्वच्छ ईंधन तक पहुँच से यह कम हो सकती है।\nविकल्प A, B, C गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0015",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.soc.0040",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 51,
@@ -1922,7 +2584,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (A happy world is a dream of science.)\nExplanation: The passage's exact claim is that science \"opens up... the vision of a possible happy world\" — this is a direct restatement of option A, that a happy world is science's dream/vision.\nOption C (\"not possible without science\") is a logical overreach the passage never makes — the passage says science reveals a vision, not that the vision is unattainable without science.\nOptions B and D are contrary to or unsupported by the passage.",
         "explanation_hindi": "सही उत्तर: A (सुखी विश्व विज्ञान का स्वप्न है।)\nव्याख्या: परिच्छेद सीधे कहता है कि विज्ञान \"एक सम्भावित सुखी विश्व\" की दृष्टि प्रदान करता है — यह विकल्प A का सीधा प्रतिबिंब है।\nविकल्प C एक तार्किक अतिविस्तार है जो परिच्छेद नहीं करता।\nविकल्प B, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 52,
@@ -1960,7 +2632,29 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (Melting of summer ice in the Arctic leads to changes in the geopolitics.)\nExplanation: The passage states that the possibility of ice-free summer has prompted Arctic coastline countries to scramble for parts of the melting ocean, implying geopolitical change.\nOptions A, C, D are not supported.",
         "explanation_hindi": "सही उत्तर: B (आर्कटिक में ग्रीष्म हिम का पिघलना भू-राजनीति में परिवर्तनों का कारण बनता है।)\nव्याख्या: हिम-मुक्त ग्रीष्म की संभावना ने आर्कटिक तट वाले देशों को संसाधनों के लिए होड़ में डाला है।\nविकल्प A, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.geo.0074",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.irl.0037",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 53,
@@ -1998,7 +2692,29 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (For India, food security collides with trade.)\nExplanation: India's PDS involves subsidies that can exceed WTO limits, creating a conflict between food security policy and trade obligations.\nOptions A, B, D are not the main message.",
         "explanation_hindi": "सही उत्तर: C (भारत के लिए, खाद्य सुरक्षा और व्यापार आपस में टकराते हैं।)\nव्याख्या: पीडीएस सब्सिडी डब्ल्यूटीओ सीमाओं से अधिक हो सकती है, जिससे टकराव होता है।\nविकल्प A, B, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "main idea",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0065",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0042",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 54,
@@ -2036,7 +2752,29 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (2 only)\nExplanation: Assumption 1 is invalid — the passage never links India's developing-country status to its education system.\nAssumption 2 is valid — the passage says today's environment is complex, volatile and globally interconnected, implying learners need new-age skill-sets.\nAssumption 3 is invalid — the passage never discusses Indians going abroad for education.\nHence only assumption 2 is valid.",
         "explanation_hindi": "सही उत्तर: B (केवल 2)\nव्याख्या: पूर्वधारणा 1, 3 अवैध हैं। पूर्वधारणा 2 वैध है (नए युग के कौशल की आवश्यकता)।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "assumption",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.soc.0039",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 55,
@@ -2074,7 +2812,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (There is no perfect diet or one solution for obesity.)\nExplanation: The passage says we cannot reduce so many individual complexities into one diet, and unless reasons for weight gain are understood and habits changed, no diet is likely to succeed.\nOptions A, B, C are not sound inferences from the text.",
         "explanation_hindi": "सही उत्तर: D (मोटापे के लिए कोई पूर्ण आहार अथवा एक समाधान नहीं है।)\nव्याख्या: जटिलताओं को एक आहार में नहीं समेटा जा सकता।\nविकल्प A, B, C गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "inference",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0025",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 56,
@@ -2112,7 +2866,29 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (Preserving crop genetic diversity is an insurance against the effects of climate change.)\nExplanation: The passage warns about the risks of monoculture and climate change; the logical message is that preserving genetic diversity is an insurance against these combined risks.\nOption B is contrary to the warning.\nOption C is not mentioned.\nOption D is a supporting detail, not the crucial message.",
         "explanation_hindi": "सही उत्तर: A (फसल आनुवंशिक विविधता को सुरक्षित रखना जलवायु परिवर्तन के प्रभावों के विरुद्ध बीमा है।)\nव्याख्या: विविधता कीटों, रोगों और जलवायु परिवर्तन के जोखिम को कम करती है।\nविकल्प B, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "main idea",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0069",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0008",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 57,
@@ -2150,7 +2926,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (₹30)\nExplanation: Let CP = cost price. (40−CP)/CP = (CP−20)/CP => 40−CP = CP−20 => 2CP=60 => CP=30.\nOptions A, B, D are incorrect.",
         "explanation_hindi": "सही उत्तर: C (₹30)\nव्याख्या: 40−CP = CP−20 => CP=30।\nविकल्प A, B, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0011",
+                "role": "primary",
+                "angle": "profit and loss",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 58,
@@ -2188,7 +2974,23 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (8)\nExplanation: An inscribed equilateral triangle needs vertices 120° apart, i.e. 8 points apart (since 360/120=3 arcs, 24/3=8 points per arc).\nNumber of such triangles = 24/3 = 8.\nOptions A, B, D are incorrect.",
         "explanation_hindi": "सही उत्तर: C (8)\nव्याख्या: समबाहु त्रिभुज के लिए शीर्ष 120° अलग होने चाहिए। ऐसे त्रिभुजों की संख्या = 24/3 = 8।\nविकल्प A, B, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0022",
+                "role": "primary",
+                "angle": "triangles in circle",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0031",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 59,
@@ -2225,7 +3027,23 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (25/3/96)\nExplanation: The sequence adds 28 days each time.\n4/12/95 +28 = 1/1/96 (Dec has 31 days). 1/1/96 +28 = 29/1/96. 29/1/96 +28 = 26/2/96 (1996 leap year, Jan has 31 days: 29+28=57, 57−31=26 Feb). 26/2/96 +28 days: Feb 1996 has 29 days: 26+28=54, 54−29=25 March 1996.\nHence next term = 25/3/96.\nOptions A, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: B (25/3/96)\nव्याख्या: प्रत्येक बार 28 दिन जोड़े जाते हैं। अंतिम गणना से अगला पद 25/3/96 आता है।\nविकल्प A, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0008",
+                "role": "primary",
+                "angle": "date series",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0036",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 60,
@@ -2263,7 +3081,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (1 sq cm)\nExplanation: Let side of each square = a. Length = 4a (4 squares/row), breadth = 3a (3 rows).\nDiagonal = √((4a)²+(3a)²) = √(25a²) = 5a. Given diagonal = 5 => a = 1.\nArea = a² = 1 sq cm.\nOptions A, B, D are incorrect.",
         "explanation_hindi": "सही उत्तर: C (1 वर्ग से० मी०)\nव्याख्या: लंबाई=4a, चौड़ाई=3a। विकर्ण=5a=5 => a=1। क्षेत्रफल=1 वर्ग सेमी।\nविकल्प A, B, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0025",
+                "role": "primary",
+                "angle": "area",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 61,
@@ -2300,7 +3128,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (During the period from 1st April to 1st September, at no time was the actual progress more than the expected progress.)\nExplanation: The graph shows actual progress (solid line) remaining below expected progress (dashed line) until around August, but then rising steeply and reaching 100% by 1st September, crossing above the expected progress line. Hence statement D is factually incorrect — this is the answer to \"which is NOT correct\".\nStatements A, B, C are consistent with the graph.",
         "explanation_hindi": "सही उत्तर: D (1 अप्रैल से 1 सितम्बर की अवधि में किसी भी समय वास्तविक प्रगति अपेक्षित प्रगति से अधिक नहीं थी।)\nव्याख्या: अगस्त के बाद वास्तविक प्रगति रेखा अपेक्षित प्रगति को पार कर जाती है, अतः कथन D गलत है (यही प्रश्न का उत्तर है)।\nकथन A, B, C आलेख के अनुरूप हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_61.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_61.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0039",
+                "role": "primary",
+                "angle": "line graph",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 62,
@@ -2338,7 +3176,17 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (120)\nExplanation: The three wooden blocks are distinguishable (different sizes/positions). Number of ways to paint 3 distinguishable blocks with different colours from 6 available = 6 × 5 × 4 = 120.\nOptions B, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: A (120)\nव्याख्या: तरीके = 6 × 5 × 4 = 120।\nविकल्प B, C, D गलत हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_62.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_62.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0031",
+                "role": "primary",
+                "angle": "colouring",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 63,
@@ -2376,7 +3224,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (population growth rate shows no trend)\nExplanation: Population growth rate = birth rate − death rate. From 1990 to 2010, both curves decline but the gap between them first narrows then stabilizes without a single clear consistent direction across the whole period.\nOptions A, B, C are incorrect.",
         "explanation_hindi": "सही उत्तर: D (जनसंख्या की वृद्धि-दर किसी प्रवृत्ति को नहीं दिखाती)\nव्याख्या: जन्मदर व मृत्युदर के बीच का अंतर पूरी अवधि में एक स्पष्ट प्रवृत्ति नहीं दिखाता।\nविकल्प A, B, C गलत हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_63.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_63.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0039",
+                "role": "primary",
+                "angle": "population graph",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.soc.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 64,
@@ -2414,7 +3278,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (2 and 4)\nExplanation: Statement 1 is incorrect — the graph shows rates, not absolute population, so we cannot conclude the population itself has stabilized.\nStatement 2 is correct — after about 35 years (≈ 2005), the gap between birth and death rate becomes roughly constant.\nStatement 3 is incorrect — the death rate fell from about 25 to about 20 in the first 10 years, which is closer to 20%, not 10%.\nStatement 4 is correct — the birth rate curve flattens after around 2005.\nHence 2 and 4.",
         "explanation_hindi": "सही उत्तर: D (2 और 4)\nव्याख्या: कथन 1 गलत (जनसंख्या नहीं, दरें दी गई हैं)। कथन 3 गलत (गिरावट लगभग 20% है)। कथन 2, 4 सही हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_63.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_63.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0039",
+                "role": "primary",
+                "angle": "population graph",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.soc.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 65,
@@ -2451,7 +3331,17 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (slopes of the graphs are same)\nExplanation: Both figures A and B plot the identical data (average hourly earnings 2013-2017), just in different visual styles (line graph vs. vertical-bar style). Since the underlying data points are identical, the slope (rate of increase) is the same in both.\nOptions A, B, D are incorrect since the data is identical.",
         "explanation_hindi": "सही उत्तर: C (आलेखों की प्रवणता समान है)\nव्याख्या: दोनों चित्र समान डेटा दर्शाते हैं, केवल शैली भिन्न है, अतः प्रवणता समान है।\nविकल्प A, B, D गलत हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_65.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_65.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0039",
+                "role": "primary",
+                "angle": "graphs",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 66,
@@ -2492,7 +3382,17 @@
         "option_a_image": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_66_a.png",
         "option_b_image": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_66_b.png",
         "option_c_image": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_66_c.png",
-        "option_d_image": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_66_d.png"
+        "option_d_image": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_66_d.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0024",
+                "role": "primary",
+                "angle": "figure series",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 67,
@@ -2529,7 +3429,23 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (2000)\nExplanation: From Figure A, at 2000 pieces, cost of production = ₹7 lakhs.\nFrom Figure B, at 2000 pieces, selling price per piece = ₹350.\nRevenue at 2000 pieces = 2000 × 350 = ₹7,00,000 = ₹7 lakhs = cost. This is the break-even point (no loss).\nAt 1000 pieces: cost ≈ ₹6 lakh, revenue = 1000×400=₹4 lakh (loss). At 3000: cost ≈ ₹8 lakh, revenue = 3000×300=₹9 lakh (profit).\nHence minimum to avoid loss = 2000.",
         "explanation_hindi": "सही उत्तर: A (2000)\nव्याख्या: 2000 अददों पर लागत = आय = ₹7 लाख (ब्रेक-ईवन)।\nविकल्प B, C, D गलत हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_67.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_67.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0039",
+                "role": "primary",
+                "angle": "graphs",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0011",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 68,
@@ -2566,7 +3482,17 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (10)\nExplanation: 18 adults = 30 children => 1 adult = 30/18 = 5/3 children.\n12 adults = 12 × 5/3 = 20 children equivalent. Remaining capacity = 30 − 20 = 10 children.\nOptions A, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: B (10)\nव्याख्या: 12 वयस्क = 20 बच्चे के बराबर। शेष क्षमता = 30 − 20 = 10 बच्चे।\nविकल्प A, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0009",
+                "role": "primary",
+                "angle": "unitary method",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 69,
@@ -2603,7 +3529,17 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (₹11,250)\nExplanation: Principal = ₹22,800, Rate = 12.5% = 1/8.\nAfter 1 year: Amount = 22,800×(9/8)=₹25,650. Payment=8,650. Remaining=17,000.\nAfter 2 years: Amount = 17,000×(9/8)=₹19,125. Payment=9,125. Remaining=10,000.\nAfter 3 years: Amount = 10,000×(9/8)=₹11,250.\nHence he must pay ₹11,250.\nOptions A, B, C are incorrect.",
         "explanation_hindi": "सही उत्तर: D (₹11,250)\nव्याख्या: चरणबद्ध गणना से शेष राशि तीसरे वर्ष के अंत में ₹11,250 बनती है।\nविकल्प A, B, C गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0012",
+                "role": "primary",
+                "angle": "compound interest",
+                "confidence": 0.9,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 70,
@@ -2644,7 +3580,17 @@
         "option_a_image": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_70_a.png",
         "option_b_image": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_70_b.png",
         "option_c_image": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_70_c.png",
-        "option_d_image": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_70_d.png"
+        "option_d_image": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_70_d.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0024",
+                "role": "primary",
+                "angle": "figure series",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 71,
@@ -2682,7 +3628,23 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (1 and 3 only)\nExplanation: Statement 1 is correct: in country B, the working-age (15-64) share is rising relative to dependents (<15, 64+), so dependency ratio has decreased over the last 25 years.\nStatement 2 is incorrect: by 2050 country B's working-age population is much higher than A's, so A's dependency ratio would actually be higher, not lower, than B's.\nStatement 3 is correct: in the next two decades, B's working-age share keeps rising while A's is declining/plateauing, so workforce relative to total population rises more in B than A.\nHence 1 and 3.",
         "explanation_hindi": "सही उत्तर: C (केवल 1 और 3)\nव्याख्या: कथन 1, 3 सही हैं। कथन 2 गलत है (देश A का निर्भरता अनुपात B से कम नहीं होगा)।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_71.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_71.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0039",
+                "role": "primary",
+                "angle": "population graph",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.soc.0019",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 72,
@@ -2719,7 +3681,23 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (Her brother)\nExplanation: Place brother (B) and daughter (D) directly across the net from each other on one pair of positions; Lakshmi (L) and son (S) take the other two positions.\nFrom (ii), son S is diagonally across from the worst player's sibling; the only sibling relationships are B-L (brother-Lakshmi) and D-S (mother-son, not siblings) — so the worst player's sibling relevant here is Lakshmi (sibling of brother B). Working through the diagonal and same-side constraints, brother B emerges as the best player, with Lakshmi as the worst player on his side of the net (consistent with iii).\nOptions B, C, D are incorrect.",
         "explanation_hindi": "सही उत्तर: A (उसका भाई)\nव्याख्या: दी गई शर्तों (i), (ii), (iii) का विश्लेषण करने पर, भाई सबसे अच्छा खिलाड़ी निकलता है।\nविकल्प B, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0012",
+                "role": "primary",
+                "angle": "positions",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0005",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 73,
@@ -2756,7 +3734,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (Anti-inflationary stance)\nExplanation: The graph shows the Central Bank raising the Repo Rate, Reverse Repo Rate and CRR over the year. Raising key policy rates is a classic anti-inflationary tool, reducing money supply and borrowing.\nOption A is incorrect — higher rates may actually attract or deter investment situationally but that is not the primary driver.\nOption B is incorrect — higher CRR reduces liquidity.\nOption C is not the primary objective.",
         "explanation_hindi": "सही उत्तर: D (स्फीति-विरोधी कदम)\nव्याख्या: नीतिगत दरों में वृद्धि मुद्रा आपूर्ति घटाकर मुद्रास्फीति नियंत्रित करती है।\nविकल्प A, B, C गलत हैं।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_73.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_73.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0039",
+                "role": "primary",
+                "angle": "policy rates",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0020",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 74,
@@ -2794,7 +3788,23 @@
         "key_answer": "C",
         "explanation_english": "Correct Answer: C (1 and 3)\nExplanation: Statement 1 uses the hedge word \"generally\" — across the table, high-income states (6, 7, 9, 10) mostly have high tele-density and low-income states mostly have lower tele-density; a few outliers (states 4, 14) do not break a general association. Valid.\nStatement 3 is confirmed by comparing State 6 (growth 11.69%, tele-density 77.5) with State 7 (growth 8.88%, tele-density 104.86): lower growth, higher tele-density — proving growth does not guarantee higher tele-density. Valid.\nStatement 2 is disproved by comparing State 3 (growth 10.83%, income $254) with State 13 (growth 9.37%, income $495): higher growth but lower income — so growth does not always ensure higher income. Invalid (the word \"always\" is the overclaim).\nHence 1 and 3.",
         "explanation_hindi": "सही उत्तर: C (1 और 3)\nव्याख्या: कथन 1 \"सामान्यतः\" शब्द के साथ मान्य है (अधिकांश उच्च आय राज्यों में उच्च दूरसंचार सघनता है)।\nकथन 3 राज्य 6 (वृद्धि 11.69%, सघनता 77.5) बनाम राज्य 7 (वृद्धि 8.88%, सघनता 104.86) से सिद्ध होता है।\nकथन 2 राज्य 3 (वृद्धि 10.83%, आय $254) बनाम राज्य 13 (वृद्धि 9.37%, आय $495) से गलत सिद्ध होता है — \"सदा\" शब्द अतिकथन है।\nअतः 1 और 3।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_74.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_74.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0038",
+                "role": "primary",
+                "angle": "table inference",
+                "confidence": 0.75,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0020",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 75,
@@ -2832,7 +3842,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (Neither 1 nor 2)\nExplanation: Assumption 1 is invalid — the table does not provide any basis to conclude high-performing states cannot sustain prosperity without further large telecom investments.\nAssumption 2 is invalid — the table shows a general correlation between tele-density and income, but does not establish tele-density as the single most essential condition for economic growth; many other factors could matter.\nHence neither assumption is valid.",
         "explanation_hindi": "सही उत्तर: D (न तो 1 और न ही 2)\nव्याख्या: तालिका दोनों पूर्वधारणाओं के लिए पर्याप्त आधार नहीं देती।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_74.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_74.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0038",
+                "role": "primary",
+                "angle": "table assumptions",
+                "confidence": 0.75,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 76,
@@ -2870,7 +3896,23 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (1 only)\nExplanation: Statement 1 is correct: the graph shows direct taxes (corporate + personal income tax) rising as a share of gross tax revenue while indirect taxes (excise + customs) decline.\nStatement 2 is incorrect: a decline in excise duty's revenue share does not necessarily mean negative manufacturing growth — it could equally reflect tax-rate cuts, restructuring, or a shift toward other tax heads.\nHence only 1 is correct.",
         "explanation_hindi": "सही उत्तर: A (केवल 1)\nव्याख्या: कथन 1 सही है (प्रत्यक्ष कर बढ़ा, अप्रत्यक्ष घटा)। कथन 2 गलत है (उत्पाद शुल्क में गिरावट का अर्थ ऋणात्मक विनिर्माण वृद्धि नहीं है)।",
-        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_76.png"
+        "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/csat/2018_76.png",
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0039",
+                "role": "primary",
+                "angle": "tax revenue",
+                "confidence": 0.8,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.eco.0030",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 77,
@@ -2907,7 +3949,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (Neither 1 nor 2 nor 3)\nExplanation: x = y + 8.\nStatement 1 fails: e.g. y=−10, x=−2 — neither positive.\nStatement 2 fails: e.g. x=10, y=2 (both positive) satisfies x−y=8, so y need not be negative when x is positive.\nStatement 3 fails: e.g. x=−2, y=−10 — x is negative but y is also negative, not positive.\nHence none of the statements must always be true.",
         "explanation_hindi": "सही उत्तर: D (न तो 1, न 2 और न ही 3)\nव्याख्या: प्रत्येक कथन का प्रति-उदाहरण मिलता है, अतः कोई भी सदैव सत्य नहीं है।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.qnt.0017",
+                "role": "primary",
+                "angle": "equations",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.qnt.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 78,
@@ -2945,7 +4003,23 @@
         "key_answer": "D",
         "explanation_english": "Correct Answer: D (Environmental cost of meat production is unsustainable when it is produced through industrial farming.)\nExplanation: The passage highlights cruelty, health pandemics like avian flu, and extreme water intensity (15000 litres/kg vs. much less for alternatives) — the crucial message is that the environmental cost of industrial meat production is unsustainable.\nOption A is contrary to the passage.\nOption B is a valid point but not the crucial/central message.\nOption C is an extreme prescription not directly stated.",
         "explanation_hindi": "सही उत्तर: D (मांस उत्पादन की पर्यावरणीय लागत अधारणीय होती है जब इसका उत्पादन औद्योगिक पशुपालन से किया जाता है।)\nव्याख्या: क्रूरता, महामारियाँ और अत्यधिक जल-खपत से यह संदेश निकलता है।\nविकल्प A, B, C गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "main idea",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.sci.0072",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 79,
@@ -2983,7 +4057,23 @@
         "key_answer": "B",
         "explanation_english": "Correct Answer: B (Safe wildlife corridors between protected areas is an essential aspect of conservation efforts.)\nExplanation: The passage explicitly ends by stating that prey and tigers can only disperse safely if there are recognized corridors between protected areas — this is the crucial message.\nOption A is overly pessimistic and not supported.\nOption C and D are not the main message of the passage.",
         "explanation_hindi": "सही उत्तर: B (संरक्षित क्षेत्रों के बीच सुरक्षित वन्य जीव गलियारे, संरक्षण के प्रयत्नों का आवश्यक पहलू है।)\nव्याख्या: परिच्छेद स्पष्ट रूप से गलियारों की आवश्यकता बताता है।\nविकल्प A, C, D गलत हैं।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "main idea",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0012",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     },
     {
         "question_number": 80,
@@ -3021,6 +4111,28 @@
         "key_answer": "A",
         "explanation_english": "Correct Answer: A (1 only)\nExplanation: Assumption 1 is valid: the passage describes how a relocated tiger trekked 250 miles back home, directly illustrating that relocation as a conservation strategy is often not successful.\nAssumption 2 is invalid: the passage never claims India lacks suitable legislation for tiger conservation; it attributes tigers living outside reserves to habitat fragmentation (reserves as \"islands\"), not to legislative failure.\nHence only Assumption 1 is valid.",
         "explanation_hindi": "सही उत्तर: A (केवल 1)\nव्याख्या: पूर्वधारणा 1 वैध है (स्थानांतरण असफल रहा)। पूर्वधारणा 2 अवैध है (कानूनी विफलता का उल्लेख नहीं है)।",
-        "image_url": null
+        "image_url": null,
+        "kg_tags": [
+            {
+                "node_id": "gsp.rsn.0029",
+                "role": "primary",
+                "angle": "assumption",
+                "confidence": 0.85,
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.rsn.0018",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            },
+            {
+                "node_id": "gsp.env.0012",
+                "role": "secondary",
+                "source": "claude",
+                "verified": false
+            }
+        ]
     }
 ]

@@ -36,7 +36,17 @@
       "Art, Culture & Heritage",
       "Performing Arts (Dance, Music, Theatre & Puppetry)"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0028",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 2,
@@ -75,7 +85,17 @@
       "Geography & Earth Systems",
       "Physical Geography & Earth Systems (Geomorphology)"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 3,
@@ -114,7 +134,23 @@
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0004",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0045",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 4,
@@ -153,7 +189,29 @@
       "Indian Polity, Constitution & Governance",
       "Indian Judiciary & Judicial System"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0070",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0035",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0022",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 5,
@@ -192,7 +250,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0022",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 6,
@@ -231,7 +299,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0017",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 7,
@@ -270,7 +348,17 @@
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0014",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 8,
@@ -309,7 +397,23 @@
       "Art, Culture & Heritage",
       "Martial Arts, Traditional Sports & Indian Calendar Systems"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0006",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 9,
@@ -348,7 +452,23 @@
       "Art, Culture & Heritage",
       "Art, Architecture & Cultural Heritage of Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0066",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0044",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 10,
@@ -387,7 +507,23 @@
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0023",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.law.0003",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 11,
@@ -426,7 +562,17 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "Computer Knowledge & Literacy"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 12,
@@ -465,7 +611,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0003",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 13,
@@ -504,7 +666,17 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 14,
@@ -543,7 +715,23 @@
       "Art, Culture & Heritage",
       "Art, Architecture & Cultural Heritage of Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0060",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0059",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 15,
@@ -582,7 +770,23 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0039",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0181",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 16,
@@ -621,7 +825,23 @@
       "Geography & Earth Systems",
       "Indian Mapping & Spatial Geography"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0043",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0002",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 17,
@@ -660,7 +880,29 @@
       "Internal Security",
       "Security Forces, Intelligence Agencies & Statutory Mandates"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0004",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sec.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.1104",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 18,
@@ -699,7 +941,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0006",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 19,
@@ -738,7 +990,17 @@
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0058",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 20,
@@ -777,7 +1039,23 @@
       "History",
       "Modern India"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0115",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0326",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 21,
@@ -816,7 +1094,23 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0076",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0187",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 22,
@@ -855,7 +1149,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 23,
@@ -894,7 +1198,23 @@
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0063",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0044",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 24,
@@ -933,7 +1253,23 @@
       "Indian Economy & Development",
       "Infrastructure, Energy & Investment Models"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0064",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0053",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 25,
@@ -972,7 +1308,23 @@
       "History",
       "Medieval India"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0081",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0084",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 26,
@@ -1011,7 +1363,23 @@
       "International Relations & Global Institutions",
       "India's Foreign Policy & Bilateral Relations"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0045",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0017",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 27,
@@ -1050,7 +1418,17 @@
       "History",
       "Post-Independence India"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0021",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 28,
@@ -1089,7 +1467,23 @@
       "Indian Economy & Development",
       "Planning, Mobilisation of Resources & Inclusive Growth"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0013",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0008",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 29,
@@ -1128,7 +1522,23 @@
       "Geography & Earth Systems",
       "Geography of the World"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0032",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0018",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 30,
@@ -1167,7 +1577,17 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "Computer Knowledge & Literacy"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 31,
@@ -1206,7 +1626,17 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "Computer Knowledge & Literacy"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0022",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 32,
@@ -1245,7 +1675,17 @@
       "Science, Technology & Defence",
       "Defence Technology"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0005",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 33,
@@ -1284,7 +1724,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 34,
@@ -1323,7 +1779,29 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0202",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0705",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 35,
@@ -1362,7 +1840,17 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 36,
@@ -1401,7 +1889,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0009",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0004",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 37,
@@ -1440,7 +1944,29 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0034",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0907",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 38,
@@ -1479,7 +2005,17 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 39,
@@ -1518,7 +2054,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0005",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 40,
@@ -1557,7 +2103,17 @@
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0054",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 41,
@@ -1596,7 +2152,23 @@
       "Art, Culture & Heritage",
       "Indian Architecture & Sculpture"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0006",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0060",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 42,
@@ -1635,7 +2207,23 @@
       "Art, Culture & Heritage",
       "Art, Architecture & Cultural Heritage of Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0062",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0025",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 43,
@@ -1674,7 +2262,29 @@
       "Indian Polity, Constitution & Governance",
       "Federal Structure, Center-State Relations & Devolution"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0088",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0083",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.cmt.0005",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 44,
@@ -1713,7 +2323,23 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0036",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0005",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 45,
@@ -1752,7 +2378,29 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0057",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0907",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 46,
@@ -1791,7 +2439,29 @@
       "International Relations & Global Institutions",
       "Regional & Multilateral Groupings"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0028",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7601",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 47,
@@ -1830,7 +2500,17 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 48,
@@ -1869,7 +2549,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 49,
@@ -1908,7 +2604,23 @@
       "Indian Economy & Development",
       "Planning, Mobilisation of Resources & Inclusive Growth"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0013",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0028",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 50,
@@ -1947,7 +2659,23 @@
       "Indian Polity, Constitution & Governance",
       "Statutory, Regulatory & Quasi-Judicial Bodies"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0021",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0111",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 51,
@@ -1986,7 +2714,17 @@
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 52,
@@ -2025,7 +2763,17 @@
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0004",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 53,
@@ -2064,7 +2812,17 @@
       "Internal Security",
       "Security Forces, Intelligence Agencies & Statutory Mandates"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0005",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 54,
@@ -2103,7 +2861,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0010",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 55,
@@ -2142,7 +2910,23 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0026",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0077",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 56,
@@ -2181,7 +2965,23 @@
       "Internal Security",
       "Security Forces, Intelligence Agencies & Statutory Mandates"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0021",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sec.0028",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 57,
@@ -2220,7 +3020,23 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0003",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.qnt.0009",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 58,
@@ -2259,7 +3075,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 59,
@@ -2298,7 +3130,17 @@
       "Environment, Ecology & Disaster Management",
       "Environmental Pollution, Waste Management & Remediation"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0018",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 60,
@@ -2337,7 +3179,17 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0148",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 61,
@@ -2376,7 +3228,23 @@
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0501",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 62,
@@ -2415,7 +3283,23 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0010",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0058",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 63,
@@ -2454,7 +3338,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 64,
@@ -2493,7 +3387,23 @@
       "Indian Polity, Constitution & Governance",
       "Local Governance (Panchayati Raj & Municipalities)"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0099",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.amd.0009",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 65,
@@ -2532,7 +3442,23 @@
       "History",
       "Modern India"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0115",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0321",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 66,
@@ -2571,7 +3497,29 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0203",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0133",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0746",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 67,
@@ -2610,7 +3558,23 @@
       "History",
       "Post-Independence India"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0123",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0025",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 68,
@@ -2649,7 +3613,23 @@
       "Geography & Earth Systems",
       "World Mapping & Geopolitical Locations"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0026",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 69,
@@ -2688,7 +3668,23 @@
       "Science, Technology & Defence",
       "Space Technology & Astronomy"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0084",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0031",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 70,
@@ -2727,7 +3723,17 @@
       "Indian Society & Social Justice",
       "Welfare Schemes for Vulnerable Sections"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0024",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.55,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 71,
@@ -2766,7 +3772,23 @@
       "Environment, Ecology & Disaster Management",
       "Biodiversity, Wildlife Conservation & Protected Areas"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0029",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 72,
@@ -2805,7 +3827,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0025",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 73,
@@ -2844,7 +3876,29 @@
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0079",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0073",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0054",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 74,
@@ -2883,7 +3937,17 @@
       "Art, Culture & Heritage",
       "Martial Arts, Traditional Sports & Indian Calendar Systems"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0007",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 75,
@@ -2922,7 +3986,17 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 76,
@@ -2961,7 +4035,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0006",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 77,
@@ -3000,7 +4084,23 @@
       "History",
       "World History"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0018",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0168",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 78,
@@ -3039,7 +4139,23 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0025",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.qnt.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 79,
@@ -3078,7 +4194,17 @@
       "International Relations & Global Institutions",
       "Global Institutions, Agreements & Treaties"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0022",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 80,
@@ -3117,7 +4243,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 81,
@@ -3156,7 +4292,23 @@
       "Art, Culture & Heritage",
       "Fairs, Festivals, Crafts & UNESCO Heritage"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0044",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0072",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 82,
@@ -3195,7 +4347,23 @@
       "Art, Culture & Heritage",
       "Martial Arts, Traditional Sports & Indian Calendar Systems"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0054",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0023",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 83,
@@ -3234,7 +4402,29 @@
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0011",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0033",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0728",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 84,
@@ -3273,7 +4463,23 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sec.0027",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 85,
@@ -3312,7 +4518,23 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0015",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0189",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 86,
@@ -3351,7 +4573,29 @@
       "History",
       "Post-Independence India"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0154",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0202",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.cmt.0011",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 87,
@@ -3390,7 +4634,17 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 88,
@@ -3429,7 +4683,23 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0015",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.qnt.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 89,
@@ -3468,7 +4738,17 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "Computer Knowledge & Literacy"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0015",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 90,
@@ -3507,7 +4787,17 @@
       "Art, Culture & Heritage",
       "Martial Arts, Traditional Sports & Indian Calendar Systems"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0054",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 91,
@@ -3546,7 +4836,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0013",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0014",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 92,
@@ -3585,7 +4891,17 @@
       "Science, Technology & Defence",
       "Defence Technology"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0084",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.55,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 93,
@@ -3624,7 +4940,29 @@
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0019",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0047",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.amd.0004",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 94,
@@ -3663,7 +5001,17 @@
       "Art, Culture & Heritage",
       "Indian Architecture & Sculpture"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0016",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 95,
@@ -3702,7 +5050,29 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0203",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0133",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0745",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 96,
@@ -3741,7 +5111,29 @@
       "Art, Culture & Heritage",
       "Schools of Indian Philosophy"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0040",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0025",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0234",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 97,
@@ -3780,7 +5172,17 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0032",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 98,
@@ -3819,7 +5221,17 @@
       "Art, Culture & Heritage",
       "Performing Arts (Dance, Music, Theatre & Puppetry)"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0032",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 99,
@@ -3858,7 +5270,23 @@
       "Art, Culture & Heritage",
       "Indian Architecture & Sculpture"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0009",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0045",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 100,
@@ -3897,6 +5325,22 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Police Constable Exam - 2019 (Series C)"
+    "exam_name": "Police Constable Exam - 2019 (Series C)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   }
 ]

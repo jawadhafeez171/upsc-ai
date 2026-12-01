@@ -33,7 +33,23 @@
     "option_4_kannada": "SMTP",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) UDP\n\nExplanation: UDP (User Datagram Protocol) sends datagrams without establishing a connection, with no handshake, acknowledgement or guaranteed delivery.\n\nOptions 1, 3 and 4 are incorrect: TCP is connection-oriented, and FTP and SMTP run over TCP.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) UDP\n\nವಿವರಣೆ: UDP ಸಂಪರ್ಕ ಸ್ಥಾಪಿಸದೆ ಡೇಟಾಗ್ರಾಂಗಳನ್ನು ಕಳುಹಿಸುವ ಸಂಪರ್ಕರಹಿತ ಪ್ರೋಟೋಕಾಲ್.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: TCP ಸಂಪರ್ಕ-ಆಧಾರಿತ; FTP, SMTP TCP ಮೇಲೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) UDP\n\nವಿವರಣೆ: UDP ಸಂಪರ್ಕ ಸ್ಥಾಪಿಸದೆ ಡೇಟಾಗ್ರಾಂಗಳನ್ನು ಕಳುಹಿಸುವ ಸಂಪರ್ಕರಹಿತ ಪ್ರೋಟೋಕಾಲ್.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: TCP ಸಂಪರ್ಕ-ಆಧಾರಿತ; FTP, SMTP TCP ಮೇಲೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4979",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 2,
@@ -68,7 +84,23 @@
     "option_4_kannada": "MPLS supports only IP traffic and does not work with non-IP protocols",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) MPLS supports only IP traffic and does not work with non-IP protocols\n\nExplanation: As its name says, MPLS is 'multi-protocol' – it can carry IP as well as non-IP traffic (ATM, Frame Relay, Ethernet pseudowires). So statement 4 is not a feature.\n\nOptions 1, 2 and 3 are genuine features: it works at 'layer 2.5', forwards on labels along label-switched paths, and supports traffic engineering.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) MPLS supports only IP traffic and does not work with non-IP protocols\n\nವಿವರಣೆ: MPLS 'ಬಹು-ಪ್ರೋಟೋಕಾಲ್' – IP ಅಲ್ಲದ ದಟ್ಟಣೆಯನ್ನೂ (ATM, Frame Relay) ಸಾಗಿಸಬಲ್ಲದು; ಹೇಳಿಕೆ 4 ಅದರ ಲಕ್ಷಣವಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 MPLS ನ ಲಕ್ಷಣಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) MPLS supports only IP traffic and does not work with non-IP protocols\n\nವಿವರಣೆ: MPLS 'ಬಹು-ಪ್ರೋಟೋಕಾಲ್' – IP ಅಲ್ಲದ ದಟ್ಟಣೆಯನ್ನೂ (ATM, Frame Relay) ಸಾಗಿಸಬಲ್ಲದು; ಹೇಳಿಕೆ 4 ಅದರ ಲಕ್ಷಣವಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 MPLS ನ ಲಕ್ಷಣಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0032",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 3,
@@ -104,7 +136,23 @@
     "option_4_kannada": "1024",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) 254\n\nExplanation: A class C network has 8 host bits: 2⁸ = 256 addresses, minus the network and broadcast addresses = 254 usable host addresses.\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 254\n\nವಿವರಣೆ: ಕ್ಲಾಸ್ C ಯಲ್ಲಿ 8 ಹೋಸ್ಟ್ ಬಿಟ್‌ಗಳು: 2⁸ = 256 – ನೆಟ್‌ವರ್ಕ್ ಮತ್ತು ಬ್ರಾಡ್‌ಕಾಸ್ಟ್ ವಿಳಾಸ = 254.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 254\n\nವಿವರಣೆ: ಕ್ಲಾಸ್ C ಯಲ್ಲಿ 8 ಹೋಸ್ಟ್ ಬಿಟ್‌ಗಳು: 2⁸ = 256 – ನೆಟ್‌ವರ್ಕ್ ಮತ್ತು ಬ್ರಾಡ್‌ಕಾಸ್ಟ್ ವಿಳಾಸ = 254.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4980",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 4,
@@ -139,7 +187,23 @@
     "option_4_kannada": "c and d only",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a and b only\n\nExplanation: Statements a and b are true: Ethernet (IEEE 802.3) works at the physical and data-link layers and identifies stations by 48-bit MAC addresses.\n\nStatement c is false (Ethernet is wired; Wi-Fi is 802.11) and d is false (Ethernet uses CSMA/CD, not token passing, which belongs to Token Ring). Hence 'a and b only'.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a and b only\n\nವಿವರಣೆ: ಹೇಳಿಕೆ a ಮತ್ತು b ಸರಿ: ಈಥರ್ನೆಟ್ ಡೇಟಾ ಲಿಂಕ್ ಪದರದಲ್ಲಿ, MAC ವಿಳಾಸಗಳನ್ನು ಬಳಸುತ್ತದೆ.\n\nಹೇಳಿಕೆ c ತಪ್ಪು (ತಂತಿ ಆಧಾರಿತ), d ತಪ್ಪು (CSMA/CD ಬಳಸುತ್ತದೆ, ಟೋಕನ್ ಅಲ್ಲ)."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a and b only\n\nವಿವರಣೆ: ಹೇಳಿಕೆ a ಮತ್ತು b ಸರಿ: ಈಥರ್ನೆಟ್ ಡೇಟಾ ಲಿಂಕ್ ಪದರದಲ್ಲಿ, MAC ವಿಳಾಸಗಳನ್ನು ಬಳಸುತ್ತದೆ.\n\nಹೇಳಿಕೆ c ತಪ್ಪು (ತಂತಿ ಆಧಾರಿತ), d ತಪ್ಪು (CSMA/CD ಬಳಸುತ್ತದೆ, ಟೋಕನ್ ಅಲ್ಲ).",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0020",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 5,
@@ -175,7 +239,23 @@
     "option_4_kannada": "Timeout → Acknowledgement → Retransmission",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Timeout → Retransmission → Acknowledgement\n\nExplanation: If a segment is lost, no ACK arrives, the sender's retransmission timer expires (timeout), the segment is retransmitted, and the receiver then acknowledges it.\n\nOptions 2, 3 and 4 are incorrect sequences.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Timeout → Retransmission → Acknowledgement\n\nವಿವರಣೆ: ಪ್ಯಾಕೆಟ್ ಕಳೆದುಹೋದರೆ ಟೈಮ್‌ಔಟ್ → ಮರುಪ್ರಸರಣ → ಸ್ವೀಕೃತಿ (ACK).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Timeout → Retransmission → Acknowledgement\n\nವಿವರಣೆ: ಪ್ಯಾಕೆಟ್ ಕಳೆದುಹೋದರೆ ಟೈಮ್‌ಔಟ್ → ಮರುಪ್ರಸರಣ → ಸ್ವೀಕೃತಿ (ACK).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0032",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 6,
@@ -211,7 +291,23 @@
     "option_4_kannada": "a, b and d",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) b and c\n\nExplanation: Statements b and c are true: BGP is the exterior gateway protocol that routes between autonomous systems, and it is a path-vector protocol (it carries the AS-path).\n\nStatement a is false (it is path vector, not distance vector) and d is false (BGP selects routes by path attributes/policies, not hop count – RIP uses hop count). Hence 'b and c'.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) b and c\n\nವಿವರಣೆ: ಹೇಳಿಕೆ b ಮತ್ತು c ಸರಿ: BGP ಸ್ವಾಯತ್ತ ವ್ಯವಸ್ಥೆಗಳ ನಡುವೆ ರೂಟಿಂಗ್ ಮಾಡುವ ಪಾತ್-ವೆಕ್ಟರ್ ಪ್ರೋಟೋಕಾಲ್.\n\nಹೇಳಿಕೆ a ಮತ್ತು d ತಪ್ಪು: ಹಾಪ್ ಕೌಂಟ್ RIP ನ ಮಾಪನ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) b and c\n\nವಿವರಣೆ: ಹೇಳಿಕೆ b ಮತ್ತು c ಸರಿ: BGP ಸ್ವಾಯತ್ತ ವ್ಯವಸ್ಥೆಗಳ ನಡುವೆ ರೂಟಿಂಗ್ ಮಾಡುವ ಪಾತ್-ವೆಕ್ಟರ್ ಪ್ರೋಟೋಕಾಲ್.\n\nಹೇಳಿಕೆ a ಮತ್ತು d ತಪ್ಪು: ಹಾಪ್ ಕೌಂಟ್ RIP ನ ಮಾಪನ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0032",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 7,
@@ -246,7 +342,17 @@
     "option_4_kannada": "a – iv, b – iii, c – i, d – ii",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a – iii, b – i, c – iv, d – ii\n\nExplanation: As per the key: Application – network services to users (iii); Transport – reliable host-to-host data transfer (i); Network – how data moves across the network (iv); Data link – error detection and correction on a link (ii). So a–iii, b–i, c–iv, d–ii.\n\nOptions 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – iii, b – i, c – iv, d – ii\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ: ಅಪ್ಲಿಕೇಶನ್ – ನೆಟ್‌ವರ್ಕ್ ಸೇವೆಗಳು (iii); ಟ್ರಾನ್ಸ್‌ಪೋರ್ಟ್ – ವಿಶ್ವಾಸಾರ್ಹ ವರ್ಗಾವಣೆ (i); ನೆಟ್‌ವರ್ಕ್ – (iv); ಡೇಟಾ ಲಿಂಕ್ – ದೋಷ ಪತ್ತೆ/ತಿದ್ದುಪಡಿ (ii).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – iii, b – i, c – iv, d – ii\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ: ಅಪ್ಲಿಕೇಶನ್ – ನೆಟ್‌ವರ್ಕ್ ಸೇವೆಗಳು (iii); ಟ್ರಾನ್ಸ್‌ಪೋರ್ಟ್ – ವಿಶ್ವಾಸಾರ್ಹ ವರ್ಗಾವಣೆ (i); ನೆಟ್‌ವರ್ಕ್ – (iv); ಡೇಟಾ ಲಿಂಕ್ – ದೋಷ ಪತ್ತೆ/ತಿದ್ದುಪಡಿ (ii).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 8,
@@ -283,7 +389,23 @@
     "option_4_kannada": "a – i, b – iv, c – iii, d – ii",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a – ii, b – i, c – iii, d – iv\n\nExplanation: RIP – distance vector (ii); OSPF – link state (i); BGP – path vector for inter-domain routing (iii); EIGRP – advanced/hybrid distance-vector (iv).\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – ii, b – i, c – iii, d – iv\n\nವಿವರಣೆ: RIP – ಡಿಸ್ಟೆನ್ಸ್ ವೆಕ್ಟರ್; OSPF – ಲಿಂಕ್ ಸ್ಟೇಟ್; BGP – ಪಾತ್ ವೆಕ್ಟರ್; EIGRP – ಹೈಬ್ರಿಡ್.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – ii, b – i, c – iii, d – iv\n\nವಿವರಣೆ: RIP – ಡಿಸ್ಟೆನ್ಸ್ ವೆಕ್ಟರ್; OSPF – ಲಿಂಕ್ ಸ್ಟೇಟ್; BGP – ಪಾತ್ ವೆಕ್ಟರ್; EIGRP – ಹೈಬ್ರಿಡ್.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0032",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 9,
@@ -319,7 +441,17 @@
     "option_4_kannada": "Segment → Frame → Bit → Packet",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Segment → Packet → Frame → Bit\n\nExplanation: Going down the stack, transport-layer segments are encapsulated into network-layer packets, then into data-link frames, and finally transmitted as bits.\n\nOptions 2, 3 and 4 are incorrect (option 2 is de-encapsulation).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Segment → Packet → Frame → Bit\n\nವಿವರಣೆ: ಎನ್‌ಕ್ಯಾಪ್ಸುಲೇಶನ್: ಸೆಗ್ಮೆಂಟ್ → ಪ್ಯಾಕೆಟ್ → ಫ್ರೇಮ್ → ಬಿಟ್.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Segment → Packet → Frame → Bit\n\nವಿವರಣೆ: ಎನ್‌ಕ್ಯಾಪ್ಸುಲೇಶನ್: ಸೆಗ್ಮೆಂಟ್ → ಪ್ಯಾಕೆಟ್ → ಫ್ರೇಮ್ → ಬಿಟ್.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 10,
@@ -354,7 +486,17 @@
     "option_4_kannada": "a, b and d",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) b and c\n\nExplanation: Statements b and c are true: IP is a connectionless, best-effort protocol that routes packets using IP addresses.\n\nStatements a and d are false: reliability and in-order delivery are provided by TCP, not IP. Hence 'b and c'.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) b and c\n\nವಿವರಣೆ: ಹೇಳಿಕೆ b ಮತ್ತು c ಸರಿ: IP ಸಂಪರ್ಕರಹಿತ, IP ವಿಳಾಸಗಳಿಂದ ಪ್ಯಾಕೆಟ್ ತಲುಪಿಸುತ್ತದೆ.\n\nಹೇಳಿಕೆ a ಮತ್ತು d ತಪ್ಪು: ವಿಶ್ವಾಸಾರ್ಹತೆ ಮತ್ತು ಕ್ರಮ TCP ಒದಗಿಸುತ್ತದೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) b and c\n\nವಿವರಣೆ: ಹೇಳಿಕೆ b ಮತ್ತು c ಸರಿ: IP ಸಂಪರ್ಕರಹಿತ, IP ವಿಳಾಸಗಳಿಂದ ಪ್ಯಾಕೆಟ್ ತಲುಪಿಸುತ್ತದೆ.\n\nಹೇಳಿಕೆ a ಮತ್ತು d ತಪ್ಪು: ವಿಶ್ವಾಸಾರ್ಹತೆ ಮತ್ತು ಕ್ರಮ TCP ಒದಗಿಸುತ್ತದೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 11,
@@ -389,7 +531,17 @@
     "option_4_kannada": "Both (A) and (R) are incorrect",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) (A) is correct but (R) is incorrect\n\nExplanation: As per the key, (A) is correct – ARP resolves IPv4 addresses to MAC addresses – and (R) is treated as incorrect.\n\nOptions 1, 2 and 4 are incorrect as per the key. (Note: IPv6 replaces ARP with the Neighbor Discovery Protocol, so (R) is arguably true but not an explanation of (A), which would make option 2 defensible; the answer follows the KEA final key.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (A) is correct but (R) is incorrect\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ (A) ಸರಿ – ARP IPv4 ವಿಳಾಸವನ್ನು MAC ವಿಳಾಸಕ್ಕೆ ಹೊಂದಿಸುತ್ತದೆ; (R) ತಪ್ಪು ಎಂದು ಪರಿಗಣಿಸಲಾಗಿದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಕೀ ಪ್ರಕಾರ ತಪ್ಪಾಗಿವೆ. (ಗಮನಿಸಿ: IPv6 ನಲ್ಲಿ ARP ಬದಲಿಗೆ NDP ಬಳಕೆ – (R) ಸತ್ಯವೆನ್ನಬಹುದು; ಉತ್ತರ KEA ಅಂತಿಮ ಕೀ ಪ್ರಕಾರ.)"
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (A) is correct but (R) is incorrect\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ (A) ಸರಿ – ARP IPv4 ವಿಳಾಸವನ್ನು MAC ವಿಳಾಸಕ್ಕೆ ಹೊಂದಿಸುತ್ತದೆ; (R) ತಪ್ಪು ಎಂದು ಪರಿಗಣಿಸಲಾಗಿದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಕೀ ಪ್ರಕಾರ ತಪ್ಪಾಗಿವೆ. (ಗಮನಿಸಿ: IPv6 ನಲ್ಲಿ ARP ಬದಲಿಗೆ NDP ಬಳಕೆ – (R) ಸತ್ಯವೆನ್ನಬಹುದು; ಉತ್ತರ KEA ಅಂತಿಮ ಕೀ ಪ್ರಕಾರ.)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 12,
@@ -425,7 +577,17 @@
     "option_4_kannada": "a – iii, b – i, c – iv, d – ii",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a – iii, b – i, c – ii, d – iv\n\nExplanation: Class A – 255.0.0.0 (iii); Class B – 255.255.0.0 (i); Class C – 255.255.255.0 (ii); Class D is reserved for multicast and has no default mask (iv).\n\nOptions 1, 2 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iii, b – i, c – ii, d – iv\n\nವಿವರಣೆ: ಕ್ಲಾಸ್ A – 255.0.0.0; B – 255.255.0.0; C – 255.255.255.0; D – ಮಲ್ಟಿಕಾಸ್ಟ್ (ಮಾಸ್ಕ್ ಇಲ್ಲ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iii, b – i, c – ii, d – iv\n\nವಿವರಣೆ: ಕ್ಲಾಸ್ A – 255.0.0.0; B – 255.255.0.0; C – 255.255.255.0; D – ಮಲ್ಟಿಕಾಸ್ಟ್ (ಮಾಸ್ಕ್ ಇಲ್ಲ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 13,
@@ -461,7 +623,23 @@
     "option_4_kannada": "a → b → c → d",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a → c → d → b\n\nExplanation: In active scanning (IEEE 802.11) the station sends a probe request (a), APs in range send probe responses (c), the station chooses one and sends an association request (d), and the chosen AP returns an association response (b).\n\nOptions 1, 3 and 4 are incorrect sequences.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a → c → d → b\n\nವಿವರಣೆ: ಪ್ರೋಬ್ ವಿನಂತಿ (a) → ಎಲ್ಲಾ AP ಗಳ ಪ್ರೋಬ್ ಪ್ರತಿಕ್ರಿಯೆ (c) → ಅಸೋಸಿಯೇಷನ್ ವಿನಂತಿ (d) → ಅಸೋಸಿಯೇಷನ್ ಪ್ರತಿಕ್ರಿಯೆ (b).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a → c → d → b\n\nವಿವರಣೆ: ಪ್ರೋಬ್ ವಿನಂತಿ (a) → ಎಲ್ಲಾ AP ಗಳ ಪ್ರೋಬ್ ಪ್ರತಿಕ್ರಿಯೆ (c) → ಅಸೋಸಿಯೇಷನ್ ವಿನಂತಿ (d) → ಅಸೋಸಿಯೇಷನ್ ಪ್ರತಿಕ್ರಿಯೆ (b).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0032",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0020",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 14,
@@ -496,7 +674,23 @@
     "option_4_kannada": "Acknowledgement → Sequence number check → Data Transfer → Buffering",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Sequence number check → Buffering → Data Transfer → Acknowledgement\n\nExplanation: The receiver first checks the sequence number (in-window, in-order), buffers the data, delivers it to the application, and then sends an acknowledgement advertising the updated window.\n\nOptions 1, 3 and 4 are incorrect sequences.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Sequence number check → Buffering → Data Transfer → Acknowledgement\n\nವಿವರಣೆ: ಸ್ವೀಕರಿಸುವವರು ಅನುಕ್ರಮ ಸಂಖ್ಯೆ ಪರಿಶೀಲನೆ → ಬಫರಿಂಗ್ → ಡೇಟಾ ವರ್ಗಾವಣೆ → ಸ್ವೀಕೃತಿ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Sequence number check → Buffering → Data Transfer → Acknowledgement\n\nವಿವರಣೆ: ಸ್ವೀಕರಿಸುವವರು ಅನುಕ್ರಮ ಸಂಖ್ಯೆ ಪರಿಶೀಲನೆ → ಬಫರಿಂಗ್ → ಡೇಟಾ ವರ್ಗಾವಣೆ → ಸ್ವೀಕೃತಿ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0032",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 15,
@@ -531,7 +725,23 @@
     "option_4_kannada": "128 bits",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) 48 bits\n\nExplanation: A MAC (EUI-48) address is 48 bits (6 bytes), usually written as 12 hexadecimal digits.\n\nOptions 1, 3 and 4 are incorrect: 32 bits is IPv4 and 128 bits is IPv6.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 48 bits\n\nವಿವರಣೆ: MAC ವಿಳಾಸ 48 ಬಿಟ್ (6 ಬೈಟ್).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 32 ಬಿಟ್ – IPv4, 128 ಬಿಟ್ – IPv6."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 48 bits\n\nವಿವರಣೆ: MAC ವಿಳಾಸ 48 ಬಿಟ್ (6 ಬೈಟ್).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 32 ಬಿಟ್ – IPv4, 128 ಬಿಟ್ – IPv6.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4976",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 16,
@@ -567,7 +777,23 @@
     "option_4_kannada": "C++",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Assembly\n\nExplanation: Assembly language is a low-level language with mnemonics mapping closely to machine instructions.\n\nOptions 1, 2 and 4 are high-level languages.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Assembly\n\nವಿವರಣೆ: ಅಸೆಂಬ್ಲಿ ಭಾಷೆ ಕೆಳಮಟ್ಟದ ಭಾಷೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಉನ್ನತ ಮಟ್ಟದ ಭಾಷೆಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Assembly\n\nವಿವರಣೆ: ಅಸೆಂಬ್ಲಿ ಭಾಷೆ ಕೆಳಮಟ್ಟದ ಭಾಷೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಉನ್ನತ ಮಟ್ಟದ ಭಾಷೆಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0013",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3911",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 17,
@@ -602,7 +828,17 @@
     "option_4_kannada": "Overlay Network",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Overlay Network\n\nExplanation: An overlay network is a virtual network built on top of an existing network (e.g. P2P networks and VPNs over the Internet).\n\nOptions 1, 2 and 3 are not standard network types.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) Overlay Network\n\nವಿವರಣೆ: ಓವರ್‌ಲೇ ನೆಟ್‌ವರ್ಕ್ – ಈಗಿರುವ ನೆಟ್‌ವರ್ಕ್‌ನ ಮೇಲೆ ನಿರ್ಮಿಸಿದ ವರ್ಚುವಲ್ ನೆಟ್‌ವರ್ಕ್ (P2P, VPN).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) Overlay Network\n\nವಿವರಣೆ: ಓವರ್‌ಲೇ ನೆಟ್‌ವರ್ಕ್ – ಈಗಿರುವ ನೆಟ್‌ವರ್ಕ್‌ನ ಮೇಲೆ ನಿರ್ಮಿಸಿದ ವರ್ಚುವಲ್ ನೆಟ್‌ವರ್ಕ್ (P2P, VPN).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0020",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 18,
@@ -637,7 +873,17 @@
     "option_4_kannada": "Instructions per second",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Hertz\n\nExplanation: Clock speed is the frequency of the clock – cycles per second – measured in hertz (MHz/GHz).\n\nOptions 2, 3 and 4 are incorrect: bytes/bits measure data; instructions per second (MIPS) measures throughput.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Hertz\n\nವಿವರಣೆ: ಕ್ಲಾಕ್ ವೇಗ ಹರ್ಟ್ಜ್ (MHz/GHz) ನಲ್ಲಿ ಅಳೆಯಲಾಗುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Hertz\n\nವಿವರಣೆ: ಕ್ಲಾಕ್ ವೇಗ ಹರ್ಟ್ಜ್ (MHz/GHz) ನಲ್ಲಿ ಅಳೆಯಲಾಗುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 19,
@@ -672,7 +918,23 @@
     "option_4_kannada": "Simplicity of design",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Ability to execute multiple instructions per clock cycle\n\nExplanation: A superscalar processor has multiple execution units and can issue and execute more than one instruction per clock cycle (IPC > 1).\n\nOptions 1, 2 and 4 are incorrect: superscalar designs are more complex and power-hungry, and do not by themselves raise the clock rate.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Ability to execute multiple instructions per clock cycle\n\nವಿವರಣೆ: ಸೂಪರ್‌ಸ್ಕೇಲರ್ ಪ್ರೊಸೆಸರ್ ಒಂದು ಕ್ಲಾಕ್ ಚಕ್ರದಲ್ಲಿ ಹಲವು ಸೂಚನೆಗಳನ್ನು ನಿರ್ವಹಿಸಬಲ್ಲದು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Ability to execute multiple instructions per clock cycle\n\nವಿವರಣೆ: ಸೂಪರ್‌ಸ್ಕೇಲರ್ ಪ್ರೊಸೆಸರ್ ಒಂದು ಕ್ಲಾಕ್ ಚಕ್ರದಲ್ಲಿ ಹಲವು ಸೂಚನೆಗಳನ್ನು ನಿರ್ವಹಿಸಬಲ್ಲದು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0030",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 20,
@@ -707,7 +969,17 @@
     "option_4_kannada": "(A) is false but (R) is true",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Both (A) and (R) are true and (R) is the correct explanation of (A)\n\nExplanation: Both are true, and the ability of multiple cores to run parallel threads simultaneously (R) is exactly why multicore systems outperform single-core ones on parallel workloads (A).\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Both (A) and (R) are true and (R) is the correct explanation of (A)\n\nವಿವರಣೆ: (A) ಮತ್ತು (R) ಎರಡೂ ಸರಿ; ಬಹು ಕೋರ್‌ಗಳು ಏಕಕಾಲದಲ್ಲಿ ಸಮಾಂತರ ಕಾರ್ಯ ನಿರ್ವಹಿಸುವುದೇ (R) ಉತ್ತಮ ಕಾರ್ಯಕ್ಷಮತೆಗೆ (A) ಕಾರಣ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Both (A) and (R) are true and (R) is the correct explanation of (A)\n\nವಿವರಣೆ: (A) ಮತ್ತು (R) ಎರಡೂ ಸರಿ; ಬಹು ಕೋರ್‌ಗಳು ಏಕಕಾಲದಲ್ಲಿ ಸಮಾಂತರ ಕಾರ್ಯ ನಿರ್ವಹಿಸುವುದೇ (R) ಉತ್ತಮ ಕಾರ್ಯಕ್ಷಮತೆಗೆ (A) ಕಾರಣ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 21,
@@ -743,7 +1015,23 @@
     "option_4_kannada": "a, b, c and d",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a, b and c only\n\nExplanation: GPUs (massively parallel SIMD cores), DSPs (MAC units, Harvard architecture) and FPGAs (reconfigurable logic) are specialised architectures for particular workloads. So a, b and c.\n\nRISC processors are general-purpose CPUs with a reduced instruction set, so options 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a, b and c only\n\nವಿವರಣೆ: GPU, DSP ಮತ್ತು FPGA – ವಿಶೇಷ ಕಾರ್ಯಗಳಿಗೆ ವಿಶೇಷ ವಾಸ್ತುಶಿಲ್ಪ.\n\nRISC ಸಾಮಾನ್ಯ ಉದ್ದೇಶದ ಪ್ರೊಸೆಸರ್ – ಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a, b and c only\n\nವಿವರಣೆ: GPU, DSP ಮತ್ತು FPGA – ವಿಶೇಷ ಕಾರ್ಯಗಳಿಗೆ ವಿಶೇಷ ವಾಸ್ತುಶಿಲ್ಪ.\n\nRISC ಸಾಮಾನ್ಯ ಉದ್ದೇಶದ ಪ್ರೊಸೆಸರ್ – ಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0030",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 22,
@@ -778,7 +1066,29 @@
     "option_4_kannada": "a – iii, b – ii, c – i, d – iv",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a – ii, b – i, c – iii, d – iv\n\nExplanation: Data transfer – MOV, LDA, STA (ii); arithmetic – ADD, SUB (i); branching – BEQ, JUMP (iii); logic – AND, OR (iv).\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – ii, b – i, c – iii, d – iv\n\nವಿವರಣೆ: ಡೇಟಾ ವರ್ಗಾವಣೆ – MOV, LDA, STA; ಅಂಕಗಣಿತ – ADD, SUB; ಶಾಖೆ – BEQ, JUMP; ತರ್ಕ – AND, OR.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – ii, b – i, c – iii, d – iv\n\nವಿವರಣೆ: ಡೇಟಾ ವರ್ಗಾವಣೆ – MOV, LDA, STA; ಅಂಕಗಣಿತ – ADD, SUB; ಶಾಖೆ – BEQ, JUMP; ತರ್ಕ – AND, OR.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0030",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 23,
@@ -814,7 +1124,23 @@
     "option_4_kannada": "1.5 cycles",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) 3.5 cycles\n\nExplanation: For a two-level cache, AMAT = L1 hit time + L1 miss rate × (L2 hit time + L2 miss rate × L2 miss penalty) = 2 + 0.10 × (10 + 0.05 × 100) = 2 + 0.10 × 15 = 3.5 cycles.\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 3.5 cycles\n\nವಿವರಣೆ: AMAT = 2 + 0.10 × (10 + 0.05 × 100) = 2 + 1.5 = 3.5 ಚಕ್ರಗಳು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 3.5 cycles\n\nವಿವರಣೆ: AMAT = 2 + 0.10 × (10 + 0.05 × 100) = 2 + 1.5 = 3.5 ಚಕ್ರಗಳು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0030",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 24,
@@ -849,7 +1175,23 @@
     "option_4_kannada": "(A) is false but (R) is true",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Both (A) and (R) are true and R is the correct explanation of (A)\n\nExplanation: Both are true, and mapping logical to physical addresses through paging/segmentation (with demand loading) is what allows a process to run with only part of it in memory.\n\nOptions 1, 2 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Both (A) and (R) are true and R is the correct explanation of (A)\n\nವಿವರಣೆ: (A) ಮತ್ತು (R) ಎರಡೂ ಸರಿ; ಪೇಜಿಂಗ್/ಸೆಗ್ಮೆಂಟೇಶನ್ ಮೂಲಕ ವಿಳಾಸ ಹೊಂದಿಕೆಯೇ ಭಾಗಶಃ ಲೋಡ್ ಆದ ಪ್ರಕ್ರಿಯೆ ಚಲಿಸಲು ಕಾರಣ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Both (A) and (R) are true and R is the correct explanation of (A)\n\nವಿವರಣೆ: (A) ಮತ್ತು (R) ಎರಡೂ ಸರಿ; ಪೇಜಿಂಗ್/ಸೆಗ್ಮೆಂಟೇಶನ್ ಮೂಲಕ ವಿಳಾಸ ಹೊಂದಿಕೆಯೇ ಭಾಗಶಃ ಲೋಡ್ ಆದ ಪ್ರಕ್ರಿಯೆ ಚಲಿಸಲು ಕಾರಣ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 25,
@@ -885,7 +1227,23 @@
     "option_4_kannada": "Manage input/output devices",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Cool down the CPU\n\nExplanation: A heat sink is a metal (aluminium/copper) finned block that draws heat away from the CPU and dissipates it into the air.\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Cool down the CPU\n\nವಿವರಣೆ: ಹೀಟ್ ಸಿಂಕ್ CPU ನ ಶಾಖವನ್ನು ಹೀರಿ ಗಾಳಿಗೆ ಹರಡಿಸಿ ತಂಪಾಗಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Cool down the CPU\n\nವಿವರಣೆ: ಹೀಟ್ ಸಿಂಕ್ CPU ನ ಶಾಖವನ್ನು ಹೀರಿ ಗಾಳಿಗೆ ಹರಡಿಸಿ ತಂಪಾಗಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3807",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 26,
@@ -920,7 +1278,23 @@
     "option_4_kannada": "a, b, d and e",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a, c, d and e\n\nExplanation: A larger cache (fewer capacity misses), prefetching (fewer compulsory misses), a victim cache (fewer conflict misses) and larger blocks (exploiting spatial locality) all raise the hit rate. So a, c, d and e.\n\nReducing associativity increases conflict misses, so options 1, 3 and 4 (which include b) are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a, c, d and e\n\nವಿವರಣೆ: ದೊಡ್ಡ ಕ್ಯಾಶ್, ಪ್ರಿಫೆಚಿಂಗ್, ವಿಕ್ಟಿಮ್ ಕ್ಯಾಶ್ ಮತ್ತು ದೊಡ್ಡ ಬ್ಲಾಕ್ – ಹಿಟ್ ದರ ಹೆಚ್ಚಿಸುತ್ತವೆ.\n\nಅಸೋಸಿಯೇಟಿವಿಟಿ ಕಡಿಮೆ ಮಾಡಿದರೆ ಸಂಘರ್ಷ ತಪ್ಪುವಿಕೆ ಹೆಚ್ಚುತ್ತದೆ – ಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a, c, d and e\n\nವಿವರಣೆ: ದೊಡ್ಡ ಕ್ಯಾಶ್, ಪ್ರಿಫೆಚಿಂಗ್, ವಿಕ್ಟಿಮ್ ಕ್ಯಾಶ್ ಮತ್ತು ದೊಡ್ಡ ಬ್ಲಾಕ್ – ಹಿಟ್ ದರ ಹೆಚ್ಚಿಸುತ್ತವೆ.\n\nಅಸೋಸಿಯೇಟಿವಿಟಿ ಕಡಿಮೆ ಮಾಡಿದರೆ ಸಂಘರ್ಷ ತಪ್ಪುವಿಕೆ ಹೆಚ್ಚುತ್ತದೆ – ಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0030",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 27,
@@ -956,7 +1330,23 @@
     "option_4_kannada": "6.0 cycles",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) 2.4 cycles\n\nExplanation: Assuming every branch is mispredicted (as the question implies), the extra cycles per instruction = branch fraction × penalty = 0.20 × 12 = 2.4 cycles.\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 2.4 cycles\n\nವಿವರಣೆ: ಹೆಚ್ಚುವರಿ ಚಕ್ರಗಳು = 0.20 × 12 = 2.4 ಚಕ್ರಗಳು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 2.4 cycles\n\nವಿವರಣೆ: ಹೆಚ್ಚುವರಿ ಚಕ್ರಗಳು = 0.20 × 12 = 2.4 ಚಕ್ರಗಳು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0030",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 28,
@@ -991,7 +1381,23 @@
     "option_4_kannada": "a, b, c and d",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a, b, d and e\n\nExplanation: As per the key, data forwarding (removes RAW stalls), branch prediction (avoids control stalls), out-of-order execution (schedules independent instructions around stalls) and register renaming (removes WAR/WAW false dependencies) are the specific stall-mitigation techniques. So a, b, d and e.\n\nOptions 1, 3 and 4 are incorrect as per the key: instruction-level parallelism is a general property/goal exploited by these techniques rather than a technique itself.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a, b, d and e\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಡೇಟಾ ಫಾರ್ವರ್ಡಿಂಗ್, ಬ್ರಾಂಚ್ ಪ್ರಿಡಿಕ್ಷನ್, ಔಟ್-ಆಫ್-ಆರ್ಡರ್ ಎಕ್ಸಿಕ್ಯೂಷನ್ ಮತ್ತು ರಿಜಿಸ್ಟರ್ ರಿನೇಮಿಂಗ್ – ಪೈಪ್‌ಲೈನ್ ಸ್ಟಾಲ್ ತಗ್ಗಿಸುವ ತಂತ್ರಗಳು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ಕೀ ಪ್ರಕಾರ ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a, b, d and e\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಡೇಟಾ ಫಾರ್ವರ್ಡಿಂಗ್, ಬ್ರಾಂಚ್ ಪ್ರಿಡಿಕ್ಷನ್, ಔಟ್-ಆಫ್-ಆರ್ಡರ್ ಎಕ್ಸಿಕ್ಯೂಷನ್ ಮತ್ತು ರಿಜಿಸ್ಟರ್ ರಿನೇಮಿಂಗ್ – ಪೈಪ್‌ಲೈನ್ ಸ್ಟಾಲ್ ತಗ್ಗಿಸುವ ತಂತ್ರಗಳು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ಕೀ ಪ್ರಕಾರ ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0030",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 29,
@@ -1026,7 +1432,17 @@
     "option_4_kannada": "i → iii → ii → iv",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) i → ii → iii → iv\n\nExplanation: Instructions flow through Fetch → Decode → Execute → Write-back.\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) i → ii → iii → iv\n\nವಿವರಣೆ: ಫೆಚ್ → ಡಿಕೋಡ್ → ಎಕ್ಸಿಕ್ಯೂಟ್ → ರೈಟ್ ಬ್ಯಾಕ್.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) i → ii → iii → iv\n\nವಿವರಣೆ: ಫೆಚ್ → ಡಿಕೋಡ್ → ಎಕ್ಸಿಕ್ಯೂಟ್ → ರೈಟ್ ಬ್ಯಾಕ್.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 30,
@@ -1061,7 +1477,23 @@
     "option_4_kannada": "Instruction fetch stall",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Data dependency between instructions\n\nExplanation: As per the key, a data dependency between instructions (e.g. read-after-write) is the classic data hazard in a pipeline.\n\nOptions 2 and 4 are incorrect: cache misses and fetch stalls are memory-latency effects rather than hazard types. (Note: branch misprediction relates to control hazards and could also be argued; the answer follows the KEA key.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Data dependency between instructions\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಸೂಚನೆಗಳ ನಡುವಿನ ಡೇಟಾ ಅವಲಂಬನೆ – ಪೈಪ್‌ಲೈನ್ ಡೇಟಾ ಹಜಾರ್ಡ್.\n\nಆಯ್ಕೆ 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ. (ಗಮನಿಸಿ: ಬ್ರಾಂಚ್ ಮಿಸ್‌ಪ್ರಿಡಿಕ್ಷನ್ ನಿಯಂತ್ರಣ ಹಜಾರ್ಡ್‌ಗೆ ಸಂಬಂಧಿಸಿದೆ; ಉತ್ತರ ಕೀ ಪ್ರಕಾರ.)"
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Data dependency between instructions\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಸೂಚನೆಗಳ ನಡುವಿನ ಡೇಟಾ ಅವಲಂಬನೆ – ಪೈಪ್‌ಲೈನ್ ಡೇಟಾ ಹಜಾರ್ಡ್.\n\nಆಯ್ಕೆ 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ. (ಗಮನಿಸಿ: ಬ್ರಾಂಚ್ ಮಿಸ್‌ಪ್ರಿಡಿಕ್ಷನ್ ನಿಯಂತ್ರಣ ಹಜಾರ್ಡ್‌ಗೆ ಸಂಬಂಧಿಸಿದೆ; ಉತ್ತರ ಕೀ ಪ್ರಕಾರ.)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0030",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 31,
@@ -1096,7 +1528,23 @@
     "option_4_kannada": "To manage the control unit",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) To provide direct access to I/O devices\n\nExplanation: A DMA (Direct Memory Access) controller lets I/O devices transfer data directly to/from main memory without CPU involvement in each transfer.\n\nOptions 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) To provide direct access to I/O devices\n\nವಿವರಣೆ: DMA ನಿಯಂತ್ರಕ CPU ಹಸ್ತಕ್ಷೇಪವಿಲ್ಲದೆ I/O ಸಾಧನ ಮತ್ತು ಮುಖ್ಯ ಸ್ಮೃತಿಯ ನಡುವೆ ನೇರ ಡೇಟಾ ವರ್ಗಾವಣೆ ಮಾಡುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) To provide direct access to I/O devices\n\nವಿವರಣೆ: DMA ನಿಯಂತ್ರಕ CPU ಹಸ್ತಕ್ಷೇಪವಿಲ್ಲದೆ I/O ಸಾಧನ ಮತ್ತು ಮುಖ್ಯ ಸ್ಮೃತಿಯ ನಡುವೆ ನೇರ ಡೇಟಾ ವರ್ಗಾವಣೆ ಮಾಡುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0009",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 32,
@@ -1131,7 +1579,17 @@
     "option_4_kannada": "It is more power consuming",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) It can execute more instructions in parallel\n\nExplanation: A multicore processor has several independent cores and can execute multiple instruction streams in parallel.\n\nOptions 1, 2 and 4 are incorrect: multiple ALUs alone do not define multicore, it is not limited to one task, and multicore designs are generally more power-efficient per unit of work.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) It can execute more instructions in parallel\n\nವಿವರಣೆ: ಮಲ್ಟಿಕೋರ್ ಪ್ರೊಸೆಸರ್ ಹಲವು ಸೂಚನಾ ಹರಿವುಗಳನ್ನು ಸಮಾಂತರವಾಗಿ ನಿರ್ವಹಿಸಬಲ್ಲದು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) It can execute more instructions in parallel\n\nವಿವರಣೆ: ಮಲ್ಟಿಕೋರ್ ಪ್ರೊಸೆಸರ್ ಹಲವು ಸೂಚನಾ ಹರಿವುಗಳನ್ನು ಸಮಾಂತರವಾಗಿ ನಿರ್ವಹಿಸಬಲ್ಲದು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 33,
@@ -1167,7 +1625,23 @@
     "option_4_kannada": "EPIC",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) RISC\n\nExplanation: ARM (Advanced RISC Machines) processors use a RISC instruction set.\n\nOptions 2, 3 and 4 are incorrect: x86 is CISC, VLIW is used in some DSPs, and EPIC in Intel Itanium.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) RISC\n\nವಿವರಣೆ: ARM ಪ್ರೊಸೆಸರ್‌ಗಳು RISC ಸೂಚನಾ ಸಮೂಹ ಬಳಸುತ್ತವೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) RISC\n\nವಿವರಣೆ: ARM ಪ್ರೊಸೆಸರ್‌ಗಳು RISC ಸೂಚನಾ ಸಮೂಹ ಬಳಸುತ್ತವೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.3003",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 34,
@@ -1202,7 +1676,17 @@
     "option_4_kannada": "A register used for arithmetic operations",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) A path for transferring data and instructions between components\n\nExplanation: A bus is a shared communication pathway (address, data and control lines) that carries data and instructions between the CPU, memory and I/O.\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) A path for transferring data and instructions between components\n\nವಿವರಣೆ: ಬಸ್ – CPU, ಸ್ಮೃತಿ ಮತ್ತು I/O ನಡುವೆ ಡೇಟಾ ಹಾಗೂ ಸೂಚನೆಗಳನ್ನು ಸಾಗಿಸುವ ಸಂವಹನ ಮಾರ್ಗ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) A path for transferring data and instructions between components\n\nವಿವರಣೆ: ಬಸ್ – CPU, ಸ್ಮೃತಿ ಮತ್ತು I/O ನಡುವೆ ಡೇಟಾ ಹಾಗೂ ಸೂಚನೆಗಳನ್ನು ಸಾಗಿಸುವ ಸಂವಹನ ಮಾರ್ಗ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 35,
@@ -1238,7 +1722,23 @@
     "option_4_kannada": "It requires knowledge of burst times.",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) It may cause high waiting time for processes\n\nExplanation: In FCFS, short jobs stuck behind a long job wait a long time (convoy effect), giving high average waiting time.\n\nOptions 1, 3 and 4 are incorrect: FCFS does not cause starvation, it is non-preemptive, and it needs no burst-time knowledge (SJF does).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) It may cause high waiting time for processes\n\nವಿವರಣೆ: FCFS ನಲ್ಲಿ ದೀರ್ಘ ಕಾರ್ಯದ ಹಿಂದೆ ಸಣ್ಣ ಕಾರ್ಯಗಳು ಕಾಯಬೇಕಾಗುತ್ತದೆ (ಕಾನ್ವಾಯ್ ಪರಿಣಾಮ) – ಹೆಚ್ಚಿನ ಕಾಯುವ ಸಮಯ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) It may cause high waiting time for processes\n\nವಿವರಣೆ: FCFS ನಲ್ಲಿ ದೀರ್ಘ ಕಾರ್ಯದ ಹಿಂದೆ ಸಣ್ಣ ಕಾರ್ಯಗಳು ಕಾಯಬೇಕಾಗುತ್ತದೆ (ಕಾನ್ವಾಯ್ ಪರಿಣಾಮ) – ಹೆಚ್ಚಿನ ಕಾಯುವ ಸಮಯ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 36,
@@ -1273,7 +1773,23 @@
     "option_4_kannada": "P3, P4, P1, P5, P2",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) P3, P1, P4, P5, P2\n\nExplanation: SJF runs jobs in increasing burst time: P3 (3), P1 (5), P4 (6), P5 (7), P2 (8).\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) P3, P1, P4, P5, P2\n\nವಿವರಣೆ: SJF ಬರ್ಸ್ಟ್ ಸಮಯದ ಏರಿಕೆ ಕ್ರಮದಲ್ಲಿ: P3, P1, P4, P5, P2.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) P3, P1, P4, P5, P2\n\nವಿವರಣೆ: SJF ಬರ್ಸ್ಟ್ ಸಮಯದ ಏರಿಕೆ ಕ್ರಮದಲ್ಲಿ: P3, P1, P4, P5, P2.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 37,
@@ -1309,7 +1825,23 @@
     "option_4_kannada": "To track file allocation and its usage",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) To map virtual addresses to physical addresses\n\nExplanation: The page table maps each virtual page number of a process to a physical frame number.\n\nOptions 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) To map virtual addresses to physical addresses\n\nವಿವರಣೆ: ಪೇಜ್ ಟೇಬಲ್ ವರ್ಚುವಲ್ ಪುಟಗಳನ್ನು ಭೌತಿಕ ಫ್ರೇಮ್‌ಗಳಿಗೆ ಹೊಂದಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) To map virtual addresses to physical addresses\n\nವಿವರಣೆ: ಪೇಜ್ ಟೇಬಲ್ ವರ್ಚುವಲ್ ಪುಟಗಳನ್ನು ಭೌತಿಕ ಫ್ರೇಮ್‌ಗಳಿಗೆ ಹೊಂದಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 38,
@@ -1344,7 +1876,23 @@
     "option_4_kannada": "Identify deadlocked processes → Release Resources → Check for cycles",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Check for cycles → Identify deadlocked processes → Release Resources\n\nExplanation: Detect a cycle in the resource-allocation (wait-for) graph, identify the processes involved in it, then recover by pre-empting/releasing resources or terminating processes.\n\nOptions 2, 3 and 4 are incorrect orders.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Check for cycles → Identify deadlocked processes → Release Resources\n\nವಿವರಣೆ: ಗ್ರಾಫ್‌ನಲ್ಲಿ ಚಕ್ರ ಪತ್ತೆ → ಡೆಡ್‌ಲಾಕ್ ಪ್ರಕ್ರಿಯೆಗಳ ಗುರುತು → ಸಂಪನ್ಮೂಲ ಬಿಡುಗಡೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Check for cycles → Identify deadlocked processes → Release Resources\n\nವಿವರಣೆ: ಗ್ರಾಫ್‌ನಲ್ಲಿ ಚಕ್ರ ಪತ್ತೆ → ಡೆಡ್‌ಲಾಕ್ ಪ್ರಕ್ರಿಯೆಗಳ ಗುರುತು → ಸಂಪನ್ಮೂಲ ಬಿಡುಗಡೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 39,
@@ -1379,7 +1927,23 @@
     "option_4_kannada": "a – ii, b – i, c – iv, d – iii",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a – ii, b – iii, c – iv, d – i\n\nExplanation: As per the key: FCFS – non-preemptive, convoy effect (ii); Round Robin – the preemptive entry (iii); SJF – non-preemptive shortest burst first (iv); Priority – preemptive, priority based (i). So a–ii, b–iii, c–iv, d–i.\n\nOptions 2, 3 and 4 are incorrect. (Note: description iii actually fits SRTF; Round Robin is preemptive by time quantum. Option 1 is the only consistent choice.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – ii, b – iii, c – iv, d – i\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ: FCFS – ಕಾನ್ವಾಯ್ ಪರಿಣಾಮ (ii); ರೌಂಡ್ ರಾಬಿನ್ – ಪ್ರೀಎಂಪ್ಟಿವ್ (iii); SJF – ನಾನ್-ಪ್ರೀಎಂಪ್ಟಿವ್ ಕಡಿಮೆ ಬರ್ಸ್ಟ್ (iv); ಪ್ರಯಾರಿಟಿ – (i).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – ii, b – iii, c – iv, d – i\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ: FCFS – ಕಾನ್ವಾಯ್ ಪರಿಣಾಮ (ii); ರೌಂಡ್ ರಾಬಿನ್ – ಪ್ರೀಎಂಪ್ಟಿವ್ (iii); SJF – ನಾನ್-ಪ್ರೀಎಂಪ್ಟಿವ್ ಕಡಿಮೆ ಬರ್ಸ್ಟ್ (iv); ಪ್ರಯಾರಿಟಿ – (i).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 40,
@@ -1415,7 +1979,23 @@
     "option_4_kannada": "b → d → a → c",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) c → d → a → b\n\nExplanation: The OS first assigns a unique PID (c), creates a new entry in the process table (d), allocates and initialises the PCB (a), and then loads the program into memory (b).\n\nOptions 1, 2 and 4 are incorrect orders.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) c → d → a → b\n\nವಿವರಣೆ: PID ನೀಡುವುದು (c) → ಪ್ರೊಸೆಸ್ ಟೇಬಲ್ ಎಂಟ್ರಿ (d) → PCB (a) → ಸ್ಮೃತಿಗೆ ಲೋಡ್ (b).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) c → d → a → b\n\nವಿವರಣೆ: PID ನೀಡುವುದು (c) → ಪ್ರೊಸೆಸ್ ಟೇಬಲ್ ಎಂಟ್ರಿ (d) → PCB (a) → ಸ್ಮೃತಿಗೆ ಲೋಡ್ (b).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 41,
@@ -1450,7 +2030,23 @@
     "option_4_kannada": "(A) is false but (R) is true",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Both (A) and (R) are true and reason is the correct explanation of assertion\n\nExplanation: RR is preemptive precisely because each process gets only a fixed time quantum, after which it is preempted and moved to the back of the queue. Both are true and R explains A.\n\nOptions 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Both (A) and (R) are true and reason is the correct explanation of assertion\n\nವಿವರಣೆ: ಪ್ರತಿ ಪ್ರಕ್ರಿಯೆಗೆ ನಿಗದಿತ ಸಮಯ ಭಾಗ ನೀಡಿ ನಂತರ ತಡೆಯುವುದರಿಂದಲೇ RR ಪ್ರೀಎಂಪ್ಟಿವ್ – (R), (A) ಯನ್ನು ವಿವರಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Both (A) and (R) are true and reason is the correct explanation of assertion\n\nವಿವರಣೆ: ಪ್ರತಿ ಪ್ರಕ್ರಿಯೆಗೆ ನಿಗದಿತ ಸಮಯ ಭಾಗ ನೀಡಿ ನಂತರ ತಡೆಯುವುದರಿಂದಲೇ RR ಪ್ರೀಎಂಪ್ಟಿವ್ – (R), (A) ಯನ್ನು ವಿವರಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 42,
@@ -1485,7 +2081,23 @@
     "option_4_kannada": "a – ii, b – iii, c – i, d – iv",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a – ii, b – i, c – iii, d – iv\n\nExplanation: Process control – create/terminate processes (ii); file management – create/delete files (i); device management – I/O operations (iii); information maintenance – get system data/time/status (iv).\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – ii, b – i, c – iii, d – iv\n\nವಿವರಣೆ: ಪ್ರೊಸೆಸ್ ನಿಯಂತ್ರಣ (ii), ಫೈಲ್ ನಿರ್ವಹಣೆ (i), ಸಾಧನ ನಿರ್ವಹಣೆ (iii), ಮಾಹಿತಿ ನಿರ್ವಹಣೆ (iv).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – ii, b – i, c – iii, d – iv\n\nವಿವರಣೆ: ಪ್ರೊಸೆಸ್ ನಿಯಂತ್ರಣ (ii), ಫೈಲ್ ನಿರ್ವಹಣೆ (i), ಸಾಧನ ನಿರ್ವಹಣೆ (iii), ಮಾಹಿತಿ ನಿರ್ವಹಣೆ (iv).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 43,
@@ -1520,7 +2132,29 @@
     "option_4_kannada": "b → c → d → a",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a → b → d → c\n\nExplanation: The request is queued (a), the scheduler (e.g. SSTF/SCAN) picks the next request (b), the arm seeks to the track (d), and the data is read/written (c).\n\nOptions 1, 2 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a → b → d → c\n\nವಿವರಣೆ: ಕ್ಯೂನಲ್ಲಿ ಇಡುವುದು → ಆಯ್ಕೆ → ಆರ್ಮ್ ಚಲನೆ → ಓದು/ಬರೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a → b → d → c\n\nವಿವರಣೆ: ಕ್ಯೂನಲ್ಲಿ ಇಡುವುದು → ಆಯ್ಕೆ → ಆರ್ಮ್ ಚಲನೆ → ಓದು/ಬರೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 44,
@@ -1555,7 +2189,29 @@
     "option_4_kannada": "iii and iv only",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) ii and iv only\n\nExplanation: As per the key, linked allocation and FAT are efficient for many small files – they avoid external fragmentation and need no per-file index block, and FAT keeps the links in a table for faster access.\n\nOptions 1, 3 and 4 are incorrect as per the key: contiguous allocation suffers from external fragmentation, and indexed allocation wastes a whole index block per small file.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ii and iv only\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಲಿಂಕ್ಡ್ ಅಲೋಕೇಶನ್ ಮತ್ತು FAT – ಹಲವು ಸಣ್ಣ ಫೈಲ್‌ಗಳಿಗೆ ಸಮರ್ಥ (ಬಾಹ್ಯ ವಿಭಜನೆ ಇಲ್ಲ, ಇಂಡೆಕ್ಸ್ ಬ್ಲಾಕ್ ಬೇಕಿಲ್ಲ).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ii and iv only\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಲಿಂಕ್ಡ್ ಅಲೋಕೇಶನ್ ಮತ್ತು FAT – ಹಲವು ಸಣ್ಣ ಫೈಲ್‌ಗಳಿಗೆ ಸಮರ್ಥ (ಬಾಹ್ಯ ವಿಭಜನೆ ಇಲ್ಲ, ಇಂಡೆಕ್ಸ್ ಬ್ಲಾಕ್ ಬೇಕಿಲ್ಲ).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 45,
@@ -1591,7 +2247,29 @@
     "option_4_kannada": "b, c and d only",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) b and c only\n\nExplanation: As per the key, segmentation and contiguous allocation – both variable-size partitioning – cause external fragmentation.\n\nOptions 1, 3 and 4 are incorrect as per the key. (Note: paging avoids external fragmentation but can cause small internal fragmentation in the last page; the key counts only b and c.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) b and c only\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಸೆಗ್ಮೆಂಟೇಶನ್ ಮತ್ತು ನಿರಂತರ ಹಂಚಿಕೆ – ಬಾಹ್ಯ ವಿಭಜನೆ ಉಂಟುಮಾಡುತ್ತವೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ಕೀ ಪ್ರಕಾರ ತಪ್ಪಾಗಿವೆ. (ಗಮನಿಸಿ: ಪೇಜಿಂಗ್‌ನಲ್ಲಿ ಅಲ್ಪ ಆಂತರಿಕ ವಿಭಜನೆ ಇರಬಹುದು.)"
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) b and c only\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಸೆಗ್ಮೆಂಟೇಶನ್ ಮತ್ತು ನಿರಂತರ ಹಂಚಿಕೆ – ಬಾಹ್ಯ ವಿಭಜನೆ ಉಂಟುಮಾಡುತ್ತವೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ಕೀ ಪ್ರಕಾರ ತಪ್ಪಾಗಿವೆ. (ಗಮನಿಸಿ: ಪೇಜಿಂಗ್‌ನಲ್ಲಿ ಅಲ್ಪ ಆಂತರಿಕ ವಿಭಜನೆ ಇರಬಹುದು.)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 46,
@@ -1626,7 +2304,23 @@
     "option_4_kannada": "a, c and d",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a, b and c\n\nExplanation: Statements a, b and c are true: the highest-priority process runs first, low-priority processes may starve (fixed by ageing), and ties are broken FCFS.\n\nStatement d is false: priority scheduling can be preemptive or non-preemptive. Hence 'a, b and c'.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a, b and c\n\nವಿವರಣೆ: ಹೇಳಿಕೆ a, b, c ಸರಿ: ಹೆಚ್ಚಿನ ಆದ್ಯತೆ ಮೊದಲು, ಕಡಿಮೆ ಆದ್ಯತೆಗೆ ಸ್ಟಾರ್ವೇಶನ್, ಸಮಾನ ಆದ್ಯತೆ FCFS.\n\nಹೇಳಿಕೆ d ತಪ್ಪು: ಪ್ರೀಎಂಪ್ಟಿವ್ ಅಥವಾ ನಾನ್-ಪ್ರೀಎಂಪ್ಟಿವ್ ಎರಡೂ ಸಾಧ್ಯ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a, b and c\n\nವಿವರಣೆ: ಹೇಳಿಕೆ a, b, c ಸರಿ: ಹೆಚ್ಚಿನ ಆದ್ಯತೆ ಮೊದಲು, ಕಡಿಮೆ ಆದ್ಯತೆಗೆ ಸ್ಟಾರ್ವೇಶನ್, ಸಮಾನ ಆದ್ಯತೆ FCFS.\n\nಹೇಳಿಕೆ d ತಪ್ಪು: ಪ್ರೀಎಂಪ್ಟಿವ್ ಅಥವಾ ನಾನ್-ಪ್ರೀಎಂಪ್ಟಿವ್ ಎರಡೂ ಸಾಧ್ಯ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 47,
@@ -1661,7 +2355,29 @@
     "option_4_kannada": "Writing data to a file while the process is executing",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) A process waiting for data to arrive before continuing execution\n\nExplanation: In synchronous (blocking) I/O the process waits until the I/O completes before continuing.\n\nOptions 1, 2 and 4 are incorrect: interrupt-signalled completion and writing while continuing to execute are asynchronous patterns.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) A process waiting for data to arrive before continuing execution\n\nವಿವರಣೆ: ಸಿಂಕ್ರೋನಸ್ I/O ನಲ್ಲಿ ಪ್ರಕ್ರಿಯೆ I/O ಮುಗಿಯುವವರೆಗೆ ಕಾಯುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) A process waiting for data to arrive before continuing execution\n\nವಿವರಣೆ: ಸಿಂಕ್ರೋನಸ್ I/O ನಲ್ಲಿ ಪ್ರಕ್ರಿಯೆ I/O ಮುಗಿಯುವವರೆಗೆ ಕಾಯುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0009",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 48,
@@ -1696,7 +2412,17 @@
     "option_4_kannada": "To manage application software",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) To manage hardware resources\n\nExplanation: As per the key, the primary goal of an OS is to manage hardware resources (CPU, memory, I/O, storage) efficiently and allocate them among programs.\n\nOptions 1, 3 and 4 are incorrect as per the key: providing a platform for applications follows from resource management; executing instructions is the CPU's job.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) To manage hardware resources\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್‌ನ ಮುಖ್ಯ ಗುರಿ ಹಾರ್ಡ್‌ವೇರ್ ಸಂಪನ್ಮೂಲಗಳ ನಿರ್ವಹಣೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) To manage hardware resources\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್‌ನ ಮುಖ್ಯ ಗುರಿ ಹಾರ್ಡ್‌ವೇರ್ ಸಂಪನ್ಮೂಲಗಳ ನಿರ್ವಹಣೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 49,
@@ -1731,7 +2457,17 @@
     "option_4_kannada": "Device management",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Database operations\n\nExplanation: System calls are grouped into process control, file manipulation, device management, information maintenance, communication and protection. Database operations are application-level, not system calls.\n\nOptions 1, 2 and 4 are system call types.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Database operations\n\nವಿವರಣೆ: ಡೇಟಾಬೇಸ್ ಕಾರ್ಯಾಚರಣೆಗಳು ಸಿಸ್ಟಮ್ ಕರೆಗಳ ವಿಧವಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಸಿಸ್ಟಮ್ ಕರೆ ವಿಧಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Database operations\n\nವಿವರಣೆ: ಡೇಟಾಬೇಸ್ ಕಾರ್ಯಾಚರಣೆಗಳು ಸಿಸ್ಟಮ್ ಕರೆಗಳ ವಿಧವಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಸಿಸ್ಟಮ್ ಕರೆ ವಿಧಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 50,
@@ -1767,7 +2503,23 @@
     "option_4_kannada": "First Come, First Served (FCFS)",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Earliest Deadline First (EDF)\n\nExplanation: Earliest Deadline First dynamically gives the CPU to the task with the nearest deadline and is optimal for uniprocessor real-time scheduling.\n\nOptions 1, 2 and 4 are incorrect: they ignore deadlines.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Earliest Deadline First (EDF)\n\nವಿವರಣೆ: EDF ಅತಿ ಹತ್ತಿರದ ಗಡುವಿನ ಕಾರ್ಯಕ್ಕೆ ಮೊದಲ ಆದ್ಯತೆ ನೀಡುತ್ತದೆ – ರಿಯಲ್-ಟೈಮ್ ವ್ಯವಸ್ಥೆಗಳಿಗೆ ಸೂಕ್ತ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Earliest Deadline First (EDF)\n\nವಿವರಣೆ: EDF ಅತಿ ಹತ್ತಿರದ ಗಡುವಿನ ಕಾರ್ಯಕ್ಕೆ ಮೊದಲ ಆದ್ಯತೆ ನೀಡುತ್ತದೆ – ರಿಯಲ್-ಟೈಮ್ ವ್ಯವಸ್ಥೆಗಳಿಗೆ ಸೂಕ್ತ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 51,
@@ -1802,7 +2554,29 @@
     "option_4_kannada": "a, b, c and d",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) b and a\n\nExplanation: The Optimal (Belady's) algorithm gives the minimum page faults, and LRU closely approximates it in practice. So b and a.\n\nFIFO suffers from Belady's anomaly and Second Chance is only an FIFO improvement, so options 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) b and a\n\nವಿವರಣೆ: ಆಪ್ಟಿಮಲ್ ಅಲ್ಗಾರಿದಮ್ ಕನಿಷ್ಠ ಪೇಜ್ ಫಾಲ್ಟ್ ನೀಡುತ್ತದೆ; LRU ಅದಕ್ಕೆ ಹತ್ತಿರ.\n\nFIFO ಮತ್ತು ಸೆಕೆಂಡ್ ಚಾನ್ಸ್ – ಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) b and a\n\nವಿವರಣೆ: ಆಪ್ಟಿಮಲ್ ಅಲ್ಗಾರಿದಮ್ ಕನಿಷ್ಠ ಪೇಜ್ ಫಾಲ್ಟ್ ನೀಡುತ್ತದೆ; LRU ಅದಕ್ಕೆ ಹತ್ತಿರ.\n\nFIFO ಮತ್ತು ಸೆಕೆಂಡ್ ಚಾನ್ಸ್ – ಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 52,
@@ -1837,7 +2611,17 @@
     "option_4_kannada": "It translates domain names to IP addresses",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) It specifies the range of IP addresses in the network\n\nExplanation: The subnet mask separates the network and host portions of an IP address, thereby defining the range of addresses in that network/subnet.\n\nOptions 1, 3 and 4 are incorrect: the gateway is configured separately, encryption is not its role, and DNS translates names.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) It specifies the range of IP addresses in the network\n\nವಿವರಣೆ: ಸಬ್‌ನೆಟ್ ಮಾಸ್ಕ್ ನೆಟ್‌ವರ್ಕ್ ಮತ್ತು ಹೋಸ್ಟ್ ಭಾಗಗಳನ್ನು ಬೇರ್ಪಡಿಸಿ ವಿಳಾಸ ವ್ಯಾಪ್ತಿಯನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) It specifies the range of IP addresses in the network\n\nವಿವರಣೆ: ಸಬ್‌ನೆಟ್ ಮಾಸ್ಕ್ ನೆಟ್‌ವರ್ಕ್ ಮತ್ತು ಹೋಸ್ಟ್ ಭಾಗಗಳನ್ನು ಬೇರ್ಪಡಿಸಿ ವಿಳಾಸ ವ್ಯಾಪ್ತಿಯನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 53,
@@ -1873,7 +2657,17 @@
     "option_4_kannada": "a – iv, b – iii, c – ii, d – i",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a – ii, b – i, c – iv, d – iii\n\nExplanation: OSI – a seven-layer reference model (ii); TCP/IP – the suite used for reliable communication on the Internet (i); Hybrid model – combines OSI and TCP/IP (iv); Internet model – represents the Internet's structure (iii).\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – ii, b – i, c – iv, d – iii\n\nವಿವರಣೆ: OSI – ಹಲವು ಪದರಗಳು (ii); TCP/IP – ಇಂಟರ್ನೆಟ್ ಸಂವಹನ (i); ಹೈಬ್ರಿಡ್ – OSI ಮತ್ತು TCP/IP ಮಿಶ್ರಣ (iv); ಇಂಟರ್ನೆಟ್ ಮಾದರಿ (iii).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – ii, b – i, c – iv, d – iii\n\nವಿವರಣೆ: OSI – ಹಲವು ಪದರಗಳು (ii); TCP/IP – ಇಂಟರ್ನೆಟ್ ಸಂವಹನ (i); ಹೈಬ್ರಿಡ್ – OSI ಮತ್ತು TCP/IP ಮಿಶ್ರಣ (iv); ಇಂಟರ್ನೆಟ್ ಮಾದರಿ (iii).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 54,
@@ -1908,7 +2702,23 @@
     "option_4_kannada": "b and c only",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a and c only\n\nExplanation: Statements a and c are true: DNS translates names to IP addresses and, being a distributed hierarchical system with replicated servers, gives scalability and redundancy.\n\nStatement b is false: DNS is distributed, not centralised. (Note: the final key accepts both option 2 and option 3 – statement d is also true, since DNS resolves IPv4 (A records) as well as IPv6 (AAAA) addresses.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a and c only\n\nವಿವರಣೆ: ಹೇಳಿಕೆ a ಮತ್ತು c ಸರಿ: DNS ಹೆಸರುಗಳನ್ನು IP ವಿಳಾಸಗಳಿಗೆ ಬದಲಾಯಿಸುತ್ತದೆ; ವಿಕೇಂದ್ರೀಕೃತ ವ್ಯವಸ್ಥೆಯಾಗಿ ವಿಸ್ತರಣೀಯತೆ ಮತ್ತು ಪುನರಾವರ್ತಿತತೆ ನೀಡುತ್ತದೆ.\n\nಹೇಳಿಕೆ b ತಪ್ಪು: ಕೇಂದ್ರೀಕೃತವಲ್ಲ. (ಗಮನಿಸಿ: ಅಂತಿಮ ಕೀ ಆಯ್ಕೆ 2 ಮತ್ತು 3 ಎರಡನ್ನೂ ಒಪ್ಪುತ್ತದೆ – DNS IPv4 ಜೊತೆಗೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ.)"
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a and c only\n\nವಿವರಣೆ: ಹೇಳಿಕೆ a ಮತ್ತು c ಸರಿ: DNS ಹೆಸರುಗಳನ್ನು IP ವಿಳಾಸಗಳಿಗೆ ಬದಲಾಯಿಸುತ್ತದೆ; ವಿಕೇಂದ್ರೀಕೃತ ವ್ಯವಸ್ಥೆಯಾಗಿ ವಿಸ್ತರಣೀಯತೆ ಮತ್ತು ಪುನರಾವರ್ತಿತತೆ ನೀಡುತ್ತದೆ.\n\nಹೇಳಿಕೆ b ತಪ್ಪು: ಕೇಂದ್ರೀಕೃತವಲ್ಲ. (ಗಮನಿಸಿ: ಅಂತಿಮ ಕೀ ಆಯ್ಕೆ 2 ಮತ್ತು 3 ಎರಡನ್ನೂ ಒಪ್ಪುತ್ತದೆ – DNS IPv4 ಜೊತೆಗೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ.)",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0022",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 55,
@@ -1943,7 +2753,23 @@
     "option_4_kannada": "Both Assertion and Reason are false",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Assertion is true but Reason is false\n\nExplanation: (A) is true – resolvers cache answers (for the TTL) so repeat queries are faster. (R) is false – caching improves, not degrades, lookup efficiency.\n\nOptions 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Assertion is true but Reason is false\n\nವಿವರಣೆ: (A) ಸರಿ – ಕ್ಯಾಶಿಂಗ್ ಪುನರಾವರ್ತಿತ ವಿನಂತಿಗಳನ್ನು ವೇಗಗೊಳಿಸುತ್ತದೆ. (R) ತಪ್ಪು – ಕ್ಯಾಶಿಂಗ್ ದಕ್ಷತೆ ಹೆಚ್ಚಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Assertion is true but Reason is false\n\nವಿವರಣೆ: (A) ಸರಿ – ಕ್ಯಾಶಿಂಗ್ ಪುನರಾವರ್ತಿತ ವಿನಂತಿಗಳನ್ನು ವೇಗಗೊಳಿಸುತ್ತದೆ. (R) ತಪ್ಪು – ಕ್ಯಾಶಿಂಗ್ ದಕ್ಷತೆ ಹೆಚ್ಚಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0022",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 56,
@@ -1978,7 +2804,23 @@
     "option_4_kannada": "Packet creation → Routing → Transmission → Fragmentation → Delivery",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Packet creation → Fragmentation → Routing → Transmission → Delivery\n\nExplanation: As per the key, the packet is created, fragmented to fit the MTU of the outgoing link, routed (next hop chosen), transmitted, and finally delivered (reassembled) at the destination.\n\nOptions 1, 3 and 4 are incorrect as per the key: fragmentation cannot occur after delivery.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Packet creation → Fragmentation → Routing → Transmission → Delivery\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಪ್ಯಾಕೆಟ್ ರಚನೆ → ವಿಭಜನೆ (MTU ಗೆ ಅನುಗುಣವಾಗಿ) → ರೂಟಿಂಗ್ → ಪ್ರಸರಣ → ತಲುಪಿಸುವಿಕೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Packet creation → Fragmentation → Routing → Transmission → Delivery\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ ಪ್ಯಾಕೆಟ್ ರಚನೆ → ವಿಭಜನೆ (MTU ಗೆ ಅನುಗುಣವಾಗಿ) → ರೂಟಿಂಗ್ → ಪ್ರಸರಣ → ತಲುಪಿಸುವಿಕೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0032",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 57,
@@ -2014,7 +2856,23 @@
     "option_4_kannada": "a – iii, b – iv, c – ii, d – i",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a – iii, b – ii, c – iv, d – i\n\nExplanation: DSL – digital data over telephone lines (iii); satellite – wireless via satellites (i); of the remaining descriptions the key pairs fibre with cable-TV-line broadband (ii) and Ethernet with coaxial cable (iv). So a–iii, b–ii, c–iv, d–i.\n\nOptions 1, 2 and 4 are incorrect. (Note: the matching of b and c is loosely framed – fibre uses glass fibre and modern Ethernet uses twisted pair; option 3 is the only one fitting a and d.)",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iii, b – ii, c – iv, d – i\n\nವಿವರಣೆ: DSL – ದೂರವಾಣಿ ತಂತಿಗಳು (iii); ಉಪಗ್ರಹ – (i); ಕೀ ಪ್ರಕಾರ ಫೈಬರ್ – (ii), ಈಥರ್ನೆಟ್ – ಕೋಆಕ್ಸಿಯಲ್ (iv).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iii, b – ii, c – iv, d – i\n\nವಿವರಣೆ: DSL – ದೂರವಾಣಿ ತಂತಿಗಳು (iii); ಉಪಗ್ರಹ – (i); ಕೀ ಪ್ರಕಾರ ಫೈಬರ್ – (ii), ಈಥರ್ನೆಟ್ – ಕೋಆಕ್ಸಿಯಲ್ (iv).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0020",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 58,
@@ -2049,7 +2907,17 @@
     "option_4_kannada": "c and b only",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a and c only\n\nExplanation: Statements a and c are true: IPv6 addresses are 128 bits, and dual-stack devices run IPv4 and IPv6 together.\n\nStatement b is false (SLAAC exists, but DHCPv6 is still used) and d is false (IPv6 is written in hexadecimal). Hence 'a and c only'.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a and c only\n\nವಿವರಣೆ: ಹೇಳಿಕೆ a ಮತ್ತು c ಸರಿ: 128 ಬಿಟ್ ವಿಳಾಸ; ಡ್ಯುಯಲ್ ಸ್ಟ್ಯಾಕ್‌ನಲ್ಲಿ IPv4 ಜೊತೆ ಸಹಬಾಳ್ವೆ.\n\nಹೇಳಿಕೆ b ಮತ್ತು d ತಪ್ಪು: DHCPv6 ಬಳಕೆಯಲ್ಲಿದೆ; ಹೆಕ್ಸಾಡೆಸಿಮಲ್‌ನಲ್ಲಿ ಬರೆಯಲಾಗುತ್ತದೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a and c only\n\nವಿವರಣೆ: ಹೇಳಿಕೆ a ಮತ್ತು c ಸರಿ: 128 ಬಿಟ್ ವಿಳಾಸ; ಡ್ಯುಯಲ್ ಸ್ಟ್ಯಾಕ್‌ನಲ್ಲಿ IPv4 ಜೊತೆ ಸಹಬಾಳ್ವೆ.\n\nಹೇಳಿಕೆ b ಮತ್ತು d ತಪ್ಪು: DHCPv6 ಬಳಕೆಯಲ್ಲಿದೆ; ಹೆಕ್ಸಾಡೆಸಿಮಲ್‌ನಲ್ಲಿ ಬರೆಯಲಾಗುತ್ತದೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 59,
@@ -2084,7 +2952,17 @@
     "option_4_kannada": "All of the above",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a and c only\n\nExplanation: TCP is connection-oriented (a) and provides error detection with recovery by retransmission (c).\n\nStatement b is false (TCP is reliable) and d is false (TCP has sliding-window flow control). Hence 'a and c only'.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a and c only\n\nವಿವರಣೆ: TCP ಸಂಪರ್ಕ-ಆಧಾರಿತ (a), ದೋಷ ಪತ್ತೆ ಮತ್ತು ಮರುಪ್ರಸರಣ (c).\n\nಹೇಳಿಕೆ b ಮತ್ತು d ತಪ್ಪು: TCP ವಿಶ್ವಾಸಾರ್ಹ, ಫ್ಲೋ ಕಂಟ್ರೋಲ್ ಹೊಂದಿದೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a and c only\n\nವಿವರಣೆ: TCP ಸಂಪರ್ಕ-ಆಧಾರಿತ (a), ದೋಷ ಪತ್ತೆ ಮತ್ತು ಮರುಪ್ರಸರಣ (c).\n\nಹೇಳಿಕೆ b ಮತ್ತು d ತಪ್ಪು: TCP ವಿಶ್ವಾಸಾರ್ಹ, ಫ್ಲೋ ಕಂಟ್ರೋಲ್ ಹೊಂದಿದೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 60,
@@ -2121,7 +2999,17 @@
     "option_4_kannada": "a – ii, b – iii, c – iv, d – i",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a – ii, b – iii, c – i, d – iv\n\nExplanation: IPv4 – 32-bit (ii); IPv6 – 128-bit (iii); private addresses – local network use (i); public addresses – routable on the Internet (iv).\n\nOptions 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – ii, b – iii, c – i, d – iv\n\nವಿವರಣೆ: IPv4 – 32 ಬಿಟ್; IPv6 – 128 ಬಿಟ್; ಖಾಸಗಿ – ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್; ಸಾರ್ವಜನಿಕ – ಇಂಟರ್ನೆಟ್.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a – ii, b – iii, c – i, d – iv\n\nವಿವರಣೆ: IPv4 – 32 ಬಿಟ್; IPv6 – 128 ಬಿಟ್; ಖಾಸಗಿ – ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್; ಸಾರ್ವಜನಿಕ – ಇಂಟರ್ನೆಟ್.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 61,
@@ -2157,7 +3045,23 @@
     "option_4_kannada": "Network layer",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Transport layer\n\nExplanation: The transport layer (TCP/UDP) provides end-to-end (process-to-process) communication.\n\nOptions 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Transport layer\n\nವಿವರಣೆ: ಟ್ರಾನ್ಸ್‌ಪೋರ್ಟ್ ಪದರ (TCP/UDP) ಅಂತ್ಯದಿಂದ ಅಂತ್ಯದ ಸಂವಹನ ಒದಗಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Transport layer\n\nವಿವರಣೆ: ಟ್ರಾನ್ಸ್‌ಪೋರ್ಟ್ ಪದರ (TCP/UDP) ಅಂತ್ಯದಿಂದ ಅಂತ್ಯದ ಸಂವಹನ ಒದಗಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4978",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 62,
@@ -2192,7 +3096,17 @@
     "option_4_kannada": "Both (A) and (R) are false",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) (A) is false but (R) is true\n\nExplanation: (A) is false – IPv4 addresses are 32 bits (128 bits is IPv6). (R), that IPv4 uses a 32-bit format, is true.\n\nOptions 1, 2 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (A) is false but (R) is true\n\nವಿವರಣೆ: (A) ತಪ್ಪು – IPv4 32 ಬಿಟ್ (128 ಬಿಟ್ IPv6). (R) ಸರಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (A) is false but (R) is true\n\nವಿವರಣೆ: (A) ತಪ್ಪು – IPv4 32 ಬಿಟ್ (128 ಬಿಟ್ IPv6). (R) ಸರಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 63,
@@ -2227,7 +3141,29 @@
     "option_4_kannada": "a – iv, b – iii, c – ii, d – i",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a – iv, b – iii, c – ii, d – i\n\nExplanation: A – name to IPv4 address (iv); MX – mail exchanger (iii); CNAME – alias (ii); PTR – reverse lookup, IP to name (i).\n\nOptions 1, 2 and 3 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a – iv, b – iii, c – ii, d – i\n\nವಿವರಣೆ: A – ಹೆಸರಿನಿಂದ IP; MX – ಮೇಲ್ ಸರ್ವರ್; CNAME – ಅಲಿಯಾಸ್; PTR – IP ಯಿಂದ ಹೆಸರು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a – iv, b – iii, c – ii, d – i\n\nವಿವರಣೆ: A – ಹೆಸರಿನಿಂದ IP; MX – ಮೇಲ್ ಸರ್ವರ್; CNAME – ಅಲಿಯಾಸ್; PTR – IP ಯಿಂದ ಹೆಸರು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0032",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 64,
@@ -2262,7 +3198,17 @@
     "option_4_kannada": "Host → Router → Switch → Destination",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Host → Router → Destination\n\nExplanation: As per the key, IPv6 data travels from the source host through router(s), which forward packets by IPv6 address, to the destination (Host → Router → Destination); switches act only at layer 2 within a LAN.\n\nOptions 1, 3 and 4 are incorrect as per the key.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Host → Router → Destination\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ IPv6 ಡೇಟಾ ಮೂಲ ಹೋಸ್ಟ್ → ರೂಟರ್ → ಗಮ್ಯಸ್ಥಾನ; ಸ್ವಿಚ್‌ಗಳು LAN ಒಳಗೆ ಲೇಯರ್ 2 ನಲ್ಲಿ ಮಾತ್ರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Host → Router → Destination\n\nವಿವರಣೆ: ಕೀ ಪ್ರಕಾರ IPv6 ಡೇಟಾ ಮೂಲ ಹೋಸ್ಟ್ → ರೂಟರ್ → ಗಮ್ಯಸ್ಥಾನ; ಸ್ವಿಚ್‌ಗಳು LAN ಒಳಗೆ ಲೇಯರ್ 2 ನಲ್ಲಿ ಮಾತ್ರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 65,
@@ -2297,7 +3243,17 @@
     "option_4_kannada": "a – iii, b – iv, c – ii, d – i",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a – i, b – iii, c – ii, d – iv\n\nExplanation: Class A – 0–127 (i); Class B – 128–191 (iii); Class C – 192–223 (ii); Class D (multicast) – 224–239 (iv).\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – i, b – iii, c – ii, d – iv\n\nವಿವರಣೆ: ಕ್ಲಾಸ್ A – 0–127; B – 128–191; C – 192–223; D – 224–239.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a – i, b – iii, c – ii, d – iv\n\nವಿವರಣೆ: ಕ್ಲಾಸ್ A – 0–127; B – 128–191; C – 192–223; D – 224–239.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 66,
@@ -2332,7 +3288,23 @@
     "option_4_kannada": "It consumes a lot of network bandwidth.",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) It can cause issues with protocols that require end-to-end connectivity\n\nExplanation: NAT rewrites addresses/ports, breaking true end-to-end connectivity – problematic for IPsec, VoIP/SIP, P2P and inbound connections.\n\nOptions 1, 2 and 4 are incorrect: 1 and 2 are advantages, and NAT does not consume much bandwidth.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) It can cause issues with protocols that require end-to-end connectivity\n\nವಿವರಣೆ: NAT ವಿಳಾಸ ಬದಲಿಸುವುದರಿಂದ ಅಂತ್ಯದಿಂದ-ಅಂತ್ಯದ ಸಂಪರ್ಕ ಅಗತ್ಯವಿರುವ ಪ್ರೋಟೋಕಾಲ್‌ಗಳಿಗೆ (IPsec, VoIP) ಸಮಸ್ಯೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) It can cause issues with protocols that require end-to-end connectivity\n\nವಿವರಣೆ: NAT ವಿಳಾಸ ಬದಲಿಸುವುದರಿಂದ ಅಂತ್ಯದಿಂದ-ಅಂತ್ಯದ ಸಂಪರ್ಕ ಅಗತ್ಯವಿರುವ ಪ್ರೋಟೋಕಾಲ್‌ಗಳಿಗೆ (IPsec, VoIP) ಸಮಸ್ಯೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0032",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 67,
@@ -2367,7 +3339,23 @@
     "option_4_kannada": "Managing hardware devices",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Converting high level programming language to machine language\n\nExplanation: A compiler translates a whole high-level program (source code) into machine/object code.\n\nOptions 1, 3 and 4 are incorrect: option 1 describes a decompiler.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Converting high level programming language to machine language\n\nವಿವರಣೆ: ಕಂಪೈಲರ್ ಉನ್ನತ ಮಟ್ಟದ ಭಾಷೆಯನ್ನು ಯಂತ್ರ ಭಾಷೆಗೆ ಪರಿವರ್ತಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Converting high level programming language to machine language\n\nವಿವರಣೆ: ಕಂಪೈಲರ್ ಉನ್ನತ ಮಟ್ಟದ ಭಾಷೆಯನ್ನು ಯಂತ್ರ ಭಾಷೆಗೆ ಪರಿವರ್ತಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0013",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3911",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 68,
@@ -2403,7 +3391,29 @@
     "option_4_kannada": "Monitor",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Compiler\n\nExplanation: A compiler is software, not hardware.\n\nOptions 1, 2 and 4 are hardware components.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Compiler\n\nವಿವರಣೆ: ಕಂಪೈಲರ್ ಸಾಫ್ಟ್‌ವೇರ್, ಹಾರ್ಡ್‌ವೇರ್ ಅಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಹಾರ್ಡ್‌ವೇರ್."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Compiler\n\nವಿವರಣೆ: ಕಂಪೈಲರ್ ಸಾಫ್ಟ್‌ವೇರ್, ಹಾರ್ಡ್‌ವೇರ್ ಅಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಹಾರ್ಡ್‌ವೇರ್.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0006",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0011",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3814",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 69,
@@ -2439,7 +3449,17 @@
     "option_4_kannada": "Graphics Processing Unit (GPU)",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Switched-Mode Power Supply (SMPS)\n\nExplanation: The SMPS converts mains AC into the regulated DC voltages (e.g. +12 V, +5 V, +3.3 V) needed by computer components.\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Switched-Mode Power Supply (SMPS)\n\nವಿವರಣೆ: SMPS ವಿದ್ಯುತ್ AC ಯನ್ನು ಕಂಪ್ಯೂಟರ್ ಭಾಗಗಳಿಗೆ ಬೇಕಾದ DC ವೋಲ್ಟೇಜ್‌ಗೆ ಪರಿವರ್ತಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Switched-Mode Power Supply (SMPS)\n\nವಿವರಣೆ: SMPS ವಿದ್ಯುತ್ AC ಯನ್ನು ಕಂಪ್ಯೂಟರ್ ಭಾಗಗಳಿಗೆ ಬೇಕಾದ DC ವೋಲ್ಟೇಜ್‌ಗೆ ಪರಿವರ್ತಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0006",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 70,
@@ -2474,7 +3494,17 @@
     "option_4_kannada": "The thermal design power of the CPU",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) The rate at which the CPU can execute instructions\n\nExplanation: Clock speed (GHz) is the number of clock cycles per second, which sets the pace at which the CPU processes instructions.\n\nOptions 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) The rate at which the CPU can execute instructions\n\nವಿವರಣೆ: ಕ್ಲಾಕ್ ವೇಗ – ಪ್ರತಿ ಸೆಕೆಂಡಿಗೆ ಚಕ್ರಗಳು; CPU ಸೂಚನೆಗಳನ್ನು ನಿರ್ವಹಿಸುವ ದರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) The rate at which the CPU can execute instructions\n\nವಿವರಣೆ: ಕ್ಲಾಕ್ ವೇಗ – ಪ್ರತಿ ಸೆಕೆಂಡಿಗೆ ಚಕ್ರಗಳು; CPU ಸೂಚನೆಗಳನ್ನು ನಿರ್ವಹಿಸುವ ದರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 71,
@@ -2509,7 +3539,17 @@
     "option_4_kannada": "RAM",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) I/O devices (such as monitor)\n\nExplanation: Output devices such as the monitor or printer present binary data in human-readable form (text, images).\n\nOptions 1, 2 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) I/O devices (such as monitor)\n\nವಿವರಣೆ: ಮಾನಿಟರ್, ಪ್ರಿಂಟರ್‌ನಂತಹ I/O ಸಾಧನಗಳು ಬೈನರಿ ಡೇಟಾವನ್ನು ಮಾನವ ಓದಬಲ್ಲ ರೂಪಕ್ಕೆ ತರುತ್ತವೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) I/O devices (such as monitor)\n\nವಿವರಣೆ: ಮಾನಿಟರ್, ಪ್ರಿಂಟರ್‌ನಂತಹ I/O ಸಾಧನಗಳು ಬೈನರಿ ಡೇಟಾವನ್ನು ಮಾನವ ಓದಬಲ್ಲ ರೂಪಕ್ಕೆ ತರುತ್ತವೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0009",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 72,
@@ -2544,7 +3584,23 @@
     "option_4_kannada": "(A) is false but (R) is true",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Both (A) and (R) are true and (R) is the correct explanation of (A)\n\nExplanation: Both are true and R explains A: drivers translate OS requests into device-specific commands, so without them the OS cannot operate the hardware.\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Both (A) and (R) are true and (R) is the correct explanation of (A)\n\nವಿವರಣೆ: ಎರಡೂ ಸರಿ; ಡ್ರೈವರ್ ಇಲ್ಲದೆ OS ಹಾರ್ಡ್‌ವೇರ್ ನಿರ್ವಹಿಸಲಾರದು – (R), (A) ಯನ್ನು ವಿವರಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Both (A) and (R) are true and (R) is the correct explanation of (A)\n\nವಿವರಣೆ: ಎರಡೂ ಸರಿ; ಡ್ರೈವರ್ ಇಲ್ಲದೆ OS ಹಾರ್ಡ್‌ವೇರ್ ನಿರ್ವಹಿಸಲಾರದು – (R), (A) ಯನ್ನು ವಿವರಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0011",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 73,
@@ -2579,7 +3635,17 @@
     "option_4_kannada": "To provide electrical power to computers",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) To manage the data flow between the CPU and other components of computer\n\nExplanation: The chipset (e.g. northbridge/southbridge or PCH) controls communication between the CPU, memory, storage, expansion slots and peripherals.\n\nOptions 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) To manage the data flow between the CPU and other components of computer\n\nವಿವರಣೆ: ಚಿಪ್‌ಸೆಟ್ CPU ಮತ್ತು ಇತರ ಘಟಕಗಳ ನಡುವಿನ ಡೇಟಾ ಹರಿವನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) To manage the data flow between the CPU and other components of computer\n\nವಿವರಣೆ: ಚಿಪ್‌ಸೆಟ್ CPU ಮತ್ತು ಇತರ ಘಟಕಗಳ ನಡುವಿನ ಡೇಟಾ ಹರಿವನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0007",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 74,
@@ -2614,7 +3680,29 @@
     "option_4_kannada": "BIOS",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Microsoft Excel\n\nExplanation: MS Excel is a spreadsheet application used to perform a user task.\n\nOptions 1, 2 and 4 are system software (operating systems and firmware).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Microsoft Excel\n\nವಿವರಣೆ: ಎಂಎಸ್ ಎಕ್ಸೆಲ್ ಅಪ್ಲಿಕೇಶನ್ ಸಾಫ್ಟ್‌ವೇರ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಸಿಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Microsoft Excel\n\nವಿವರಣೆ: ಎಂಎಸ್ ಎಕ್ಸೆಲ್ ಅಪ್ಲಿಕೇಶನ್ ಸಾಫ್ಟ್‌ವೇರ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಸಿಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0011",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3805",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 75,
@@ -2649,7 +3737,23 @@
     "option_4_kannada": "Adobe Photoshop",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Windows 10\n\nExplanation: Windows 10 is an operating system – system software.\n\nOptions 1, 2 and 4 are application software.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Windows 10\n\nವಿವರಣೆ: ವಿಂಡೋಸ್ 10 ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ – ಸಿಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಅಪ್ಲಿಕೇಶನ್‌ಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Windows 10\n\nವಿವರಣೆ: ವಿಂಡೋಸ್ 10 ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ – ಸಿಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಅಪ್ಲಿಕೇಶನ್‌ಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0011",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 76,
@@ -2685,7 +3789,23 @@
     "option_4_kannada": "Spiral Model",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Agile Model\n\nExplanation: Agile develops software in short iterations (sprints), gathering customer feedback after each.\n\nOptions 1, 3 and 4 are incorrect: Waterfall and V-model are sequential; Spiral is iterative but risk-driven.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Agile Model\n\nವಿವರಣೆ: ಅಜೈಲ್ ಮಾದರಿ ಸಣ್ಣ ಪುನರಾವರ್ತನೆಗಳಲ್ಲಿ ಅಭಿವೃದ್ಧಿ ಮತ್ತು ಪ್ರತಿ ಚಕ್ರದ ನಂತರ ಪ್ರತಿಕ್ರಿಯೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Agile Model\n\nವಿವರಣೆ: ಅಜೈಲ್ ಮಾದರಿ ಸಣ್ಣ ಪುನರಾವರ್ತನೆಗಳಲ್ಲಿ ಅಭಿವೃದ್ಧಿ ಮತ್ತು ಪ್ರತಿ ಚಕ್ರದ ನಂತರ ಪ್ರತಿಕ್ರಿಯೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0036",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 77,
@@ -2720,7 +3840,17 @@
     "option_4_kannada": "Shareware licence",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Open source licence\n\nExplanation: Open-source licences (GPL, MIT, Apache, etc.) grant rights to view, modify and redistribute source code.\n\nOptions 1, 2 and 4 are incorrect: freeware is free to use but usually closed-source.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Open source licence\n\nವಿವರಣೆ: ಓಪನ್ ಸೋರ್ಸ್ ಪರವಾನಗಿ ಮೂಲ ಕೋಡ್ ಬದಲಿಸಲು ಮತ್ತು ಹಂಚಲು ಅನುಮತಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Open source licence\n\nವಿವರಣೆ: ಓಪನ್ ಸೋರ್ಸ್ ಪರವಾನಗಿ ಮೂಲ ಕೋಡ್ ಬದಲಿಸಲು ಮತ್ತು ಹಂಚಲು ಅನುಮತಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0011",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 78,
@@ -2755,7 +3885,23 @@
     "option_4_kannada": "a – i, b – ii, c – iii, d – iv",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a – iv, b – i, c – ii, d – iii\n\nExplanation: Word processor – text documents (iv); spreadsheet – numerical data (i); DBMS – storing/managing data (ii); web browser – viewing websites (iii).\n\nOptions 1, 2 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iv, b – i, c – ii, d – iii\n\nವಿವರಣೆ: ವರ್ಡ್ ಪ್ರೊಸೆಸರ್ (iv), ಸ್ಪ್ರೆಡ್‌ಶೀಟ್ (i), DBMS (ii), ವೆಬ್ ಬ್ರೌಸರ್ (iii).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iv, b – i, c – ii, d – iii\n\nವಿವರಣೆ: ವರ್ಡ್ ಪ್ರೊಸೆಸರ್ (iv), ಸ್ಪ್ರೆಡ್‌ಶೀಟ್ (i), DBMS (ii), ವೆಬ್ ಬ್ರೌಸರ್ (iii).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0011",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0024",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 79,
@@ -2790,7 +3936,23 @@
     "option_4_kannada": "To make the software compatible with all devices",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) To find and fix bugs and errors\n\nExplanation: Testing aims to detect defects so they can be fixed and to verify that the software meets its requirements.\n\nOptions 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) To find and fix bugs and errors\n\nವಿವರಣೆ: ಸಾಫ್ಟ್‌ವೇರ್ ಪರೀಕ್ಷೆಯ ಉದ್ದೇಶ ದೋಷಗಳನ್ನು ಪತ್ತೆಹಚ್ಚಿ ಸರಿಪಡಿಸುವುದು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) To find and fix bugs and errors\n\nವಿವರಣೆ: ಸಾಫ್ಟ್‌ವೇರ್ ಪರೀಕ್ಷೆಯ ಉದ್ದೇಶ ದೋಷಗಳನ್ನು ಪತ್ತೆಹಚ್ಚಿ ಸರಿಪಡಿಸುವುದು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0036",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 80,
@@ -2826,7 +3988,23 @@
     "option_4_kannada": "To validate user inputs",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) To check for logical errors during run time\n\nExplanation: Assertions state conditions the programmer assumes to be true; if one fails at run time, it signals a logic error (bug) in the program.\n\nOptions 1, 3 and 4 are incorrect: assertions are not meant for validating user input (they may be disabled in production).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) To check for logical errors during run time\n\nವಿವರಣೆ: ಅಸರ್ಷನ್‌ಗಳು ರನ್ ಟೈಮ್‌ನಲ್ಲಿ ತಾರ್ಕಿಕ ದೋಷಗಳನ್ನು ಪತ್ತೆಹಚ್ಚುತ್ತವೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) To check for logical errors during run time\n\nವಿವರಣೆ: ಅಸರ್ಷನ್‌ಗಳು ರನ್ ಟೈಮ್‌ನಲ್ಲಿ ತಾರ್ಕಿಕ ದೋಷಗಳನ್ನು ಪತ್ತೆಹಚ್ಚುತ್ತವೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0036",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 81,
@@ -2861,7 +4039,17 @@
     "option_4_kannada": "Google Chrome",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Mozilla Firefox\n\nExplanation: Mozilla Firefox is released under the open-source Mozilla Public License.\n\nOptions 1, 2 and 4 are proprietary (Chrome is proprietary, though based on open-source Chromium).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Mozilla Firefox\n\nವಿವರಣೆ: ಮೊಜಿಲ್ಲಾ ಫೈರ್‌ಫಾಕ್ಸ್ ಓಪನ್ ಸೋರ್ಸ್ (MPL).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಸ್ವಾಮ್ಯದ ಸಾಫ್ಟ್‌ವೇರ್."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Mozilla Firefox\n\nವಿವರಣೆ: ಮೊಜಿಲ್ಲಾ ಫೈರ್‌ಫಾಕ್ಸ್ ಓಪನ್ ಸೋರ್ಸ್ (MPL).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಸ್ವಾಮ್ಯದ ಸಾಫ್ಟ್‌ವೇರ್.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0011",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 82,
@@ -2896,7 +4084,29 @@
     "option_4_kannada": "Device Drivers",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Google Chrome\n\nExplanation: Google Chrome is a web browser – application software.\n\nOptions 1, 3 and 4 are system software.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Google Chrome\n\nವಿವರಣೆ: ಗೂಗಲ್ ಕ್ರೋಮ್ – ಅಪ್ಲಿಕೇಶನ್ ಸಾಫ್ಟ್‌ವೇರ್.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ಸಿಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Google Chrome\n\nವಿವರಣೆ: ಗೂಗಲ್ ಕ್ರೋಮ್ – ಅಪ್ಲಿಕೇಶನ್ ಸಾಫ್ಟ್‌ವೇರ್.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ಸಿಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0011",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4983",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 83,
@@ -2932,7 +4142,23 @@
     "option_4_kannada": "Visual studio",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Git\n\nExplanation: Git is a distributed version control system.\n\nOptions 2, 3 and 4 are incorrect: Eclipse and Visual Studio are IDEs; Photoshop is image editing software.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Git\n\nವಿವರಣೆ: Git – ವಿತರಿತ ಆವೃತ್ತಿ ನಿಯಂತ್ರಣ ವ್ಯವಸ್ಥೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Git\n\nವಿವರಣೆ: Git – ವಿತರಿತ ಆವೃತ್ತಿ ನಿಯಂತ್ರಣ ವ್ಯವಸ್ಥೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0036",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 84,
@@ -2968,7 +4194,17 @@
     "option_4_kannada": "Track Changes",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Content Controls\n\nExplanation: Content Controls (Developer tab) – drop-down lists, combo boxes, check boxes, date pickers – are used to build fillable forms with predefined choices.\n\nOptions 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Content Controls\n\nವಿವರಣೆ: ಕಂಟೆಂಟ್ ಕಂಟ್ರೋಲ್ಸ್ (ಡ್ರಾಪ್-ಡೌನ್, ಚೆಕ್ ಬಾಕ್ಸ್) ಮೂಲಕ ಫಾರ್ಮ್ ರಚಿಸಬಹುದು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Content Controls\n\nವಿವರಣೆ: ಕಂಟೆಂಟ್ ಕಂಟ್ರೋಲ್ಸ್ (ಡ್ರಾಪ್-ಡೌನ್, ಚೆಕ್ ಬಾಕ್ಸ್) ಮೂಲಕ ಫಾರ್ಮ್ ರಚಿಸಬಹುದು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0015",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 85,
@@ -3003,7 +4239,29 @@
     "option_4_kannada": "Text formatting",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Data analysis\n\nExplanation: Data analysis is a spreadsheet (Excel) function, not a Word feature.\n\nOptions 2, 3 and 4 are Word features.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Data analysis\n\nವಿವರಣೆ: ಡೇಟಾ ವಿಶ್ಲೇಷಣೆ ಎಕ್ಸೆಲ್‌ನ ವೈಶಿಷ್ಟ್ಯ, ವರ್ಡ್‌ನದಲ್ಲ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ವರ್ಡ್ ವೈಶಿಷ್ಟ್ಯಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Data analysis\n\nವಿವರಣೆ: ಡೇಟಾ ವಿಶ್ಲೇಷಣೆ ಎಕ್ಸೆಲ್‌ನ ವೈಶಿಷ್ಟ್ಯ, ವರ್ಡ್‌ನದಲ್ಲ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ವರ್ಡ್ ವೈಶಿಷ್ಟ್ಯಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0015",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4951",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 86,
@@ -3039,7 +4297,17 @@
     "option_4_kannada": "Consolidate",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Consolidate\n\nExplanation: Data → Consolidate combines (sums, averages etc.) ranges from multiple worksheets into one summary sheet.\n\nOptions 1, 2 and 3 are incorrect as per the key.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) Consolidate\n\nವಿವರಣೆ: Data → Consolidate ಹಲವು ವರ್ಕ್‌ಶೀಟ್‌ಗಳ ಡೇಟಾವನ್ನು ಒಂದು ಸಾರಾಂಶ ಶೀಟ್‌ಗೆ ಸೇರಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) Consolidate\n\nವಿವರಣೆ: Data → Consolidate ಹಲವು ವರ್ಕ್‌ಶೀಟ್‌ಗಳ ಡೇಟಾವನ್ನು ಒಂದು ಸಾರಾಂಶ ಶೀಟ್‌ಗೆ ಸೇರಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0016",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 87,
@@ -3075,7 +4343,17 @@
     "option_4_kannada": "Motion Paths",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Custom Animation\n\nExplanation: Custom Animation (the Animations pane) applies effects to individual objects on a slide; transitions apply to whole slides.\n\nOptions 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Custom Animation\n\nವಿವರಣೆ: ಕಸ್ಟಮ್ ಅನಿಮೇಷನ್ – ಸ್ಲೈಡ್‌ನ ಪ್ರತ್ಯೇಕ ವಸ್ತುಗಳಿಗೆ ಪರಿಣಾಮ; ಟ್ರಾನ್ಸಿಷನ್ – ಸಂಪೂರ್ಣ ಸ್ಲೈಡ್‌ಗೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Custom Animation\n\nವಿವರಣೆ: ಕಸ್ಟಮ್ ಅನಿಮೇಷನ್ – ಸ್ಲೈಡ್‌ನ ಪ್ರತ್ಯೇಕ ವಸ್ತುಗಳಿಗೆ ಪರಿಣಾಮ; ಟ್ರಾನ್ಸಿಷನ್ – ಸಂಪೂರ್ಣ ಸ್ಲೈಡ್‌ಗೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0017",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 88,
@@ -3111,7 +4389,23 @@
     "option_4_kannada": "Go to Review → Options → Password protections",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Go to file → Info → Protect Document → Encrypt with password\n\nExplanation: File → Info → Protect Document → Encrypt with Password sets an opening password.\n\nOptions 2, 3 and 4 are incorrect paths.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Go to file → Info → Protect Document → Encrypt with password\n\nವಿವರಣೆ: File → Info → Protect Document → Encrypt with Password.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) Go to file → Info → Protect Document → Encrypt with password\n\nವಿವರಣೆ: File → Info → Protect Document → Encrypt with Password.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0015",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0025",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 89,
@@ -3147,7 +4441,17 @@
     "option_4_kannada": "Quick steps",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Rules\n\nExplanation: Outlook Rules automatically move, flag or otherwise act on incoming messages that meet specified conditions.\n\nOptions 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Rules\n\nವಿವರಣೆ: ಔಟ್‌ಲುಕ್ Rules ನಿಗದಿತ ಷರತ್ತುಗಳ ಪ್ರಕಾರ ಒಳಬರುವ ಇಮೇಲ್‌ಗಳನ್ನು ಸ್ವಯಂ ಫೋಲ್ಡರ್‌ಗಳಿಗೆ ಸರಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Rules\n\nವಿವರಣೆ: ಔಟ್‌ಲುಕ್ Rules ನಿಗದಿತ ಷರತ್ತುಗಳ ಪ್ರಕಾರ ಒಳಬರುವ ಇಮೇಲ್‌ಗಳನ್ನು ಸ್ವಯಂ ಫೋಲ್ಡರ್‌ಗಳಿಗೆ ಸರಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0017",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 90,
@@ -3182,7 +4486,17 @@
     "option_4_kannada": "=AVERAGEIFS (C2:C10, A2:A10, \"CustomerName\", B2:B10, \">01/01/2024\", B2:B10, \"<12/31/2024\")",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) =SUMIFS (C2:C10, A2:A10, \"CustomerName\", B2:B10, \">01/01/2024\", B2:B10, \"<12/31/2024\")\n\nExplanation: SUMIFS sums a range (C2:C10) subject to multiple criteria – customer name in A2:A10 and dates in B2:B10 after and before the given dates.\n\nOptions 1, 3 and 4 are incorrect: SUM takes no criteria, the SUMPRODUCT syntax is wrong, and AVERAGEIFS gives an average, not a total.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) =SUMIFS (C2:C10, A2:A10, \"CustomerName\", B2:B10, \">01/01/2024\", B2:B10, \"<12/31/2024\")\n\nವಿವರಣೆ: SUMIFS ಬಹು ಷರತ್ತುಗಳೊಂದಿಗೆ (ಗ್ರಾಹಕ ಹೆಸರು ಮತ್ತು ದಿನಾಂಕ ವ್ಯಾಪ್ತಿ) C ಕಾಲಂನ ಮೊತ್ತ ನೀಡುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) =SUMIFS (C2:C10, A2:A10, \"CustomerName\", B2:B10, \">01/01/2024\", B2:B10, \"<12/31/2024\")\n\nವಿವರಣೆ: SUMIFS ಬಹು ಷರತ್ತುಗಳೊಂದಿಗೆ (ಗ್ರಾಹಕ ಹೆಸರು ಮತ್ತು ದಿನಾಂಕ ವ್ಯಾಪ್ತಿ) C ಕಾಲಂನ ಮೊತ್ತ ನೀಡುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0016",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 91,
@@ -3217,7 +4531,17 @@
     "option_4_kannada": "Go to the \"Reference\" tab, select \"Table of contents\" and choose automatic style",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Go to the \"Reference\" tab, select \"Table of contents\" and choose automatic style\n\nExplanation: References → Table of Contents → Automatic Table builds a TOC from heading styles that can be updated automatically.\n\nOptions 1, 2 and 3 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) Go to the \"Reference\" tab, select \"Table of contents\" and choose automatic style\n\nವಿವರಣೆ: References → Table of Contents → Automatic – ಸ್ವಯಂ ನವೀಕರಿಸುವ ವಿಷಯಸೂಚಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) Go to the \"Reference\" tab, select \"Table of contents\" and choose automatic style\n\nವಿವರಣೆ: References → Table of Contents → Automatic – ಸ್ವಯಂ ನವೀಕರಿಸುವ ವಿಷಯಸೂಚಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0015",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 92,
@@ -3252,7 +4576,17 @@
     "option_4_kannada": "i, ii and iii are true",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) i and iii are true\n\nExplanation: Statements i and iii are true.\n\nStatement ii is false (IF can return text, numbers, logical values or formulas) and iv is false (VLOOKUP is not case-sensitive). Hence 'i and iii are true'.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) i and iii are true\n\nವಿವರಣೆ: ಹೇಳಿಕೆ i ಮತ್ತು iii ಸರಿ.\n\nಹೇಳಿಕೆ ii ತಪ್ಪು (IF ಪಠ್ಯವನ್ನೂ ನೀಡಬಲ್ಲದು), iv ತಪ್ಪು (VLOOKUP ಕೇಸ್-ಸೆನ್ಸಿಟಿವ್ ಅಲ್ಲ)."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) i and iii are true\n\nವಿವರಣೆ: ಹೇಳಿಕೆ i ಮತ್ತು iii ಸರಿ.\n\nಹೇಳಿಕೆ ii ತಪ್ಪು (IF ಪಠ್ಯವನ್ನೂ ನೀಡಬಲ್ಲದು), iv ತಪ್ಪು (VLOOKUP ಕೇಸ್-ಸೆನ್ಸಿಟಿವ್ ಅಲ್ಲ).",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0016",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 93,
@@ -3288,7 +4622,17 @@
     "option_4_kannada": "iii and iv are true",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) i, ii and iii are true\n\nExplanation: Statements i, ii and iii are true.\n\nStatement iv is false: PowerPoint can embed video files directly as well as link to online videos. Hence 'i, ii and iii'.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) i, ii and iii are true\n\nವಿವರಣೆ: ಹೇಳಿಕೆ i, ii, iii ಸರಿ.\n\nಹೇಳಿಕೆ iv ತಪ್ಪು: ಪವರ್‌ಪಾಯಿಂಟ್ ವೀಡಿಯೊಗಳನ್ನು ನೇರವಾಗಿ ಎಂಬೆಡ್ ಮಾಡಬಲ್ಲದು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) i, ii and iii are true\n\nವಿವರಣೆ: ಹೇಳಿಕೆ i, ii, iii ಸರಿ.\n\nಹೇಳಿಕೆ iv ತಪ್ಪು: ಪವರ್‌ಪಾಯಿಂಟ್ ವೀಡಿಯೊಗಳನ್ನು ನೇರವಾಗಿ ಎಂಬೆಡ್ ಮಾಡಬಲ್ಲದು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0017",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 94,
@@ -3322,7 +4666,23 @@
     "option_4_kannada": "a – iv, b – ii, c – i, d – iii",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a – iii, b – i, c – iv, d – ii\n\nExplanation: Excel – data analysis (iii); PowerPoint – presentations (i); Access – databases (iv); Outlook – email (ii).\n\nOptions 1, 2 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iii, b – i, c – iv, d – ii\n\nವಿವರಣೆ: ಎಕ್ಸೆಲ್ (iii), ಪವರ್‌ಪಾಯಿಂಟ್ (i), ಆಕ್ಸೆಸ್ (iv), ಔಟ್‌ಲುಕ್ (ii).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – iii, b – i, c – iv, d – ii\n\nವಿವರಣೆ: ಎಕ್ಸೆಲ್ (iii), ಪವರ್‌ಪಾಯಿಂಟ್ (i), ಆಕ್ಸೆಸ್ (iv), ಔಟ್‌ಲುಕ್ (ii).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0017",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0024",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 95,
@@ -3358,7 +4718,17 @@
     "option_4_kannada": "a – ii, b – i, c – iii, d – iv",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) a – ii, b – i, c – iv, d – iii\n\nExplanation: OneNote – note-taking (ii); Publisher – publications (i); OneDrive – cloud storage (iv); Word – documents (iii).\n\nOptions 1, 2 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – ii, b – i, c – iv, d – iii\n\nವಿವರಣೆ: ಒನ್‌ನೋಟ್ (ii), ಪಬ್ಲಿಷರ್ (i), ಒನ್‌ಡ್ರೈವ್ (iv), ವರ್ಡ್ (iii).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) a – ii, b – i, c – iv, d – iii\n\nವಿವರಣೆ: ಒನ್‌ನೋಟ್ (ii), ಪಬ್ಲಿಷರ್ (i), ಒನ್‌ಡ್ರೈವ್ (iv), ವರ್ಡ್ (iii).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0017",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 96,
@@ -3393,7 +4763,17 @@
     "option_4_kannada": "Change Word",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Change Case\n\nExplanation: Home → Change Case (Shift+F3) switches text between UPPERCASE, lowercase, Sentence case, etc.\n\nOptions 1, 2 and 4 are not Word features.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Change Case\n\nವಿವರಣೆ: Home → Change Case (Shift+F3).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) Change Case\n\nವಿವರಣೆ: Home → Change Case (Shift+F3).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0015",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 97,
@@ -3428,7 +4808,17 @@
     "option_4_kannada": "ii and iv are true",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) ii and iv are true\n\nExplanation: Statements ii and iv are clearly true: page numbers are inserted from the Insert tab, and Find and Replace searches and substitutes text. Statement i is also true by default (the same header/footer repeats unless 'Different first page' or section breaks are used).\n\nStatement iii is false: comments can be edited. The final key accepts options 1, 2 and 4 (any pair from i, ii, iv); option 4 is given here.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ii and iv are true\n\nವಿವರಣೆ: ಹೇಳಿಕೆ ii ಮತ್ತು iv ಸರಿ: Insert ಟ್ಯಾಬ್‌ನಿಂದ ಪುಟ ಸಂಖ್ಯೆ; Find and Replace. ಹೇಳಿಕೆ i ಸಹ ಡೀಫಾಲ್ಟ್‌ನಲ್ಲಿ ಸರಿ.\n\nಹೇಳಿಕೆ iii ತಪ್ಪು: ಕಾಮೆಂಟ್‌ಗಳನ್ನು ಸಂಪಾದಿಸಬಹುದು. ಅಂತಿಮ ಕೀ ಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಎಲ್ಲವನ್ನೂ ಒಪ್ಪುತ್ತದೆ; ಇಲ್ಲಿ ಆಯ್ಕೆ 4 ನೀಡಲಾಗಿದೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ii and iv are true\n\nವಿವರಣೆ: ಹೇಳಿಕೆ ii ಮತ್ತು iv ಸರಿ: Insert ಟ್ಯಾಬ್‌ನಿಂದ ಪುಟ ಸಂಖ್ಯೆ; Find and Replace. ಹೇಳಿಕೆ i ಸಹ ಡೀಫಾಲ್ಟ್‌ನಲ್ಲಿ ಸರಿ.\n\nಹೇಳಿಕೆ iii ತಪ್ಪು: ಕಾಮೆಂಟ್‌ಗಳನ್ನು ಸಂಪಾದಿಸಬಹುದು. ಅಂತಿಮ ಕೀ ಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ಎಲ್ಲವನ್ನೂ ಒಪ್ಪುತ್ತದೆ; ಇಲ್ಲಿ ಆಯ್ಕೆ 4 ನೀಡಲಾಗಿದೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0015",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 98,
@@ -3463,7 +4853,17 @@
     "option_4_kannada": "Apply a slide transition effect to each slide and manually adjust the timing",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Go to transitions tab and set the advance slide option to 20 seconds for each slide\n\nExplanation: In the Transitions tab, tick 'Advance Slide – After' and set 00:20 (and 'Apply To All').\n\nOptions 1, 3 and 4 are incorrect: Rehearse Timings records timings while you rehearse; the slide master does not set timings.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Go to transitions tab and set the advance slide option to 20 seconds for each slide\n\nವಿವರಣೆ: Transitions ಟ್ಯಾಬ್‌ನಲ್ಲಿ 'Advance Slide – After 00:20' ಹೊಂದಿಸುವುದು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Go to transitions tab and set the advance slide option to 20 seconds for each slide\n\nವಿವರಣೆ: Transitions ಟ್ಯಾಬ್‌ನಲ್ಲಿ 'Advance Slide – After 00:20' ಹೊಂದಿಸುವುದು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0017",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 99,
@@ -3498,7 +4898,17 @@
     "option_4_kannada": "Manages data transfer between applications",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Transmits raw bitstream over the physical medium\n\nExplanation: The physical layer transmits raw bits as electrical/optical/radio signals over the medium.\n\nOptions 1, 3 and 4 are incorrect: those are network, data-link/transport and application layer functions.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Transmits raw bitstream over the physical medium\n\nವಿವರಣೆ: ಭೌತಿಕ ಪದರ ಕಚ್ಚಾ ಬಿಟ್‌ಗಳನ್ನು ಮಾಧ್ಯಮದ ಮೂಲಕ ಸಂಕೇತಗಳಾಗಿ ಪ್ರಸರಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) Transmits raw bitstream over the physical medium\n\nವಿವರಣೆ: ಭೌತಿಕ ಪದರ ಕಚ್ಚಾ ಬಿಟ್‌ಗಳನ್ನು ಮಾಧ್ಯಮದ ಮೂಲಕ ಸಂಕೇತಗಳಾಗಿ ಪ್ರಸರಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0021",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 100,
@@ -3534,6 +4944,28 @@
     "option_4_kannada": "To store data for frequently accessed programs",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) To map virtual memory addresses to physical addresses\n\nExplanation: The TLB is a small cache of recent page-table entries that speeds up translation of virtual addresses to physical addresses.\n\nOptions 2, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) To map virtual memory addresses to physical addresses\n\nವಿವರಣೆ: TLB ಇತ್ತೀಚಿನ ಪೇಜ್-ಟೇಬಲ್ ನಮೂದುಗಳ ಕ್ಯಾಶ್ – ವರ್ಚುವಲ್ ವಿಳಾಸವನ್ನು ಭೌತಿಕ ವಿಳಾಸಕ್ಕೆ ವೇಗವಾಗಿ ಹೊಂದಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) To map virtual memory addresses to physical addresses\n\nವಿವರಣೆ: TLB ಇತ್ತೀಚಿನ ಪೇಜ್-ಟೇಬಲ್ ನಮೂದುಗಳ ಕ್ಯಾಶ್ – ವರ್ಚುವಲ್ ವಿಳಾಸವನ್ನು ಭೌತಿಕ ವಿಳಾಸಕ್ಕೆ ವೇಗವಾಗಿ ಹೊಂದಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.cmp.0031",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.cmp.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   }
 ]

@@ -36,7 +36,23 @@
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0040",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0054",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 2,
@@ -75,7 +91,23 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0136",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0412",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 3,
@@ -114,7 +146,17 @@
       "Science, Technology & Defence",
       "Biotechnology, Health & Life Sciences"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0026",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 4,
@@ -153,7 +195,29 @@
       "Art, Culture & Heritage",
       "Performing Arts (Dance, Music, Theatre & Puppetry)"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0069",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0197",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0241",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 5,
@@ -192,7 +256,17 @@
       "International Relations & Global Institutions",
       "India's Foreign Policy & Bilateral Relations"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0021",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 6,
@@ -231,7 +305,23 @@
       "Geography & Earth Systems",
       "Economic & Resource Geography"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0061",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0062",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 7,
@@ -270,7 +360,29 @@
       "History",
       "Medieval India"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0041",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0083",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0239",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 8,
@@ -309,7 +421,23 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0033",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0115",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 9,
@@ -348,7 +476,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0024",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 10,
@@ -387,7 +525,23 @@
       "Geography & Earth Systems",
       "Karnataka Mapping & Spatial Geography"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0075",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0024",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 11,
@@ -426,7 +580,17 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0135",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 12,
@@ -465,7 +629,29 @@
       "Art, Culture & Heritage",
       "Fairs, Festivals, Crafts & UNESCO Heritage"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0045",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0141",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0910",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 13,
@@ -504,7 +690,23 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0025",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 14,
@@ -543,7 +745,23 @@
       "Geography & Earth Systems",
       "Climatology"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0017",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2103",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 15,
@@ -582,7 +800,23 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0134",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0089",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 16,
@@ -621,7 +855,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0015",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 17,
@@ -660,7 +904,17 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0135",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 18,
@@ -699,7 +953,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 19,
@@ -738,7 +1002,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0015",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0014",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 20,
@@ -777,7 +1057,17 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 21,
@@ -816,7 +1106,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0010",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 22,
@@ -855,7 +1155,17 @@
       "Geography & Earth Systems",
       "Indian Mapping & Spatial Geography"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0016",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 23,
@@ -894,7 +1204,23 @@
       "Art, Culture & Heritage",
       "Indian Literature & Languages"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0023",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0048",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 24,
@@ -933,7 +1259,29 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0053",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0146",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 25,
@@ -972,7 +1320,23 @@
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0053",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0061",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 26,
@@ -1011,7 +1375,17 @@
       "Geography & Earth Systems",
       "Karnataka Mapping & Spatial Geography"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0025",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 27,
@@ -1050,7 +1424,17 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0081",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 28,
@@ -1089,7 +1473,23 @@
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0056",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2323",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 29,
@@ -1128,7 +1528,23 @@
       "Science, Technology & Defence",
       "Space Technology & Astronomy"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0031",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.5401",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 30,
@@ -1167,7 +1583,23 @@
       "Art, Culture & Heritage",
       "Martial Arts, Traditional Sports & Indian Calendar Systems"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0007",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1826",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 31,
@@ -1206,7 +1638,23 @@
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0014",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 32,
@@ -1245,7 +1693,29 @@
       "History",
       "Post-Independence India"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0043",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0509",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.4402",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 33,
@@ -1284,7 +1754,17 @@
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0015",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 34,
@@ -1323,7 +1803,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0025",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 35,
@@ -1362,7 +1852,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 36,
@@ -1401,7 +1901,23 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0077",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0207",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 37,
@@ -1440,7 +1956,29 @@
       "International Relations & Global Institutions",
       "Global Institutions, Agreements & Treaties"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0037",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0044",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.7906",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 38,
@@ -1479,7 +2017,17 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0134",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 39,
@@ -1518,7 +2066,23 @@
       "Geography & Earth Systems",
       "Karnataka Mapping & Spatial Geography"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0027",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0225",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 40,
@@ -1557,7 +2121,23 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0026",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0213",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 41,
@@ -1596,7 +2176,29 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0188",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0713",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0712",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 42,
@@ -1635,7 +2237,17 @@
       "Environment, Ecology & Disaster Management",
       "Environmental Pollution, Waste Management & Remediation"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0022",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 43,
@@ -1674,7 +2286,29 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0034",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0714",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 44,
@@ -1713,7 +2347,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 45,
@@ -1752,7 +2396,29 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0077",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0037",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0202",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 46,
@@ -1791,7 +2457,29 @@
       "Indian Polity, Constitution & Governance",
       "Fundamental Rights, DPSP & Fundamental Duties"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0043",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0030",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0029",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 47,
@@ -1830,7 +2518,17 @@
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0059",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 48,
@@ -1869,7 +2567,23 @@
       "History",
       "World History"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0165",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 49,
@@ -1908,7 +2622,29 @@
       "Indian Polity, Constitution & Governance",
       "Indian Judiciary & Judicial System"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0035",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0070",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0022",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 50,
@@ -1947,7 +2683,29 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0196",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0730",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0704",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 51,
@@ -1986,7 +2744,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0019",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 52,
@@ -2025,7 +2793,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0012",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 53,
@@ -2064,7 +2842,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0011",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 54,
@@ -2103,7 +2891,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0005",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 55,
@@ -2142,7 +2940,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0036",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 56,
@@ -2181,7 +2989,23 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0081",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2428",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 57,
@@ -2220,7 +3044,23 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0082",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 58,
@@ -2259,7 +3099,23 @@
       "Geography & Earth Systems",
       "Karnataka Mapping & Spatial Geography"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0026",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0081",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 59,
@@ -2298,7 +3154,17 @@
       "Indian Economy & Development",
       "Economy & Development of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0080",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 60,
@@ -2337,7 +3203,23 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0056",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2323",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 61,
@@ -2376,7 +3258,23 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0191",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0720",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 62,
@@ -2415,7 +3313,23 @@
       "Indian Economy & Development",
       "Infrastructure, Energy & Investment Models"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0064",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0053",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 63,
@@ -2454,7 +3368,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0006",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 64,
@@ -2493,7 +3417,23 @@
       "Science, Technology & Defence",
       "Biotechnology, Health & Life Sciences"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0029",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 65,
@@ -2532,7 +3472,23 @@
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0011",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1901",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 66,
@@ -2571,7 +3527,29 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0129",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0319",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 67,
@@ -2610,7 +3588,23 @@
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0051",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0002",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 68,
@@ -2649,7 +3643,29 @@
       "Geography & Earth Systems",
       "World Mapping & Geopolitical Locations"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0017",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0146",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 69,
@@ -2688,7 +3704,23 @@
       "Art, Culture & Heritage",
       "Indian Literature & Languages"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0036",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0822",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 70,
@@ -2727,7 +3759,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0027",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 71,
@@ -2766,7 +3808,29 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0041",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0181",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0125",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 72,
@@ -2805,7 +3869,29 @@
       "International Relations & Global Institutions",
       "Regional & Multilateral Groupings"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0028",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7601",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 73,
@@ -2844,7 +3930,17 @@
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0031",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 74,
@@ -2883,7 +3979,23 @@
       "Geography & Earth Systems",
       "Indian Mapping & Spatial Geography"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0044",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 75,
@@ -2922,7 +4034,17 @@
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0060",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 76,
@@ -2961,7 +4083,17 @@
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0012",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 77,
@@ -3000,7 +4132,17 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0136",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 78,
@@ -3039,7 +4181,17 @@
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0019",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 79,
@@ -3078,7 +4230,23 @@
       "Indian Economy & Development",
       "Agriculture, Food Management & Subsidies"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0083",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.6205",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 80,
@@ -3117,7 +4285,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 81,
@@ -3156,7 +4334,29 @@
       "Art, Culture & Heritage",
       "Schools of Indian Philosophy"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0040",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0082",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0234",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 82,
@@ -3195,7 +4395,17 @@
       "History",
       "Medieval India"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0091",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 83,
@@ -3234,7 +4444,23 @@
       "History",
       "Modern India"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0116",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0305",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 84,
@@ -3273,7 +4499,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0024",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0025",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 85,
@@ -3312,7 +4554,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0025",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 86,
@@ -3351,7 +4603,23 @@
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0020",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4201",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 87,
@@ -3390,7 +4658,17 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0082",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 88,
@@ -3429,7 +4707,23 @@
       "History",
       "Post-Independence India"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0043",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.4402",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 89,
@@ -3468,7 +4762,23 @@
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0083",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2209",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 90,
@@ -3507,7 +4817,29 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0082",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0194",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0728",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 91,
@@ -3546,7 +4878,23 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0202",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0203",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 92,
@@ -3585,7 +4933,29 @@
       "Science, Technology & Defence",
       "Defence Technology"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0031",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sec.0017",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.1702",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 93,
@@ -3624,7 +4994,17 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 94,
@@ -3663,7 +5043,23 @@
       "History",
       "Medieval India"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0091",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0090",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 95,
@@ -3702,7 +5098,29 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0194",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0728",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 96,
@@ -3741,7 +5159,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0018",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0024",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 97,
@@ -3780,7 +5214,17 @@
       "Science, Technology & Defence",
       "Biotechnology, Health & Life Sciences"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0026",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 98,
@@ -3819,7 +5263,23 @@
       "Geography & Earth Systems",
       "Economic & Resource Geography"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0062",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0063",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 99,
@@ -3858,7 +5318,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0019",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0017",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 100,
@@ -3897,6 +5373,22 @@
       "Science, Technology & Defence",
       "Biotechnology, Health & Life Sciences"
     ],
-    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014"
+    "exam_name": "Karnataka State Reserve Police Constable (KSRP/SRPC) Exam - 2014",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0019",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5213",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   }
 ]

@@ -32,7 +32,17 @@
     "option_4_kannada": "18%",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) 32%\n\nExplanation: 8 : 25 = 8/25 = (8 × 4)/(25 × 4) = 32/100 = 32%.\n\nOptions 1, 3 and 4 are incorrect: 14%, 12% and 18% correspond to 3.5/25, 3/25 and 4.5/25, not 8/25.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 32%\n\nವಿವರಣೆ: 8 : 25 = 8/25 = 32/100 = 32%.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 14%, 12%, 18% ಗಳು 8/25 ಗೆ ಸಮವಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 32%\n\nವಿವರಣೆ: 8 : 25 = 8/25 = 32/100 = 32%.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 14%, 12%, 18% ಗಳು 8/25 ಗೆ ಸಮವಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0008",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 2,
@@ -68,7 +78,17 @@
     "option_4_kannada": "ಈಶಾನ್ಯ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) North-West\n\nExplanation: South-West → East and North-West → South: each direction is rotated 135° anticlockwise (SW 225° → E 90°; NW 315° → S 180°). Rotating East (90°) 135° anticlockwise gives 90° − 135° = −45° = 315°, i.e. North-West.\n\nOptions 2, 3 and 4 are incorrect: South-East would be called North-East, South-West would be called East, and North-East would be called West under the same rotation — none of them is the name for East.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ವಾಯುವ್ಯ\n\nವಿವರಣೆ: ನೈರುತ್ಯ → ಪೂರ್ವ, ವಾಯುವ್ಯ → ದಕ್ಷಿಣ: ಪ್ರತಿ ದಿಕ್ಕು 135° ಅಪ್ರದಕ್ಷಿಣವಾಗಿ ತಿರುಗಿದೆ. ಪೂರ್ವವನ್ನು (90°) 135° ಅಪ್ರದಕ್ಷಿಣವಾಗಿ ತಿರುಗಿಸಿದರೆ 315° = ವಾಯುವ್ಯ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಅದೇ ನಿಯಮದಲ್ಲಿ ಆಗ್ನೇಯ → ಈಶಾನ್ಯ, ನೈರುತ್ಯ → ಪೂರ್ವ, ಈಶಾನ್ಯ → ಪಶ್ಚಿಮ ಎಂದು ಕರೆಯಲ್ಪಡುತ್ತವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ವಾಯುವ್ಯ\n\nವಿವರಣೆ: ನೈರುತ್ಯ → ಪೂರ್ವ, ವಾಯುವ್ಯ → ದಕ್ಷಿಣ: ಪ್ರತಿ ದಿಕ್ಕು 135° ಅಪ್ರದಕ್ಷಿಣವಾಗಿ ತಿರುಗಿದೆ. ಪೂರ್ವವನ್ನು (90°) 135° ಅಪ್ರದಕ್ಷಿಣವಾಗಿ ತಿರುಗಿಸಿದರೆ 315° = ವಾಯುವ್ಯ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಅದೇ ನಿಯಮದಲ್ಲಿ ಆಗ್ನೇಯ → ಈಶಾನ್ಯ, ನೈರುತ್ಯ → ಪೂರ್ವ, ಈಶಾನ್ಯ → ಪಶ್ಚಿಮ ಎಂದು ಕರೆಯಲ್ಪಡುತ್ತವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0006",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 3,
@@ -104,7 +124,17 @@
     "option_4_kannada": "43",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) 23\n\nExplanation: Educated and employed people lie in the common part of the triangle and the large circle: 15 (educated & employed, not rural) + 8 (educated, employed and rural) = 23.\n\nOptions 1, 2 and 4 are incorrect: 35 (= 15 + 20) wrongly adds the educated rural people who are not employed; 25 and 43 do not correspond to the triangle–circle overlap.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) 23\n\nವಿವರಣೆ: ವಿದ್ಯಾವಂತರು ಮತ್ತು ಉದ್ಯೋಗಸ್ಥರು = ತ್ರಿಭುಜ ಮತ್ತು ದೊಡ್ಡ ವೃತ್ತಗಳ ಸಾಮಾನ್ಯ ಭಾಗ = 15 + 8 = 23.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 35 (15 + 20) ಉದ್ಯೋಗವಿಲ್ಲದ ಗ್ರಾಮೀಣ ವಿದ್ಯಾವಂತರನ್ನು ಸೇರಿಸುತ್ತದೆ; 25, 43 ಸಾಮಾನ್ಯ ಭಾಗಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) 23\n\nವಿವರಣೆ: ವಿದ್ಯಾವಂತರು ಮತ್ತು ಉದ್ಯೋಗಸ್ಥರು = ತ್ರಿಭುಜ ಮತ್ತು ದೊಡ್ಡ ವೃತ್ತಗಳ ಸಾಮಾನ್ಯ ಭಾಗ = 15 + 8 = 23.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 35 (15 + 20) ಉದ್ಯೋಗವಿಲ್ಲದ ಗ್ರಾಮೀಣ ವಿದ್ಯಾವಂತರನ್ನು ಸೇರಿಸುತ್ತದೆ; 25, 43 ಸಾಮಾನ್ಯ ಭಾಗಕ್ಕೆ ಹೊಂದುವುದಿಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0015",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 4,
@@ -140,7 +170,17 @@
     "option_4_kannada": "300",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) 350\n\nExplanation: Ways = ⁷C₄ × ⁵C₂ = 35 × 10 = 350.\n\nOptions 2, 3 and 4 are incorrect: they do not equal ⁷C₄ × ⁵C₂.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 350\n\nವಿವರಣೆ: ವಿಧಗಳು = ⁷C₄ × ⁵C₂ = 35 × 10 = 350.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 350\n\nವಿವರಣೆ: ವಿಧಗಳು = ⁷C₄ × ⁵C₂ = 35 × 10 = 350.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0031",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 5,
@@ -176,7 +216,17 @@
     "option_4_kannada": "64/3 ಸೆ.ಮೀ²",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) 64/√3 cm²\n\nExplanation: For an equilateral triangle, h = (√3/2)a ⇒ a = 2h/√3 = 16/√3. Area = ½ × a × h = ½ × (16/√3) × 8 = 64/√3 cm² (≈ 36.95 cm²). Equivalently, Area = h²/√3.\n\nOptions 1, 3 and 4 are incorrect: 60, 65 and 64/3 cm² do not equal h²/√3.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 64/√3 ಸೆ.ಮೀ²\n\nವಿವರಣೆ: h = (√3/2)a ⇒ a = 16/√3. ವಿಸ್ತೀರ್ಣ = ½ × a × h = ½ × (16/√3) × 8 = 64/√3 ಸೆ.ಮೀ² (= h²/√3).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 64/√3 ಸೆ.ಮೀ²\n\nವಿವರಣೆ: h = (√3/2)a ⇒ a = 16/√3. ವಿಸ್ತೀರ್ಣ = ½ × a × h = ½ × (16/√3) × 8 = 64/√3 ಸೆ.ಮೀ² (= h²/√3).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0025",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 6,
@@ -211,7 +261,17 @@
     "option_4_kannada": "ಗಂಟೆಗೆ 21 ಕಿ.ಮೀ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) 42 kmph\n\nExplanation: For equal distances, average speed = 2xy/(x + y) = (2 × 70 × 30)/(70 + 30) = 4200/100 = 42 km/h.\n\nOptions 2, 3 and 4 are incorrect: 210 and 420 are products (not averages) and 21 is half the correct value.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಗಂಟೆಗೆ 42 ಕಿ.ಮೀ\n\nವಿವರಣೆ: ಸಮಾನ ದೂರಕ್ಕೆ ಸರಾಸರಿ ವೇಗ = 2xy/(x + y) = (2 × 70 × 30)/100 = 42 ಕಿ.ಮೀ/ಗಂಟೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಗಂಟೆಗೆ 42 ಕಿ.ಮೀ\n\nವಿವರಣೆ: ಸಮಾನ ದೂರಕ್ಕೆ ಸರಾಸರಿ ವೇಗ = 2xy/(x + y) = (2 × 70 × 30)/100 = 42 ಕಿ.ಮೀ/ಗಂಟೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0014",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 7,
@@ -246,7 +306,17 @@
     "option_4_kannada": "R",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) T\n\nExplanation: The 6th letter from the left is F. The 14th letter to its right is at position 6 + 14 = 20, i.e. T.\n\nOptions 1, 2 and 4 are incorrect: P (16), W (23) and R (18) are not at position 20.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) T\n\nವಿವರಣೆ: ಎಡದಿಂದ 6ನೇ ಅಕ್ಷರ F. ಅದರ ಬಲಕ್ಕೆ 14ನೇ ಅಕ್ಷರ = 6 + 14 = 20ನೇ ಅಕ್ಷರ T.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: P (16), W (23), R (18)."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) T\n\nವಿವರಣೆ: ಎಡದಿಂದ 6ನೇ ಅಕ್ಷರ F. ಅದರ ಬಲಕ್ಕೆ 14ನೇ ಅಕ್ಷರ = 6 + 14 = 20ನೇ ಅಕ್ಷರ T.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: P (16), W (23), R (18).",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0007",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 8,
@@ -282,7 +352,17 @@
     "option_4_kannada": "ADH",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) PRU\n\nExplanation: Letter positions: KNR = 11, 14, 18 (gaps +3, +4); CFJ = 3, 6, 10 (+3, +4); ADH = 1, 4, 8 (+3, +4). PRU = 16, 18, 21 has gaps +2, +3, so it is the odd one.\n\nOptions 1, 3 and 4 are incorrect: KNR, CFJ and ADH all follow the +3, +4 pattern.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) PRU\n\nವಿವರಣೆ: KNR = 11, 14, 18 (+3, +4); CFJ = 3, 6, 10 (+3, +4); ADH = 1, 4, 8 (+3, +4). PRU = 16, 18, 21 (+2, +3) – ಇದು ಗುಂಪಿಗೆ ಸೇರದು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಅವು +3, +4 ನಿಯಮ ಪಾಲಿಸುತ್ತವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) PRU\n\nವಿವರಣೆ: KNR = 11, 14, 18 (+3, +4); CFJ = 3, 6, 10 (+3, +4); ADH = 1, 4, 8 (+3, +4). PRU = 16, 18, 21 (+2, +3) – ಇದು ಗುಂಪಿಗೆ ಸೇರದು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಅವು +3, +4 ನಿಯಮ ಪಾಲಿಸುತ್ತವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0003",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 9,
@@ -317,7 +397,17 @@
     "option_4_kannada": "60 ಮೀಟರ್‌ಗಳು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) 90 meters\n\nExplanation: Work ∝ men × days. 25 × 10 = 250 man-days build 100 m, so 45 × 5 = 225 man-days build 100 × 225/250 = 90 m.\n\nOptions 1, 2 and 4 are incorrect: they do not follow the man-days proportion.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) 90 ಮೀಟರ್‌ಗಳು\n\nವಿವರಣೆ: 25 × 10 = 250 ಮಾನವ-ದಿನಗಳಲ್ಲಿ 100 ಮೀ.; 45 × 5 = 225 ಮಾನವ-ದಿನಗಳಲ್ಲಿ 100 × 225/250 = 90 ಮೀ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) 90 ಮೀಟರ್‌ಗಳು\n\nವಿವರಣೆ: 25 × 10 = 250 ಮಾನವ-ದಿನಗಳಲ್ಲಿ 100 ಮೀ.; 45 × 5 = 225 ಮಾನವ-ದಿನಗಳಲ್ಲಿ 100 × 225/250 = 90 ಮೀ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0013",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 10,
@@ -352,7 +442,23 @@
     "option_4_kannada": "ಮಣ್ಣಿನ ಉತ್ಪನ್ನಗಳು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Structural clay products\n\nExplanation: Traditional clay-based ceramics are classified as structural clay products (building bricks, roofing tiles, sewer pipes) and white wares. Bricks, tiles and sewage pipes are structural clay products, valued for structural integrity rather than appearance.\n\nOptions 1, 2 and 4 are incorrect: refractories are heat-resistant materials (furnace linings); white wares are porcelain, china, sanitary ware; 'clay products' is the broad group, not the specific category.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ರಚನಾತ್ಮಕ ಮಣ್ಣಿನ ಉತ್ಪನ್ನಗಳು\n\nವಿವರಣೆ: ಇಟ್ಟಿಗೆ, ಹೆಂಚು, ಒಳಚರಂಡಿ ಕೊಳವೆಗಳು ರಚನಾತ್ಮಕ ಮಣ್ಣಿನ ಉತ್ಪನ್ನಗಳು (structural clay products) – ಇವು ರಚನಾತ್ಮಕ ಬಲಕ್ಕಾಗಿ ಬಳಸಲ್ಪಡುತ್ತವೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ವಕ್ರೀಭವನಕಾರಕಗಳು ಉಷ್ಣ ನಿರೋಧಕ (ಕುಲುಮೆ ಲೈನಿಂಗ್); ಬಿಳಿ ಪಾತ್ರೆಗಳು ಪಿಂಗಾಣಿ, ನೈರ್ಮಲ್ಯ ಸಾಮಗ್ರಿ; 'ಮಣ್ಣಿನ ಉತ್ಪನ್ನಗಳು' ವಿಶಾಲ ಗುಂಪು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ರಚನಾತ್ಮಕ ಮಣ್ಣಿನ ಉತ್ಪನ್ನಗಳು\n\nವಿವರಣೆ: ಇಟ್ಟಿಗೆ, ಹೆಂಚು, ಒಳಚರಂಡಿ ಕೊಳವೆಗಳು ರಚನಾತ್ಮಕ ಮಣ್ಣಿನ ಉತ್ಪನ್ನಗಳು (structural clay products) – ಇವು ರಚನಾತ್ಮಕ ಬಲಕ್ಕಾಗಿ ಬಳಸಲ್ಪಡುತ್ತವೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ವಕ್ರೀಭವನಕಾರಕಗಳು ಉಷ್ಣ ನಿರೋಧಕ (ಕುಲುಮೆ ಲೈನಿಂಗ್); ಬಿಳಿ ಪಾತ್ರೆಗಳು ಪಿಂಗಾಣಿ, ನೈರ್ಮಲ್ಯ ಸಾಮಗ್ರಿ; 'ಮಣ್ಣಿನ ಉತ್ಪನ್ನಗಳು' ವಿಶಾಲ ಗುಂಪು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 11,
@@ -387,7 +493,17 @@
     "option_4_kannada": "ಹೇಳಿಕೆ I ಮತ್ತು ಹೇಳಿಕೆ II ಎರಡೂ ಸರಿಯಾಗಿವೆ.",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Both Statement – I and Statement – II are correct.\n\nExplanation: Statement I is correct: gas molecules are far apart with large empty spaces, so gases are highly compressible. Statement II is correct: gas molecules move randomly in all directions and collide with the container walls, so a gas exerts equal pressure in all directions.\n\nOptions 1, 2 and 3 are incorrect because both statements are true.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೇಳಿಕೆ I ಮತ್ತು ಹೇಳಿಕೆ II ಎರಡೂ ಸರಿಯಾಗಿವೆ.\n\nವಿವರಣೆ: ಹೇಳಿಕೆ I ಸರಿಯಾಗಿದೆ: ಅನಿಲ ಅಣುಗಳ ನಡುವೆ ಹೆಚ್ಚು ಖಾಲಿ ಜಾಗವಿರುವುದರಿಂದ ಅವು ಹೆಚ್ಚು ಸಂಕುಚಿತಗೊಳ್ಳುತ್ತವೆ. ಹೇಳಿಕೆ II ಸರಿಯಾಗಿದೆ: ಅಣುಗಳ ಯಾದೃಚ್ಛಿಕ ಚಲನೆಯಿಂದ ಎಲ್ಲಾ ದಿಕ್ಕುಗಳಲ್ಲಿ ಸಮ ಒತ್ತಡ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೇಳಿಕೆ I ಮತ್ತು ಹೇಳಿಕೆ II ಎರಡೂ ಸರಿಯಾಗಿವೆ.\n\nವಿವರಣೆ: ಹೇಳಿಕೆ I ಸರಿಯಾಗಿದೆ: ಅನಿಲ ಅಣುಗಳ ನಡುವೆ ಹೆಚ್ಚು ಖಾಲಿ ಜಾಗವಿರುವುದರಿಂದ ಅವು ಹೆಚ್ಚು ಸಂಕುಚಿತಗೊಳ್ಳುತ್ತವೆ. ಹೇಳಿಕೆ II ಸರಿಯಾಗಿದೆ: ಅಣುಗಳ ಯಾದೃಚ್ಛಿಕ ಚಲನೆಯಿಂದ ಎಲ್ಲಾ ದಿಕ್ಕುಗಳಲ್ಲಿ ಸಮ ಒತ್ತಡ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 12,
@@ -422,7 +538,17 @@
     "option_4_kannada": "a ಮಾತ್ರ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a only\n\nExplanation: Adrenaline (epinephrine) and ephedrine are sympathomimetic agents: they stimulate adrenergic receptors, increase heart rate and constrict blood vessels, and are used clinically to raise blood pressure (e.g. in shock or hypotension during anaesthesia). So only pair (a) is correct.\n\nOptions 1, 2 and 3 are incorrect: endorphins are endogenous opioids that relieve pain and do not raise blood pressure, and insulin regulates blood glucose, so pairs (b), (c) and (d) are wrong.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a ಮಾತ್ರ\n\nವಿವರಣೆ: ಅಡ್ರಿನಾಲಿನ್ ಮತ್ತು ಎಫೆಡ್ರಿನ್ ಸಿಂಪಥೋಮಿಮೆಟಿಕ್ ಔಷಧಗಳು – ಹೃದಯ ಬಡಿತ ಹೆಚ್ಚಿಸಿ ರಕ್ತನಾಳ ಸಂಕುಚಿಸಿ ರಕ್ತದೊತ್ತಡ ಹೆಚ್ಚಿಸುತ್ತವೆ. ಆದ್ದರಿಂದ (a) ಮಾತ್ರ ಸರಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ಎಂಡಾರ್ಫಿನ್‌ಗಳು ನೋವು ನಿವಾರಕ ಅಂತರ್ಜನ್ಯ ಓಪಿಯಾಯ್ಡ್‌ಗಳು; ಇನ್ಸುಲಿನ್ ರಕ್ತದ ಗ್ಲೂಕೋಸ್ ನಿಯಂತ್ರಿಸುತ್ತದೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a ಮಾತ್ರ\n\nವಿವರಣೆ: ಅಡ್ರಿನಾಲಿನ್ ಮತ್ತು ಎಫೆಡ್ರಿನ್ ಸಿಂಪಥೋಮಿಮೆಟಿಕ್ ಔಷಧಗಳು – ಹೃದಯ ಬಡಿತ ಹೆಚ್ಚಿಸಿ ರಕ್ತನಾಳ ಸಂಕುಚಿಸಿ ರಕ್ತದೊತ್ತಡ ಹೆಚ್ಚಿಸುತ್ತವೆ. ಆದ್ದರಿಂದ (a) ಮಾತ್ರ ಸರಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ಎಂಡಾರ್ಫಿನ್‌ಗಳು ನೋವು ನಿವಾರಕ ಅಂತರ್ಜನ್ಯ ಓಪಿಯಾಯ್ಡ್‌ಗಳು; ಇನ್ಸುಲಿನ್ ರಕ್ತದ ಗ್ಲೂಕೋಸ್ ನಿಯಂತ್ರಿಸುತ್ತದೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0024",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 13,
@@ -456,7 +582,17 @@
     "option_4_kannada": "ಏಕಸ್ಪರ್ಶ ವಿಧಾನ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Electromagnetic method\n\nExplanation: Passing current through a coil wound on a soft-iron core produces an electromagnet. Its strength can be made very large by increasing current and turns, and it is temporary — the magnetism disappears when the current is switched off.\n\nOptions 1, 2 and 4 are incorrect: single/double touch (stroking) methods and hammering in the Earth's field give only weak magnets, and stroking is used to make permanent magnets.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ವಿದ್ಯುತ್ಕಾಂತೀಯ ವಿಧಾನ\n\nವಿವರಣೆ: ಮೃದು ಕಬ್ಬಿಣದ ತಿರುಳಿನ ಮೇಲೆ ಸುತ್ತಿದ ಸುರುಳಿಯಲ್ಲಿ ವಿದ್ಯುತ್ ಹರಿಸಿದಾಗ ಪ್ರಬಲ ವಿದ್ಯುತ್ಕಾಂತ ಉಂಟಾಗುತ್ತದೆ; ವಿದ್ಯುತ್ ನಿಲ್ಲಿಸಿದಾಗ ಕಾಂತತ್ವ ಮಾಯವಾಗುತ್ತದೆ (ತಾತ್ಕಾಲಿಕ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಸ್ಪರ್ಶ ವಿಧಾನಗಳು ಮತ್ತು ಸುತ್ತಿಗೆಯಿಂದ ಹೊಡೆಯುವುದು ದುರ್ಬಲ ಕಾಂತಗಳನ್ನು ನೀಡುತ್ತವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ವಿದ್ಯುತ್ಕಾಂತೀಯ ವಿಧಾನ\n\nವಿವರಣೆ: ಮೃದು ಕಬ್ಬಿಣದ ತಿರುಳಿನ ಮೇಲೆ ಸುತ್ತಿದ ಸುರುಳಿಯಲ್ಲಿ ವಿದ್ಯುತ್ ಹರಿಸಿದಾಗ ಪ್ರಬಲ ವಿದ್ಯುತ್ಕಾಂತ ಉಂಟಾಗುತ್ತದೆ; ವಿದ್ಯುತ್ ನಿಲ್ಲಿಸಿದಾಗ ಕಾಂತತ್ವ ಮಾಯವಾಗುತ್ತದೆ (ತಾತ್ಕಾಲಿಕ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಸ್ಪರ್ಶ ವಿಧಾನಗಳು ಮತ್ತು ಸುತ್ತಿಗೆಯಿಂದ ಹೊಡೆಯುವುದು ದುರ್ಬಲ ಕಾಂತಗಳನ್ನು ನೀಡುತ್ತವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 14,
@@ -491,7 +627,17 @@
     "option_4_kannada": "ಜವ/ವೇಗ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Frequency\n\nExplanation: Frequency is set by the source and does not change when a wave passes from one medium to another.\n\nOptions 2, 3 and 4 are incorrect: speed changes with the medium, so wavelength (λ = v/f) changes too, and amplitude changes because of partial reflection and absorption at the boundary.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಆವೃತ್ತಿ\n\nವಿವರಣೆ: ಆವೃತ್ತಿಯು ಮೂಲದಿಂದ ನಿರ್ಧರಿತವಾಗಿದ್ದು ಮಾಧ್ಯಮ ಬದಲಾದರೂ ಬದಲಾಗುವುದಿಲ್ಲ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ವೇಗ ಮಾಧ್ಯಮದ ಮೇಲೆ ಅವಲಂಬಿತ, ಆದ್ದರಿಂದ ತರಂಗದೂರ (λ = v/f) ಬದಲಾಗುತ್ತದೆ; ಪಾರವೂ ಬದಲಾಗುತ್ತದೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಆವೃತ್ತಿ\n\nವಿವರಣೆ: ಆವೃತ್ತಿಯು ಮೂಲದಿಂದ ನಿರ್ಧರಿತವಾಗಿದ್ದು ಮಾಧ್ಯಮ ಬದಲಾದರೂ ಬದಲಾಗುವುದಿಲ್ಲ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ವೇಗ ಮಾಧ್ಯಮದ ಮೇಲೆ ಅವಲಂಬಿತ, ಆದ್ದರಿಂದ ತರಂಗದೂರ (λ = v/f) ಬದಲಾಗುತ್ತದೆ; ಪಾರವೂ ಬದಲಾಗುತ್ತದೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 15,
@@ -526,7 +672,23 @@
     "option_4_kannada": "ಕಾಸ್ಮಿಕ್ ಕಿರಣಗಳು",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Radiowaves\n\nExplanation: In the electromagnetic spectrum, radio waves have the longest wavelength and hence the lowest frequency.\n\nOptions 1, 3 and 4 are incorrect: microwaves have a higher frequency than radio waves, and X-rays and cosmic (gamma) rays are at the high-frequency end.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ರೇಡಿಯೋ ತರಂಗಗಳು\n\nವಿವರಣೆ: ವಿದ್ಯುತ್ಕಾಂತೀಯ ರೋಹಿತದಲ್ಲಿ ರೇಡಿಯೋ ತರಂಗಗಳು ಅತಿ ಉದ್ದ ತರಂಗದೂರ ಮತ್ತು ಕನಿಷ್ಠ ಆವರ್ತನ ಹೊಂದಿವೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಮೈಕ್ರೋವೇವ್‌ಗಳ ಆವರ್ತನ ಹೆಚ್ಚು; ಕ್ಷ-ಕಿರಣ, ಕಾಸ್ಮಿಕ್ ಕಿರಣಗಳು ಅತಿ ಹೆಚ್ಚು ಆವರ್ತನದವು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ರೇಡಿಯೋ ತರಂಗಗಳು\n\nವಿವರಣೆ: ವಿದ್ಯುತ್ಕಾಂತೀಯ ರೋಹಿತದಲ್ಲಿ ರೇಡಿಯೋ ತರಂಗಗಳು ಅತಿ ಉದ್ದ ತರಂಗದೂರ ಮತ್ತು ಕನಿಷ್ಠ ಆವರ್ತನ ಹೊಂದಿವೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಮೈಕ್ರೋವೇವ್‌ಗಳ ಆವರ್ತನ ಹೆಚ್ಚು; ಕ್ಷ-ಕಿರಣ, ಕಾಸ್ಮಿಕ್ ಕಿರಣಗಳು ಅತಿ ಹೆಚ್ಚು ಆವರ್ತನದವು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 16,
@@ -561,7 +723,17 @@
     "option_4_kannada": "H₂O ನಲ್ಲಿ ಅಣ್ವಾಂತರಿಕ ಹೈಡ್ರೋಜನ್ ಬಂಧವಿದೆ.",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) the presence of intermolecular hydrogen bonding in H₂O.\n\nExplanation: Oxygen is small and highly electronegative, so H₂O molecules are linked to one another by strong intermolecular hydrogen bonds. This raises the boiling point to 100 °C, and water is a liquid at room temperature.\n\nOptions 2, 3 and 4 are incorrect: sulphur is larger and less electronegative, so H₂S forms no effective hydrogen bonds (b.p. about −60 °C); intramolecular hydrogen bonding does not occur in either molecule.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) H₂O ನಲ್ಲಿ ಅಂತರಾಣ್ವಿಕ ಹೈಡ್ರೋಜನ್ ಬಂಧವಿದೆ.\n\nವಿವರಣೆ: ಆಮ್ಲಜನಕ ಹೆಚ್ಚು ವಿದ್ಯುದೃಣಾತ್ಮಕವಾಗಿರುವುದರಿಂದ H₂O ಅಣುಗಳ ನಡುವೆ ಬಲವಾದ ಅಂತರಾಣ್ವಿಕ ಹೈಡ್ರೋಜನ್ ಬಂಧಗಳು ಇವೆ; ಆದ್ದರಿಂದ ಕುದಿಬಿಂದು 100 °C, ನೀರು ದ್ರವ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಗಂಧಕದ ವಿದ್ಯುದೃಣಾತ್ಮಕತೆ ಕಡಿಮೆ, H₂S ನಲ್ಲಿ ಹೈಡ್ರೋಜನ್ ಬಂಧವಿಲ್ಲ; ಎರಡರಲ್ಲೂ ಅಣ್ವಾಂತರಿಕ ಹೈಡ್ರೋಜನ್ ಬಂಧವಿಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) H₂O ನಲ್ಲಿ ಅಂತರಾಣ್ವಿಕ ಹೈಡ್ರೋಜನ್ ಬಂಧವಿದೆ.\n\nವಿವರಣೆ: ಆಮ್ಲಜನಕ ಹೆಚ್ಚು ವಿದ್ಯುದೃಣಾತ್ಮಕವಾಗಿರುವುದರಿಂದ H₂O ಅಣುಗಳ ನಡುವೆ ಬಲವಾದ ಅಂತರಾಣ್ವಿಕ ಹೈಡ್ರೋಜನ್ ಬಂಧಗಳು ಇವೆ; ಆದ್ದರಿಂದ ಕುದಿಬಿಂದು 100 °C, ನೀರು ದ್ರವ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಗಂಧಕದ ವಿದ್ಯುದೃಣಾತ್ಮಕತೆ ಕಡಿಮೆ, H₂S ನಲ್ಲಿ ಹೈಡ್ರೋಜನ್ ಬಂಧವಿಲ್ಲ; ಎರಡರಲ್ಲೂ ಅಣ್ವಾಂತರಿಕ ಹೈಡ್ರೋಜನ್ ಬಂಧವಿಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 17,
@@ -596,7 +768,17 @@
     "option_4_kannada": "ಪ್ರತಿಫಲನ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Total internal reflection\n\nExplanation: Light enters the glass core and strikes the core–cladding boundary at an angle greater than the critical angle (the core has a higher refractive index). It is therefore totally internally reflected again and again and travels along the fibre with very little loss.\n\nOptions 1, 3 and 4 are incorrect: refraction, dispersion and ordinary (partial) reflection are not the working principle; dispersion is in fact a limitation of optical fibres.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಪೂರ್ಣಾಂತರಿಕ ಪ್ರತಿಫಲನ\n\nವಿವರಣೆ: ಹೆಚ್ಚು ವಕ್ರೀಭವನ ಸೂಚ್ಯಂಕದ ತಿರುಳಿನಲ್ಲಿ ಬೆಳಕು ಕ್ರಾಂತಿಕೋನಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಕೋನದಲ್ಲಿ ಗಡಿಗೆ ಬಡಿದು ಪುನಃ ಪುನಃ ಪೂರ್ಣಾಂತರಿಕ ಪ್ರತಿಫಲನಗೊಂಡು ಮುಂದೆ ಸಾಗುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ವಕ್ರೀಭವನ, ವರ್ಣ ವಿಭಜನೆ, ಸಾಮಾನ್ಯ ಪ್ರತಿಫಲನ ಇದರ ಕಾರ್ಯತತ್ವವಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಪೂರ್ಣಾಂತರಿಕ ಪ್ರತಿಫಲನ\n\nವಿವರಣೆ: ಹೆಚ್ಚು ವಕ್ರೀಭವನ ಸೂಚ್ಯಂಕದ ತಿರುಳಿನಲ್ಲಿ ಬೆಳಕು ಕ್ರಾಂತಿಕೋನಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಕೋನದಲ್ಲಿ ಗಡಿಗೆ ಬಡಿದು ಪುನಃ ಪುನಃ ಪೂರ್ಣಾಂತರಿಕ ಪ್ರತಿಫಲನಗೊಂಡು ಮುಂದೆ ಸಾಗುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ವಕ್ರೀಭವನ, ವರ್ಣ ವಿಭಜನೆ, ಸಾಮಾನ್ಯ ಪ್ರತಿಫಲನ ಇದರ ಕಾರ್ಯತತ್ವವಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 18,
@@ -631,7 +813,17 @@
     "option_4_kannada": "ಕೆಂಪು, ಕಿತ್ತಳೆ, ಹಳದಿ, ಹಸಿರು, ನೀಲಿ, ಇಂಡಿಗೋ, ನೇರಳೆ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Violet, indigo, blue, green, yellow, orange, red\n\nExplanation: A prism bends light towards its base. Violet has the shortest wavelength and the highest refractive index, so it deviates most and lies nearest the base; red deviates least and lies farthest from the base. From the base upward the order is violet, indigo, blue, green, yellow, orange, red (VIBGYOR).\n\nOptions 1, 3 and 4 are incorrect: option 4 is the order from the top (apex side), not from the base; options 1 and 3 jumble the spectral order.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ನೇರಳೆ, ಇಂಡಿಗೋ, ನೀಲಿ, ಹಸಿರು, ಹಳದಿ, ಕಿತ್ತಳೆ, ಕೆಂಪು\n\nವಿವರಣೆ: ಪಟ್ಟಕವು ಬೆಳಕನ್ನು ತಳದ ಕಡೆಗೆ ಬಾಗಿಸುತ್ತದೆ. ನೇರಳೆ ಬಣ್ಣ ಅತಿ ಹೆಚ್ಚು ವಿಚಲನಗೊಂಡು ತಳದ ಸಮೀಪ, ಕೆಂಪು ಕಡಿಮೆ ವಿಚಲನಗೊಂಡು ಮೇಲ್ಭಾಗದಲ್ಲಿರುತ್ತದೆ. ತಳದಿಂದ: ನೇರಳೆ, ಇಂಡಿಗೋ, ನೀಲಿ, ಹಸಿರು, ಹಳದಿ, ಕಿತ್ತಳೆ, ಕೆಂಪು (VIBGYOR).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಆಯ್ಕೆ 4 ಮೇಲ್ಭಾಗದಿಂದ ಇರುವ ಕ್ರಮ; 1 ಮತ್ತು 3 ಕ್ರಮ ತಪ್ಪಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ನೇರಳೆ, ಇಂಡಿಗೋ, ನೀಲಿ, ಹಸಿರು, ಹಳದಿ, ಕಿತ್ತಳೆ, ಕೆಂಪು\n\nವಿವರಣೆ: ಪಟ್ಟಕವು ಬೆಳಕನ್ನು ತಳದ ಕಡೆಗೆ ಬಾಗಿಸುತ್ತದೆ. ನೇರಳೆ ಬಣ್ಣ ಅತಿ ಹೆಚ್ಚು ವಿಚಲನಗೊಂಡು ತಳದ ಸಮೀಪ, ಕೆಂಪು ಕಡಿಮೆ ವಿಚಲನಗೊಂಡು ಮೇಲ್ಭಾಗದಲ್ಲಿರುತ್ತದೆ. ತಳದಿಂದ: ನೇರಳೆ, ಇಂಡಿಗೋ, ನೀಲಿ, ಹಸಿರು, ಹಳದಿ, ಕಿತ್ತಳೆ, ಕೆಂಪು (VIBGYOR).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಆಯ್ಕೆ 4 ಮೇಲ್ಭಾಗದಿಂದ ಇರುವ ಕ್ರಮ; 1 ಮತ್ತು 3 ಕ್ರಮ ತಪ್ಪಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 19,
@@ -666,7 +858,17 @@
     "option_4_kannada": "ಎಂಫೈಸಿಮಾ, ಕ್ಯಾನ್ಸರ್, ಮುಕುಟಾಭಿಧಮನಿ ಹೃದಯ ರೋಗಗಳು",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Emphysema, Cancer, Coronary heart disease\n\nExplanation: Tobacco smoke damages the alveoli (emphysema), contains carcinogens that cause lung, mouth and throat cancer, and nicotine and carbon monoxide damage blood vessels, leading to coronary heart disease.\n\nOptions 1, 2 and 3 are incorrect: anaemia (usually due to iron deficiency) and nephritis (kidney inflammation) are not the characteristic smoking-related diseases.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಎಂಫೈಸಿಮಾ, ಕ್ಯಾನ್ಸರ್, ಮುಕುಟಾಭಿಧಮನಿ ಹೃದಯ ರೋಗಗಳು\n\nವಿವರಣೆ: ಧೂಮಪಾನದಿಂದ ವಾಯುಕೋಶಗಳ ಹಾನಿ (ಎಂಫೈಸಿಮಾ), ಕ್ಯಾನ್ಸರ್ ಜನಕಗಳಿಂದ ಶ್ವಾಸಕೋಶ/ಬಾಯಿ ಕ್ಯಾನ್ಸರ್, ನಿಕೋಟಿನ್ ಮತ್ತು CO ಯಿಂದ ಮುಕುಟಾಭಿಧಮನಿ ಹೃದಯ ರೋಗ ಉಂಟಾಗುತ್ತವೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ರಕ್ತಹೀನತೆ ಮತ್ತು ನೆಫ್ರೈಟಿಸ್ ಧೂಮಪಾನದ ವಿಶಿಷ್ಟ ರೋಗಗಳಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಎಂಫೈಸಿಮಾ, ಕ್ಯಾನ್ಸರ್, ಮುಕುಟಾಭಿಧಮನಿ ಹೃದಯ ರೋಗಗಳು\n\nವಿವರಣೆ: ಧೂಮಪಾನದಿಂದ ವಾಯುಕೋಶಗಳ ಹಾನಿ (ಎಂಫೈಸಿಮಾ), ಕ್ಯಾನ್ಸರ್ ಜನಕಗಳಿಂದ ಶ್ವಾಸಕೋಶ/ಬಾಯಿ ಕ್ಯಾನ್ಸರ್, ನಿಕೋಟಿನ್ ಮತ್ತು CO ಯಿಂದ ಮುಕುಟಾಭಿಧಮನಿ ಹೃದಯ ರೋಗ ಉಂಟಾಗುತ್ತವೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ರಕ್ತಹೀನತೆ ಮತ್ತು ನೆಫ್ರೈಟಿಸ್ ಧೂಮಪಾನದ ವಿಶಿಷ್ಟ ರೋಗಗಳಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0026",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 20,
@@ -701,7 +903,17 @@
     "option_4_kannada": "ಪೆಟ್ರೋಲ್ ಉಷ್ಣವನ್ನು ಅಂಗೈಗೆ ಬಿಡುಗಡೆಗೊಳಿಸುವುದರಿಂದ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Petrol absorbing heat from the palm.\n\nExplanation: Petrol is volatile and evaporates quickly. The latent heat of vaporisation needed for evaporation is absorbed from the palm, so the palm loses heat and feels cool.\n\nOptions 2, 3 and 4 are incorrect: the cooling is caused by heat being taken from the palm during evaporation, not by the petrol's own temperature or by petrol giving heat to the palm.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಪೆಟ್ರೋಲ್ ಅಂಗೈಯಿಂದ ಉಷ್ಣವನ್ನು ಹೀರಿಕೊಳ್ಳುವುದರಿಂದ\n\nವಿವರಣೆ: ಪೆಟ್ರೋಲ್ ಬಾಷ್ಪಶೀಲ; ಆವಿಯಾಗಲು ಬೇಕಾದ ಗುಪ್ತೋಷ್ಣವನ್ನು ಅಂಗೈಯಿಂದ ಹೀರಿಕೊಳ್ಳುತ್ತದೆ, ಆದ್ದರಿಂದ ಅಂಗೈ ತಣ್ಣಗಾಗುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಪೆಟ್ರೋಲ್ ಅಂಗೈಯಿಂದ ಉಷ್ಣವನ್ನು ಹೀರಿಕೊಳ್ಳುವುದರಿಂದ\n\nವಿವರಣೆ: ಪೆಟ್ರೋಲ್ ಬಾಷ್ಪಶೀಲ; ಆವಿಯಾಗಲು ಬೇಕಾದ ಗುಪ್ತೋಷ್ಣವನ್ನು ಅಂಗೈಯಿಂದ ಹೀರಿಕೊಳ್ಳುತ್ತದೆ, ಆದ್ದರಿಂದ ಅಂಗೈ ತಣ್ಣಗಾಗುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 21,
@@ -736,7 +948,17 @@
     "option_4_kannada": "ಹೇಳಿಕೆ I ಸರಿಯಾಗಿದೆ ಮತ್ತು ಹೇಳಿಕೆ II ತಪ್ಪಾಗಿದೆ.",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Both Statement – I and Statement – II are correct.\n\nExplanation: Statement I is correct: heat flows spontaneously from a hotter body to a colder one until thermal equilibrium is reached. Statement II is correct: in liquids (and gases) heat is transferred mainly by convection — warmer, less dense fluid rises and cooler fluid sinks, setting up convection currents.\n\nOptions 1, 2 and 4 are incorrect because both statements are true.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ I ಮತ್ತು ಹೇಳಿಕೆ II ಎರಡೂ ಸರಿಯಾಗಿವೆ.\n\nವಿವರಣೆ: ಹೇಳಿಕೆ I ಸರಿಯಾಗಿದೆ: ಉಷ್ಣವು ಹೆಚ್ಚು ತಾಪದ ವಸ್ತುವಿನಿಂದ ಕಡಿಮೆ ತಾಪದ ವಸ್ತುವಿಗೆ ಹರಿಯುತ್ತದೆ. ಹೇಳಿಕೆ II ಸರಿಯಾಗಿದೆ: ದ್ರವಗಳಲ್ಲಿ ಸಂವಹನ ಪ್ರವಾಹಗಳ ಮೂಲಕ ಉಷ್ಣ ವರ್ಗಾವಣೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೇಳಿಕೆ I ಮತ್ತು ಹೇಳಿಕೆ II ಎರಡೂ ಸರಿಯಾಗಿವೆ.\n\nವಿವರಣೆ: ಹೇಳಿಕೆ I ಸರಿಯಾಗಿದೆ: ಉಷ್ಣವು ಹೆಚ್ಚು ತಾಪದ ವಸ್ತುವಿನಿಂದ ಕಡಿಮೆ ತಾಪದ ವಸ್ತುವಿಗೆ ಹರಿಯುತ್ತದೆ. ಹೇಳಿಕೆ II ಸರಿಯಾಗಿದೆ: ದ್ರವಗಳಲ್ಲಿ ಸಂವಹನ ಪ್ರವಾಹಗಳ ಮೂಲಕ ಉಷ್ಣ ವರ್ಗಾವಣೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 22,
@@ -771,7 +993,23 @@
     "option_4_kannada": "ಡ್ರೊಸೋಫಿಲಾ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Drosophila\n\nExplanation: Polytene (giant) chromosomes, formed by repeated DNA replication without cell division, are found in the salivary glands of Drosophila (fruit fly) larvae. They were discovered by E. G. Balbiani (1881).\n\nOptions 1, 2 and 3 are incorrect: Amoeba, Euglena and Chlorella are unicellular organisms without giant chromosomes.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಡ್ರೊಸೋಫಿಲಾ\n\nವಿವರಣೆ: ಪಾಲಿಟೀನ್ (ದೈತ್ಯ) ವರ್ಣತಂತುಗಳು ಡ್ರೊಸೋಫಿಲಾ (ಹಣ್ಣಿನ ನೊಣ) ಲಾರ್ವಾದ ಲಾಲಾರಸ ಗ್ರಂಥಿಗಳಲ್ಲಿ ಕಂಡುಬರುತ್ತವೆ (ಬಾಲ್ಬಿಯಾನಿ, 1881).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ಅಮೀಬಾ, ಯುಗ್ಲಿನಾ, ಕ್ಲೋರೆಲ್ಲಾ ಏಕಕೋಶ ಜೀವಿಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಡ್ರೊಸೋಫಿಲಾ\n\nವಿವರಣೆ: ಪಾಲಿಟೀನ್ (ದೈತ್ಯ) ವರ್ಣತಂತುಗಳು ಡ್ರೊಸೋಫಿಲಾ (ಹಣ್ಣಿನ ನೊಣ) ಲಾರ್ವಾದ ಲಾಲಾರಸ ಗ್ರಂಥಿಗಳಲ್ಲಿ ಕಂಡುಬರುತ್ತವೆ (ಬಾಲ್ಬಿಯಾನಿ, 1881).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ಅಮೀಬಾ, ಯುಗ್ಲಿನಾ, ಕ್ಲೋರೆಲ್ಲಾ ಏಕಕೋಶ ಜೀವಿಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0019",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0018",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 23,
@@ -807,7 +1045,23 @@
     "option_4_kannada": "A – ಭತ್ತ, B – ಗೋಧಿ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) A – Rice, B – Wheat\n\nExplanation: Jaya and IR-8 are semi-dwarf high-yielding rice varieties of the Green Revolution; Sonalika and Kalyan Sona are high-yielding, disease-resistant semi-dwarf wheat varieties.\n\nOptions 1, 2 and 3 are incorrect: they swap the crops or bring in maize.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) A – ಭತ್ತ, B – ಗೋಧಿ\n\nವಿವರಣೆ: ಜಯಾ ಮತ್ತು IR-8 ಅರೆಕುಬ್ಜ ಅಧಿಕ ಇಳುವರಿಯ ಭತ್ತದ ತಳಿಗಳು; ಸೊನಾಲಿಕಾ ಮತ್ತು ಕಲ್ಯಾಣ್ ಸೋನಾ ಅಧಿಕ ಇಳುವರಿ, ರೋಗ ನಿರೋಧಕ ಗೋಧಿ ತಳಿಗಳು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) A – ಭತ್ತ, B – ಗೋಧಿ\n\nವಿವರಣೆ: ಜಯಾ ಮತ್ತು IR-8 ಅರೆಕುಬ್ಜ ಅಧಿಕ ಇಳುವರಿಯ ಭತ್ತದ ತಳಿಗಳು; ಸೊನಾಲಿಕಾ ಮತ್ತು ಕಲ್ಯಾಣ್ ಸೋನಾ ಅಧಿಕ ಇಳುವರಿ, ರೋಗ ನಿರೋಧಕ ಗೋಧಿ ತಳಿಗಳು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0069",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0038",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 24,
@@ -842,7 +1096,23 @@
     "option_4_kannada": "ಶ್ರೀಲಂಕಾ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Bangladesh\n\nExplanation: Farakka Barrage is on the Ganga in Murshidabad district, West Bengal, about 16–18 km from the Bangladesh border. It diverts water into the Hooghly to keep Kolkata port navigable, and Ganga water sharing is governed by the 1996 India–Bangladesh Ganga Water Treaty.\n\nOptions 1, 3 and 4 are incorrect: the barrage is not near Pakistan, China or Sri Lanka.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಬಾಂಗ್ಲಾದೇಶ\n\nವಿವರಣೆ: ಫರಕ್ಕಾ ಬ್ಯಾರೇಜ್ ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಮುರ್ಷಿದಾಬಾದ್ ಜಿಲ್ಲೆಯಲ್ಲಿ ಗಂಗಾ ನದಿಗೆ ಬಾಂಗ್ಲಾದೇಶದ ಗಡಿಯ ಸಮೀಪ ನಿರ್ಮಿಸಲಾಗಿದೆ; 1996ರ ಭಾರತ–ಬಾಂಗ್ಲಾದೇಶ ಗಂಗಾ ಜಲ ಒಪ್ಪಂದ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಬಾಂಗ್ಲಾದೇಶ\n\nವಿವರಣೆ: ಫರಕ್ಕಾ ಬ್ಯಾರೇಜ್ ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಮುರ್ಷಿದಾಬಾದ್ ಜಿಲ್ಲೆಯಲ್ಲಿ ಗಂಗಾ ನದಿಗೆ ಬಾಂಗ್ಲಾದೇಶದ ಗಡಿಯ ಸಮೀಪ ನಿರ್ಮಿಸಲಾಗಿದೆ; 1996ರ ಭಾರತ–ಬಾಂಗ್ಲಾದೇಶ ಗಂಗಾ ಜಲ ಒಪ್ಪಂದ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0054",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0010",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 25,
@@ -876,7 +1146,17 @@
     "option_4_kannada": "c, a, b, d",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) d, b, a, c\n\nExplanation: By the year each first captained India: Shantha Rangaswamy (India's first women's Test captain, 1976), Anjum Chopra (Test and ODI captain from 2002), Mithali Raj (ODI captain from 2004, Test captain from 2005), Harmanpreet Kaur (T20I captain from 2012). The chronological order is d, b, a, c.\n\nOptions 1, 2 and 4 are incorrect: none of them has Shantha Rangaswamy first followed by Anjum Chopra and then Mithali Raj.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) d, b, a, c\n\nವಿವರಣೆ: ಮೊದಲ ಬಾರಿಗೆ ನಾಯಕತ್ವ ವಹಿಸಿದ ವರ್ಷದ ಪ್ರಕಾರ: ಶಾಂತಾ ರಂಗಸ್ವಾಮಿ (ಭಾರತದ ಮೊದಲ ಮಹಿಳಾ ಟೆಸ್ಟ್ ನಾಯಕಿ, 1976), ಅಂಜುಮ್ ಚೋಪ್ರಾ (2002), ಮಿಥಾಲಿ ರಾಜ್ (ಏಕದಿನ 2004, ಟೆಸ್ಟ್ 2005), ಹರ್ಮನ್‌ಪ್ರೀತ್ ಕೌರ್ (T20I 2012). ಕ್ರಮ: d, b, a, c.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) d, b, a, c\n\nವಿವರಣೆ: ಮೊದಲ ಬಾರಿಗೆ ನಾಯಕತ್ವ ವಹಿಸಿದ ವರ್ಷದ ಪ್ರಕಾರ: ಶಾಂತಾ ರಂಗಸ್ವಾಮಿ (ಭಾರತದ ಮೊದಲ ಮಹಿಳಾ ಟೆಸ್ಟ್ ನಾಯಕಿ, 1976), ಅಂಜುಮ್ ಚೋಪ್ರಾ (2002), ಮಿಥಾಲಿ ರಾಜ್ (ಏಕದಿನ 2004, ಟೆಸ್ಟ್ 2005), ಹರ್ಮನ್‌ಪ್ರೀತ್ ಕೌರ್ (T20I 2012). ಕ್ರಮ: d, b, a, c.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0005",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 26,
@@ -912,7 +1192,17 @@
     "option_4_kannada": "ಯೋಗಾ ಫಾರ್ ಹೆಲ್ದಿ ಏಜಿಂಗ್",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Yoga for Healthy Ageing\n\nExplanation: The theme of the 12th International Day of Yoga (21 June 2026), announced by the Ministry of AYUSH, was 'Yoga for Healthy Ageing'.\n\nOptions 1, 2 and 3 are incorrect: 'Yoga for One Earth, One Health' was the 2025 theme, 'Yoga for Self and Society' was 2024, and 'Yoga for Vasudhaiva Kutumbakam' was 2023.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಯೋಗಾ ಫಾರ್ ಹೆಲ್ದಿ ಏಜಿಂಗ್\n\nವಿವರಣೆ: 12ನೇ ಅಂತರರಾಷ್ಟ್ರೀಯ ಯೋಗ ದಿನ (21 ಜೂನ್ 2026) ಥೀಮ್ – 'ಯೋಗ ಫಾರ್ ಹೆಲ್ದಿ ಏಜಿಂಗ್' (ಆರೋಗ್ಯಕರ ವೃದ್ಧಾಪ್ಯಕ್ಕಾಗಿ ಯೋಗ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ಅವು ಕ್ರಮವಾಗಿ 2025, 2024 ಮತ್ತು 2023ರ ಥೀಮ್‌ಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಯೋಗಾ ಫಾರ್ ಹೆಲ್ದಿ ಏಜಿಂಗ್\n\nವಿವರಣೆ: 12ನೇ ಅಂತರರಾಷ್ಟ್ರೀಯ ಯೋಗ ದಿನ (21 ಜೂನ್ 2026) ಥೀಮ್ – 'ಯೋಗ ಫಾರ್ ಹೆಲ್ದಿ ಏಜಿಂಗ್' (ಆರೋಗ್ಯಕರ ವೃದ್ಧಾಪ್ಯಕ್ಕಾಗಿ ಯೋಗ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ಅವು ಕ್ರಮವಾಗಿ 2025, 2024 ಮತ್ತು 2023ರ ಥೀಮ್‌ಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0022",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 27,
@@ -947,7 +1237,17 @@
     "option_4_kannada": "ಲಿಯೋನೆಲ್ ಮೆಸ್ಸಿ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Pele\n\nExplanation: Brazil's Pelé (Edson Arantes do Nascimento), the only player to win three FIFA World Cups (1958, 1962, 1970), is popularly called 'O Rei' — the King of Football.\n\nOptions 1, 3 and 4 are incorrect: Ronaldo is nicknamed 'CR7', Maradona 'El Pibe de Oro' (Golden Boy) and Messi 'La Pulga' (the Flea).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಪೀಲೆ\n\nವಿವರಣೆ: ಮೂರು ಫಿಫಾ ವಿಶ್ವಕಪ್ (1958, 1962, 1970) ಗೆದ್ದ ಬ್ರೆಜಿಲ್‌ನ ಪೀಲೆ ಅವರನ್ನು 'ಓ ರೇ' – ಫುಟ್‌ಬಾಲ್ ರಾಜ ಎನ್ನುತ್ತಾರೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಪೀಲೆ\n\nವಿವರಣೆ: ಮೂರು ಫಿಫಾ ವಿಶ್ವಕಪ್ (1958, 1962, 1970) ಗೆದ್ದ ಬ್ರೆಜಿಲ್‌ನ ಪೀಲೆ ಅವರನ್ನು 'ಓ ರೇ' – ಫುಟ್‌ಬಾಲ್ ರಾಜ ಎನ್ನುತ್ತಾರೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0006",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 28,
@@ -983,7 +1283,23 @@
     "option_4_kannada": "i ಮತ್ತು ii",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) i, ii and iii\n\nExplanation: The Green Revolution concerns increasing crop (food-grain) production. It is achieved through plant breeding (high-yielding varieties), and today also through genetic engineering (GM/Bt crops) and tissue culture (micropropagation, disease-free plants) — i, ii and iii.\n\nOptions 1, 3 and 4 are incorrect: animal breeding relates to livestock (White Revolution etc.), not the Green Revolution, and options 3 and 4 leave out valid methods.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) i, ii ಮತ್ತು iii\n\nವಿವರಣೆ: ಹಸಿರು ಕ್ರಾಂತಿ ಬೆಳೆ ಉತ್ಪಾದನೆಗೆ ಸಂಬಂಧಿಸಿದೆ – ಸಸ್ಯತಳಿ ಸಂವರ್ಧನೆ (ಅಧಿಕ ಇಳುವರಿ ತಳಿಗಳು), ಜೆನೆಟಿಕ್ ಇಂಜಿನಿಯರಿಂಗ್ (GM ಬೆಳೆಗಳು), ಅಂಗಾಂಶ ಕೃಷಿ – i, ii ಮತ್ತು iii.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಪ್ರಾಣಿತಳಿ ಸಂವರ್ಧನೆ ಜಾನುವಾರು ಸಂಬಂಧಿ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) i, ii ಮತ್ತು iii\n\nವಿವರಣೆ: ಹಸಿರು ಕ್ರಾಂತಿ ಬೆಳೆ ಉತ್ಪಾದನೆಗೆ ಸಂಬಂಧಿಸಿದೆ – ಸಸ್ಯತಳಿ ಸಂವರ್ಧನೆ (ಅಧಿಕ ಇಳುವರಿ ತಳಿಗಳು), ಜೆನೆಟಿಕ್ ಇಂಜಿನಿಯರಿಂಗ್ (GM ಬೆಳೆಗಳು), ಅಂಗಾಂಶ ಕೃಷಿ – i, ii ಮತ್ತು iii.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಪ್ರಾಣಿತಳಿ ಸಂವರ್ಧನೆ ಜಾನುವಾರು ಸಂಬಂಧಿ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0038",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0059",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 29,
@@ -1018,7 +1334,17 @@
     "option_4_kannada": "ಈರುಳ್ಳಿ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Ginger\n\nExplanation: Ginger is a rhizome — an underground stem growing horizontally, with nodes, internodes and scale leaves (turmeric is another example).\n\nOptions 1, 3 and 4 are incorrect: carrot is a modified tap root, potato is a stem tuber and onion is a bulb.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಶುಂಠಿ\n\nವಿವರಣೆ: ಶುಂಠಿ ಬೇರುಕಾಂಡ (ರೈಜೋಮ್) – ಗಿಣ್ಣು, ಅಂತರಗಿಣ್ಣುಗಳಿರುವ ಅಡ್ಡವಾಗಿ ಬೆಳೆಯುವ ನೆಲದಡಿಯ ಕಾಂಡ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಗಜ್ಜರಿ ತಾಯಿಬೇರು, ಆಲೂಗಡ್ಡೆ ಕಾಂಡ ಗೆಡ್ಡೆ, ಈರುಳ್ಳಿ ಗೆಡ್ಡೆ (ಬಲ್ಬ್)."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಶುಂಠಿ\n\nವಿವರಣೆ: ಶುಂಠಿ ಬೇರುಕಾಂಡ (ರೈಜೋಮ್) – ಗಿಣ್ಣು, ಅಂತರಗಿಣ್ಣುಗಳಿರುವ ಅಡ್ಡವಾಗಿ ಬೆಳೆಯುವ ನೆಲದಡಿಯ ಕಾಂಡ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಗಜ್ಜರಿ ತಾಯಿಬೇರು, ಆಲೂಗಡ್ಡೆ ಕಾಂಡ ಗೆಡ್ಡೆ, ಈರುಳ್ಳಿ ಗೆಡ್ಡೆ (ಬಲ್ಬ್).",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 30,
@@ -1054,7 +1380,17 @@
     "option_4_kannada": "ನಿಸ್ತಾರ್",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Sandhayak\n\nExplanation: INS Sandhayak is a large Survey Vessel (hydrographic survey ship), commissioned in 2024, not a diving support vessel.\n\nOptions 1, 2 and 4 are incorrect because they are DSVs: INS Nistar (2025) and INS Nipun are the indigenous diving support vessels built by Hindustan Shipyard, and INS Nireekshak was the Navy's earlier diving support vessel.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಸಂಧ್ಯಾಯಕ್\n\nವಿವರಣೆ: INS ಸಂಧ್ಯಾಯಕ್ ದೊಡ್ಡ ಸರ್ವೇ ಹಡಗು (ಜಲಸಮೀಕ್ಷಾ ನೌಕೆ, 2024), ಡೈವಿಂಗ್ ಸಪೋರ್ಟ್ ವೆಸೆಲ್ ಅಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ನಿಸ್ತಾರ್, ನಿಪುಣ್ (ಹಿಂದೂಸ್ತಾನ್ ಶಿಪ್‌ಯಾರ್ಡ್ ನಿರ್ಮಿತ) ಮತ್ತು ನಿರೀಕ್ಷಕ್ ಡೈವಿಂಗ್ ಸಪೋರ್ಟ್ ಹಡಗುಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಸಂಧ್ಯಾಯಕ್\n\nವಿವರಣೆ: INS ಸಂಧ್ಯಾಯಕ್ ದೊಡ್ಡ ಸರ್ವೇ ಹಡಗು (ಜಲಸಮೀಕ್ಷಾ ನೌಕೆ, 2024), ಡೈವಿಂಗ್ ಸಪೋರ್ಟ್ ವೆಸೆಲ್ ಅಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ನಿಸ್ತಾರ್, ನಿಪುಣ್ (ಹಿಂದೂಸ್ತಾನ್ ಶಿಪ್‌ಯಾರ್ಡ್ ನಿರ್ಮಿತ) ಮತ್ತು ನಿರೀಕ್ಷಕ್ ಡೈವಿಂಗ್ ಸಪೋರ್ಟ್ ಹಡಗುಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0041",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 31,
@@ -1089,7 +1425,17 @@
     "option_4_kannada": "a ಮತ್ತು e",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a and e\n\nExplanation: In 2026 the ICC inducted Sourav Ganguly and Anjum Chopra (along with England's Kevin Pietersen) into the ICC Cricket Hall of Fame.\n\nOptions 1, 2 and 3 are incorrect: Rahul Dravid (2018) and Sachin Tendulkar (2019) were inducted earlier, and Jhulan Goswami and Mithali Raj were not among the 2026 inductees.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a ಮತ್ತು e\n\nವಿವರಣೆ: 2026ರಲ್ಲಿ ICC ಸೌರವ್ ಗಂಗೂಲಿ ಮತ್ತು ಅಂಜುಮ್ ಚೋಪ್ರಾ (ಜೊತೆಗೆ ಇಂಗ್ಲೆಂಡಿನ ಕೆವಿನ್ ಪೀಟರ್ಸನ್) ಅವರನ್ನು ಹಾಲ್ ಆಫ್ ಫೇಮ್‌ಗೆ ಸೇರಿಸಿತು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ದ್ರಾವಿಡ್ (2018), ಸಚಿನ್ (2019) ಮೊದಲೇ ಸೇರ್ಪಡೆ; ಜೂಲನ್, ಮಿಥಾಲಿ 2026ರ ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a ಮತ್ತು e\n\nವಿವರಣೆ: 2026ರಲ್ಲಿ ICC ಸೌರವ್ ಗಂಗೂಲಿ ಮತ್ತು ಅಂಜುಮ್ ಚೋಪ್ರಾ (ಜೊತೆಗೆ ಇಂಗ್ಲೆಂಡಿನ ಕೆವಿನ್ ಪೀಟರ್ಸನ್) ಅವರನ್ನು ಹಾಲ್ ಆಫ್ ಫೇಮ್‌ಗೆ ಸೇರಿಸಿತು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ದ್ರಾವಿಡ್ (2018), ಸಚಿನ್ (2019) ಮೊದಲೇ ಸೇರ್ಪಡೆ; ಜೂಲನ್, ಮಿಥಾಲಿ 2026ರ ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0005",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 32,
@@ -1126,7 +1472,23 @@
     "option_4_kannada": "ಹೊಸದುರ್ಗ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) H.D. Kote\n\nExplanation: The first community-led 'JanAI Café', run by Jenu Kuruba tribal women to bring AI tools and learning to rural communities, was launched in 2026 in H.D. Kote (Heggadadevanakote) taluk of Mysuru district.\n\nOptions 1, 2 and 4 are incorrect: Chamarajanagara, Kollegala and Hosadurga were not the location.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೆಚ್.ಡಿ. ಕೋಟೆ\n\nವಿವರಣೆ: ಗ್ರಾಮೀಣ ಸಮುದಾಯಗಳಿಗೆ AI ಕಲಿಕೆ ತರುವ, ಜೇನುಕುರುಬ ಮಹಿಳೆಯರು ನಡೆಸುವ ಮೊದಲ 'ಜನ್ ಎಐ ಕೆಫೆ' 2026ರಲ್ಲಿ ಮೈಸೂರು ಜಿಲ್ಲೆಯ ಹೆಚ್.ಡಿ. ಕೋಟೆ ತಾಲ್ಲೂಕಿನಲ್ಲಿ ಆರಂಭವಾಯಿತು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಹೆಚ್.ಡಿ. ಕೋಟೆ\n\nವಿವರಣೆ: ಗ್ರಾಮೀಣ ಸಮುದಾಯಗಳಿಗೆ AI ಕಲಿಕೆ ತರುವ, ಜೇನುಕುರುಬ ಮಹಿಳೆಯರು ನಡೆಸುವ ಮೊದಲ 'ಜನ್ ಎಐ ಕೆಫೆ' 2026ರಲ್ಲಿ ಮೈಸೂರು ಜಿಲ್ಲೆಯ ಹೆಚ್.ಡಿ. ಕೋಟೆ ತಾಲ್ಲೂಕಿನಲ್ಲಿ ಆರಂಭವಾಯಿತು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0031",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0051",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 33,
@@ -1162,7 +1524,17 @@
     "option_4_kannada": "ಕೋಪನ್ ಹೇಗನ್",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Oslo\n\nExplanation: The 3rd India–Nordic Summit was held in Oslo, Norway on 19 May 2026, attended by PM Modi and the Prime Ministers of Norway, Sweden, Denmark, Finland and Iceland.\n\nOptions 1, 3 and 4 are incorrect: the 1st summit was in Stockholm (2018) and the 2nd in Copenhagen (2022); Helsinki has not hosted it.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಓಸ್ಲೋ\n\nವಿವರಣೆ: 3ನೇ ಭಾರತ–ನಾರ್ಡಿಕ್ ಶೃಂಗಸಭೆ 19 ಮೇ 2026ರಂದು ನಾರ್ವೆಯ ಓಸ್ಲೋದಲ್ಲಿ ನಡೆಯಿತು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 1ನೇ ಶೃಂಗಸಭೆ ಸ್ಟಾಕ್‌ಹೋಮ್ (2018), 2ನೇ ಕೋಪನ್‌ಹೇಗನ್ (2022)."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಓಸ್ಲೋ\n\nವಿವರಣೆ: 3ನೇ ಭಾರತ–ನಾರ್ಡಿಕ್ ಶೃಂಗಸಭೆ 19 ಮೇ 2026ರಂದು ನಾರ್ವೆಯ ಓಸ್ಲೋದಲ್ಲಿ ನಡೆಯಿತು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 1ನೇ ಶೃಂಗಸಭೆ ಸ್ಟಾಕ್‌ಹೋಮ್ (2018), 2ನೇ ಕೋಪನ್‌ಹೇಗನ್ (2022).",
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0016",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 34,
@@ -1197,7 +1569,23 @@
     "option_4_kannada": "ಸಿಎನ್‌ಜಿ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) CBG\n\nExplanation: GOBARdhan (Galvanizing Organic Bio-Agro Resources Dhan), launched in 2018 under Swachh Bharat Mission (Grameen), converts cattle dung and organic waste into biogas and Compressed Biogas (CBG) and bio-manure.\n\nOptions 1, 2 and 4 are incorrect: LPG, LNG and CNG are fossil-fuel gases, not the focus of the scheme.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಸಿಬಿಜಿ\n\nವಿವರಣೆ: ಗೋಬರ್ಧನ್ (2018, ಸ್ವಚ್ಛ ಭಾರತ ಮಿಷನ್ – ಗ್ರಾಮೀಣ) ಜಾನುವಾರು ಸಗಣಿ ಮತ್ತು ಸಾವಯವ ತ್ಯಾಜ್ಯವನ್ನು ಜೈವಿಕ ಅನಿಲ / ಸಂಕುಚಿತ ಜೈವಿಕ ಅನಿಲ (CBG) ಮತ್ತು ಜೈವಿಕ ಗೊಬ್ಬರವಾಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: LPG, LNG, CNG ಪಳೆಯುಳಿಕೆ ಇಂಧನ ಅನಿಲಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಸಿಬಿಜಿ\n\nವಿವರಣೆ: ಗೋಬರ್ಧನ್ (2018, ಸ್ವಚ್ಛ ಭಾರತ ಮಿಷನ್ – ಗ್ರಾಮೀಣ) ಜಾನುವಾರು ಸಗಣಿ ಮತ್ತು ಸಾವಯವ ತ್ಯಾಜ್ಯವನ್ನು ಜೈವಿಕ ಅನಿಲ / ಸಂಕುಚಿತ ಜೈವಿಕ ಅನಿಲ (CBG) ಮತ್ತು ಜೈವಿಕ ಗೊಬ್ಬರವಾಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: LPG, LNG, CNG ಪಳೆಯುಳಿಕೆ ಇಂಧನ ಅನಿಲಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0018",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0066",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 35,
@@ -1233,7 +1621,23 @@
     "option_4_kannada": "ಅಪರೂಪದ ಭೂ ಲೋಹಗಳಿಗಾಗಿ ಆಳಸಾಗರ ಗಣಿಗಾರಿಕೆ.",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Boosting offshore exploration and production to cut crude oil imports.\n\nExplanation: 'Samudra Manthan' is the Government of India's mission (Ministry of Petroleum and Natural Gas) to intensify offshore hydrocarbon exploration — including deep-water and ultra-deep-water blocks — and raise domestic oil and gas production so as to reduce dependence on crude oil imports.\n\nOptions 2, 3 and 4 are incorrect: naval bases, fisheries and deep-sea mineral mining (covered by the Deep Ocean Mission) are not its objective.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಕಚ್ಚಾ ತೈಲ ಆಮದು ಕಡಿತಗೊಳಿಸಲು ಸಾಗರೋತ್ತರ ಪರಿಶೋಧನೆ ಮತ್ತು ಉತ್ಪಾದನೆ ಹೆಚ್ಚಿಸುವುದು.\n\nವಿವರಣೆ: 'ಸಮುದ್ರ ಮಂಥನ' – ಪೆಟ್ರೋಲಿಯಂ ಸಚಿವಾಲಯದ ಯೋಜನೆ; ಆಳ ಸಮುದ್ರ ಬ್ಲಾಕ್‌ಗಳು ಸೇರಿದಂತೆ ಕಡಲಾಚೆಯ ತೈಲ-ಅನಿಲ ಪರಿಶೋಧನೆ ಮತ್ತು ಉತ್ಪಾದನೆ ಹೆಚ್ಚಿಸಿ ಕಚ್ಚಾ ತೈಲ ಆಮದು ಕಡಿಮೆ ಮಾಡುವುದು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ನೌಕಾನೆಲೆ, ಮೀನುಗಾರಿಕೆ, ಆಳಸಾಗರ ಖನಿಜ ಗಣಿಗಾರಿಕೆ (ಡೀಪ್ ಓಶನ್ ಮಿಷನ್) ಇದರ ಉದ್ದೇಶವಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಕಚ್ಚಾ ತೈಲ ಆಮದು ಕಡಿತಗೊಳಿಸಲು ಸಾಗರೋತ್ತರ ಪರಿಶೋಧನೆ ಮತ್ತು ಉತ್ಪಾದನೆ ಹೆಚ್ಚಿಸುವುದು.\n\nವಿವರಣೆ: 'ಸಮುದ್ರ ಮಂಥನ' – ಪೆಟ್ರೋಲಿಯಂ ಸಚಿವಾಲಯದ ಯೋಜನೆ; ಆಳ ಸಮುದ್ರ ಬ್ಲಾಕ್‌ಗಳು ಸೇರಿದಂತೆ ಕಡಲಾಚೆಯ ತೈಲ-ಅನಿಲ ಪರಿಶೋಧನೆ ಮತ್ತು ಉತ್ಪಾದನೆ ಹೆಚ್ಚಿಸಿ ಕಚ್ಚಾ ತೈಲ ಆಮದು ಕಡಿಮೆ ಮಾಡುವುದು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ನೌಕಾನೆಲೆ, ಮೀನುಗಾರಿಕೆ, ಆಳಸಾಗರ ಖನಿಜ ಗಣಿಗಾರಿಕೆ (ಡೀಪ್ ಓಶನ್ ಮಿಷನ್) ಇದರ ಉದ್ದೇಶವಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0087",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0062",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 36,
@@ -1268,7 +1672,17 @@
     "option_4_kannada": "ತೇಜಸ್ವಿನ್ ಶಂಕರ್",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Mohammed Shami\n\nExplanation: Cricketer Mohammed Shami received the Arjuna Award for 2023 (presented in January 2024), not for 2025.\n\nOptions 1, 2 and 4 are incorrect because they were among the Arjuna Award 2025 recipients: chess player Divya Deshmukh, boxer Narender Berwal and athlete Tejaswin Shankar (decathlon/high jump).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಮೊಹಮ್ಮದ್ ಶಮಿ\n\nವಿವರಣೆ: ಕ್ರಿಕೆಟಿಗ ಮೊಹಮ್ಮದ್ ಶಮಿ 2023ರ ಅರ್ಜುನ ಪ್ರಶಸ್ತಿ ಪಡೆದಿದ್ದರು (ಜನವರಿ 2024), 2025ರದ್ದಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ದಿವ್ಯಾ ದೇಶ್‌ಮುಖ್ (ಚೆಸ್), ನರೇಂದರ್ ಬೆರ್ವಾಲ್ (ಬಾಕ್ಸಿಂಗ್), ತೇಜಸ್ವಿನ್ ಶಂಕರ್ (ಅಥ್ಲೆಟಿಕ್ಸ್) 2025ರ ಅರ್ಜುನ ಪ್ರಶಸ್ತಿ ಪಡೆದವರು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಮೊಹಮ್ಮದ್ ಶಮಿ\n\nವಿವರಣೆ: ಕ್ರಿಕೆಟಿಗ ಮೊಹಮ್ಮದ್ ಶಮಿ 2023ರ ಅರ್ಜುನ ಪ್ರಶಸ್ತಿ ಪಡೆದಿದ್ದರು (ಜನವರಿ 2024), 2025ರದ್ದಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ದಿವ್ಯಾ ದೇಶ್‌ಮುಖ್ (ಚೆಸ್), ನರೇಂದರ್ ಬೆರ್ವಾಲ್ (ಬಾಕ್ಸಿಂಗ್), ತೇಜಸ್ವಿನ್ ಶಂಕರ್ (ಅಥ್ಲೆಟಿಕ್ಸ್) 2025ರ ಅರ್ಜುನ ಪ್ರಶಸ್ತಿ ಪಡೆದವರು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0013",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 37,
@@ -1304,7 +1718,17 @@
     "option_4_kannada": "ಭಾರತ್ ಹೌಸಿಂಗ್ ಆ್ಯಂಡ್ ವಿಲೇಜ್ ಯೋಜನಾ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Bharat Audyogik Vikas Yojana\n\nExplanation: BHAVYA stands for Bharat Audyogik Vikas Yojana — a central scheme to develop plug-and-play industrial parks with ready infrastructure to boost manufacturing.\n\nOptions 2, 3 and 4 are incorrect expansions.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಭಾರತ್ ಔದ್ಯೋಗಿಕ್ ವಿಕಾಸ್ ಯೋಜನಾ\n\nವಿವರಣೆ: BHAVYA = ಭಾರತ್ ಔದ್ಯೋಗಿಕ್ ವಿಕಾಸ್ ಯೋಜನಾ – ಉತ್ಪಾದನಾ ವಲಯ ಉತ್ತೇಜಿಸಲು ಸಿದ್ಧ ಮೂಲಸೌಕರ್ಯದ ಕೈಗಾರಿಕಾ ಪಾರ್ಕ್‌ಗಳ ಅಭಿವೃದ್ಧಿ ಯೋಜನೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಭಾರತ್ ಔದ್ಯೋಗಿಕ್ ವಿಕಾಸ್ ಯೋಜನಾ\n\nವಿವರಣೆ: BHAVYA = ಭಾರತ್ ಔದ್ಯೋಗಿಕ್ ವಿಕಾಸ್ ಯೋಜನಾ – ಉತ್ಪಾದನಾ ವಲಯ ಉತ್ತೇಜಿಸಲು ಸಿದ್ಧ ಮೂಲಸೌಕರ್ಯದ ಕೈಗಾರಿಕಾ ಪಾರ್ಕ್‌ಗಳ ಅಭಿವೃದ್ಧಿ ಯೋಜನೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0047",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 38,
@@ -1339,7 +1763,23 @@
     "option_4_kannada": "ಕೆರೆಮನೆ ಶಿವಾನಂದ ಹೆಗಡೆ (ಯಕ್ಷಗಾನ)",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Arjun Janya (Music)\n\nExplanation: Film composer Arjun Janya was not among the Sangeet Natak Akademi awardees for 2024–25, which were conferred by the President in August 2026.\n\nOptions 1, 2 and 4 are incorrect because they were among the Karnataka awardees: T.S. Nagabharana (theatre), Veena Murthy Vijay (Kuchipudi/classical dance) and Keremane Shivananda Hegde (Yakshagana).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಅರ್ಜುನ್ ಜನ್ಯಾ (ಸಂಗೀತ)\n\nವಿವರಣೆ: ಚಿತ್ರ ಸಂಗೀತ ನಿರ್ದೇಶಕ ಅರ್ಜುನ್ ಜನ್ಯಾ 2024–25ರ ಸಂಗೀತ ನಾಟಕ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಟಿ.ಎಸ್. ನಾಗಾಭರಣ, ವೀಣಾ ಮೂರ್ತಿ ವಿಜಯ್, ಕೆರೆಮನೆ ಶಿವಾನಂದ ಹೆಗಡೆ ಪ್ರಶಸ್ತಿ ಪಡೆದ ಕರ್ನಾಟಕದವರು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಅರ್ಜುನ್ ಜನ್ಯಾ (ಸಂಗೀತ)\n\nವಿವರಣೆ: ಚಿತ್ರ ಸಂಗೀತ ನಿರ್ದೇಶಕ ಅರ್ಜುನ್ ಜನ್ಯಾ 2024–25ರ ಸಂಗೀತ ನಾಟಕ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಟಿ.ಎಸ್. ನಾಗಾಭರಣ, ವೀಣಾ ಮೂರ್ತಿ ವಿಜಯ್, ಕೆರೆಮನೆ ಶಿವಾನಂದ ಹೆಗಡೆ ಪ್ರಶಸ್ತಿ ಪಡೆದ ಕರ್ನಾಟಕದವರು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0014",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0057",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 39,
@@ -1375,7 +1815,17 @@
     "option_4_kannada": "ಲವ್ಲಿನಾ ಬೋರ್ಗೊಹೈನ್",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Mirabai Chanu\n\nExplanation: Weightlifter Mirabai Chanu was named India's flag bearer for the Glasgow 2026 Commonwealth Games opening ceremony (boxer Lovlina Borgohain had a separate ceremonial role).\n\nOptions 2, 3 and 4 are incorrect: Manu Bhaker and P.V. Sindhu were not the flag bearer, and Lovlina Borgohain was not the opening-ceremony flag bearer.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಮೀರಾಬಾಯಿ ಚಾನು\n\nವಿವರಣೆ: ವೇಟ್‌ಲಿಫ್ಟರ್ ಮೀರಾಬಾಯಿ ಚಾನು ಗ್ಲಾಸ್ಗೋ 2026 ಕಾಮನ್‌ವೆಲ್ತ್ ಕ್ರೀಡಾಕೂಟದ ಉದ್ಘಾಟನಾ ಸಮಾರಂಭದಲ್ಲಿ ಭಾರತದ ಧ್ವಜಧಾರಿ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಮೀರಾಬಾಯಿ ಚಾನು\n\nವಿವರಣೆ: ವೇಟ್‌ಲಿಫ್ಟರ್ ಮೀರಾಬಾಯಿ ಚಾನು ಗ್ಲಾಸ್ಗೋ 2026 ಕಾಮನ್‌ವೆಲ್ತ್ ಕ್ರೀಡಾಕೂಟದ ಉದ್ಘಾಟನಾ ಸಮಾರಂಭದಲ್ಲಿ ಭಾರತದ ಧ್ವಜಧಾರಿ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0004",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 40,
@@ -1410,7 +1860,23 @@
     "option_4_kannada": "ಹಾಫ್ ಹಿಸ್ ಏಜ್",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) The Whispering Sands\n\nExplanation: Per the question and the KEA key, Vikram Sen's award-winning novel is 'The Whispering Sands'.\n\nOptions 1, 3 and 4 are incorrect: they are novels by other authors — 'Land' by Maggie O'Farrell, 'What We Can Know' by Ian McEwan and 'Half His Age' by Jennette McCurdy. Note: this award is not widely reported in mainstream sources; the answer follows the KEA key.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ದಿ ವಿಸ್ಪರಿಂಗ್ ಸ್ಯಾಂಡ್ಸ್\n\nವಿವರಣೆ: ಪ್ರಶ್ನೆ ಮತ್ತು KEA ಕೀ ಪ್ರಕಾರ ವಿಕ್ರಮ್ ಸೇನ್ ಅವರ ಪ್ರಶಸ್ತಿ ವಿಜೇತ ಕಾದಂಬರಿ 'ದಿ ವಿಸ್ಪರಿಂಗ್ ಸ್ಯಾಂಡ್ಸ್'.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 'ಲ್ಯಾಂಡ್' (ಮ್ಯಾಗಿ ಒ'ಫಾರೆಲ್), 'ವಾಟ್ ವಿ ಕ್ಯಾನ್ ನೋ' (ಇಯಾನ್ ಮೆಕ್‌ಇವಾನ್), 'ಹಾಫ್ ಹಿಸ್ ಏಜ್' (ಜೆನೆಟ್ ಮೆಕ್‌ಕರ್ಡಿ) ಇತರರ ಕಾದಂಬರಿಗಳು. ಸೂಚನೆ: ಈ ಪ್ರಶಸ್ತಿ ವ್ಯಾಪಕವಾಗಿ ವರದಿಯಾಗಿಲ್ಲ; KEA ಕೀ ಅನುಸರಿಸಲಾಗಿದೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ದಿ ವಿಸ್ಪರಿಂಗ್ ಸ್ಯಾಂಡ್ಸ್\n\nವಿವರಣೆ: ಪ್ರಶ್ನೆ ಮತ್ತು KEA ಕೀ ಪ್ರಕಾರ ವಿಕ್ರಮ್ ಸೇನ್ ಅವರ ಪ್ರಶಸ್ತಿ ವಿಜೇತ ಕಾದಂಬರಿ 'ದಿ ವಿಸ್ಪರಿಂಗ್ ಸ್ಯಾಂಡ್ಸ್'.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 'ಲ್ಯಾಂಡ್' (ಮ್ಯಾಗಿ ಒ'ಫಾರೆಲ್), 'ವಾಟ್ ವಿ ಕ್ಯಾನ್ ನೋ' (ಇಯಾನ್ ಮೆಕ್‌ಇವಾನ್), 'ಹಾಫ್ ಹಿಸ್ ಏಜ್' (ಜೆನೆಟ್ ಮೆಕ್‌ಕರ್ಡಿ) ಇತರರ ಕಾದಂಬರಿಗಳು. ಸೂಚನೆ: ಈ ಪ್ರಶಸ್ತಿ ವ್ಯಾಪಕವಾಗಿ ವರದಿಯಾಗಿಲ್ಲ; KEA ಕೀ ಅನುಸರಿಸಲಾಗಿದೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0015",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0017",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 41,
@@ -1446,7 +1912,23 @@
     "option_4_kannada": "ಚಿತ್ರದುರ್ಗ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Chitradurga\n\nExplanation: Jogimatti (Jogimatti hills/forest near Chitradurga town) hosts one of Karnataka's major wind farms; Chitradurga district is a leading wind-power district of the State.\n\nOptions 1, 2 and 3 are incorrect: Jogimatti is not in Hassan, Mysuru or Tumakuru district.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಚಿತ್ರದುರ್ಗ\n\nವಿವರಣೆ: ಜೋಗಿಮಟ್ಟಿ (ಚಿತ್ರದುರ್ಗ ನಗರದ ಸಮೀಪದ ಗುಡ್ಡಗಳು) ಪವನ ವಿದ್ಯುತ್ ಕೇಂದ್ರ ಚಿತ್ರದುರ್ಗ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ; ಚಿತ್ರದುರ್ಗ ರಾಜ್ಯದ ಪ್ರಮುಖ ಪವನ ವಿದ್ಯುತ್ ಜಿಲ್ಲೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಚಿತ್ರದುರ್ಗ\n\nವಿವರಣೆ: ಜೋಗಿಮಟ್ಟಿ (ಚಿತ್ರದುರ್ಗ ನಗರದ ಸಮೀಪದ ಗುಡ್ಡಗಳು) ಪವನ ವಿದ್ಯುತ್ ಕೇಂದ್ರ ಚಿತ್ರದುರ್ಗ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ; ಚಿತ್ರದುರ್ಗ ರಾಜ್ಯದ ಪ್ರಮುಖ ಪವನ ವಿದ್ಯುತ್ ಜಿಲ್ಲೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0081",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0064",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 42,
@@ -1481,7 +1963,17 @@
     "option_4_kannada": "ನೀರಜ್ ಅಗರ್‌ವಾಲ್",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Naveen Srivastava\n\nExplanation: Naveen Srivastava (IFS 1993) has been India's Ambassador to Nepal since 2022.\n\nOptions 1, 2 and 4 are incorrect: they do not hold the post of Indian Ambassador in Kathmandu.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ನವೀನ್ ಶ್ರೀವಾಸ್ತವ\n\nವಿವರಣೆ: ನವೀನ್ ಶ್ರೀವಾಸ್ತವ (IFS) 2022ರಿಂದ ನೇಪಾಳದಲ್ಲಿ ಭಾರತದ ರಾಯಭಾರಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ನವೀನ್ ಶ್ರೀವಾಸ್ತವ\n\nವಿವರಣೆ: ನವೀನ್ ಶ್ರೀವಾಸ್ತವ (IFS) 2022ರಿಂದ ನೇಪಾಳದಲ್ಲಿ ಭಾರತದ ರಾಯಭಾರಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0009",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 43,
@@ -1516,7 +2008,23 @@
     "option_4_kannada": "ಹೇಳಿಕೆ I ಮತ್ತು ಹೇಳಿಕೆ II, ಎರಡೂ ಹೇಳಿಕೆಗಳು ಸರಿ.",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Both the Statement – I and II are correct.\n\nExplanation: Statement I is correct: as stated in the NCERT description of the carbon cycle, about 71% of the Earth's (exchangeable) carbon is found dissolved in the oceans. Statement II is correct: this oceanic reservoir exchanges CO₂ with the air and so regulates the amount of carbon dioxide in the atmosphere.\n\nOptions 1, 2 and 3 are incorrect because both statements are true.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೇಳಿಕೆ I ಮತ್ತು ಹೇಳಿಕೆ II, ಎರಡೂ ಹೇಳಿಕೆಗಳು ಸರಿ.\n\nವಿವರಣೆ: ಹೇಳಿಕೆ I ಸರಿಯಾಗಿದೆ: ಇಂಗಾಲ ಚಕ್ರದ ಪ್ರಕಾರ ಸುಮಾರು 71% ಇಂಗಾಲ ಸಾಗರಗಳಲ್ಲಿ ಕರಗಿದ ರೂಪದಲ್ಲಿದೆ. ಹೇಳಿಕೆ II ಸರಿಯಾಗಿದೆ: ಈ ಸಾಗರ ಸಂಗ್ರಹ ವಾತಾವರಣದ CO₂ ಪ್ರಮಾಣವನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೇಳಿಕೆ I ಮತ್ತು ಹೇಳಿಕೆ II, ಎರಡೂ ಹೇಳಿಕೆಗಳು ಸರಿ.\n\nವಿವರಣೆ: ಹೇಳಿಕೆ I ಸರಿಯಾಗಿದೆ: ಇಂಗಾಲ ಚಕ್ರದ ಪ್ರಕಾರ ಸುಮಾರು 71% ಇಂಗಾಲ ಸಾಗರಗಳಲ್ಲಿ ಕರಗಿದ ರೂಪದಲ್ಲಿದೆ. ಹೇಳಿಕೆ II ಸರಿಯಾಗಿದೆ: ಈ ಸಾಗರ ಸಂಗ್ರಹ ವಾತಾವರಣದ CO₂ ಪ್ರಮಾಣವನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0004",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 44,
@@ -1552,7 +2060,23 @@
     "option_4_kannada": "ಬೆಂಗಳೂರು",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Lucknow\n\nExplanation: ICAR–National Bureau of Fish Genetic Resources (NBFGR), set up in 1983, is headquartered in Lucknow, Uttar Pradesh.\n\nOptions 1, 2 and 4 are incorrect: Mumbai hosts the Central Institute of Fisheries Education, New Delhi the NBPGR (plant genetic resources), and Bengaluru the NBAIR (agricultural insect resources).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಲಕ್ನೋ\n\nವಿವರಣೆ: ICAR–ರಾಷ್ಟ್ರೀಯ ಮೀನು ಆನುವಂಶಿಕ ಸಂಪನ್ಮೂಲ ಬ್ಯೂರೋ (NBFGR, 1983) ಲಕ್ನೋದಲ್ಲಿದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಮುಂಬೈ – CIFE, ನವದೆಹಲಿ – NBPGR, ಬೆಂಗಳೂರು – NBAIR."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಲಕ್ನೋ\n\nವಿವರಣೆ: ICAR–ರಾಷ್ಟ್ರೀಯ ಮೀನು ಆನುವಂಶಿಕ ಸಂಪನ್ಮೂಲ ಬ್ಯೂರೋ (NBFGR, 1983) ಲಕ್ನೋದಲ್ಲಿದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಮುಂಬೈ – CIFE, ನವದೆಹಲಿ – NBPGR, ಬೆಂಗಳೂರು – NBAIR.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0077",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0072",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 45,
@@ -1587,7 +2111,23 @@
     "option_4_kannada": "(b), (c) ಮತ್ತು (d)",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) (a), (b) and (d)\n\nExplanation: Conscience is the inner moral sense of right and wrong. It makes a person answerable to himself (accountability), prompts reflection on the moral quality of choices, and cultivates empathy and compassion towards those affected — (a), (b) and (d).\n\nOptions 1, 2 and 4 are incorrect: they include (c); conscience helps resolve ethical dilemmas rather than enhancing them.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (a), (b) ಮತ್ತು (d)\n\nವಿವರಣೆ: ಆತ್ಮಸಾಕ್ಷಿ – ಸರಿ-ತಪ್ಪುಗಳ ಒಳಗಿನ ನೈತಿಕ ಪ್ರಜ್ಞೆ; ಹೊಣೆಗಾರಿಕೆ, ನೈತಿಕ ಚಿಂತನೆ, ಸಹಾನುಭೂತಿ ಮತ್ತು ಕರುಣೆ ಬೆಳೆಸುತ್ತದೆ – (a), (b), (d).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಆತ್ಮಸಾಕ್ಷಿ ಸಂದಿಗ್ಧತೆಯನ್ನು ಬಗೆಹರಿಸುತ್ತದೆ, ಹೆಚ್ಚಿಸುವುದಿಲ್ಲ (c)."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) (a), (b) ಮತ್ತು (d)\n\nವಿವರಣೆ: ಆತ್ಮಸಾಕ್ಷಿ – ಸರಿ-ತಪ್ಪುಗಳ ಒಳಗಿನ ನೈತಿಕ ಪ್ರಜ್ಞೆ; ಹೊಣೆಗಾರಿಕೆ, ನೈತಿಕ ಚಿಂತನೆ, ಸಹಾನುಭೂತಿ ಮತ್ತು ಕರುಣೆ ಬೆಳೆಸುತ್ತದೆ – (a), (b), (d).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಆತ್ಮಸಾಕ್ಷಿ ಸಂದಿಗ್ಧತೆಯನ್ನು ಬಗೆಹರಿಸುತ್ತದೆ, ಹೆಚ್ಚಿಸುವುದಿಲ್ಲ (c).",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0031",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0130",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 46,
@@ -1622,7 +2162,17 @@
     "option_4_kannada": "ರಾಜಕೀಯ ಒತ್ತಡ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Objectivity\n\nExplanation: Objectivity — making decisions on merit and evidence without bias — is one of the core values of civil service (Nolan principles). It supports ethics and is not a challenge to it.\n\nOptions 2, 3 and 4 are incorrect because they are challenges: conflicts of interest, resource constraints and political pressure all make ethical conduct harder to uphold.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ವಸ್ತು ನಿಷ್ಠತೆ\n\nವಿವರಣೆ: ವಸ್ತುನಿಷ್ಠತೆ (ಪಕ್ಷಪಾತವಿಲ್ಲದೆ ಅರ್ಹತೆ ಆಧಾರಿತ ನಿರ್ಧಾರ) ನಾಗರಿಕ ಸೇವೆಯ ಮೂಲ ಮೌಲ್ಯ – ಸವಾಲಲ್ಲ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಹಿತಾಸಕ್ತಿ ಸಂಘರ್ಷ, ಸಂಪನ್ಮೂಲ ಕೊರತೆ, ರಾಜಕೀಯ ಒತ್ತಡ ನೈತಿಕತೆಗೆ ಸವಾಲುಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ವಸ್ತು ನಿಷ್ಠತೆ\n\nವಿವರಣೆ: ವಸ್ತುನಿಷ್ಠತೆ (ಪಕ್ಷಪಾತವಿಲ್ಲದೆ ಅರ್ಹತೆ ಆಧಾರಿತ ನಿರ್ಧಾರ) ನಾಗರಿಕ ಸೇವೆಯ ಮೂಲ ಮೌಲ್ಯ – ಸವಾಲಲ್ಲ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಹಿತಾಸಕ್ತಿ ಸಂಘರ್ಷ, ಸಂಪನ್ಮೂಲ ಕೊರತೆ, ರಾಜಕೀಯ ಒತ್ತಡ ನೈತಿಕತೆಗೆ ಸವಾಲುಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0130",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 47,
@@ -1657,7 +2207,23 @@
     "option_4_kannada": "ದುಬಾರಿ ಉಡುಗೊರೆಯನ್ನು ಸ್ವೀಕರಿಸುತ್ತೀರಿ ಆದರೆ ಅದರ ಮೌಲ್ಯವನ್ನು ಸರ್ಕಾರಿ ಖಜಾನೆಗೆ ತುಂಬುತ್ತೀರಿ.",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Politely refuse the expensive gift, as accepting expensive items violates the CCS (Conduct) Rules.\n\nExplanation: Processing the pension was the official's duty. Conduct rules (CCS / Karnataka Civil Services Conduct Rules) forbid accepting valuable gifts from persons with whom one has official dealings, because such gifts compromise integrity and create an appearance of quid pro quo. Politely refusing preserves both the rules and the retiree's dignity.\n\nOptions 1, 2 and 4 are incorrect: accepting the gift — whatever is done with it afterwards (giving it to the poor or depositing its value) — still violates the conduct rules and sets a wrong precedent.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ದುಬಾರಿ ಉಡುಗೊರೆಗಳನ್ನು ಸ್ವೀಕರಿಸುವುದು CCS (ನಡತೆ) ನಿಯಮಗಳನ್ನು ಉಲ್ಲಂಘಿಸುತ್ತದೆ ಎಂದು ಉಡುಗೊರೆಯನ್ನು ನಯವಾಗಿ ನಿರಾಕರಿಸುತ್ತೀರಿ.\n\nವಿವರಣೆ: ಪಿಂಚಣಿ ಕಡತ ಪ್ರಕ್ರಿಯೆ ಅಧಿಕಾರಿಯ ಕರ್ತವ್ಯ. ನಡತೆ ನಿಯಮಗಳು ಅಧಿಕೃತ ವ್ಯವಹಾರ ಹೊಂದಿರುವವರಿಂದ ದುಬಾರಿ ಉಡುಗೊರೆ ಸ್ವೀಕರಿಸುವುದನ್ನು ನಿಷೇಧಿಸುತ್ತವೆ; ನಯವಾಗಿ ನಿರಾಕರಿಸುವುದು ಸರಿಯಾದ ನಡೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಉಡುಗೊರೆ ಸ್ವೀಕರಿಸಿದ ನಂತರ ಏನು ಮಾಡಿದರೂ ನಿಯಮ ಉಲ್ಲಂಘನೆಯೇ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ದುಬಾರಿ ಉಡುಗೊರೆಗಳನ್ನು ಸ್ವೀಕರಿಸುವುದು CCS (ನಡತೆ) ನಿಯಮಗಳನ್ನು ಉಲ್ಲಂಘಿಸುತ್ತದೆ ಎಂದು ಉಡುಗೊರೆಯನ್ನು ನಯವಾಗಿ ನಿರಾಕರಿಸುತ್ತೀರಿ.\n\nವಿವರಣೆ: ಪಿಂಚಣಿ ಕಡತ ಪ್ರಕ್ರಿಯೆ ಅಧಿಕಾರಿಯ ಕರ್ತವ್ಯ. ನಡತೆ ನಿಯಮಗಳು ಅಧಿಕೃತ ವ್ಯವಹಾರ ಹೊಂದಿರುವವರಿಂದ ದುಬಾರಿ ಉಡುಗೊರೆ ಸ್ವೀಕರಿಸುವುದನ್ನು ನಿಷೇಧಿಸುತ್ತವೆ; ನಯವಾಗಿ ನಿರಾಕರಿಸುವುದು ಸರಿಯಾದ ನಡೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಉಡುಗೊರೆ ಸ್ವೀಕರಿಸಿದ ನಂತರ ಏನು ಮಾಡಿದರೂ ನಿಯಮ ಉಲ್ಲಂಘನೆಯೇ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0030",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0130",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 48,
@@ -1692,7 +2258,17 @@
     "option_4_kannada": "a, c ಮತ್ತು e",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) b, c and d\n\nExplanation: Patience makes us more caring and attentive to others' needs (c) and gives room for calm self-reflection (d). The key also accepts (b), the practical observation that some people may take advantage of a patient person, so the answer is b, c and d.\n\nOptions 2, 3 and 4 are incorrect: they contain (a) and/or (e); patience is neither a waste of time nor an excuse for delay (that is procrastination, not patience). Note: statement (b) is a practical caution rather than a merit of patience; the answer follows the KEA key.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) b, c ಮತ್ತು d\n\nವಿವರಣೆ: ತಾಳ್ಮೆ ಇತರರ ಅಗತ್ಯ ಅರಿಯುವ ಕಾಳಜಿ (c) ಮತ್ತು ಆತ್ಮಾವಲೋಕನಕ್ಕೆ (d) ಸಹಾಯಕ. ಕೆಲವರು ತಾಳ್ಮೆಯುಳ್ಳವರನ್ನು ದುರುಪಯೋಗಪಡಿಸಿಕೊಳ್ಳಬಹುದು ಎಂಬ ವಾಸ್ತವ ಅಂಶವನ್ನೂ (b) ಕೀ ಒಪ್ಪುತ್ತದೆ – b, c ಮತ್ತು d.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: (a) ಮತ್ತು (e) ತಪ್ಪು – ತಾಳ್ಮೆ ಸಮಯ ವ್ಯರ್ಥವಲ್ಲ, ವಿಳಂಬಕ್ಕೆ ನೆಪವೂ ಅಲ್ಲ. ಸೂಚನೆ: (b) ತಾಳ್ಮೆಯ ಗುಣವಲ್ಲದೆ ಎಚ್ಚರಿಕೆಯ ಅಂಶ; KEA ಕೀ ಅನುಸರಿಸಲಾಗಿದೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) b, c ಮತ್ತು d\n\nವಿವರಣೆ: ತಾಳ್ಮೆ ಇತರರ ಅಗತ್ಯ ಅರಿಯುವ ಕಾಳಜಿ (c) ಮತ್ತು ಆತ್ಮಾವಲೋಕನಕ್ಕೆ (d) ಸಹಾಯಕ. ಕೆಲವರು ತಾಳ್ಮೆಯುಳ್ಳವರನ್ನು ದುರುಪಯೋಗಪಡಿಸಿಕೊಳ್ಳಬಹುದು ಎಂಬ ವಾಸ್ತವ ಅಂಶವನ್ನೂ (b) ಕೀ ಒಪ್ಪುತ್ತದೆ – b, c ಮತ್ತು d.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: (a) ಮತ್ತು (e) ತಪ್ಪು – ತಾಳ್ಮೆ ಸಮಯ ವ್ಯರ್ಥವಲ್ಲ, ವಿಳಂಬಕ್ಕೆ ನೆಪವೂ ಅಲ್ಲ. ಸೂಚನೆ: (b) ತಾಳ್ಮೆಯ ಗುಣವಲ್ಲದೆ ಎಚ್ಚರಿಕೆಯ ಅಂಶ; KEA ಕೀ ಅನುಸರಿಸಲಾಗಿದೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0031",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 49,
@@ -1726,7 +2302,23 @@
     "option_4_kannada": "ಹೇಳಿಕೆ I ಮಾತ್ರ ಸರಿಯಾಗಿದೆ.",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Only Statement – I is correct.\n\nExplanation: Statement I is correct: the doctrine of double effect (from Thomas Aquinas) holds that an action having both a good and a bad effect can be morally permissible, provided certain conditions are met. Statement II is incorrect as worded: the doctrine requires the act itself to be good or at least morally neutral — not 'good or bad' — and it does not make the act's morality independent of consequences, since the good effect must be intended and must outweigh the foreseen bad effect (proportionality).\n\nOptions 1, 2 and 3 are incorrect because only Statement I is correct. Note: Statement II is a garbled version of the doctrine's first condition; the answer follows the KEA key.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೇಳಿಕೆ I ಮಾತ್ರ ಸರಿಯಾಗಿದೆ.\n\nವಿವರಣೆ: ಹೇಳಿಕೆ I ಸರಿಯಾಗಿದೆ: ದ್ವಿಪರಿಣಾಮ ಸಿದ್ಧಾಂತ (ಥಾಮಸ್ ಅಕ್ವಿನಾಸ್) – ಒಳ್ಳೆಯ ಮತ್ತು ಕೆಟ್ಟ ಪರಿಣಾಮಗಳಿರುವ ಕ್ರಿಯೆ ಕೆಲವು ಷರತ್ತುಗಳಡಿ ನೈತಿಕವಾಗಿ ಅನುಮತಿಸಲ್ಪಡುತ್ತದೆ. ಹೇಳಿಕೆ II ತಪ್ಪಾಗಿದೆ: ಕ್ರಿಯೆ ಒಳ್ಳೆಯದು ಅಥವಾ ಕನಿಷ್ಠ ತಟಸ್ಥವಾಗಿರಬೇಕು ('ಕೆಟ್ಟದು' ಅಲ್ಲ); ಒಳ್ಳೆಯ ಪರಿಣಾಮ ಕೆಟ್ಟ ಪರಿಣಾಮಕ್ಕಿಂತ ಹೆಚ್ಚಿರಬೇಕು (ಅನುಪಾತ) – ಪರಿಣಾಮಗಳಿಂದ ಸ್ವತಂತ್ರವಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ. ಸೂಚನೆ: KEA ಕೀ ಅನುಸರಿಸಲಾಗಿದೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹೇಳಿಕೆ I ಮಾತ್ರ ಸರಿಯಾಗಿದೆ.\n\nವಿವರಣೆ: ಹೇಳಿಕೆ I ಸರಿಯಾಗಿದೆ: ದ್ವಿಪರಿಣಾಮ ಸಿದ್ಧಾಂತ (ಥಾಮಸ್ ಅಕ್ವಿನಾಸ್) – ಒಳ್ಳೆಯ ಮತ್ತು ಕೆಟ್ಟ ಪರಿಣಾಮಗಳಿರುವ ಕ್ರಿಯೆ ಕೆಲವು ಷರತ್ತುಗಳಡಿ ನೈತಿಕವಾಗಿ ಅನುಮತಿಸಲ್ಪಡುತ್ತದೆ. ಹೇಳಿಕೆ II ತಪ್ಪಾಗಿದೆ: ಕ್ರಿಯೆ ಒಳ್ಳೆಯದು ಅಥವಾ ಕನಿಷ್ಠ ತಟಸ್ಥವಾಗಿರಬೇಕು ('ಕೆಟ್ಟದು' ಅಲ್ಲ); ಒಳ್ಳೆಯ ಪರಿಣಾಮ ಕೆಟ್ಟ ಪರಿಣಾಮಕ್ಕಿಂತ ಹೆಚ್ಚಿರಬೇಕು (ಅನುಪಾತ) – ಪರಿಣಾಮಗಳಿಂದ ಸ್ವತಂತ್ರವಲ್ಲ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ. ಸೂಚನೆ: KEA ಕೀ ಅನುಸರಿಸಲಾಗಿದೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0031",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsm.fou.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 50,
@@ -1762,7 +2354,23 @@
     "option_4_kannada": "ಕದಂಬರು",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Gangas\n\nExplanation: The Western Gangas of Talakad, great patrons of Jainism, erected free-standing pillars in front of Jain basadis — the Manastambha (pillar of honour, crowned by a small pavilion) and the Brahmastambha (bearing a Brahma-yaksha figure) — seen for example at Shravanabelagola. They also built the Gommateshwara monolith (c. 983 CE).\n\nOptions 2, 3 and 4 are incorrect: the Satavahanas are known for Buddhist stupas and chaityas, the Badami Chalukyas for rock-cut caves and Vesara temples, and the Kadambas for the Kadamba-shikhara style — not for these Jain pillars.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಗಂಗರು\n\nವಿವರಣೆ: ತಲಕಾಡಿನ ಗಂಗರು ಜೈನ ಬಸದಿಗಳ ಮುಂದೆ ಮಾನಸ್ತಂಭ ಮತ್ತು ಬ್ರಹ್ಮಸ್ತಂಭಗಳನ್ನು ನಿರ್ಮಿಸಿದರು (ಉದಾ: ಶ್ರವಣಬೆಳಗೊಳ); ಗೊಮ್ಮಟೇಶ್ವರ ಏಕಶಿಲಾ ಮೂರ್ತಿಯೂ ಅವರ ಕೊಡುಗೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಶಾತವಾಹನರು – ಬೌದ್ಧ ಸ್ತೂಪ, ಚೈತ್ಯ; ಬಾದಾಮಿ ಚಾಲುಕ್ಯರು – ಗುಹಾಂತರ ದೇವಾಲಯ; ಕದಂಬರು – ಕದಂಬ ಶಿಖರ ಶೈಲಿ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಗಂಗರು\n\nವಿವರಣೆ: ತಲಕಾಡಿನ ಗಂಗರು ಜೈನ ಬಸದಿಗಳ ಮುಂದೆ ಮಾನಸ್ತಂಭ ಮತ್ತು ಬ್ರಹ್ಮಸ್ತಂಭಗಳನ್ನು ನಿರ್ಮಿಸಿದರು (ಉದಾ: ಶ್ರವಣಬೆಳಗೊಳ); ಗೊಮ್ಮಟೇಶ್ವರ ಏಕಶಿಲಾ ಮೂರ್ತಿಯೂ ಅವರ ಕೊಡುಗೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಶಾತವಾಹನರು – ಬೌದ್ಧ ಸ್ತೂಪ, ಚೈತ್ಯ; ಬಾದಾಮಿ ಚಾಲುಕ್ಯರು – ಗುಹಾಂತರ ದೇವಾಲಯ; ಕದಂಬರು – ಕದಂಬ ಶಿಖರ ಶೈಲಿ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0184",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 51,
@@ -1799,7 +2407,23 @@
     "option_4_kannada": "ನಾಣ್ಯಗಳು",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Coins\n\nExplanation: Under the Rashtrakutas, gold coins and units of weight were called Dramma, Suvarna, Gadyanaka, Kalanju and Kasu. Kalanju was a gold coin/weight used in trade.\n\nOptions 1, 2 and 3 are incorrect: Kalanju was not a land-revenue term, an infantry unit or a type of inscription.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ನಾಣ್ಯಗಳು\n\nವಿವರಣೆ: ರಾಷ್ಟ್ರಕೂಟರ ಕಾಲದ ನಾಣ್ಯಗಳು/ತೂಕದ ಮಾನಗಳು – ದ್ರಮ್ಮ, ಸುವರ್ಣ, ಗದ್ಯಾಣ, ಕಳಂಜು, ಕಾಸು. ಕಳಂಜು ಚಿನ್ನದ ನಾಣ್ಯ/ತೂಕ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ನಾಣ್ಯಗಳು\n\nವಿವರಣೆ: ರಾಷ್ಟ್ರಕೂಟರ ಕಾಲದ ನಾಣ್ಯಗಳು/ತೂಕದ ಮಾನಗಳು – ದ್ರಮ್ಮ, ಸುವರ್ಣ, ಗದ್ಯಾಣ, ಕಳಂಜು, ಕಾಸು. ಕಳಂಜು ಚಿನ್ನದ ನಾಣ್ಯ/ತೂಕ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0060",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0005",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 52,
@@ -1835,7 +2459,23 @@
     "option_4_kannada": "ಎರಡನೇ ವೆಂಕಟಪತಿರಾಯ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Srirangaraya-III\n\nExplanation: Sriranga Raya III (r. 1642–1678), the last ruler of the Aravidu (Vijayanagara) line, lost his territories to the Bijapur and Golconda sultans and took refuge with Shivappa Nayaka of Keladi (Ikkeri), who gave him shelter at Belur and Sakkarepatna for a time.\n\nOptions 1, 2 and 4 are incorrect: Sriranga II, Ramadeva and Venkatapathi Raya II ruled earlier and did not seek shelter with Shivappa Nayaka (r. 1645–1660).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಮೂರನೇ ಶ್ರೀರಂಗರಾಯ\n\nವಿವರಣೆ: ವಿಜಯನಗರದ ಕೊನೆಯ ಅರಸ ಮೂರನೇ ಶ್ರೀರಂಗರಾಯ ಬಿಜಾಪುರ, ಗೋಲ್ಕೊಂಡ ಸುಲ್ತಾನರಿಂದ ಸೋತು ಕೆಳದಿಯ ಶಿವಪ್ಪ ನಾಯಕನ ಆಶ್ರಯ ಪಡೆದನು (ಬೇಲೂರು, ಸಕ್ಕರೆಪಟ್ಟಣ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಅವರು ಹಿಂದಿನ ಅರಸರು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಮೂರನೇ ಶ್ರೀರಂಗರಾಯ\n\nವಿವರಣೆ: ವಿಜಯನಗರದ ಕೊನೆಯ ಅರಸ ಮೂರನೇ ಶ್ರೀರಂಗರಾಯ ಬಿಜಾಪುರ, ಗೋಲ್ಕೊಂಡ ಸುಲ್ತಾನರಿಂದ ಸೋತು ಕೆಳದಿಯ ಶಿವಪ್ಪ ನಾಯಕನ ಆಶ್ರಯ ಪಡೆದನು (ಬೇಲೂರು, ಸಕ್ಕರೆಪಟ್ಟಣ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಅವರು ಹಿಂದಿನ ಅರಸರು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0076",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0188",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 53,
@@ -1871,7 +2511,17 @@
     "option_4_kannada": "ಐರ್ಲೆಂಡ್",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Ireland\n\nExplanation: The word 'boycott' comes from Ireland: in 1880, during the Irish Land War, the Irish Land League socially and economically ostracised Captain Charles Boycott, a British land agent in County Mayo. Indian nationalists adopted the weapon in the Swadeshi (Boycott) Movement of 1905.\n\nOptions 1, 2 and 3 are incorrect: the boycott as a named anti-British weapon originated with the Irish struggle.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಐರ್ಲೆಂಡ್\n\nವಿವರಣೆ: 'ಬಾಯ್ಕಾಟ್' ಪದ ಐರ್ಲೆಂಡ್‌ನಿಂದ ಬಂದಿದೆ – 1880ರಲ್ಲಿ ಐರಿಶ್ ಲ್ಯಾಂಡ್ ಲೀಗ್ ಬ್ರಿಟಿಷ್ ಭೂ ಏಜೆಂಟ್ ಕ್ಯಾಪ್ಟನ್ ಚಾರ್ಲ್ಸ್ ಬಾಯ್ಕಾಟ್‌ನನ್ನು ಬಹಿಷ್ಕರಿಸಿತು. ಭಾರತದಲ್ಲಿ 1905ರ ಸ್ವದೇಶಿ ಚಳವಳಿಯಲ್ಲಿ ಇದನ್ನು ಬಳಸಲಾಯಿತು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಐರ್ಲೆಂಡ್\n\nವಿವರಣೆ: 'ಬಾಯ್ಕಾಟ್' ಪದ ಐರ್ಲೆಂಡ್‌ನಿಂದ ಬಂದಿದೆ – 1880ರಲ್ಲಿ ಐರಿಶ್ ಲ್ಯಾಂಡ್ ಲೀಗ್ ಬ್ರಿಟಿಷ್ ಭೂ ಏಜೆಂಟ್ ಕ್ಯಾಪ್ಟನ್ ಚಾರ್ಲ್ಸ್ ಬಾಯ್ಕಾಟ್‌ನನ್ನು ಬಹಿಷ್ಕರಿಸಿತು. ಭಾರತದಲ್ಲಿ 1905ರ ಸ್ವದೇಶಿ ಚಳವಳಿಯಲ್ಲಿ ಇದನ್ನು ಬಳಸಲಾಯಿತು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0130",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 54,
@@ -1907,7 +2557,17 @@
     "option_4_kannada": "a, b ಮತ್ತು c",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a, b and c\n\nExplanation: (a) N.M. Lokhande founded the Bombay Millhands' Association (1890), India's first organised labour body. (b) M. Singaravelu Chettiar was a pioneer communist of South India, who organised India's first May Day in Madras in 1923. (c) Thiru. V. Kalyanasundaram (Thiru.Vi.Ka) organised the Madras Labour Union (1918) and the Madras labour agitations. So a, b and c are correct.\n\nOptions 1, 2 and 3 are incorrect: pair (d) is wrong — the Ahmedabad Textile Labour Association (Majoor Mahajan, 1920) was founded by Anasuya Sarabhai with Gandhi; Ashwini (Aswini) Banerjee was a labour organiser in Bengal (jute workers).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a, b ಮತ್ತು c\n\nವಿವರಣೆ: (a) ಎನ್.ಎಮ್. ಲೋಖಂಡೆ – ಬಾಂಬೆ ಮಿಲ್‌ಹ್ಯಾಂಡ್ಸ್ ಅಸೋಸಿಯೇಷನ್ (1890). (b) ಸಿಂಗರವೇಲು ಚೆಟ್ಟಿಯಾರ್ – ದಕ್ಷಿಣ ಭಾರತದ ಆರಂಭಿಕ ಕಮ್ಯುನಿಸ್ಟ್, 1923ರಲ್ಲಿ ಮದ್ರಾಸ್‌ನಲ್ಲಿ ಮೊದಲ ಮೇ ದಿನ. (c) ತಿರು.ವಿ.ಕ – ಮದ್ರಾಸ್ ಲೇಬರ್ ಯೂನಿಯನ್ (1918). a, b, c ಸರಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: (d) ತಪ್ಪು – ಅಹಮದಾಬಾದ್ ಟೆಕ್ಸ್‌ಟೈಲ್ ಲೇಬರ್ ಅಸೋಸಿಯೇಷನ್ ಅನಸೂಯಾ ಸಾರಾಭಾಯಿ ಮತ್ತು ಗಾಂಧೀಜಿ ಸ್ಥಾಪಿತ; ಅಶ್ವಿನಿ ಬ್ಯಾನರ್ಜಿ ಬಂಗಾಳದ ಕಾರ್ಮಿಕ ಸಂಘಟಕ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a, b ಮತ್ತು c\n\nವಿವರಣೆ: (a) ಎನ್.ಎಮ್. ಲೋಖಂಡೆ – ಬಾಂಬೆ ಮಿಲ್‌ಹ್ಯಾಂಡ್ಸ್ ಅಸೋಸಿಯೇಷನ್ (1890). (b) ಸಿಂಗರವೇಲು ಚೆಟ್ಟಿಯಾರ್ – ದಕ್ಷಿಣ ಭಾರತದ ಆರಂಭಿಕ ಕಮ್ಯುನಿಸ್ಟ್, 1923ರಲ್ಲಿ ಮದ್ರಾಸ್‌ನಲ್ಲಿ ಮೊದಲ ಮೇ ದಿನ. (c) ತಿರು.ವಿ.ಕ – ಮದ್ರಾಸ್ ಲೇಬರ್ ಯೂನಿಯನ್ (1918). a, b, c ಸರಿ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: (d) ತಪ್ಪು – ಅಹಮದಾಬಾದ್ ಟೆಕ್ಸ್‌ಟೈಲ್ ಲೇಬರ್ ಅಸೋಸಿಯೇಷನ್ ಅನಸೂಯಾ ಸಾರಾಭಾಯಿ ಮತ್ತು ಗಾಂಧೀಜಿ ಸ್ಥಾಪಿತ; ಅಶ್ವಿನಿ ಬ್ಯಾನರ್ಜಿ ಬಂಗಾಳದ ಕಾರ್ಮಿಕ ಸಂಘಟಕ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0146",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 55,
@@ -1942,7 +2602,23 @@
     "option_4_kannada": "ಅಗಸ್ಟೀನಿಯನ್",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Saint Francis Xavier\n\nExplanation: The question evidently means 'Jesuit' (not Jewish) missionary. St. Francis Xavier, a co-founder of the Society of Jesus (Jesuits), arrived in Goa in 1542 and was the first Jesuit missionary in India.\n\nOptions 2, 3 and 4 are incorrect: Carmelites and Augustinians are other Catholic religious orders, and William Carey was a Baptist (Protestant) missionary who came to Bengal in 1793. Note: 'Jewish' appears to be a misprint for 'Jesuit'; the answer follows the KEA key.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಸೇಂಟ್ ಫ್ರಾನ್ಸಿಸ್ ಕ್ಸೇವಿಯರ್\n\nವಿವರಣೆ: ಪ್ರಶ್ನೆಯಲ್ಲಿ 'ಜೆಸ್ಯೂಟ್' ಎಂಬುದರ ಬದಲು 'ಯಹೂದಿ' ಎಂದು ಮುದ್ರಿತವಾಗಿದೆ. ಸೊಸೈಟಿ ಆಫ್ ಜೀಸಸ್ (ಜೆಸ್ಯೂಟ್) ಸಹಸ್ಥಾಪಕ ಸೇಂಟ್ ಫ್ರಾನ್ಸಿಸ್ ಕ್ಸೇವಿಯರ್ 1542ರಲ್ಲಿ ಗೋವಾಕ್ಕೆ ಬಂದ ಮೊದಲ ಜೆಸ್ಯೂಟ್ ಮಿಷನರಿ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಕಾರ್ಮೆಲೈಟ್, ಅಗಸ್ಟೀನಿಯನ್ ಇತರ ಕ್ಯಾಥೊಲಿಕ್ ಪಂಥಗಳು; ವಿಲಿಯಂ ಕ್ಯಾರಿ ಬ್ಯಾಪ್ಟಿಸ್ಟ್ ಮಿಷನರಿ (1793). ಸೂಚನೆ: KEA ಕೀ ಅನುಸರಿಸಲಾಗಿದೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಸೇಂಟ್ ಫ್ರಾನ್ಸಿಸ್ ಕ್ಸೇವಿಯರ್\n\nವಿವರಣೆ: ಪ್ರಶ್ನೆಯಲ್ಲಿ 'ಜೆಸ್ಯೂಟ್' ಎಂಬುದರ ಬದಲು 'ಯಹೂದಿ' ಎಂದು ಮುದ್ರಿತವಾಗಿದೆ. ಸೊಸೈಟಿ ಆಫ್ ಜೀಸಸ್ (ಜೆಸ್ಯೂಟ್) ಸಹಸ್ಥಾಪಕ ಸೇಂಟ್ ಫ್ರಾನ್ಸಿಸ್ ಕ್ಸೇವಿಯರ್ 1542ರಲ್ಲಿ ಗೋವಾಕ್ಕೆ ಬಂದ ಮೊದಲ ಜೆಸ್ಯೂಟ್ ಮಿಷನರಿ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಕಾರ್ಮೆಲೈಟ್, ಅಗಸ್ಟೀನಿಯನ್ ಇತರ ಕ್ಯಾಥೊಲಿಕ್ ಪಂಥಗಳು; ವಿಲಿಯಂ ಕ್ಯಾರಿ ಬ್ಯಾಪ್ಟಿಸ್ಟ್ ಮಿಷನರಿ (1793). ಸೂಚನೆ: KEA ಕೀ ಅನುಸರಿಸಲಾಗಿದೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0098",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0041",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 56,
@@ -1978,7 +2654,17 @@
     "option_4_kannada": "ಔಧ್",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Hyderabad\n\nExplanation: Lord Wellesley's Subsidiary Alliance (1798) was first accepted by the Nizam of Hyderabad in 1798.\n\nOptions 1, 3 and 4 are incorrect: Mysore (1799, after Tipu's fall), Awadh/Oudh (1801) and the Peshwa (Treaty of Bassein, 1802) came later.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಹೈದರಾಬಾದ್\n\nವಿವರಣೆ: ಲಾರ್ಡ್ ವೆಲ್ಲೆಸ್ಲಿಯ ಸಹಾಯಕ ಸೈನ್ಯ ಪದ್ಧತಿಯನ್ನು ಮೊದಲು 1798ರಲ್ಲಿ ಹೈದರಾಬಾದ್ ನಿಜಾಮ ಒಪ್ಪಿಕೊಂಡನು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಮೈಸೂರು (1799), ಔಧ್ (1801), ಪೇಶ್ವೆ (ಬಸ್ಸೀನ್ ಒಪ್ಪಂದ 1802) ನಂತರ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಹೈದರಾಬಾದ್\n\nವಿವರಣೆ: ಲಾರ್ಡ್ ವೆಲ್ಲೆಸ್ಲಿಯ ಸಹಾಯಕ ಸೈನ್ಯ ಪದ್ಧತಿಯನ್ನು ಮೊದಲು 1798ರಲ್ಲಿ ಹೈದರಾಬಾದ್ ನಿಜಾಮ ಒಪ್ಪಿಕೊಂಡನು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಮೈಸೂರು (1799), ಔಧ್ (1801), ಪೇಶ್ವೆ (ಬಸ್ಸೀನ್ ಒಪ್ಪಂದ 1802) ನಂತರ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0105",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 57,
@@ -2013,7 +2699,23 @@
     "option_4_kannada": "1915",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) 1937\n\nExplanation: Gandhiji visited Karnataka several times (1915, 1920, 1921, 1924 Belgaum Congress, 1927, 1934, 1936). His last visit was in April 1937, when he attended the Gandhi Seva Sangh conference at Hudali in Belagavi district.\n\nOptions 1, 3 and 4 are incorrect: 1915 was his first visit, and he did not visit Karnataka in 1930 or 1947.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 1937\n\nವಿವರಣೆ: ಗಾಂಧೀಜಿ ಕರ್ನಾಟಕಕ್ಕೆ ಹಲವು ಬಾರಿ ಭೇಟಿ ನೀಡಿದರು (1915 ಮೊದಲ ಭೇಟಿ, 1924 ಬೆಳಗಾವಿ ಕಾಂಗ್ರೆಸ್...). ಕೊನೆಯ ಭೇಟಿ 1937ರ ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ಬೆಳಗಾವಿ ಜಿಲ್ಲೆಯ ಹುದಲಿಯಲ್ಲಿ ನಡೆದ ಗಾಂಧಿ ಸೇವಾ ಸಂಘದ ಸಮ್ಮೇಳನ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 1937\n\nವಿವರಣೆ: ಗಾಂಧೀಜಿ ಕರ್ನಾಟಕಕ್ಕೆ ಹಲವು ಬಾರಿ ಭೇಟಿ ನೀಡಿದರು (1915 ಮೊದಲ ಭೇಟಿ, 1924 ಬೆಳಗಾವಿ ಕಾಂಗ್ರೆಸ್...). ಕೊನೆಯ ಭೇಟಿ 1937ರ ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ಬೆಳಗಾವಿ ಜಿಲ್ಲೆಯ ಹುದಲಿಯಲ್ಲಿ ನಡೆದ ಗಾಂಧಿ ಸೇವಾ ಸಂಘದ ಸಮ್ಮೇಳನ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0200",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0136",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 58,
@@ -2048,7 +2750,17 @@
     "option_4_kannada": "ಗುರು ಅಮರದಾಸ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Guru Ramdas\n\nExplanation: The Masand system — appointing representatives (masands) to preach Sikhism in distant areas and collect the offerings (daswandh) of the faithful — was started by the fourth Guru, Guru Ram Das (1574–1581), mainly to raise funds for Amritsar, and was later organised further by Guru Arjan Dev.\n\nOptions 2, 3 and 4 are incorrect: Guru Arjan Dev expanded the system but did not introduce it; Guru Angad introduced the Gurmukhi script; and Guru Amar Das set up the Manji and Piri system of 22 preaching centres, the forerunner of the masands.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಗುರು ರಾಮದಾಸ\n\nವಿವರಣೆ: ದೂರದ ಪ್ರದೇಶಗಳಲ್ಲಿ ಸಿಖ್ ಧರ್ಮ ಪ್ರಚಾರ ಮತ್ತು ಕಾಣಿಕೆ (ದಸ್ವಂದ್) ಸಂಗ್ರಹಕ್ಕೆ ಪ್ರತಿನಿಧಿಗಳನ್ನು (ಮಸಂದರು) ನೇಮಿಸುವ ಮಸಂದ ಪದ್ಧತಿಯನ್ನು ನಾಲ್ಕನೇ ಗುರು ರಾಮದಾಸ ಆರಂಭಿಸಿದರು; ಗುರು ಅರ್ಜುನದೇವ್ ಅದನ್ನು ವಿಸ್ತರಿಸಿದರು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಗುರು ಅಂಗದ – ಗುರುಮುಖಿ ಲಿಪಿ; ಗುರು ಅಮರದಾಸ – ಮಂಜಿ ಮತ್ತು ಪೀರಿ ಪದ್ಧತಿ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಗುರು ರಾಮದಾಸ\n\nವಿವರಣೆ: ದೂರದ ಪ್ರದೇಶಗಳಲ್ಲಿ ಸಿಖ್ ಧರ್ಮ ಪ್ರಚಾರ ಮತ್ತು ಕಾಣಿಕೆ (ದಸ್ವಂದ್) ಸಂಗ್ರಹಕ್ಕೆ ಪ್ರತಿನಿಧಿಗಳನ್ನು (ಮಸಂದರು) ನೇಮಿಸುವ ಮಸಂದ ಪದ್ಧತಿಯನ್ನು ನಾಲ್ಕನೇ ಗುರು ರಾಮದಾಸ ಆರಂಭಿಸಿದರು; ಗುರು ಅರ್ಜುನದೇವ್ ಅದನ್ನು ವಿಸ್ತರಿಸಿದರು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಗುರು ಅಂಗದ – ಗುರುಮುಖಿ ಲಿಪಿ; ಗುರು ಅಮರದಾಸ – ಮಂಜಿ ಮತ್ತು ಪೀರಿ ಪದ್ಧತಿ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0083",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 59,
@@ -2083,7 +2795,17 @@
     "option_4_kannada": "a ಮತ್ತು b",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Only c\n\nExplanation: Statement (c) is incorrect: Aibak, a Turkish slave of Muhammad Ghori, founded the Slave (Mamluk) dynasty and is known as the first 'slave king'.\n\nStatements (a), (b) and (d) are correct: he founded the first dynasty of the Delhi Sultanate (1206); he was born in Turkistan; and he did not formally assume the title 'Sultan', ruling with titles such as Malik and Sipahsalar. So options 1, 2 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) c ಮಾತ್ರ\n\nವಿವರಣೆ: ಹೇಳಿಕೆ (c) ತಪ್ಪಾಗಿದೆ: ಮಹಮ್ಮದ್ ಘೋರಿಯ ತುರ್ಕಿ ಗುಲಾಮನಾಗಿದ್ದ ಐಬಕ್ ಗುಲಾಮ ಸಂತತಿಯ ಸ್ಥಾಪಕ – ಮೊದಲ 'ಗುಲಾಮ ದೊರೆ'.\n\n(a), (b), (d) ಸರಿ: ದೆಹಲಿ ಸುಲ್ತಾನರ ಮೊದಲ ಸಂತತಿ (1206); ತುರ್ಕಿಸ್ತಾನದಲ್ಲಿ ಜನನ; 'ಸುಲ್ತಾನ್' ಬಿರುದು ಧರಿಸದೆ ಮಲಿಕ್, ಸಿಪಹಸಾಲಾರ್ ಬಿರುದುಗಳಿಂದ ಆಳಿದನು. ಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) c ಮಾತ್ರ\n\nವಿವರಣೆ: ಹೇಳಿಕೆ (c) ತಪ್ಪಾಗಿದೆ: ಮಹಮ್ಮದ್ ಘೋರಿಯ ತುರ್ಕಿ ಗುಲಾಮನಾಗಿದ್ದ ಐಬಕ್ ಗುಲಾಮ ಸಂತತಿಯ ಸ್ಥಾಪಕ – ಮೊದಲ 'ಗುಲಾಮ ದೊರೆ'.\n\n(a), (b), (d) ಸರಿ: ದೆಹಲಿ ಸುಲ್ತಾನರ ಮೊದಲ ಸಂತತಿ (1206); ತುರ್ಕಿಸ್ತಾನದಲ್ಲಿ ಜನನ; 'ಸುಲ್ತಾನ್' ಬಿರುದು ಧರಿಸದೆ ಮಲಿಕ್, ಸಿಪಹಸಾಲಾರ್ ಬಿರುದುಗಳಿಂದ ಆಳಿದನು. ಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0070",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 60,
@@ -2119,7 +2841,17 @@
     "option_4_kannada": "ಒಂದನೇ ಬಾಜಿರಾಯ – ನಿಜಾಮ್-ಉಲ್-ಮುಲ್ಕ್",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Balaji Bajirao – Rajarama\n\nExplanation: By the Sangola Agreement (1750), Chhatrapati Rajaram II handed effective control of Maratha administration to Peshwa Balaji Bajirao (Nanasaheb), making the Peshwa the real head of the Maratha state and reducing the Chhatrapati to a figurehead.\n\nOptions 2, 3 and 4 are incorrect: Tarabai opposed the arrangement and was not a party to it; Bajirao I died in 1740, before the pact; his conflicts with the Nizam ended in the Treaties of Mungi-Shevgaon (1728) and Durai Sarai/Bhopal (1738), not Sangola.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಬಾಲಾಜಿ ಬಾಜಿರಾಯ – ರಾಜಾರಾಮ\n\nವಿವರಣೆ: ಸಂಗೋಲ ಒಪ್ಪಂದ (1750) – ಛತ್ರಪತಿ ಎರಡನೇ ರಾಜಾರಾಮ ಆಡಳಿತದ ನಿಜವಾದ ಅಧಿಕಾರವನ್ನು ಪೇಶ್ವೆ ಬಾಲಾಜಿ ಬಾಜಿರಾಯನಿಗೆ ಒಪ್ಪಿಸಿದನು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ತಾರಾಬಾಯಿ ಇದನ್ನು ವಿರೋಧಿಸಿದಳು; ಒಂದನೇ ಬಾಜಿರಾವ್ 1740ರಲ್ಲೇ ಮೃತನಾದನು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಬಾಲಾಜಿ ಬಾಜಿರಾಯ – ರಾಜಾರಾಮ\n\nವಿವರಣೆ: ಸಂಗೋಲ ಒಪ್ಪಂದ (1750) – ಛತ್ರಪತಿ ಎರಡನೇ ರಾಜಾರಾಮ ಆಡಳಿತದ ನಿಜವಾದ ಅಧಿಕಾರವನ್ನು ಪೇಶ್ವೆ ಬಾಲಾಜಿ ಬಾಜಿರಾಯನಿಗೆ ಒಪ್ಪಿಸಿದನು.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ತಾರಾಬಾಯಿ ಇದನ್ನು ವಿರೋಧಿಸಿದಳು; ಒಂದನೇ ಬಾಜಿರಾವ್ 1740ರಲ್ಲೇ ಮೃತನಾದನು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0094",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 61,
@@ -2155,7 +2887,23 @@
     "option_4_kannada": "a ಮತ್ತು b",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Only c\n\nExplanation: Statement (c) is incorrect: Bidar was ruled by the Barid Shahi dynasty; the Imad Shahis ruled Berar, and there was no 'Imam Shahi' dynasty.\n\nStatements (a), (b) and (d) are correct: Bijapur – Adil Shahi, Golconda – Qutb Shahi, Ahmednagar – Nizam Shahi. So options 1, 3 and 4 are incorrect.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) c ಮಾತ್ರ\n\nವಿವರಣೆ: ಹೇಳಿಕೆ (c) ತಪ್ಪಾಗಿದೆ: ಬೀದರ್ – ಬರೀದ್ ಷಾಹಿ ವಂಶ (ಬೇರಾರ್ – ಇಮಾದ್ ಷಾಹಿ).\n\n(a), (b), (d) ಸರಿ: ಬಿಜಾಪುರ – ಆದಿಲ್ ಷಾಹಿ, ಗೋಲ್ಕೊಂಡ – ಕುತುಬ್ ಷಾಹಿ, ಅಹ್ಮದ್‌ನಗರ – ನಿಜಾಮ್ ಷಾಹಿ. ಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) c ಮಾತ್ರ\n\nವಿವರಣೆ: ಹೇಳಿಕೆ (c) ತಪ್ಪಾಗಿದೆ: ಬೀದರ್ – ಬರೀದ್ ಷಾಹಿ ವಂಶ (ಬೇರಾರ್ – ಇಮಾದ್ ಷಾಹಿ).\n\n(a), (b), (d) ಸರಿ: ಬಿಜಾಪುರ – ಆದಿಲ್ ಷಾಹಿ, ಗೋಲ್ಕೊಂಡ – ಕುತುಬ್ ಷಾಹಿ, ಅಹ್ಮದ್‌ನಗರ – ನಿಜಾಮ್ ಷಾಹಿ. ಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0080",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0189",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 62,
@@ -2191,7 +2939,17 @@
     "option_4_kannada": "a ಮಾತ್ರ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a & b both\n\nExplanation: (a) is correct: most edicts call the king 'Devanampiya Piyadasi'; the personal name 'Asoka' occurs only in the minor rock edicts at Maski and Udegolam (Karnataka), Nittur (Karnataka) and Gujarra (Madhya Pradesh). (b) is correct: parts of the Yerragudi (Andhra Pradesh) minor rock edict are written in boustrophedon style — alternate lines running right-to-left and left-to-right.\n\nOptions 1, 3 and 4 are incorrect because both statements are true.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a ಮತ್ತು b ಎರಡೂ\n\nವಿವರಣೆ: (a) ಸರಿ: ಬಹುತೇಕ ಶಾಸನಗಳಲ್ಲಿ 'ದೇವಾನಾಂಪಿಯ ಪಿಯದಸಿ'; 'ಅಶೋಕ' ಎಂಬ ಹೆಸರು ಮಸ್ಕಿ, ಉದೇಗೋಳಂ, ನಿಟ್ಟೂರು, ಗುಜ್ಜರ ಕಿರು ಶಿಲಾಶಾಸನಗಳಲ್ಲಿ ಮಾತ್ರ. (b) ಸರಿ: ಯೆರ್ರಗುಡಿ ಶಾಸನದ ಕೆಲವು ಭಾಗಗಳು ಬೋಸ್ಟ್ರೋಫೆಡಾನ್ ಶೈಲಿಯಲ್ಲಿ (ಪರ್ಯಾಯ ಸಾಲುಗಳು ವಿರುದ್ಧ ದಿಕ್ಕಿನಲ್ಲಿ).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a ಮತ್ತು b ಎರಡೂ\n\nವಿವರಣೆ: (a) ಸರಿ: ಬಹುತೇಕ ಶಾಸನಗಳಲ್ಲಿ 'ದೇವಾನಾಂಪಿಯ ಪಿಯದಸಿ'; 'ಅಶೋಕ' ಎಂಬ ಹೆಸರು ಮಸ್ಕಿ, ಉದೇಗೋಳಂ, ನಿಟ್ಟೂರು, ಗುಜ್ಜರ ಕಿರು ಶಿಲಾಶಾಸನಗಳಲ್ಲಿ ಮಾತ್ರ. (b) ಸರಿ: ಯೆರ್ರಗುಡಿ ಶಾಸನದ ಕೆಲವು ಭಾಗಗಳು ಬೋಸ್ಟ್ರೋಫೆಡಾನ್ ಶೈಲಿಯಲ್ಲಿ (ಪರ್ಯಾಯ ಸಾಲುಗಳು ವಿರುದ್ಧ ದಿಕ್ಕಿನಲ್ಲಿ).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0041",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 63,
@@ -2227,7 +2985,23 @@
     "option_4_kannada": "a-iii, b-i, c-iv, d-ii",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a-iii, b-i, c-iv, d-ii\n\nExplanation: Rigveda – the oldest Hindu religious text (iii); Vishakhadatta – author of the play Mudrarakshasa (i); Anguttara Nikaya – part of the Buddhist Sutta Pitaka (iv); Jaya Dhavala – a Jain commentary on the Kasayapahuda by Virasena and Jinasena (ii). So a-iii, b-i, c-iv, d-ii.\n\nOptions 1, 2 and 3 are incorrect because they mismatch these pairs.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a-iii, b-i, c-iv, d-ii\n\nವಿವರಣೆ: ಋಗ್ವೇದ – ಪ್ರಾಚೀನ ಹಿಂದೂ ಧಾರ್ಮಿಕ ಗ್ರಂಥ (iii); ವಿಶಾಖದತ್ತ – ಮುದ್ರಾರಾಕ್ಷಸ (i); ಅಂಗುತ್ತರ ನಿಕಾಯ – ಬೌದ್ಧ ಸುತ್ತ ಪಿಟಕದ ಭಾಗ (iv); ಜಯಧವಳ – ವೀರಸೇನ, ಜಿನಸೇನರ ಜೈನ ಟೀಕಾಗ್ರಂಥ (ii).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a-iii, b-i, c-iv, d-ii\n\nವಿವರಣೆ: ಋಗ್ವೇದ – ಪ್ರಾಚೀನ ಹಿಂದೂ ಧಾರ್ಮಿಕ ಗ್ರಂಥ (iii); ವಿಶಾಖದತ್ತ – ಮುದ್ರಾರಾಕ್ಷಸ (i); ಅಂಗುತ್ತರ ನಿಕಾಯ – ಬೌದ್ಧ ಸುತ್ತ ಪಿಟಕದ ಭಾಗ (iv); ಜಯಧವಳ – ವೀರಸೇನ, ಜಿನಸೇನರ ಜೈನ ಟೀಕಾಗ್ರಂಥ (ii).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0036",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0023",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 64,
@@ -2263,7 +3037,23 @@
     "option_4_kannada": "(a) ಮತ್ತು (b)",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) (a) and (d)\n\nExplanation: Among the Karnataka (Bombay-Karnataka) nationalists who attended the 1907 Surat Congress, where the Moderate–Extremist split occurred, were Srinivasa Rao Kaujalgi of Bijapur and Annacharya Hosakeri of Dharwad; both were associated with Tilak's Extremist wing.\n\nOptions 1, 3 and 4 are incorrect: Chittaranjan Das was a Bengal leader, not from Karnataka, and Shankar Kurthakoti is not recorded among the Karnataka delegates at Surat.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) (a) ಮತ್ತು (d)\n\nವಿವರಣೆ: 1907ರ ಸೂರತ್ ಕಾಂಗ್ರೆಸ್ (ಮಂದಗಾಮಿ–ತೀವ್ರಗಾಮಿ ವಿಭಜನೆ) ಅಧಿವೇಶನದಲ್ಲಿ ಭಾಗವಹಿಸಿದ ಕನ್ನಡಿಗರಲ್ಲಿ ಬಿಜಾಪುರದ ಶ್ರೀನಿವಾಸರಾವ್ ಕೌಜಲಗಿ ಮತ್ತು ಧಾರವಾಡದ ಅಣ್ಣಾಚಾರ್ಯ ಹೊಸಕೇರಿ ಪ್ರಮುಖರು (ತಿಲಕರ ಬೆಂಬಲಿಗರು).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಚಿತ್ತರಂಜನ್ ದಾಸ್ ಬಂಗಾಳದ ನಾಯಕ; ಶಂಕರ್ ಕುರ್ತಕೋಟಿ ಸೂರತ್‌ನ ಕರ್ನಾಟಕ ಪ್ರತಿನಿಧಿಗಳ ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) (a) ಮತ್ತು (d)\n\nವಿವರಣೆ: 1907ರ ಸೂರತ್ ಕಾಂಗ್ರೆಸ್ (ಮಂದಗಾಮಿ–ತೀವ್ರಗಾಮಿ ವಿಭಜನೆ) ಅಧಿವೇಶನದಲ್ಲಿ ಭಾಗವಹಿಸಿದ ಕನ್ನಡಿಗರಲ್ಲಿ ಬಿಜಾಪುರದ ಶ್ರೀನಿವಾಸರಾವ್ ಕೌಜಲಗಿ ಮತ್ತು ಧಾರವಾಡದ ಅಣ್ಣಾಚಾರ್ಯ ಹೊಸಕೇರಿ ಪ್ರಮುಖರು (ತಿಲಕರ ಬೆಂಬಲಿಗರು).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಚಿತ್ತರಂಜನ್ ದಾಸ್ ಬಂಗಾಳದ ನಾಯಕ; ಶಂಕರ್ ಕುರ್ತಕೋಟಿ ಸೂರತ್‌ನ ಕರ್ನಾಟಕ ಪ್ರತಿನಿಧಿಗಳ ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0200",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0131",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 65,
@@ -2299,7 +3089,23 @@
     "option_4_kannada": "b, a, d, c",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) b, a, d, c\n\nExplanation: C. V. Rangacharlu (1881–1883), K. Sheshadri Iyer (1883–1901), Sir M. Visvesvaraya (1912–1918), Sir Mirza Ismail (1926–1941). The order is b, a, d, c.\n\nOptions 1, 2 and 3 are incorrect: they do not follow the order of tenure.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) b, a, d, c\n\nವಿವರಣೆ: ಸಿ.ವಿ. ರಂಗಾಚಾರ್ಲು (1881–83), ಕೆ. ಶೇಷಾದ್ರಿ ಅಯ್ಯರ್ (1883–1901), ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯ (1912–18), ಸರ್ ಮಿರ್ಜಾ ಇಸ್ಮಾಯಿಲ್ (1926–41). ಕ್ರಮ: b, a, d, c.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) b, a, d, c\n\nವಿವರಣೆ: ಸಿ.ವಿ. ರಂಗಾಚಾರ್ಲು (1881–83), ಕೆ. ಶೇಷಾದ್ರಿ ಅಯ್ಯರ್ (1883–1901), ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯ (1912–18), ಸರ್ ಮಿರ್ಜಾ ಇಸ್ಮಾಯಿಲ್ (1926–41). ಕ್ರಮ: b, a, d, c.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0193",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0194",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 66,
@@ -2335,7 +3141,23 @@
     "option_4_kannada": "a, b ಮತ್ತು c",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) b, c and d\n\nExplanation: Statements (b), (c) and (d) are correct. Tayinadu was founded by P. R. Ramaiah, a disciple of 'Thataiah' M. Venkatakrishnaiah (the 'grand old man of Mysore' and father of Kannada journalism). It was a strong nationalist voice and the first Kannada newspaper to celebrate its silver jubilee.\n\nOptions 1, 3 and 4 are incorrect: they include (a). Tayinadu was begun in 1927 (as a weekly, later a daily in Bengaluru), not 1925.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) b, c ಮತ್ತು d\n\nವಿವರಣೆ: (b), (c), (d) ಸರಿ – ತಾಯಿನಾಡು ಪತ್ರಿಕೆಯ ಸಂಸ್ಥಾಪಕರು ಪಿ.ಆರ್. ರಾಮಯ್ಯ; ಅವರು ಕನ್ನಡ ಪತ್ರಿಕೋದ್ಯಮದ ಪಿತಾಮಹ ತಾತಯ್ಯ ಎಂ. ವೆಂಕಟಕೃಷ್ಣಯ್ಯನವರ ಶಿಷ್ಯ; ರಜತೋತ್ಸವ ಆಚರಿಸಿದ ಮೊದಲ ಕನ್ನಡ ಪತ್ರಿಕೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: (a) ತಪ್ಪು – ತಾಯಿನಾಡು 1927ರಲ್ಲಿ ಆರಂಭವಾಯಿತು, 1925ರಲ್ಲಿ ಅಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) b, c ಮತ್ತು d\n\nವಿವರಣೆ: (b), (c), (d) ಸರಿ – ತಾಯಿನಾಡು ಪತ್ರಿಕೆಯ ಸಂಸ್ಥಾಪಕರು ಪಿ.ಆರ್. ರಾಮಯ್ಯ; ಅವರು ಕನ್ನಡ ಪತ್ರಿಕೋದ್ಯಮದ ಪಿತಾಮಹ ತಾತಯ್ಯ ಎಂ. ವೆಂಕಟಕೃಷ್ಣಯ್ಯನವರ ಶಿಷ್ಯ; ರಜತೋತ್ಸವ ಆಚರಿಸಿದ ಮೊದಲ ಕನ್ನಡ ಪತ್ರಿಕೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: (a) ತಪ್ಪು – ತಾಯಿನಾಡು 1927ರಲ್ಲಿ ಆರಂಭವಾಯಿತು, 1925ರಲ್ಲಿ ಅಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0200",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0113",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 67,
@@ -2371,7 +3193,23 @@
     "option_4_kannada": "a-ii, b-iv, c-iii, d-i",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a-iii, b-iv, c-i, d-ii\n\nExplanation: Dhupgarh (Satpura range, Pachmarhi) – Madhya Pradesh; Doddabetta (Nilgiris) – Tamil Nadu; Mullayanagiri (Chikkamagaluru) – Karnataka; Kalsubai (Sahyadri) – Maharashtra. So a-iii, b-iv, c-i, d-ii.\n\nOptions 1, 3 and 4 are incorrect because they mismatch these pairs.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a-iii, b-iv, c-i, d-ii\n\nವಿವರಣೆ: ದೂಪ್‌ಗಢ್ (ಸಾತ್ಪುರ, ಪಚ್‌ಮರಿ) – ಮಧ್ಯಪ್ರದೇಶ; ದೊಡ್ಡಬೆಟ್ಟ (ನೀಲಗಿರಿ) – ತಮಿಳುನಾಡು; ಮುಳ್ಳಯ್ಯನಗಿರಿ (ಚಿಕ್ಕಮಗಳೂರು) – ಕರ್ನಾಟಕ; ಕಳಸುಬಾಯಿ (ಸಹ್ಯಾದ್ರಿ) – ಮಹಾರಾಷ್ಟ್ರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a-iii, b-iv, c-i, d-ii\n\nವಿವರಣೆ: ದೂಪ್‌ಗಢ್ (ಸಾತ್ಪುರ, ಪಚ್‌ಮರಿ) – ಮಧ್ಯಪ್ರದೇಶ; ದೊಡ್ಡಬೆಟ್ಟ (ನೀಲಗಿರಿ) – ತಮಿಳುನಾಡು; ಮುಳ್ಳಯ್ಯನಗಿರಿ (ಚಿಕ್ಕಮಗಳೂರು) – ಕರ್ನಾಟಕ; ಕಳಸುಬಾಯಿ (ಸಹ್ಯಾದ್ರಿ) – ಮಹಾರಾಷ್ಟ್ರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0010",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0027",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 68,
@@ -2407,7 +3245,23 @@
     "option_4_kannada": "ಕರ್ನಲ್ ಕೊಲಿನ್ ಮೆಕೆಂಜಿ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Colonel Colin Mackenzie\n\nExplanation: Colonel Colin Mackenzie, an engineer and antiquarian of the East India Company (later the first Surveyor-General of India), surveyed and mapped the ruins of Hampi (Vijayanagara) in 1800, bringing them to wider notice.\n\nOptions 1, 2 and 3 are incorrect: Robert Sewell wrote 'A Forgotten Empire' (1900); Alexander Cunningham was the first Director-General of the ASI (1861); Robert Bruce Foote was a geologist and prehistorian.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಕರ್ನಲ್ ಕೊಲಿನ್ ಮೆಕೆಂಜಿ\n\nವಿವರಣೆ: ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿಯ ಎಂಜಿನಿಯರ್ ಮತ್ತು ಪುರಾತತ್ವಾಸಕ್ತ ಕರ್ನಲ್ ಕೊಲಿನ್ ಮೆಕೆಂಜಿ (ನಂತರ ಭಾರತದ ಮೊದಲ ಸರ್ವೇಯರ್ ಜನರಲ್) 1800ರಲ್ಲಿ ಹಂಪಿಯ ಅವಶೇಷಗಳ ಸಮೀಕ್ಷೆ ಮಾಡಿ ಬೆಳಕಿಗೆ ತಂದರು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ಸಿವೆಲ್ – 'ಎ ಫಾರ್ಗಾಟನ್ ಎಂಪೈರ್' (1900); ಕನ್ನಿಂಗ್‌ಹ್ಯಾಮ್ – ASI ಮೊದಲ ಮಹಾನಿರ್ದೇಶಕ; ಬ್ರೂಸ್ ಫೂಟ್ – ಭೂವಿಜ್ಞಾನಿ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಕರ್ನಲ್ ಕೊಲಿನ್ ಮೆಕೆಂಜಿ\n\nವಿವರಣೆ: ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿಯ ಎಂಜಿನಿಯರ್ ಮತ್ತು ಪುರಾತತ್ವಾಸಕ್ತ ಕರ್ನಲ್ ಕೊಲಿನ್ ಮೆಕೆಂಜಿ (ನಂತರ ಭಾರತದ ಮೊದಲ ಸರ್ವೇಯರ್ ಜನರಲ್) 1800ರಲ್ಲಿ ಹಂಪಿಯ ಅವಶೇಷಗಳ ಸಮೀಕ್ಷೆ ಮಾಡಿ ಬೆಳಕಿಗೆ ತಂದರು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ಸಿವೆಲ್ – 'ಎ ಫಾರ್ಗಾಟನ್ ಎಂಪೈರ್' (1900); ಕನ್ನಿಂಗ್‌ಹ್ಯಾಮ್ – ASI ಮೊದಲ ಮಹಾನಿರ್ದೇಶಕ; ಬ್ರೂಸ್ ಫೂಟ್ – ಭೂವಿಜ್ಞಾನಿ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0062",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0004",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 69,
@@ -2443,7 +3297,23 @@
     "option_4_kannada": "ಬನವಾಸಿಯ ಕದಂಬರು",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Nada Prabhu of Yalahanka\n\nExplanation: 'Veerabhadra Vijayam' is attributed to the Yelahanka Nadaprabhu line (it is credited to Immadi Kempegowda) and is a source for the history of the Nadaprabhus of Yelahanka, the chiefs who founded Bengaluru.\n\nOptions 2, 3 and 4 are incorrect: the Pallavas, Hoysalas and Kadambas are known from other literary and epigraphic sources.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಯಲಹಂಕದ ನಾಡಪ್ರಭು\n\nವಿವರಣೆ: 'ವೀರಭದ್ರ ವಿಜಯಂ' ಯಲಹಂಕ ನಾಡಪ್ರಭುಗಳಿಗೆ (ಇಮ್ಮಡಿ ಕೆಂಪೇಗೌಡರಿಗೆ ಆರೋಪಿತ) ಸಂಬಂಧಿಸಿದ ಕೃತಿ; ಬೆಂಗಳೂರು ಸ್ಥಾಪಕರಾದ ನಾಡಪ್ರಭುಗಳ ಇತಿಹಾಸಕ್ಕೆ ಆಕರ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಯಲಹಂಕದ ನಾಡಪ್ರಭು\n\nವಿವರಣೆ: 'ವೀರಭದ್ರ ವಿಜಯಂ' ಯಲಹಂಕ ನಾಡಪ್ರಭುಗಳಿಗೆ (ಇಮ್ಮಡಿ ಕೆಂಪೇಗೌಡರಿಗೆ ಆರೋಪಿತ) ಸಂಬಂಧಿಸಿದ ಕೃತಿ; ಬೆಂಗಳೂರು ಸ್ಥಾಪಕರಾದ ನಾಡಪ್ರಭುಗಳ ಇತಿಹಾಸಕ್ಕೆ ಆಕರ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0188",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 70,
@@ -2479,7 +3349,23 @@
     "option_4_kannada": "ಮೈಸೂರು",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Shivamogga\n\nExplanation: Shivamogga Airport (opened 2023) has been officially named after Rashtrakavi Kuvempu, who was born in Shivamogga district (Kuppalli, Tirthahalli taluk).\n\nOptions 1, 3 and 4 are incorrect: the Hassan, Belagavi and Mysuru airports do not bear this name.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಶಿವಮೊಗ್ಗ\n\nವಿವರಣೆ: ಶಿವಮೊಗ್ಗ ವಿಮಾನ ನಿಲ್ದಾಣಕ್ಕೆ (2023) ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲೆಯ ಕುಪ್ಪಳಿಯಲ್ಲಿ ಜನಿಸಿದ ರಾಷ್ಟ್ರಕವಿ ಕುವೆಂಪು ಅವರ ಹೆಸರನ್ನು ಅಧಿಕೃತವಾಗಿ ಇಡಲಾಗಿದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಶಿವಮೊಗ್ಗ\n\nವಿವರಣೆ: ಶಿವಮೊಗ್ಗ ವಿಮಾನ ನಿಲ್ದಾಣಕ್ಕೆ (2023) ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲೆಯ ಕುಪ್ಪಳಿಯಲ್ಲಿ ಜನಿಸಿದ ರಾಷ್ಟ್ರಕವಿ ಕುವೆಂಪು ಅವರ ಹೆಸರನ್ನು ಅಧಿಕೃತವಾಗಿ ಇಡಲಾಗಿದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0082",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0025",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 71,
@@ -2515,7 +3401,17 @@
     "option_4_kannada": "ಚಾಮುಂಡಿ ಬೆಟ್ಟ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Chamundi Hills\n\nExplanation: Chamundi Hills near Mysuru was known in early records as 'Marbala' or 'Mahabala Betta' after the ancient Mahabaleshwara temple on the hill (Hoysala inscriptions refer to it as Maabala tirtha); the name Chamundi Hills came later from the Chamundeshwari temple.\n\nOptions 1, 2 and 3 are incorrect: Nandi Hills was called Nandidurga, Madhugiri is a monolithic hill fort, and BR Hills is named after the Biligiri Ranganatha temple.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಚಾಮುಂಡಿ ಬೆಟ್ಟ\n\nವಿವರಣೆ: ಮೈಸೂರಿನ ಚಾಮುಂಡಿ ಬೆಟ್ಟವನ್ನು ಅಲ್ಲಿನ ಪುರಾತನ ಮಹಾಬಲೇಶ್ವರ ದೇವಾಲಯದ ಕಾರಣದಿಂದ ಪ್ರಾಚೀನ ಕಾಲದಲ್ಲಿ 'ಮಾರ್ಬಲ' ಅಥವಾ 'ಮಹಾಬಲ ಬೆಟ್ಟ' ಎನ್ನಲಾಗುತ್ತಿತ್ತು; ಚಾಮುಂಡೇಶ್ವರಿ ದೇವಾಲಯದಿಂದ ನಂತರ ಚಾಮುಂಡಿ ಬೆಟ್ಟ ಎಂಬ ಹೆಸರು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಚಾಮುಂಡಿ ಬೆಟ್ಟ\n\nವಿವರಣೆ: ಮೈಸೂರಿನ ಚಾಮುಂಡಿ ಬೆಟ್ಟವನ್ನು ಅಲ್ಲಿನ ಪುರಾತನ ಮಹಾಬಲೇಶ್ವರ ದೇವಾಲಯದ ಕಾರಣದಿಂದ ಪ್ರಾಚೀನ ಕಾಲದಲ್ಲಿ 'ಮಾರ್ಬಲ' ಅಥವಾ 'ಮಹಾಬಲ ಬೆಟ್ಟ' ಎನ್ನಲಾಗುತ್ತಿತ್ತು; ಚಾಮುಂಡೇಶ್ವರಿ ದೇವಾಲಯದಿಂದ ನಂತರ ಚಾಮುಂಡಿ ಬೆಟ್ಟ ಎಂಬ ಹೆಸರು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0027",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 72,
@@ -2551,7 +3447,17 @@
     "option_4_kannada": "ಕುರೋಷಿಯೊ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Canary\n\nExplanation: The Canary Current is a cold current of the North Atlantic Ocean, flowing south along the north-west coast of Africa.\n\nOptions 2, 3 and 4 are incorrect because they are Pacific currents: the Humboldt (Peru) Current is the cold current off the west coast of South America, and the Kuroshio is the warm current off Japan.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಕ್ಯಾನರಿ\n\nವಿವರಣೆ: ಕ್ಯಾನರಿ ಪ್ರವಾಹ ಉತ್ತರ ಅಟ್ಲಾಂಟಿಕ್ ಸಾಗರದ ಶೀತ ಪ್ರವಾಹ (ವಾಯುವ್ಯ ಆಫ್ರಿಕಾ ತೀರ).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಹಂಬೋಲ್ಟ್ (ಪೆರು) – ದಕ್ಷಿಣ ಅಮೆರಿಕಾದ ಪಶ್ಚಿಮ ತೀರದ ಶೀತ ಪ್ರವಾಹ; ಕುರೋಷಿಯೊ – ಜಪಾನ್ ಬಳಿಯ ಉಷ್ಣ ಪ್ರವಾಹ – ಪೆಸಿಫಿಕ್ ಪ್ರವಾಹಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಕ್ಯಾನರಿ\n\nವಿವರಣೆ: ಕ್ಯಾನರಿ ಪ್ರವಾಹ ಉತ್ತರ ಅಟ್ಲಾಂಟಿಕ್ ಸಾಗರದ ಶೀತ ಪ್ರವಾಹ (ವಾಯುವ್ಯ ಆಫ್ರಿಕಾ ತೀರ).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಹಂಬೋಲ್ಟ್ (ಪೆರು) – ದಕ್ಷಿಣ ಅಮೆರಿಕಾದ ಪಶ್ಚಿಮ ತೀರದ ಶೀತ ಪ್ರವಾಹ; ಕುರೋಷಿಯೊ – ಜಪಾನ್ ಬಳಿಯ ಉಷ್ಣ ಪ್ರವಾಹ – ಪೆಸಿಫಿಕ್ ಪ್ರವಾಹಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0027",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 73,
@@ -2587,7 +3493,17 @@
     "option_4_kannada": "d, b, a, c",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) b, d, a, c\n\nExplanation: From the centre outward the order is NIFE (inner core, nickel–iron) → outer core → SIMA (silica–magnesium, the oceanic/lower crust) → continental crust (SIAL), i.e. b, d, c, a. This exact sequence is not among the options; option 2 (b, d, a, c) is the closest, as it correctly begins with the core and outer core but reverses the last two layers. KEA awarded GRACE marks for this question; option 2 is given only as an indicative answer.\n\nOptions 1, 3 and 4 are incorrect: they do not begin with the core followed by the outer core.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) b, d, a, c\n\nವಿವರಣೆ: ಕೇಂದ್ರದಿಂದ ಹೊರಕ್ಕೆ ಕ್ರಮ: ನೀಫೆ (ಒಳಕೇಂದ್ರ) → ಹೊರಕೇಂದ್ರ ಗೋಳ → ಸೀಮಾ → ಭೂಖಂಡ ಕವಚ (ಸಿಯಾಲ್) = b, d, c, a. ಈ ಕ್ರಮ ಆಯ್ಕೆಗಳಲ್ಲಿಲ್ಲ; ಆಯ್ಕೆ 2 (b, d, a, c) ಹತ್ತಿರದ್ದು. KEA ಈ ಪ್ರಶ್ನೆಗೆ ಕೃಪಾಂಕ (GRACE) ನೀಡಿದೆ; ಆಯ್ಕೆ 2 ಸೂಚಕ ಉತ್ತರ ಮಾತ್ರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) b, d, a, c\n\nವಿವರಣೆ: ಕೇಂದ್ರದಿಂದ ಹೊರಕ್ಕೆ ಕ್ರಮ: ನೀಫೆ (ಒಳಕೇಂದ್ರ) → ಹೊರಕೇಂದ್ರ ಗೋಳ → ಸೀಮಾ → ಭೂಖಂಡ ಕವಚ (ಸಿಯಾಲ್) = b, d, c, a. ಈ ಕ್ರಮ ಆಯ್ಕೆಗಳಲ್ಲಿಲ್ಲ; ಆಯ್ಕೆ 2 (b, d, a, c) ಹತ್ತಿರದ್ದು. KEA ಈ ಪ್ರಶ್ನೆಗೆ ಕೃಪಾಂಕ (GRACE) ನೀಡಿದೆ; ಆಯ್ಕೆ 2 ಸೂಚಕ ಉತ್ತರ ಮಾತ್ರ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0005",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 74,
@@ -2621,7 +3537,23 @@
     "option_4_kannada": "ಎಲ್ಬರ್ಜ್ ಪರ್ವತಗಳು",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Ural Mountains\n\nExplanation: The Ural Mountains, running north–south through western Russia, form the conventional boundary between Europe and Asia (along with the Ural River, the Caspian Sea and the Caucasus).\n\nOptions 2, 3 and 4 are incorrect: the Altai lie in Central Asia, the Himalayas in South Asia and the Elburz (Alborz) in northern Iran.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಯೂರಲ್ ಪರ್ವತಗಳು\n\nವಿವರಣೆ: ರಷ್ಯಾದಲ್ಲಿ ಉತ್ತರ–ದಕ್ಷಿಣವಾಗಿ ಹಬ್ಬಿರುವ ಯೂರಲ್ ಪರ್ವತಗಳು ಯುರೋಪ್ ಮತ್ತು ಏಷ್ಯಾಗಳ ಸಾಂಪ್ರದಾಯಿಕ ಗಡಿ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಅಲ್ಟೈ – ಮಧ್ಯ ಏಷ್ಯಾ, ಹಿಮಾಲಯ – ದಕ್ಷಿಣ ಏಷ್ಯಾ, ಎಲ್ಬರ್ಜ್ – ಇರಾನ್."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಯೂರಲ್ ಪರ್ವತಗಳು\n\nವಿವರಣೆ: ರಷ್ಯಾದಲ್ಲಿ ಉತ್ತರ–ದಕ್ಷಿಣವಾಗಿ ಹಬ್ಬಿರುವ ಯೂರಲ್ ಪರ್ವತಗಳು ಯುರೋಪ್ ಮತ್ತು ಏಷ್ಯಾಗಳ ಸಾಂಪ್ರದಾಯಿಕ ಗಡಿ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಅಲ್ಟೈ – ಮಧ್ಯ ಏಷ್ಯಾ, ಹಿಮಾಲಯ – ದಕ್ಷಿಣ ಏಷ್ಯಾ, ಎಲ್ಬರ್ಜ್ – ಇರಾನ್.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0022",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0070",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 75,
@@ -2656,7 +3588,17 @@
     "option_4_kannada": "ಚಿಕ್ಯಾಗೋ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) California\n\nExplanation: California, with its Mediterranean climate and wine regions such as Napa and Sonoma valleys, produces most of the grapes and wine of the USA and is called the 'Vineyard of America'.\n\nOptions 1, 2 and 4 are incorrect: Clarksville, Cincinnati and Chicago are cities, not states.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಕ್ಯಾಲಿಫೋರ್ನಿಯಾ\n\nವಿವರಣೆ: ಮೆಡಿಟರೇನಿಯನ್ ಹವಾಮಾನ ಮತ್ತು ನಾಪಾ, ಸೊನೋಮಾ ಕಣಿವೆಗಳಿರುವ ಕ್ಯಾಲಿಫೋರ್ನಿಯಾ ಅಮೆರಿಕದ ಬಹುಪಾಲು ದ್ರಾಕ್ಷಿ ಮತ್ತು ವೈನ್ ಉತ್ಪಾದಿಸುತ್ತದೆ – 'ಅಮೆರಿಕದ ದ್ರಾಕ್ಷಿ ತೋಟ'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಅವು ನಗರಗಳು, ರಾಜ್ಯಗಳಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಕ್ಯಾಲಿಫೋರ್ನಿಯಾ\n\nವಿವರಣೆ: ಮೆಡಿಟರೇನಿಯನ್ ಹವಾಮಾನ ಮತ್ತು ನಾಪಾ, ಸೊನೋಮಾ ಕಣಿವೆಗಳಿರುವ ಕ್ಯಾಲಿಫೋರ್ನಿಯಾ ಅಮೆರಿಕದ ಬಹುಪಾಲು ದ್ರಾಕ್ಷಿ ಮತ್ತು ವೈನ್ ಉತ್ಪಾದಿಸುತ್ತದೆ – 'ಅಮೆರಿಕದ ದ್ರಾಕ್ಷಿ ತೋಟ'.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಅವು ನಗರಗಳು, ರಾಜ್ಯಗಳಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0071",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 76,
@@ -2690,7 +3632,17 @@
     "option_4_kannada": "ಕೈಗಾರಿಕಾ ನೀತಿ, 1991",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Industrial Policy, 1991\n\nExplanation: The New Industrial Policy of 1991 (part of the LPG reforms) abolished licensing for most industries, opened sectors to foreign investment and technology, and — with the accompanying trade-policy reforms — relaxed import and export controls: import licensing was dismantled, tariffs were cut and the rupee was made convertible on the trade account.\n\nOptions 1, 2 and 3 are incorrect: the 1956 and 1973 policies were restrictive, license-based policies, and the 1985 measures brought only limited, partial liberalisation.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಕೈಗಾರಿಕಾ ನೀತಿ, 1991\n\nವಿವರಣೆ: 1991ರ ಹೊಸ ಕೈಗಾರಿಕಾ ನೀತಿ (LPG ಸುಧಾರಣೆಗಳು) ಬಹುತೇಕ ಉದ್ದಿಮೆಗಳಿಗೆ ಪರವಾನಗಿ ರದ್ದುಪಡಿಸಿ, ವಿದೇಶಿ ಹೂಡಿಕೆಗೆ ಅವಕಾಶ ನೀಡಿ, ವ್ಯಾಪಾರ ನೀತಿ ಸುಧಾರಣೆಗಳೊಂದಿಗೆ ಆಮದು–ರಫ್ತು ನಿಯಂತ್ರಣಗಳನ್ನು ಸಡಿಲಿಸಿತು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: 1956, 1973 ನೀತಿಗಳು ನಿರ್ಬಂಧಾತ್ಮಕ; 1985ರ ಕ್ರಮಗಳು ಸೀಮಿತ ಉದಾರೀಕರಣ ಮಾತ್ರ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಕೈಗಾರಿಕಾ ನೀತಿ, 1991\n\nವಿವರಣೆ: 1991ರ ಹೊಸ ಕೈಗಾರಿಕಾ ನೀತಿ (LPG ಸುಧಾರಣೆಗಳು) ಬಹುತೇಕ ಉದ್ದಿಮೆಗಳಿಗೆ ಪರವಾನಗಿ ರದ್ದುಪಡಿಸಿ, ವಿದೇಶಿ ಹೂಡಿಕೆಗೆ ಅವಕಾಶ ನೀಡಿ, ವ್ಯಾಪಾರ ನೀತಿ ಸುಧಾರಣೆಗಳೊಂದಿಗೆ ಆಮದು–ರಫ್ತು ನಿಯಂತ್ರಣಗಳನ್ನು ಸಡಿಲಿಸಿತು.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: 1956, 1973 ನೀತಿಗಳು ನಿರ್ಬಂಧಾತ್ಮಕ; 1985ರ ಕ್ರಮಗಳು ಸೀಮಿತ ಉದಾರೀಕರಣ ಮಾತ್ರ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0046",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 77,
@@ -2725,7 +3677,23 @@
     "option_4_kannada": "ಹಿಮಪಾತ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Avalanche\n\nExplanation: Avalanche-prone areas are zoned into Red (high hazard – no habitation or construction), Blue (moderate hazard – restricted construction with safety measures) and Yellow (low hazard, avalanches occasionally possible), following the NDMA guidelines on avalanche hazard zoning.\n\nOptions 1, 2 and 3 are incorrect: this three-colour zoning is not the standard classification for landslides, tsunamis or coastal erosion.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹಿಮಪಾತ\n\nವಿವರಣೆ: ಹಿಮಪಾತ (ಅವಲಾಂಚ್) ಅಪಾಯ ಪ್ರದೇಶಗಳನ್ನು ಕೆಂಪು (ಹೆಚ್ಚು ಅಪಾಯ – ನಿರ್ಮಾಣ ನಿಷೇಧ), ನೀಲಿ (ಮಧ್ಯಮ – ನಿರ್ಬಂಧಿತ ನಿರ್ಮಾಣ) ಮತ್ತು ಹಳದಿ (ಕಡಿಮೆ ಅಪಾಯ) ವಲಯಗಳಾಗಿ ವರ್ಗೀಕರಿಸಲಾಗುತ್ತದೆ (NDMA).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಹಿಮಪಾತ\n\nವಿವರಣೆ: ಹಿಮಪಾತ (ಅವಲಾಂಚ್) ಅಪಾಯ ಪ್ರದೇಶಗಳನ್ನು ಕೆಂಪು (ಹೆಚ್ಚು ಅಪಾಯ – ನಿರ್ಮಾಣ ನಿಷೇಧ), ನೀಲಿ (ಮಧ್ಯಮ – ನಿರ್ಬಂಧಿತ ನಿರ್ಮಾಣ) ಮತ್ತು ಹಳದಿ (ಕಡಿಮೆ ಅಪಾಯ) ವಲಯಗಳಾಗಿ ವರ್ಗೀಕರಿಸಲಾಗುತ್ತದೆ (NDMA).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0032",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 78,
@@ -2760,7 +3728,17 @@
     "option_4_kannada": "ವಿಶಾಖಪಟ್ಟಣ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Bilaspur\n\nExplanation: South East Central Railway (formed 2003) is headquartered at Bilaspur, Chhattisgarh.\n\nOptions 1, 3 and 4 are incorrect: Jabalpur is the HQ of West Central Railway, Hajipur of East Central Railway, and Visakhapatnam of the new South Coast Railway.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಬಿಲಾಸ್‌ಪುರ್\n\nವಿವರಣೆ: ಆಗ್ನೇಯ ಕೇಂದ್ರ ರೈಲ್ವೆ (2003) ಕೇಂದ್ರ ಕಚೇರಿ – ಬಿಲಾಸ್‌ಪುರ್ (ಛತ್ತೀಸ್‌ಗಢ).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಜಬಲ್‌ಪುರ್ – ಪಶ್ಚಿಮ ಕೇಂದ್ರ, ಹಾಜಿಪುರ್ – ಪೂರ್ವ ಕೇಂದ್ರ, ವಿಶಾಖಪಟ್ಟಣ – ದಕ್ಷಿಣ ಕರಾವಳಿ ರೈಲ್ವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಬಿಲಾಸ್‌ಪುರ್\n\nವಿವರಣೆ: ಆಗ್ನೇಯ ಕೇಂದ್ರ ರೈಲ್ವೆ (2003) ಕೇಂದ್ರ ಕಚೇರಿ – ಬಿಲಾಸ್‌ಪುರ್ (ಛತ್ತೀಸ್‌ಗಢ).\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಜಬಲ್‌ಪುರ್ – ಪಶ್ಚಿಮ ಕೇಂದ್ರ, ಹಾಜಿಪುರ್ – ಪೂರ್ವ ಕೇಂದ್ರ, ವಿಶಾಖಪಟ್ಟಣ – ದಕ್ಷಿಣ ಕರಾವಳಿ ರೈಲ್ವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0064",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 79,
@@ -2795,7 +3773,17 @@
     "option_4_kannada": "ಲಿಂಗನಮಕ್ಕಿ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Supa\n\nExplanation: Supa Dam on the Kali river (Uttara Kannada), about 101 m high, is the tallest dam in Karnataka.\n\nOptions 1, 3 and 4 are incorrect: the Tungabhadra (about 49 m), Chakra and Linganamakki (about 61 m) dams are lower.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಸೂಪಾ\n\nವಿವರಣೆ: ಉತ್ತರ ಕನ್ನಡದ ಕಾಳಿ ನದಿಗೆ ಕಟ್ಟಿದ ಸೂಪಾ ಅಣೆಕಟ್ಟು (ಸುಮಾರು 101 ಮೀ.) ಕರ್ನಾಟಕದ ಅತಿ ಎತ್ತರದ ಅಣೆಕಟ್ಟು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ತುಂಗಭದ್ರಾ (~49 ಮೀ.), ಚಕ್ರಾ, ಲಿಂಗನಮಕ್ಕಿ (~61 ಮೀ.) ಕಡಿಮೆ ಎತ್ತರದವು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಸೂಪಾ\n\nವಿವರಣೆ: ಉತ್ತರ ಕನ್ನಡದ ಕಾಳಿ ನದಿಗೆ ಕಟ್ಟಿದ ಸೂಪಾ ಅಣೆಕಟ್ಟು (ಸುಮಾರು 101 ಮೀ.) ಕರ್ನಾಟಕದ ಅತಿ ಎತ್ತರದ ಅಣೆಕಟ್ಟು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ತುಂಗಭದ್ರಾ (~49 ಮೀ.), ಚಕ್ರಾ, ಲಿಂಗನಮಕ್ಕಿ (~61 ಮೀ.) ಕಡಿಮೆ ಎತ್ತರದವು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0026",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 80,
@@ -2831,7 +3819,23 @@
     "option_4_kannada": "ಅಘನಾಶಿನಿ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Kali\n\nExplanation: Kaiga Generating Station, Karnataka's nuclear power plant, is located on the banks of the Kali river in Uttara Kannada district.\n\nOptions 2, 3 and 4 are incorrect: the Bedthi, Sharavathi (Jog Falls, Linganamakki) and Aghanashini are other west-flowing rivers of the region.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಕಾಳಿ\n\nವಿವರಣೆ: ಕೈಗಾ ಅಣು ವಿದ್ಯುತ್ ಸ್ಥಾವರ ಉತ್ತರ ಕನ್ನಡ ಜಿಲ್ಲೆಯಲ್ಲಿ ಕಾಳಿ ನದಿಯ ದಂಡೆಯ ಮೇಲಿದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ಕಾಳಿ\n\nವಿವರಣೆ: ಕೈಗಾ ಅಣು ವಿದ್ಯುತ್ ಸ್ಥಾವರ ಉತ್ತರ ಕನ್ನಡ ಜಿಲ್ಲೆಯಲ್ಲಿ ಕಾಳಿ ನದಿಯ ದಂಡೆಯ ಮೇಲಿದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0026",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0081",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 81,
@@ -2866,7 +3870,23 @@
     "option_4_kannada": "a, b ಮತ್ತು c",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a and c\n\nExplanation: Under Articles 243K and 243ZA, the State Election Commission conducts elections to Panchayats and Municipalities (urban local bodies).\n\nOptions 2, 3 and 4 are incorrect: elections to the State Legislative Assembly and Legislative Council are conducted by the Election Commission of India (Article 324).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a ಮತ್ತು c\n\nವಿವರಣೆ: ವಿಧಿ 243K ಮತ್ತು 243ZA ಪ್ರಕಾರ ರಾಜ್ಯ ಚುನಾವಣಾ ಆಯೋಗವು ಪಂಚಾಯಿತಿ ಮತ್ತು ಪುರಸಭೆಗಳ ಚುನಾವಣೆ ನಡೆಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ವಿಧಾನಸಭೆ, ವಿಧಾನ ಪರಿಷತ್ ಚುನಾವಣೆಗಳನ್ನು ಭಾರತದ ಚುನಾವಣಾ ಆಯೋಗ ನಡೆಸುತ್ತದೆ (ವಿಧಿ 324)."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a ಮತ್ತು c\n\nವಿವರಣೆ: ವಿಧಿ 243K ಮತ್ತು 243ZA ಪ್ರಕಾರ ರಾಜ್ಯ ಚುನಾವಣಾ ಆಯೋಗವು ಪಂಚಾಯಿತಿ ಮತ್ತು ಪುರಸಭೆಗಳ ಚುನಾವಣೆ ನಡೆಸುತ್ತದೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ವಿಧಾನಸಭೆ, ವಿಧಾನ ಪರಿಷತ್ ಚುನಾವಣೆಗಳನ್ನು ಭಾರತದ ಚುನಾವಣಾ ಆಯೋಗ ನಡೆಸುತ್ತದೆ (ವಿಧಿ 324).",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0135",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0099",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 82,
@@ -2901,7 +3921,17 @@
     "option_4_kannada": "ಬಲವಂತರಾಯ್ ಮೆಹ್ತಾ ಸಮಿತಿ",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Thungon Committee\n\nExplanation: The P. K. Thungon Committee (1988), a sub-committee of the Parliamentary Consultative Committee, recommended that Panchayati Raj bodies be given constitutional recognition. (The L. M. Singhvi Committee, 1986, made a similar recommendation.) This led to the 73rd Amendment (1992).\n\nOptions 1, 2 and 4 are incorrect: the G.V.K. Rao Committee (1985) dealt with administrative arrangements for rural development, and the Balwant Rai Mehta Committee (1957, on community development) recommended the three-tier PRI structure, not constitutional status.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ತುಂಗನ್ ಸಮಿತಿ\n\nವಿವರಣೆ: ಪಿ.ಕೆ. ತುಂಗನ್ ಸಮಿತಿ (1988) ಪಂಚಾಯಿತಿ ರಾಜ್ ಸಂಸ್ಥೆಗಳಿಗೆ ಸಾಂವಿಧಾನಿಕ ಮಾನ್ಯತೆ ನೀಡಲು ಶಿಫಾರಸು ಮಾಡಿತು (ಎಲ್.ಎಂ. ಸಿಂಘ್ವಿ ಸಮಿತಿ 1986 ಕೂಡ); ಇದರಿಂದ 73ನೇ ತಿದ್ದುಪಡಿ (1992).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಜಿ.ವಿ.ಕೆ. ರಾವ್ ಸಮಿತಿ (1985) – ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ ಆಡಳಿತ; ಬಲವಂತರಾಯ್ ಮೆಹ್ತಾ ಸಮಿತಿ (1957) – ಮೂರು ಹಂತದ ವ್ಯವಸ್ಥೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ತುಂಗನ್ ಸಮಿತಿ\n\nವಿವರಣೆ: ಪಿ.ಕೆ. ತುಂಗನ್ ಸಮಿತಿ (1988) ಪಂಚಾಯಿತಿ ರಾಜ್ ಸಂಸ್ಥೆಗಳಿಗೆ ಸಾಂವಿಧಾನಿಕ ಮಾನ್ಯತೆ ನೀಡಲು ಶಿಫಾರಸು ಮಾಡಿತು (ಎಲ್.ಎಂ. ಸಿಂಘ್ವಿ ಸಮಿತಿ 1986 ಕೂಡ); ಇದರಿಂದ 73ನೇ ತಿದ್ದುಪಡಿ (1992).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಜಿ.ವಿ.ಕೆ. ರಾವ್ ಸಮಿತಿ (1985) – ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ ಆಡಳಿತ; ಬಲವಂತರಾಯ್ ಮೆಹ್ತಾ ಸಮಿತಿ (1957) – ಮೂರು ಹಂತದ ವ್ಯವಸ್ಥೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0100",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 83,
@@ -2936,7 +3966,17 @@
     "option_4_kannada": "ಎಲೆಕ್ಷನ್ ಫೋಟೋ ಐಡೆಂಟಿಟಿ ಕಾರ್ಡ್",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Elector's Photo Identity Card\n\nExplanation: EPIC stands for Elector's Photo Identity Card, the voter ID card issued by the Election Commission of India (introduced in 1993).\n\nOptions 1, 2 and 4 are incorrect expansions.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಎಲೆಕ್ಟರ್ಸ್ ಫೋಟೋ ಐಡೆಂಟಿಟಿ ಕಾರ್ಡ್\n\nವಿವರಣೆ: EPIC = ಎಲೆಕ್ಟರ್ಸ್ ಫೋಟೋ ಐಡೆಂಟಿಟಿ ಕಾರ್ಡ್ (ಮತದಾರರ ಗುರುತಿನ ಚೀಟಿ), ಭಾರತದ ಚುನಾವಣಾ ಆಯೋಗ 1993ರಿಂದ ನೀಡುತ್ತಿದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಎಲೆಕ್ಟರ್ಸ್ ಫೋಟೋ ಐಡೆಂಟಿಟಿ ಕಾರ್ಡ್\n\nವಿವರಣೆ: EPIC = ಎಲೆಕ್ಟರ್ಸ್ ಫೋಟೋ ಐಡೆಂಟಿಟಿ ಕಾರ್ಡ್ (ಮತದಾರರ ಗುರುತಿನ ಚೀಟಿ), ಭಾರತದ ಚುನಾವಣಾ ಆಯೋಗ 1993ರಿಂದ ನೀಡುತ್ತಿದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0109",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 84,
@@ -2970,7 +4010,17 @@
     "option_4_kannada": "a ಮತ್ತು c",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) a and d\n\nExplanation: SHGs are small groups (10–20 members) that pool regular savings, give internal loans and access bank credit — collective savings (a) — to achieve collective empowerment and development of members, especially women (d).\n\nOptions 2, 3 and 4 are incorrect: SHGs emphasise group, not individual, achievement (b), and their purpose is to benefit members, not to provide jobs to non-members (c).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a ಮತ್ತು d\n\nವಿವರಣೆ: ಸ್ವಸಹಾಯ ಸಂಘಗಳು ಸಾಮೂಹಿಕ ಉಳಿತಾಯ (a) ಮತ್ತು ಸದಸ್ಯರ ಸಾಮೂಹಿಕ ಸಬಲೀಕರಣ ಹಾಗೂ ಅಭಿವೃದ್ಧಿಯ (d) ಉದ್ದೇಶ ಹೊಂದಿವೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ವೈಯಕ್ತಿಕ ಸಾಧನೆ (b) ಮತ್ತು ಸದಸ್ಯರಲ್ಲದವರಿಗೆ ಉದ್ಯೋಗ (c) ಇವುಗಳ ಉದ್ದೇಶವಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) a ಮತ್ತು d\n\nವಿವರಣೆ: ಸ್ವಸಹಾಯ ಸಂಘಗಳು ಸಾಮೂಹಿಕ ಉಳಿತಾಯ (a) ಮತ್ತು ಸದಸ್ಯರ ಸಾಮೂಹಿಕ ಸಬಲೀಕರಣ ಹಾಗೂ ಅಭಿವೃದ್ಧಿಯ (d) ಉದ್ದೇಶ ಹೊಂದಿವೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ವೈಯಕ್ತಿಕ ಸಾಧನೆ (b) ಮತ್ತು ಸದಸ್ಯರಲ್ಲದವರಿಗೆ ಉದ್ಯೋಗ (c) ಇವುಗಳ ಉದ್ದೇಶವಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0072",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 85,
@@ -3005,7 +4055,17 @@
     "option_4_kannada": "a-iii, b-i, c-iv, d-ii",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) a-iii, b-i, c-iv, d-ii\n\nExplanation: Jhelum – Kishanganga (Neelum) (iii); Yamuna – Chambal (i); Damodar – Konar (iv); Brahmaputra – Dibang (ii). So a-iii, b-i, c-iv, d-ii.\n\nOptions 1, 2 and 3 are incorrect because they mismatch these pairs.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a-iii, b-i, c-iv, d-ii\n\nವಿವರಣೆ: ಝೇಲಂ – ಕೃಷ್ಣಗಂಗಾ (ಕಿಶನ್‌ಗಂಗಾ) (iii); ಯಮುನಾ – ಚಂಬಲ್ (i); ದಾಮೋದರ್ – ಕೋನಾರ್ (iv); ಬ್ರಹ್ಮಪುತ್ರಾ – ದಿಬಾಂಗ್ (ii).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) a-iii, b-i, c-iv, d-ii\n\nವಿವರಣೆ: ಝೇಲಂ – ಕೃಷ್ಣಗಂಗಾ (ಕಿಶನ್‌ಗಂಗಾ) (iii); ಯಮುನಾ – ಚಂಬಲ್ (i); ದಾಮೋದರ್ – ಕೋನಾರ್ (iv); ಬ್ರಹ್ಮಪುತ್ರಾ – ದಿಬಾಂಗ್ (ii).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0004",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 86,
@@ -3040,7 +4100,23 @@
     "option_4_kannada": "ಗುಜರಾತ್",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Gujarat\n\nExplanation: Gujarat overtook Tamil Nadu in 2023 and now has India's largest installed wind power capacity (over 12 GW), followed by Tamil Nadu.\n\nOptions 1, 2 and 3 are incorrect: Tamil Nadu is now second, Maharashtra is lower and West Bengal has negligible wind capacity.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಗುಜರಾತ್\n\nವಿವರಣೆ: 2023ರಲ್ಲಿ ತಮಿಳುನಾಡನ್ನು ಹಿಂದಿಕ್ಕಿದ ಗುಜರಾತ್ ಈಗ ದೇಶದಲ್ಲಿ ಅತಿಹೆಚ್ಚು ಸ್ಥಾಪಿತ ಪವನಶಕ್ತಿ ಸಾಮರ್ಥ್ಯ ಹೊಂದಿದೆ; ತಮಿಳುನಾಡು ಎರಡನೇ ಸ್ಥಾನ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಗುಜರಾತ್\n\nವಿವರಣೆ: 2023ರಲ್ಲಿ ತಮಿಳುನಾಡನ್ನು ಹಿಂದಿಕ್ಕಿದ ಗುಜರಾತ್ ಈಗ ದೇಶದಲ್ಲಿ ಅತಿಹೆಚ್ಚು ಸ್ಥಾಪಿತ ಪವನಶಕ್ತಿ ಸಾಮರ್ಥ್ಯ ಹೊಂದಿದೆ; ತಮಿಳುನಾಡು ಎರಡನೇ ಸ್ಥಾನ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0062",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0064",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 87,
@@ -3075,7 +4151,23 @@
     "option_4_kannada": "ವಿಕೇಂದ್ರೀಕರಣ ಆಯೋಗ 1909",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) Report of Lee Commission 1924\n\nExplanation: The Lee Commission on the Superior Civil Services in India (1923–24) recommended the immediate setting up of a Public Service Commission, as envisaged in the Government of India Act 1919. The Public Service Commission was accordingly set up on 1 October 1926.\n\nOptions 1, 2 and 4 are incorrect: none of these led to the establishment of the central Public Service Commission.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಲೀ ಆಯೋಗದ ವರದಿ, 1924\n\nವಿವರಣೆ: ಲೀ ಆಯೋಗದ (1923–24) ಶಿಫಾರಸಿನಂತೆ 1 ಅಕ್ಟೋಬರ್ 1926ರಂದು ಕೇಂದ್ರದಲ್ಲಿ ಲೋಕಸೇವಾ ಆಯೋಗ ಸ್ಥಾಪನೆಯಾಯಿತು (1919ರ ಕಾಯ್ದೆಯ ಆಶಯ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) ಲೀ ಆಯೋಗದ ವರದಿ, 1924\n\nವಿವರಣೆ: ಲೀ ಆಯೋಗದ (1923–24) ಶಿಫಾರಸಿನಂತೆ 1 ಅಕ್ಟೋಬರ್ 1926ರಂದು ಕೇಂದ್ರದಲ್ಲಿ ಲೋಕಸೇವಾ ಆಯೋಗ ಸ್ಥಾಪನೆಯಾಯಿತು (1919ರ ಕಾಯ್ದೆಯ ಆಶಯ).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0112",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0108",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 88,
@@ -3110,7 +4202,17 @@
     "option_4_kannada": "ಸರ್ ರಾಸ್ ಬಾರ್ಕರ್",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Sir Ross Barker\n\nExplanation: Sir Ross Barker was the first Chairman of the Public Service Commission set up in 1926, the forerunner of the UPSC.\n\nOptions 1, 2 and 3 are incorrect: H.K. Kripalani was the first Chairman after it became the UPSC in 1950, while R.N. Banerji, B.N. Jha and H.K.L. Kapoor were later chairmen.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಸರ್ ರಾಸ್ ಬಾರ್ಕರ್\n\nವಿವರಣೆ: 1926ರಲ್ಲಿ ಸ್ಥಾಪಿತ ಲೋಕಸೇವಾ ಆಯೋಗದ (UPSC ಪೂರ್ವರೂಪ) ಪ್ರಥಮ ಅಧ್ಯಕ್ಷರು ಸರ್ ರಾಸ್ ಬಾರ್ಕರ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ಆರ್.ಎನ್. ಬ್ಯಾನರ್ಜಿ, ಬಿ.ಎನ್. ಝಾ, ಹೆಚ್.ಕೆ.ಎಲ್. ಕಪೂರ್ ನಂತರದ ಅಧ್ಯಕ್ಷರು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) ಸರ್ ರಾಸ್ ಬಾರ್ಕರ್\n\nವಿವರಣೆ: 1926ರಲ್ಲಿ ಸ್ಥಾಪಿತ ಲೋಕಸೇವಾ ಆಯೋಗದ (UPSC ಪೂರ್ವರೂಪ) ಪ್ರಥಮ ಅಧ್ಯಕ್ಷರು ಸರ್ ರಾಸ್ ಬಾರ್ಕರ್.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ಆರ್.ಎನ್. ಬ್ಯಾನರ್ಜಿ, ಬಿ.ಎನ್. ಝಾ, ಹೆಚ್.ಕೆ.ಎಲ್. ಕಪೂರ್ ನಂತರದ ಅಧ್ಯಕ್ಷರು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0112",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 89,
@@ -3145,7 +4247,23 @@
     "option_4_kannada": "ರಾಜ್ಯ ಸಭೆಯ ಅಧ್ಯಕ್ಷ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Deputy Chairman of Rajya Sabha\n\nExplanation: Under Article 118(4), the Speaker presides over a joint sitting (Article 108); in the absence of the Speaker and Deputy Speaker, the Deputy Chairman of the Rajya Sabha presides.\n\nOptions 2, 3 and 4 are incorrect: the Chairman of the Rajya Sabha (the Vice-President) does not preside over a joint sitting, and a senior member presides only if the Deputy Chairman is also absent (a person decided by the members present).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ರಾಜ್ಯ ಸಭೆಯ ಉಪಾಧ್ಯಕ್ಷರು\n\nವಿವರಣೆ: ವಿಧಿ 118(4) ಪ್ರಕಾರ ಜಂಟಿ ಅಧಿವೇಶನದ (ವಿಧಿ 108) ಅಧ್ಯಕ್ಷತೆ ಸ್ಪೀಕರ್ ವಹಿಸುತ್ತಾರೆ; ಸ್ಪೀಕರ್ ಮತ್ತು ಉಪಸ್ಪೀಕರ್ ಅನುಪಸ್ಥಿತಿಯಲ್ಲಿ ರಾಜ್ಯಸಭೆಯ ಉಪಾಧ್ಯಕ್ಷರು ಅಧ್ಯಕ್ಷತೆ ವಹಿಸುತ್ತಾರೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ರಾಜ್ಯಸಭೆಯ ಅಧ್ಯಕ್ಷರು (ಉಪರಾಷ್ಟ್ರಪತಿ) ಜಂಟಿ ಅಧಿವೇಶನದ ಅಧ್ಯಕ್ಷತೆ ವಹಿಸುವುದಿಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) ರಾಜ್ಯ ಸಭೆಯ ಉಪಾಧ್ಯಕ್ಷರು\n\nವಿವರಣೆ: ವಿಧಿ 118(4) ಪ್ರಕಾರ ಜಂಟಿ ಅಧಿವೇಶನದ (ವಿಧಿ 108) ಅಧ್ಯಕ್ಷತೆ ಸ್ಪೀಕರ್ ವಹಿಸುತ್ತಾರೆ; ಸ್ಪೀಕರ್ ಮತ್ತು ಉಪಸ್ಪೀಕರ್ ಅನುಪಸ್ಥಿತಿಯಲ್ಲಿ ರಾಜ್ಯಸಭೆಯ ಉಪಾಧ್ಯಕ್ಷರು ಅಧ್ಯಕ್ಷತೆ ವಹಿಸುತ್ತಾರೆ.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ರಾಜ್ಯಸಭೆಯ ಅಧ್ಯಕ್ಷರು (ಉಪರಾಷ್ಟ್ರಪತಿ) ಜಂಟಿ ಅಧಿವೇಶನದ ಅಧ್ಯಕ್ಷತೆ ವಹಿಸುವುದಿಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0064",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0060",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 90,
@@ -3180,7 +4298,23 @@
     "option_4_kannada": "ಭಾಗ – XV",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) Part – XVII\n\nExplanation: Part XVII (Articles 343–351) deals with the Official Language.\n\nOptions 1, 3 and 4 are incorrect: Part XVI covers special provisions for certain classes (SC/ST, Anglo-Indians), Part XVIII covers Emergency provisions and Part XV covers Elections.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಭಾಗ – XVII\n\nವಿವರಣೆ: ಭಾಗ XVII (ವಿಧಿ 343–351) ಅಧಿಕೃತ ಭಾಷೆಗೆ ಸಂಬಂಧಿಸಿದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಭಾಗ XVI – ಕೆಲವು ವರ್ಗಗಳ ವಿಶೇಷ ನಿಬಂಧನೆ, ಭಾಗ XVIII – ತುರ್ತು ಪರಿಸ್ಥಿತಿ, ಭಾಗ XV – ಚುನಾವಣೆಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) ಭಾಗ – XVII\n\nವಿವರಣೆ: ಭಾಗ XVII (ವಿಧಿ 343–351) ಅಧಿಕೃತ ಭಾಷೆಗೆ ಸಂಬಂಧಿಸಿದೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಭಾಗ XVI – ಕೆಲವು ವರ್ಗಗಳ ವಿಶೇಷ ನಿಬಂಧನೆ, ಭಾಗ XVIII – ತುರ್ತು ಪರಿಸ್ಥಿತಿ, ಭಾಗ XV – ಚುನಾವಣೆಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0123",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0020",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 91,
@@ -3216,7 +4350,23 @@
     "option_4_kannada": "b, a, d, c",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) b, a, d, c\n\nExplanation: Unlawful Activities (Prevention) Act – 1967; Prevention of Terrorism Act (POTA) – 2002; National Investigation Agency – 2008 (NIA Act); Bharatiya Nyaya Samhita – 2023. The correct order is b, d, a, c, which is not among the options. KEA awarded GRACE marks for this question; option 4 (b, a, d, c) is given only as an indicative answer, since it is the only option that correctly starts with UAPA and ends with the BNS.\n\nOptions 1, 2 and 3 are incorrect: they do not start with UAPA (1967).",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) b, a, d, c\n\nವಿವರಣೆ: UAPA – 1967; POTA – 2002; NIA – 2008; ಭಾರತೀಯ ನ್ಯಾಯ ಸಂಹಿತೆ – 2023. ಸರಿಯಾದ ಕ್ರಮ b, d, a, c – ಆಯ್ಕೆಗಳಲ್ಲಿಲ್ಲ. KEA ಈ ಪ್ರಶ್ನೆಗೆ ಕೃಪಾಂಕ (GRACE) ನೀಡಿದೆ; UAPA ಯಿಂದ ಆರಂಭಿಸಿ BNS ನಲ್ಲಿ ಕೊನೆಗೊಳ್ಳುವ ಏಕೈಕ ಆಯ್ಕೆಯಾದ 4 ಅನ್ನು ಸೂಚಕ ಉತ್ತರವಾಗಿ ನೀಡಲಾಗಿದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) b, a, d, c\n\nವಿವರಣೆ: UAPA – 1967; POTA – 2002; NIA – 2008; ಭಾರತೀಯ ನ್ಯಾಯ ಸಂಹಿತೆ – 2023. ಸರಿಯಾದ ಕ್ರಮ b, d, a, c – ಆಯ್ಕೆಗಳಲ್ಲಿಲ್ಲ. KEA ಈ ಪ್ರಶ್ನೆಗೆ ಕೃಪಾಂಕ (GRACE) ನೀಡಿದೆ; UAPA ಯಿಂದ ಆರಂಭಿಸಿ BNS ನಲ್ಲಿ ಕೊನೆಗೊಳ್ಳುವ ಏಕೈಕ ಆಯ್ಕೆಯಾದ 4 ಅನ್ನು ಸೂಚಕ ಉತ್ತರವಾಗಿ ನೀಡಲಾಗಿದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0006",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sec.0004",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 92,
@@ -3250,7 +4400,17 @@
     "option_4_kannada": "2001",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) 2005\n\nExplanation: The Central Information Commission was constituted in October 2005 under the Right to Information Act, 2005.\n\nOptions 1, 3 and 4 are incorrect: 2003, 2010 and 2001 are not the year of its establishment.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 2005\n\nವಿವರಣೆ: ಮಾಹಿತಿ ಹಕ್ಕು ಕಾಯ್ದೆ 2005ರ ಅಡಿ ಅಕ್ಟೋಬರ್ 2005ರಲ್ಲಿ ಕೇಂದ್ರ ಮಾಹಿತಿ ಆಯೋಗ ಸ್ಥಾಪನೆಯಾಯಿತು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 2005\n\nವಿವರಣೆ: ಮಾಹಿತಿ ಹಕ್ಕು ಕಾಯ್ದೆ 2005ರ ಅಡಿ ಅಕ್ಟೋಬರ್ 2005ರಲ್ಲಿ ಕೇಂದ್ರ ಮಾಹಿತಿ ಆಯೋಗ ಸ್ಥಾಪನೆಯಾಯಿತು.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0127",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 93,
@@ -3284,7 +4444,17 @@
     "option_4_kannada": "CRPF",
     "key_answer": "3",
     "explanation_english": "Correct Answer: (3) CISF\n\nExplanation: The Central Industrial Security Force (CISF, 1969) guards public sector undertakings, airports, seaports, atomic and space installations, and the Delhi Metro.\n\nOptions 1, 2 and 4 are incorrect: the BSF guards the borders, the RPF protects railway property and passengers, and the CRPF handles internal security and law and order.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) CISF\n\nವಿವರಣೆ: ಕೇಂದ್ರ ಕೈಗಾರಿಕಾ ಭದ್ರತಾ ಪಡೆ (CISF, 1969) ಸಾರ್ವಜನಿಕ ವಲಯದ ಉದ್ದಿಮೆಗಳು, ವಿಮಾನ ನಿಲ್ದಾಣಗಳು, ಬಂದರುಗಳಿಗೆ ಭದ್ರತೆ ನೀಡುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: BSF – ಗಡಿ, RPF – ರೈಲ್ವೆ, CRPF – ಆಂತರಿಕ ಭದ್ರತೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (3) CISF\n\nವಿವರಣೆ: ಕೇಂದ್ರ ಕೈಗಾರಿಕಾ ಭದ್ರತಾ ಪಡೆ (CISF, 1969) ಸಾರ್ವಜನಿಕ ವಲಯದ ಉದ್ದಿಮೆಗಳು, ವಿಮಾನ ನಿಲ್ದಾಣಗಳು, ಬಂದರುಗಳಿಗೆ ಭದ್ರತೆ ನೀಡುತ್ತದೆ.\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: BSF – ಗಡಿ, RPF – ರೈಲ್ವೆ, CRPF – ಆಂತರಿಕ ಭದ್ರತೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0005",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 94,
@@ -3319,7 +4489,23 @@
     "option_4_kannada": "243(1) ನೇ ವಿಧಿ",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) Article-243(1)\n\nExplanation: Article 243-I(1) (printed here as 243(1)) requires the Governor to constitute a State Finance Commission every five years to review the finances of Panchayats; Article 243Y extends this to municipalities.\n\nOptions 1, 2 and 3 are incorrect: Article 240 concerns the President's power to make regulations for certain Union Territories, Article 241 concerns High Courts for Union Territories, and Article 242 has been repealed.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) 243(1) ನೇ ವಿಧಿ\n\nವಿವರಣೆ: ವಿಧಿ 243-I(1) (ಇಲ್ಲಿ 243(1) ಎಂದು ಮುದ್ರಿತ) ಪ್ರಕಾರ ರಾಜ್ಯಪಾಲರು ಪ್ರತಿ ಐದು ವರ್ಷಕ್ಕೊಮ್ಮೆ ಪಂಚಾಯಿತಿಗಳ ಹಣಕಾಸು ಪರಿಶೀಲನೆಗೆ ರಾಜ್ಯ ಹಣಕಾಸು ಆಯೋಗ ರಚಿಸುತ್ತಾರೆ (ಪುರಸಭೆಗಳಿಗೆ 243Y).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ವಿಧಿ 240 – ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳ ನಿಯಮಾವಳಿ, 241 – ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳ ಹೈಕೋರ್ಟ್, 242 – ರದ್ದಾಗಿದೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) 243(1) ನೇ ವಿಧಿ\n\nವಿವರಣೆ: ವಿಧಿ 243-I(1) (ಇಲ್ಲಿ 243(1) ಎಂದು ಮುದ್ರಿತ) ಪ್ರಕಾರ ರಾಜ್ಯಪಾಲರು ಪ್ರತಿ ಐದು ವರ್ಷಕ್ಕೊಮ್ಮೆ ಪಂಚಾಯಿತಿಗಳ ಹಣಕಾಸು ಪರಿಶೀಲನೆಗೆ ರಾಜ್ಯ ಹಣಕಾಸು ಆಯೋಗ ರಚಿಸುತ್ತಾರೆ (ಪುರಸಭೆಗಳಿಗೆ 243Y).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: ವಿಧಿ 240 – ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳ ನಿಯಮಾವಳಿ, 241 – ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳ ಹೈಕೋರ್ಟ್, 242 – ರದ್ದಾಗಿದೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0102",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0113",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 95,
@@ -3354,7 +4540,17 @@
     "option_4_kannada": "122 ನೇ ವಿಧಿ",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) Article-123\n\nExplanation: Article 123 empowers the President to promulgate ordinances when either House of Parliament is not in session. (The Governor's corresponding power is in Article 213.)\n\nOptions 2, 3 and 4 are incorrect: Article 124 establishes the Supreme Court, Article 125 deals with judges' salaries, and Article 122 bars courts from inquiring into proceedings of Parliament.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 123 ನೇ ವಿಧಿ\n\nವಿವರಣೆ: ಸಂಸತ್ತು ಅಧಿವೇಶನದಲ್ಲಿಲ್ಲದಾಗ ರಾಷ್ಟ್ರಪತಿಗಳು ವಿಧಿ 123ರ ಅಡಿ ಸುಗ್ರೀವಾಜ್ಞೆ ಹೊರಡಿಸಬಹುದು (ರಾಜ್ಯಪಾಲರಿಗೆ ವಿಧಿ 213).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 124 – ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯ, 125 – ನ್ಯಾಯಾಧೀಶರ ವೇತನ, 122 – ಸಂಸತ್ತಿನ ಕಲಾಪ ನ್ಯಾಯಾಲಯ ಪರಿಶೀಲನೆಗೆ ಹೊರತು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 123 ನೇ ವಿಧಿ\n\nವಿವರಣೆ: ಸಂಸತ್ತು ಅಧಿವೇಶನದಲ್ಲಿಲ್ಲದಾಗ ರಾಷ್ಟ್ರಪತಿಗಳು ವಿಧಿ 123ರ ಅಡಿ ಸುಗ್ರೀವಾಜ್ಞೆ ಹೊರಡಿಸಬಹುದು (ರಾಜ್ಯಪಾಲರಿಗೆ ವಿಧಿ 213).\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: 124 – ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯ, 125 – ನ್ಯಾಯಾಧೀಶರ ವೇತನ, 122 – ಸಂಸತ್ತಿನ ಕಲಾಪ ನ್ಯಾಯಾಲಯ ಪರಿಶೀಲನೆಗೆ ಹೊರತು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0053",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 96,
@@ -3389,7 +4585,17 @@
     "option_4_kannada": "0.1625",
     "key_answer": "4",
     "explanation_english": "Correct Answer: (4) 0.1625\n\nExplanation: 25% of 65% = 0.25 × 0.65 = 0.1625 (i.e. 16.25%).\n\nOptions 1, 2 and 3 are incorrect: 16.25 is the value as a percentage, not as a number; 0.17 and 1.625 are wrong.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) 0.1625\n\nವಿವರಣೆ: 65% ರ 25% = 0.25 × 0.65 = 0.1625 (ಅಂದರೆ 16.25%).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: 16.25 ಶೇಕಡಾ ರೂಪ, ಸಂಖ್ಯೆಯಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (4) 0.1625\n\nವಿವರಣೆ: 65% ರ 25% = 0.25 × 0.65 = 0.1625 (ಅಂದರೆ 16.25%).\n\nಆಯ್ಕೆ 1, 2 ಮತ್ತು 3 ತಪ್ಪಾಗಿವೆ: 16.25 ಶೇಕಡಾ ರೂಪ, ಸಂಖ್ಯೆಯಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0008",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 97,
@@ -3425,7 +4631,17 @@
     "option_4_kannada": "53",
     "key_answer": "1",
     "explanation_english": "Correct Answer: (1) 13\n\nExplanation: Average = (4 + 17 + 11 + 20)/4 = 52/4 = 13.\n\nOptions 2, 3 and 4 are incorrect: 12 is a wrong average, and 50 and 53 are near the total (52), not the average.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 13\n\nವಿವರಣೆ: ಸರಾಸರಿ = (4 + 17 + 11 + 20)/4 = 52/4 = 13.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (1) 13\n\nವಿವರಣೆ: ಸರಾಸರಿ = (4 + 17 + 11 + 20)/4 = 52/4 = 13.\n\nಆಯ್ಕೆ 2, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0038",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 98,
@@ -3460,7 +4676,17 @@
     "option_4_kannada": "25%",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) 50%\n\nExplanation: Cricket = 120°, volley ball = 80°. Cricket players exceed volley ball players by (120 − 80)/80 × 100 = 50%.\n\nOptions 1, 3 and 4 are incorrect: 40° as a share of the whole circle would be about 11%, and 30%, 40% and 25% do not match the comparison with volley ball.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 50%\n\nವಿವರಣೆ: ಕ್ರಿಕೆಟ್ = 120°, ವಾಲಿಬಾಲ್ = 80°. ಹೆಚ್ಚಳ = (120 − 80)/80 × 100 = 50%.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 50%\n\nವಿವರಣೆ: ಕ್ರಿಕೆಟ್ = 120°, ವಾಲಿಬಾಲ್ = 80°. ಹೆಚ್ಚಳ = (120 − 80)/80 × 100 = 50%.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0040",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 99,
@@ -3494,7 +4720,23 @@
     "option_4_kannada": "a ಮತ್ತು b ಸರಿಯಾಗಿವೆ",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) a and c are correct.\n\nExplanation: Canada (provinces and territories) and Australia (states) are federations, with powers constitutionally divided between the national and regional governments.\n\nOptions 1, 3 and 4 are incorrect: Japan and Britain are unitary states.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a ಮತ್ತು c ಸರಿಯಾಗಿವೆ\n\nವಿವರಣೆ: ಕೆನಡಾ ಮತ್ತು ಆಸ್ಟ್ರೇಲಿಯಾ ಸಂಯುಕ್ತ (ಫೆಡರಲ್) ರಾಷ್ಟ್ರಗಳು – ಕೇಂದ್ರ ಮತ್ತು ಪ್ರಾಂತೀಯ/ರಾಜ್ಯ ಸರ್ಕಾರಗಳ ನಡುವೆ ಸಾಂವಿಧಾನಿಕ ಅಧಿಕಾರ ವಿಭಜನೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಜಪಾನ್ ಮತ್ತು ಬ್ರಿಟನ್ ಏಕಾತ್ಮಕ ರಾಷ್ಟ್ರಗಳು."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) a ಮತ್ತು c ಸರಿಯಾಗಿವೆ\n\nವಿವರಣೆ: ಕೆನಡಾ ಮತ್ತು ಆಸ್ಟ್ರೇಲಿಯಾ ಸಂಯುಕ್ತ (ಫೆಡರಲ್) ರಾಷ್ಟ್ರಗಳು – ಕೇಂದ್ರ ಮತ್ತು ಪ್ರಾಂತೀಯ/ರಾಜ್ಯ ಸರ್ಕಾರಗಳ ನಡುವೆ ಸಾಂವಿಧಾನಿಕ ಅಧಿಕಾರ ವಿಭಜನೆ.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಜಪಾನ್ ಮತ್ತು ಬ್ರಿಟನ್ ಏಕಾತ್ಮಕ ರಾಷ್ಟ್ರಗಳು.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0015",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0153",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 100,
@@ -3529,6 +4771,16 @@
     "option_4_kannada": "8000, 6000, 4000",
     "key_answer": "2",
     "explanation_english": "Correct Answer: (2) 8000, 8000, 4000\n\nExplanation: Total parts = 2 + 2 + 1 = 5. P = 20,000 × 2/5 = ₹8,000; Q = ₹8,000; R = 20,000 × 1/5 = ₹4,000.\n\nOptions 1, 3 and 4 are incorrect: their shares either do not add up to ₹20,000 or are not in the ratio 2 : 2 : 1.",
-    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 8000, 8000, 4000\n\nವಿವರಣೆ: ಒಟ್ಟು ಭಾಗಗಳು = 5. P = 20,000 × 2/5 = ₹8,000; Q = ₹8,000; R = ₹4,000.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಮೊತ್ತ ₹20,000 ಆಗುವುದಿಲ್ಲ ಅಥವಾ ಅನುಪಾತ 2 : 2 : 1 ಅಲ್ಲ."
+    "explanation_kannada": "ಸರಿಯಾದ ಉತ್ತರ: (2) 8000, 8000, 4000\n\nವಿವರಣೆ: ಒಟ್ಟು ಭಾಗಗಳು = 5. P = 20,000 × 2/5 = ₹8,000; Q = ₹8,000; R = ₹4,000.\n\nಆಯ್ಕೆ 1, 3 ಮತ್ತು 4 ತಪ್ಪಾಗಿವೆ: ಮೊತ್ತ ₹20,000 ಆಗುವುದಿಲ್ಲ ಅಥವಾ ಅನುಪಾತ 2 : 2 : 1 ಅಲ್ಲ.",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0009",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   }
 ]

@@ -32,6 +32,22 @@
       "August 2017",
       "Geography & Earth Systems",
       "Economic & Resource Geography"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0039",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2220",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -67,6 +83,22 @@
       "August 2017",
       "History",
       "Indian Freedom Struggle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0005",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.law.0024",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -102,6 +134,16 @@
       "August 2017",
       "Geography & Earth Systems",
       "Economic & Resource Geography"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0040",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -137,6 +179,22 @@
       "August 2017",
       "Environment, Ecology & Disaster Management",
       "Climate Change Science, Carbon Markets & Global Conventions"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0023",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.3001",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -172,6 +230,22 @@
       "August 2017",
       "International Relations & Global Institutions",
       "Regional & Multilateral Groupings"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0031",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7501",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -207,6 +281,28 @@
       "August 2017",
       "Geography & Earth Systems",
       "Climatology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0022",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2205",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -242,6 +338,16 @@
       "August 2017",
       "History",
       "World History"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0174",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -277,6 +383,28 @@
       "August 2017",
       "Environment, Ecology & Disaster Management",
       "Biodiversity, Wildlife Conservation & Protected Areas"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0028",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0039",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0244",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -312,6 +440,16 @@
       "August 2017",
       "International Relations & Global Institutions",
       "India's Foreign Policy & Bilateral Relations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0045",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -347,6 +485,22 @@
       "August 2017",
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0065",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0036",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -382,6 +536,28 @@
       "August 2017",
       "Geography & Earth Systems",
       "Physical Geography & Earth Systems (Geomorphology)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0010",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0185",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -429,6 +605,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.world_mapping_geopolitical_locations.international_land_borders_disputed_territories"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0042",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0070",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -464,6 +656,47 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0020",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0107",
+        "role": "secondary",
+        "statements": "4",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sch.0003",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sch.0004",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sch.0008",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sch.0010",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -499,6 +732,22 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0046",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0153",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -534,6 +783,40 @@
       "August 2017",
       "History",
       "Indian Freedom Struggle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0148",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0151",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0437",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0439",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0446",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -569,6 +852,16 @@
       "August 2017",
       "History",
       "Indian Freedom Struggle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0123",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -604,6 +897,28 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0010",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0096",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1211",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -639,6 +954,22 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Fundamental Rights, DPSP & Fundamental Duties"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0035",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0005",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -674,6 +1005,34 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0079",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0122",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0057",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0075",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -709,6 +1068,22 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0061",
+        "role": "primary",
+        "angle": "procedure",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0011",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -744,6 +1119,28 @@
       "August 2017",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0079",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0206",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0226",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -779,6 +1176,22 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0066",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.cmt.0019",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -814,6 +1227,16 @@
       "August 2017",
       "Indian Economy & Development",
       "Macroeconomic Fundamentals & National Income Accounting"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -849,6 +1272,22 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0053",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0032",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -884,6 +1323,22 @@
       "August 2017",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0199",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0738",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -919,6 +1374,28 @@
       "August 2017",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0078",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0006",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0224",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -954,6 +1431,28 @@
       "August 2017",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0194",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0044",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.cmt.0701",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -989,6 +1488,28 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Historical Background & Making of the Constitution"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0010",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0504",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0501",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1024,6 +1545,22 @@
       "August 2017",
       "Science, Technology & Defence",
       "Space Technology & Astronomy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0035",
+        "role": "primary",
+        "angle": "mission",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0036",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1059,6 +1596,28 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Federal Structure, Center-State Relations & Devolution"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0095",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0024",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sch.0006",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1094,6 +1653,22 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0107",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sch.0010",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1129,6 +1704,22 @@
       "August 2017",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0203",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0133",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1164,6 +1755,28 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Federal Structure, Center-State Relations & Devolution"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0154",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0506",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1199,6 +1812,28 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0105",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0134",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0017",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1234,6 +1869,16 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0135",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1269,6 +1914,22 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0053",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0008",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1304,6 +1965,28 @@
       "August 2017",
       "History",
       "Post-Independence India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0154",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.cmt.0011",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1339,6 +2022,22 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Good Governance & Administrative Reforms"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0125",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sec.0028",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1374,6 +2073,16 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0089",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1409,6 +2118,22 @@
       "August 2017",
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0010",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0070",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1455,6 +2180,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.karnataka_mapping_state_geography.western_ghats_peaks_elevations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0027",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0225",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1490,6 +2231,22 @@
       "August 2017",
       "Indian Society & Social Justice",
       "Social Institutions (Family, Marriage, Caste & Tribe)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0007",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0037",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1525,6 +2282,28 @@
       "August 2017",
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0009",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0057",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0064",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1560,6 +2339,16 @@
       "August 2017",
       "Indian Economy & Development",
       "Agriculture, Food Management & Subsidies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0059",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1595,6 +2384,16 @@
       "August 2017",
       "Geography & Earth Systems",
       "Economic & Resource Geography"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0061",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1630,6 +2429,16 @@
       "August 2017",
       "Indian Economy & Development",
       "Macroeconomic Fundamentals & National Income Accounting"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1665,6 +2474,22 @@
       "August 2017",
       "History",
       "Medieval India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0090",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0095",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1700,6 +2525,34 @@
       "August 2017",
       "Environment, Ecology & Disaster Management",
       "Biodiversity, Wildlife Conservation & Protected Areas"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0022",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0030",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.3106",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3014",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1735,6 +2588,28 @@
       "August 2017",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0200",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0142",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0419",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1770,6 +2645,28 @@
       "August 2017",
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0015",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0052",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0018",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1805,6 +2702,22 @@
       "August 2017",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0193",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0113",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1840,6 +2753,28 @@
       "August 2017",
       "Indian Economy & Development",
       "Agriculture, Food Management & Subsidies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0041",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0008",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1875,6 +2810,16 @@
       "August 2017",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0024",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1910,6 +2855,40 @@
       "August 2017",
       "History",
       "Medieval India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0086",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0005",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0251",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0252",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0205",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1945,6 +2924,22 @@
       "August 2017",
       "History",
       "Post-Independence India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0157",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0015",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1980,6 +2975,16 @@
       "August 2017",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0064",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2015,6 +3020,22 @@
       "August 2017",
       "Environment, Ecology & Disaster Management",
       "Risk Reduction, Resilience & Global Conventions"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0034",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.3201",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2050,6 +3071,28 @@
       "August 2017",
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0009",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0015",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0117",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2085,6 +3128,34 @@
       "August 2017",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4212",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4206",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4209",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2120,6 +3191,28 @@
       "August 2017",
       "International Relations & Global Institutions",
       "India's Foreign Policy & Bilateral Relations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0007",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0054",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2356",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2155,6 +3248,22 @@
       "August 2017",
       "Indian Economy & Development",
       "Infrastructure, Energy & Investment Models"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0053",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.4604",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2190,6 +3299,22 @@
       "August 2017",
       "International Relations & Global Institutions",
       "Global Institutions, Agreements & Treaties"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0025",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7402",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2225,6 +3350,34 @@
       "August 2017",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0061",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0060",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0710",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0902",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2260,6 +3413,22 @@
       "August 2017",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0020",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4201",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2295,6 +3464,16 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "E-Governance Models & Digital Public Infrastructure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0054",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2330,6 +3509,16 @@
       "August 2017",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0026",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2365,6 +3554,28 @@
       "August 2017",
       "International Relations & Global Institutions",
       "Global Institutions, Agreements & Treaties"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0064",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0022",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.4701",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2400,6 +3611,22 @@
       "August 2017",
       "History",
       "Post-Independence India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0011",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0060",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2435,6 +3662,22 @@
       "August 2017",
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0015",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0050",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2470,6 +3713,16 @@
       "August 2017",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0021",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2505,6 +3758,16 @@
       "August 2017",
       "Indian Economy & Development",
       "Infrastructure, Energy & Investment Models"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0064",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2540,6 +3803,40 @@
       "August 2017",
       "Indian Society & Social Justice",
       "Poverty, Inequality & Developmental Challenges"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0005",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0031",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4020",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7503",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7601",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2575,6 +3872,22 @@
       "August 2017",
       "Geography & Earth Systems",
       "Physical Geography & Earth Systems (Geomorphology)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0004",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2610,6 +3923,28 @@
       "August 2017",
       "Indian Society & Social Justice",
       "Social Sector Development (Health & Education)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0039",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0702",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2645,6 +3980,28 @@
       "August 2017",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0194",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0011",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0728",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2680,6 +4037,22 @@
       "August 2017",
       "Art, Culture & Heritage",
       "Indian Literature & Languages"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0038",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0113",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2715,6 +4088,16 @@
       "August 2017",
       "History",
       "Modern India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0098",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2750,6 +4133,34 @@
       "August 2017",
       "History",
       "Medieval India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0031",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0084",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0214",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0250",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2785,6 +4196,28 @@
       "August 2017",
       "History",
       "Medieval India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0083",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0238",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0244",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2820,6 +4253,22 @@
       "August 2017",
       "History",
       "Indian Freedom Struggle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0136",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0413",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2855,6 +4304,22 @@
       "August 2017",
       "Indian Economy & Development",
       "External Sector, Balance of Payments & Foreign Trade"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0058",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4701",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2890,6 +4355,28 @@
       "August 2017",
       "Indian Society & Social Justice",
       "Social Sector Development (Health & Education)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0040",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0029",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.scm.5301",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2925,6 +4412,22 @@
       "August 2017",
       "Indian Society & Social Justice",
       "Social Sector Development (Health & Education)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0029",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0129",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2960,6 +4463,22 @@
       "August 2017",
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0083",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2348",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2995,6 +4514,22 @@
       "August 2017",
       "Indian Society & Social Justice",
       "Urbanisation & Urban Social Issues"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0055",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0014",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3030,6 +4565,28 @@
       "August 2017",
       "History",
       "Modern India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0113",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0140",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.cmt.0403",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3065,6 +4622,22 @@
       "August 2017",
       "History",
       "Indian Freedom Struggle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0148",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0439",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3100,6 +4673,22 @@
       "August 2017",
       "History",
       "World History"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0177",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0628",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3135,6 +4724,22 @@
       "August 2017",
       "International Relations & Global Institutions",
       "Regional & Multilateral Groupings"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0031",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7503",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3170,6 +4775,22 @@
       "August 2017",
       "Indian Society & Social Justice",
       "Welfare Schemes for Vulnerable Sections"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0036",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0025",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3205,6 +4826,28 @@
       "August 2017",
       "Science, Technology & Defence",
       "Defence Technology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0042",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0043",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.5501",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3240,6 +4883,22 @@
       "August 2017",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0200",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0706",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3275,6 +4934,16 @@
       "August 2017",
       "General Knowledge (Miscellaneous)",
       "Awards & Honours"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0014",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.5,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3321,6 +4990,40 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.karnataka_mapping_state_geography.river_basins_waterfalls_reservoirs"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0077",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0023",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0025",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0026",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0022",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3356,6 +5059,16 @@
       "August 2017",
       "Indian Polity, Constitution & Governance",
       "Statutory, Regulatory & Quasi-Judicial Bodies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0109",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3391,6 +5104,22 @@
       "August 2017",
       "Sports",
       "Major Sports, Tournaments & Achievements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0005",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1813",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3426,6 +5155,28 @@
       "August 2017",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0026",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0020",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4240",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3472,6 +5223,28 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.karnataka_mapping_state_geography.river_basins_waterfalls_reservoirs"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0026",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0223",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0209",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3507,6 +5280,22 @@
       "August 2017",
       "History",
       "Medieval India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0070",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0210",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3542,6 +5331,22 @@
       "August 2017",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0185",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0705",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   }
 ]

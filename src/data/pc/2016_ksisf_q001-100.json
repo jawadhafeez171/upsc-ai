@@ -36,7 +36,29 @@
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0055",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0078",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0230",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 2,
@@ -75,7 +97,29 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0185",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0904",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 3,
@@ -114,7 +158,23 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0906",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 4,
@@ -153,7 +213,23 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0191",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0720",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 5,
@@ -192,7 +268,23 @@
       "Art, Culture & Heritage",
       "Art, Architecture & Cultural Heritage of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0062",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0910",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 6,
@@ -231,7 +323,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0006",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 7,
@@ -270,7 +372,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 8,
@@ -309,7 +421,17 @@
       "Science, Technology & Defence",
       "Biotechnology, Health & Life Sciences"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0026",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 9,
@@ -348,7 +470,17 @@
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0015",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 10,
@@ -387,7 +519,17 @@
       "Geography & Earth Systems",
       "Climatology"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0017",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 11,
@@ -426,7 +568,23 @@
       "Indian Polity, Constitution & Governance",
       "Statutory, Regulatory & Quasi-Judicial Bodies"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0110",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0117",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 12,
@@ -465,7 +623,23 @@
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0012",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1906",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 13,
@@ -504,7 +678,23 @@
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0064",
+        "role": "primary",
+        "angle": "procedure",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0041",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 14,
@@ -543,7 +733,23 @@
       "Indian Polity, Constitution & Governance",
       "Indian Judiciary & Judicial System"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0070",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0046",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 15,
@@ -582,7 +788,17 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0124",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 16,
@@ -621,7 +837,29 @@
       "History",
       "Modern India"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0107",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0100",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0315",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 17,
@@ -660,7 +898,17 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0150",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 18,
@@ -699,7 +947,23 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0026",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0217",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 19,
@@ -738,7 +1002,23 @@
       "Environment, Ecology & Disaster Management",
       "Climate Change Science, Carbon Markets & Global Conventions"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0021",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.3301",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 20,
@@ -777,7 +1057,23 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0129",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0319",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 21,
@@ -816,7 +1112,23 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0042",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0101",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 22,
@@ -855,7 +1167,17 @@
       "History",
       "Medieval India"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0089",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 23,
@@ -894,7 +1216,29 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0131",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0416",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 24,
@@ -933,7 +1277,23 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0185",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0709",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 25,
@@ -972,7 +1332,23 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0033",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 26,
@@ -1011,7 +1387,17 @@
       "History",
       "History of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0197",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 27,
@@ -1050,7 +1436,17 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 28,
@@ -1089,7 +1485,17 @@
       "Indian Polity, Constitution & Governance",
       "Governance, Administration & Public Policy in Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0133",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.55,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 29,
@@ -1128,7 +1534,23 @@
       "Geography & Earth Systems",
       "Karnataka Mapping & Spatial Geography"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0026",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0081",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 30,
@@ -1167,7 +1589,29 @@
       "Geography & Earth Systems",
       "World Mapping & Geopolitical Locations"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0017",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0008",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0146",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 31,
@@ -1206,7 +1650,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5101",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 32,
@@ -1245,7 +1705,17 @@
       "Geography & Earth Systems",
       "World Mapping & Geopolitical Locations"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0025",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 33,
@@ -1284,7 +1754,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 34,
@@ -1323,7 +1803,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0008",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 35,
@@ -1362,7 +1852,23 @@
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0063",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0042",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 36,
@@ -1401,7 +1907,17 @@
       "Indian Polity, Constitution & Governance",
       "Fundamental Rights, DPSP & Fundamental Duties"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0040",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 37,
@@ -1440,7 +1956,29 @@
       "Indian Polity, Constitution & Governance",
       "Federal Structure, Center-State Relations & Devolution"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0084",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0099",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sch.0007",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 38,
@@ -1479,7 +2017,17 @@
       "Indian Polity, Constitution & Governance",
       "Fundamental Rights, DPSP & Fundamental Duties"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0024",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 39,
@@ -1518,7 +2066,23 @@
       "International Relations & Global Institutions",
       "Indian Diaspora"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0043",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.8001",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 40,
@@ -1557,7 +2121,29 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0057",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0813",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 41,
@@ -1596,7 +2182,35 @@
       "Art, Culture & Heritage",
       "Art, Architecture & Cultural Heritage of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0059",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0060",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0140",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0707",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 42,
@@ -1635,7 +2249,23 @@
       "Indian Economy & Development",
       "Economy & Development of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0078",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 43,
@@ -1674,7 +2304,23 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0901",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 44,
@@ -1713,7 +2359,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0008",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 45,
@@ -1752,7 +2408,23 @@
       "Art, Culture & Heritage",
       "Performing Arts (Dance, Music, Theatre & Puppetry)"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0028",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0864",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 46,
@@ -1791,7 +2463,23 @@
       "Art, Culture & Heritage",
       "Fairs, Festivals, Crafts & UNESCO Heritage"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0043",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0804",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 47,
@@ -1830,7 +2518,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0009",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 48,
@@ -1869,7 +2567,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0020",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 49,
@@ -1908,7 +2616,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0004",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 50,
@@ -1947,7 +2665,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0024",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0013",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 51,
@@ -1986,7 +2720,23 @@
       "Indian Polity, Constitution & Governance",
       "Statutory, Regulatory & Quasi-Judicial Bodies"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0021",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0111",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 52,
@@ -2025,7 +2775,23 @@
       "Indian Economy & Development",
       "Economy & Development of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0077",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0086",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 53,
@@ -2064,7 +2830,23 @@
       "History",
       "Post-Independence India"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0105",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0152",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 54,
@@ -2103,7 +2885,17 @@
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0020",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 55,
@@ -2142,7 +2934,17 @@
       "Art, Culture & Heritage",
       "Martial Arts, Traditional Sports & Indian Calendar Systems"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0007",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 56,
@@ -2181,7 +2983,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0009",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 57,
@@ -2220,7 +3032,23 @@
       "Art, Culture & Heritage",
       "Martial Arts, Traditional Sports & Indian Calendar Systems"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0006",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 58,
@@ -2259,7 +3087,23 @@
       "Communication Paper (General Kannada, General English & Computer Knowledge)",
       "General Kannada"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0067",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 59,
@@ -2298,7 +3142,23 @@
       "Art, Culture & Heritage",
       "Art, Architecture & Cultural Heritage of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0069",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 60,
@@ -2337,7 +3197,23 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0027",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0233",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 61,
@@ -2376,7 +3252,23 @@
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0065",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0055",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 62,
@@ -2415,7 +3307,29 @@
       "Art, Culture & Heritage",
       "Indian Architecture & Sculpture"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0009",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0813",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 63,
@@ -2454,7 +3368,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0011",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 64,
@@ -2493,7 +3417,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "Quantitative Aptitude & Basic Numeracy"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.qnt.0036",
+        "role": "primary",
+        "angle": "calculation",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 65,
@@ -2532,7 +3466,17 @@
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0061",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 66,
@@ -2571,7 +3515,23 @@
       "International Relations & Global Institutions",
       "Regional & Multilateral Groupings"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0031",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7503",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 67,
@@ -2610,7 +3570,23 @@
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0060",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0024",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 68,
@@ -2649,7 +3625,17 @@
       "Art, Culture & Heritage",
       "Cultural Institutions, Numismatics & Heritage Governance"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0033",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 69,
@@ -2688,7 +3674,29 @@
       "Indian Economy & Development",
       "Economy & Development of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0029",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0131",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 70,
@@ -2727,7 +3735,23 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0026",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0211",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 71,
@@ -2766,7 +3790,23 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0005",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0024",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 72,
@@ -2805,7 +3845,23 @@
       "Art, Culture & Heritage",
       "Performing Arts (Dance, Music, Theatre & Puppetry)"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0069",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0197",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 73,
@@ -2844,7 +3900,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0009",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 74,
@@ -2883,7 +3955,23 @@
       "Geography & Earth Systems",
       "Oceanography & Marine Systems"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0024",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.map.0019",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 75,
@@ -2922,7 +4010,17 @@
       "Science, Technology & Defence",
       "Space Technology & Astronomy"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0036",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 76,
@@ -2961,7 +4059,23 @@
       "International Relations & Global Institutions",
       "Global Institutions, Agreements & Treaties"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0028",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sec.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 77,
@@ -3000,7 +4114,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 78,
@@ -3039,7 +4163,17 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0143",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 79,
@@ -3078,7 +4212,35 @@
       "Art, Culture & Heritage",
       "Art, Architecture & Cultural Heritage of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0060",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0139",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0140",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0141",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 80,
@@ -3117,7 +4279,17 @@
       "Art, Culture & Heritage",
       "Indian Architecture & Sculpture"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0009",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 81,
@@ -3156,7 +4328,35 @@
       "History",
       "Modern India"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0114",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0116",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0305",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.0306",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 82,
@@ -3195,7 +4395,23 @@
       "History",
       "Ancient India"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0028",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0131",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 83,
@@ -3234,7 +4450,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0023",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 84,
@@ -3273,7 +4505,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0007",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 85,
@@ -3312,7 +4554,17 @@
       "Geography & Earth Systems",
       "Economic & Resource Geography"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0062",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 86,
@@ -3351,7 +4603,23 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0015",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0016",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 87,
@@ -3390,7 +4658,23 @@
       "Geography & Earth Systems",
       "Geography of Karnataka"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0081",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0227",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 88,
@@ -3429,7 +4713,23 @@
       "Geography & Earth Systems",
       "Economic & Resource Geography"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0059",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 89,
@@ -3468,7 +4768,17 @@
       "Geography & Earth Systems",
       "Economic & Resource Geography"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0063",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 90,
@@ -3507,7 +4817,29 @@
       "Geography & Earth Systems",
       "Economic & Resource Geography"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0063",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2344",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 91,
@@ -3546,7 +4878,17 @@
       "Geography & Earth Systems",
       "Climatology"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0021",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 92,
@@ -3585,7 +4927,17 @@
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0020",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 93,
@@ -3624,7 +4976,17 @@
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0024",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 94,
@@ -3663,7 +5025,17 @@
       "General Mental Ability, Quantitative Aptitude & Comprehension",
       "General Mental Ability & Logical Reasoning"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.rsn.0007",
+        "role": "primary",
+        "angle": "reasoning",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 95,
@@ -3702,7 +5074,29 @@
       "Science, Technology & Defence",
       "Space Technology & Astronomy"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0019",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0034",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5422",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 96,
@@ -3741,7 +5135,17 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0137",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 97,
@@ -3780,7 +5184,23 @@
       "History",
       "Indian Freedom Struggle"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0142",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0419",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 98,
@@ -3819,7 +5239,23 @@
       "History",
       "Medieval India"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0091",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0256",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 99,
@@ -3858,7 +5294,17 @@
       "History",
       "Modern India"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0101",
+        "role": "primary",
+        "angle": "chronology",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 100,
@@ -3897,6 +5343,22 @@
       "History",
       "Modern India"
     ],
-    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016"
+    "exam_name": "Karnataka State Industrial Security Force (KSISF) Constable Exam - 2016",
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0108",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0310",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   }
 ]

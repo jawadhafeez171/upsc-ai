@@ -32,6 +32,22 @@
       "December 2011",
       "Sports",
       "Major Sports, Tournaments & Achievements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0007",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1823",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -67,6 +83,16 @@
       "December 2011",
       "Indian Economy & Development",
       "Infrastructure, Energy & Investment Models"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0064",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -102,6 +128,16 @@
       "December 2011",
       "Art, Culture & Heritage",
       "Indian Literature & Languages"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0038",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -137,6 +173,22 @@
       "December 2011",
       "Indian Society & Social Justice",
       "Population Dynamics & Demographic Issues"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0040",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.9803",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -172,6 +224,22 @@
       "December 2011",
       "Indian Society & Social Justice",
       "Role of Women & Women's Movements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0022",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0040",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -207,6 +275,22 @@
       "December 2011",
       "Internal Security",
       "Border Management & Coastal Security"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0017",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0038",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -242,6 +326,22 @@
       "December 2011",
       "History",
       "Modern India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.55,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0326",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -277,6 +377,22 @@
       "December 2011",
       "Science, Technology & Defence",
       "Biotechnology, Health & Life Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0027",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0060",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -312,6 +428,22 @@
       "December 2011",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0026",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0021",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -347,6 +479,16 @@
       "December 2011",
       "Geography & Earth Systems",
       "Economic & Resource Geography"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0014",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.5,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -393,6 +535,28 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.karnataka_mapping_state_geography.agro_climatic_zones_mineral_belts"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0028",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0012",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0239",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -428,6 +592,22 @@
       "December 2011",
       "Science, Technology & Defence",
       "Space Technology & Astronomy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0036",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5434",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -463,6 +643,16 @@
       "December 2011",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0060",
+        "role": "primary",
+        "angle": "technology",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -498,6 +688,16 @@
       "December 2011",
       "Indian Economy & Development",
       "Macroeconomic Fundamentals & National Income Accounting"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0067",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -533,6 +733,22 @@
       "December 2011",
       "Environment, Ecology & Disaster Management",
       "Biodiversity, Wildlife Conservation & Protected Areas"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0012",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0009",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -568,6 +784,22 @@
       "December 2011",
       "Science, Technology & Defence",
       "Applied & Fundamental Sciences"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0060",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0014",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -603,6 +835,16 @@
       "December 2011",
       "International Relations & Global Institutions",
       "India's Foreign Policy & Bilateral Relations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0003",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.5,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -638,6 +880,22 @@
       "December 2011",
       "Environment, Ecology & Disaster Management",
       "Climate Change Science, Carbon Markets & Global Conventions"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0030",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.env.0043",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -673,6 +931,16 @@
       "December 2011",
       "International Relations & Global Institutions",
       "India's Foreign Policy & Bilateral Relations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0014",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.55,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -708,6 +976,22 @@
       "December 2011",
       "History",
       "Ancient India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0014",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sit.0114",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -743,6 +1027,28 @@
       "December 2011",
       "General Knowledge (Miscellaneous)",
       "Awards & Honours"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0057",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0988",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -778,6 +1084,16 @@
       "December 2011",
       "General Knowledge (Miscellaneous)",
       "Books & Authors"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0042",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.6,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -813,6 +1129,28 @@
       "December 2011",
       "International Relations & Global Institutions",
       "India's Foreign Policy & Bilateral Relations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0010",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0054",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0019",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -848,6 +1186,16 @@
       "December 2011",
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0065",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -883,6 +1231,22 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Indian Judiciary & Judicial System"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0070",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0073",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -930,6 +1294,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.world_mapping_geopolitical_locations.places_in_news_conflict_zones"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0036",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0019",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -977,6 +1357,28 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.world_mapping_geopolitical_locations.places_in_news_conflict_zones"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0036",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0019",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7402",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1012,6 +1414,28 @@
       "December 2011",
       "General Knowledge (Miscellaneous)",
       "Important Days & Observances"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0078",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0049",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.6103",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1047,6 +1471,22 @@
       "December 2011",
       "Indian Society & Social Justice",
       "Social Empowerment, Communalism, Regionalism & Secularism"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0044",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0016",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1082,6 +1522,22 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Statutory, Regulatory & Quasi-Judicial Bodies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0109",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0111",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1117,6 +1573,28 @@
       "December 2011",
       "Art, Culture & Heritage",
       "Martial Arts, Traditional Sports & Indian Calendar Systems"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0054",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0985",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0414",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1152,6 +1630,16 @@
       "December 2011",
       "International Relations & Global Institutions",
       "India's Foreign Policy & Bilateral Relations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0014",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1187,6 +1675,16 @@
       "December 2011",
       "International Relations & Global Institutions",
       "India's Foreign Policy & Bilateral Relations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0011",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1222,6 +1720,16 @@
       "December 2011",
       "Sports",
       "Major Sports, Tournaments & Achievements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0005",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1257,6 +1765,28 @@
       "December 2011",
       "Sports",
       "Olympic & Multi-Sport Events"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0036",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0003",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.3001",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1292,6 +1822,22 @@
       "December 2011",
       "Sports",
       "Major Sports, Tournaments & Achievements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.gkn.0007",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1824",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1327,6 +1873,28 @@
       "December 2011",
       "Indian Society & Social Justice",
       "Social Institutions (Family, Marriage, Caste & Tribe)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0031",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0007",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0122",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1362,6 +1930,22 @@
       "December 2011",
       "Science, Technology & Defence",
       "Defence Technology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sci.0040",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.5515",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1397,6 +1981,16 @@
       "December 2011",
       "International Relations & Global Institutions",
       "India's Foreign Policy & Bilateral Relations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0005",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.5,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1432,6 +2026,22 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Indian Judiciary & Judicial System"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0026",
+        "role": "primary",
+        "angle": "case law",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0050",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1467,6 +2077,28 @@
       "December 2011",
       "History",
       "Indian Freedom Struggle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0129",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.gkn.0026",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0319",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1502,6 +2134,16 @@
       "December 2011",
       "History",
       "Indian Freedom Struggle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0136",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1537,6 +2179,34 @@
       "December 2011",
       "History",
       "Ancient India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0041",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0038",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0929",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.0150",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1572,6 +2242,28 @@
       "December 2011",
       "History",
       "Medieval India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0091",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0088",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0206",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1607,6 +2299,28 @@
       "December 2011",
       "History",
       "Indian Freedom Struggle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0126",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0404",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0407",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1642,6 +2356,22 @@
       "December 2011",
       "History",
       "Modern India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0111",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0063",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1677,6 +2407,22 @@
       "December 2011",
       "History",
       "Indian Freedom Struggle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0136",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0412",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1712,6 +2458,40 @@
       "December 2011",
       "History",
       "Indian Freedom Struggle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0150",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0140",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0404",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.txt.0403",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0437",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1747,6 +2527,22 @@
       "December 2011",
       "History",
       "Ancient India"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0040",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0125",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1782,6 +2578,16 @@
       "December 2011",
       "History",
       "Indian Freedom Struggle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0137",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1817,6 +2623,22 @@
       "December 2011",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0200",
+        "role": "primary",
+        "angle": "event",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.evt.0705",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1852,6 +2674,22 @@
       "December 2011",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0202",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0067",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1887,6 +2725,22 @@
       "December 2011",
       "Art, Culture & Heritage",
       "Schools of Indian Philosophy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0024",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0036",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1922,6 +2776,22 @@
       "December 2011",
       "History",
       "Indian Freedom Struggle"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0139",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.65,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0147",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1957,6 +2827,28 @@
       "December 2011",
       "Art, Culture & Heritage",
       "Indian Literature & Languages"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.art.0049",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.his.0055",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.per.0151",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -1993,7 +2885,29 @@
       "Geography & Earth Systems",
       "Oceanography & Marine Systems"
     ],
-    "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/kas_pyq/gs/2011_56.png"
+    "image_url": "https://pub-254f3b08f36043179a6e58ed994fa499.r2.dev/questions/kas_pyq/gs/2011_56.png",
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0027",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2137",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2138",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
+    ]
   },
   {
     "question_number": 57,
@@ -2028,6 +2942,34 @@
       "December 2011",
       "Geography & Earth Systems",
       "Physical Geography & Earth Systems (Geomorphology)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0007",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2017",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2018",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2019",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2063,6 +3005,16 @@
       "December 2011",
       "Geography & Earth Systems",
       "Physical Geography & Earth Systems (Geomorphology)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0010",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2098,6 +3050,22 @@
       "December 2011",
       "Geography & Earth Systems",
       "Indian Physical Geography & Monsoon Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0056",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0031",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2145,6 +3113,28 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.world_mapping_geopolitical_locations.international_land_borders_disputed_territories"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0069",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0191",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2192,6 +3182,16 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.world_mapping_geopolitical_locations.enclosed_seas_bordering_nations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0022",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2238,6 +3238,22 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.karnataka_mapping_state_geography.western_ghats_peaks_elevations"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0047",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0077",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2284,6 +3300,46 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.infrastructure_ports_transport_corridors"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.map.0016",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0064",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0129",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0130",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0131",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0132",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2319,6 +3375,22 @@
       "December 2011",
       "Geography & Earth Systems",
       "Climatology"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0017",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2104",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2354,6 +3426,28 @@
       "December 2011",
       "Geography & Earth Systems",
       "Physical Geography & Earth Systems (Geomorphology)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0011",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0052",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0007",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2389,6 +3483,22 @@
       "December 2011",
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0037",
+        "role": "primary",
+        "angle": "location",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2215",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2435,6 +3545,34 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.indian_mapping_spatial_geography.river_systems_tributaries_spatial_ordering"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0052",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0001",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0006",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.plc.0018",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2470,6 +3608,22 @@
       "December 2011",
       "Science, Technology & Defence",
       "Space Technology & Astronomy"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0003",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.sci.0036",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2516,6 +3670,16 @@
     },
     "secondary_node_ids": [
       "geography_earth_systems.karnataka_mapping_state_geography.agro_climatic_zones_mineral_belts"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0078",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2551,6 +3715,22 @@
       "December 2011",
       "Environment, Ecology & Disaster Management",
       "Biodiversity, Wildlife Conservation & Protected Areas"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.env.0008",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0032",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2586,6 +3766,22 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0064",
+        "role": "primary",
+        "angle": "procedure",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0041",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2621,6 +3817,22 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0066",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.cmt.0020",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2656,6 +3868,22 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Statutory, Regulatory & Quasi-Judicial Bodies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0117",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.soc.0011",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2691,6 +3919,28 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Local Governance (Panchayati Raj & Municipalities)"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0022",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0105",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.8803",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2726,6 +3976,22 @@
       "December 2011",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.his.0160",
+        "role": "primary",
+        "angle": "personality",
+        "confidence": 0.75,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.art.0044",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2761,6 +4027,16 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Fundamental Rights, DPSP & Fundamental Duties"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0040",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2796,6 +4072,28 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Union Executive & State Executive"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0051",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0057",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0036",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2831,6 +4129,22 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0081",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0055",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2866,6 +4180,22 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Federal Structure, Center-State Relations & Devolution"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0084",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.sch.0007",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2901,6 +4231,22 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0083",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.irl.0041",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2936,6 +4282,28 @@
       "December 2011",
       "Internal Security",
       "Security Forces, Intelligence Agencies & Statutory Mandates"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.sec.0012",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0083",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.1106",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -2971,6 +4339,34 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Salient Features, Amendments & Basic Structure"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0049",
+        "role": "primary",
+        "angle": "case law",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0047",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.arl.0087",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.amd.0004",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3006,6 +4402,22 @@
       "December 2011",
       "History",
       "History of Karnataka"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0011",
+        "role": "primary",
+        "angle": "current",
+        "confidence": 0.7,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0140",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3041,6 +4453,16 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Fundamental Rights, DPSP & Fundamental Duties"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0041",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3076,6 +4498,22 @@
       "December 2011",
       "Indian Polity, Constitution & Governance",
       "Parliament & State Legislatures"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.pol.0058",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.pol.0015",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3111,6 +4549,16 @@
       "December 2011",
       "Indian Economy & Development",
       "Macroeconomic Fundamentals & National Income Accounting"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0004",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3146,6 +4594,28 @@
       "December 2011",
       "Indian Economy & Development",
       "Fiscal Policy, Public Finance & Taxation"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0029",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4308",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4310",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3181,6 +4651,16 @@
       "December 2011",
       "Indian Economy & Development",
       "Fiscal Policy, Public Finance & Taxation"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0031",
+        "role": "primary",
+        "angle": "law",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3216,6 +4696,22 @@
       "December 2011",
       "Indian Economy & Development",
       "Macroeconomic Fundamentals & National Income Accounting"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0006",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4030",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3251,6 +4747,22 @@
       "December 2011",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0021",
+        "role": "primary",
+        "angle": "provision",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4222",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3286,6 +4798,22 @@
       "December 2011",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0024",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.8,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0033",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3321,6 +4849,16 @@
       "December 2011",
       "Indian Economy & Development",
       "Monetary Policy & Banking Architecture"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0025",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3356,6 +4894,22 @@
       "December 2011",
       "International Relations & Global Institutions",
       "Regional & Multilateral Groupings"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.irl.0031",
+        "role": "primary",
+        "angle": "institution",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.ins.7503",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3391,6 +4945,34 @@
       "December 2011",
       "Indian Economy & Development",
       "External Sector, Balance of Payments & Foreign Trade"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0058",
+        "role": "primary",
+        "angle": "concept",
+        "confidence": 0.95,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4701",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4702",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4715",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3426,6 +5008,28 @@
       "December 2011",
       "Indian Economy & Development",
       "External Sector, Balance of Payments & Foreign Trade"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0050",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0060",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4511",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3461,6 +5065,16 @@
       "December 2011",
       "Indian Economy & Development",
       "Planning, Mobilisation of Resources & Inclusive Growth"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0061",
+        "role": "primary",
+        "angle": "policy",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3496,6 +5110,22 @@
       "December 2011",
       "Indian Economy & Development",
       "Planning, Mobilisation of Resources & Inclusive Growth"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0023",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.4230",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3531,6 +5161,22 @@
       "December 2011",
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.geo.0065",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.2348",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3566,6 +5212,28 @@
       "December 2011",
       "Geography & Earth Systems",
       "Human Geography & Population Settlements"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.soc.0018",
+        "role": "primary",
+        "angle": "data",
+        "confidence": 0.9,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.geo.0065",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "ent.con.8704",
+        "role": "entity",
+        "source": "claude",
+        "verified": false
+      }
     ]
   },
   {
@@ -3601,6 +5269,22 @@
       "December 2011",
       "Indian Economy & Development",
       "Agriculture, Food Management & Subsidies"
+    ],
+    "kg_tags": [
+      {
+        "node_id": "gsp.eco.0040",
+        "role": "primary",
+        "angle": "scheme",
+        "confidence": 0.85,
+        "source": "claude",
+        "verified": false
+      },
+      {
+        "node_id": "gsp.eco.0035",
+        "role": "secondary",
+        "source": "claude",
+        "verified": false
+      }
     ]
   }
 ]
