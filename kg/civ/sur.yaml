@@ -1,0 +1,32 @@
+# Civil Engineering map: Surveying (code sur).
+map: civ
+subject: sur
+nodes:
+
+- id: civ.sur.0001
+  level: 1
+  label: "Surveying"
+  aliases: ["Land Surveying", "Geomatics"]
+  description: "Chain, compass, levelling, theodolite, tacheometric, curve, photogrammetric and modern surveying."
+  exam_tags: {set: [civil_engineering_exams]}
+  sources: ["KPSC AE/AEE (Civil) technical-paper syllabus", "GATE Civil Engineering syllabus"]
+
+- {id: civ.sur.0002, level: 2, home: civ.sur.0001, label: "Fundamentals & Linear Measurement", aliases: ["Chain Surveying", "Ranging", "Principles of Surveying", "Cadastral Survey", "Topographic Survey"], description: "Principles, classification and chain and tape surveying."}
+
+- {id: civ.sur.0003, level: 2, home: civ.sur.0001, label: "Compass Surveying", aliases: ["Bearing", "Whole Circle Bearing", "Reduced Bearing", "Magnetic Declination", "Local Attraction"], description: "Bearings, declination and compass traversing."}
+
+- {id: civ.sur.0004, level: 2, home: civ.sur.0001, label: "Levelling & Contouring", aliases: ["Levelling", "Reduced Level", "Contours", "Contour Interval"], description: "Levelling methods, reduction of levels, contours and their characteristics."}
+
+- {id: civ.sur.0005, level: 2, home: civ.sur.0001, label: "Theodolite & Traversing", aliases: ["Theodolite", "Traverse", "Latitude and Departure", "Triangulation"], description: "Theodolite operations, traversing and its adjustment."}
+
+- {id: civ.sur.0006, level: 2, home: civ.sur.0001, label: "Tacheometry & Trigonometric Levelling", aliases: ["Tacheometry", "Stadia"], description: "Tacheometric surveying and trigonometric levelling."}
+
+- {id: civ.sur.0007, level: 2, home: civ.sur.0001, label: "Curves", aliases: ["Simple Curve", "Transition Curve", "Vertical Curve"], description: "Setting out of horizontal and vertical curves."}
+
+- {id: civ.sur.0008, level: 2, home: civ.sur.0001, label: "Plane Table & Area-Volume Computation", aliases: ["Plane Table Surveying", "Simpson's Rule", "Trapezoidal Rule"], description: "Plane tabling and computation of areas and volumes."}
+
+- {id: civ.sur.0009, level: 2, home: civ.sur.0001, label: "Photogrammetry, Remote Sensing & GIS", aliases: ["Aerial Photogrammetry", "Scale of Photograph", "GPS", "Total Station", "Parallax", "Space Resection", "Camera Calibration", "Flying Height", "Digital Photogrammetry"], description: "Photogrammetry, remote sensing, GIS, GPS and electronic surveying instruments."}
+
+- {id: civ.sur.0010, level: 2, home: civ.sur.0001, label: "Field Astronomy & Geodesy", aliases: ["Celestial Sphere", "Obliquity of Ecliptic", "Triangulation", "Geodetic Surveying"], description: "Astronomical terms, triangulation and geodetic surveying."}
+
+- {id: civ.sur.0011, level: 2, home: civ.sur.0001, label: "Survey Errors, Maps & Projections", aliases: ["Errors and Adjustment", "Map Projection", "Coordinate System", "Cartography", "GNSS Surveying"], description: "Errors in surveying and their adjustment, maps, scales, coordinate systems and map projections."}

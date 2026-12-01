@@ -9,7 +9,7 @@
   "epf.sse.0001",
   "epf.sta.0001"
  ],
- "count": 83,
+ "count": 85,
  "nodes": {
   "epf.acc.0001": {
    "id": "epf.acc.0001",
@@ -29,7 +29,8 @@
     "epf.acc.0002",
     "epf.acc.0006",
     "epf.acc.0011",
-    "epf.acc.0017"
+    "epf.acc.0017",
+    "epf.acc.0022"
    ],
    "also_in": [],
    "linked_from": [],
@@ -574,6 +575,61 @@
    "ancestors": [
     "epf.acc.0001",
     "epf.acc.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0022": {
+   "id": "epf.acc.0022",
+   "level": 2,
+   "kind": "area",
+   "label": "Cost Accounting",
+   "aliases": [
+    "Cost Accountancy",
+    "Costing"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Elements of cost, overheads and their allocation, apportionment and absorption, and costing methods.",
+   "home": "epf.acc.0001",
+   "ancestors": [
+    "epf.acc.0001"
+   ],
+   "children": [
+    "epf.acc.0023"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "upsc.epfo.eo_ao",
+    "upsc.epfo.apfc"
+   ],
+   "status": "draft"
+  },
+  "epf.acc.0023": {
+   "id": "epf.acc.0023",
+   "level": 3,
+   "kind": "topic",
+   "label": "Overheads: Allocation, Apportionment & Absorption",
+   "aliases": [
+    "Overhead Absorption Rate",
+    "Factory Overheads"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Classifying overheads, apportioning service costs across departments and computing absorption rates.",
+   "home": "epf.acc.0022",
+   "ancestors": [
+    "epf.acc.0001",
+    "epf.acc.0022"
    ],
    "children": [],
    "also_in": [],

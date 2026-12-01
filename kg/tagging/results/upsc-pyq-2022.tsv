@@ -1,0 +1,101 @@
+# key	primary	secondary	entities	angle	confidence	note
+upsc_pyq/2022.json#1	gsp.eco.0064	-	ent.ins.4701	institution	0.9	-
+upsc_pyq/2022.json#2	gsp.eco.0059	-	ent.con.4709	concept	0.9	-
+upsc_pyq/2022.json#3	gsp.eco.0020	gsp.eco.0059@2+3	ent.ins.4201,ent.con.4332	policy	0.85	-
+upsc_pyq/2022.json#4	gsp.irl.0031	gsp.eco.0063	ent.ins.7501	initiative	0.8	-
+upsc_pyq/2022.json#5	gsp.eco.0024	gsp.eco.0006	-	instrument	0.8	-
+upsc_pyq/2022.json#6	gsp.eco.0061	gsp.eco.0050	ent.con.4715	regulation	0.8	-
+upsc_pyq/2022.json#7	gsp.eco.0003	-	-	concept	0.8	-
+upsc_pyq/2022.json#8	gsp.eco.0031	gsp.eco.0061	-	concept	0.75	-
+upsc_pyq/2022.json#9	gsp.eco.0003	-	-	concept	0.65	capital vs revenue expenditure of a company
+upsc_pyq/2022.json#10	gsp.eco.0033	-	ent.con.4332	concept	0.85	-
+upsc_pyq/2022.json#11	gsp.pol.0072	gsp.pol.0073	ent.arl.0047	provision	0.85	-
+upsc_pyq/2022.json#12	gsp.pol.0148	gsp.pol.0077	-	regulation	0.85	-
+upsc_pyq/2022.json#13	gsp.pol.0045	-	ent.arl.0087	procedure	0.9	-
+upsc_pyq/2022.json#14	gsp.pol.0055	-	ent.arl.0034	provision	0.9	-
+upsc_pyq/2022.json#15	gsp.pol.0058	gsp.pol.0090@1,gsp.pol.0052@3	ent.arl.0084	provision	0.8	-
+upsc_pyq/2022.json#16	gsp.pol.0107	-	ent.sch.0010	provision	0.95	-
+upsc_pyq/2022.json#17	gsp.pol.0056	-	ent.arl.0035	provision	0.9	-
+upsc_pyq/2022.json#18	gsp.pol.0035	-	ent.con.0004,ent.con.0007	concept	0.95	-
+upsc_pyq/2022.json#19	gsp.sci.0029	gsp.pol.0129	ent.scm.9804	scheme	0.85	-
+upsc_pyq/2022.json#20	gsp.pol.0060	-	-	procedure	0.9	-
+upsc_pyq/2022.json#21	gsp.env.0021	gsp.geo.0059	-	sources	0.8	-
+upsc_pyq/2022.json#22	gsp.sci.0070	gsp.env.0025	-	technology	0.8	-
+upsc_pyq/2022.json#23	gsp.map.0022	gsp.env.0017	-	location	0.8	-
+upsc_pyq/2022.json#24	gsp.map.0005	gsp.geo.0010	ent.plc.0026	location	0.85	-
+upsc_pyq/2022.json#25	gsp.map.0008	-	ent.plc.0047	location	0.9	-
+upsc_pyq/2022.json#26	gsp.map.0023	gsp.irl.0019	ent.plc.0153	location	0.8	-
+upsc_pyq/2022.json#27	gsp.map.0021	gsp.irl.0012	-	location	0.85	-
+upsc_pyq/2022.json#28	gsp.geo.0061	gsp.sci.0045@2	ent.con.2225	minerals	0.85	-
+upsc_pyq/2022.json#29	gsp.geo.0003	-	-	concept	0.9	-
+upsc_pyq/2022.json#30	gsp.map.0013	-	-	location	0.9	-
+upsc_pyq/2022.json#31	gsp.pol.0129	gsp.sci.0055	ent.scm.0007	digital public infrastructure	0.8	-
+upsc_pyq/2022.json#32	gsp.sci.0054	-	-	technology	0.85	-
+upsc_pyq/2022.json#33	gsp.sci.0054	gsp.cmp.0011	-	technology	0.8	-
+upsc_pyq/2022.json#34	gsp.sci.0039	gsp.sci.0037	-	technology	0.8	-
+upsc_pyq/2022.json#35	gsp.sci.0052	-	ent.con.5715	technology	0.95	-
+upsc_pyq/2022.json#36	gsp.sci.0050	-	-	technology	0.8	-
+upsc_pyq/2022.json#37	gsp.sci.0022	gsp.sci.0026	ent.con.5236	concept	0.85	-
+upsc_pyq/2022.json#38	gsp.sci.0022	gsp.sci.0024	-	concept	0.85	-
+upsc_pyq/2022.json#39	gsp.sci.0027	gsp.sci.0060	ent.con.5328	vaccines	0.9	-
+upsc_pyq/2022.json#40	gsp.sci.0036	gsp.geo.0017	-	impact	0.75	space weather (solar storms)
+upsc_pyq/2022.json#41	gsp.env.0023	-	-	institution	0.8	-
+upsc_pyq/2022.json#42	gsp.irl.0034	gsp.env.0021	-	initiative	0.6	international climate coalitions (The Climate Group, EP100)
+upsc_pyq/2022.json#43	gsp.env.0006	gsp.env.0019	ent.con.3014	ecosystem services	0.85	-
+upsc_pyq/2022.json#44	gsp.env.0015	-	ent.con.3201,ent.ins.7407	standards	0.9	-
+upsc_pyq/2022.json#45	gsp.sci.0022	gsp.env.0011	-	species	0.75	-
+upsc_pyq/2022.json#46	gsp.sci.0015	gsp.env.0018	-	materials	0.8	-
+upsc_pyq/2022.json#47	gsp.sci.0021	gsp.env.0011	-	species	0.8	-
+upsc_pyq/2022.json#48	gsp.sci.0020	gsp.env.0004	ent.con.5224	concept	0.85	-
+upsc_pyq/2022.json#49	gsp.env.0019	gsp.geo.0029	ent.con.2143	technology	0.85	-
+upsc_pyq/2022.json#50	gsp.env.0046	gsp.env.0025	-	technology	0.9	-
+upsc_pyq/2022.json#51	gsp.pol.0006	-	ent.con.0020	provision	0.9	-
+upsc_pyq/2022.json#52	gsp.his.0078	-	-	economy	0.75	-
+upsc_pyq/2022.json#53	gsp.his.0133	-	ent.ins.0411,ent.per.0421	organisation	0.9	-
+upsc_pyq/2022.json#54	gsp.his.0148	-	ent.evt.0439	proposal	0.9	-
+upsc_pyq/2022.json#55	gsp.his.0035	gsp.his.0005	-	texts	0.8	-
+upsc_pyq/2022.json#56	gsp.his.0031	gsp.his.0082@3	-	personalities	0.75	-
+upsc_pyq/2022.json#57	gsp.his.0071	gsp.his.0072@3,gsp.his.0068	ent.per.0208	event	0.8	-
+upsc_pyq/2022.json#58	gsp.his.0074	-	-	society	0.7	-
+upsc_pyq/2022.json#59	gsp.his.0098	-	ent.ins.0301	event	0.85	-
+upsc_pyq/2022.json#60	gsp.his.0042	-	ent.txt.0101,ent.per.0121	society	0.85	-
+upsc_pyq/2022.json#61	gsp.eco.0061	gsp.eco.0059	-	concept	0.8	dropped by UPSC
+upsc_pyq/2022.json#62	gsp.geo.0059	-	-	crops	0.85	-
+upsc_pyq/2022.json#63	gsp.eco.0024	-	ent.ins.4204	regulation	0.85	-
+upsc_pyq/2022.json#64	gsp.eco.0021	-	-	institution	0.85	-
+upsc_pyq/2022.json#65	gsp.eco.0024	-	-	instrument	0.85	-
+upsc_pyq/2022.json#66	gsp.irl.0031	gsp.eco.0066@1,gsp.sci.0047@2	ent.ins.4705,ent.ins.7504,ent.ins.5607	membership	0.8	-
+upsc_pyq/2022.json#67	gsp.irl.0021	gsp.eco.0060	-	current	0.75	-
+upsc_pyq/2022.json#68	gsp.eco.0020	-	ent.ins.4201,ent.ins.4202	institution	0.9	-
+upsc_pyq/2022.json#69	gsp.sci.0054	gsp.eco.0026	ent.con.5728	technology	0.85	-
+upsc_pyq/2022.json#70	gsp.map.0006	-	ent.plc.0015,ent.plc.0028,ent.plc.0213	location	0.85	-
+upsc_pyq/2022.json#71	gsp.eco.0008	-	-	institution	0.75	-
+upsc_pyq/2022.json#72	gsp.geo.0062	gsp.pol.0150	-	institution	0.7	-
+upsc_pyq/2022.json#73	gsp.pol.0095	-	ent.sch.0005	provision	0.9	-
+upsc_pyq/2022.json#74	gsp.soc.0040	gsp.geo.0036	-	institution	0.6	sanitation and urban bodies (India Sanitation Coalition, NIUA)
+upsc_pyq/2022.json#75	gsp.env.0029	-	ent.law.3105	institution	0.85	-
+upsc_pyq/2022.json#76	gsp.irl.0025	-	-	institution	0.8	-
+upsc_pyq/2022.json#77	gsp.irl.0037	gsp.irl.0027	ent.ins.7609	treaty	0.8	-
+upsc_pyq/2022.json#78	gsp.irl.0025	-	ent.ins.7401	institution	0.9	-
+upsc_pyq/2022.json#79	gsp.pol.0150	gsp.pol.0118	-	institution	0.7	-
+upsc_pyq/2022.json#80	gsp.env.0047	-	-	concept	0.9	-
+upsc_pyq/2022.json#81	gsp.geo.0021	gsp.geo.0018	ent.con.2107	concept	0.85	-
+upsc_pyq/2022.json#82	gsp.irl.0039	gsp.map.0023	-	refugees	0.8	-
+upsc_pyq/2022.json#83	gsp.irl.0032	-	-	membership	0.85	-
+upsc_pyq/2022.json#84	gsp.sci.0064	gsp.eco.0054	-	data	0.8	-
+upsc_pyq/2022.json#85	gsp.irl.0037	-	ent.txt.7901,ent.con.7906	provision	0.9	-
+upsc_pyq/2022.json#86	gsp.map.0023	gsp.irl.0036	-	dispute	0.85	-
+upsc_pyq/2022.json#87	gsp.irl.0036	gsp.irl.0020	-	current	0.8	-
+upsc_pyq/2022.json#88	gsp.map.0023	-	-	location	0.85	-
+upsc_pyq/2022.json#89	gsp.env.0027	-	-	law	0.85	-
+upsc_pyq/2022.json#90	gsp.sci.0021	gsp.env.0005	-	species behaviour	0.8	-
+upsc_pyq/2022.json#91	gsp.his.0041	-	ent.per.0125,ent.txt.0113	location	0.9	-
+upsc_pyq/2022.json#92	gsp.his.0067	gsp.his.0066@3+4	ent.per.0202	dynasties	0.8	-
+upsc_pyq/2022.json#93	gsp.his.0051	-	ent.txt.0122	society	0.85	-
+upsc_pyq/2022.json#94	gsp.his.0088	gsp.art.0036	-	translation	0.85	-
+upsc_pyq/2022.json#95	gsp.his.0082	gsp.art.0040	ent.per.0235	philosophy	0.85	-
+upsc_pyq/2022.json#96	gsp.art.0008	gsp.his.0068	ent.per.0104	temple	0.7	-
+upsc_pyq/2022.json#97	gsp.sci.0027	-	-	concept	0.9	-
+upsc_pyq/2022.json#98	gsp.sci.0067	-	-	materials	0.85	-
+upsc_pyq/2022.json#99	gsp.sci.0057	gsp.env.0008	-	technology	0.85	-
+upsc_pyq/2022.json#100	gsp.env.0015	-	ent.con.3205	causes	0.9	-

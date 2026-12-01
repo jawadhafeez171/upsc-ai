@@ -1,0 +1,24 @@
+# Civil Engineering map: Construction Management, Estimation & Costing (code cpm).
+map: civ
+subject: cpm
+nodes:
+
+- id: civ.cpm.0001
+  level: 1
+  label: "Construction Management, Estimation & Costing"
+  aliases: ["Construction Planning", "Estimation", "Quantity Surveying", "Project Management"]
+  description: "Construction planning and scheduling, project management, equipment, estimation, specifications and contracts."
+  exam_tags: {set: [civil_engineering_exams]}
+  sources: ["KPSC AE/AEE (Civil) technical-paper syllabus", "GATE Civil Engineering syllabus"]
+
+- {id: civ.cpm.0002, level: 2, home: civ.cpm.0001, label: "Construction Planning & Scheduling", aliases: ["Bar Chart", "CPM", "PERT", "Network Analysis", "Types of Construction Projects"], description: "Project planning, bar charts and network techniques."}
+- {id: civ.cpm.0003, level: 3, home: civ.cpm.0002, label: "Network Techniques", aliases: ["Critical Path", "Float", "Dummy Activity", "Event", "AOA Network", "AON Network"], description: "CPM and PERT networks, floats and crashing."}
+- {id: civ.cpm.0004, level: 3, home: civ.cpm.0002, label: "Project Plans & Scheduling", aliases: ["Construction Schedule", "Resource Levelling", "Project Updating", "Project Monitoring"], description: "Types of project plans and uses of construction schedules."}
+
+- {id: civ.cpm.0005, level: 2, home: civ.cpm.0001, label: "Management Principles & Materials Management", aliases: ["Functions of Management", "Inventory Control", "ABC Analysis"], description: "Management functions, inventory and materials management."}
+
+- {id: civ.cpm.0006, level: 2, home: civ.cpm.0001, label: "Construction Equipment & Safety", aliases: ["Earthmoving Equipment", "Construction Safety"], description: "Construction plant and equipment and safety."}
+
+- {id: civ.cpm.0007, level: 2, home: civ.cpm.0001, label: "Estimation & Costing", aliases: ["Estimate", "Bill of Quantities", "Rate Analysis", "Long Wall Short Wall Method", "Centre Line Method"], description: "Types of estimates, measurement, rate analysis and valuation."}
+
+- {id: civ.cpm.0008, level: 2, home: civ.cpm.0001, label: "Specifications, Tenders & Contracts", aliases: ["Specifications", "Tender", "Contract", "Types of Contracts"], description: "Specifications, tendering, contracts and arbitration."}

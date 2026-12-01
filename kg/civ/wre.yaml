@@ -1,0 +1,31 @@
+# Civil Engineering map: Water Resources Engineering (code wre).
+map: civ
+subject: wre
+nodes:
+
+- id: civ.wre.0001
+  level: 1
+  label: "Water Resources Engineering"
+  aliases: ["Hydrology", "Irrigation Engineering", "Groundwater"]
+  description: "Hydrology, groundwater, irrigation, canals, dams and hydraulic structures."
+  exam_tags: {set: [civil_engineering_exams]}
+  sources: ["KPSC AE/AEE (Civil) technical-paper syllabus", "GATE Civil Engineering syllabus"]
+
+- {id: civ.wre.0002, level: 2, home: civ.wre.0001, label: "Hydrology", aliases: ["Engineering Hydrology"], description: "Hydrological cycle, precipitation, runoff and floods."}
+- {id: civ.wre.0003, level: 3, home: civ.wre.0002, label: "Hydrological Cycle & Precipitation", aliases: ["Rain Gauge", "Evaporation", "Infiltration", "Evapotranspiration", "Watershed"], description: "Water cycle, measurement of rainfall and abstractions."}
+- {id: civ.wre.0004, level: 3, home: civ.wre.0002, label: "Runoff & Hydrographs", aliases: ["Unit Hydrograph", "Rational Formula", "Streamflow Measurement", "Surface Runoff Models"], description: "Runoff estimation and hydrograph analysis."}
+- {id: civ.wre.0005, level: 3, home: civ.wre.0002, label: "Floods & Reservoirs", aliases: ["Flood Routing", "Reservoir Capacity", "Sedimentation"], description: "Flood estimation, routing and reservoir planning."}
+
+- {id: civ.wre.0006, level: 2, home: civ.wre.0001, label: "Groundwater Hydrology", aliases: ["Aquifer", "Specific Yield", "Wells"], description: "Aquifers, well hydraulics and groundwater development."}
+- {id: civ.wre.0007, level: 3, home: civ.wre.0006, label: "Aquifers & Their Properties", aliases: ["Confined Aquifer", "Unconfined Aquifer", "Aquiclude", "Porosity"], description: "Types of aquifers, specific yield, storativity and permeability."}
+- {id: civ.wre.0008, level: 3, home: civ.wre.0006, label: "Well Hydraulics", aliases: ["Dupuit's Equation", "Thiem's Equation", "Drawdown", "Cone of Depression"], description: "Steady flow to wells and pumping tests."}
+- {id: civ.wre.0009, level: 3, home: civ.wre.0006, label: "Tube Wells & Open Wells", aliases: ["Strainer Tube Well", "Cavity Well", "Recharge"], description: "Construction of wells and groundwater recharge."}
+
+- {id: civ.wre.0010, level: 2, home: civ.wre.0001, label: "Irrigation Engineering", aliases: ["Irrigation"], description: "Water requirement of crops and methods of irrigation."}
+- {id: civ.wre.0011, level: 3, home: civ.wre.0010, label: "Crop Water Requirement", aliases: ["Duty", "Delta", "Base Period", "Consumptive Use"], description: "Duty, delta and irrigation requirements."}
+- {id: civ.wre.0012, level: 3, home: civ.wre.0010, label: "Methods of Irrigation", aliases: ["Drip Irrigation", "Sprinkler Irrigation", "Flow Irrigation", "Well Irrigation"], description: "Surface, sprinkler and drip irrigation."}
+- {id: civ.wre.0013, level: 3, home: civ.wre.0010, label: "Canals", aliases: ["Canal Design", "Lacey's Theory", "Kennedy's Theory", "Canal Lining"], description: "Design, lining and regulation of canals."}
+
+- {id: civ.wre.0014, level: 2, home: civ.wre.0001, label: "Dams & Hydraulic Structures", aliases: ["Gravity Dam", "Earth Dam", "Spillway", "Weir", "Bligh's Theory", "Khosla's Theory", "Weir on Permeable Foundation", "Cross Drainage Works", "Seepage through Dams"], description: "Dams, spillways, weirs, barrages and canal structures."}
+
+- {id: civ.wre.0015, level: 2, home: civ.wre.0001, label: "River Engineering & Water Management", aliases: ["River Training", "Waterlogging", "Watershed Management", "River Training Works"], description: "River training, waterlogging, drainage and watershed management."}

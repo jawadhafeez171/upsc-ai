@@ -1,0 +1,165 @@
+# kn labels for epf nodes. Keyed by node ID; see kg/SCHEMA.md section 12a.
+# method: rule = pattern rule (rules.yaml); original/wikidata = native or Wikidata name; draft = drafted with glossary.yaml; manual = by hand.
+# status: machine = not yet checked by a person; reviewed = checked. Re-running the fill keeps reviewed/manual entries.
+lang: kn
+entries:
+  epf.acc.0022:
+    label: ವೆಚ್ಚ ಲೆಕ್ಕಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Cost Accounting
+  epf.acc.0023:
+    label: 'ಮೇಲ್ವೆಚ್ಚಗಳು: ಹಂಚಿಕೆ, ವಿಭಜನೆ ಮತ್ತು ಹೀರಿಕೆ'
+    status: machine
+    method: draft
+    source: 'Overheads: Allocation, Apportionment & Absorption'
+  epf.lab.0001:
+    label: ಕೈಗಾರಿಕಾ ಸಂಬಂಧಗಳು ಮತ್ತು ಕಾರ್ಮಿಕ ಕಾನೂನುಗಳು
+    status: machine
+    method: draft
+    source: Industrial Relations & Labour Laws
+  epf.lab.0002:
+    label: ಕೈಗಾರಿಕಾ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Industrial Relations
+  epf.lab.0003:
+    label: ಕೈಗಾರಿಕಾ ಸಂಬಂಧಗಳ ದೃಷ್ಟಿಕೋನಗಳು
+    status: machine
+    method: draft
+    source: Approaches to Industrial Relations
+  epf.lab.0004:
+    label: ಕಾರ್ಮಿಕ ಸಂಘಗಳು ಮತ್ತು ಸಾಮೂಹಿಕ ಚೌಕಾಸಿ
+    status: machine
+    method: draft
+    source: Trade Unions & Collective Bargaining
+  epf.lab.0005:
+    label: ಕೈಗಾರಿಕಾ ವಿವಾದಗಳು ಮತ್ತು ಇತ್ಯರ್ಥ
+    status: machine
+    method: draft
+    source: Industrial Disputes & Settlement
+  epf.lab.0006:
+    label: ನಿರ್ವಹಣೆಯಲ್ಲಿ ಕಾರ್ಮಿಕರ ಭಾಗವಹಿಸುವಿಕೆ
+    status: machine
+    method: draft
+    source: Workers' Participation in Management
+  epf.lab.0007:
+    label: ತ್ರಿಪಕ್ಷೀಯತೆ ಮತ್ತು ಐಎಲ್‌ಒ ಮಾನದಂಡಗಳು
+    status: machine
+    method: draft
+    source: Tripartism & ILO Standards
+  epf.lab.0008:
+    label: ನಾಲ್ಕು ಕಾರ್ಮಿಕ ಸಂಹಿತೆಗಳು
+    status: machine
+    method: draft
+    source: The Four Labour Codes
+  epf.lab.0009:
+    label: ವೇತನ ಸಂಹಿತೆ, 2019
+    status: machine
+    method: draft
+    source: Code on Wages, 2019
+  epf.lab.0010:
+    label: ಕೈಗಾರಿಕಾ ಸಂಬಂಧಗಳ ಸಂಹಿತೆ, 2020
+    status: machine
+    method: draft
+    source: Industrial Relations Code, 2020
+  epf.lab.0011:
+    label: ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಸಂಹಿತೆ, 2020
+    status: machine
+    method: draft
+    source: Code on Social Security, 2020
+  epf.lab.0012:
+    label: ಔದ್ಯೋಗಿಕ ಸುರಕ್ಷತೆ ಮತ್ತು ಕೆಲಸದ ಪರಿಸ್ಥಿತಿ ಸಂಹಿತೆ, 2020
+    status: machine
+    method: draft
+    source: OSH & Working Conditions Code, 2020
+  epf.lab.0013:
+    label: ಸಂಹಿತೆಗಳಲ್ಲಿ ವಿಲೀನವಾದ ಕಾನೂನುಗಳು
+    status: machine
+    method: draft
+    source: Laws Subsumed by the Codes
+  epf.lab.0014:
+    label: ಕೈಗಾರಿಕಾ ಸಂಬಂಧಗಳ ಅಧಿನಿಯಮಗಳು
+    status: machine
+    method: draft
+    source: Industrial Relations Acts
+  epf.lab.0015:
+    label: ವೇತನ ಅಧಿನಿಯಮಗಳು
+    status: machine
+    method: draft
+    source: Wage Acts
+  epf.lab.0016:
+    label: ಸುರಕ್ಷತೆ ಮತ್ತು ಕೆಲಸದ ಪರಿಸ್ಥಿತಿ ಅಧಿನಿಯಮಗಳು
+    status: machine
+    method: draft
+    source: Safety & Working Conditions Acts
+  epf.lab.0017:
+    label: ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಅಧಿನಿಯಮಗಳು
+    status: machine
+    method: draft
+    source: Social Security Acts
+  epf.lab.0018:
+    label: ಬಾಲಕಾರ್ಮಿಕ ಮತ್ತು ವಿಶೇಷ ವಲಯದ ಅಧಿನಿಯಮಗಳು
+    status: machine
+    method: draft
+    source: Child Labour & Special Sector Acts
+  epf.sse.0001:
+    label: ಭಾರತದಲ್ಲಿ ಸಾಮಾಜಿಕ ಭದ್ರತೆ
+    status: machine
+    method: draft
+    source: Social Security in India
+  epf.sse.0002:
+    label: ಸಾಮಾಜಿಕ ಭದ್ರತೆಯ ಪರಿಕಲ್ಪನೆ ಮತ್ತು ಚೌಕಟ್ಟು
+    status: machine
+    method: draft
+    source: Concept & Framework of Social Security
+  epf.sse.0003:
+    label: ಸಾಮಾಜಿಕ ಭದ್ರತೆಯ ಪರಿಕಲ್ಪನೆ ಮತ್ತು ವಿಕಾಸ
+    status: machine
+    method: draft
+    source: Concept & Evolution of Social Security
+  epf.sse.0004:
+    label: ಸಾಮಾಜಿಕ ಭದ್ರತೆಯ ಸಾಂವಿಧಾನಿಕ ಆಧಾರ
+    status: machine
+    method: draft
+    source: Constitutional Basis of Social Security
+  epf.sse.0005:
+    label: ಇಪಿಎಫ್‌ಒ ಮತ್ತು ಇಎಸ್‌ಐಸಿ ಯೋಜನೆಗಳು
+    status: machine
+    method: draft
+    source: EPFO & ESIC Schemes
+  epf.sse.0006:
+    label: ಇಪಿಎಫ್‌ಒ ಮತ್ತು ಅದರ ಯೋಜನೆಗಳು
+    status: machine
+    method: draft
+    source: EPFO & Its Schemes
+  epf.sse.0007:
+    label: ಇಎಸ್‌ಐಸಿ ಮತ್ತು ಅದರ ಸೌಲಭ್ಯಗಳು
+    status: machine
+    method: draft
+    source: ESIC & Its Benefits
+  epf.sse.0008:
+    label: ಅಸಂಘಟಿತ ವಲಯ ಮತ್ತು ಪಿಂಚಣಿಗಳು
+    status: machine
+    method: draft
+    source: Unorganised Sector & Pensions
+  epf.sse.0009:
+    label: ಅಸಂಘಟಿತ ಕಾರ್ಮಿಕರಿಗೆ ಸಾಮಾಜಿಕ ಭದ್ರತೆ
+    status: machine
+    method: draft
+    source: Social Security for Unorganised Workers
+  epf.sse.0010:
+    label: ರಾಷ್ಟ್ರೀಯ ಪಿಂಚಣಿ ಯೋಜನೆಗಳು
+    status: machine
+    method: draft
+    source: National Pension Schemes
+  epf.sse.0011:
+    label: ಅಂತರರಾಷ್ಟ್ರೀಯ ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಒಪ್ಪಂದಗಳು
+    status: machine
+    method: draft
+    source: International Social Security Agreements
+  epf.sse.0012:
+    label: ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಒಪ್ಪಂದಗಳು
+    status: machine
+    method: draft
+    source: Social Security Agreements

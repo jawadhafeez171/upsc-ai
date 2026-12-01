@@ -32,6 +32,7 @@ bodies:
   kartet: {name: "KARTET (Karnataka School Education)",  scope: karnataka, languages: [en, kn]}
   gpstr:  {name: "GPSTR (Karnataka School Education)",   scope: karnataka, languages: [en, kn]}
   hstr:   {name: "HSTR (Karnataka School Education)",    scope: karnataka, languages: [en, kn]}
+  gate:   {name: "GATE (IITs / IISc)",                   scope: central,   languages: [en]}
 
 exams:
   # ---------------- UPSC ----------------
@@ -45,8 +46,8 @@ exams:
   - {id: upsc.cse.opt.anthropology.p1, name: "UPSC CSE Anthropology – Paper I",  type: descriptive, maps: [ant], status: planned, source: docs/sources/upsc-cse-syllabus.pdf}
   - {id: upsc.cse.opt.anthropology.p2, name: "UPSC CSE Anthropology – Paper II", type: descriptive, maps: [ant], status: planned, source: docs/sources/upsc-cse-syllabus.pdf}
   - {id: upsc.capf.p1,       name: "UPSC CAPF (AC) – Paper I",        type: objective,   maps: [gsp],      status: active}
-  - {id: upsc.epfo.eo_ao,    name: "UPSC EPFO – EO/AO",               type: objective,   maps: [gsp, epf], status: active}
-  - {id: upsc.epfo.apfc,     name: "UPSC EPFO – APFC",                type: objective,   maps: [gsp, epf], status: active}
+  - {id: upsc.epfo.eo_ao,    name: "UPSC EPFO – EO/AO",               type: objective,   maps: [gsp, epf, lng], status: active}
+  - {id: upsc.epfo.apfc,     name: "UPSC EPFO – APFC",                type: objective,   maps: [gsp, epf, lng], status: active}
 
   # ---------------- KPSC ----------------
   - {id: kpsc.kas.pre.p1,    name: "KPSC KAS Prelims – Paper I",      type: objective,   maps: [gsp],      status: active}
@@ -60,14 +61,17 @@ exams:
   - {id: kpsc.kas.mains.gs4, name: "KPSC KAS Mains – GS4",            type: descriptive, maps: [gsm],      status: planned, source: docs/sources/kpsc-kas-mains-syllabus-2021.txt}
   - {id: kpsc.fda_sda,       name: "KPSC FDA / SDA",                  type: objective,   maps: [gsp, lng], status: planned}
   - {id: kpsc.group_c,       name: "KPSC Group C",                    type: objective,   maps: [gsp, lng], status: planned}
+  - {id: gate.ce,            name: "GATE – Civil Engineering (CE)", type: objective, maps: [civ], status: planned}
+  - {id: kpsc.aee_civil,      name: "KPSC AE/AEE (Civil) – Technical Paper (incl. RDWSD AEE)", type: objective, maps: [civ], status: active}
 
   # ---------------- KSP (Karnataka State Police) ----------------
+  - {id: ksp.psi.p1,         name: "KSP PSI – Paper I (Essay, Precis & Translation)", type: descriptive, maps: [gsm, gsp, lng], status: active}
   - {id: ksp.psi.p2,         name: "KSP PSI – Paper II (GK)",         type: objective,   maps: [gsp],      status: active}
   - {id: ksp.pc,             name: "KSP Police Constable (Civil / KSRP / SRPC)", type: objective, maps: [gsp], status: active}
 
   # ---------------- KEA (recruitment conducted for various boards) ----------------
   - {id: kea.fda_sda,        name: "KEA FDA / SDA (incl. boards & corporations)", type: objective, maps: [gsp, lng], status: active}
-  - {id: kea.group_ab,       name: "KEA Group A/B – GK paper",        type: objective,   maps: [gsp],      status: active}
+  - {id: kea.group_ab,       name: "KEA Group A/B – GK and language papers", type: objective, maps: [gsp, lng],      status: active}
   - {id: kea.group_c,        name: "KEA Group C",                     type: objective,   maps: [gsp, lng], status: active}
   - {id: kea.ae_je_gk,       name: "KEA AE / JE – GK paper",          type: objective,   maps: [gsp],      status: active}
   - {id: kea.vao,            name: "KEA Village Administrative Officer", type: objective, maps: [gsp, lng], status: active}
@@ -95,14 +99,15 @@ exams:
 # Named groups usable in exam_tags as shorthand. Expanded at build time.
 groups:
   all_gs_objective: [upsc.cse.pre.gs1, upsc.capf.p1, upsc.epfo.eo_ao, upsc.epfo.apfc, kpsc.kas.pre.p1, kpsc.kas.pre.p2,
-                     kpsc.fda_sda, kpsc.group_c, ksp.psi.p2, ksp.pc, kea.fda_sda, kea.group_ab, kea.group_c, kea.ae_je_gk,
+                     kpsc.fda_sda, kpsc.group_c, ksp.psi.p1, ksp.psi.p2, ksp.pc, kea.fda_sda, kea.group_ab, kea.group_c, kea.ae_je_gk,
                      kea.vao, kea.transport, kea.legislature, kea.gfgc_principal, kea.rfo, kea.welfare_officer,
                      kea.coaching_entrance, ssc.cgl.ga, ssc.chsl.ga, bank.po.ga]
   epfo_exams:       [upsc.epfo.eo_ao, upsc.epfo.apfc]
+  civil_engineering_exams: [kpsc.aee_civil, gate.ce]
   teaching_school:  [kartet.p1, kartet.p2, gpstr, hstr, ctet]
   karnataka_language: [kpsc.fda_sda, kpsc.group_c, kea.fda_sda, kea.group_c, kea.vao, kea.transport, kea.legislature]
   teaching_higher:  [kea.kset.p1, ugcnet.p1]
   national_only:    [upsc.cse.pre.gs1, upsc.capf.p1, upsc.epfo.eo_ao, upsc.epfo.apfc, ssc.cgl.ga, ssc.chsl.ga, bank.po.ga]
-  karnataka:        [kpsc.kas.pre.p1, kpsc.kas.pre.p2, kpsc.fda_sda, kpsc.group_c, ksp.psi.p2, ksp.pc, kea.fda_sda,
+  karnataka:        [kpsc.kas.pre.p1, kpsc.kas.pre.p2, kpsc.fda_sda, kpsc.group_c, ksp.psi.p1, ksp.psi.p2, ksp.pc, kea.fda_sda,
                      kea.group_ab, kea.group_c, kea.ae_je_gk, kea.vao, kea.transport, kea.legislature, kea.gfgc_principal,
                      kea.rfo, kea.welfare_officer, kea.coaching_entrance]

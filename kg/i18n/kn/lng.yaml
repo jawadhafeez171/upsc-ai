@@ -1,0 +1,265 @@
+# kn labels for lng nodes. Keyed by node ID; see kg/SCHEMA.md section 12a.
+# method: rule = pattern rule (rules.yaml); original/wikidata = native or Wikidata name; draft = drafted with glossary.yaml; manual = by hand.
+# status: machine = not yet checked by a person; reviewed = checked. Re-running the fill keeps reviewed/manual entries.
+lang: kn
+entries:
+  lng.eng.0001:
+    label: ಸಾಮಾನ್ಯ ಇಂಗ್ಲಿಷ್
+    status: machine
+    method: draft
+    source: General English
+  lng.eng.0002:
+    label: ಇಂಗ್ಲಿಷ್ ವ್ಯಾಕರಣ
+    status: machine
+    method: draft
+    source: English Grammar
+  lng.eng.0003:
+    label: ಪದಗಳ ವಿಧಗಳು (ಇಂಗ್ಲಿಷ್)
+    status: machine
+    method: draft
+    source: Parts of Speech
+  lng.eng.0004:
+    label: ಕಾಲಗಳು (ಇಂಗ್ಲಿಷ್)
+    status: machine
+    method: draft
+    source: Tenses
+  lng.eng.0005:
+    label: ಕರ್ತೃ–ಕ್ರಿಯಾಪದ ಹೊಂದಾಣಿಕೆ
+    status: machine
+    method: draft
+    source: Subject–Verb Agreement
+  lng.eng.0006:
+    label: ಕರ್ತರಿ ಮತ್ತು ಕರ್ಮಣಿ ಪ್ರಯೋಗ (ಇಂಗ್ಲಿಷ್)
+    status: machine
+    method: draft
+    source: Active & Passive Voice
+  lng.eng.0007:
+    label: ನೇರ ಮತ್ತು ಪರೋಕ್ಷ ಕಥನ
+    status: machine
+    method: draft
+    source: Direct & Indirect Speech
+  lng.eng.0008:
+    label: ಮೋಡಲ್‌ಗಳು, ಷರತ್ತು ವಾಕ್ಯಗಳು ಮತ್ತು ಅಪರಿಮಿತ ಕ್ರಿಯಾರೂಪಗಳು
+    status: machine
+    method: draft
+    source: Modals, Conditionals & Non-Finites
+  lng.eng.0009:
+    label: ವಾಕ್ಯಗಳು, ಉಪವಾಕ್ಯಗಳು ಮತ್ತು ಪ್ರಶ್ನಾ ಸೂಚಕಗಳು
+    status: machine
+    method: draft
+    source: Sentences, Clauses & Question Tags
+  lng.eng.0010:
+    label: ವಿರಾಮ ಚಿಹ್ನೆಗಳು (ಇಂಗ್ಲಿಷ್)
+    status: machine
+    method: draft
+    source: Punctuation
+  lng.eng.0011:
+    label: ಇಂಗ್ಲಿಷ್ ಶಬ್ದಸಂಪತ್ತು
+    status: machine
+    method: draft
+    source: English Vocabulary
+  lng.eng.0012:
+    label: ಸಮಾನಾರ್ಥಕ ಮತ್ತು ವಿರುದ್ಧಾರ್ಥಕ ಪದಗಳು (ಇಂಗ್ಲಿಷ್)
+    status: machine
+    method: draft
+    source: Synonyms & Antonyms
+  lng.eng.0013:
+    label: ಏಕಪದ ಪರ್ಯಾಯಗಳು
+    status: machine
+    method: draft
+    source: One-Word Substitution
+  lng.eng.0014:
+    label: ನುಡಿಗಟ್ಟುಗಳು ಮತ್ತು ಪದಪುಂಜಗಳು (ಇಂಗ್ಲಿಷ್)
+    status: machine
+    method: draft
+    source: Idioms & Phrases
+  lng.eng.0015:
+    label: ಪದಸಮೂಹ ಕ್ರಿಯಾಪದಗಳು
+    status: machine
+    method: draft
+    source: Phrasal Verbs
+  lng.eng.0016:
+    label: ಕಾಗುಣಿತ ಮತ್ತು ಗೊಂದಲದ ಪದಗಳು
+    status: machine
+    method: draft
+    source: Spelling & Confusable Words
+  lng.eng.0017:
+    label: ವಿದೇಶಿ ಪದಗಳು ಮತ್ತು ಪದಪುಂಜಗಳು
+    status: machine
+    method: draft
+    source: Foreign Words & Phrases
+  lng.eng.0018:
+    label: ಮೌಖಿಕ ಸಾಮರ್ಥ್ಯ
+    status: machine
+    method: draft
+    source: Verbal Ability
+  lng.eng.0019:
+    label: ದೋಷ ಗುರುತಿಸುವಿಕೆ
+    status: machine
+    method: draft
+    source: Error Spotting
+  lng.eng.0020:
+    label: ವಾಕ್ಯ ಸುಧಾರಣೆ
+    status: machine
+    method: draft
+    source: Sentence Improvement
+  lng.eng.0021:
+    label: ಖಾಲಿ ಜಾಗ ತುಂಬುವುದು ಮತ್ತು ಕ್ಲೋಜ್ ಪರೀಕ್ಷೆ
+    status: machine
+    method: draft
+    source: Fill in the Blanks & Cloze Test
+  lng.eng.0022:
+    label: ವಾಕ್ಯಗಳ ಮರುಜೋಡಣೆ
+    status: machine
+    method: draft
+    source: Para Jumbles & Sentence Arrangement
+  lng.eng.0023:
+    label: ಇಂಗ್ಲಿಷ್ ಗ್ರಹಿಕೆ ಮತ್ತು ಬರವಣಿಗೆ
+    status: machine
+    method: draft
+    source: English Comprehension & Writing
+  lng.eng.0024:
+    label: ಸಾರಾಂಶ ಬರವಣಿಗೆ (ಇಂಗ್ಲಿಷ್)
+    status: machine
+    method: draft
+    source: Précis Writing
+  lng.eng.0025:
+    label: ಪತ್ರ, ಇಮೇಲ್ ಮತ್ತು ವರದಿ ಬರವಣಿಗೆ
+    status: machine
+    method: draft
+    source: Letter, Email & Report Writing
+  lng.eng.0026:
+    label: ಪ್ರಬಂಧ ಮತ್ತು ಅನುಚ್ಛೇದ ಬರವಣಿಗೆ
+    status: machine
+    method: draft
+    source: Essay & Paragraph Writing
+  lng.eng.0027:
+    label: ಅಲಂಕಾರಗಳು (ಇಂಗ್ಲಿಷ್)
+    status: machine
+    method: draft
+    source: Figures of Speech
+  lng.kan.0001:
+    label: ಸಾಮಾನ್ಯ ಕನ್ನಡ
+    status: machine
+    method: draft
+    source: General Kannada
+  lng.kan.0002:
+    label: ಕನ್ನಡ ವ್ಯಾಕರಣ
+    status: machine
+    method: draft
+    source: Kannada Grammar
+  lng.kan.0003:
+    label: ಕನ್ನಡ ವರ್ಣಮಾಲೆ
+    status: machine
+    method: draft
+    source: Kannada Alphabet
+  lng.kan.0004:
+    label: ಸಂಧಿ
+    status: machine
+    method: draft
+    source: Sandhi
+  lng.kan.0005:
+    label: ಸಮಾಸ
+    status: machine
+    method: draft
+    source: Samasa
+  lng.kan.0006:
+    label: ವಿಭಕ್ತಿ ಮತ್ತು ಪ್ರತ್ಯಯ
+    status: machine
+    method: draft
+    source: Vibhakti & Pratyaya
+  lng.kan.0007:
+    label: ನಾಮಪದ, ಸರ್ವನಾಮ ಮತ್ತು ಅವ್ಯಯಗಳು
+    status: machine
+    method: draft
+    source: Nouns, Pronouns & Avyayas
+  lng.kan.0008:
+    label: ಕ್ರಿಯಾಪದ, ಕಾಲ ಮತ್ತು ಪ್ರಯೋಗ
+    status: machine
+    method: draft
+    source: Verbs, Tense & Voice
+  lng.kan.0009:
+    label: ಛಂದಸ್ಸು ಮತ್ತು ಅಲಂಕಾರ
+    status: machine
+    method: draft
+    source: Chandassu & Alankara
+  lng.kan.0010:
+    label: ಲೇಖನ ಚಿಹ್ನೆಗಳು ಮತ್ತು ವಾಕ್ಯ ರಚನೆ
+    status: machine
+    method: draft
+    source: Punctuation & Sentence Structure
+  lng.kan.0011:
+    label: ಕನ್ನಡ ಶಬ್ದಸಂಪತ್ತು ಮತ್ತು ಬಳಕೆ
+    status: machine
+    method: draft
+    source: Kannada Vocabulary & Usage
+  lng.kan.0012:
+    label: ತತ್ಸಮ, ತದ್ಭವ ಮತ್ತು ಅನ್ಯದೇಶ್ಯ ಪದಗಳು
+    status: machine
+    method: draft
+    source: Tatsama, Tadbhava & Loanwords
+  lng.kan.0013:
+    label: ಸಮಾನಾರ್ಥಕ, ವಿರುದ್ಧಾರ್ಥಕ ಮತ್ತು ನಾನಾರ್ಥಕ ಪದಗಳು
+    status: machine
+    method: draft
+    source: Synonyms, Antonyms & Homonyms
+  lng.kan.0014:
+    label: ಗಾದೆಗಳು ಮತ್ತು ನುಡಿಗಟ್ಟುಗಳು
+    status: machine
+    method: draft
+    source: Proverbs & Idioms
+  lng.kan.0015:
+    label: ದ್ವಿರುಕ್ತಿ ಮತ್ತು ಜೋಡುನುಡಿ
+    status: machine
+    method: draft
+    source: Dvirukti & Jodunudi
+  lng.kan.0016:
+    label: ಸರಿಯಾದ ಬಳಕೆ ಮತ್ತು ಕಾಗುಣಿತ
+    status: machine
+    method: draft
+    source: Correct Usage & Spelling
+  lng.kan.0017:
+    label: ಕನ್ನಡ ಗ್ರಹಿಕೆ ಮತ್ತು ಬರವಣಿಗೆ
+    status: machine
+    method: draft
+    source: Kannada Comprehension & Writing
+  lng.kan.0018:
+    label: ಕನ್ನಡ ಗದ್ಯ ಗ್ರಹಿಕೆ
+    status: machine
+    method: draft
+    source: Kannada Comprehension
+  lng.kan.0019:
+    label: ಕನ್ನಡದಲ್ಲಿ ಸಾರಾಂಶ ಬರವಣಿಗೆ
+    status: machine
+    method: draft
+    source: Precis Writing in Kannada
+  lng.kan.0020:
+    label: ಕನ್ನಡದಲ್ಲಿ ಪತ್ರ ಮತ್ತು ಪ್ರಬಂಧ ಲೇಖನ
+    status: machine
+    method: draft
+    source: Letter & Essay Writing in Kannada
+  lng.kan.0021:
+    label: 'ಭಾಷಾಂತರ: ಇಂಗ್ಲಿಷ್ ↔ ಕನ್ನಡ'
+    status: machine
+    method: draft
+    source: 'Translation: English ↔ Kannada'
+  lng.kan.0022:
+    label: ಭಾಷಾ ಪತ್ರಿಕೆಗಳಿಗಾಗಿ ಕನ್ನಡ ಸಾಹಿತ್ಯ
+    status: machine
+    method: draft
+    source: Kannada Literature for Language Papers
+  lng.kan.0023:
+    label: ಕನ್ನಡ ಲೇಖಕರ ಕಾವ್ಯನಾಮಗಳು ಮತ್ತು ಬಿರುದುಗಳು
+    status: machine
+    method: draft
+    source: Pen Names & Titles of Kannada Writers
+  lng.kan.0024:
+    label: ಕನ್ನಡ ಸಾಹಿತ್ಯ ಚರಿತ್ರೆಯ ಯುಗಗಳು
+    status: machine
+    method: draft
+    source: Periods of Kannada Literature
+  lng.kan.0025:
+    label: ಕನ್ನಡ ಉಪಭಾಷೆಗಳು ಮತ್ತು ಗ್ರಾಂಥಿಕ ರೂಪಗಳು
+    status: machine
+    method: draft
+    source: Dialects & Standard Forms

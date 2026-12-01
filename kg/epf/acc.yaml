@@ -35,3 +35,6 @@ nodes:
 - {id: epf.acc.0020, level: 3, home: epf.acc.0017, label: "Partnership Accounts", aliases: ["Goodwill"], description: "Capital accounts, admission, retirement and dissolution of partners; goodwill."}
 - {id: epf.acc.0021, level: 3, home: epf.acc.0017, label: "Company Accounts & Share Capital", aliases: ["Share Capital", "Debentures"], description: "Issue, forfeiture and reissue of shares, and debentures."}
 
+
+- {id: epf.acc.0022, level: 2, home: epf.acc.0001, label: "Cost Accounting", aliases: ["Cost Accountancy", "Costing"], description: "Elements of cost, overheads and their allocation, apportionment and absorption, and costing methods."}
+- {id: epf.acc.0023, level: 3, home: epf.acc.0022, label: "Overheads: Allocation, Apportionment & Absorption", aliases: ["Overhead Absorption Rate", "Factory Overheads"], description: "Classifying overheads, apportioning service costs across departments and computing absorption rates."}

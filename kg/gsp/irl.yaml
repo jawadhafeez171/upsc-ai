@@ -60,6 +60,7 @@ nodes:
 - {id: gsp.irl.0031, level: 3, home: gsp.irl.0030, label: "Global Groupings", description: "G20, G7, BRICS, SCO, G77, NAM and the Commonwealth.", also_in: [gsp.eco.0063]}
 - {id: gsp.irl.0032, level: 3, home: gsp.irl.0030, label: "Regional Organisations", aliases: [Regional Groupings], description: "SAARC, BIMSTEC, ASEAN, EU, AU, IORA and other regional bodies."}
 - {id: gsp.irl.0033, level: 3, home: gsp.irl.0030, label: "Security & Strategic Partnerships", aliases: [Minilaterals], description: "Alliances and minilateral groupings such as the Quad, AUKUS and I2U2.", also_in: [gsp.his.0175]}
+- {id: gsp.irl.0045, level: 4, home: gsp.irl.0033, label: "Military Exercises", aliases: ["Joint Exercises", "Naval Exercises", "War Games"], description: "Bilateral and multilateral military exercises involving India.", also_in: [gsp.sec.0005]}
 - {id: gsp.irl.0034, level: 3, home: gsp.irl.0030, label: "Other International Bodies", aliases: [International Bodies], description: "Interpol, the ICC, the Permanent Court of Arbitration, the Red Cross and others."}
 
 # ═════════════ GLOBAL ISSUES ═════════════
@@ -70,6 +71,7 @@ nodes:
 - {id: gsp.irl.0039, level: 3, home: gsp.irl.0035, label: "Refugees, Migration & Global Health", aliases: [Refugees, Humanitarian Issues], description: "Refugee law, migration and global health governance."}
 - {id: gsp.irl.0040, level: 3, home: gsp.irl.0035, label: "Developing Countries & the Global South", aliases: [Global South, South-South Cooperation], description: "Role of developing countries, NIEO, South–South cooperation and India's Global South leadership."}
 - {id: gsp.irl.0041, level: 3, home: gsp.irl.0035, label: "International Law & Disputes", aliases: [International Law], description: "Diplomatic law, treaties and cases involving India before international courts."}
+- {id: gsp.irl.0046, level: 4, home: gsp.irl.0041, label: "Human Rights Instruments", aliases: ["UDHR", "ICCPR", "ICESCR", "Human Rights Covenants"], description: "The Universal Declaration of Human Rights, the two covenants and other human rights treaties.", also_in: [gsp.pol.0024]}
 
 # ═════════════ DIASPORA ═════════════
 - {id: gsp.irl.0042, level: 2, home: gsp.irl.0001, label: "Indian Diaspora", aliases: [Diaspora, NRIs, PIOs], description: "The Indian diaspora, policies for overseas Indians, migration and evacuation operations."}

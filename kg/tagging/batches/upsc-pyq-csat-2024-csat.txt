@@ -1,0 +1,668 @@
+# batch upsc-pyq-csat-2024-csat · upsc_pyq/csat/2024_csat.json · exam upsc.cse.pre.csat · 80 questions
+
+=== upsc_pyq/csat/2024_csat.json#1
+[P83baab] Directions for the following 4 (four) items: Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-1
+According to the Food and Agriculture Organization, one-third of food produced for human consumption is lost or wasted globally. Food is lost or wasted throughout the supply chain, from initial agricultural production to final household consumption. The increasing wastage also results in land degradation by about 45%, mainly due to deforestation, unsustainable agricultural practices, and excessive groundwater extraction. The energy spent over wasted food results in about 3.5 billion tonnes of carbon dioxide production every year. Decay also leads to harmful emissions of other gases in the atmosphere. Addressing the loss and wastage of food in all forms is critical to complete the cycle of food sufficiency and food sustainability.
+Q: Which of the following statements best reflect the most logical and rational conclusions that can be drawn from this passage?
+1. The current practices of food distribution are wholly responsible for the loss and wastage of food.
+2. Land productivity is adversely affected by the prevailing trend of loss and wastage of food.
+3. Reduction in the loss and wastage of food results in lesser carbon footprint.
+4. Post-harvest technologies to prevent or reduce the loss and wastage of food are not available.
+Select the correct answer using the code given below.
+   (a) 1, 2 and 3  (b) 2 and 3 only  (c) 1, 3 and 4  (d) 1, 2 and 4   Ans: B
+   Expl: Correct Answer: (b) 2 and 3 only Explanation: Statement 2 is a valid inference because the passage states that land degradation (about 45%) results from unsustainable practices linked to the growing wastage of food, directly connecting the loss/wastage trend to reduced land productivity. Statement 3 is valid because the passage explicitly attribute
+
+=== upsc_pyq/csat/2024_csat.json#2
+[P83baab: passage above]
+Q: Based on the above passage, the following assumptions have been made:
+1. There is a need to redesign the food distribution mechanism and make it effective to reduce the loss and wastage of food.
+2. Ensuring the reduction of wastage and loss in food is a social and moral responsibility of all citizens.
+Which of the above assumptions is/are valid?
+   (a) 1 only  (b) 2 only  (c) 1 and 2 both  (d) Neither 1 nor 2   Ans: C
+   Expl: Correct Answer: (c) 1 and 2 both Explanation: The passage stresses that 'addressing the loss and wastage of food in all forms is critical to complete the cycle of food sufficiency and sustainability,' which supports Assumption 1 - that the food distribution mechanism (part of the supply chain causing loss) needs to be reimagined and made effective.
+
+=== upsc_pyq/csat/2024_csat.json#3
+[Pf9b60a] Directions for the following 4 (four) items: Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-2
+As inflation rises, even governments previously committed to budget discipline are spending freely to help households. Higher interest rates announced by central banks are supposed to help produce modest fiscal austerity, because to maintain stable debts while paying more to borrow, governments must cut spending or raise taxes. Without the fiscal backup, monetary policy eventually loses traction. Higher interest rates become inflationary, not disinflationary, because they simply lead governments to borrow more to pay rising debt-service costs. The risk of monetary unmooring is greater when public debt rises, because interest rates become more important to budget deficits.
+Q: Which of the following statements/conclusions best reflects/reflect the most logical and rational inference/inferences that can be made from this passage?
+1. Central banks cannot bring down inflation without budgetary backing.
+2. The effects of monetary policy depend on the fiscal policies pursued by the government.
+Select the correct answer using the code given below.
+   (a) 1 only  (b) 2 only  (c) Both 1 and 2  (d) Neither 1 nor 2   Ans: C
+   Expl: Correct Answer: (c) Both 1 and 2 Explanation: The passage explicitly states that 'without the fiscal backup, monetary policy eventually loses traction,' directly supporting Statement 1 - that central banks alone cannot control inflation without budgetary/fiscal support. It also states that higher interest rates become 'inflationary, not disinflatio
+
+=== upsc_pyq/csat/2024_csat.json#4
+[Pf9b60a: passage above]
+Q: Based on the above passage, the following assumptions have been made:
+1. Fiscal policies of governments are solely responsible for higher prices.
+2. Higher prices do not affect the long-term government bonds.
+Which of the assumptions given above is/are valid?
+   (a) 1 only  (b) 2 only  (c) Both 1 and 2  (d) Neither 1 nor 2   Ans: D
+   Expl: Correct Answer: (d) Neither 1 nor 2 Explanation: Assumption 1 overstates the passage - the passage discusses how fiscal policy interacts with monetary policy in driving inflation dynamics, but nowhere claims fiscal policy is 'solely' responsible for higher prices; other factors could also contribute. Assumption 2 contradicts the passage's logic - t
+
+=== upsc_pyq/csat/2024_csat.json#5
+Q: A cube is to be cut into 64 identical pieces. What is the minimum possible number of cuts required?
+   (a) 8  (b) 9  (c) 12  (d) 16   Ans: B
+   Expl: Correct Answer: (b) 9 Explanation: 64 = 4³, so the cube must be divided into a 4x4x4 grid of identical smaller cubes. Along each of the three dimensions, dividing into 4 equal parts requires 3 cuts (since n pieces need n-1 cuts along that axis). Crucially, after each cut, the resulting pieces can be stacked together and cut simultaneously, so cuts 
+
+=== upsc_pyq/csat/2024_csat.json#6
+Q: In the expression 5 * 4 * 3 * 2 * 1, * is chosen from +, -, x, each at most two times. What is the smallest non-negative value of the expression?
+   (a) 3  (b) 2  (c) 1  (d) 0   Ans: D
+   Expl: Correct Answer: (d) 0 Explanation: We need to choose operators (+, -, x) for the four operator slots in 5 * 4 * 3 * 2 * 1, each operator used at most twice, following standard operator precedence (multiplication before addition/subtraction). Using the combination '-, -, +, x' (i.e., 5 - 4 - 3 + 2 × 1): = 5 - 4 - 3 + (2x1) = 5 - 4 - 3 + 2 = 0 This u
+
+=== upsc_pyq/csat/2024_csat.json#7
+Q: A certain number of men can complete a piece of work in 6k days, where k is a natural number. By what percent should the number of men be increased so that the work can be completed in 5k days?
+   (a) 10%  (b) (50/3)%  (c) 20%  (d) 25%   Ans: C
+   Expl: Correct Answer: (c) 20% Explanation: Let the original number of men be M, completing the work in 6k days. Using the work formula (Men x Days = constant for a fixed amount of work): M × 6k = M' x 5k M' = (6k/5k) × M = 1.2M This represents a 20% increase in the number of men (since M' = M + 0.2M).
+
+=== upsc_pyq/csat/2024_csat.json#8
+Q: X, Y and Z can complete a piece of work individually in 6 hours, 8 hours and 8 hours respectively. However, only one person at a time can work in each hour and nobody can work for two consecutive hours. All are engaged to finish the work. What is the minimum amount of time that they will take to finish the work?
+   (a) 6 hours 15 minutes  (b) 6 hours 30 minutes  (c) 6 hours 45 minutes  (d) 7 hours   Ans: C
+   Expl: Correct Answer: (c) 6 hours 45 minutes Explanation: X, Y and Z have hourly work rates of 1/6, 1/8 and 1/8 of the total work per hour respectively. Since no one can work two hours in a row, the optimal strategy is to use X (the fastest worker) as often as possible, alternating with Y and Z to satisfy the no-consecutive-hour rule while maximising X's
+
+=== upsc_pyq/csat/2024_csat.json#9
+Q: How many consecutive zeros are there at the end of the integer obtained in the product 1² × 2⁴ × 3⁶ × 4⁸ × ... × 25⁵⁰?
+   (a) 50  (b) 55  (c) 100  (d) 200   Ans: D
+   Expl: Correct Answer: (d) 200 Explanation: The number of trailing zeros equals the minimum of the power of 5 and the power of 2 in the product (product from k=1 to 25 of k²ᵏ). Power of 5: Only multiples of 5 (5, 10, 15, 20, 25) contribute, each contributing (2k) x v5(k), where v5(k) is the exponent of 5 dividing k. k=5: 2(5) × 1 = 10; k=10: 2(10) × 1 = 2
+   Ent?: ent.con.6306 Trailing Zeros
+
+=== upsc_pyq/csat/2024_csat.json#10
+Q: On January 1st, 2023, a person saved Rs 1. On January 2nd, 2023, he saved Rs 2 more than that on the previous day. On January 3rd, 2023, he saved Rs 2 more than that on the previous day and so on. At the end of which date was his total savings a perfect square as well a perfect cube?
+   (a) 7th January, 2023  (b) 8th January, 2023  (c) 9th January, 2023  (d) Not possible   Ans: B
+   Expl: Correct Answer: (b) 8th January, 2023 Explanation: The daily savings form the sequence of consecutive odd numbers: Rs 1, Rs 3, Rs 5, Rs 7, ... (since day n's saving exceeds day (n-1)'s saving by Rs 2, starting from Rs 1). The sum of the first n odd numbers is always n², so the total savings after n days is always a perfect square by default. We nee
+
+=== upsc_pyq/csat/2024_csat.json#11
+[P66c62d] Directions for the following 4 (four) items: Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-1
+Today, if we consider cities such as New York, London and Paris as some of the most iconic cities in the world, it is because plans carrying a heavy systems approach were imposed on their precincts. The backbone of the systems theory is the process of translating social, spatial and cultural desirables into mathematical models using computing, statistics, optimization and an algorithmic way of formulating and solving problems. The early universities of the West which began to train professionals in planning, spawned some of the most ingenious planners, who were experts in these domains. This was because these very subjects were absorbed into the planning curriculum that had its roots in the social sciences, geography and architecture. Planning in India, and its education differ from the West.
+Q: Which one of the following statements best reflects the most logical and rational inference that can be made from the above passage?
+   (a) Curriculum for urban planning courses should have diverse and inter-disciplinary approach.  (b) In India, city administrators lack formal training in urban planning and management.  (c) In India, the management of urban areas is a local matter where inadequate funds is a chronic problem.  (d) Due to high density of population and widespread poverty in our urban areas, it is very difficult to have planned development in them.   Ans: A
+   Expl: Correct Answer: (a) Curriculum for urban planning courses should have diverse and inter-disciplinary approach. Explanation: The passage explains that Western planning education produced expert planners because subjects like statistics, computing, social science, geography, and architecture were all absorbed into a single, integrated planning curric
+
+=== upsc_pyq/csat/2024_csat.json#12
+[P66c62d: passage above]
+Q: Based on the above passage, the following assumptions have been made:
+1. India needs a new generation of urban professionals who have relevant knowledge of modern systems approach.
+2. At present, Indian universities do not have the capacity or wherewithal to provide training in systems approach.
+Which of the above assumptions is/are correct?
+   (a) 1 only  (b) 2 only  (c) 1 and 2 both  (d) Neither 1 nor 2   Ans: A
+   Expl: Correct Answer: (a) 1 only Explanation: Assumption 1 follows reasonably from the passage's emphasis that Indian planning education 'differs from the West' and implicitly lacks the same integrated systems-approach training that produced expert Western planners - hence supporting the need for a new generation of professionals equipped with modern sys
+
+=== upsc_pyq/csat/2024_csat.json#13
+[Pedc797] Directions for the following 4 (four) items: Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-2
+Not every voice on the internet commands the same kind of audience. When anonymous private entities with high capital pay for more space for their opinions, they are effectively buying a louder voice. If political discourse in the digital sphere is a matter of outshining one's opponent till the election is won, then the quality of politics suffers badly. The focus of social media is restricted to the promotion of content that generates more user engagement, regardless of how inflammatory the content may be.
+Q: Which one of the following statements best reflects the central idea of the above passage?
+   (a) Constructed as a marketplace of views, social media ensures instant access to information.  (b) Social media are not ideal or moral institutions, but products built by companies for the purpose of making profits.  (c) Social media has been created to strengthen democracies.  (d) In today's world, social media are indispensable for well-informed social life.   Ans: B
+   Expl: Correct Answer: (b) Social media are not ideal or moral institutions, but products built by companies for the purpose of making profits. Explanation: The passage's central argument is that social media amplifies whichever voices pay for space (regardless of merit) and is focused on maximising 'user engagement' even through inflammatory content - bo
+
+=== upsc_pyq/csat/2024_csat.json#14
+[Pedc797: passage above]
+Q: Based on the above passage, the following assumptions have been made:
+1. Internet is not adequately inclusive.
+2. Internet can adversely affect the quality of politics in a country.
+Which of the above assumptions is/are valid?
+   (a) 1 only  (b) 2 only  (c) 1 and 2 both  (d) Neither 1 nor 2   Ans: C
+   Expl: Correct Answer: (c) 1 and 2 both Explanation: Assumption 2 is directly supported - the passage explicitly states that political discourse 'suffers badly' and that content promotion is focused on engagement 'regardless of how inflammatory,' clearly implying that the internet/social media adversely affects the quality of politics. Assumption 1 is als
+
+=== upsc_pyq/csat/2024_csat.json#15
+Q: 222³³³ + 333²²² is divisible by which of the following numbers?
+   (a) 2 and 3 but not 37  (b) 3 and 37 but not 2  (c) 2 and 37 but not 3  (d) 2, 3 and 37   Ans: B
+   Expl: Correct Answer: (b) 3 and 37 but not 2 Explanation: Note that 222 = 2 × 3 × 37 and 333 = 3² × 37. Mod 2: 222 is even, so 222³³³ = 0 (mod 2); 333 is odd, so 333²²² = 1 (mod 2) (odd raised to any power is odd). Sum = 0 + 1 = 1 (mod 2) -> NOT divisible by 2. Mod 3: Both 222 and 333 are divisible by 3, so both terms = 0 (mod 3). Sum = 0 (mod 3) -> divi
+
+=== upsc_pyq/csat/2024_csat.json#16
+Q: What percent of water must be mixed with honey so as to gain 20% by selling the mixture at the cost price of honey?
+   (a) 20%  (b) 10%  (c) 5%  (d) 4%   Ans: A
+   Expl: Correct Answer: (a) 20% Explanation: Let the quantity of honey be W (cost price C per unit, so total cost = WC). Let the quantity of water added be w (free of cost, since water has no cost). The resulting mixture (W+w) is sold at the honey's cost price C per unit. Revenue = (W+w)C; Cost = WC. Profit = (W+w)C - WC = wC. Profit % (on cost) = (wC)/(WC
+   Ent?: ent.con.6416 Cost Price and Selling Price
+
+=== upsc_pyq/csat/2024_csat.json#17
+Q: What is the rightmost digit preceding the zeros in the value of 30³⁰?
+   (a) 1  (b) 3  (c) 7  (d) 9   Ans: D
+   Expl: Correct Answer: (d) 9 Explanation: 30³⁰ = 3³⁰ × 10³⁰. The factor 10³⁰ contributes 30 trailing zeros, so the digit immediately preceding those zeros is the units digit of 3³⁰. The units digits of powers of 3 cycle every 4 terms: 3¹=3, 3²=9, 3³=7 (27), 3⁴=1 (81), then the cycle repeats. 30 mod 4 = 2, which corresponds to 3², whose units digit is 9. S
+   Ent?: ent.con.6306 Trailing Zeros
+
+=== upsc_pyq/csat/2024_csat.json#18
+Q: 421 and 427, when divided by the same number, leave the same remainder 1. How many numbers can be used as the divisor in order to get the same remainder 1?
+   (a) 1  (b) 2  (c) 3  (d) 4   Ans: C
+   Expl: Correct Answer: (c) 3 Explanation: If 421 and 427 leave the same remainder (1) when divided by d, then d must divide their difference: 427 - 421 = 6, and d must be greater than 1 (since the remainder is 1, the divisor must exceed 1). The divisors of 6 are 1, 2, 3, 6. Excluding 1, the valid candidate divisors are 2, 3, and 6. Checking: 421 = 2x210+1
+
+=== upsc_pyq/csat/2024_csat.json#19
+Q: A can X contains 399 litres of petrol and a can Y contains 532 litres of diesel. They are to be bottled in bottles of equal size so that whole of petrol and diesel would be separately bottled. The bottle capacity in terms of litres is an integer. How many different bottle sizes are possible?
+   (a) 3  (b) 4  (c) 5  (d) 6   Ans: B
+   Expl: Correct Answer: (b) 4 Explanation: If petrol (399 L) and diesel (532 L) are each to be fully divided into bottles of the same integer size, the bottle size must be a common divisor of both 399 and 532. Specifically, the number of possible bottle sizes equals the number of divisors of GCD(399, 532). 399 = 3 × 7 × 19; 532 = 2² × 7 × 19. GCD(399, 532)
+
+=== upsc_pyq/csat/2024_csat.json#20
+Q: Consider the following statements in respect of the sum S = x + y + z, where x, y and z are each a distinct prime number smaller than 10:
+1. The unit digit of S can be 0.
+2. The unit digit of S can be 9.
+3. The unit digit of S can be 5.
+Which of the statements given above are correct?
+   (a) 1 and 2 only  (b) 2 and 3 only  (c) 1 and 3 only  (d) 1, 2 and 3   Ans: C
+   Expl: Correct Answer: (c) 1 and 3 only Explanation: The distinct primes less than 10 are {2, 3, 5, 7}. Evaluating all possible sums of three distinct primes from this set: 2+3+5 = 10 (unit digit 0) 2+3+7 = 12 (unit digit 2) 2+5+7 = 14 (unit digit 4) 3+5+7 = 15 (unit digit 5) The possible unit digits of S are {0, 2, 4, 5}. Statement 1 (unit digit can be 0
+
+=== upsc_pyq/csat/2024_csat.json#21
+[Pf0b25d] Directions for the following 3 (three) items: Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-1
+By the time children reach class 8, the bulk of them tend to be in the age range of 13 years to 15 years. But in our country, about a quarter of all children in class 8 struggle with reading simple texts and more than half are still unable to do basic arithmetic operations like division. Every year about 25 million young boys and girls from elementary school move into the life that lies for them beyond compulsory schooling. They cannot enter the workforce at least in the organized sector till they are 18. For many families, these children are the first from their families ever to get this far in school. Parents and children expect that such 'graduates' from school will go on to high school and college. Hardly anyone wants to go back to agriculture. On the other hand, abilities in terms of academic competencies are far lower than they should be even based on curricular expectations of class 8.
+Q: Based on the above passage, the following assumptions have been made:
+1. For effective school education, the role of parents is greater than that of governments.
+2. Such a school curriculum, which conforms to today's expectations and is uniform for the entire country, can solve the problems revealed.
+Which of the above assumptions is/are valid?
+   (a) 1 only  (b) 2 only  (c) 1 and 2 both  (d) Neither 1 nor 2   Ans: D
+   Expl: Correct Answer: (d) Neither 1 nor 2 Explanation: Assumption 1 is not supported - the passage does not compare the relative roles of parents versus government in education; it only describes children's struggles and family expectations, without claiming which stakeholder holds a 'greater' role. Assumption 2 overreaches - while the passage laments th
+
+=== upsc_pyq/csat/2024_csat.json#22
+[Pf0b25d: passage above]
+Q: Which of the following statements best reflects the central idea conveyed by this passage?
+   (a) Complete eradication of poverty in the country will solve the problem of under-performance of our school children.  (b) Giving monetary incentives to parents and teachers is a strategy to improve children's academic performance.  (c) Public policy should ensure that the abilities and achievements of youngsters are commensurate with their expectations.  (d) Until some school pass-outs go back to agriculture, India cannot avail the benefit of demographic dividend.   Ans: C
+   Expl: Correct Answer: (c) Public policy should ensure that the abilities and achievements of youngsters are commensurate with their expectations. Explanation: The passage's central tension is between high aspirations (parents/children expecting school 'graduates' to go to high school/college, with hardly anyone wanting to return to agriculture) and the r
+
+=== upsc_pyq/csat/2024_csat.json#23
+[Pa52de6] Directions for the following 3 (three) items: Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-2
+We take it for granted now that science has a social responsibility. The idea would not have occurred to Newton or Galileo. They thought of science as an account of the world as it is, and the only responsibility that they acknowledged was to tell the truth. This idea that science is a social enterprise is modern, and it begins with the industrial revolution. We are surprised that we cannot trace a social sense further back, because we nurse the illusion that the industrial revolution ended a golden age.
+Q: Which one of the following statements best reflects the thinking of the author about the science?
+   (a) Science must value the commitment of the scientists.  (b) Science is a product of civilized society and must be used for the promotion of scientific awareness in people.  (c) Industrial revolution was made possible by the advancements in science.  (d) Science must pursue truth but be responsible for social welfare.   Ans: D
+   Expl: Correct Answer: (d) Science must pursue truth but be responsible for social welfare. Explanation: The passage traces how science's only acknowledged responsibility used to be 'to tell the truth' (per Newton/Galileo), but the modern idea that 'science is a social enterprise' began with the industrial revolution - implying that science now carries bo
+
+=== upsc_pyq/csat/2024_csat.json#24
+Q: Consider the sequence A_BCD_BBCDABC_DABC_D that follows a certain pattern. Which one of the following completes the sequence?
+   (a) B, A, D, C  (b) B, A, C, D  (c) A, A, C, D  (d) A, A, D, C   Ans: C
+   Expl: Correct Answer: (c) A, A, C, D Explanation: Filling in the blanks with A, A, C, D gives the sequence: AABCD ABBCD ABCCD ABCDD. Breaking this into four 5-letter blocks reveals the pattern: each block is the base sequence 'ABCD' with one extra letter inserted as a duplicate, and the duplicated letter shifts position across blocks - A is doubled in bl
+
+=== upsc_pyq/csat/2024_csat.json#25
+Q: Two persons P and Q enter into a business. P puts Rs 14,000 more than Q, but P has invested for 8 months and Q has invested for 10 months. If P's share is Rs 400 more than Q's share out of the total profit of Rs 2,000, what is the capital contributed by P?
+   (a) Rs 30,000  (b) Rs 26,000  (c) Rs 24,000  (d) Rs 20,000   Ans: A
+   Expl: Correct Answer: (a) Rs 30,000 Explanation: Let Q's capital = x, so P's capital = x + 14,000. Given P's share exceeds Q's share by Rs 400 out of a total profit of Rs 2,000: since P+Q=2000 and P-Q=400, P's share = Rs 1,200 and Q's share = Rs 800. Profit ratio P:Q = 1200:800 = 3:2. Since profit share is proportional to (capital x time): (x+14000) × 8 
+
+=== upsc_pyq/csat/2024_csat.json#26
+Q: P's salary is 20% lower than Q's salary which is 20% lower than R's salary. By how much percent is R's salary more than P's salary?
+   (a) 48.75%  (b) 56.25%  (c) 60.50%  (d) 62.25%   Ans: B
+   Expl: Correct Answer: (b) 56.25% Explanation: Let R's salary = 100. Since Q's salary is 20% less than R: Q = 0.8 × 100 = 80. Since P's salary is 20% less than Q: P = 0.8 × 80 = 64. R is more than P by: (R - P)/P × 100 = (100 - 64)/64 × 100 = 36/64 × 100 = 56.25%.
+
+=== upsc_pyq/csat/2024_csat.json#27
+Q: A number is mistakenly divided by 4 instead of multiplying by 4. What is the percentage difference in the result due to this mistake?
+   (a) 25%  (b) 50%  (c) 72.75%  (d) 93.75%   Ans: D
+   Expl: Correct Answer: (d) 93.75% Explanation: Let the number be x. Correct result (multiplying by 4) = 4x. Mistaken result (dividing by 4) = x/4. Difference (error) = 4x - x/4 = (16x - x)/4 = 15x/4. Percentage error relative to the correct result = (15x/4)/(4x) × 100 = (15/16) × 100 = 93.75%.
+
+=== upsc_pyq/csat/2024_csat.json#28
+Q: In an examination, 80% of students passed in English, 70% of students passed in Hindi and 15% failed in both the subjects. What is the percentage of students who failed in only one subject?
+   (a) 15%  (b) 20%  (c) 25%  (d) 35%   Ans: B
+   Expl: Correct Answer: (b) 20% Explanation: Pass English = 80%, Pass Hindi = 70%, Fail both = 15%, so Pass at least one subject = 100% - 15% = 85%. Using the inclusion-exclusion principle: Pass both = Pass English + Pass Hindi - Pass at least one = 80 + 70 - 85 = 65%. Students who passed only English (i.e., failed Hindi) = 80 - 65 = 15%. Students who pass
+
+=== upsc_pyq/csat/2024_csat.json#29
+Q: A father said to his son, 'n years ago I was as old as you are now. My present age, your present age n years ago is four times.' If the sum of the present ages of the father and the son is 130 years, what is the difference in their ages?
+   (a) 30 years  (b) 32 years  (c) 34 years  (d) 36 years   Ans: A
+   Expl: Correct Answer: (a) 30 years Explanation: Let father's present age = F, son's present age = S. 'n years ago, father's age was son's present age': F - n = S ... (i) 'father's present age is 4 times son's age n years ago': F = 4(S - n) ... (ii) From (i): n = F - S. Substituting into (ii): F = 4(S - (F - S)) = 4(2S - F) = 8S - 4F => 5F = 8S => F = 8S/
+
+=== upsc_pyq/csat/2024_csat.json#30
+Q: Consider the following:
+1. 1000 litres = 1 m³
+2. 1 metric ton = 1000 kg
+3. 1 hectare = 10000 m²
+Which of the above are correct?
+   (a) 1 and 2 only  (b) 2 and 3 only  (c) 1 and 3 only  (d) 1, 2 and 3   Ans: D
+   Expl: Correct Answer: (d) 1, 2 and 3 Explanation: All three unit-conversion statements are standard and correct: 1. 1000 litres = 1 m³ - correct, since 1 m³ = 1000 litres by definition. 2. 1 metric ton = 1000 kg - correct, by definition of the metric ton. 3. 1 hectare = 10,000 m² - correct, by definition of the hectare. Since all three statements are fac
+
+=== upsc_pyq/csat/2024_csat.json#31
+[Pcf32f9] Directions for the following 4 (four) items: Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-1
+'The history of science is the real history of mankind.' In this striking epigram, a nineteenth-century writer links science with its background. Like most epigrams, its power lies in emphasizing by contrast an aspect of truth which may be easily overlooked. In this case, it is easy to overlook the relations between science and mankind, and to treat the former as some abstract third party, which can sometimes be praised for its beneficial influences, but frequently and conveniently blamed for the horrors of war. Science and mankind cannot be divorced from time to time at men's convenience. Yet we have seen that, in spite of countless opportunities of improvement, the opening years of the present period of civilization have been dominated by international conflict. Is this the inevitable result of the progress of science or does the fault lie elsewhere?
+Q: Which of the following is/are emphatically conveyed by the author of the passage?
+1. Without science, mankind could not have continued to exist till today.
+2. It is the science that will ultimately determine the destiny of mankind.
+Select the correct answer using the code given below.
+   (a) 1 only  (b) 2 only  (c) Both 1 and 2  (d) Neither 1 nor 2   Ans: D
+   Expl: Correct Answer: (d) Neither 1 nor 2 Explanation: Statement 1 overstates the passage - the passage questions whether the 'horrors of war' during the current period of civilization are the 'inevitable result of the progress of science,' implying uncertainty about science's role, not an emphatic claim that mankind could not have existed without scienc
+
+=== upsc_pyq/csat/2024_csat.json#32
+[Pcf32f9: passage above]
+Q: Based on the above passage, the following assumptions have been made:
+1. Horrors of modern life are inevitable consequences of the progress of science.
+2. The aspect of truth likely to be overlooked is that science is what man has made it.
+Which of the above assumptions is/are correct?
+   (a) 1 only  (b) 2 only  (c) Both 1 and 2  (d) Neither 1 nor 2   Ans: B
+   Expl: Correct Answer: (b) 2 only Explanation: Assumption 2 aligns with the passage's core argument - the passage criticizes the tendency to treat science as an 'abstract third party' separate from mankind, when in reality science and mankind 'cannot be divorced... at men's convenience.' This supports the idea that the overlooked truth is that science is 
+
+=== upsc_pyq/csat/2024_csat.json#33
+[P43b095] Directions for the following 4 (four) items: Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-2
+Only with long experience and opening of his wares on many a beach where his language is not spoken, will the merchant come to know the worth of what he carries, and what is parochial and what is universal in his choice. Such delicate goods as justice, love and honour, courtesy, and indeed all the things we care for, are valid everywhere but they are variously moulded and often differently handled, and sometimes nearly unrecognizable if you meet them in a foreign land, and the art of learning fundamental common values is perhaps the greatest gain of travel to those who wish to live at ease among their fellows.
+Q: When we meet other people while we travel, we learn to differentiate between
+   (a) imagination and understanding  (b) communities and nationalities  (c) local values and universal values  (d) friends and foes   Ans: C
+   Expl: Correct Answer: (c) local values and universal values Explanation: The passage describes how values such as 'justice, love and honour, courtesy' are 'valid everywhere' (universal) but are 'variously moulded and often differently handled' and 'sometimes nearly unrecognizable' in a foreign land (i.e., their local/parochial expression differs). The pa
+
+=== upsc_pyq/csat/2024_csat.json#34
+[P43b095: passage above]
+Q: With reference to the above passage, the following assumptions have been made:
+1. Travel leads to an understanding of humans.
+2. Travel helps those who wish to learn fundamental common values.
+3. A person with long experience in travel can resolve differences amongst people.
+Which of the assumptions given above are valid?
+   (a) 1 and 2 only  (b) 2 and 3 only  (c) 1 and 3 only  (d) 1, 2 and 3   Ans: A
+   Expl: Correct Answer: (a) 1 and 2 only Explanation: Assumption 1 is supported - the passage's overall theme is that travel (meeting people in foreign lands) leads to a deeper understanding of universally shared human values, i.e., an understanding of humans. Assumption 2 is directly supported - the passage explicitly states that 'the art of learning fund
+
+=== upsc_pyq/csat/2024_csat.json#35
+Q: Let X be a two-digit number and Y be another two-digit number formed by interchanging the digits of X. If (X+Y) is the greatest two-digit number, then what is the number of possible values of X?
+   (a) 2  (b) 4  (c) 6  (d) 8   Ans: D
+   Expl: Correct Answer: (d) 8 Explanation: Let X = 10a + b (a two-digit number, so a is from 1-9, b from 0-9), and Y = 10b + a (formed by interchanging the digits of X). Since Y must also be a valid two-digit number, its leading digit (b) must be non-zero, i.e., b >= 1. X + Y = (10a+b) + (10b+a) = 11(a+b). For this sum to be the greatest possible two-digit
+
+=== upsc_pyq/csat/2024_csat.json#36
+Q: Consider the following:
+Weight of 6 boys = Weight of 7 girls = Weight of 3 men = Weight of 4 women
+If the average weight of the women is 63 kg, then what is the average weight of the boys?
+   (a) 40 kg  (b) 42 kg  (c) 45 kg  (d) 63 kg   Ans: B
+   Expl: Correct Answer: (b) 42 kg Explanation: Let the common total weight represented by each group be W, i.e.: Total weight of 6 boys = Total weight of 7 girls = Total weight of 3 men = Total weight of 4 women = W. Given average weight of women = 63 kg, and there are 4 women: total weight of 4 women (W) = 4 × 63 = 252 kg. Since total weight of 6 boys is 
+
+=== upsc_pyq/csat/2024_csat.json#37
+Q: How many times the hour hand and the minute hand coincide in a clock between 10:00 a.m. and 2:00 p.m. (same day)?
+   (a) 3 times  (b) 4 times  (c) 5 times  (d) 6 times   Ans: A
+   Expl: Correct Answer: (a) 3 times Explanation: The hour hand and minute hand coincide once every 12/11 hours (approximately every 65 minutes 27 seconds). In a 12-hour period, they coincide 11 times. Within the window from 10:00 a.m. to 2:00 p.m. (a 4-hour span), the coincidences occur at approximately 10:54:33, 12:00:00, and 13:05:27 - three occurrences.
+
+=== upsc_pyq/csat/2024_csat.json#38
+Q: The calendar for the year 2025 is same for
+   (a) 2029  (b) 2030  (c) 2031  (d) 2033   Ans: C
+   Expl: Correct Answer: (c) 2031 Explanation: Two years have an identical calendar only if they start on the same day of the week and share the same leap-year status. 2025 is not a leap year, so we need the next non-leap year whose starting weekday matches. Each common (non-leap) year shifts the starting weekday forward by 1 day, and each leap year shifts 
+   Ent?: ent.con.8122 Leap Years and Calendar Repetition
+
+=== upsc_pyq/csat/2024_csat.json#39
+Q: Let p, q, r and s be distinct positive integers. Let p, q be odd and r, s be even. Consider the following statements:
+1. (p-r)²(qs) is even.
+2. (q-s)q^2s is even.
+3. (q+r)²(p+s) is odd.
+Which of the statements given above are correct?
+   (a) 1 and 2 only  (b) 2 and 3 only  (c) 1 and 3 only  (d) 1, 2 and 3   Ans: D
+   Expl: Correct Answer: (d) 1, 2 and 3 Explanation: Given p, q are odd and r, s are even (all distinct positive integers). Statement 1: (p-r)² × (qs). Since p is odd and r is even, (p-r) is odd, so (p-r)² is odd. q is odd and s is even, so qs is even. odd x even = even. Statement 1 is TRUE (even). Statement 2: (q-s) × q² × s. q is odd, s is even, so (q-s) 
+
+=== upsc_pyq/csat/2024_csat.json#40
+Q: What is the angle between the minute hand and the hour hand when the clock shows 4:25 hours?
+   (a) 12.5 degrees  (b) 15 degrees  (c) 17.5 degrees  (d) 20 degrees   Ans: C
+   Expl: Correct Answer: (c) 17.5 degrees Explanation: The angle between the hour and minute hands at time H hours and M minutes is given by the formula: Angle = |30H - 5.5M| degrees. At 4:25: Angle = |30(4) - 5.5(25)| = |120 - 137.5| = |-17.5| = 17.5 degrees.
+
+=== upsc_pyq/csat/2024_csat.json#41
+[P02d27d] Directions for the following 4 (four) items: Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-1
+Conventional classrooms, by emphasizing fixed duration over learning effectiveness, resign themselves to variable outcomes. The tyranny of the classroom is that every learner is subjected to the same set of lectures in the same way for the same duration. In the end, a few learners shine, some survive, and the rest are left behind. After the fixed duration, the classroom model moves on, with not a thought spared for those left behind. This is how we end up with 10 percent employability in our graduates after a decade and half of formal education. Repeating the same ineffectual script in the realm of skill education will not produce different results.
+Q: Which of the following statements best reflects/reflect the most logical and rational inference/inferences that can be made from this passage?
+1. In conventional classroom learning, the central goal is duration of learning rather than attainment of competency.
+2. Conventional classrooms encourage a one-size-fits-all approach and stamp out all differentiation.
+Select the correct answer using the code given below.
+   (a) 1 only  (b) 2 only  (c) Both 1 and 2  (d) Neither 1 nor 2   Ans: C
+   Expl: Correct Answer: (c) Both 1 and 2 Explanation: Statement 1 is supported - the passage explicitly criticizes classrooms for 'emphasizing fixed duration over learning effectiveness,' directly showing that duration, not competency attainment, is the central organizing goal. Statement 2 is also supported - the passage describes 'every learner' being 'su
+
+=== upsc_pyq/csat/2024_csat.json#42
+[P02d27d: passage above]
+Q: Based on the above passage, the following assumptions have been made:
+1. Since a large number of workers in our country are employed in the unorganized sector, India does not need to change its present conventional classroom system of education.
+2. Even with its present conventional classroom system of education, India produces sufficient number of skilled workers, fully reaping the benefit of demographic dividend.
+Which of the above assumptions is/are valid?
+   (a) 1 only  (b) 2 only  (c) 1 and 2 both  (d) Neither 1 nor 2   Ans: D
+   Expl: Correct Answer: (d) Neither 1 nor 2 Explanation: Assumption 1 is not supported - the passage nowhere discusses the unorganized sector or argues that the classroom system does not need to change; in fact, the passage's entire argument is that 'repeating the same ineffectual script' will not produce different results, implying change IS needed, not t
+
+=== upsc_pyq/csat/2024_csat.json#43
+[P9ed3b8] Directions for the following 4 (four) items: Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-2
+When a child reaches adolescence, there is apt to be a conflict between the parents and the child, since the latter considers himself to be by now quite capable of managing his own affairs, while the parents are filled with parental solicitude, which is often a disguise for love of power. Parents consider, usually, that the various moral problems which arise in adolescence are peculiarly their province. The options they suggest, however, are so dogmatic that the young seldom confide in them, and they usually secretly go their own way.
+Q: Based on the above passage, the following assumptions have been made:
+1. The adolescent does not feel comfortable with his parents because they tend to be dominating and assertive.
+2. The adolescent of modern times does not have much respect for parents.
+Which of the assumptions given above is/are valid?
+   (a) 1 only  (b) 2 only  (c) Both 1 and 2  (d) Neither 1 nor 2   Ans: A
+   Expl: Correct Answer: (a) 1 only Explanation: Assumption 1 is directly supported - the passage describes parents as filled with 'parental solicitude, which is often a disguise for love of power' and states their suggested options are 'so dogmatic' that the young 'seldom confide in them' - showing that parental dominance/assertiveness is the reason for th
+
+=== upsc_pyq/csat/2024_csat.json#44
+[P9ed3b8: passage above]
+Q: Which one of the following statements best reflects the central idea of the above passage?
+   (a) Parents in general may not be of much help when children are on their way to becoming adults.  (b) When children reach adolescence, involvement of parents in their lives is unnecessary.  (c) Modern-day nuclear families are not capable of bringing up children properly.  (d) In modern societies, adolescents tend to be stubborn, disobedient and careless.   Ans: A
+   Expl: Correct Answer: (a) Parents in general may not be of much help when children are on their way to becoming adults. Explanation: The passage's central idea is that when children reach adolescence, parental 'solicitude' (often masking a desire for control) and dogmatic advice lead adolescents to not confide in their parents and to go their own way in 
+
+=== upsc_pyq/csat/2024_csat.json#45
+Q: What is the number of fives used in numbering a 260-page book?
+   (a) 55  (b) 56  (c) 57  (d) 60   Ans: B
+   Expl: Correct Answer: (b) 56 Explanation: Count the occurrences of the digit 5 in page numbers 1 to 260, separately for the units and tens places (the hundreds place never has a 5, since numbers only go up to 260). Units place = 5: numbers 5, 15, 25, ..., 255 - this is an arithmetic sequence with common difference 10, giving (255-5)/10 + 1 = 26 occurrenc
+
+=== upsc_pyq/csat/2024_csat.json#46
+Q: What is the sum of the first 28 terms in the following sequence?
+1, 1, 2, 1, 3, 2, 1, 4, 3, 2, 1, 5, 4, 3, 2, ...
+   (a) 83  (b) 84  (c) 85  (d) 86   Ans: B
+   Expl: Correct Answer: (b) 84 Explanation: The sequence is organized into blocks, where block n (for n=1,2,3,...) consists of '1' followed by the descending sequence n, n-1, ..., 2 (for n>=2), and block 1 is simply '1'. So block 1 = [1] (length 1), block 2 = [1,2] (length 2), block 3 = [1,3,2] (length 3), block 4 = [1,4,3,2] (length 4), block 5 = [1,5,4,3
+
+=== upsc_pyq/csat/2024_csat.json#47
+Q: A person buys three articles P, Q and R for Rs 3,330. If P costs 25% more than R and R costs 20% more than Q, then what is the cost of P?
+   (a) Rs 1,000  (b) Rs 1,200  (c) Rs 1,250  (d) Rs 1,350   Ans: D
+   Expl: Correct Answer: (d) Rs 1,350 Explanation: Let Q's cost = x. Since R costs 20% more than Q: R = 1.2x. Since P costs 25% more than R: P = 1.25 × R = 1.25 × 1.2x = 1.5x. Total cost: P + Q + R = 1.5x + x + 1.2x = 3.7x = 3,330 => x = 900. P = 1.5 × 900 = Rs 1,350.
+
+=== upsc_pyq/csat/2024_csat.json#48
+Q: If the sum of two-digit numbers AB and CD is the three-digit number 1CE, where the letters A, B, C, D, E denote distinct digits, then what is the value of A?
+   (a) 9  (b) 8  (c) 7  (d) Cannot be determined due to insufficient data   Ans: A
+   Expl: Correct Answer: (a) 9 Explanation: Set up the addition in columns: A B + C D ------- 1 C E Units column: B + D = E, or B + D = E + 10 (with a carry of 1 into the tens column). Tens column: A + C + (carry from units) must produce a tens digit equal to C, with a carry of 1 into the hundreds column (since the result is a 3-digit number starting with 1
+
+=== upsc_pyq/csat/2024_csat.json#49
+Q: Three numbers x, y, z are selected from the set of the first seven natural numbers such that x > 2y > 3z. How many such distinct triplets (x, y, z) are possible?
+   (a) One triplet  (b) Two triplets  (c) Three triplets  (d) Four triplets   Ans: D
+   Expl: Correct Answer: (d) Four triplets Explanation: We need x, y, z from {1,2,...,7} satisfying x > 2y > 3z. Testing values of z: z=1: need 2y > 3, i.e., y >= 2. y=2: 2y=4, need x>4, so x in {5,6,7} - 3 triplets: (5,2,1), (6,2,1), (7,2,1). y=3: 2y=6, need x>6, so x=7 - 1 triplet: (7,3,1). y=4: 2y=8, need x>8, impossible (x<=7). So z=1 gives 3+1=4 triple
+
+=== upsc_pyq/csat/2024_csat.json#50
+Q: The total cost of 4 oranges, 6 mangoes and 8 apples is equal to twice the total cost of 1 orange, 2 mangoes and 5 apples. Consider the following statements:
+1. The total cost of 3 oranges, 5 mangoes and 9 apples is equal to the total cost of 4 oranges, 6 mangoes and 8 apples.
+2. The total cost of one orange and one mango is equal to the cost of one apple.
+Which of the statements given above is/are correct?
+   (a) 1 only  (b) 2 only  (c) Both 1 and 2  (d) Neither 1 nor 2   Ans: C
+   Expl: Correct Answer: (c) Both 1 and 2 Explanation: Let o, m, a be the prices of an orange, mango, and apple respectively. Given: 4o + 6m + 8a = 2(o + 2m + 5a) = 2o + 4m + 10a => 4o + 6m + 8a - 2o - 4m - 10a = 0 => 2o + 2m - 2a = 0 => o + m = a. This directly confirms Statement 2 (cost of one orange + one mango = cost of one apple). For Statement 1, chec
+
+=== upsc_pyq/csat/2024_csat.json#51
+[Pb8315a] Directions for the following 3 (three) items: Read the following three passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-1
+When an international team of scientists pumped a carbon dioxide and water mix into underground basalt rocks, basic chemistry took over. The acidic mixture dissolved rocks' calcium and magnesium and formed limestone. Basically carbon dioxide is converted into stone, exclaimed the scientists.
+Q: Which one of the following statements best reflects the most logical, rational and practical suggestion implied by the passage?
+   (a) It is a cheap and practical method to produce limestone at commercial level for building purposes.  (b) It can be used as one of the methods of carbon sequestration.  (c) Basalt rock can be made a good source of calcium and magnesium minerals by this method.  (d) Good rock-dissolving acid can be produced by mixing carbon dioxide and water.   Ans: B
+   Expl: Correct Answer: (b) It can be used as one of the methods of carbon sequestration. Explanation: The passage describes how pumping a CO2-water mix into basalt rocks causes basic chemistry to convert carbon dioxide into stone (limestone), effectively locking the CO2 away permanently. This is precisely the practical implication of carbon sequestration 
+
+=== upsc_pyq/csat/2024_csat.json#52
+[P10c13f] Directions for the following 3 (three) items: Read the following three passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-2
+Geographers analyzed 175 satellite images of ocean colour, which is an indicator of phytoplankton productivity at the ocean's surface, and found that giant icebergs are responsible for storing up to 20 percent of carbon in the Southern Ocean. The researchers discovered that melting water from giant icebergs, which contains iron and other nutrients, supports hitherto unexpectedly high levels of phytoplankton growth.
+Q: Based on the above passage, the following assumptions have been made:
+1. Giant icebergs have a bearing on primary productivity and food chains of the Southern Ocean.
+2. Melting of giant icebergs can produce climate change effects and impact world fisheries.
+Which of the assumptions given above is/are valid?
+   (a) 1 only  (b) 2 only  (c) Both 1 and 2  (d) Neither 1 nor 2   Ans: C
+   Expl: Correct Answer: (c) Both 1 and 2 Explanation: Assumption 1 is supported - the passage links giant icebergs' meltwater (containing iron and nutrients) to 'unexpectedly high levels of phytoplankton growth,' and phytoplankton form the base of the ocean food chain; combined with the icebergs' role in storing up to 20% of the Southern Ocean's carbon, th
+
+=== upsc_pyq/csat/2024_csat.json#53
+[Pe7161f] Directions for the following 3 (three) items: Read the following three passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-3
+Evolution has endowed caterpillars that feed on corn with a unique ability, they can induce the plant to turn off its defence against insect predators. This helps caterpillars to eat more and grow faster. The agent that causes this effect is the caterpillar's faeces or frass. The find could throw new light on compounds associated with plant response to pathogens like fungi or bacteria.
+Q: Which one of the following statements best reflects the most logical, rational and practical message conveyed by the passage?
+   (a) Farmers can use caterpillars in their fields/orchards to eat weeds.  (b) This finding can help in the development of clinically useful antimicrobial compounds.  (c) This finding can help in the development of organic, ecologically sustainable pesticides.  (d) Caterpillars can be genetically modified to be made predatory to other plant pests.   Ans: C
+   Expl: Correct Answer: (c) This finding can help in the development of organic, ecologically sustainable pesticides. Explanation: The passage identifies that a compound in caterpillar frass suppresses the corn plant's natural pest defence, and notes this 'could throw new light on compounds associated with plant response to pathogens.' The practical, logic
+
+=== upsc_pyq/csat/2024_csat.json#54
+Q: 32⁵ + 2²⁷ is divisible by
+   (a) 3  (b) 7  (c) 10  (d) 11   Ans: C
+   Expl: Correct Answer: (c) 10 Explanation: 32⁵ = (2⁵)⁵ = 2²⁵. So the expression becomes 2²⁵ + 2²⁷ = 2²⁵(1 + 2²) = 2²⁵ × 5 = 2²⁴ × 2 × 5 = 2²⁴ × 10. Since the expression equals 2²⁴ × 10, it is clearly divisible by 10. Checking the other options: mod 3, 2²⁵ mod 3 = 2 (since 2 = -1 mod 3, and 25 is odd, so (-1)²⁵ = -1 = 2 mod 3), and 5 mod 3 = 2, giving prod
+
+=== upsc_pyq/csat/2024_csat.json#55
+Q: Let p and q be positive integers such that p < q and p + q = k. What is the smallest value of k that does not determine p and q uniquely?
+   (a) 3  (b) 4  (c) 5  (d) 6   Ans: C
+   Expl: Correct Answer: (c) 5 Explanation: For each value of k, we look for pairs of positive integers (p, q) with p < q and p+q=k. k=3: only (1,2) works (p=1,q=2). Unique. k=4: only (1,3) works (p=2 would give q=2, but p<q requires p!=q). Unique. k=5: (1,4) works and (2,3) also works - two distinct pairs! Not unique. So k=5 is the smallest value of k for 
+
+=== upsc_pyq/csat/2024_csat.json#56
+Q: A person walks 100 m straight from his house, turns left and walks 100 m, again turns left and walks 300 m, then turns right and walks 100 m to reach his office. In which direction does he walk initially from his house if his office is exactly in the North-East direction?
+   (a) North-West  (b) West  (c) South  (d) South-West   Ans: C
+   Expl: Correct Answer: (c) South Explanation: Setting up bearings (clockwise from North), and tracking direction changes: initial direction bearing = phi; after the first left turn (subtract 90), bearing = phi-90; after the second left turn, bearing = phi-180; after the right turn (add 90 from phi-180), bearing = phi-90 (same as after the first turn). Com
+
+=== upsc_pyq/csat/2024_csat.json#57
+Q: A person walks 100 m Westward, then turns left and walks 100 m. He then takes a 225 degree turn clockwise. In which direction is he walking now?
+   (a) South-West  (b) South-East  (c) North-West  (d) North-East   Ans: D
+   Expl: Correct Answer: (d) North-East Explanation: Using bearings measured clockwise from North (North=0 degrees, East=90, South=180, West=270): Starting direction: West = bearing 270 degrees. Turn left (subtract 90, since a left turn is counter-clockwise): new bearing = 270-90 = 180 degrees = South. He walks 100 m South. Then he takes a 225 degree clockw
+
+=== upsc_pyq/csat/2024_csat.json#58
+Q: A statement is given, followed by two conclusions numbered I and II. Consider the statement and the conclusions.
+
+Statement:
+India is the world's largest milk producer.
+
+Conclusion-I:
+India is the world's largest milk exporter.
+
+Conclusion-II:
+India does not import milk.
+
+Which one of the following is correct?
+   (a) Only Conclusion-I follows  (b) Only Conclusion-II follows  (c) Both Conclusion-I and Conclusion-II follow  (d) Neither Conclusion-I nor Conclusion-II follows   Ans: D
+   Expl: Correct Answer: (d) Neither Conclusion-I nor Conclusion-II follows Explanation: The statement only establishes that India produces the most milk in the world; it says nothing about exports or imports. Conclusion-I does not follow - being the largest producer does not logically imply being the largest exporter (a country can produce the most while c
+
+=== upsc_pyq/csat/2024_csat.json#59
+Q: A question is given followed by two statements I and II. Consider the question and the statements.
+
+Question:
+What are the values of m and n, where m and n are natural numbers?
+
+Statement-I:
+m + n > mn and m > n.
+
+Statement-II:
+The product of m and n is 24.
+
+Which one of the following is correct with respect to the above question and the statements?
+   (a) The question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone  (b) The question can be answered by using either Statement alone  (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone  (d) The question cannot be answered even by using both the Statements together   Ans: C
+   Expl: Correct Answer: (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone Explanation: Statement I alone: For natural numbers m > n, checking m+n > mn: if n=1, the condition becomes m+1 > m, which is always true regardless of the value of m (m=2,3,4,...). This gives infinitely many v
+
+=== upsc_pyq/csat/2024_csat.json#60
+Q: A question is given followed by two statements I and II. Consider the question and the statements.
+
+Question:
+How much time is required to download the software?
+
+Statement-I:
+The size of the software is 12 megabytes.
+
+Statement-II:
+The transfer rate is 2.4 kilobytes per second.
+
+Which one of the following is correct with respect to the above question and the statements?
+   (a) The question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone  (b) The question can be answered by using either Statement alone  (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone  (d) The question cannot be answered even by using both the Statements together   Ans: C
+   Expl: Correct Answer: (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone Explanation: Time to download = Size / Transfer rate. Statement I alone gives only the size (12 megabytes), with no information about the transfer rate, so the download time cannot be calculated. Statement II a
+
+=== upsc_pyq/csat/2024_csat.json#61
+[P5a2c88] Directions for the following 3 (three) items: Read the following three passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-1
+In a robust democracy, reality, howsoever inconvenient it may be, finds its expression both in the speech of political leaders and the other social forms of assertion. The existence of the real has to be transparent, both through its circulation in and by the media as well as its argumentative articulation in deliberative democracy. A normatively responsible media through its communication effect has the responsibility to circulate the content of reality without distortion.
+Q: Which of the following statements best reflects the crux of the above passage?
+   (a) In an ideal democracy, responsible media should not distort reality.  (b) Fake news seems inherent in the life of an ideal democracy.  (c) In an ideal democracy, there should not be any kind of restriction on the freedom of expression.  (d) In an ideal democracy, irresponsible media and political leaders cannot be effectively controlled.   Ans: A
+   Expl: Correct Answer: (a) In an ideal democracy, responsible media should not distort reality. Explanation: The passage's crux is that reality must remain transparent through both political speech and media circulation, and that 'a normatively responsible media... has the responsibility to circulate the content of reality without distortion.' This direct
+
+=== upsc_pyq/csat/2024_csat.json#62
+[P57c7bc] Directions for the following 3 (three) items: Read the following three passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-2
+Now-a-days there is a growing trend to use interconnected home devices. As consumers increasingly network their homes, the connected home device manufacturers and service providers will seek to overcome 'thin margins' by gathering more of our personal data - with or without our agreement - turning the home into a corporate storefront. Corporate marketers will have powerful incentives to observe consumer behaviour to understand the buying needs and preferences of the device owners.
+Q: Which one of the following statements best reflects the most logical, rational and practical message implied by the passage?
+   (a) Knowledge of consumer behaviour leads to more capital expenditure in manufacturing sector.  (b) Knowledge of consumer behaviour stimulates the growth of commerce and trade and thus helps in the overall economic development of the country.  (c) Interconnected devices give a lot of comfort to home users and improve the overall quality of life.  (d) Interconnected devices can be at security risk and home users may have privacy risk.   Ans: D
+   Expl: Correct Answer: (d) Interconnected devices can be at security risk and home users may have privacy risk. Explanation: The passage's practical message centres on device manufacturers gathering personal data 'with or without our agreement,' turning homes into 'corporate storefronts,' driven by incentives to observe and exploit consumer behaviour. Thi
+
+=== upsc_pyq/csat/2024_csat.json#63
+[Pc4d5b2] Directions for the following 3 (three) items: Read the following three passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-3
+Green growth involves rethinking growth strategies with regard to the impacts on environmental sustainability and the environmental resources available to poor and vulnerable groups. In rethinking growth, we need to focus on the current reality of a resource-constrained world. Resource intensive and, in particular energy intensive processes will need to make way for more efficient and resource frugal development strategies if we are to avoid an economic dead end or a world in which only a small elite is able to enjoy affluence in the midst of a sea of poverty.
+Q: Which one of the following statements best reflects the crux of the above passage?
+   (a) Environmental sustainability is inimical to our objective of achieving a high rate of GDP growth.  (b) Poverty eradication is not possible without a rapid economic growth and the consequent environmental degradation.  (c) Maintaining high environmental standards is now a prerequisite for achieving a steady, sufficient and inclusive growth.  (d) With large populations, rampant poverty and limited resources of today's world, environmental degradation cannot be prevented and inequalities are inevitable.   Ans: C
+   Expl: Correct Answer: (c) Maintaining high environmental standards is now a prerequisite for achieving a steady, sufficient and inclusive growth. Explanation: The passage argues that growth strategies must be rethought with regard to environmental sustainability, moving toward 'more efficient and resource frugal development strategies' specifically to av
+
+=== upsc_pyq/csat/2024_csat.json#64
+Q: A question is given followed by two statements I and II. Consider the question and the statements.
+
+Question:
+What are the unique values of x and y, where x, y are distinct natural numbers?
+
+Statement-I: x/y is odd.
+Statement-II: xy = 12
+
+Which one of the following is correct in respect of the above question and the statements?
+   (a) The question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone  (b) The question can be answered by using either Statement alone  (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone  (d) The question cannot be answered even by using both the Statements together   Ans: C
+   Expl: Correct Answer: (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone Explanation: Statement I alone: x/y being an odd integer is satisfied by many pairs (e.g., x=3,y=1; x=9,y=3; x=5,y=1; etc.) - insufficient alone. Statement II alone: xy=12 has multiple factor pairs (1,12), (2,6
+
+=== upsc_pyq/csat/2024_csat.json#65
+Q: A question is given followed by two statements I and II. Consider the question and the statements.
+
+A certain amount was distributed among X, Y and Z.
+
+Question:
+Who received the least amount?
+
+Statement-I: X received 4/5 of what Y and Z together received.
+Statement-II: Y received 2/7 of what X and Z together received.
+
+Which one of the following is correct in respect of the above question and the statements?
+   (a) The question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone  (b) The question can be answered by using either Statement alone  (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone  (d) The question cannot be answered even by using both the Statements together   Ans: C
+   Expl: Correct Answer: (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone Explanation: Let total = T = X+Y+Z. Statement I alone: X = 4/5(Y+Z) = 4/5(T-X), which solves to X = 4T/9. This tells us X's share but gives no information on how the remaining 5T/9 splits between Y and Z, so we
+
+=== upsc_pyq/csat/2024_csat.json#66
+Q: A question is given followed by two statements I and II. Consider the question and the statements.
+
+Question:
+If the average marks in a class are 60, then what is the number of students in the class?
+
+Statement-I: The highest marks in the class are 70 and the lowest marks are 50.
+Statement-II: Exclusion of the highest and lowest marks from the class does not change the average.
+
+Which one of the following is correct in respect of the above question and the statements?
+   (a) The question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone  (b) The question can be answered by using either Statement alone  (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone  (d) The question cannot be answered even by using both the Statements together   Ans: D
+   Expl: Correct Answer: (d) The question cannot be answered even by using both the Statements together Explanation: Statement I alone (highest=70, lowest=50) gives no information about the number of students - insufficient alone. Statement II alone (removing highest and lowest doesn't change the average) also gives no count - insufficient alone. Combining 
+
+=== upsc_pyq/csat/2024_csat.json#67
+Q: A question is given followed by two statements I and II. Consider the question and the statements.
+
+There are three distinct prime numbers whose sum is a prime number.
+
+Question:
+What are those three numbers?
+
+Statement-I: Their sum is less than 23.
+Statement-II: One of the numbers is 5.
+
+Which one of the following is correct in respect of the above question and the statements?
+   (a) The question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone  (b) The question can be answered by using either Statement alone  (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone  (d) The question cannot be answered even by using both the Statements together   Ans: A
+   Expl: Correct Answer: (a) The question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone Explanation: First note that since the sum of three primes is itself prime, none of the three primes can be 2 (the only even prime) - because 2 plus two odd primes gives an even sum greater than 2, which cann
+   Ent?: ent.con.6301 Types of Numbers
+
+=== upsc_pyq/csat/2024_csat.json#68
+Q: A question is given followed by two statements I and II. Consider the question and the statements.
+
+Question: Is (x+y) an integer?
+Statement-I: (2x+y) is an integer.
+Statement-II: (x+2y) is an integer.
+
+Which one of the following is correct in respect of the above question and the statements?
+   (a) The question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone  (b) The question can be answered by using either Statement alone  (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone  (d) The question cannot be answered even by using both the Statements together   Ans: D
+   Expl: Correct Answer: (d) The question cannot be answered even by using both the Statements together Explanation: Statement I alone is insufficient - counterexample: x=0.5, y=0. Then 2x+y=1 (integer), but x+y=0.5 (not an integer). Statement II alone is insufficient by a similar counterexample. Combining both: adding the two expressions gives (2x+y)+(x+2y
+
+=== upsc_pyq/csat/2024_csat.json#69
+Q: A question is given followed by two statements I and II. Consider the question and the statements.
+
+A person buys three articles p, q and r for Rs 50. The price of article q is Rs 16 which is the least.
+
+Question: What is the price of article p?
+
+Statement-I: The price of p is not more than that of r.
+Statement-II: The price of r is not more than that of p.
+
+Which one of the following is correct in respect of the above question and the statements?
+   (a) The question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone  (b) The question can be answered by using either Statement alone  (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone  (d) The question cannot be answered even by using both the Statements together   Ans: C
+   Expl: Correct Answer: (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone Explanation: Given q=16 (the least price), and p+q+r=50, so p+r=34, with both p and r >=16 (since q is stated as least). Statement I alone (p<=r): Multiple combinations satisfy this along with p+r=34 and p,r>=1
+
+=== upsc_pyq/csat/2024_csat.json#70
+Q: A question is given followed by two statements I and II. Consider the question and the statements.
+
+P, Q, R and S appeared in a test.
+
+Question: Has P scored more marks than Q?
+
+Statement-I: The sum of the marks scored by P and Q is equal to the sum of the marks scored by R and S.
+Statement-II: The sum of the marks scored by P and S is more than the sum of the marks scored by Q and R.
+
+Which one of the following is correct in respect of the above question and the statements?
+   (a) The question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone  (b) The question can be answered by using either Statement alone  (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone  (d) The question cannot be answered even by using both the Statements together   Ans: D
+   Expl: Correct Answer: (d) The question cannot be answered even by using both the Statements together Explanation: Statement I alone (P+Q=R+S) and Statement II alone (P+S>Q+R) each individually give no direct comparison between P and Q. Combining both: Testing with actual numbers shows the combination does not fix whether P>Q or P<Q. Example 1: Q=10, P=20
+
+=== upsc_pyq/csat/2024_csat.json#71
+[P51cffa] Directions for the following 2 (two) items: Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-1
+Unlike religion and science, poetry does not posit or expect any belief in absolute truths. Those forces or individuals who claim to have absolute truths in their grasp tend to turn dictatorial and tyrannical. Truth usually does not admit any contradictions or imperfections. It is unitarian. It is, therefore, not of much use for poetry. Poetry abides by the plurality of life and existence. Perhaps poetry follows reality which is plural, anachronistic, full of contradictions. Against the tyranny of truth, poetry remains a partisan of democratic reality. Against the arrogance of power, wealth and hierarchy, poetry proposes both humility and defiance.
+Q: Which of the following statements best reflects the most logical and rational message conveyed by the above passage?
+   (a) It is the poetry, not science or religion, which recognizes and accepts imperfections in humans.  (b) Truth is revealed through science or religion and poetry is anathema to truth.  (c) Poetry is romantic, imaginary and is about feeling whereas science and religion are about truth.  (d) In a world of violence, tyranny and bigotry, poetry is a form of dynamic resistance.   Ans: D
+   Expl: Correct Answer: (d) In a world of violence, tyranny and bigotry, poetry is a form of dynamic resistance. Explanation: The passage argues that poetry, unlike absolute-truth-claiming forces that 'turn dictatorial and tyrannical,' embraces plurality and contradiction, remaining 'a partisan of democratic reality' against 'the tyranny of truth' and prop
+
+=== upsc_pyq/csat/2024_csat.json#72
+[P21bece] Directions for the following 2 (two) items: Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage-2
+The flower was not invented to please us. It flaunted its petals and spread its perfume to attract an insect. The insect carries the pollen from flower to flower so that pollen is not carried away by wind and thus not wasted. What we call a flower's beauty is merely a by-product and a human invention. The perfume is not there to please us, it pleases us because it is there and we have been conditioned to it.
+Q: Based on the above passage, the following assumptions have been made:
+1. The author of the passage believes that flowers are creations of Nature's luxury.
+2. The author of the passage does not believe in the usefulness of flowers except as things of beauty.
+Which of the assumptions given above is/are valid?
+   (a) 1 only  (b) 2 only  (c) Both 1 and 2  (d) Neither 1 nor 2   Ans: D
+   Expl: Correct Answer: (d) Neither 1 nor 2 Explanation: Assumption 1 directly contradicts the passage - the passage explicitly states 'the flower was not invented to please us' (i.e., not a luxury for human enjoyment) and that its beauty is 'merely a by-product,' not evidence of it being a deliberate 'creation of Nature's luxury.' Assumption 2 also misrep
+
+=== upsc_pyq/csat/2024_csat.json#73
+Q: A question is given followed by two statements I and II. Consider the question and the statements.
+
+The age of each of P and Q is less than 100 years but more than 10 years. If you interchange the digits of the age of P, then the number represents the age of Q.
+
+Question: What is the difference in their ages?
+
+Statement-I: The age of P is greater than the age of Q.
+Statement-II: The sum of their ages is 11/6 times their difference.
+
+Which one of the following is correct in respect of the above question and the statements?
+   (a) The question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone  (b) The question can be answered by using either Statement alone  (c) The question can be answered by using both the Statements together, but cannot be answered using either Statement alone  (d) The question cannot be answered even by using both the Statements together   Ans: A
+   Expl: Correct Answer: (a) The question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone Explanation: Let P's age = 10a+b, and Q's age = 10b+a (formed by digit interchange). The difference = |P-Q| = 9|a-b|, and the sum = P+Q = 11(a+b). Statement-II alone: Sum = 11/6 x Difference. Substituting: 11
+
+=== upsc_pyq/csat/2024_csat.json#74
+Q: A Main Statement is followed by four Statements labelled P, Q, R and S. Choose the ordered pair of the Statements where the first Statement implies the second, and the two Statements are logically consistent with the Main Statement.
+
+Main Statement:
+Pradeep becomes either a Director or a Producer.
+
+Statement P: Pradeep is a Director.
+Statement Q: Pradeep is a Producer.
+Statement R: Pradeep is not a Director.
+Statement S: Pradeep is not a Producer.
+
+Select the correct answer.
+   (a) SP only  (b) RQ only  (c) Both SP and RQ  (d) Neither SP nor RQ   Ans: C
+   Expl: Correct Answer: (c) Both SP and RQ Explanation: The Main Statement is an exclusive-or: Pradeep is exactly one of {Director, Producer} (i.e., at least one holds, and not both, per the standard reading of 'either...or'). SP (S implies P): S = 'not a Producer.' Since the Main Statement guarantees Pradeep is at least one of Director/Producer, if he is 
+
+=== upsc_pyq/csat/2024_csat.json#75
+Q: If a+b means a-b; a-b means axb; axb means a divided by b; a divided by b means a+b, then what is the value of 10+30-100x50 divided by 25? (Operations are to be replaced simultaneously)
+   (a) 15  (b) 0  (c) -15  (d) -25   Ans: D
+   Expl: Correct Answer: (d) -25 Explanation: Replace each symbol with its redefined operation: '+' becomes actual '-'; '-' becomes actual 'x'; 'x' becomes actual '/'; '/' becomes actual '+'. Original expression: 10 + 30 - 100 × 50 / 25 After replacement: 10 - 30 × 100 / 50 + 25 Applying standard order of operations (multiplication/division before addition/
+
+=== upsc_pyq/csat/2024_csat.json#76
+Q: If P means 'greater than (>)'; Q means 'less than (<)'; R means 'not greater than'; S means 'not less than' and T means 'equal to (=)', then consider the following statements:
+1. If 2x(S)3y and 3x(T)4z, then 9y(P)8z.
+2. If x(Q)2y and y(R)z, then x(R)z.
+Which of the above statements is/are correct?
+   (a) 1 only  (b) 2 only  (c) Both 1 and 2  (d) Neither 1 nor 2   Ans: D
+   Expl: Correct Answer: (d) Neither 1 nor 2 Explanation: Statement 1: '2x(S)3y' means 2x >= 3y (S = not less than). '3x(T)4z' means 3x=4z, so x=4z/3. Substituting into 2x>=3y: 2(4z/3)>=3y => 8z/3>=3y => 8z>=9y => 9y<=8z. But the claimed conclusion is '9y(P)8z' i.e., 9y>8z, which contradicts the derived relation 9y<=8z. So Statement 1 does NOT correctly fol
+
+=== upsc_pyq/csat/2024_csat.json#77
+Q: If in a certain code, 'ABCD' is written as 24 and 'EFGH' is written as 1680, then how is 'IJKL' written in that code?
+   (a) 11880  (b) 11240  (c) 7920  (d) 5940   Ans: A
+   Expl: Correct Answer: (a) 11880 Explanation: The code is the product of each letter's position in the alphabet. ABCD: A=1, B=2, C=3, D=4. Product = 1x2x3x4 = 24, matching the given code. EFGH: E=5, F=6, G=7, H=8. Product = 5x6x7x8 = 1680, matching the given code. Following the same pattern for IJKL: I=9, J=10, K=11, L=12. Product = 9x10x11x12 = 11,880.
+
+=== upsc_pyq/csat/2024_csat.json#78
+Q: If in a certain code, 'POT' is written as ATOP and 'TRAP' is written as APART, then how is 'ARENA' written in this code?
+   (a) AARENA  (b) AANREA  (c) AANEAR  (d) AANERA   Ans: D
+   Expl: Correct Answer: (d) AANERA Explanation: The coding rule is: reverse the word, then prefix the letter 'A' to the reversed word. POT reversed = TOP; prefixing 'A' gives ATOP - matches the given code. TRAP reversed = PART; prefixing 'A' gives APART - matches the given code. Applying the same rule to ARENA: reversed, ARENA becomes ANERA; prefixing 'A' 
+
+=== upsc_pyq/csat/2024_csat.json#79
+Q: What will come in place of * in the sequence 3, 14, 39, 84, *, 258?
+   (a) 150  (b) 155  (c) 160  (d) 176   Ans: B
+   Expl: Correct Answer: (b) 155 Explanation: Each term follows the formula: term(n) = n³ + n² + n, for position n = 1, 2, 3, ... n=1: 1+1+1=3 (matches) n=2: 8+4+2=14 (matches) n=3: 27+9+3=39 (matches) n=4: 64+16+4=84 (matches) n=6: 216+36+6=258 (matches the given last term, confirming the formula) So for n=5 (the missing term): 125+25+5 = 155.
+
+=== upsc_pyq/csat/2024_csat.json#80
+Q: In some code, letters P, Q, R, S, T represent numbers 4, 5, 10, 12, 15. It is not known which letter represents which number. If Q-S=2S and T=R+S+3, then what is the value of P+R-T?
+   (a) 1  (b) 2  (c) 3  (d) Cannot be determined due to insufficient data   Ans: B
+   Expl: Correct Answer: (b) 2 Explanation: From Q-S=2S, we get Q=3S. Checking which pairs from {4,5,10,12,15} satisfy Q=3S: S=4,Q=12 (valid, both in set) or S=5,Q=15 (valid, both in set). Case 1 (S=4, Q=12): Remaining values {5,10,15} for P,R,T. Using T=R+S+3=R+7: testing R=5 gives T=12 (already used by Q, invalid); R=10 gives T=17 (not in set); R=15 gives

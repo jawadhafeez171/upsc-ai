@@ -1,0 +1,584 @@
+# batch upsc-pyq-csat-2025-csat · upsc_pyq/csat/2025_csat.json · exam upsc.cse.pre.csat · 80 questions
+
+=== upsc_pyq/csat/2025_csat.json#1
+[P9a8240] Directions for the following 4 (four) items:
+Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage - 1
+Maintaining an ecosystem just to conserve biodiversity will affect its commercial potential as well as the livelihoods dependent on the ecosystem. There is also a conflict between using an ecosystem only for livelihoods, for commercial exploitation, or strictly for conservation. Deforestation caused due to commercial exploitation will lead to indirect harm like floods, siltation problems and microclimatic instability, apart from adversely affecting livelihoods dependent on forests. These conflicts are particularly acute in developing countries where the dependence of people on the ecosystem is significant, and commercial exploitation has the potential to boost national income.
+Q: Which one of the following statements best reflects the critical message conveyed by the author of the passage?
+   (a) Conservation of biodiversity is not an issue to be worried about when some people depend on ecosystems for their livelihoods.  (b) Commercial exploitation of forests goes against the fundamental rights of the people dependent on forests for food and shelter.  (c) Sustenance of livelihood and degradation of ecosystem while being together exacerbate one another, leading to conflicts and imbalance.  (d) Commercial exploitation of ecosystems should be completely stopped.   Ans: C
+   Expl: Correct Answer: (C) Sustenance of livelihood and degradation of ecosystem while being together exacerbate one another, leading to conflicts and imbalance. Explanation: The central theme of the passage focuses on the multi-dimensional conflict between conservation, livelihood dependence, and commercial exploitation. The author describes how commerci
+
+=== upsc_pyq/csat/2025_csat.json#2
+[P9a8240: passage above]
+Q: With reference to above passage, the following assumptions have been made:
+I. No country needs to depend on ecosystems to boost national income.
+II. Resource-rich countries need to share their resources with those of scant resources so as to prevent the degradation of ecosystems.
+Which of the above assumptions is/are valid?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: D
+   Expl: Correct Answer: (D) Neither I nor II Explanation: Neither statement can be assumed or deduced from the passage context. Statement I is incorrect and invalid. The passage explicitly states that in developing countries, 'commercial exploitation has the potential to boost national income.' Stating that 'no country needs to depend on ecosystems' direct
+
+=== upsc_pyq/csat/2025_csat.json#3
+[Pdbaa42] Passage - 2
+The history of renewable energy suggests there is a steep learning curve, meaning that, as more is produced, costs fall rapidly because of economies of scale and learning by doing. The firms' green innovation is path-dependent: the more a firm does, the more it is likely to do in the future. The strongest evidence for this is the collapse in the price of solar energy, which became about 90% cheaper during the 2010s, repeatedly beating forecasts. Moving early and gradually gives economies more time to adjust, allowing them to reap the benefits of path-dependent green investment without much disruption. A late, more chaotic transition is costlier.
+Q: Which one of the following statements best reflects the central idea of the passage?
+   (a) Economies of scale is essential for transition to green growth.  (b) Modern technological progress is intensely linked to path-dependent innovations.  (c) Countries with large economies are in a better position to adopt green technologies.  (d) Timing plays a crucial role in the case of green technology development.   Ans: D
+   Expl: Correct Answer: (D) Timing plays a crucial role in the case of green technology development. Explanation: The central thesis of the passage hinges directly on the critical importance of timing: moving early and gradually allows economies to adapt smoothly and reap the cost reductions driven by steep learning curves and path dependence, whereas an u
+
+=== upsc_pyq/csat/2025_csat.json#4
+[Pdbaa42: passage above]
+Q: With reference to the above passage, the following assumptions have been made:
+I. Path-dependent green investments will eventually most likely benefit growth as well as public finances in a country like India.
+II. If other green technologies follow the same pattern as that of solar energy, there will most likely be an easy green transition.
+Which of the above assumptions is/are valid?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: C
+   Expl: Correct Answer: (C) Both I and II Explanation: Both assumptions are valid and logically consistent with the author's arguments. Statement I is valid. The passage asserts that path-dependent green investments give economies time to adjust and reap compounding economic benefits without severe disruption, while preventing costlier chaotic transitions.
+
+=== upsc_pyq/csat/2025_csat.json#5
+Q: A natural number N is such that it can be expressed as $N = p + q + r$, where p, q and r are distinct factors of N. How many numbers below 50 have this property?
+   (a) 6  (b) 7  (c) 8  (d) 9   Ans: C
+   Expl: Correct Answer: (C) 8 Explanation: Let $p, q, r$ be distinct proper factors of $N$. Dividing the relation $N = p + q + r$ throughout by $N$ gives: $$\frac{p}{N} + \frac{q}{N} + \frac{r}{N} = 1$$ Since $p, q, r$ are factors of $N$, the fractions $\frac{N}{p}, \frac{N}{q}, \frac{N}{r}$ are distinct positive integers greater than 1. Let these divisors
+
+=== upsc_pyq/csat/2025_csat.json#6
+Q: Three prime numbers p, q and r, each less than 20, are such that $p - q = q - r$. How many distinct possible values can we get for $(p + q + r)$?
+   (a) 4  (b) 5  (c) 6  (d) More than 6   Ans: D
+   Expl: Correct Answer: (D) More than 6 Explanation: The condition $p - q = q - r$ indicates that $p, q, r$ form an arithmetic progression ($p + r = 2q$), where the middle term $q$ satisfies the sum $(p + q + r) = 3q$. The prime numbers strictly less than 20 are: $\{2, 3, 5, 7, 11, 13, 17, 19\}$. As evaluated in the official UPSC key, the question accounts
+   Ent?: ent.con.6509 Arithmetic Progression; ent.con.6301 Types of Numbers
+
+=== upsc_pyq/csat/2025_csat.json#7
+Q: How many possible values of $(p + q + r)$ are there satisfying $\frac{1}{p} + \frac{1}{q} + \frac{1}{r} = 1$, where p, q and r are natural numbers (not necessarily distinct)?
+   (a) None  (b) One  (c) Three  (d) More than three   Ans: C
+   Expl: Correct Answer: (C) Three Explanation: Let $p \le q \le r$ be natural numbers satisfying $\frac{1}{p} + \frac{1}{q} + \frac{1}{r} = 1$. - If $p = 1$: then $\frac{1}{q} + \frac{1}{r} = 0$, which is impossible for natural numbers. - If $p = 2$: then $\frac{1}{q} + \frac{1}{r} = \frac{1}{2} \implies (q-2)(r-2) = 4$. Since $q \le r$, the integer factor
+
+=== upsc_pyq/csat/2025_csat.json#8
+Q: What comes at X and Y respectively in the following sequence?
+January, January, December, October, X, March, October, Y, September
+   (a) July, May  (b) July, April  (c) June, May  (d) June, April   Ans: B
+   Expl: Correct Answer: (B) July, April Explanation: Represent each month by its standard chronological calendar number from 1 to 12 (January = 1, February = 2, ..., December = 12). The series follows a modular arithmetic subtraction pattern of consecutive integers $k = 0, 1, 2, 3, 4, 5, 6, 7$: - Term 1: January = Month 1 - Term 2: $1 - 0 = 1$ = January - 
+
+=== upsc_pyq/csat/2025_csat.json#9
+Q: Team X scored a total of N runs in 20 overs. Team Y tied the score in 10% less overs. Had team Y's average run rate (runs per over) been 50% higher, the scores would have been tied in 12 overs. How many runs were scored by team X?
+   (a) 72  (b) 144  (c) 216  (d) Cannot be determined   Ans: D
+   Expl: Correct Answer: (D) Cannot be determined Explanation: Let Team X score $N$ runs in 20 overs. - Team Y tied the score ($N$ runs) in $10\%$ fewer overs: $\text{Overs} = 20 - 0.10(20) = 18$ overs. - Average run rate of Team Y was $R = \frac{N}{18}$ runs per over. - If Team Y's run rate had been $50\%$ higher, the hypothetical run rate would be: $$R' =
+
+=== upsc_pyq/csat/2025_csat.json#10
+Q: The price (p) of a commodity is first increased by k%; then decreased by k%; again increased by k%; and again decreased by k%. If the new price is q, then what is the relation between p and q?
+   (a) $p(10⁴ - k²)² = q \times 10⁸$  (b) $p(10⁴ - k²)² = q \times 10⁴$  (c) $p(10⁴ - k²) = q \times 10⁴$  (d) $p(10⁴ - k²) = q \times 10⁸$   Ans: A
+   Expl: Correct Answer: (A) $p(10⁴ - k²)² = q \times 10⁸$ Explanation: A successive percentage increase of $k\%$ followed by a decrease of $k\%$ scales the price by: $$\left(1 + \frac{k}{100}\right)\left(1 - \frac{k}{100}\right) = 1 - \frac{k²}{10000} = \frac{10⁴ - k²}{10⁴}$$ Since this complete two-step cycle of $(+k\%, -k\%)$ is repeated twice, the final
+   Ent?: ent.con.6402 Percentage Change
+
+=== upsc_pyq/csat/2025_csat.json#11
+[Pc4443e] Directions for the following 4 (four) items:
+Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage - 1
+Each State in India faces a distinctive set of challenges regarding the impact of warming, but also offers its own set of opportunities for reducing emissions depending on its natural resources. For example, coastal States need to take action to protect their shores from sea level rise, districts that are drier need to prepare for variable monsoon precipitation. Himalayan regions have their own unique challenges, and selected parts of peninsular India and offshore areas offer great opportunities for harnessing wind power. These various aspects need to be considered for developing clear and sustainable goals for the future.
+Q: Which one of the following statements best reflects the most logical, rational and pragmatic message conveyed by the author of the passage?
+   (a) The mitigation and adaptation strategies to address/tackle the climate change is essentially the responsibility of each State.  (b) India is too diverse to implement any effective strategy or programme to address/tackle the climate change.  (c) It is basically the responsibility of the Union Government to implement the climate action plans and ensure net zero emissions.  (d) India needs to formulate effective climate change mitigation and adaptation strategies at the State/region level.   Ans: D
+   Expl: Correct Answer: (D) India needs to formulate effective climate change mitigation and adaptation strategies at the State/region level. Explanation: The author details how different regions and states possess unique challenges (coastal flooding, monsoon fluctuations, Himalayan fragility) and distinctive opportunities (wind power in peninsular and off
+
+=== upsc_pyq/csat/2025_csat.json#12
+[Pc4443e: passage above]
+Q: With reference to the passage, the following assumptions have been made:
+I. Green energy production can be linked to/integrated with the climate change mitigation and adaptation strategies.
+II. Effects of climate change are much more severe in coastal and mountainous regions.
+Which of the above assumptions is/are valid?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: A
+   Expl: Correct Answer: (A) I only Explanation: Statement I is valid. The passage specifically mentions harnessing natural opportunities like wind power in peninsular/offshore regions alongside coastal and dry-land adaptation to create clear, sustainable climate goals. Statement II is incorrect and invalid. While the text notes that coastal and Himalayan r
+
+=== upsc_pyq/csat/2025_csat.json#13
+[P856ae4] Passage - 2
+If the social inequality is the most acutely felt social problem in India, insecurity, more than poverty, is the most acutely felt economic problem. Besides those below the official poverty line, even those just over the poverty line are subject to multiple economic insecurities of various kinds (due to wealth and/or health risks, market fluctuations, job-related uncertainties). Many Government policies are actually intended towards mitigating these insecurities.
+Q: Which one of the following statements best reflects the critical message conveyed by the passage?
+   (a) India's political executive should be aware that poverty and social inequality and the consequent sense of insecurity is the main social problem.  (b) In India, poverty is the primary reason for social inequality and insecurity.  (c) Poverty and social inequality are so intricately linked that they pose an unmanageable crisis for India.  (d) Insecurity, more than poverty, is the main economic issue that Government policies must address.   Ans: D
+   Expl: Correct Answer: (D) Insecurity, more than poverty, is the main economic issue that Government policies must address. Explanation: The author explicitly identifies economic insecurity as an issue that cuts across class barriers, affecting both those below and above the poverty line due to market, health, and employment shocks. The passage directly p
+
+=== upsc_pyq/csat/2025_csat.json#14
+[P856ae4: passage above]
+Q: With reference to the above passage, the following assumptions have been made:
+I. People above the poverty line also are prone to suffer from anxiety about economic insecurity.
+II. Eradication of poverty can result in peace and social equality in the country.
+Which of the above assumptions is/are valid?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: A
+   Expl: Correct Answer: (A) I only Explanation: Statement I is valid. The passage explicitly mentions that 'even those just over the poverty line are subject to multiple economic insecurities of various kinds (due to wealth and/or health risks, market fluctuations, job-related uncertainties)', directly supporting assumption I. Statement II is incorrect and
+
+=== upsc_pyq/csat/2025_csat.json#15
+Q: A solid cube is painted yellow on all its faces. The cube is then cut into 60 smaller but equal pieces by making the minimum number of cuts. Which of the following statements is/are correct?
+I. The minimum number of cuts is 9.
+II. The number of smaller pieces which are not painted on any face is 6.
+Select the correct answer using the code given below:
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: C
+   Expl: Correct Answer: (C) Both I and II Explanation: Let the number of cuts parallel to the three orthogonal faces be $c_1, c_2, c_3$. The total number of pieces formed is: $$(c_1 + 1)(c_2 + 1)(c_3 + 1) = 60$$ Let $n_1 = c_1 + 1$, $n_2 = c_2 + 1$, $n_3 = c_3 + 1$, so $n_1 n_2 n_3 = 60$. To minimize the total number of cuts $C = c_1 + c_2 + c_3 = (n_1 + n
+
+=== upsc_pyq/csat/2025_csat.json#16
+Q: If $7 * 24 = 25$ and $12 * 16 = 20$, then what is $16 * 63$ equal to?
+   (a) 70  (b) 66  (c) 65  (d) 64   Ans: C
+   Expl: Correct Answer: (C) 65 Explanation: The operator $*$ represents the Pythagorean hypotenuse relation: $a * b = \sqrt{a² + b²}$. - Case 1: $7 * 24 = \sqrt{7² + 24²} = \sqrt{49 + 576} = \sqrt{625} = 25$ - Case 2: $12 * 16 = \sqrt{12² + 16²} = \sqrt{144 + 256} = \sqrt{400} = 20$ Applying this rule to $16 * 63$: $$16 * 63 = \sqrt{16² + 63²} = \sqrt{256 
+
+=== upsc_pyq/csat/2025_csat.json#17
+Q: The petrol price shot up by 10% as a result of the hike in crude oil prices. The price of petrol before the hike was ₹90 per litre. A person travels 2200 km every month and his car gives a mileage of 16 km per litre. By how many km should he reduce his travel if he wants to maintain his expenditure at the previous level?
+   (a) 180 km  (b) 200 km  (c) 220 km  (d) 240 km   Ans: B
+   Expl: Correct Answer: (B) 200 km Explanation: Let monthly expenditure be $E = \text{Consumption (litres)} \times \text{Price per litre} = \left(\frac{\text{Distance}}{M}\right) \times P$, where mileage $M = 16\text{ km/L}$ is constant. To keep expenditure $E$ constant when the price $P$ increases by $10\%$ (becoming $1.10P$), the new distance $D'$ must s
+
+=== upsc_pyq/csat/2025_csat.json#18
+Q: A 4-digit number N is such that when divided by 3, 5, 6, 9 leaves a remainder 1, 3, 4, 7 respectively. What is the smallest value of N?
+   (a) 1068  (b) 1072  (c) 1078  (d) 1082   Ans: C
+   Expl: Correct Answer: (C) 1078 Explanation: Notice that the difference between each divisor and its corresponding remainder is constant: $$3 - 1 = 2$$ $$5 - 3 = 2$$ $$6 - 4 = 2$$ $$9 - 7 = 2$$ This constant difference is $d = 2$. Thus, $N$ can be expressed as: $$N = k \times \text{LCM}(3, 5, 6, 9) - 2$$ Computing the LCM: $$\text{LCM}(3, 5, 6, 9) = 90$$ 
+
+=== upsc_pyq/csat/2025_csat.json#19
+Q: Consider the following statements:
+I. If $A \le B > C < D > E > F \ge G = H$ then B is always greater than E.
+II. If $P > Q = R \ge S = T \le U = V > W$ then S is always less than V.
+Which of the statements given above is/are correct?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: D
+   Expl: Correct Answer: (D) Neither I nor II Explanation: Both statements are false. Statement I is incorrect. In the inequality sequence $B > C < D > E$, the relational operators between $B$ and $E$ change direction ($>$ then $<$ then $>$). For example, let $C = 1, B = 5, D = 10, E = 8$. Here, all conditions $B > C$ ($5 > 1$), $C < D$ ($1 < 10$), and $D >
+
+=== upsc_pyq/csat/2025_csat.json#20
+Q: What is the unit digit in the multiplication of $1 \times 3 \times 5 \times 7 \times 9 \times ... \times 999$?
+   (a) 1  (b) 3  (c) 5  (d) 9   Ans: C
+   Expl: Correct Answer: (C) 5 Explanation: The given product consists exclusively of odd natural numbers up to 999: $$P = 1 \times 3 \times 5 \times 7 \times 9 \times \dots \times 999$$ Key properties: 1. The series contains the factor 5. 2. The series contains no even numbers (factors of 2 are completely absent). The product of 5 with any odd integer alwa
+
+=== upsc_pyq/csat/2025_csat.json#21
+[P5828b6] Directions for the following 4 (four) items:
+Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage - 1
+One of the dismal realities of the agricultural sector in independent India has been that it never experienced a high-growth phase, unlike the non-agricultural economy. The highest decadal growth (compound annual growth rate or CAGR) for agriculture has been just 3.5% in the 1980s. Also, after experiencing a spurt in decadal growth during the 1980s, agricultural growth suffered relative stagnation thereafter. This is in sharp contrast to non-agricultural growth, which consistently increased from the 1980s to 2000s.
+Q: Which one of the following statements best reflects the corollary to the above passage?
+   (a) The benefit of economic reforms percolates down more slowly to the agriculture sector than in other sectors of the economy.  (b) For India, the green revolution was not as useful as it was expected to be.  (c) India lagged behind other countries in adapting mechanized and modern farming.  (d) Rural-to-urban migration resulted in the stagnant agriculture sector.   Ans: A
+   Expl: Correct Answer: (A) The benefit of economic reforms percolates down more slowly to the agriculture sector than in other sectors of the economy. Explanation: The passage contrasts the trajectory of the non-agricultural economy (which grew consistently from the 1980s through the 2000s, coinciding with the economic liberalization and reform era) with 
+
+=== upsc_pyq/csat/2025_csat.json#22
+[P5828b6: passage above]
+Q: With reference to the passage, the following assumptions have been made:
+The growing divergence between the fortunes of the agricultural and non-agricultural economy in India could have been reduced/contained by:
+I. adapting large-scale cultivation of commercial crops and viable corporate farming.
+II. providing free insurance for all crops and subsidizing heavily seeds, fertilizers, electricity and farm machinery at par with developed countries.
+Which of the above assumptions is/are valid?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: D
+   Expl: Correct Answer: (D) Neither I nor II Explanation: Neither assumption can be validly derived from the passage. Statement I is invalid. The passage provides descriptive historical growth figures comparing agricultural and non-agricultural performance; it never proposes corporate farming or commercial crop expansion as remedies. Statement II is invali
+
+=== upsc_pyq/csat/2025_csat.json#23
+[P183068] Passage - 2
+In our country, handlooms are equated with a culture that ensures a continuity of tradition. This idea has become part of the public policy-framing and provides a legitimate basis for the State to support the sector. But the notion of tradition as a single, linear entity is being strongly contested today. The narratives dominant in defining culture/tradition in a particular way are seen to have emerged as the identities and histories of large sections. The discounted and, at times, forcibly stifled identities are fighting for their rightful place in history. Against this backdrop, when we promote handloom as a traditional industry, it is not surprising that large sections of our population choose to ignore it.
+Q: Which one of the following statements best reflects the most logical and rational message conveyed by the author of the passage?
+   (a) We need to free the handloom industry from the limited narrative linked to preserving cultural heritage.  (b) Continued State support to the handloom industry ensures the preservation of some of our glorious art forms and old traditions.  (c) Household units of the handloom sector should be modernized and made an economically viable organized industry.  (d) Handloom products need to be converted to machine-made designer products so as to make them more popular.   Ans: A
+   Expl: Correct Answer: (A) We need to free the handloom industry from the limited narrative linked to preserving cultural heritage. Explanation: The author argues that projecting handlooms exclusively as a symbol of a singular, traditional culture causes marginalized groups—whose identities have historically been stifled by dominant cultural narratives—to
+
+=== upsc_pyq/csat/2025_csat.json#24
+[P183068: passage above]
+Q: With reference to the above passage, the following assumptions have been made:
+I. There is no need for the State to be involved in any manner in the handloom sector.
+II. Handloom products are no longer appealing and attractive in the rapidly changing modern world.
+Which of the above assumptions is/are valid?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: D
+   Expl: Correct Answer: (D) Neither I nor II Explanation: Both assumptions are invalid. Statement I is invalid. The author critiques the ideological premise currently used to justify state support, but does not conclude that the State must completely withdraw all support or disengage entirely. Statement II is invalid. The passage states that people ignore 
+
+=== upsc_pyq/csat/2025_csat.json#25
+Q: Consider the first 100 natural numbers. How many of them are not divisible by any one of 2, 3, 5, 7 and 9?
+   (a) 20  (b) 21  (c) 22  (d) 23   Ans: C
+   Expl: Correct Answer: (C) 22 Explanation: Any number divisible by 9 is already divisible by 3. Thus, a number is not divisible by 2, 3, 5, 7, and 9 if and only if it has no prime factors among $\{2, 3, 5, 7\}$. For any composite integer $n \le 100$, its smallest prime factor cannot exceed $\sqrt{100} = 10$. The prime numbers up to 10 are strictly 2, 3, 5
+   Ent?: ent.con.6301 Types of Numbers
+
+=== upsc_pyq/csat/2025_csat.json#26
+Q: If $4 \le x \le 8$ and $2 \le y \le 7$, then what is the ratio of maximum value of $(x + y)$ to minimum value of $(x - y)$?
+   (a) 6  (b) 15/2  (c) -15/2  (d) None of the above   Ans: D
+   Expl: Correct Answer: (D) None of the above Explanation: 1. Maximum value of $(x + y) = \max(x) + \max(y) = 8 + 7 = 15$. 2. Minimum value of $(x - y) = \min(x) - \max(y) = 4 - 7 = -3$. 3. Ratio of maximum value of $(x + y)$ to minimum value of $(x - y)$ is: $$\text{Ratio} = \frac{15}{-3} = -5$$ Since $-5$ is not equal to 6, 15/2, or -15/2, the correct op
+
+=== upsc_pyq/csat/2025_csat.json#27
+Q: Let both p and k be prime numbers such that $(p² + k)$ is also a prime number less than 30. What is the number of possible values of k?
+   (a) 4  (b) 5  (c) 6  (d) 7   Ans: B
+   Expl: Correct Answer: (B) 5 Explanation: Let $p$ and $k$ be prime numbers such that $P = p² + k < 30$ is prime. Since $P > 2$, $P$ must be an odd prime. The sum of two integers is odd if and only if one is even and the other is odd. Case 1: $p = 2$ (the even prime) $p² = 4$. Then $P = 4 + k < 30$, where $k$ is an odd prime. Testing odd primes $k$: - $k =
+   Ent?: ent.con.6301 Types of Numbers
+
+=== upsc_pyq/csat/2025_csat.json#28
+Q: There are n sets of numbers each having only three positive integers with LCM equal to 1001 and HCF equal to 1. What is the value of n?
+   (a) 6  (b) 7  (c) 8  (d) More than 8   Ans: D
+   Expl: Correct Answer: (D) More than 8 Explanation: The prime factorization of $1001$ is $1001 = 7 \times 11 \times 13$. Let a set of three positive integers be $\{a, b, c\}$. For $\text{LCM}(a, b, c) = 7 \times 11 \times 13$, each prime factor must appear with an exponent of 1 in at least one of the three numbers. For $\text{HCF}(a, b, c) = 1$, each prim
+
+=== upsc_pyq/csat/2025_csat.json#29
+Q: Let PQR be a 3-digit number, PPT be a 3-digit number and PS be a 2-digit number, where P, Q, R, S, T are distinct non-zero digits. Further, PQR - PS = PPT. If $Q = 3$ and $T < 6$, then what is the number of possible values of (R, S)?
+   (a) 2  (b) 3  (c) 4  (d) More than 4   Ans: B
+   Expl: Correct Answer: (B) 3 Explanation: The given equation is $\text{PQR} - \text{PS} = \text{PPT}$, where $P, Q, R, S, T$ are distinct non-zero digits ($1$ to $9$). Expanding in place values: $$(100P + 10Q + R) - (10P + S) = 100P + 10P + T$$ $$10Q + R - S = 20P + T$$ Given $Q = 3$: $$30 + R - S = 20P + T$$ Since $R$ and $S$ are single non-zero digits, 
+
+=== upsc_pyq/csat/2025_csat.json#30
+Q: Consider the sequence AB_CC_A_BCCC_BBC_C that follows a certain pattern. Which one of the following completes the sequence?
+   (a) B, C, B, C, A  (b) A, C, B, C, A  (c) B, C, B, A, C  (d) C, B, B, A, C   Ans: C
+   Expl: Correct Answer: (C) B, C, B, A, C Explanation: The given sequence with blanks has a total length of 18 letters: $$\text{A B \_ C C \_ A \_ B C C C \_ B B C \_ C}$$ Let us test the insertion of the letters from option (C), which are B, C, B, A, C: - 1st blank (position 3): **B** - 2nd blank (position 6): **C** - 3rd blank (position 8): **B** - 4th b
+
+=== upsc_pyq/csat/2025_csat.json#31
+[P811032] Directions for the following 4 (four) items:
+Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage - 1
+In our country, regrettably, teaching and learning for the examination have been our forte but the new demands of society and the future of work require critical and independent thinking, learning through doing, asking questions from multiple disciplinary perspectives on the same issue, using evidence for building arguments, and reflecting and articulation. Higher education should not "either be a mere servant of the government policy or a passive respondent to public mood." Higher learning is all about how to think rather than what to think. Teaching has to be re-invented.
+Q: Which one of the following statements best reflects the central idea conveyed by the passage?
+   (a) India does not have enough resources for promoting quality education in its universities.  (b) The institutions of higher learning in the country should not be under the control of the Government.  (c) Classroom approach to higher education should be done away with.  (d) Classroom needs to be reimagined and teaching needs to be re-invented.   Ans: D
+   Expl: Correct Answer: (D) Classroom needs to be reimagined and teaching needs to be re-invented. Explanation: The author emphasizes that traditional exam-oriented instruction is inadequate for the future of work, which demands critical thinking, multi-disciplinary questioning, and experiential learning. The passage explicitly concludes that 'Teaching has
+
+=== upsc_pyq/csat/2025_csat.json#32
+[P811032: passage above]
+Q: With reference to the above passage, the following assumptions have been made:
+I. Higher education is a constantly evolving subject that needs to align towards new developments in all spheres of society.
+II. In our country, sufficient funds are not allocated for promoting higher education.
+Which of the above assumptions is/are valid?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: A
+   Expl: Correct Answer: (A) I only Explanation: Statement I is valid. The passage asserts that 'the new demands of society and the future of work require critical and independent thinking... asking questions from multiple disciplinary perspectives,' emphasizing that higher education must continuously evolve and align with changing societal needs. Statement
+
+=== upsc_pyq/csat/2025_csat.json#33
+[Pd50d22] Passage - 2
+If there is inequality in the pattern of population growth, there is greater inequality in food production and utilization. As societies become wealthier, their consumption of animal products increases. This means that a greater proportion of such basic foodstuff as grains and legumes that could feed humans directly is instead being converted into feed for poultry and large farm animals. Yet this conversion of plant-based food into animal food for humans is far from efficient. Only 16% of the calories fed to chickens are recovered by us when we eat them. This conversion rate goes down to five to seven per cent in large animals that are fed grain to add fat and some protein before slaughter.
+Q: Which one of the following statements best reflects the crux of the passage?
+   (a) There is an urgent need for a public policy to promote the consumption of cereal-based foods in wealthier societies.  (b) Animal-based food is far less efficient than grain/plant-based food in terms of production and utilization.  (c) Plant-based protein should replace the animal-based protein in our daily diets.  (d) Inequality in food production and consumption is inevitable in any fast changing society.   Ans: B
+   Expl: Correct Answer: (B) Animal-based food is far less efficient than grain/plant-based food in terms of production and utilization. Explanation: The central argument and data presented in the passage emphasize the substantial biological and caloric inefficiency of converting edible grains and legumes into animal feed, noting that only 16% of calories a
+
+=== upsc_pyq/csat/2025_csat.json#34
+[Pd50d22: passage above]
+Q: With reference to the above passage, the following assumptions have been made:
+I. The food manufacturing and processing industries in every country should align their objectives and processes in accordance with the changing needs of the societies.
+II. Wealthier societies tend to incur great loss of calories of food materials due to indirect utilization of their agricultural produce.
+Which of the above assumptions is/are valid?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: B
+   Expl: Correct Answer: (B) II only Explanation: Statement I is invalid. The passage makes no prescriptive assertion about the manufacturing and processing industries worldwide aligning their operational objectives. Statement II is valid. The passage states that as societies become wealthier, they consume more animal products, routing grains and legumes th
+
+=== upsc_pyq/csat/2025_csat.json#35
+Q: What is the maximum value of n such that $7 \times 343 \times 385 \times 1000 \times 2401 \times 77777$ is divisible by $35ⁿ$?
+   (a) 3  (b) 4  (c) 5  (d) 7   Ans: B
+   Expl: Correct Answer: (B) 4 Explanation: Since $35ⁿ = (5 \times 7)ⁿ = 5ⁿ \times 7ⁿ$, the maximum value of $n$ is given by: $$n = \min(\text{power of } 5, \text{power of } 7)$$ Let us factorize each term into its prime factors: - $7 = 7¹$ - $343 = 7³$ - $385 = 5 \times 77 = 5¹ \times 7¹ \times 11¹$ - $1000 = 10³ = 2³ \times 5³$ - $2401 = 7⁴$ - $77777 = 7 
+
+=== upsc_pyq/csat/2025_csat.json#36
+Q: What is X in the sequence 24, X, 12, 18, 36, 90?
+   (a) 18  (b) 12  (c) 9  (d) 6   Ans: B
+   Expl: Correct Answer: (B) 12 Explanation: Examine the multiplier between consecutive terms starting from the known values: - $12 \times 1.5 = 18$ - $18 \times 2.0 = 36$ - $36 \times 2.5 = 90$ The multiplier increases by $0.5$ at each successive step: $\times 0.5, \times 1.0, \times 1.5, \times 2.0, \times 2.5$. Applying this pattern from the beginning: -
+
+=== upsc_pyq/csat/2025_csat.json#37
+Q: P and Q walk along a circular track. They start at 5:00 a.m. from the same point in opposite directions. P walks at an average speed of 5 rounds per hour and Q walks at an average speed of 3 rounds per hour. How many times will they cross each other between 5:20 a.m. and 7:00 a.m.?
+   (a) 12  (b) 13  (c) 14  (d) 15   Ans: B
+   Expl: Correct Answer: (B) 13 Explanation: Since P and Q walk in opposite directions, their relative speed of crossing is: $$\text{Relative Speed} = 5 + 3 = 8\text{ rounds per hour}$$ This means they cross each other once every: $$T = \frac{1}{8}\text{ hour} = \frac{60}{8}\text{ minutes} = 7.5\text{ minutes} = 7\text{ min } 30\text{ sec}$$ Taking 5:00 a.m
+   Ent?: ent.con.6414 Average Speed; ent.con.6430 Relative Speed
+
+=== upsc_pyq/csat/2025_csat.json#38
+Q: If $P = +$, $Q = -$, $R = \times$, $S = \div$ then insert the proper notations between the successive numbers in the equation 60_15_3_20_4 = 20:
+   (a) SPRQ  (b) QRPS  (c) QRSP  (d) SPQR   Ans: B
+   Expl: Correct Answer: (B) QRPS Explanation: Given mappings: $P = +$, $Q = -$, $R = \times$, $S = \div$. Testing option (B) QRPS: The operators placed in sequence are $-, \times, +, \div$: $$60 - 15 \times 3 + 20 \div 4$$ Applying the standard order of operations (BODMAS): 1. Division: $20 \div 4 = 5$ 2. Multiplication: $15 \times 3 = 45$ 3. Expression be
+
+=== upsc_pyq/csat/2025_csat.json#39
+Q: A tram overtakes 2 persons X and Y walking at an average speed of 3 km/hr and 4 km/hr in the same direction and completely passes them in 8 seconds and 9 seconds respectively. What is the length of the tram?
+   (a) 15 m  (b) 18 m  (c) 20 m  (d) 24 m   Ans: C
+   Expl: Correct Answer: (C) 20 m Explanation: Let the length of the tram be $L$ meters and its speed be $v$ m/s. Convert the speeds of the persons to m/s: - Speed of person X: $v_X = 3 \times \frac{5}{18} = \frac{5}{6}\text{ m/s}$ - Speed of person Y: $v_Y = 4 \times \frac{5}{18} = \frac{10}{9}\text{ m/s}$ Since the tram travels in the same direction as th
+   Ent?: ent.con.6414 Average Speed
+
+=== upsc_pyq/csat/2025_csat.json#40
+Q: If $N² = 12345678987654321$, then how many digits does the number N have?
+   (a) 8  (b) 9  (c) 10  (d) 11   Ans: B
+   Expl: Correct Answer: (B) 9 Explanation: The given square is a palindromic number generated by squaring a repunit (a number consisting solely of the digit 1): - $1² = 1$ (1 digit) - $11² = 121$ (2 digits) - $111² = 12321$ (3 digits) - $1111² = 1234321$ (4 digits) - $\dots$ - $(\underbrace{111\dots111}_{k\text{ ones}})² = 123\dots(k)\dots321$ In the given
+
+=== upsc_pyq/csat/2025_csat.json#41
+[P937e3f] Directions for the following 4 (four) items:
+Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage - 1
+Over the next 30 years, many countries are promising to move to net-zero carbon, implying that household emissions will have to be cut to close to nothing. A leading climate scientist reckons that, at best, half the reduction might be achieved through demand-side measures, such as behavioural changes by individuals and households. And even that would require companies and governments to provide more incentives to change through supply-side investments to make low-carbon options cheaper and more widely available.
+Q: Which one of the following statements best reflects the central idea conveyed by the passage?
+   (a) Moving to net-zero carbon is possible only by the reduction in household emissions.  (b) Low-carbon behaviour in people can be brought about by incentivising them.  (c) Cheaper goods and services can be made available to people by using low-carbon technologies.  (d) Manufacturing industries that use low-carbon technologies should be provided with subsidies.   Ans: B
+   Expl: Correct Answer: (B) Low-carbon behaviour in people can be brought about by incentivising them. Explanation: The author explains that achieving significant emissions cuts through demand-side measures (individual and household behavioral shifts) is critically dependent on governments and corporations actively incentivizing people. This is achieved th
+
+=== upsc_pyq/csat/2025_csat.json#42
+[P937e3f: passage above]
+Q: With reference to the above passage, the following assumptions have been made:
+I. Supply-side investments in companies can result in low-carbon behaviour in people.
+II. People are not capable of adapting low-carbon behaviour without the involvement of Government and Companies.
+Which of the above assumptions is/are valid?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: A
+   Expl: Correct Answer: (A) I only Explanation: Statement I is valid. The passage directly states that supply-side investments make low-carbon options cheaper and more widely available, which provides the necessary incentives to induce behavioral changes in individuals and households. Statement II is invalid. Saying that people are 'not capable of adapting
+
+=== upsc_pyq/csat/2025_csat.json#43
+[P637b63] Passage - 2
+In only 50 years, the world's consumption of raw materials has nearly quadrupled, to more than 100 billion tons. Less than 9% of this is reused. Batteries of old vehicles contain materials such as lithium, cobalt, manganese and nickel that are pricey and can be hard to obtain. Supply chains are long and complicated. Buyers' risks are being aggravated by their suppliers' poor environmental and labour standards. Reusing materials makes sense. Once batteries reach the ends of their lives, they should go back to a factory where their ingredients can be recovered and put into new batteries.
+Q: Which one of the following statements best reflects the most logical, rational and pragmatic message conveyed by the passage?
+   (a) Green economy is not possible without reusing critical minerals.  (b) Every sector of economy should adapt the reuse of material resources immediately.  (c) Circular economy can be beneficial for sustainable growth.  (d) Circular use of material resources is the only option for some industries for their survival.   Ans: C
+   Expl: Correct Answer: (C) Circular economy can be beneficial for sustainable growth. Explanation: The passage outlines the severe depletion of raw materials, long supply chains, geopolitical/environmental risks, and low recycling rates (<9%), concluding that reusing and recovering materials (the essence of a circular economy) 'makes sense' for both econo
+
+=== upsc_pyq/csat/2025_csat.json#44
+[P637b63: passage above]
+Q: With reference to the above passage, the following assumptions have been made:
+I. Automobile factories are examples of the circular economy.
+II. Economic growth is compatible with circular use of mineral resources.
+Which of the above assumptions is/are valid?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: B
+   Expl: Correct Answer: (B) II only Explanation: Statement I is invalid. Automobile factories currently operate predominantly within a linear model (less than 9% of raw materials are reused worldwide); returning spent batteries for closed-loop recovery is presented as a recommended future practice rather than an established universal trait of existing auto
+
+=== upsc_pyq/csat/2025_csat.json#45
+Q: A set (X) of 20 pipes can fill 70% of a tank in 14 minutes. Another set (Y) of 10 pipes fills $3/8^{\text{th}}$ of the tank in 6 minutes. A third set (Z) of 16 pipes can empty half of the tank in 20 minutes. If half of the pipes of set X are closed and only half of the pipes of set Y are open, and all pipes of the set (Z) are open, then how long will it take to fill 50% of the tank?
+   (a) 8 minutes  (b) 10 minutes  (c) 12 minutes  (d) 16 minutes   Ans: D
+   Expl: Correct Answer: (D) 16 minutes Explanation: Let the full capacity of the tank be 1 (or 100%). 1. Set X (20 pipes) filling rate: $$\text{Rate}_X = \frac{70\%}{14\text{ min}} = 5\%\text{ per minute}$$ When half the pipes of Set X are closed, the remaining half operate at: $$\text{Rate}_{X/2} = \frac{5\%}{2} = 2.5\%\text{ per minute}$$ 2. Set Y (10 pi
+
+=== upsc_pyq/csat/2025_csat.json#46
+Q: If n is a natural number, then what is the number of distinct remainders of $(1ⁿ + 2ⁿ)$ when divided by 4?
+   (a) 0  (b) 1  (c) 2  (d) 3   Ans: C
+   Expl: Correct Answer: (C) 2 Explanation: Let $E_n = 1ⁿ + 2ⁿ$ for natural numbers $n \in \{1, 2, 3, \dots\}$. We evaluate $E_n \pmod 4$: 1. For any natural number $n$, $1ⁿ = 1 \equiv 1 \pmod 4$. 2. For the term $2ⁿ$: - When $n = 1$: $2¹ = 2 \equiv 2 \pmod 4$. $$E_1 = 1¹ + 2¹ = 3 \equiv 3 \pmod 4$$ - When $n \ge 2$: $2ⁿ = 4 \times 2^{n-2}$, which is an exa
+
+=== upsc_pyq/csat/2025_csat.json#47
+Q: Let $P = QQQ$ be a 3-digit number. What is the HCF of P and 481?
+   (a) 1  (b) 13  (c) 37  (d) 481   Ans: C
+   Expl: Correct Answer: (C) 37 Explanation: 1. A 3-digit repdigit number $P = QQQ$ can be expanded algebraically as: $$P = 100Q + 10Q + Q = 111Q$$ Factorizing 111 into primes: $$111 = 3 \times 37 \implies P = 3 \times 37 \times Q$$ where $Q \in \{1, 2, 3, 4, 5, 6, 7, 8, 9\}$. 2. Prime factorization of 481: $$481 = 13 \times 37$$ 3. Calculating $\text{HCF}(
+
+=== upsc_pyq/csat/2025_csat.json#48
+Q: What is the 489th digit in the number 123456789101112...?
+   (a) 0  (b) 3  (c) 6  (d) 9   Ans: D
+   Expl: Correct Answer: (D) 9 Explanation: 1. Single-digit numbers from 1 to 9: There are 9 numbers, contributing $9 \times 1 = 9$ digits. 2. Remaining digits to reach the 489th digit: $$489 - 9 = 480\text{ digits}$$ 3. Two-digit numbers (starting from 10): Each two-digit number contributes 2 digits. The number of complete two-digit numbers formed by 480 d
+
+=== upsc_pyq/csat/2025_csat.json#49
+Q: A mobile phone has been stolen. There are 3 suspects P, Q and R. They were questioned knowing that only one of them is guilty. Their responses are as follows:
+P: I did not steal. Q stole it.
+Q: R did not steal. I did not steal.
+R: I did not steal. I do not know who did it.
+Who stole the mobile phone?
+   (a) P  (b) Q  (c) R  (d) Cannot be concluded   Ans: D
+   Expl: Correct Answer: (D) Cannot be concluded Explanation: The problem specifies that exactly one person is guilty, but provides no premise or rule regarding who is telling the truth or who is lying (e.g., whether the guilty person always lies, or whether exactly one person speaks the truth). Without explicit rules establishing the truthfulness or falseh
+
+=== upsc_pyq/csat/2025_csat.json#50
+Q: Three teams P, Q, R participated in a tournament in which the teams play with one another exactly once. A win fetches a team 2 points and a draw 1 point. A team gets no point for a loss. Each team scored exactly one goal in the tournament. The team P got 3 points, Q got 2 points and R got 1 point.
+Which of the following statements is/are correct?
+I. The result of the match between P and Q is a draw with the score 0-0.
+II. The number of goals scored by R against Q is 1.
+Which of the statements given above is/are correct?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: C
+   Expl: Correct Answer: (C) Both I and II Explanation: Three matches were played: P vs Q, P vs R, and Q vs R. 1. Points breakdown: - Team P has 3 points from 2 matches $\implies$ 1 win and 1 draw. - Team Q has 2 points from 2 matches $\implies$ 2 draws. - Team R has 1 point from 2 matches $\implies$ 1 draw and 1 loss. From this: - P drew with Q (since Q ha
+
+=== upsc_pyq/csat/2025_csat.json#51
+[P956cfb] Directions for the following 4 (four) items:
+Read the following two passages and answer the items that follow the passages. Your answer to these items should be based on the passages only.
+
+Passage - 1
+It is hard to predict how changes in the climate and the atmosphere's chemistry will affect the prevalence and virulence of agricultural diseases. But there is a risk that such changes will make some plant infections more common in all climatic zones, perhaps catastrophically so. Part of the problem is that centuries of selective breeding have refined the genomes of most high-value crops. They are spectacular at growing in today's conditions but genetic variations that are not immediately useful to them have been bred out. This is good for yields but bad for coping with changes. A minor disease or even an unknown one could suddenly rampage through a genetically honed crop.
+Q: Which one of the following statements best reflects the central idea conveyed by the passage?
+   (a) Global climate change adversely affects the productivity of crops.  (b) Our total dependence on genetically honed crops entails possible food insecurity.  (c) Our food security should not depend on agricultural productivity alone.  (d) Genetically honed crops should be replaced with their wild varieties in our present cultivation practices.   Ans: B
+   Expl: Correct Answer: (B) Our total dependence on genetically honed crops entails possible food insecurity. Explanation: The author emphasizes that centuries of selective breeding have eliminated natural genetic diversity in high-value crops. While optimized for today's yields, their genetic homogeneity leaves them acutely vulnerable to catastrophic ramp
+
+=== upsc_pyq/csat/2025_csat.json#52
+[P956cfb: passage above]
+Q: With reference to the above passage, the following assumptions have been made:
+I. Global climate change can result in the migration of several plant diseases to new areas.
+II. Scientific understanding of the wild relatives of our present crops would enable us to strengthen food security.
+Which of the above assumptions is/are valid?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: C
+   Expl: Correct Answer: (C) Both I and II Explanation: Statement I is valid. The passage states that changes in climate and atmosphere risk making 'some plant infections more common in all climatic zones', which directly assumes that diseases can migrate and spread to new geographic zones. Statement II is valid. The author notes that breeding out genetic v
+
+=== upsc_pyq/csat/2025_csat.json#53
+[Pc72851] Passage - 2
+"A good statesman, like any other sensible human being, learns more from his opponents than from his fervent supporters. For his supporters will push him to disaster unless his opponents show him where the dangers are. So if he is wise he will often pray to be delivered from his friends, because they will ruin him. But, though it hurts, he ought also to pray never to be left without opponents; for they keep him on the path of reason and good sense. The national unity of free people depends upon a sufficiently even balance of political power to make it impracticable for the administration to be arbitrary and for opposition to be revolutionary and irreconcilable."
+Q: Which one of the following statements best reflects the critical message conveyed by the author of the passage?
+   (a) Without opposition parties, the administration in a democracy gets to become more responsible.  (b) Democracy needs to have revolutionaries in opposition to keep the government alert.  (c) Rulers in a democracy need the support of opposition for their political survival.  (d) In a democracy, the opposition is indispensable for the balance of political power and good governance.   Ans: D
+   Expl: Correct Answer: (D) In a democracy, the opposition is indispensable for the balance of political power and good governance. Explanation: The author emphasizes that a wise statesman relies on opponents to identify perils and maintain rational governance. Furthermore, the passage explicitly asserts that national unity and prevention of arbitrary gove
+
+=== upsc_pyq/csat/2025_csat.json#54
+[Pc72851: passage above]
+Q: With reference to the above passage, the following assumptions have been made:
+I. In a democracy, a strong opposition is required only if the Head of Government is indifferent.
+II. The more aggressive the opposition, the better is the governance in a democracy.
+Which of the above assumptions is/are valid?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: D
+   Expl: Correct Answer: (D) Neither I nor II Explanation: Both assumptions are invalid. Statement I is invalid. The author states that even a 'good statesman' and 'sensible human being' always requires opponents to check blind supporters and prevent disaster, not merely when the leader is indifferent. Statement II is invalid. The passage warns against an o
+
+=== upsc_pyq/csat/2025_csat.json#55
+Q: P is the brother of Q and R. S is R's mother. T is P's father. How many of the following statements are definitely true?
+I. S and T are a couple.
+II. Q is T's son.
+III. T is Q's father.
+IV. S is P's mother.
+V. R is T's daughter.
+VI. P is S's son.
+Select the correct answer using the code given below:
+   (a) Only two  (b) Only three  (c) Only four  (d) Only five   Ans: C
+   Expl: Correct Answer: (C) Only four Explanation: Given family relationships: - P is the brother of Q and R $\implies$ P, Q, and R are siblings. P is male. - S is R's mother $\implies$ S is the mother of P, Q, and R. - T is P's father $\implies$ T is the father of P, Q, and R. - S (mother) and T (father) are married to each other (a couple). Evaluating th
+
+=== upsc_pyq/csat/2025_csat.json#56
+Q: If NO is coded as 210, NOT is coded as 4200 and NOTE is coded as 21000, then how is NOTES coded?
+   (a) 399000  (b) 420000  (c) 440000  (d) 630000   Ans: A
+   Expl: Correct Answer: (A) 399000 Explanation: Identify the numerical alphabetical positions of the letters: - N = 14 - O = 15 - T = 20 - E = 5 - S = 19 Examine the coding logic across the given words: - $\text{NO} = 14 \times 15 = 210$ - $\text{NOT} = \text{Value}(\text{NO}) \times T = 210 \times 20 = 4200$ - $\text{NOTE} = \text{Value}(\text{NOT}) \time
+
+=== upsc_pyq/csat/2025_csat.json#57
+Q: If FRANCE is coded as 654321 and GERMANY is coded as 9158437, then how is YEMEN coded?
+   (a) 54321  (b) 81913  (c) 71913  (d) 71813   Ans: D
+   Expl: Correct Answer: (D) 71813 Explanation: This is a direct substitution code where each letter maps to a fixed digit: - From FRANCE (6 5 4 3 2 1): F = 6, R = 5, A = 4, N = 3, C = 2, E = 1 - From GERMANY (9 1 5 8 4 3 7): G = 9, E = 1, R = 5, M = 8, A = 4, N = 3, Y = 7 (Notice that common letters consistently map to the same digits: E = 1, R = 5, A = 4,
+
+=== upsc_pyq/csat/2025_csat.json#58
+Q: The 5-digit number PQRST (all distinct digits) is such that $T \ne 0$. P is thrice T. S is greater than Q by 4, while Q is greater than R by 3. How many such 5-digit numbers are possible?
+   (a) 3  (b) 4  (c) 5  (d) 6   Ans: B
+   Expl: Correct Answer: (B) 4 Explanation: Let $P, Q, R, S, T$ be distinct digits from $\{0, 1, 2, \dots, 9\}$. 1. From the given conditions: - $T \ne 0$ and $P = 3T$. Since $P \le 9$, the possible pairs for $(T, P)$ are: $(1, 3), (2, 6), (3, 9)$. - $Q = R + 3$ - $S = Q + 4 = R + 7$ 2. Since $S$ is a single digit ($S \le 9$) and $R \ge 0$, the possible val
+
+=== upsc_pyq/csat/2025_csat.json#59
+Q: X can complete one-third of a certain work in 6 days, Y can complete one-third of the same work in 8 days and Z can complete three-fourth of the same work in 12 days. All of them work together for n days and then X and Z quit and Y alone finishes the remaining work in $8\frac{2}{3}$ days. What is n equal to?
+   (a) 3  (b) 4  (c) 5  (d) 6   Ans: B
+   Expl: Correct Answer: (B) 4 Explanation: 1. Individual times to complete the entire work: - X completes $\frac{1}{3}$ work in 6 days $\implies$ Total time $= 6 \times 3 = 18$ days. Rate $r_X = \frac{1}{18}$. - Y completes $\frac{1}{3}$ work in 8 days $\implies$ Total time $= 8 \times 3 = 24$ days. Rate $r_Y = \frac{1}{24}$. - Z completes $\frac{3}{4}$ wo
+
+=== upsc_pyq/csat/2025_csat.json#60
+Q: What is X in the sequence 1, 3, 6, 11, 18, X, 42?
+   (a) 26  (b) 27  (c) 29  (d) 30   Ans: C
+   Expl: Correct Answer: (C) 29 Explanation: Analyze the differences between successive terms of the given sequence: - $3 - 1 = 2$ - $6 - 3 = 3$ - $11 - 6 = 5$ - $18 - 11 = 7$ The differences between consecutive terms are consecutive prime numbers: $2, 3, 5, 7, 11, 13, \dots$ Following this progression, the next difference must be the prime number 11: $$X =
+   Ent?: ent.con.6301 Types of Numbers
+
+=== upsc_pyq/csat/2025_csat.json#61
+[Pd2a0e8] Directions for the following 3 (three) items:
+Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage - 1
+There has been no democracy that has grown economically without corporate capitalism. It helps in modernizing the economy and enabling the transition from rural to urban, and agriculture to industry and services, which are inevitable with growth. It generates jobs and there is no other way to fix a country's unemployment challenge without a further impetus to private business. Big companies can operate on a large scale and become competitive both domestically and externally. A vibrant corporate capitalist base also leads to additional revenues for the State which in turn, can be used for greater welfare for the marginalized and creating a more level playing field in terms of opportunities.
+Q: Which one of the following statements best reflects the critical message conveyed by the author of the passage?
+   (a) Corporate capitalism is important for economic growth of a State and also for democracy.  (b) Corporate capitalism is imperative for a modern State to achieve its political objectives.  (c) No State can ensure its economic survival for long without the role of corporate capitalism.  (d) Corporate capitalism and democracy have mutual dependence for their continued existence.   Ans: A
+   Expl: Correct Answer: (A) Corporate capitalism is important for economic growth of a State and also for democracy. Explanation: The author opens by asserting that no democracy has historically grown economically without corporate capitalism, and elaborates how corporate enterprise drives structural modernization, job generation, tax revenues, and state-l
+
+=== upsc_pyq/csat/2025_csat.json#62
+[Pd2a0e8: passage above]
+Q: With reference to the above passage, the following assumptions have been made:
+I. Corporate capitalism promotes the growth of labour force and provides more employment opportunities.
+II. Poor and marginalized sections of population are benefited by corporate capitalism due to trickle-down effect.
+Which of the above assumptions is/are valid?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: C
+   Expl: Correct Answer: (C) Both I and II Explanation: Both assumptions are treated as valid extensions of the author's logic. Statement I is valid. The passage explicitly highlights that corporate capitalism 'generates jobs and there is no other way to fix a country's unemployment challenge without a further impetus to private business', assuming that pri
+
+=== upsc_pyq/csat/2025_csat.json#63
+[P94ed38] Passage - 2
+"A network of voluntary associations stands as a 'buffer' between the relatively powerless individual and the potentially powerful State."
+Q: Which one of the following statements reflects the best explanation of the above passage?
+   (a) It emphasizes the inability of the State to enforce its will in practice against the opposition of certain groups within it.  (b) It is a cooperative organization for the promotion of the well-being and development of the personality of its members.  (c) It takes individuals out of a state of isolation and gives them a chance to participate in the common endeavour.  (d) It permits citizens to have a variety of loyalties and allegiance.   Ans: C
+   Expl: Correct Answer: (C) It takes individuals out of a state of isolation and gives them a chance to participate in the common endeavour. Explanation: An isolated individual is described as 'relatively powerless' when confronting the overwhelming authority of the state. By joining voluntary associations (civil society organizations), isolated individual
+
+=== upsc_pyq/csat/2025_csat.json#64
+Q: Consider the following statements:
+I. There exists a natural number which when increased by 50% can have its number of factors unchanged.
+II. There exists a natural number which when increased by 150% can have its number of factors unchanged.
+Which of the statements given above is/are correct?
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: C
+   Expl: Correct Answer: (C) Both I and II Explanation: Let $d(n)$ denote the number of divisors of $n$. 1. Statement I: Increasing $N$ by 50% means the new number is $N + 0.5N = 1.5N = \frac{3}{2}N$. Consider $N = 10$: - The factors of 10 are $\{1, 2, 5, 10\} \implies d(10) = 4$. - Increasing by 50%: $10 \times 1.5 = 15$. - The factors of 15 are $\{1, 3, 5
+   Ent?: ent.con.6305 Factors and Multiples
+
+=== upsc_pyq/csat/2025_csat.json#65
+Q: There are 7 places A, B, C, D, E, F and G in a city connected by various roads AB, AC, CD, DE, BF, EG and FG. A is 6 km south of B. A is 10 km west of C. D is 5 km east of E. C is 6 km north of D. F is 9 km west of B. F is 12 km north of G. A person travels from D to F through these roads. What is the distance covered by the person?
+   (a) 20 km  (b) 25 km  (c) 31 km  (d) 37 km   Ans: C
+   Expl: Correct Answer: (C) 31 km Explanation: The person must travel exclusively along the existing network of roads: {AB, AC, CD, DE, BF, EG, FG}. Starting at D and heading towards F, we trace the connected graph: - From D, the only connecting roads are CD (to C) and DE (to E). - Path 1 via C: D is connected to C (via CD). C connects to A (via AC). A con
+
+=== upsc_pyq/csat/2025_csat.json#66
+Q: In a certain code if 64 is written as 343 and 216 is written as 729, then how is 512 written in that code?
+   (a) 1000  (b) 1331  (c) 1728  (d) 2197   Ans: B
+   Expl: Correct Answer: (B) 1331 Explanation: Analyze the base numbers using perfect cubes ($n³$): - $64 = 4³ \longrightarrow 343 = 7³ = (4 + 3)³$ - $216 = 6³ \longrightarrow 729 = 9³ = (6 + 3)³$ The pattern takes the cube root of the input number, adds 3 to the base, and cubes the result: $n³ \longrightarrow (n + 3)³$. Applying this rule to 512: $$512 = 8
+   Ent?: ent.con.6316 Squares, Cubes and Roots
+
+=== upsc_pyq/csat/2025_csat.json#67
+Q: What is the remainder when $9³ + 9⁴ + 9⁵ + 9⁶ + ... + 9^{100}$ is divided by 6?
+   (a) 0  (b) 1  (c) 2  (d) 3   Ans: A
+   Expl: Correct Answer: (A) 0 Explanation: Evaluate powers of 9 modulo 6: $$9¹ = 9 \equiv 3 \pmod 6$$ $$9² = 81 \equiv 3 \pmod 6$$ In general, for any positive integer $k \ge 1$, $9ᵏ \equiv 3 \pmod 6$. The given sum is: $$S = 9³ + 9⁴ + 9⁵ + \dots + 9^{100}$$ The number of terms in this series is $100 - 3 + 1 = 98$ terms. Taking the sum modulo 6: $$S \equiv
+
+=== upsc_pyq/csat/2025_csat.json#68
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question:
+What is the smallest 1-digit number having exactly 4 distinct factors?
+Statement I: 2 is one of the factors.
+Statement II: 3 is one of the factors.
+Which one of the following is correct in respect of the above Question and the Statements?
+   (a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other statement alone.  (b) The Question can be answered by using either Statement alone.  (c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.  (d) The Question can be answered even without using any of the Statements.   Ans: D
+   Expl: Correct Answer: (D) The Question can be answered even without using any of the Statements. Explanation: The 1-digit natural numbers are 1, 2, 3, 4, 5, 6, 7, 8, 9. Let us determine the number of distinct factors for each in ascending order: - 1 has 1 factor: {1} - 2 has 2 factors: {1, 2} - 3 has 2 factors: {1, 3} - 4 has 3 factors: {1, 2, 4} - 5 has
+
+=== upsc_pyq/csat/2025_csat.json#69
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question:
+Let P, Q, R, S be distinct non-zero digits. If PP x PQ = RRSS, where $P \le 9$ and $Q \le 4$, then what is Q equal to?
+Statement I: $R = 1$
+Statement II: $S = 2$
+Which one of the following is correct in respect of the above Question and the Statements?
+   (a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other statement alone.  (b) The Question can be answered by using either Statement alone.  (c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.  (d) The Question can be answered even without using any of the Statements.   Ans: D
+   Expl: Correct Answer: (D) The Question can be answered even without using any of the Statements. Explanation: The given equation is $\text{PP} \times \text{PQ} = \text{RRSS}$. Expanding using place values: $$\text{PP} = 11P$$ $$\text{RRSS} = 1000R + 100R + 10S + S = 1100R + 11S = 11(100R + S)$$ Dividing by 11: $$P \times (10P + Q) = 100R + S$$ Given that
+
+=== upsc_pyq/csat/2025_csat.json#70
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question:
+How is Q related to P?
+Statement I: P has two sisters, R and S.
+Statement II: R's father is the brother of Q.
+Which one of the following is correct in respect of the above Question and the Statements?
+   (a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other statement alone.  (b) The Question can be answered by using either Statement alone.  (c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.  (d) The Question cannot be answered even using any of the Statements.   Ans: D
+   Expl: Correct Answer: (D) The Question cannot be answered even using any of the Statements. Explanation: - From Statement I: P, R, and S are siblings, where R and S are female. - From Statement II: R's father is the brother of Q. Since P and R are siblings, R's father is also P's father. Thus, P's father is the brother of Q. This establishes that Q is a 
+
+=== upsc_pyq/csat/2025_csat.json#71
+[P1363c4] Directions for the following 2 (two) items:
+Read the following two passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.
+
+Passage - 1
+A single number for inflation is an aggregate across different commodities and services the price rise differs for different items of consumption. So, the single number is arrived at by assigning weights to different commodities and services. For WPI, the weights in production are used; for CPI, the consumption basket is used. But people are not homogeneous. The consumption basket is vastly different for the poor, the middle classes, and the rich. Hence, the CPI is different for each of these classes and a composite index requires averaging the baskets.
+Q: Which one of the following statements best reflects the most logical, rational and crucial message conveyed by the passage?
+   (a) We must use WPI exclusively in measuring price rise and CPI should be done away with.  (b) The present calculation of inflation rate does not correctly measure price rise of individual item/commodity.  (c) Inflation data under-presents services in the consumption basket.  (d) Knowledge of inflation rate is not really of any use to anybody in the country.   Ans: B
+   Expl: Correct Answer: (B) The present calculation of inflation rate does not correctly measure price rise of individual item/commodity. Explanation: The author emphasizes that a single headline inflation number is an averaged aggregate over disparate baskets. Because consumption patterns differ drastically among socioeconomic classes and individual commo
+   Ent?: ent.con.6412 Weighted Average
+
+=== upsc_pyq/csat/2025_csat.json#72
+[P5cddf3] Passage - 2
+Trust stands commonly defined as being vulnerable to others. Entrepreneurship implies trust in others and willingness to expose oneself to betrayal. Trust in expert systems is the essence of globalizing behaviour; trust itself emerges as a super-commodity in the social market and defines the characteristics of goods and services in a global market. Trusting conduct also means holding others in good esteem, and an optimism that they are, or will be, competent in certain respects.
+Q: Which one of the following statements best reflects the crux of the passage?
+   (a) Trustworthiness cannot be expected in entrepreneurship.  (b) Trustworthy people are the most vulnerable people.  (c) No economic activity is possible without being exposed to betrayal.  (d) Trust is important though it entails risk.   Ans: D
+   Expl: Correct Answer: (D) Trust is important though it entails risk. Explanation: The passage defines trust as inherently involving vulnerability, risk, and exposure to betrayal, while highlighting that it is fundamentally vital ('super-commodity in the social market', 'essence of globalizing behaviour', and key to entrepreneurship). Option (a) is incorr
+
+=== upsc_pyq/csat/2025_csat.json#73
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question:
+In a football match, team P playing against Q was behind by 3 goals with 10 minutes remaining. Does team P win the match?
+Statement I: Team P scored 4 goals in the last 10 minutes.
+Statement II: Team Q scored a total of 4 goals in the match.
+Which one of the following is correct in respect of the above Question and the Statements?
+   (a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other statement alone.  (b) The Question can be answered by using either Statement alone.  (c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.  (d) The Question cannot be answered even using any of the Statements.   Ans: D
+   Expl: Correct Answer: (D) The Question cannot be answered even using any of the Statements. Explanation: Let the scores at the 80th minute (10 minutes remaining) be $P_{80}$ and $Q_{80}$. We are given: $Q_{80} - P_{80} = 3$. From Statement I: Team P scored 4 goals in the last 10 minutes $\implies P_{\text{final}} = P_{80} + 4$. From Statement II: Team Q 
+
+=== upsc_pyq/csat/2025_csat.json#74
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question:
+Is $(p + q)² - 4pq$, where p, q are natural numbers, positive?
+Statement I: $p < q$
+Statement II: $p > q$
+Which one of the following is correct in respect of the above Question and the Statements?
+   (a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other statement alone.  (b) The Question can be answered by using either Statement alone.  (c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.  (d) The Question can be answered even without using any of the Statements.   Ans: B
+   Expl: Correct Answer: (B) The Question can be answered by using either Statement alone. Explanation: Simplify the algebraic expression: $$(p + q)² - 4pq = p² + 2pq + q² - 4pq = p² - 2pq + q² = (p - q)²$$ For any real numbers $p$ and $q$, $(p - q)² \ge 0$. It is strictly positive ($> 0$) if and only if $p \ne q$. - Statement I states $p < q$. This ensures
+
+=== upsc_pyq/csat/2025_csat.json#75
+Q: In a T20 cricket match, three players X, Y and Z scored a total of 37 runs. The ratio of number of runs scored by X to the number of runs scored by Y is equal to ratio of number of runs scored by Y to number of runs scored by Z.
+Value-I = Runs scored by X
+Value-II = Runs scored by Y
+Value-III = Runs scored by Z
+Which one of the following is correct?
+   (a) Value-I < Value-II < Value-III  (b) Value-III < Value-II < Value-I  (c) Value-I < Value-III < Value-II  (d) Cannot be determined due to insufficient data   Ans: D
+   Expl: Correct Answer: (D) Cannot be determined due to insufficient data Explanation: Given that $X + Y + Z = 37$ and $\frac{X}{Y} = \frac{Y}{Z} \implies Y² = XZ$, where $X, Y, Z$ are non-negative integer run scores. Let the common ratio be $r$ in lowest rational terms $a/b$, so $X = a² k, Y = ab k, Z = b² k$. Then $k(a² + ab + b²) = 37$. Since 37 is a pr
+
+=== upsc_pyq/csat/2025_csat.json#76
+Q: Let $p + q = 10$, where p, q are integers.
+Value-I = Maximum value of $p \times q$ when p, q are positive integers.
+Value-II = Maximum value of $p \times q$ when $p \ge -6$, $q \ge -4$.
+Which one of the following is correct?
+   (a) Value-I < Value-II  (b) Value-II < Value-I  (c) Value-I = Value-II  (d) Cannot be determined due to insufficient data   Ans: C
+   Expl: Correct Answer: (C) Value-I = Value-II Explanation: Given $p + q = 10 \implies q = 10 - p$. The product is $f(p) = p(10 - p) = 10p - p² = 25 - (p - 5)²$. 1. For Value-I: $p, q$ are positive integers ($p \ge 1, q \ge 1 \implies 1 \le p \le 9$). The quadratic is maximized at the vertex $p = 5$, giving $q = 5$ (both are positive integers). $$\text{Val
+
+=== upsc_pyq/csat/2025_csat.json#77
+Q: Consider a set of 11 numbers:
+Value-I = Minimum value of the average of the numbers of the set when they are consecutive integers $\ge -5$.
+Value-II = Minimum value of the product of the numbers of the set when they are consecutive non-negative integers.
+Which one of the following is correct?
+   (a) Value-I < Value-II  (b) Value-II < Value-I  (c) Value-I = Value-II  (d) Cannot be determined due to insufficient data   Ans: C
+   Expl: Correct Answer: (C) Value-I = Value-II Explanation: 1. For Value-I: The 11 numbers are consecutive integers starting at or above $-5$. To minimize their average, we choose the smallest possible set of 11 consecutive integers, which starts at $-5$: $$\{-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5\}$$ The average of consecutive integers in an arithmetic prog
+   Ent?: ent.con.6509 Arithmetic Progression
+
+=== upsc_pyq/csat/2025_csat.json#78
+Q: The average of three numbers p, q and r is k. p is as much more than the average as q is less than the average. What is the value of r?
+   (a) k  (b) k - 1  (c) k + 1  (d) k/2   Ans: A
+   Expl: Correct Answer: (A) k Explanation: 1. From the average of the three numbers: $$\frac{p + q + r}{3} = k \implies p + q + r = 3k$$ 2. The second condition states that $p$ exceeds the average $k$ by the same amount that $q$ falls short of $k$: $$p - k = k - q$$ Rearranging terms: $$p + q = 2k$$ 3. Substitute $p + q = 2k$ into the sum equation: $$2k + 
+
+=== upsc_pyq/csat/2025_csat.json#79
+Q: Let x be a real number between 0 and 1. Which of the following statements is/are correct?
+I. $x² > x³$
+II. $x > \sqrt{x}$
+Select the correct answer using the code given below:
+   (a) I only  (b) II only  (c) Both I and II  (d) Neither I nor II   Ans: A
+   Expl: Correct Answer: (A) I only Explanation: Let $x$ be a real number strictly in the open interval $0 < x < 1$. 1. For Statement I: Comparing $x²$ and $x³$: Dividing both sides by $x²$ (which is strictly positive) gives $1 > x$. Since $x < 1$, this inequality is always true. (For example, if $x = 0.5$, then $x² = 0.25$ and $x³ = 0.125$, and $0.25 > 0.1
+
+=== upsc_pyq/csat/2025_csat.json#80
+Q: The difference between any two natural numbers is 10. What can be said about the natural numbers which are divisible by 5 and lie between these two numbers?
+   (a) There is only one such number.  (b) There are only two such numbers.  (c) There can be more than one such number.  (d) No such number exists.   Ans: C
+   Expl: Correct Answer: (C) There can be more than one such number. Explanation: Let the two natural numbers be $n$ and $n + 10$. The natural numbers strictly between them are $\{n+1, n+2, \dots, n+9\}$, which is a sequence of 9 consecutive natural numbers. - Case 1: Let the numbers be 10 and 20 (difference $= 10$). The numbers strictly between them are $\

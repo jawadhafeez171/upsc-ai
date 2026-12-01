@@ -1,0 +1,1327 @@
+# Hindi labels for gsm nodes. Keyed by node ID; see kg/SCHEMA.md section 12a.
+# method: rule = pattern rule (rules.yaml); draft = drafted with glossary.yaml; manual = by hand.
+# status: machine = not yet checked by a person; reviewed = checked. Re-running the fill keeps reviewed/manual entries.
+lang: hi
+entries:
+  gsm.ess.0001:
+    label: निबंध
+    status: machine
+    method: draft
+    source: Essay
+  gsm.ess.0002:
+    label: 'निबंध: विशिष्ट विषय पर लेखन'
+    status: machine
+    method: draft
+    source: 'Essay: Write on a Specific Topic'
+  gsm.ess.0003:
+    label: दार्शनिक एवं अमूर्त निबंध
+    status: machine
+    method: draft
+    source: Philosophical & Abstract Essays
+  gsm.ess.0004:
+    label: समाज, महिला एवं शिक्षा पर निबंध
+    status: machine
+    method: draft
+    source: Society, Women & Education Essays
+  gsm.ess.0005:
+    label: राजव्यवस्था, शासन एवं लोकतंत्र पर निबंध
+    status: machine
+    method: draft
+    source: Polity, Governance & Democracy Essays
+  gsm.ess.0006:
+    label: अर्थव्यवस्था एवं विकास पर निबंध
+    status: machine
+    method: draft
+    source: Economy & Development Essays
+  gsm.ess.0007:
+    label: विज्ञान, प्रौद्योगिकी एवं भविष्य पर निबंध
+    status: machine
+    method: draft
+    source: Science, Technology & Future Essays
+  gsm.ess.0008:
+    label: पर्यावरण एवं संधारणीयता पर निबंध
+    status: machine
+    method: draft
+    source: Environment & Sustainability Essays
+  gsm.ess.0009:
+    label: भारत एवं विश्व पर निबंध
+    status: machine
+    method: draft
+    source: India & the World Essays
+  gsm.ess.0010:
+    label: निबंध लेखन कौशल
+    status: machine
+    method: draft
+    source: Essay Writing Skills
+  gsm.fou.0001:
+    label: 'सामान्य अध्ययन IV: नीतिशास्त्र, सत्यनिष्ठा एवं अभिवृत्ति'
+    aliases:
+    - सामान्य अध्ययन प्रश्नपत्र IV
+    status: machine
+    method: draft
+    source: 'GS Paper IV: Ethics, Integrity & Aptitude'
+  gsm.fou.0002:
+    label: नीतिशास्त्र एवं मानवीय सह-संबंध
+    status: machine
+    method: draft
+    source: Ethics and Human Interface
+  gsm.fou.0003:
+    label: नीतिशास्त्र का सार, निर्धारक एवं परिणाम
+    status: machine
+    method: draft
+    source: Essence, Determinants & Consequences of Ethics
+  gsm.fou.0004:
+    label: नीतिशास्त्र, नैतिकता एवं कानून
+    status: machine
+    method: draft
+    source: Ethics, Morality and Law
+  gsm.fou.0005:
+    label: 'निर्धारक: व्यक्ति, समाज, धर्म एवं कानून'
+    status: machine
+    method: draft
+    source: 'Determinants: Individual, Society, Religion and Law'
+  gsm.fou.0006:
+    label: नैतिक एवं अनैतिक आचरण के परिणाम
+    status: machine
+    method: draft
+    source: Consequences of Ethical and Unethical Conduct
+  gsm.fou.0007:
+    label: नीतिशास्त्र के आयाम
+    status: machine
+    method: draft
+    source: Dimensions of Ethics
+  gsm.fou.0008:
+    label: मानकीय नीतिशास्त्र
+    status: machine
+    method: draft
+    source: Normative Ethics
+  gsm.fou.0009:
+    label: अनुप्रयुक्त नीतिशास्त्र
+    status: machine
+    method: draft
+    source: Applied Ethics
+  gsm.fou.0010:
+    label: अधि-नीतिशास्त्र एवं वर्णनात्मक नीतिशास्त्र
+    status: machine
+    method: draft
+    source: Meta-Ethics and Descriptive Ethics
+  gsm.fou.0011:
+    label: निजी एवं सार्वजनिक संबंधों में नीतिशास्त्र
+    status: machine
+    method: draft
+    source: Ethics in Private & Public Relationships
+  gsm.fou.0012:
+    label: निजी बनाम सार्वजनिक नैतिकता
+    status: machine
+    method: draft
+    source: Private versus Public Morality
+  gsm.fou.0013:
+    label: हितों का टकराव
+    status: machine
+    method: draft
+    source: Conflict of Interest
+  gsm.fou.0014:
+    label: मानवीय मूल्य एवं महापुरुषों के जीवन से शिक्षा
+    status: machine
+    method: draft
+    source: Human Values & Lessons from Great Lives
+  gsm.fou.0015:
+    label: नेताओं एवं सुधारकों से शिक्षा
+    status: machine
+    method: draft
+    source: Lessons from Leaders and Reformers
+  gsm.fou.0016:
+    label: प्रशासकों से शिक्षा
+    status: machine
+    method: draft
+    source: Lessons from Administrators
+  gsm.fou.0017:
+    label: परिवार, समाज एवं शिक्षा की भूमिका
+    status: machine
+    method: draft
+    source: Role of Family, Society and Education
+  gsm.fou.0018:
+    label: अभिवृत्ति
+    status: machine
+    method: draft
+    source: Attitude
+  gsm.fou.0019:
+    label: अभिवृत्ति की विषय-वस्तु, संरचना एवं कार्य
+    status: machine
+    method: draft
+    source: Content, Structure & Function of Attitude
+  gsm.fou.0020:
+    label: अभिवृत्ति का एबीसी मॉडल
+    status: machine
+    method: draft
+    source: ABC Model of Attitude
+  gsm.fou.0021:
+    label: अभिवृत्ति के कार्य
+    status: machine
+    method: draft
+    source: Functions of Attitude
+  gsm.fou.0022:
+    label: अभिवृत्ति, विचार एवं व्यवहार
+    status: machine
+    method: draft
+    source: Attitude, Thought & Behaviour
+  gsm.fou.0023:
+    label: संज्ञानात्मक असंगति
+    status: machine
+    method: draft
+    source: Cognitive Dissonance
+  gsm.fou.0024:
+    label: अभिवृत्ति–व्यवहार अंतराल
+    status: machine
+    method: draft
+    source: Attitude–Behaviour Gap
+  gsm.fou.0025:
+    label: नैतिक एवं राजनीतिक अभिवृत्तियाँ
+    status: machine
+    method: draft
+    source: Moral & Political Attitudes
+  gsm.fou.0026:
+    label: सामाजिक प्रभाव एवं अनुनयन
+    status: machine
+    method: draft
+    source: Social Influence & Persuasion
+  gsm.fou.0027:
+    label: अनुरूपता, अनुपालन एवं आज्ञापालन
+    status: machine
+    method: draft
+    source: Conformity, Compliance and Obedience
+  gsm.fou.0028:
+    label: अनुनयन एवं उसके मॉडल
+    status: machine
+    method: draft
+    source: Persuasion and Its Models
+  gsm.fou.0029:
+    label: सिविल सेवा के लिए अभिरुचि एवं आधारभूत मूल्य
+    status: machine
+    method: draft
+    source: Aptitude & Foundational Values for Civil Service
+  gsm.fou.0030:
+    label: सिविल सेवा के लिए अभिरुचि
+    status: machine
+    method: draft
+    source: Aptitude for Civil Service
+  gsm.fou.0031:
+    label: आधारभूत मूल्य
+    status: machine
+    method: draft
+    source: Foundational Values
+  gsm.fou.0032:
+    label: सत्यनिष्ठा
+    status: machine
+    method: draft
+    source: Integrity
+  gsm.fou.0033:
+    label: निष्पक्षता एवं गैर-तरफ़दारी
+    status: machine
+    method: draft
+    source: Impartiality and Non-Partisanship
+  gsm.fou.0034:
+    label: वस्तुनिष्ठता
+    status: machine
+    method: draft
+    source: Objectivity
+  gsm.fou.0035:
+    label: लोक सेवा के प्रति समर्पण
+    status: machine
+    method: draft
+    source: Dedication to Public Service
+  gsm.fou.0036:
+    label: समानुभूति, सहिष्णुता एवं करुणा
+    status: machine
+    method: draft
+    source: Empathy, Tolerance and Compassion
+  gsm.fou.0037:
+    label: भावनात्मक बुद्धिमत्ता
+    status: machine
+    method: draft
+    source: Emotional Intelligence
+  gsm.fou.0038:
+    label: भावनात्मक बुद्धिमत्ता की अवधारणाएँ
+    status: machine
+    method: draft
+    source: Concepts of Emotional Intelligence
+  gsm.fou.0039:
+    label: भावनात्मक बुद्धिमत्ता का गोलमैन मॉडल
+    status: machine
+    method: draft
+    source: Goleman's Model of Emotional Intelligence
+  gsm.fou.0040:
+    label: भावनात्मक बुद्धिमत्ता का योग्यता मॉडल
+    status: machine
+    method: draft
+    source: Ability Model of Emotional Intelligence
+  gsm.fou.0041:
+    label: प्रशासन में भावनात्मक बुद्धिमत्ता
+    status: machine
+    method: draft
+    source: Emotional Intelligence in Administration
+  gsm.fou.0042:
+    label: भारत एवं विश्व के नैतिक विचारक एवं दार्शनिक
+    status: machine
+    method: draft
+    source: Moral Thinkers & Philosophers of India and the World
+  gsm.fou.0043:
+    label: भारतीय नैतिक विचारक
+    status: machine
+    method: draft
+    source: Indian Moral Thinkers
+  gsm.fou.0044:
+    label: बुद्ध एवं महावीर
+    status: machine
+    method: draft
+    source: Buddha and Mahavira
+  gsm.fou.0045:
+    label: कौटिल्य एवं तिरुवल्लुवर
+    status: machine
+    method: draft
+    source: Kautilya and Thiruvalluvar
+  gsm.fou.0046:
+    label: बसवन्ना एवं वचन परंपरा
+    status: machine
+    method: draft
+    source: Basavanna and the Vachana Tradition
+  gsm.fou.0047:
+    label: विवेकानंद एवं टैगोर
+    status: machine
+    method: draft
+    source: Vivekananda and Tagore
+  gsm.fou.0048:
+    label: गांधी
+    status: machine
+    method: draft
+    source: Gandhi
+  gsm.fou.0049:
+    label: आंबेडकर
+    status: machine
+    method: draft
+    source: Ambedkar
+  gsm.fou.0050:
+    label: पाश्चात्य नैतिक विचारक
+    status: machine
+    method: draft
+    source: Western Moral Thinkers
+  gsm.fou.0051:
+    label: सुकरात, प्लेटो एवं अरस्तू
+    status: machine
+    method: draft
+    source: Socrates, Plato and Aristotle
+  gsm.fou.0052:
+    label: कांट
+    status: machine
+    method: draft
+    source: Kant
+  gsm.fou.0053:
+    label: बेंथम एवं मिल
+    status: machine
+    method: draft
+    source: Bentham and Mill
+  gsm.fou.0054:
+    label: रॉल्स
+    status: machine
+    method: draft
+    source: Rawls
+  gsm.fou.0055:
+    label: नैतिक सिद्धांत
+    status: machine
+    method: draft
+    source: Ethical Theories
+  gsm.fou.0056:
+    label: सद्गुण नीतिशास्त्र
+    status: machine
+    method: draft
+    source: Virtue Ethics
+  gsm.fou.0057:
+    label: कर्तव्यवाद
+    status: machine
+    method: draft
+    source: Deontology
+  gsm.fou.0058:
+    label: उपयोगितावाद एवं परिणामवाद
+    status: machine
+    method: draft
+    source: Utilitarianism and Consequentialism
+  gsm.fou.0059:
+    label: न्याय के सिद्धांत
+    status: machine
+    method: draft
+    source: Theories of Justice
+  gsm.fou.0060:
+    label: लोक सेवा मूल्य एवं लोक प्रशासन में नीतिशास्त्र
+    status: machine
+    method: draft
+    source: Public Service Values & Ethics in Public Administration
+  gsm.fou.0061:
+    label: लोक प्रशासन में नीतिशास्त्र की स्थिति एवं समस्याएँ
+    status: machine
+    method: draft
+    source: Status & Problems of Ethics in Public Administration
+  gsm.fou.0062:
+    label: नैतिक चिंताएँ एवं दुविधाएँ
+    status: machine
+    method: draft
+    source: Ethical Concerns & Dilemmas
+  gsm.fou.0063:
+    label: नैतिक दुविधाओं के प्रकार
+    status: machine
+    method: draft
+    source: Types of Ethical Dilemmas
+  gsm.fou.0064:
+    label: दुविधाओं के समाधान के ढाँचे
+    status: machine
+    method: draft
+    source: Frameworks for Resolving Dilemmas
+  gsm.fou.0065:
+    label: नैतिक मार्गदर्शन के स्रोत
+    status: machine
+    method: draft
+    source: Sources of Ethical Guidance
+  gsm.fou.0066:
+    label: कानून, नियम एवं विनियम
+    status: machine
+    method: draft
+    source: Laws, Rules and Regulations
+  gsm.fou.0067:
+    label: अंतरात्मा
+    status: machine
+    method: draft
+    source: Conscience
+  gsm.fou.0068:
+    label: जवाबदेही एवं नैतिक शासन
+    status: machine
+    method: draft
+    source: Accountability & Ethical Governance
+  gsm.fou.0069:
+    label: सार्वजनिक जीवन के नोलन सिद्धांत
+    status: machine
+    method: draft
+    source: Nolan Principles of Public Life
+  gsm.fou.0070:
+    label: शासन में नीतिशास्त्र पर द्वितीय एआरसी रिपोर्ट
+    status: machine
+    method: draft
+    source: 2nd ARC Report on Ethics in Governance
+  gsm.fou.0071:
+    label: अंतरराष्ट्रीय संबंधों एवं वित्तपोषण में नीतिशास्त्र
+    status: machine
+    method: draft
+    source: Ethics in International Relations & Funding
+  gsm.fou.0072:
+    label: कॉर्पोरेट शासन
+    status: machine
+    method: draft
+    source: Corporate Governance
+  gsm.fou.0073:
+    label: शासन में ईमानदारी
+    status: machine
+    method: draft
+    source: Probity in Governance
+  gsm.fou.0074:
+    label: लोक सेवा एवं ईमानदारी की अवधारणा
+    status: machine
+    method: draft
+    source: Concept of Public Service & Probity
+  gsm.fou.0075:
+    label: पारदर्शिता एवं सूचना का अधिकार
+    status: machine
+    method: draft
+    source: Transparency & Right to Information
+  gsm.fou.0076:
+    label: आचार संहिता, आचरण संहिता एवं नागरिक चार्टर
+    status: machine
+    method: draft
+    source: Codes of Ethics, Codes of Conduct & Citizen's Charters
+  gsm.fou.0077:
+    label: आचार संहिता बनाम आचरण संहिता
+    status: machine
+    method: draft
+    source: Codes of Ethics versus Codes of Conduct
+  gsm.fou.0078:
+    label: सिविल सेवा आचरण नियम
+    status: machine
+    method: draft
+    source: Civil Service Conduct Rules
+  gsm.fou.0079:
+    label: कार्य संस्कृति, सेवा वितरण एवं लोक निधि
+    status: machine
+    method: draft
+    source: Work Culture, Service Delivery & Public Funds
+  gsm.fou.0080:
+    label: भ्रष्टाचार की चुनौतियाँ
+    status: machine
+    method: draft
+    source: Challenges of Corruption
+  gsm.fou.0081:
+    label: भ्रष्टाचार के कारण एवं प्रभाव
+    status: machine
+    method: draft
+    source: Causes and Effects of Corruption
+  gsm.fou.0082:
+    label: भ्रष्टाचार-रोधी कानून एवं संस्थाएँ
+    status: machine
+    method: draft
+    source: Anti-Corruption Laws and Institutions
+  gsm.fou.0083:
+    label: केस स्टडी
+    status: machine
+    method: draft
+    source: Case Studies
+  gsm.fou.0084:
+    label: केस स्टडी का दृष्टिकोण
+    status: machine
+    method: draft
+    source: Case Study Approach
+  gsm.fou.0085:
+    label: हितधारकों एवं मुद्दों की पहचान
+    status: machine
+    method: draft
+    source: Identifying Stakeholders and Issues
+  gsm.fou.0086:
+    label: विकल्पों एवं परिणामों का आकलन
+    status: machine
+    method: draft
+    source: Weighing Options and Consequences
+  gsm.one.0001:
+    label: सामान्य अध्ययन प्रश्नपत्र I
+    status: machine
+    method: draft
+    source: GS Paper I
+  gsm.one.0002:
+    label: 'भारतीय संस्कृति: कला रूप, साहित्य एवं वास्तुकला'
+    status: machine
+    method: draft
+    source: 'Indian Culture: Art Forms, Literature & Architecture'
+  gsm.one.0003:
+    label: प्राचीन से आधुनिक काल तक वास्तुकला
+    status: machine
+    method: draft
+    source: Architecture from Ancient to Modern Times
+  gsm.one.0004:
+    label: चित्रकला, प्रदर्शन कलाएँ एवं साहित्य
+    status: machine
+    method: draft
+    source: Painting, Performing Arts & Literature
+  gsm.one.0005:
+    label: धर्म, दर्शन एवं ज्ञान परंपराएँ
+    status: machine
+    method: draft
+    source: Religion, Philosophy & Knowledge Traditions
+  gsm.one.0006:
+    label: विरासत संरक्षण एवं जीवंत परंपराएँ
+    status: machine
+    method: draft
+    source: Heritage Conservation & Living Traditions
+  gsm.one.0013:
+    label: आधुनिक भारतीय इतिहास (18वीं सदी के मध्य से)
+    status: machine
+    method: draft
+    source: Modern Indian History (Mid-18th Century Onwards)
+  gsm.one.0014:
+    label: ब्रिटिश विजय एवं औपनिवेशिक प्रशासन
+    status: machine
+    method: draft
+    source: British Conquest & Colonial Administration
+  gsm.one.0015:
+    label: औपनिवेशिक शासन का आर्थिक प्रभाव
+    status: machine
+    method: draft
+    source: Economic Impact of Colonial Rule
+  gsm.one.0016:
+    label: सामाजिक एवं धार्मिक सुधार
+    status: machine
+    method: draft
+    source: Social & Religious Reform
+  gsm.one.0019:
+    label: 'स्वतंत्रता संग्राम: चरण एवं योगदानकर्ता'
+    status: machine
+    method: draft
+    source: 'Freedom Struggle: Stages & Contributors'
+  gsm.one.0020:
+    label: 'प्रारंभिक चरण: 1857 से उदारवादियों तक'
+    status: machine
+    method: draft
+    source: 'Early Phase: 1857 to the Moderates'
+  gsm.one.0021:
+    label: गरमपंथी, क्रांतिकारी एवं गांधीवादी जन आंदोलन
+    status: machine
+    method: draft
+    source: Extremists, Revolutionaries & Gandhian Mass Movements
+  gsm.one.0022:
+    label: विभिन्न क्षेत्रों एवं समूहों के योगदानकर्ता
+    status: machine
+    method: draft
+    source: Contributors from Different Regions & Groups
+  gsm.one.0023:
+    label: स्वतंत्रता एवं विभाजन की ओर
+    status: machine
+    method: draft
+    source: Towards Independence & Partition
+  gsm.one.0025:
+    label: स्वतंत्रता के बाद सुदृढ़ीकरण एवं पुनर्गठन
+    status: machine
+    method: draft
+    source: Post-Independence Consolidation & Reorganisation
+  gsm.one.0026:
+    label: रियासतों का एकीकरण एवं विभाजन
+    status: machine
+    method: draft
+    source: Integration of Princely States & Partition
+  gsm.one.0027:
+    label: राज्यों का भाषायी पुनर्गठन
+    status: machine
+    method: draft
+    source: Linguistic Reorganisation of States
+  gsm.one.0028:
+    label: 1947 के बाद राष्ट्र निर्माण
+    status: machine
+    method: draft
+    source: Nation-Building after 1947
+  gsm.one.0030:
+    label: 18वीं सदी से विश्व इतिहास
+    status: machine
+    method: draft
+    source: World History from the 18th Century
+  gsm.one.0031:
+    label: 18वीं एवं 19वीं सदी की क्रांतियाँ
+    status: machine
+    method: draft
+    source: Revolutions of the 18th and 19th Centuries
+  gsm.one.0032:
+    label: विश्व युद्ध एवं सीमाओं का पुनर्निर्धारण
+    status: machine
+    method: draft
+    source: World Wars & Redrawal of Boundaries
+  gsm.one.0033:
+    label: उपनिवेशीकरण एवं विउपनिवेशीकरण
+    status: machine
+    method: draft
+    source: Colonisation & Decolonisation
+  gsm.one.0034:
+    label: राजनीतिक दर्शन एवं उनके प्रभाव
+    status: machine
+    method: draft
+    source: Political Philosophies & Their Effects
+  gsm.one.0035:
+    label: भारतीय समाज की प्रमुख विशेषताएँ एवं विविधता
+    status: machine
+    method: draft
+    source: Salient Features of Indian Society & Diversity
+  gsm.one.0036:
+    label: भारतीय समाज की प्रमुख विशेषताएँ
+    status: machine
+    method: draft
+    source: Salient Features of Indian Society
+  gsm.one.0037:
+    label: भारत की विविधता
+    status: machine
+    method: draft
+    source: Diversity of India
+  gsm.one.0039:
+    label: महिला, जनसंख्या, गरीबी एवं नगरीकरण
+    status: machine
+    method: draft
+    source: Women, Population, Poverty & Urbanisation
+  gsm.one.0040:
+    label: महिलाओं एवं महिला संगठनों की भूमिका
+    status: machine
+    method: draft
+    source: Role of Women & Women's Organisations
+  gsm.one.0041:
+    label: जनसंख्या एवं संबद्ध मुद्दे
+    status: machine
+    method: draft
+    source: Population & Associated Issues
+  gsm.one.0042:
+    label: गरीबी एवं विकासात्मक मुद्दे
+    status: machine
+    method: draft
+    source: Poverty & Developmental Issues
+  gsm.one.0043:
+    label: 'नगरीकरण: समस्याएँ एवं समाधान'
+    status: machine
+    method: draft
+    source: 'Urbanisation: Problems & Remedies'
+  gsm.one.0044:
+    label: भारतीय समाज पर वैश्वीकरण के प्रभाव
+    status: machine
+    method: draft
+    source: Effects of Globalisation on Indian Society
+  gsm.one.0045:
+    label: वैश्वीकरण एवं संस्कृति, परिवार तथा कार्य
+    status: machine
+    method: draft
+    source: Globalisation & Culture, Family and Work
+  gsm.one.0046:
+    label: सामाजिक सशक्तीकरण, सांप्रदायिकता, क्षेत्रवाद व पंथनिरपेक्षता
+    status: machine
+    method: draft
+    source: Social Empowerment, Communalism, Regionalism & Secularism
+  gsm.one.0047:
+    label: सामाजिक सशक्तीकरण
+    status: machine
+    method: draft
+    source: Social Empowerment
+  gsm.one.0048:
+    label: सांप्रदायिकता एवं क्षेत्रवाद
+    status: machine
+    method: draft
+    source: Communalism & Regionalism
+  gsm.one.0049:
+    label: पंथनिरपेक्षता
+    status: machine
+    method: draft
+    source: Secularism
+  gsm.one.0050:
+    label: विश्व के भौतिक भूगोल की प्रमुख विशेषताएँ
+    status: machine
+    method: draft
+    source: Salient Features of World's Physical Geography
+  gsm.one.0051:
+    label: भू-आकृति विज्ञान
+    status: machine
+    method: draft
+    source: Geomorphology
+  gsm.one.0052:
+    label: जलवायु विज्ञान
+    status: machine
+    method: draft
+    source: Climatology
+  gsm.one.0053:
+    label: समुद्र विज्ञान
+    status: machine
+    method: draft
+    source: Oceanography
+  gsm.one.0055:
+    label: संसाधनों का वितरण एवं उद्योगों की अवस्थिति
+    status: machine
+    method: draft
+    source: Distribution of Resources & Location of Industries
+  gsm.one.0056:
+    label: प्राकृतिक संसाधनों का वितरण
+    status: machine
+    method: draft
+    source: Distribution of Natural Resources
+  gsm.one.0057:
+    label: उद्योगों की अवस्थिति
+    status: machine
+    method: draft
+    source: Location of Industries
+  gsm.one.0059:
+    label: भूभौतिकीय घटनाएँ एवं भौगोलिक विशेषताओं में परिवर्तन
+    status: machine
+    method: draft
+    source: Geophysical Phenomena & Changes in Geographical Features
+  gsm.one.0060:
+    label: भूकंप, सुनामी, ज्वालामुखी एवं चक्रवात
+    status: machine
+    method: draft
+    source: Earthquakes, Tsunamis, Volcanoes & Cyclones
+  gsm.one.0061:
+    label: भौगोलिक विशेषताएँ एवं उनकी अवस्थिति
+    status: machine
+    method: draft
+    source: Geographical Features & Their Location
+  gsm.one.0062:
+    label: जलाशयों, हिमटोपियों, वनस्पतियों एवं जीवों में परिवर्तन
+    status: machine
+    method: draft
+    source: Changes in Water Bodies, Ice-Caps, Flora & Fauna
+  gsm.thr.0001:
+    label: सामान्य अध्ययन प्रश्नपत्र III
+    status: machine
+    method: draft
+    source: GS Paper III
+  gsm.thr.0002:
+    label: नियोजन, संसाधन, संवृद्धि, विकास एवं रोज़गार
+    status: machine
+    method: draft
+    source: Planning, Resources, Growth, Development & Employment
+  gsm.thr.0003:
+    label: भारत में नियोजन
+    status: machine
+    method: draft
+    source: Planning in India
+  gsm.thr.0004:
+    label: संवृद्धि, विकास एवं रोज़गार
+    status: machine
+    method: draft
+    source: Growth, Development & Employment
+  gsm.thr.0005:
+    label: संसाधनों का संग्रहण
+    status: machine
+    method: draft
+    source: Mobilisation of Resources
+  gsm.thr.0007:
+    label: समावेशी संवृद्धि
+    status: machine
+    method: draft
+    source: Inclusive Growth
+  gsm.thr.0008:
+    label: समावेशी संवृद्धि एवं असमानता
+    status: machine
+    method: draft
+    source: Inclusive Growth & Inequality
+  gsm.thr.0009:
+    label: सरकारी बजट
+    status: machine
+    method: draft
+    source: Government Budgeting
+  gsm.thr.0010:
+    label: केंद्रीय बजट, घाटा एवं राजकोषीय नीति
+    status: machine
+    method: draft
+    source: Union Budget, Deficits & Fiscal Policy
+  gsm.thr.0011:
+    label: फसलें, सिंचाई एवं कृषि विपणन
+    status: machine
+    method: draft
+    source: Crops, Irrigation & Agricultural Marketing
+  gsm.thr.0012:
+    label: फसल प्रतिरूप
+    status: machine
+    method: draft
+    source: Cropping Patterns
+  gsm.thr.0013:
+    label: सिंचाई प्रणालियाँ
+    status: machine
+    method: draft
+    source: Irrigation Systems
+  gsm.thr.0014:
+    label: भंडारण, परिवहन एवं विपणन
+    status: machine
+    method: draft
+    source: Storage, Transport & Marketing
+  gsm.thr.0015:
+    label: किसानों के लिए ई-प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: E-Technology for Farmers
+  gsm.thr.0017:
+    label: कृषि सब्सिडी, न्यूनतम समर्थन मूल्य, पीडीएस एवं खाद्य सुरक्षा
+    status: machine
+    method: draft
+    source: Farm Subsidies, MSP, PDS & Food Security
+  gsm.thr.0018:
+    label: कृषि सब्सिडी एवं न्यूनतम समर्थन मूल्य
+    status: machine
+    method: draft
+    source: Farm Subsidies & MSP
+  gsm.thr.0019:
+    label: पीडीएस, बफर स्टॉक एवं खाद्य सुरक्षा
+    status: machine
+    method: draft
+    source: PDS, Buffer Stocks & Food Security
+  gsm.thr.0020:
+    label: प्रौद्योगिकी मिशन एवं पशुपालन
+    status: machine
+    method: draft
+    source: Technology Missions & Animal Rearing
+  gsm.thr.0021:
+    label: खाद्य प्रसंस्करण उद्योग
+    status: machine
+    method: draft
+    source: Food Processing Industries
+  gsm.thr.0022:
+    label: खाद्य प्रसंस्करण एवं आपूर्ति शृंखला
+    status: machine
+    method: draft
+    source: Food Processing & Supply Chains
+  gsm.thr.0023:
+    label: भारत में भूमि सुधार
+    status: machine
+    method: draft
+    source: Land Reforms in India
+  gsm.thr.0024:
+    label: भूमि सुधार
+    status: machine
+    method: draft
+    source: Land Reforms
+  gsm.thr.0025:
+    label: उदारीकरण एवं औद्योगिक नीति
+    status: machine
+    method: draft
+    source: Liberalisation & Industrial Policy
+  gsm.thr.0026:
+    label: उदारीकरण एवं उसके प्रभाव
+    status: machine
+    method: draft
+    source: Liberalisation and Its Effects
+  gsm.thr.0027:
+    label: औद्योगिक नीति एवं औद्योगिक संवृद्धि
+    status: machine
+    method: draft
+    source: Industrial Policy & Industrial Growth
+  gsm.thr.0028:
+    label: 'अवसंरचना: ऊर्जा, बंदरगाह, सड़कें, हवाई अड्डे, रेलवे'
+    status: machine
+    method: draft
+    source: 'Infrastructure: Energy, Ports, Roads, Airports, Railways'
+  gsm.thr.0029:
+    label: परिवहन अवसंरचना
+    status: machine
+    method: draft
+    source: Transport Infrastructure
+  gsm.thr.0030:
+    label: ऊर्जा अवसंरचना
+    status: machine
+    method: draft
+    source: Energy Infrastructure
+  gsm.thr.0032:
+    label: निवेश मॉडल
+    status: machine
+    method: draft
+    source: Investment Models
+  gsm.thr.0033:
+    label: पीपीपी एवं अवसंरचना वित्त
+    status: machine
+    method: draft
+    source: PPP & Infrastructure Finance
+  gsm.thr.0034:
+    label: दैनिक जीवन में विज्ञान एवं प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Science & Technology in Everyday Life
+  gsm.thr.0035:
+    label: विज्ञान-प्रौद्योगिकी के विकास एवं उनके अनुप्रयोग
+    status: machine
+    method: draft
+    source: S&T Developments & Their Applications
+  gsm.thr.0037:
+    label: विज्ञान-प्रौद्योगिकी में भारतीयों की उपलब्धियाँ; स्वदेशीकरण
+    status: machine
+    method: draft
+    source: Achievements of Indians in S&T; Indigenisation
+  gsm.thr.0038:
+    label: विज्ञान-प्रौद्योगिकी में भारतीयों की उपलब्धियाँ
+    status: machine
+    method: draft
+    source: Achievements of Indians in S&T
+  gsm.thr.0039:
+    label: प्रौद्योगिकी का स्वदेशीकरण
+    status: machine
+    method: draft
+    source: Indigenisation of Technology
+  gsm.thr.0040:
+    label: आईटी, अंतरिक्ष, कंप्यूटर, रोबोटिक्स, नैनो, जैव व आईपीआर
+    status: machine
+    method: draft
+    source: IT, Space, Computers, Robotics, Nano, Bio & IPR
+  gsm.thr.0041:
+    label: आईटी, कंप्यूटर एवं रोबोटिक्स
+    status: machine
+    method: draft
+    source: IT, Computers & Robotics
+  gsm.thr.0042:
+    label: अंतरिक्ष प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Space Technology
+  gsm.thr.0043:
+    label: नैनो प्रौद्योगिकी एवं जैव प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Nanotechnology & Biotechnology
+  gsm.thr.0044:
+    label: बौद्धिक संपदा अधिकार
+    status: machine
+    method: draft
+    source: Intellectual Property Rights
+  gsm.thr.0045:
+    label: संरक्षण, प्रदूषण एवं पर्यावरण प्रभाव आकलन
+    status: machine
+    method: draft
+    source: Conservation, Pollution & EIA
+  gsm.thr.0046:
+    label: जैव विविधता का संरक्षण
+    status: machine
+    method: draft
+    source: Conservation of Biodiversity
+  gsm.thr.0047:
+    label: पर्यावरण प्रदूषण एवं क्षरण
+    status: machine
+    method: draft
+    source: Environmental Pollution & Degradation
+  gsm.thr.0048:
+    label: पर्यावरण प्रभाव आकलन
+    status: machine
+    method: draft
+    source: Environmental Impact Assessment
+  gsm.thr.0049:
+    label: जलवायु परिवर्तन
+    status: machine
+    method: draft
+    source: Climate Change
+  gsm.thr.0051:
+    label: आपदा एवं आपदा प्रबंधन
+    status: machine
+    method: draft
+    source: Disaster & Disaster Management
+  gsm.thr.0052:
+    label: भारत में आपदा प्रबंधन
+    status: machine
+    method: draft
+    source: Disaster Management in India
+  gsm.thr.0053:
+    label: उग्रवाद का विकास एवं प्रसार
+    status: machine
+    method: draft
+    source: Development and Spread of Extremism
+  gsm.thr.0054:
+    label: विकास–उग्रवाद संबंध
+    status: machine
+    method: draft
+    source: Development–Extremism Linkages
+  gsm.thr.0055:
+    label: बाह्य राज्य एवं गैर-राज्य कर्ता
+    status: machine
+    method: draft
+    source: External State & Non-State Actors
+  gsm.thr.0056:
+    label: सीमा-पार आतंकवाद एवं उग्रवाद
+    status: machine
+    method: draft
+    source: Cross-Border Terrorism & Insurgency
+  gsm.thr.0057:
+    label: संचार नेटवर्क, साइबर सुरक्षा एवं धन शोधन
+    status: machine
+    method: draft
+    source: Communication Networks, Cyber Security & Money Laundering
+  gsm.thr.0058:
+    label: साइबर सुरक्षा एवं सोशल मीडिया
+    status: machine
+    method: draft
+    source: Cyber Security & Social Media
+  gsm.thr.0059:
+    label: धन शोधन एवं उसकी रोकथाम
+    status: machine
+    method: draft
+    source: Money Laundering & Its Prevention
+  gsm.thr.0060:
+    label: सीमावर्ती क्षेत्र एवं संगठित अपराध–आतंकवाद संबंध
+    status: machine
+    method: draft
+    source: Border Areas & Organised Crime–Terrorism Links
+  gsm.thr.0061:
+    label: सीमा प्रबंधन
+    status: machine
+    method: draft
+    source: Border Management
+  gsm.thr.0062:
+    label: संगठित अपराध एवं आतंकवाद
+    status: machine
+    method: draft
+    source: Organised Crime & Terrorism
+  gsm.thr.0063:
+    label: सुरक्षा बल एवं एजेंसियाँ
+    status: machine
+    method: draft
+    source: Security Forces & Agencies
+  gsm.thr.0064:
+    label: बलों एवं एजेंसियों के अधिदेश
+    status: machine
+    method: draft
+    source: Mandates of Forces & Agencies
+  gsm.two.0001:
+    label: सामान्य अध्ययन प्रश्नपत्र II
+    status: machine
+    method: draft
+    source: GS Paper II
+  gsm.two.0002:
+    label: 'संविधान: विकास, विशेषताएँ एवं मूल ढाँचा'
+    status: machine
+    method: draft
+    source: 'Constitution: Evolution, Features & Basic Structure'
+  gsm.two.0003:
+    label: ऐतिहासिक आधार एवं संविधान का निर्माण
+    status: machine
+    method: draft
+    source: Historical Underpinnings & Making of the Constitution
+  gsm.two.0004:
+    label: विशेषताएँ एवं महत्त्वपूर्ण उपबंध
+    status: machine
+    method: draft
+    source: Features & Significant Provisions
+  gsm.two.0005:
+    label: संशोधन एवं मूल ढाँचा
+    status: machine
+    method: draft
+    source: Amendments & Basic Structure
+  gsm.two.0006:
+    label: संघवाद, हस्तांतरण एवं स्थानीय शासन
+    status: machine
+    method: draft
+    source: Federalism, Devolution & Local Government
+  gsm.two.0007:
+    label: संघ–राज्य संबंध एवं संघीय चुनौतियाँ
+    status: machine
+    method: draft
+    source: Union–State Relations & Federal Challenges
+  gsm.two.0008:
+    label: राजकोषीय संघवाद
+    status: machine
+    method: draft
+    source: Fiscal Federalism
+  gsm.two.0009:
+    label: स्थानीय निकायों को हस्तांतरण
+    status: machine
+    method: draft
+    source: Devolution to Local Bodies
+  gsm.two.0011:
+    label: शक्तियों का पृथक्करण एवं विवाद निवारण
+    status: machine
+    method: draft
+    source: Separation of Powers & Dispute Redressal
+  gsm.two.0012:
+    label: शक्तियों का पृथक्करण एवं नियंत्रण-संतुलन
+    status: machine
+    method: draft
+    source: Separation of Powers & Checks and Balances
+  gsm.two.0013:
+    label: विवाद निवारण तंत्र
+    status: machine
+    method: draft
+    source: Dispute Redressal Mechanisms
+  gsm.two.0014:
+    label: अन्य संविधानों से तुलना
+    status: machine
+    method: draft
+    source: Comparison with Other Constitutions
+  gsm.two.0015:
+    label: उधार ली गई विशेषताएँ एवं तुलनात्मक संविधान
+    status: machine
+    method: draft
+    source: Borrowed Features & Comparative Constitutions
+  gsm.two.0016:
+    label: संसद एवं राज्य विधानमंडल
+    status: machine
+    method: draft
+    source: Parliament & State Legislatures
+  gsm.two.0017:
+    label: संसद की संरचना एवं कार्यप्रणाली
+    status: machine
+    method: draft
+    source: Structure & Functioning of Parliament
+  gsm.two.0018:
+    label: राज्य विधानमंडल
+    status: machine
+    method: draft
+    source: State Legislatures
+  gsm.two.0019:
+    label: विधानमंडलों के विशेषाधिकार एवं मुद्दे
+    status: machine
+    method: draft
+    source: Privileges & Issues of Legislatures
+  gsm.two.0020:
+    label: कार्यपालिका, न्यायपालिका एवं दबाव समूह
+    status: machine
+    method: draft
+    source: Executive, Judiciary & Pressure Groups
+  gsm.two.0021:
+    label: संघ एवं राज्य कार्यपालिका
+    status: machine
+    method: draft
+    source: Union and State Executive
+  gsm.two.0022:
+    label: न्यायपालिका
+    status: machine
+    method: draft
+    source: Judiciary
+  gsm.two.0023:
+    label: दबाव समूह एवं संघ
+    status: machine
+    method: draft
+    source: Pressure Groups & Associations
+  gsm.two.0024:
+    label: लोक प्रतिनिधित्व अधिनियम
+    status: machine
+    method: draft
+    source: Representation of People's Act
+  gsm.two.0025:
+    label: लोक प्रतिनिधित्व अधिनियम एवं चुनाव सुधार
+    status: machine
+    method: draft
+    source: Representation of the People Acts & Electoral Reforms
+  gsm.two.0026:
+    label: संवैधानिक पद एवं निकाय
+    status: machine
+    method: draft
+    source: Constitutional Posts & Bodies
+  gsm.two.0027:
+    label: संवैधानिक निकाय
+    status: machine
+    method: draft
+    source: Constitutional Bodies
+  gsm.two.0028:
+    label: सांविधिक, नियामक एवं अर्ध-न्यायिक निकाय
+    status: machine
+    method: draft
+    source: Statutory, Regulatory & Quasi-Judicial Bodies
+  gsm.two.0029:
+    label: निकायों की भूमिका, स्वायत्तता एवं सुधार
+    status: machine
+    method: draft
+    source: Roles, Autonomy & Reform of Bodies
+  gsm.two.0031:
+    label: सरकारी नीतियाँ एवं हस्तक्षेप
+    status: machine
+    method: draft
+    source: Government Policies & Interventions
+  gsm.two.0032:
+    label: नीति निर्माण एवं कार्यान्वयन के मुद्दे
+    status: machine
+    method: draft
+    source: Policy Design & Implementation Issues
+  gsm.two.0033:
+    label: 'विकास प्रक्रियाएँ: एनजीओ, स्वयं सहायता समूह एवं हितधारक'
+    status: machine
+    method: draft
+    source: 'Development Processes: NGOs, SHGs & Stakeholders'
+  gsm.two.0034:
+    label: एनजीओ, स्वयं सहायता समूह एवं नागरिक समाज
+    status: machine
+    method: draft
+    source: NGOs, SHGs & Civil Society
+  gsm.two.0035:
+    label: कमज़ोर वर्गों के लिए कल्याण योजनाएँ
+    status: machine
+    method: draft
+    source: Welfare Schemes for Vulnerable Sections
+  gsm.two.0036:
+    label: कल्याण योजनाएँ एवं उनका प्रदर्शन
+    status: machine
+    method: draft
+    source: Welfare Schemes & Their Performance
+  gsm.two.0037:
+    label: कमज़ोर वर्गों के लिए कानून, संस्थाएँ एवं निकाय
+    status: machine
+    method: draft
+    source: Laws, Institutions & Bodies for Vulnerable Sections
+  gsm.two.0039:
+    label: 'सामाजिक क्षेत्र: स्वास्थ्य, शिक्षा एवं मानव संसाधन'
+    status: machine
+    method: draft
+    source: 'Social Sector: Health, Education & Human Resources'
+  gsm.two.0040:
+    label: स्वास्थ्य
+    status: machine
+    method: draft
+    source: Health
+  gsm.two.0041:
+    label: शिक्षा
+    status: machine
+    method: draft
+    source: Education
+  gsm.two.0042:
+    label: मानव संसाधन विकास
+    status: machine
+    method: draft
+    source: Human Resource Development
+  gsm.two.0043:
+    label: गरीबी एवं भुखमरी
+    status: machine
+    method: draft
+    source: Poverty & Hunger
+  gsm.two.0044:
+    label: गरीबी
+    status: machine
+    method: draft
+    source: Poverty
+  gsm.two.0045:
+    label: भुखमरी एवं कुपोषण
+    status: machine
+    method: draft
+    source: Hunger & Malnutrition
+  gsm.two.0046:
+    label: शासन, पारदर्शिता एवं ई-शासन
+    status: machine
+    method: draft
+    source: Governance, Transparency & E-Governance
+  gsm.two.0047:
+    label: सुशासन
+    status: machine
+    method: draft
+    source: Good Governance
+  gsm.two.0048:
+    label: पारदर्शिता एवं जवाबदेही
+    status: machine
+    method: draft
+    source: Transparency & Accountability
+  gsm.two.0049:
+    label: 'ई-शासन: मॉडल, सफलताएँ एवं सीमाएँ'
+    status: machine
+    method: draft
+    source: 'E-Governance: Models, Successes & Limits'
+  gsm.two.0051:
+    label: लोकतंत्र में सिविल सेवाओं की भूमिका
+    status: machine
+    method: draft
+    source: Role of Civil Services in a Democracy
+  gsm.two.0052:
+    label: 'सिविल सेवाएँ: भूमिका एवं सुधार'
+    status: machine
+    method: draft
+    source: 'Civil Services: Role & Reforms'
+  gsm.two.0062:
+    label: भारत एवं उसका पड़ोस
+    status: machine
+    method: draft
+    source: India and its Neighbourhood
+  gsm.two.0063:
+    label: भारत एवं उसके पड़ोसी
+    status: machine
+    method: draft
+    source: India and its Neighbours
+  gsm.two.0064:
+    label: द्विपक्षीय, क्षेत्रीय एवं वैश्विक समूह
+    status: machine
+    method: draft
+    source: Bilateral, Regional & Global Groupings
+  gsm.two.0065:
+    label: प्रमुख शक्तियों एवं क्षेत्रों से द्विपक्षीय संबंध
+    status: machine
+    method: draft
+    source: Bilateral Relations with Major Powers & Regions
+  gsm.two.0066:
+    label: क्षेत्रीय एवं वैश्विक समूह
+    status: machine
+    method: draft
+    source: Regional & Global Groupings
+  gsm.two.0067:
+    label: व्यापार एवं सामरिक समझौते
+    status: machine
+    method: draft
+    source: Trade & Strategic Agreements
+  gsm.two.0068:
+    label: विकसित एवं विकासशील देशों की नीतियाँ; प्रवासी भारतीय
+    status: machine
+    method: draft
+    source: Policies of Developed & Developing Countries; Diaspora
+  gsm.two.0069:
+    label: विदेश नीतियों का भारत पर प्रभाव
+    status: machine
+    method: draft
+    source: Effects of Foreign Policies on India
+  gsm.two.0070:
+    label: भारतीय प्रवासी
+    status: machine
+    method: draft
+    source: Indian Diaspora
+  gsm.two.0071:
+    label: अंतरराष्ट्रीय संस्थाएँ, एजेंसियाँ एवं मंच
+    status: machine
+    method: draft
+    source: International Institutions, Agencies & Fora
+  gsm.two.0072:
+    label: संयुक्त राष्ट्र एवं उसकी एजेंसियाँ
+    status: machine
+    method: draft
+    source: United Nations & Its Agencies
+  gsm.two.0073:
+    label: वैश्विक आर्थिक संस्थाएँ
+    status: machine
+    method: draft
+    source: Global Economic Institutions

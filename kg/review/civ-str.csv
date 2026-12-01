@@ -1,0 +1,13 @@
+﻿id,level,tree,label,aliases,description,also_in,exam_tags,status,your_decision
+civ.str.0001,1,Structural Analysis,Structural Analysis,Theory of Structures; Structural Mechanics,"Analysis of determinate and indeterminate structures, trusses, arches, influence lines and matrix methods.",,kpsc.aee_civil; gate.ce,draft,
+civ.str.0002,2,    Determinate Structures,Determinate Structures,Statically Determinate,Static and kinematic indeterminacy and analysis of determinate structures.,,(same as parent),draft,
+civ.str.0003,3,        Degree of Indeterminacy,Degree of Indeterminacy,Static Indeterminacy; Kinematic Indeterminacy,Determining static and kinematic indeterminacy.,,(same as parent),draft,
+civ.str.0004,3,        Analysis of Trusses,Analysis of Trusses,Method of Joints; Method of Sections,Forces in members of plane trusses.,,(same as parent),draft,
+civ.str.0005,3,        Arches & Cables,Arches & Cables,Three-Hinged Arch; Suspension Cables; Determinate Arches,Analysis of arches and cables.,,(same as parent),draft,
+civ.str.0006,2,    Indeterminate Structures,Indeterminate Structures,Statically Indeterminate,Force and displacement methods for indeterminate beams and frames.,,(same as parent),draft,
+civ.str.0007,3,        Force Methods,Force Methods,Consistent Deformation; Castigliano's Theorem; Three-Moment Theorem,Flexibility-based methods of analysis.,,(same as parent),draft,
+civ.str.0008,3,        Displacement Methods,Displacement Methods,Slope Deflection; Moment Distribution; Kani's Method,Stiffness-based methods of analysis.,,(same as parent),draft,
+civ.str.0009,3,        Matrix Methods,Matrix Methods,Stiffness Matrix; Flexibility Matrix,Matrix stiffness and flexibility methods.,,(same as parent),draft,
+civ.str.0010,3,        Energy Theorems,Energy Theorems,Maxwell's Reciprocal Theorem; Betti's Law; Unit Load Method; Principle of Virtual Work; Principle of Superposition,Energy principles for deflection and redundant analysis.,,(same as parent),draft,
+civ.str.0011,2,    Influence Lines & Moving Loads,Influence Lines & Moving Loads,ILD; Muller-Breslau Principle,Influence lines for beams and trusses under rolling loads.,,(same as parent),draft,
+civ.str.0012,2,    Plastic Analysis & Structural Dynamics,Plastic Analysis & Structural Dynamics,Plastic Hinge; Shape Factor; Vibrations,Plastic analysis of beams and frames and basics of structural dynamics.,,(same as parent),draft,

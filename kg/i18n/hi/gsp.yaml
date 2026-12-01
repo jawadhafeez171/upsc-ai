@@ -1,0 +1,4791 @@
+# hi labels for gsp nodes. Keyed by node ID; see kg/SCHEMA.md section 12a.
+# method: rule = pattern rule (rules.yaml); original/wikidata = native or Wikidata name; draft = drafted with glossary.yaml; manual = by hand.
+# status: machine = not yet checked by a person; reviewed = checked. Re-running the fill keeps reviewed/manual entries.
+lang: hi
+entries:
+  gsp.art.0001:
+    label: कला एवं संस्कृति
+    status: machine
+    method: draft
+    source: Art & Culture
+  gsp.art.0002:
+    label: वास्तुकला एवं मूर्तिकला
+    status: machine
+    method: draft
+    source: Architecture & Sculpture
+  gsp.art.0003:
+    label: हड़प्पा कला
+    status: machine
+    method: draft
+    source: Harappan Art
+  gsp.art.0004:
+    label: मौर्य कला
+    status: machine
+    method: draft
+    source: Mauryan Art
+  gsp.art.0005:
+    label: स्तूप
+    status: machine
+    method: draft
+    source: Stupas
+  gsp.art.0006:
+    label: शैलकृत गुफाएँ
+    status: machine
+    method: draft
+    source: Rock-Cut Caves
+  gsp.art.0007:
+    label: मूर्तिकला की शैलियाँ एवं कांस्य प्रतिमाएँ
+    status: machine
+    method: draft
+    source: Schools of Sculpture & Bronzes
+  gsp.art.0008:
+    label: मंदिर वास्तुकला
+    status: machine
+    method: draft
+    source: Temple Architecture
+  gsp.art.0009:
+    label: नागर शैली
+    status: machine
+    method: draft
+    source: Nagara Style
+  gsp.art.0010:
+    label: द्रविड़ शैली
+    status: machine
+    method: draft
+    source: Dravida Style
+  gsp.art.0011:
+    label: वेसर एवं दक्कन शैलियाँ
+    status: machine
+    method: draft
+    source: Vesara & Deccan Styles
+  gsp.art.0012:
+    label: गुप्तकालीन एवं प्रारंभिक मंदिर
+    status: machine
+    method: draft
+    source: Gupta & Early Temples
+  gsp.art.0013:
+    label: इंडो-इस्लामिक वास्तुकला
+    status: machine
+    method: draft
+    source: Indo-Islamic Architecture
+  gsp.art.0014:
+    label: सल्तनतकालीन वास्तुकला
+    status: machine
+    method: draft
+    source: Sultanate Architecture
+  gsp.art.0015:
+    label: प्रांतीय शैलियाँ
+    status: machine
+    method: draft
+    source: Provincial Styles
+  gsp.art.0016:
+    label: मुगल वास्तुकला
+    status: machine
+    method: draft
+    source: Mughal Architecture
+  gsp.art.0017:
+    label: औपनिवेशिक एवं आधुनिक वास्तुकला
+    status: machine
+    method: draft
+    source: Colonial & Modern Architecture
+  gsp.art.0018:
+    label: चित्रकला
+    status: machine
+    method: draft
+    source: Painting
+  gsp.art.0019:
+    label: भित्ति चित्रकला
+    status: machine
+    method: draft
+    source: Mural Painting
+  gsp.art.0020:
+    label: लघु चित्रकला
+    status: machine
+    method: draft
+    source: Miniature Painting
+  gsp.art.0021:
+    label: मुगल चित्रकला
+    status: machine
+    method: draft
+    source: Mughal Painting
+  gsp.art.0022:
+    label: राजस्थानी चित्रकला
+    status: machine
+    method: draft
+    source: Rajasthani Painting
+  gsp.art.0023:
+    label: पहाड़ी चित्रकला
+    status: machine
+    method: draft
+    source: Pahari Painting
+  gsp.art.0024:
+    label: पाल एवं दक्कनी चित्रकला
+    status: machine
+    method: draft
+    source: Pala & Deccani Painting
+  gsp.art.0025:
+    label: लोक एवं जनजातीय चित्रकला
+    status: machine
+    method: draft
+    source: Folk & Tribal Painting
+  gsp.art.0026:
+    label: आधुनिक भारतीय कला
+    status: machine
+    method: draft
+    source: Modern Indian Art
+  gsp.art.0027:
+    label: प्रदर्शन कलाएँ
+    status: machine
+    method: draft
+    source: Performing Arts
+  gsp.art.0028:
+    label: शास्त्रीय नृत्य
+    status: machine
+    method: draft
+    source: Classical Dances
+  gsp.art.0029:
+    label: लोक नृत्य
+    status: machine
+    method: draft
+    source: Folk Dances
+  gsp.art.0030:
+    label: शास्त्रीय संगीत
+    status: machine
+    method: draft
+    source: Classical Music
+  gsp.art.0031:
+    label: हिंदुस्तानी संगीत
+    status: machine
+    method: draft
+    source: Hindustani Music
+  gsp.art.0032:
+    label: कर्नाटक संगीत
+    status: machine
+    method: draft
+    source: Carnatic Music
+  gsp.art.0033:
+    label: वाद्य यंत्र
+    status: machine
+    method: draft
+    source: Musical Instruments
+  gsp.art.0034:
+    label: रंगमंच एवं कठपुतली
+    status: machine
+    method: draft
+    source: Theatre & Puppetry
+  gsp.art.0035:
+    label: साहित्य एवं भाषाएँ
+    status: machine
+    method: draft
+    source: Literature & Languages
+  gsp.art.0036:
+    label: संस्कृत साहित्य
+    status: machine
+    method: draft
+    source: Sanskrit Literature
+  gsp.art.0037:
+    label: क्षेत्रीय साहित्य
+    status: machine
+    method: draft
+    source: Regional Literature
+  gsp.art.0038:
+    label: शास्त्रीय भाषाएँ एवं लिपियाँ
+    status: machine
+    method: draft
+    source: Classical Languages & Scripts
+  gsp.art.0039:
+    label: धर्म एवं दर्शन
+    status: machine
+    method: draft
+    source: Religion & Philosophy
+  gsp.art.0040:
+    label: भारतीय दर्शन की शाखाएँ
+    status: machine
+    method: draft
+    source: Schools of Indian Philosophy
+  gsp.art.0041:
+    label: धार्मिक परंपराएँ
+    status: machine
+    method: draft
+    source: Religious Traditions
+  gsp.art.0042:
+    label: त्योहार, शिल्प एवं विरासत
+    status: machine
+    method: draft
+    source: Festivals, Crafts & Heritage
+  gsp.art.0043:
+    label: मेले एवं त्योहार
+    status: machine
+    method: draft
+    source: Fairs & Festivals
+  gsp.art.0044:
+    label: हस्तशिल्प, वस्त्र एवं जीआई टैग
+    aliases:
+    - भौगोलिक संकेतक
+    status: machine
+    method: draft
+    source: Handicrafts, Textiles & GI Tags
+  gsp.art.0045:
+    label: भारत में यूनेस्को विश्व धरोहर स्थल
+    status: machine
+    method: draft
+    source: UNESCO World Heritage Sites in India
+  gsp.art.0046:
+    label: अमूर्त सांस्कृतिक विरासत
+    status: machine
+    method: draft
+    source: Intangible Cultural Heritage
+  gsp.art.0047:
+    label: मार्शल आर्ट एवं पारंपरिक खेल
+    status: machine
+    method: draft
+    source: Martial Arts & Traditional Sports
+  gsp.art.0048:
+    label: भारतीय ज्ञान परंपराएँ
+    status: machine
+    method: draft
+    source: Indian Knowledge Traditions
+  gsp.art.0049:
+    label: गणित एवं खगोल विज्ञान
+    status: machine
+    method: draft
+    source: Mathematics & Astronomy
+  gsp.art.0050:
+    label: चिकित्सा एवं स्वास्थ्य पद्धतियाँ
+    status: machine
+    method: draft
+    source: Medicine & Health Systems
+  gsp.art.0051:
+    label: धातुकर्म एवं अभियांत्रिकी
+    status: machine
+    method: draft
+    source: Metallurgy & Engineering
+  gsp.art.0052:
+    label: पंचांग, प्रतीक एवं सांस्कृतिक संस्थाएँ
+    status: machine
+    method: draft
+    source: Calendars, Symbols & Cultural Institutions
+  gsp.art.0053:
+    label: पंचांग एवं संवत्
+    status: machine
+    method: draft
+    source: Calendars & Eras
+  gsp.art.0054:
+    label: राष्ट्रीय प्रतीक
+    status: machine
+    method: draft
+    source: National Symbols
+  gsp.art.0055:
+    label: सांस्कृतिक संस्थाएँ
+    status: machine
+    method: draft
+    source: Cultural Institutions
+  gsp.art.0056:
+    label: विरासत संरक्षण एवं योजनाएँ
+    status: machine
+    method: draft
+    source: Heritage Conservation & Schemes
+  gsp.art.0057:
+    label: सांस्कृतिक एवं साहित्यिक पुरस्कार
+    status: machine
+    method: draft
+    source: Cultural & Literary Awards
+  gsp.art.0070:
+    label: कृषि एवं सिंचाई प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Agricultural & Irrigation Technology
+  gsp.cmp.0001:
+    label: कंप्यूटर ज्ञान
+    status: machine
+    method: draft
+    source: Computer Knowledge
+  gsp.cmp.0002:
+    label: कंप्यूटर के मूल सिद्धांत
+    status: machine
+    method: draft
+    source: Computer Fundamentals
+  gsp.cmp.0003:
+    label: कंप्यूटर का इतिहास एवं पीढ़ियाँ
+    status: machine
+    method: draft
+    source: History & Generations of Computers
+  gsp.cmp.0004:
+    label: कंप्यूटर के प्रकार
+    status: machine
+    method: draft
+    source: Types of Computers
+  gsp.cmp.0005:
+    label: संख्या पद्धतियाँ एवं डेटा निरूपण
+    status: machine
+    method: draft
+    source: Number Systems & Data Representation
+  gsp.cmp.0006:
+    label: कंप्यूटर हार्डवेयर
+    status: machine
+    method: draft
+    source: Computer Hardware
+  gsp.cmp.0007:
+    label: सीपीयू एवं मदरबोर्ड
+    status: machine
+    method: draft
+    source: CPU & Motherboard
+  gsp.cmp.0008:
+    label: मेमोरी एवं भंडारण
+    status: machine
+    method: draft
+    source: Memory & Storage
+  gsp.cmp.0009:
+    label: इनपुट एवं आउटपुट उपकरण
+    status: machine
+    method: draft
+    source: Input & Output Devices
+  gsp.cmp.0010:
+    label: सॉफ्टवेयर एवं ऑपरेटिंग सिस्टम
+    status: machine
+    method: draft
+    source: Software & Operating Systems
+  gsp.cmp.0011:
+    label: सॉफ्टवेयर के प्रकार
+    status: machine
+    method: draft
+    source: Types of Software
+  gsp.cmp.0012:
+    label: ऑपरेटिंग सिस्टम
+    status: machine
+    method: draft
+    source: Operating Systems
+  gsp.cmp.0013:
+    label: प्रोग्रामिंग भाषाएँ एवं अनुवादक
+    status: machine
+    method: draft
+    source: Programming Languages & Translators
+  gsp.cmp.0014:
+    label: ऑफिस सॉफ्टवेयर
+    status: machine
+    method: draft
+    source: Office Software
+  gsp.cmp.0015:
+    label: वर्ड प्रोसेसिंग
+    status: machine
+    method: draft
+    source: Word Processing
+  gsp.cmp.0016:
+    label: स्प्रेडशीट
+    status: machine
+    method: draft
+    source: Spreadsheets
+  gsp.cmp.0017:
+    label: प्रस्तुतीकरण एवं अन्य ऑफिस टूल
+    status: machine
+    method: draft
+    source: Presentations & Other Office Tools
+  gsp.cmp.0018:
+    label: कीबोर्ड शॉर्टकट
+    status: machine
+    method: draft
+    source: Keyboard Shortcuts
+  gsp.cmp.0019:
+    label: नेटवर्क एवं इंटरनेट
+    status: machine
+    method: draft
+    source: Networks & Internet
+  gsp.cmp.0020:
+    label: नेटवर्क के प्रकार एवं टोपोलॉजी
+    status: machine
+    method: draft
+    source: Types & Topologies of Networks
+  gsp.cmp.0021:
+    label: नेटवर्क मॉडल एवं प्रोटोकॉल
+    status: machine
+    method: draft
+    source: Network Models & Protocols
+  gsp.cmp.0022:
+    label: इंटरनेट, वेब एवं ईमेल
+    status: machine
+    method: draft
+    source: Internet, Web & Email
+  gsp.cmp.0023:
+    label: डेटाबेस एवं कंप्यूटर सुरक्षा
+    status: machine
+    method: draft
+    source: Databases & Computer Security
+  gsp.cmp.0024:
+    label: डेटाबेस एवं डीबीएमएस
+    status: machine
+    method: draft
+    source: Databases & DBMS
+  gsp.cmp.0025:
+    label: मैलवेयर एवं कंप्यूटर सुरक्षा
+    status: machine
+    method: draft
+    source: Malware & Computer Protection
+  gsp.cmp.0026:
+    label: कंप्यूटर संक्षिप्ताक्षर
+    status: machine
+    method: draft
+    source: Computer Abbreviations
+  gsp.cmp.0029:
+    label: कंप्यूटर विज्ञान के मूल सिद्धांत
+    status: machine
+    method: draft
+    source: Computer Science Fundamentals
+  gsp.cmp.0030:
+    label: कंप्यूटर संरचना और डिजिटल लॉजिक
+    status: machine
+    method: draft
+    source: Computer Architecture & Digital Logic
+  gsp.cmp.0031:
+    label: ऑपरेटिंग सिस्टम की अवधारणाएँ
+    status: machine
+    method: draft
+    source: Operating System Concepts
+  gsp.cmp.0032:
+    label: नेटवर्किंग प्रोटोकॉल और आईपी एड्रेसिंग
+    status: machine
+    method: draft
+    source: Networking Protocols & IP Addressing
+  gsp.cmp.0033:
+    label: डेटा संरचनाएँ और एल्गोरिदम
+    status: machine
+    method: draft
+    source: Data Structures & Algorithms
+  gsp.cmp.0034:
+    label: प्रोग्रामिंग और वेब प्रौद्योगिकियाँ
+    status: machine
+    method: draft
+    source: Programming & Web Technologies
+  gsp.cmp.0035:
+    label: डेटाबेस डिज़ाइन और ट्रांज़ैक्शन
+    status: machine
+    method: draft
+    source: Database Design & Transactions
+  gsp.cmp.0036:
+    label: सॉफ़्टवेयर इंजीनियरिंग
+    status: machine
+    method: draft
+    source: Software Engineering
+  gsp.eco.0001:
+    label: अर्थव्यवस्था
+    aliases:
+    - भारतीय अर्थव्यवस्था
+    - आर्थिक विकास
+    status: machine
+    method: draft
+    source: Economy
+  gsp.eco.0002:
+    label: मूल अवधारणाएँ एवं राष्ट्रीय आय
+    status: machine
+    method: draft
+    source: Basic Concepts & National Income
+  gsp.eco.0003:
+    label: अर्थशास्त्र की मूल अवधारणाएँ
+    status: machine
+    method: draft
+    source: Basic Economic Concepts
+  gsp.eco.0004:
+    label: राष्ट्रीय आय
+    aliases:
+    - सकल घरेलू उत्पाद
+    - GDP
+    status: machine
+    method: draft
+    source: National Income
+  gsp.eco.0005:
+    label: संवृद्धि एवं विकास
+    status: machine
+    method: draft
+    source: Growth & Development
+  gsp.eco.0006:
+    label: मुद्रास्फीति
+    aliases:
+    - महँगाई
+    status: machine
+    method: draft
+    source: Inflation
+  gsp.eco.0007:
+    label: गरीबी एवं असमानता
+    status: machine
+    method: draft
+    source: Poverty & Inequality
+  gsp.eco.0008:
+    label: बेरोज़गारी एवं श्रम
+    status: machine
+    method: draft
+    source: Unemployment & Labour
+  gsp.eco.0009:
+    label: नियोजन एवं विकास रणनीति
+    status: machine
+    method: draft
+    source: Planning & Development Strategy
+  gsp.eco.0010:
+    label: पंचवर्षीय योजनाएँ
+    status: machine
+    method: draft
+    source: Five-Year Plans
+  gsp.eco.0011:
+    label: पहली से सातवीं योजना (1951–1990)
+    status: machine
+    method: draft
+    source: First to Seventh Plans (1951–1990)
+  gsp.eco.0012:
+    label: आठवीं से बारहवीं योजना (1992–2017)
+    status: machine
+    method: draft
+    source: Eighth to Twelfth Plans (1992–2017)
+  gsp.eco.0013:
+    label: नीति आयोग एवं योजनोत्तर काल
+    status: machine
+    method: draft
+    source: NITI Aayog & Post-Plan Era
+  gsp.eco.0014:
+    label: 1991 के आर्थिक सुधार (एलपीजी)
+    aliases:
+    - उदारीकरण, निजीकरण, वैश्वीकरण
+    status: machine
+    method: draft
+    source: 1991 Economic Reforms (LPG)
+  gsp.eco.0015:
+    label: समावेशी संवृद्धि एवं संसाधन जुटाना
+    status: machine
+    method: draft
+    source: Inclusive Growth & Mobilisation of Resources
+  gsp.eco.0016:
+    label: क्षेत्रीय विषमताएँ एवं विशेष आर्थिक क्षेत्र
+    status: machine
+    method: draft
+    source: Regional Disparities & SEZs
+  gsp.eco.0017:
+    label: विकेंद्रीकृत नियोजन
+    status: machine
+    method: draft
+    source: Decentralised Planning
+  gsp.eco.0018:
+    label: मुद्रा, बैंकिंग एवं वित्तीय बाज़ार
+    status: machine
+    method: draft
+    source: Money, Banking & Financial Markets
+  gsp.eco.0019:
+    label: मुद्रा एवं मुद्रा आपूर्ति
+    status: machine
+    method: draft
+    source: Money & Money Supply
+  gsp.eco.0020:
+    label: भारतीय रिज़र्व बैंक एवं मौद्रिक नीति
+    aliases:
+    - आरबीआई
+    status: machine
+    method: draft
+    source: RBI & Monetary Policy
+  gsp.eco.0021:
+    label: बैंकिंग प्रणाली
+    status: machine
+    method: draft
+    source: Banking System
+  gsp.eco.0022:
+    label: गैर-निष्पादित परिसंपत्तियाँ एवं दिवाला
+    aliases:
+    - एनपीए
+    status: machine
+    method: draft
+    source: NPAs & Insolvency
+  gsp.eco.0023:
+    label: वित्तीय समावेशन
+    status: machine
+    method: draft
+    source: Financial Inclusion
+  gsp.eco.0024:
+    label: पूँजी बाज़ार एवं एनबीएफसी
+    status: machine
+    method: draft
+    source: Capital Markets & NBFCs
+  gsp.eco.0025:
+    label: बीमा एवं पेंशन
+    status: machine
+    method: draft
+    source: Insurance & Pensions
+  gsp.eco.0026:
+    label: डिजिटल भुगतान एवं फिनटेक
+    status: machine
+    method: draft
+    source: Digital Payments & Fintech
+  gsp.eco.0027:
+    label: लोक वित्त एवं राजकोषीय नीति
+    status: machine
+    method: draft
+    source: Public Finance & Fiscal Policy
+  gsp.eco.0028:
+    label: 'केंद्रीय बजट: प्राप्तियाँ एवं व्यय'
+    status: machine
+    method: draft
+    source: 'Union Budget: Receipts & Expenditure'
+  gsp.eco.0029:
+    label: घाटा एवं एफआरबीएम
+    status: machine
+    method: draft
+    source: Deficits & FRBM
+  gsp.eco.0030:
+    label: कराधान
+    status: machine
+    method: draft
+    source: Taxation
+  gsp.eco.0031:
+    label: प्रत्यक्ष कर
+    status: machine
+    method: draft
+    source: Direct Taxes
+  gsp.eco.0032:
+    label: जीएसटी एवं अप्रत्यक्ष कर
+    aliases:
+    - वस्तु एवं सेवा कर
+    status: machine
+    method: draft
+    source: GST & Indirect Taxes
+  gsp.eco.0033:
+    label: लोक ऋण एवं राजकोषीय संघवाद
+    status: machine
+    method: draft
+    source: Public Debt & Fiscal Federalism
+  gsp.eco.0034:
+    label: सब्सिडी
+    aliases:
+    - आर्थिक सहायता
+    status: machine
+    method: draft
+    source: Subsidies
+  gsp.eco.0035:
+    label: कृषि एवं खाद्य प्रबंधन
+    status: machine
+    method: draft
+    source: Agriculture & Food Management
+  gsp.eco.0036:
+    label: भारतीय अर्थव्यवस्था में कृषि
+    status: machine
+    method: draft
+    source: Agriculture in the Indian Economy
+  gsp.eco.0037:
+    label: भूमि सुधार एवं कृषि संबंध
+    status: machine
+    method: draft
+    source: Land Reforms & Agrarian Relations
+  gsp.eco.0038:
+    label: हरित क्रांति एवं कृषि प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Green Revolution & Farm Technology
+  gsp.eco.0039:
+    label: सिंचाई एवं शुष्क भूमि कृषि
+    status: machine
+    method: draft
+    source: Irrigation & Dryland Farming
+  gsp.eco.0040:
+    label: कृषि आगत, ऋण एवं बीमा
+    status: machine
+    method: draft
+    source: Farm Inputs, Credit & Insurance
+  gsp.eco.0041:
+    label: कृषि मूल्य निर्धारण एवं विपणन
+    aliases:
+    - न्यूनतम समर्थन मूल्य
+    status: machine
+    method: draft
+    source: Agricultural Pricing & Marketing
+  gsp.eco.0042:
+    label: खाद्य सुरक्षा एवं सार्वजनिक वितरण प्रणाली
+    status: machine
+    method: draft
+    source: Food Security & PDS
+  gsp.eco.0043:
+    label: 'संबद्ध क्षेत्र: पशुधन, डेयरी एवं मत्स्य पालन'
+    status: machine
+    method: draft
+    source: 'Allied Sectors: Livestock, Dairy & Fisheries'
+  gsp.eco.0044:
+    label: खाद्य प्रसंस्करण एवं आपूर्ति शृंखला
+    status: machine
+    method: draft
+    source: Food Processing & Supply Chain
+  gsp.eco.0045:
+    label: उद्योग एवं सेवाएँ
+    status: machine
+    method: draft
+    source: Industry & Services
+  gsp.eco.0046:
+    label: औद्योगिक नीति
+    status: machine
+    method: draft
+    source: Industrial Policy
+  gsp.eco.0047:
+    label: विनिर्माण एवं मेक इन इंडिया
+    status: machine
+    method: draft
+    source: Manufacturing & Make in India
+  gsp.eco.0048:
+    label: सूक्ष्म, लघु एवं मध्यम उद्यम
+    aliases:
+    - एमएसएमई
+    status: machine
+    method: draft
+    source: MSMEs
+  gsp.eco.0049:
+    label: सार्वजनिक क्षेत्र एवं विनिवेश
+    status: machine
+    method: draft
+    source: Public Sector & Disinvestment
+  gsp.eco.0050:
+    label: सेवा क्षेत्र
+    status: machine
+    method: draft
+    source: Services Sector
+  gsp.eco.0051:
+    label: व्यावसायिक परिवेश एवं स्टार्टअप
+    status: machine
+    method: draft
+    source: Business Environment & Startups
+  gsp.eco.0052:
+    label: अवसंरचना एवं निवेश मॉडल
+    status: machine
+    method: draft
+    source: Infrastructure & Investment Models
+  gsp.eco.0053:
+    label: परिवहन एवं लॉजिस्टिक्स
+    status: machine
+    method: draft
+    source: Transport & Logistics
+  gsp.eco.0054:
+    label: ऊर्जा एवं विद्युत क्षेत्र
+    status: machine
+    method: draft
+    source: Energy & Power Sector
+  gsp.eco.0055:
+    label: शहरी एवं डिजिटल अवसंरचना
+    status: machine
+    method: draft
+    source: Urban & Digital Infrastructure
+  gsp.eco.0056:
+    label: निवेश मॉडल एवं अवसंरचना वित्त
+    status: machine
+    method: draft
+    source: Investment Models & Infrastructure Finance
+  gsp.eco.0057:
+    label: बाह्य क्षेत्र
+    status: machine
+    method: draft
+    source: External Sector
+  gsp.eco.0058:
+    label: भुगतान संतुलन
+    status: machine
+    method: draft
+    source: Balance of Payments
+  gsp.eco.0059:
+    label: विनिमय दर एवं विदेशी मुद्रा भंडार
+    status: machine
+    method: draft
+    source: Exchange Rate & Forex Reserves
+  gsp.eco.0060:
+    label: विदेश व्यापार एवं व्यापार नीति
+    status: machine
+    method: draft
+    source: Foreign Trade & Trade Policy
+  gsp.eco.0061:
+    label: विदेशी निवेश
+    status: machine
+    method: draft
+    source: Foreign Investment
+  gsp.eco.0062:
+    label: व्यापार समझौते
+    status: machine
+    method: draft
+    source: Trade Agreements
+  gsp.eco.0063:
+    label: अंतरराष्ट्रीय आर्थिक संगठन
+    status: machine
+    method: draft
+    source: International Economic Organisations
+  gsp.eco.0064:
+    label: आईएमएफ एवं विश्व बैंक समूह
+    status: machine
+    method: draft
+    source: IMF & World Bank Group
+  gsp.eco.0065:
+    label: विश्व व्यापार संगठन एवं व्यापार वार्ताएँ
+    aliases:
+    - डब्ल्यूटीओ
+    status: machine
+    method: draft
+    source: WTO & Trade Negotiations
+  gsp.eco.0066:
+    label: विकास बैंक एवं आर्थिक समूह
+    status: machine
+    method: draft
+    source: Development Banks & Economic Groupings
+  gsp.eco.0067:
+    label: आर्थिक रिपोर्ट एवं सूचकांक
+    status: machine
+    method: draft
+    source: Economic Reports & Indices
+  gsp.eco.0068:
+    label: ग्रामीण विकास
+    status: machine
+    method: draft
+    source: Rural Development
+  gsp.eco.0069:
+    label: ग्रामीण विकास के दृष्टिकोण
+    status: machine
+    method: draft
+    source: Approaches to Rural Development
+  gsp.eco.0070:
+    label: गरीबी उन्मूलन एवं रोज़गार कार्यक्रम
+    status: machine
+    method: draft
+    source: Poverty Alleviation & Employment Programmes
+  gsp.eco.0071:
+    label: ग्रामीण अवसंरचना
+    status: machine
+    method: draft
+    source: Rural Infrastructure
+  gsp.eco.0072:
+    label: ग्रामीण वित्त, स्वयं सहायता समूह एवं सूक्ष्म वित्त
+    status: machine
+    method: draft
+    source: Rural Finance, SHGs & Microfinance
+  gsp.eco.0073:
+    label: साझा संपत्ति संसाधन
+    status: machine
+    method: draft
+    source: Common Property Resources
+  gsp.eco.0087:
+    label: खनन एवं खनिज नीति
+    status: machine
+    method: draft
+    source: Mining & Mineral Policy
+  gsp.eco.0088:
+    label: उपभोक्ता संरक्षण
+    status: machine
+    method: draft
+    source: Consumer Protection
+  gsp.eco.0089:
+    label: 'राजकोषीय नीति: उद्देश्य एवं साधन'
+    status: machine
+    method: draft
+    source: 'Fiscal Policy: Objectives & Instruments'
+  gsp.eco.0090:
+    label: प्रबंधन के सिद्धांत और व्यावसायिक रणनीति
+    status: machine
+    method: draft
+    source: Principles of Management & Business Strategy
+  gsp.env.0001:
+    label: पर्यावरण एवं पारिस्थितिकी
+    status: machine
+    method: draft
+    source: Environment & Ecology
+  gsp.env.0002:
+    label: पारिस्थितिकी
+    status: machine
+    method: draft
+    source: Ecology
+  gsp.env.0003:
+    label: पारितंत्र की संरचना एवं ऊर्जा प्रवाह
+    status: machine
+    method: draft
+    source: Ecosystem Structure & Energy Flow
+  gsp.env.0004:
+    label: जैव-भू-रासायनिक चक्र
+    status: machine
+    method: draft
+    source: Biogeochemical Cycles
+  gsp.env.0005:
+    label: पारिस्थितिक अनुक्रमण एवं अंतःक्रियाएँ
+    status: machine
+    method: draft
+    source: Ecological Succession & Interactions
+  gsp.env.0006:
+    label: पारितंत्र के प्रकार
+    status: machine
+    method: draft
+    source: Ecosystem Types
+  gsp.env.0007:
+    label: जैव विविधता एवं संरक्षण
+    status: machine
+    method: draft
+    source: Biodiversity & Conservation
+  gsp.env.0008:
+    label: जैव विविधता की अवधारणाएँ
+    status: machine
+    method: draft
+    source: Biodiversity Concepts
+  gsp.env.0009:
+    label: स्व-स्थाने संरक्षण
+    aliases:
+    - इन-सीटू संरक्षण
+    status: machine
+    method: draft
+    source: In-Situ Conservation
+  gsp.env.0010:
+    label: बाह्य-स्थाने संरक्षण
+    aliases:
+    - एक्स-सीटू संरक्षण
+    status: machine
+    method: draft
+    source: Ex-Situ Conservation
+  gsp.env.0011:
+    label: संकटग्रस्त प्रजातियाँ एवं आईयूसीएन रेड लिस्ट
+    status: machine
+    method: draft
+    source: Threatened Species & IUCN Red List
+  gsp.env.0012:
+    label: वन्यजीव संरक्षण परियोजनाएँ
+    status: machine
+    method: draft
+    source: Wildlife Conservation Projects
+  gsp.env.0013:
+    label: आक्रामक प्रजातियाँ
+    status: machine
+    method: draft
+    source: Invasive Species
+  gsp.env.0014:
+    label: प्रदूषण एवं अपशिष्ट
+    status: machine
+    method: draft
+    source: Pollution & Waste
+  gsp.env.0015:
+    label: वायु प्रदूषण
+    status: machine
+    method: draft
+    source: Air Pollution
+  gsp.env.0016:
+    label: जल प्रदूषण
+    status: machine
+    method: draft
+    source: Water Pollution
+  gsp.env.0017:
+    label: भूमि निम्नीकरण एवं मरुस्थलीकरण
+    status: machine
+    method: draft
+    source: Land Degradation & Desertification
+  gsp.env.0018:
+    label: अपशिष्ट प्रबंधन
+    status: machine
+    method: draft
+    source: Waste Management
+  gsp.env.0019:
+    label: उपचार एवं स्वच्छ प्रौद्योगिकियाँ
+    status: machine
+    method: draft
+    source: Remediation & Clean Technologies
+  gsp.env.0020:
+    label: जलवायु परिवर्तन
+    status: machine
+    method: draft
+    source: Climate Change
+  gsp.env.0021:
+    label: जलवायु परिवर्तन का विज्ञान
+    status: machine
+    method: draft
+    source: Climate Change Science
+  gsp.env.0022:
+    label: ओज़ोन क्षरण
+    status: machine
+    method: draft
+    source: Ozone Depletion
+  gsp.env.0023:
+    label: यूएनएफसीसीसी, क्योटो एवं पेरिस
+    status: machine
+    method: draft
+    source: UNFCCC, Kyoto & Paris
+  gsp.env.0024:
+    label: कार्बन बाज़ार एवं जलवायु वित्त
+    status: machine
+    method: draft
+    source: Carbon Markets & Climate Finance
+  gsp.env.0025:
+    label: भारत की जलवायु कार्रवाई
+    status: machine
+    method: draft
+    source: India's Climate Action
+  gsp.env.0026:
+    label: पर्यावरण कानून, संस्थाएँ एवं अभिसमय
+    status: machine
+    method: draft
+    source: Environmental Laws, Institutions & Conventions
+  gsp.env.0027:
+    label: पर्यावरण अधिनियम
+    status: machine
+    method: draft
+    source: Environmental Acts
+  gsp.env.0028:
+    label: पर्यावरण प्रभाव आकलन एवं स्वीकृतियाँ
+    status: machine
+    method: draft
+    source: EIA & Clearances
+  gsp.env.0029:
+    label: पर्यावरण निकाय
+    status: machine
+    method: draft
+    source: Environmental Bodies
+  gsp.env.0030:
+    label: अंतरराष्ट्रीय पर्यावरण अभिसमय
+    status: machine
+    method: draft
+    source: International Environmental Conventions
+  gsp.env.0031:
+    label: आपदा प्रबंधन
+    status: machine
+    method: draft
+    source: Disaster Management
+  gsp.env.0032:
+    label: भारत में खतरे एवं सुभेद्यता
+    status: machine
+    method: draft
+    source: Hazards & Vulnerability of India
+  gsp.env.0033:
+    label: भारत का आपदा प्रबंधन ढाँचा
+    status: machine
+    method: draft
+    source: Disaster Management Framework of India
+  gsp.env.0034:
+    label: वैश्विक आपदा जोखिम न्यूनीकरण ढाँचे
+    status: machine
+    method: draft
+    source: Global DRR Frameworks
+  gsp.env.0035:
+    label: पूर्व चेतावनी एवं आपदा कोष
+    status: machine
+    method: draft
+    source: Early Warning & Disaster Funds
+  gsp.env.0036:
+    label: औद्योगिक एवं मानवजनित आपदाएँ
+    status: machine
+    method: draft
+    source: Industrial & Man-Made Disasters
+  gsp.env.0042:
+    label: चक्रीय अर्थव्यवस्था एवं संसाधन दक्षता
+    status: machine
+    method: draft
+    source: Circular Economy & Resource Efficiency
+  gsp.env.0043:
+    label: विषैले रसायन एवं स्थायी प्रदूषक
+    status: machine
+    method: draft
+    source: Toxic Chemicals & Persistent Pollutants
+  gsp.env.0044:
+    label: भू-अभियांत्रिकी एवं कार्बन निष्कासन
+    status: machine
+    method: draft
+    source: Geoengineering & Carbon Removal
+  gsp.env.0045:
+    label: विदेशों की जलवायु एवं पर्यावरण नीतियाँ
+    status: machine
+    method: draft
+    source: Climate & Environment Policies Abroad
+  gsp.env.0046:
+    label: वनीकरण एवं वन पुनर्स्थापन
+    status: machine
+    method: draft
+    source: Afforestation & Forest Restoration
+  gsp.env.0047:
+    label: कॉर्पोरेट पर्यावरणीय उत्तरदायित्व एवं ईएसजी
+    status: machine
+    method: draft
+    source: Corporate Environmental Responsibility & ESG
+  gsp.geo.0001:
+    label: भूगोल
+    status: machine
+    method: draft
+    source: Geography
+  gsp.geo.0002:
+    label: पृथ्वी एवं भू-आकृति विज्ञान
+    status: machine
+    method: draft
+    source: Earth & Geomorphology
+  gsp.geo.0003:
+    label: सौरमंडल में पृथ्वी
+    status: machine
+    method: draft
+    source: Earth in the Solar System
+  gsp.geo.0004:
+    label: अक्षांश, देशांतर एवं समय
+    status: machine
+    method: draft
+    source: Latitudes, Longitudes & Time
+  gsp.geo.0005:
+    label: पृथ्वी की आंतरिक संरचना
+    status: machine
+    method: draft
+    source: Interior of the Earth
+  gsp.geo.0006:
+    label: महाद्वीपीय विस्थापन एवं प्लेट विवर्तनिकी
+    status: machine
+    method: draft
+    source: Continental Drift & Plate Tectonics
+  gsp.geo.0007:
+    label: चट्टानें एवं खनिज
+    status: machine
+    method: draft
+    source: Rocks & Minerals
+  gsp.geo.0008:
+    label: भूकंप एवं सुनामी
+    status: machine
+    method: draft
+    source: Earthquakes & Tsunamis
+  gsp.geo.0009:
+    label: ज्वालामुखी
+    status: machine
+    method: draft
+    source: Volcanoes
+  gsp.geo.0010:
+    label: स्थलरूप एवं भू-आकृतिक प्रक्रियाएँ
+    status: machine
+    method: draft
+    source: Landforms & Geomorphic Processes
+  gsp.geo.0011:
+    label: नदी-निर्मित स्थलरूप
+    status: machine
+    method: draft
+    source: Fluvial Landforms
+  gsp.geo.0012:
+    label: हिमनद-निर्मित स्थलरूप
+    status: machine
+    method: draft
+    source: Glacial Landforms
+  gsp.geo.0013:
+    label: मरुस्थलीय (पवन-निर्मित) स्थलरूप
+    status: machine
+    method: draft
+    source: Desert (Aeolian) Landforms
+  gsp.geo.0014:
+    label: तटीय स्थलरूप
+    status: machine
+    method: draft
+    source: Coastal Landforms
+  gsp.geo.0015:
+    label: कार्स्ट स्थलरूप
+    status: machine
+    method: draft
+    source: Karst Landforms
+  gsp.geo.0016:
+    label: जलवायु विज्ञान
+    status: machine
+    method: draft
+    source: Climatology
+  gsp.geo.0017:
+    label: वायुमंडल की संरचना एवं संघटन
+    status: machine
+    method: draft
+    source: Structure & Composition of the Atmosphere
+  gsp.geo.0018:
+    label: सूर्यातप एवं ऊष्मा बजट
+    status: machine
+    method: draft
+    source: Insolation & Heat Budget
+  gsp.geo.0019:
+    label: वायुदाब पेटियाँ एवं पवनें
+    status: machine
+    method: draft
+    source: Pressure Belts & Winds
+  gsp.geo.0020:
+    label: वायुराशियाँ, वाताग्र एवं चक्रवात
+    status: machine
+    method: draft
+    source: Air Masses, Fronts & Cyclones
+  gsp.geo.0021:
+    label: आर्द्रता, बादल एवं वर्षण
+    status: machine
+    method: draft
+    source: Humidity, Clouds & Precipitation
+  gsp.geo.0022:
+    label: विश्व के जलवायु प्रदेश
+    status: machine
+    method: draft
+    source: Climatic Regions of the World
+  gsp.geo.0023:
+    label: अल नीनो, ला नीना एवं महासागर-वायुमंडल संबंध
+    status: machine
+    method: draft
+    source: El Niño, La Niña & Ocean-Atmosphere Links
+  gsp.geo.0024:
+    label: समुद्र विज्ञान
+    status: machine
+    method: draft
+    source: Oceanography
+  gsp.geo.0025:
+    label: महासागरीय तल का उच्चावच
+    status: machine
+    method: draft
+    source: Ocean Floor Relief
+  gsp.geo.0026:
+    label: महासागरीय तापमान एवं लवणता
+    status: machine
+    method: draft
+    source: Ocean Temperature & Salinity
+  gsp.geo.0027:
+    label: महासागरीय धाराएँ
+    status: machine
+    method: draft
+    source: Ocean Currents
+  gsp.geo.0028:
+    label: ज्वार-भाटा एवं तरंगें
+    status: machine
+    method: draft
+    source: Tides & Waves
+  gsp.geo.0029:
+    label: प्रवाल भित्तियाँ एवं समुद्री संसाधन
+    status: machine
+    method: draft
+    source: Coral Reefs & Marine Resources
+  gsp.geo.0030:
+    label: मृदा एवं जैव भूगोल
+    status: machine
+    method: draft
+    source: Soils & Biogeography
+  gsp.geo.0031:
+    label: मृदा निर्माण एवं विश्व की मृदाएँ
+    status: machine
+    method: draft
+    source: Soil Formation & World Soils
+  gsp.geo.0032:
+    label: विश्व के बायोम एवं प्राकृतिक वनस्पति
+    status: machine
+    method: draft
+    source: Biomes & Natural Vegetation of the World
+  gsp.geo.0033:
+    label: मानव भूगोल
+    status: machine
+    method: draft
+    source: Human Geography
+  gsp.geo.0034:
+    label: जनसंख्या एवं जनांकिकी
+    status: machine
+    method: draft
+    source: Population & Demography
+  gsp.geo.0035:
+    label: प्रवास
+    status: machine
+    method: draft
+    source: Migration
+  gsp.geo.0036:
+    label: बस्तियाँ एवं नगरीकरण
+    status: machine
+    method: draft
+    source: Settlements & Urbanisation
+  gsp.geo.0037:
+    label: विश्व की जनजातियाँ एवं लोग
+    status: machine
+    method: draft
+    source: Tribes & Peoples of the World
+  gsp.geo.0038:
+    label: आर्थिक भूगोल
+    status: machine
+    method: draft
+    source: Economic Geography
+  gsp.geo.0039:
+    label: कृषि के प्रकार
+    status: machine
+    method: draft
+    source: Types of Agriculture
+  gsp.geo.0040:
+    label: विश्व के खनिज एवं ऊर्जा संसाधन
+    status: machine
+    method: draft
+    source: World Mineral & Energy Resources
+  gsp.geo.0041:
+    label: उद्योगों की अवस्थिति
+    status: machine
+    method: draft
+    source: Location of Industries
+  gsp.geo.0042:
+    label: परिवहन एवं व्यापार
+    status: machine
+    method: draft
+    source: Transport & Trade
+  gsp.geo.0043:
+    label: भारत का भूगोल
+    status: machine
+    method: draft
+    source: Geography of India
+  gsp.geo.0044:
+    label: भारत की अवस्थिति एवं विस्तार
+    status: machine
+    method: draft
+    source: Location & Extent of India
+  gsp.geo.0045:
+    label: भारत का भौतिक स्वरूप
+    status: machine
+    method: draft
+    source: Physiography of India
+  gsp.geo.0046:
+    label: हिमालय
+    status: machine
+    method: draft
+    source: The Himalayas
+  gsp.geo.0047:
+    label: उत्तरी मैदान
+    status: machine
+    method: draft
+    source: Northern Plains
+  gsp.geo.0048:
+    label: प्रायद्वीपीय पठार
+    status: machine
+    method: draft
+    source: Peninsular Plateau
+  gsp.geo.0049:
+    label: थार मरुस्थल
+    status: machine
+    method: draft
+    source: Thar Desert
+  gsp.geo.0050:
+    label: तटीय मैदान एवं द्वीप
+    status: machine
+    method: draft
+    source: Coastal Plains & Islands
+  gsp.geo.0051:
+    label: भारत का अपवाह तंत्र
+    status: machine
+    method: draft
+    source: Drainage System of India
+  gsp.geo.0052:
+    label: हिमालयी अपवाह
+    status: machine
+    method: draft
+    source: Himalayan Drainage
+  gsp.geo.0053:
+    label: प्रायद्वीपीय अपवाह
+    status: machine
+    method: draft
+    source: Peninsular Drainage
+  gsp.geo.0054:
+    label: नदी जोड़ो परियोजना एवं जल विवाद
+    status: machine
+    method: draft
+    source: River Interlinking & Water Disputes
+  gsp.geo.0055:
+    label: भारत की जलवायु एवं मानसून
+    status: machine
+    method: draft
+    source: Indian Climate & Monsoon
+  gsp.geo.0056:
+    label: भारत की मृदाएँ
+    status: machine
+    method: draft
+    source: Soils of India
+  gsp.geo.0057:
+    label: भारत की प्राकृतिक वनस्पति
+    status: machine
+    method: draft
+    source: Natural Vegetation of India
+  gsp.geo.0058:
+    label: भारत में कृषि
+    status: machine
+    method: draft
+    source: Agriculture in India
+  gsp.geo.0059:
+    label: फसलें एवं फसल ऋतुएँ
+    status: machine
+    method: draft
+    source: Crops & Cropping Seasons
+  gsp.geo.0060:
+    label: भारत में सिंचाई
+    status: machine
+    method: draft
+    source: Irrigation in India
+  gsp.geo.0061:
+    label: भारत के खनिज संसाधन
+    status: machine
+    method: draft
+    source: Mineral Resources of India
+  gsp.geo.0062:
+    label: भारत के ऊर्जा संसाधन
+    status: machine
+    method: draft
+    source: Energy Resources of India
+  gsp.geo.0063:
+    label: भारत के उद्योग
+    status: machine
+    method: draft
+    source: Industries of India
+  gsp.geo.0064:
+    label: भारत में परिवहन
+    status: machine
+    method: draft
+    source: Transport in India
+  gsp.geo.0065:
+    label: भारत की जनसंख्या एवं नगरीकरण
+    status: machine
+    method: draft
+    source: Population & Urbanisation of India
+  gsp.geo.0066:
+    label: भारत में प्रादेशिक नियोजन
+    status: machine
+    method: draft
+    source: Regional Planning in India
+  gsp.geo.0067:
+    label: विश्व का प्रादेशिक भूगोल
+    status: machine
+    method: draft
+    source: World Regional Geography
+  gsp.geo.0068:
+    label: एशिया
+    status: machine
+    method: draft
+    source: Asia
+  gsp.geo.0069:
+    label: अफ्रीका
+    status: machine
+    method: draft
+    source: Africa
+  gsp.geo.0070:
+    label: यूरोप
+    status: machine
+    method: draft
+    source: Europe
+  gsp.geo.0071:
+    label: उत्तरी अमेरिका
+    status: machine
+    method: draft
+    source: North America
+  gsp.geo.0072:
+    label: दक्षिणी अमेरिका
+    status: machine
+    method: draft
+    source: South America
+  gsp.geo.0073:
+    label: ऑस्ट्रेलिया एवं ओशिनिया
+    status: machine
+    method: draft
+    source: Australia & Oceania
+  gsp.geo.0074:
+    label: ध्रुवीय प्रदेश
+    status: machine
+    method: draft
+    source: Polar Regions
+  gsp.geo.0084:
+    label: जल चक्र एवं विश्व का जल
+    status: machine
+    method: draft
+    source: Hydrological Cycle & World Water
+  gsp.geo.0085:
+    label: भूजल एवं भारत के जल संसाधन
+    status: machine
+    method: draft
+    source: Groundwater & Water Resources of India
+  gsp.geo.0086:
+    label: मानचित्र, मापनी और समोच्च रेखाएँ
+    status: machine
+    method: draft
+    source: Maps, Scales & Contours
+  gsp.gkn.0001:
+    label: सामान्य ज्ञान
+    status: machine
+    method: draft
+    source: General Knowledge
+  gsp.gkn.0002:
+    label: खेल
+    status: machine
+    method: draft
+    source: Sports
+  gsp.gkn.0003:
+    label: ओलंपिक एवं पैरालंपिक खेल
+    status: machine
+    method: draft
+    source: Olympic & Paralympic Games
+  gsp.gkn.0004:
+    label: एशियाई, राष्ट्रमंडल एवं अन्य खेल
+    status: machine
+    method: draft
+    source: Asian, Commonwealth & Other Games
+  gsp.gkn.0005:
+    label: क्रिकेट
+    status: machine
+    method: draft
+    source: Cricket
+  gsp.gkn.0006:
+    label: हॉकी, फुटबॉल एवं टीम खेल
+    status: machine
+    method: draft
+    source: Hockey, Football & Team Sports
+  gsp.gkn.0007:
+    label: शतरंज, टेनिस, बैडमिंटन एवं व्यक्तिगत खेल
+    status: machine
+    method: draft
+    source: Chess, Tennis, Badminton & Individual Sports
+  gsp.gkn.0008:
+    label: ट्रॉफियाँ, शब्दावली एवं खेल स्थल
+    status: machine
+    method: draft
+    source: Trophies, Terms & Venues
+  gsp.gkn.0009:
+    label: भारत में खेल प्रशासन
+    status: machine
+    method: draft
+    source: Sports Administration in India
+  gsp.gkn.0010:
+    label: पुरस्कार एवं सम्मान
+    status: machine
+    method: draft
+    source: Awards & Honours
+  gsp.gkn.0011:
+    label: राष्ट्रीय नागरिक पुरस्कार
+    status: machine
+    method: draft
+    source: National Civilian Awards
+  gsp.gkn.0012:
+    label: वीरता पुरस्कार
+    status: machine
+    method: draft
+    source: Gallantry Awards
+  gsp.gkn.0013:
+    label: खेल पुरस्कार
+    status: machine
+    method: draft
+    source: Sports Awards
+  gsp.gkn.0014:
+    label: फिल्म, मीडिया एवं अन्य राष्ट्रीय पुरस्कार
+    status: machine
+    method: draft
+    source: Film, Media & Other National Awards
+  gsp.gkn.0015:
+    label: अंतरराष्ट्रीय पुरस्कार
+    status: machine
+    method: draft
+    source: International Awards
+  gsp.gkn.0016:
+    label: पुस्तकें एवं लेखक
+    status: machine
+    method: draft
+    source: Books & Authors
+  gsp.gkn.0017:
+    label: भारतीय पुस्तकें एवं लेखक
+    status: machine
+    method: draft
+    source: Indian Books & Authors
+  gsp.gkn.0018:
+    label: विश्व की पुस्तकें एवं लेखक
+    status: machine
+    method: draft
+    source: World Books & Authors
+  gsp.gkn.0019:
+    label: आत्मकथाएँ एवं जीवनियाँ
+    status: machine
+    method: draft
+    source: Autobiographies & Biographies
+  gsp.gkn.0020:
+    label: महत्त्वपूर्ण दिवस
+    status: machine
+    method: draft
+    source: Important Days
+  gsp.gkn.0021:
+    label: भारत के राष्ट्रीय दिवस
+    status: machine
+    method: draft
+    source: National Days of India
+  gsp.gkn.0022:
+    label: अंतरराष्ट्रीय दिवस
+    status: machine
+    method: draft
+    source: International Days
+  gsp.gkn.0023:
+    label: प्रथम, सर्वाधिक एवं उपनाम
+    status: machine
+    method: draft
+    source: Firsts, Superlatives & Nicknames
+  gsp.gkn.0024:
+    label: भारत में प्रथम
+    status: machine
+    method: draft
+    source: Firsts in India
+  gsp.gkn.0025:
+    label: सबसे बड़े, सबसे लंबे एवं सबसे ऊँचे
+    status: machine
+    method: draft
+    source: Largest, Longest & Highest
+  gsp.gkn.0026:
+    label: स्थानों एवं व्यक्तियों के उपनाम
+    status: machine
+    method: draft
+    source: Nicknames of Places & People
+  gsp.gkn.0027:
+    label: संगठन, मुख्यालय एवं आदर्श वाक्य
+    status: machine
+    method: draft
+    source: Organisations, Headquarters & Mottos
+  gsp.gkn.0028:
+    label: अंतरराष्ट्रीय संगठनों के मुख्यालय
+    status: machine
+    method: draft
+    source: Headquarters of International Organisations
+  gsp.gkn.0029:
+    label: भारतीय संस्थाओं के आदर्श वाक्य
+    status: machine
+    method: draft
+    source: Mottos of Indian Institutions
+  gsp.gkn.0030:
+    label: देश, राजधानियाँ एवं मुद्राएँ
+    status: machine
+    method: draft
+    source: Countries, Capitals & Currencies
+  gsp.his.0001:
+    label: इतिहास
+    status: machine
+    method: draft
+    source: History
+  gsp.his.0002:
+    label: प्राचीन भारत
+    status: machine
+    method: draft
+    source: Ancient India
+  gsp.his.0003:
+    label: प्राचीन इतिहास के स्रोत
+    status: machine
+    method: draft
+    source: Sources of Ancient History
+  gsp.his.0004:
+    label: पुरातात्त्विक स्रोत
+    status: machine
+    method: draft
+    source: Archaeological Sources
+  gsp.his.0005:
+    label: साहित्यिक स्रोत
+    status: machine
+    method: draft
+    source: Literary Sources
+  gsp.his.0006:
+    label: विदेशी विवरण
+    status: machine
+    method: draft
+    source: Foreign Accounts
+  gsp.his.0007:
+    label: प्रागैतिहासिक भारत
+    status: machine
+    method: draft
+    source: Prehistoric India
+  gsp.his.0008:
+    label: पुरापाषाण काल
+    status: machine
+    method: draft
+    source: Palaeolithic Age
+  gsp.his.0009:
+    label: मध्यपाषाण काल
+    status: machine
+    method: draft
+    source: Mesolithic Age
+  gsp.his.0010:
+    label: नवपाषाण काल
+    status: machine
+    method: draft
+    source: Neolithic Age
+  gsp.his.0011:
+    label: ताम्रपाषाण संस्कृतियाँ
+    status: machine
+    method: draft
+    source: Chalcolithic Cultures
+  gsp.his.0012:
+    label: सिंधु घाटी सभ्यता
+    aliases:
+    - हड़प्पा सभ्यता
+    status: machine
+    method: draft
+    source: Indus Valley Civilisation
+  gsp.his.0013:
+    label: विस्तार एवं कालक्रम
+    status: machine
+    method: draft
+    source: Extent & Chronology
+  gsp.his.0014:
+    label: प्रमुख हड़प्पा स्थल एवं खोजें
+    status: machine
+    method: draft
+    source: Major Harappan Sites & Findings
+  gsp.his.0015:
+    label: नगर नियोजन
+    status: machine
+    method: draft
+    source: Town Planning
+  gsp.his.0016:
+    label: हड़प्पा अर्थव्यवस्था, व्यापार एवं शिल्प
+    status: machine
+    method: draft
+    source: Harappan Economy, Trade & Crafts
+  gsp.his.0017:
+    label: हड़प्पा समाज, धर्म एवं लिपि
+    status: machine
+    method: draft
+    source: Harappan Society, Religion & Script
+  gsp.his.0018:
+    label: हड़प्पा सभ्यता का पतन
+    status: machine
+    method: draft
+    source: Decline of the Harappan Civilisation
+  gsp.his.0019:
+    label: महापाषाण संस्कृतियाँ
+    status: machine
+    method: draft
+    source: Megalithic Cultures
+  gsp.his.0020:
+    label: वैदिक काल
+    status: machine
+    method: draft
+    source: Vedic Age
+  gsp.his.0021:
+    label: प्रारंभिक वैदिक (ऋग्वैदिक) काल
+    status: machine
+    method: draft
+    source: Early Vedic (Rigvedic) Period
+  gsp.his.0022:
+    label: उत्तर वैदिक काल
+    status: machine
+    method: draft
+    source: Later Vedic Period
+  gsp.his.0023:
+    label: वैदिक साहित्य
+    status: machine
+    method: draft
+    source: Vedic Literature
+  gsp.his.0024:
+    label: महाजनपद एवं मगध का उदय
+    status: machine
+    method: draft
+    source: Mahajanapadas & Rise of Magadha
+  gsp.his.0025:
+    label: सोलह महाजनपद एवं गणराज्य
+    status: machine
+    method: draft
+    source: Sixteen Mahajanapadas & Republics
+  gsp.his.0026:
+    label: हर्यंक, शिशुनाग एवं नंद वंश
+    status: machine
+    method: draft
+    source: Haryanka, Shishunaga & Nanda Dynasties
+  gsp.his.0027:
+    label: बौद्ध धर्म
+    status: machine
+    method: draft
+    source: Buddhism
+  gsp.his.0028:
+    label: बुद्ध का जीवन
+    status: machine
+    method: draft
+    source: Life of the Buddha
+  gsp.his.0029:
+    label: बुद्ध की शिक्षाएँ
+    status: machine
+    method: draft
+    source: Teachings of the Buddha
+  gsp.his.0030:
+    label: बौद्ध संगीतियाँ
+    status: machine
+    method: draft
+    source: Buddhist Councils
+  gsp.his.0031:
+    label: बौद्ध संप्रदाय
+    status: machine
+    method: draft
+    source: Buddhist Sects
+  gsp.his.0032:
+    label: जैन धर्म
+    status: machine
+    method: draft
+    source: Jainism
+  gsp.his.0033:
+    label: महावीर एवं तीर्थंकर
+    status: machine
+    method: draft
+    source: Mahavira & the Tirthankaras
+  gsp.his.0034:
+    label: जैन सिद्धांत
+    status: machine
+    method: draft
+    source: Jain Doctrines
+  gsp.his.0035:
+    label: जैन संगीतियाँ एवं संप्रदाय
+    status: machine
+    method: draft
+    source: Jain Councils & Sects
+  gsp.his.0036:
+    label: अन्य नास्तिक संप्रदाय
+    status: machine
+    method: draft
+    source: Other Heterodox Sects
+  gsp.his.0037:
+    label: ईरानी एवं मकदूनियाई आक्रमण
+    status: machine
+    method: draft
+    source: Persian & Macedonian Invasions
+  gsp.his.0038:
+    label: मौर्य साम्राज्य
+    status: machine
+    method: draft
+    source: Mauryan Empire
+  gsp.his.0039:
+    label: चंद्रगुप्त मौर्य एवं बिंदुसार
+    status: machine
+    method: draft
+    source: Chandragupta Maurya & Bindusara
+  gsp.his.0040:
+    label: अशोक एवं उसका धम्म
+    status: machine
+    method: draft
+    source: Ashoka & his Dhamma
+  gsp.his.0041:
+    label: अशोक के अभिलेख
+    status: machine
+    method: draft
+    source: Ashokan Edicts & Inscriptions
+  gsp.his.0042:
+    label: मौर्य प्रशासन एवं अर्थव्यवस्था
+    status: machine
+    method: draft
+    source: Mauryan Administration & Economy
+  gsp.his.0043:
+    label: मौर्यों का पतन
+    status: machine
+    method: draft
+    source: Decline of the Mauryas
+  gsp.his.0044:
+    label: मौर्योत्तर काल
+    status: machine
+    method: draft
+    source: Post-Mauryan Period
+  gsp.his.0045:
+    label: शुंग, कण्व एवं खारवेल
+    status: machine
+    method: draft
+    source: Shungas, Kanvas & Kharavela
+  gsp.his.0046:
+    label: सातवाहन
+    status: machine
+    method: draft
+    source: Satavahanas
+  gsp.his.0047:
+    label: हिंद-यवन, शक एवं पार्थियन
+    status: machine
+    method: draft
+    source: Indo-Greeks, Shakas & Parthians
+  gsp.his.0048:
+    label: कुषाण
+    status: machine
+    method: draft
+    source: Kushanas
+  gsp.his.0049:
+    label: संगम युग
+    status: machine
+    method: draft
+    source: Sangam Age
+  gsp.his.0050:
+    label: संगम युग के चेर, चोल एवं पांड्य
+    status: machine
+    method: draft
+    source: Cheras, Cholas & Pandyas of the Sangam Age
+  gsp.his.0051:
+    label: संगम साहित्य एवं समाज
+    status: machine
+    method: draft
+    source: Sangam Literature & Society
+  gsp.his.0052:
+    label: गुप्त साम्राज्य
+    status: machine
+    method: draft
+    source: Gupta Empire
+  gsp.his.0053:
+    label: गुप्त शासक
+    status: machine
+    method: draft
+    source: Gupta Rulers
+  gsp.his.0054:
+    label: गुप्त प्रशासन, समाज एवं अर्थव्यवस्था
+    status: machine
+    method: draft
+    source: Gupta Administration, Society & Economy
+  gsp.his.0055:
+    label: गुप्त काल में साहित्य एवं विज्ञान
+    status: machine
+    method: draft
+    source: Literature & Science in the Gupta Age
+  gsp.his.0056:
+    label: गुप्तोत्तर काल एवं हर्ष
+    status: machine
+    method: draft
+    source: Post-Gupta Period & Harsha
+  gsp.his.0057:
+    label: दक्षिण भारतीय राज्य (लगभग 550–1200)
+    status: machine
+    method: draft
+    source: South Indian Kingdoms (c. 550–1200)
+  gsp.his.0058:
+    label: पल्लव
+    status: machine
+    method: draft
+    source: Pallavas
+  gsp.his.0059:
+    label: बादामी के चालुक्य
+    status: machine
+    method: draft
+    source: Chalukyas of Badami
+  gsp.his.0060:
+    label: राष्ट्रकूट
+    status: machine
+    method: draft
+    source: Rashtrakutas
+  gsp.his.0061:
+    label: कल्याणी के चालुक्य
+    status: machine
+    method: draft
+    source: Chalukyas of Kalyana
+  gsp.his.0062:
+    label: शाही चोल
+    status: machine
+    method: draft
+    source: Imperial Cholas
+  gsp.his.0063:
+    label: दक्षिण-पूर्व एशिया में भारतीय प्रभाव
+    status: machine
+    method: draft
+    source: Indian Influence in South-East Asia
+  gsp.his.0064:
+    label: मध्यकालीन भारत
+    status: machine
+    method: draft
+    source: Medieval India
+  gsp.his.0065:
+    label: प्रारंभिक मध्यकालीन भारत (लगभग 750–1200)
+    status: machine
+    method: draft
+    source: Early Medieval India (c. 750–1200)
+  gsp.his.0066:
+    label: त्रिपक्षीय संघर्ष
+    status: machine
+    method: draft
+    source: Tripartite Struggle
+  gsp.his.0067:
+    label: राजपूत राज्य
+    status: machine
+    method: draft
+    source: Rajput Kingdoms
+  gsp.his.0068:
+    label: अरब एवं तुर्क आक्रमण
+    status: machine
+    method: draft
+    source: Arab & Turkish Invasions
+  gsp.his.0069:
+    label: दिल्ली सल्तनत
+    status: machine
+    method: draft
+    source: Delhi Sultanate
+  gsp.his.0070:
+    label: मामलुक (गुलाम) वंश
+    status: machine
+    method: draft
+    source: Mamluk (Slave) Dynasty
+  gsp.his.0071:
+    label: खिलजी वंश
+    status: machine
+    method: draft
+    source: Khalji Dynasty
+  gsp.his.0072:
+    label: तुगलक वंश
+    status: machine
+    method: draft
+    source: Tughlaq Dynasty
+  gsp.his.0073:
+    label: सैयद एवं लोदी वंश
+    status: machine
+    method: draft
+    source: Sayyid & Lodi Dynasties
+  gsp.his.0074:
+    label: सल्तनत प्रशासन एवं अर्थव्यवस्था
+    status: machine
+    method: draft
+    source: Sultanate Administration & Economy
+  gsp.his.0075:
+    label: विजयनगर साम्राज्य
+    status: machine
+    method: draft
+    source: Vijayanagara Empire
+  gsp.his.0076:
+    label: विजयनगर के राजवंश
+    status: machine
+    method: draft
+    source: Vijayanagara Dynasties
+  gsp.his.0077:
+    label: कृष्णदेवराय
+    status: machine
+    method: draft
+    source: Krishnadevaraya
+  gsp.his.0078:
+    label: विजयनगर प्रशासन एवं समाज
+    status: machine
+    method: draft
+    source: Vijayanagara Administration & Society
+  gsp.his.0079:
+    label: तालीकोटा का युद्ध एवं पतन
+    status: machine
+    method: draft
+    source: Battle of Talikota & Decline
+  gsp.his.0080:
+    label: बहमनी एवं दक्कन सल्तनतें
+    status: machine
+    method: draft
+    source: Bahmani & Deccan Sultanates
+  gsp.his.0081:
+    label: भक्ति एवं सूफी आंदोलन
+    status: machine
+    method: draft
+    source: Bhakti & Sufi Movements
+  gsp.his.0082:
+    label: दक्षिण भारत में भक्ति
+    status: machine
+    method: draft
+    source: Bhakti in South India
+  gsp.his.0083:
+    label: उत्तर एवं पश्चिम भारत में भक्ति
+    status: machine
+    method: draft
+    source: Bhakti in North & West India
+  gsp.his.0084:
+    label: सूफीवाद एवं सिलसिले
+    status: machine
+    method: draft
+    source: Sufism & Silsilas
+  gsp.his.0085:
+    label: मुगल साम्राज्य
+    status: machine
+    method: draft
+    source: Mughal Empire
+  gsp.his.0086:
+    label: बाबर एवं हुमायूँ
+    status: machine
+    method: draft
+    source: Babur & Humayun
+  gsp.his.0087:
+    label: शेरशाह एवं सूर साम्राज्य
+    status: machine
+    method: draft
+    source: Sher Shah & the Sur Empire
+  gsp.his.0088:
+    label: अकबर
+    status: machine
+    method: draft
+    source: Akbar
+  gsp.his.0089:
+    label: जहाँगीर एवं शाहजहाँ
+    status: machine
+    method: draft
+    source: Jahangir & Shah Jahan
+  gsp.his.0090:
+    label: औरंगज़ेब एवं मुगल पतन
+    status: machine
+    method: draft
+    source: Aurangzeb & Mughal Decline
+  gsp.his.0091:
+    label: मुगल प्रशासन एवं अर्थव्यवस्था
+    status: machine
+    method: draft
+    source: Mughal Administration & Economy
+  gsp.his.0092:
+    label: मराठा
+    status: machine
+    method: draft
+    source: Marathas
+  gsp.his.0093:
+    label: शिवाजी एवं मराठा राज्य
+    status: machine
+    method: draft
+    source: Shivaji & the Maratha State
+  gsp.his.0094:
+    label: पेशवा एवं मराठा विस्तार
+    status: machine
+    method: draft
+    source: Peshwas & Maratha Expansion
+  gsp.his.0095:
+    label: 18वीं सदी के क्षेत्रीय राज्य
+    status: machine
+    method: draft
+    source: Regional States of the 18th Century
+  gsp.his.0096:
+    label: आधुनिक भारत (1857 तक)
+    status: machine
+    method: draft
+    source: Modern India (to 1857)
+  gsp.his.0097:
+    label: यूरोपीयों का आगमन
+    status: machine
+    method: draft
+    source: Advent of the Europeans
+  gsp.his.0098:
+    label: यूरोपीय व्यापारिक कंपनियाँ
+    status: machine
+    method: draft
+    source: European Trading Companies
+  gsp.his.0099:
+    label: कर्नाटक युद्ध
+    status: machine
+    method: draft
+    source: Carnatic Wars
+  gsp.his.0100:
+    label: भारत पर ब्रिटिश विजय
+    status: machine
+    method: draft
+    source: British Conquest of India
+  gsp.his.0101:
+    label: बंगाल की विजय
+    status: machine
+    method: draft
+    source: Conquest of Bengal
+  gsp.his.0102:
+    label: आंग्ल-मैसूर युद्ध
+    status: machine
+    method: draft
+    source: Anglo-Mysore Wars
+  gsp.his.0103:
+    label: आंग्ल-मराठा युद्ध
+    status: machine
+    method: draft
+    source: Anglo-Maratha Wars
+  gsp.his.0104:
+    label: सिंध एवं पंजाब का विलय
+    status: machine
+    method: draft
+    source: Annexation of Sindh & Punjab
+  gsp.his.0105:
+    label: विस्तारवादी नीतियाँ
+    status: machine
+    method: draft
+    source: Expansionist Policies
+  gsp.his.0106:
+    label: ब्रिटिश प्रशासन
+    status: machine
+    method: draft
+    source: British Administration
+  gsp.his.0107:
+    label: गवर्नर-जनरल एवं वायसराय
+    status: machine
+    method: draft
+    source: Governors-General & Viceroys
+  gsp.his.0108:
+    label: सिविल सेवा, न्यायपालिका एवं पुलिस
+    status: machine
+    method: draft
+    source: Civil Services, Judiciary & Police
+  gsp.his.0109:
+    label: ब्रिटिश शासन का आर्थिक प्रभाव
+    status: machine
+    method: draft
+    source: Economic Impact of British Rule
+  gsp.his.0110:
+    label: भू-राजस्व व्यवस्थाएँ
+    status: machine
+    method: draft
+    source: Land Revenue Systems
+  gsp.his.0111:
+    label: अनौद्योगीकरण एवं कृषि का वाणिज्यीकरण
+    status: machine
+    method: draft
+    source: Deindustrialisation & Commercialisation of Agriculture
+  gsp.his.0112:
+    label: धन का निष्कासन एवं अकाल
+    status: machine
+    method: draft
+    source: Drain of Wealth & Famines
+  gsp.his.0113:
+    label: ब्रिटिश शासन में शिक्षा एवं प्रेस
+    status: machine
+    method: draft
+    source: Education & Press under British Rule
+  gsp.his.0114:
+    label: सामाजिक-धार्मिक सुधार आंदोलन
+    status: machine
+    method: draft
+    source: Socio-Religious Reform Movements
+  gsp.his.0115:
+    label: बंगाल में सुधार
+    status: machine
+    method: draft
+    source: Reform in Bengal
+  gsp.his.0116:
+    label: पश्चिमी एवं उत्तरी भारत में सुधार
+    status: machine
+    method: draft
+    source: Reform in Western & Northern India
+  gsp.his.0117:
+    label: दक्षिण भारत में सुधार
+    status: machine
+    method: draft
+    source: Reform in South India
+  gsp.his.0118:
+    label: मुस्लिम, सिख एवं पारसी सुधार आंदोलन
+    status: machine
+    method: draft
+    source: Muslim, Sikh & Parsi Reform Movements
+  gsp.his.0119:
+    label: ब्रिटिश शासन के विरुद्ध प्रारंभिक विद्रोह
+    status: machine
+    method: draft
+    source: Early Uprisings against British Rule
+  gsp.his.0120:
+    label: नागरिक विद्रोह
+    status: machine
+    method: draft
+    source: Civil Rebellions
+  gsp.his.0121:
+    label: जनजातीय विद्रोह
+    status: machine
+    method: draft
+    source: Tribal Revolts
+  gsp.his.0122:
+    label: किसान आंदोलन
+    status: machine
+    method: draft
+    source: Peasant Movements
+  gsp.his.0123:
+    label: स्वतंत्रता संग्राम (1857–1947)
+    status: machine
+    method: draft
+    source: Freedom Struggle (1857–1947)
+  gsp.his.0124:
+    label: 1857 का विद्रोह
+    status: machine
+    method: draft
+    source: Revolt of 1857
+  gsp.his.0125:
+    label: विद्रोह के कारण
+    status: machine
+    method: draft
+    source: Causes of the Revolt
+  gsp.his.0126:
+    label: विद्रोह के केंद्र एवं नेता
+    status: machine
+    method: draft
+    source: Centres & Leaders of the Revolt
+  gsp.his.0127:
+    label: स्वरूप, विफलता एवं परिणाम
+    status: machine
+    method: draft
+    source: Nature, Failure & Consequences
+  gsp.his.0128:
+    label: राष्ट्रवाद का उदय एवं प्रारंभिक संस्थाएँ
+    status: machine
+    method: draft
+    source: Rise of Nationalism & Early Associations
+  gsp.his.0129:
+    label: 'भारतीय राष्ट्रीय कांग्रेस: उदारवादी चरण'
+    status: machine
+    method: draft
+    source: 'Indian National Congress: Moderate Phase'
+  gsp.his.0130:
+    label: बंगाल विभाजन एवं स्वदेशी आंदोलन
+    status: machine
+    method: draft
+    source: Partition of Bengal & Swadeshi Movement
+  gsp.his.0131:
+    label: गरमपंथी एवं सूरत विभाजन
+    status: machine
+    method: draft
+    source: Extremists & the Surat Split
+  gsp.his.0132:
+    label: क्रांतिकारी राष्ट्रवाद
+    status: machine
+    method: draft
+    source: Revolutionary Nationalism
+  gsp.his.0133:
+    label: 'क्रांतिकारी: प्रथम चरण'
+    status: machine
+    method: draft
+    source: 'Revolutionaries: First Phase'
+  gsp.his.0134:
+    label: 'क्रांतिकारी: द्वितीय चरण'
+    status: machine
+    method: draft
+    source: 'Revolutionaries: Second Phase'
+  gsp.his.0135:
+    label: होमरूल आंदोलन एवं लखनऊ समझौता
+    status: machine
+    method: draft
+    source: Home Rule Movement & Lucknow Pact
+  gsp.his.0136:
+    label: गांधीजी के प्रारंभिक सत्याग्रह
+    status: machine
+    method: draft
+    source: Gandhi's Early Satyagrahas
+  gsp.his.0137:
+    label: रॉलेट अधिनियम एवं जलियाँवाला बाग
+    aliases:
+    - रॉलेट एक्ट एवं जलियाँवाला बाग
+    status: machine
+    method: draft
+    source: Rowlatt Act & Jallianwala Bagh
+  gsp.his.0138:
+    label: खिलाफत एवं असहयोग आंदोलन
+    status: machine
+    method: draft
+    source: Khilafat & Non-Cooperation Movement
+  gsp.his.0139:
+    label: स्वराजवादी एवं अपरिवर्तनवादी
+    status: machine
+    method: draft
+    source: Swarajists & No-Changers
+  gsp.his.0140:
+    label: साइमन आयोग एवं नेहरू रिपोर्ट
+    aliases:
+    - साइमन कमीशन
+    status: machine
+    method: draft
+    source: Simon Commission & Nehru Report
+  gsp.his.0141:
+    label: सविनय अवज्ञा आंदोलन
+    status: machine
+    method: draft
+    source: Civil Disobedience Movement
+  gsp.his.0142:
+    label: पूर्ण स्वराज एवं दांडी मार्च
+    status: machine
+    method: draft
+    source: Purna Swaraj & Dandi March
+  gsp.his.0143:
+    label: गोलमेज सम्मेलन एवं गांधी–इरविन समझौता
+    status: machine
+    method: draft
+    source: Round Table Conferences & Gandhi–Irwin Pact
+  gsp.his.0144:
+    label: सांप्रदायिक पंचाट एवं पूना समझौता
+    status: machine
+    method: draft
+    source: Communal Award & Poona Pact
+  gsp.his.0145:
+    label: 1937 के चुनाव एवं कांग्रेस मंत्रिमंडल
+    status: machine
+    method: draft
+    source: 1937 Elections & Congress Ministries
+  gsp.his.0146:
+    label: वामपंथी आंदोलन, किसान एवं मज़दूर
+    status: machine
+    method: draft
+    source: Left Movements, Peasants & Workers
+  gsp.his.0147:
+    label: दलित वर्ग आंदोलन
+    status: machine
+    method: draft
+    source: Depressed Classes Movement
+  gsp.his.0148:
+    label: क्रिप्स मिशन एवं भारत छोड़ो आंदोलन
+    status: machine
+    method: draft
+    source: Cripps Mission & Quit India Movement
+  gsp.his.0149:
+    label: सुभाष चंद्र बोस एवं आज़ाद हिंद फौज
+    status: machine
+    method: draft
+    source: Subhas Chandra Bose & the INA
+  gsp.his.0150:
+    label: मुस्लिम लीग एवं सांप्रदायिक राजनीति
+    status: machine
+    method: draft
+    source: Muslim League & Communal Politics
+  gsp.his.0151:
+    label: कैबिनेट मिशन से स्वतंत्रता तक
+    status: machine
+    method: draft
+    source: Cabinet Mission to Independence
+  gsp.his.0152:
+    label: स्वतंत्रता के बाद का भारत (1947–1991)
+    status: machine
+    method: draft
+    source: Post-Independence India (1947–1991)
+  gsp.his.0153:
+    label: विभाजन एवं रियासतों का एकीकरण
+    status: machine
+    method: draft
+    source: Partition & Integration of Princely States
+  gsp.his.0154:
+    label: राज्यों का भाषायी पुनर्गठन
+    status: machine
+    method: draft
+    source: Linguistic Reorganisation of States
+  gsp.his.0155:
+    label: 'नेहरू युग: नियोजन एवं गुटनिरपेक्षता'
+    status: machine
+    method: draft
+    source: 'Nehruvian Era: Planning & Non-Alignment'
+  gsp.his.0156:
+    label: 1962, 1965 एवं 1971 के युद्ध
+    status: machine
+    method: draft
+    source: Wars of 1962, 1965 & 1971
+  gsp.his.0157:
+    label: आपातकाल एवं जनता सरकार
+    status: machine
+    method: draft
+    source: Emergency & the Janata Government
+  gsp.his.0158:
+    label: भूमि सुधार एवं हरित क्रांति
+    status: machine
+    method: draft
+    source: Land Reforms & Green Revolution
+  gsp.his.0159:
+    label: क्षेत्रीय आंदोलन एवं विद्रोह
+    status: machine
+    method: draft
+    source: Regional Movements & Insurgencies
+  gsp.his.0160:
+    label: स्वतंत्रता के बाद के सामाजिक आंदोलन
+    status: machine
+    method: draft
+    source: Social Movements after Independence
+  gsp.his.0161:
+    label: 1991 का संकट एवं आर्थिक सुधार
+    status: machine
+    method: draft
+    source: 1991 Crisis & Economic Reforms
+  gsp.his.0162:
+    label: विश्व इतिहास
+    status: machine
+    method: draft
+    source: World History
+  gsp.his.0163:
+    label: पुनर्जागरण, धर्मसुधार एवं प्रबोधन
+    status: machine
+    method: draft
+    source: Renaissance, Reformation & Enlightenment
+  gsp.his.0164:
+    label: भौगोलिक खोजें
+    status: machine
+    method: draft
+    source: Geographical Discoveries
+  gsp.his.0165:
+    label: अमेरिकी क्रांति
+    status: machine
+    method: draft
+    source: American Revolution
+  gsp.his.0166:
+    label: फ्रांसीसी क्रांति एवं नेपोलियन
+    status: machine
+    method: draft
+    source: French Revolution & Napoleon
+  gsp.his.0167:
+    label: औद्योगिक क्रांति
+    status: machine
+    method: draft
+    source: Industrial Revolution
+  gsp.his.0168:
+    label: राजनीतिक विचारधाराएँ
+    status: machine
+    method: draft
+    source: Political Ideologies
+  gsp.his.0169:
+    label: इटली एवं जर्मनी का एकीकरण
+    status: machine
+    method: draft
+    source: Unification of Italy & Germany
+  gsp.his.0170:
+    label: साम्राज्यवाद एवं उपनिवेशवाद
+    status: machine
+    method: draft
+    source: Imperialism & Colonialism
+  gsp.his.0171:
+    label: प्रथम विश्व युद्ध
+    status: machine
+    method: draft
+    source: World War I
+  gsp.his.0172:
+    label: रूसी क्रांति
+    status: machine
+    method: draft
+    source: Russian Revolution
+  gsp.his.0173:
+    label: दो विश्व युद्धों के बीच का काल
+    status: machine
+    method: draft
+    source: Inter-War Period
+  gsp.his.0174:
+    label: द्वितीय विश्व युद्ध
+    status: machine
+    method: draft
+    source: World War II
+  gsp.his.0175:
+    label: शीत युद्ध
+    status: machine
+    method: draft
+    source: Cold War
+  gsp.his.0176:
+    label: एशिया एवं अफ्रीका में उपनिवेशवाद का अंत
+    status: machine
+    method: draft
+    source: Decolonisation in Asia & Africa
+  gsp.his.0177:
+    label: चीनी क्रांति
+    status: machine
+    method: draft
+    source: Chinese Revolution
+  gsp.his.0178:
+    label: सोवियत संघ का विघटन
+    status: machine
+    method: draft
+    source: Collapse of the Soviet Union
+  gsp.his.0179:
+    label: अमेरिकी गृहयुद्ध एवं नागरिक अधिकार
+    status: machine
+    method: draft
+    source: American Civil War & Civil Rights
+  gsp.his.0204:
+    label: काकतीय एवं दक्कन के राज्य (लगभग 1100–1350)
+    status: machine
+    method: draft
+    source: Kakatiyas & Deccan Kingdoms (c. 1100–1350)
+  gsp.irl.0001:
+    label: अंतरराष्ट्रीय संबंध
+    status: machine
+    method: draft
+    source: International Relations
+  gsp.irl.0002:
+    label: भारत की विदेश नीति
+    status: machine
+    method: draft
+    source: India's Foreign Policy
+  gsp.irl.0003:
+    label: विदेश नीति के सिद्धांत एवं विकास
+    status: machine
+    method: draft
+    source: Principles & Evolution of Foreign Policy
+  gsp.irl.0004:
+    label: विदेश नीति के सिद्धांत-वाक्य एवं पहलें
+    status: machine
+    method: draft
+    source: Foreign Policy Doctrines & Initiatives
+  gsp.irl.0005:
+    label: कूटनीति, सॉफ्ट पावर एवं विकास साझेदारी
+    status: machine
+    method: draft
+    source: Diplomacy, Soft Power & Development Partnership
+  gsp.irl.0006:
+    label: भारत एवं उसके पड़ोसी
+    status: machine
+    method: draft
+    source: India & its Neighbours
+  gsp.irl.0007:
+    label: भारत–पाकिस्तान संबंध
+    status: machine
+    method: draft
+    source: India–Pakistan Relations
+  gsp.irl.0008:
+    label: भारत–चीन संबंध
+    status: machine
+    method: draft
+    source: India–China Relations
+  gsp.irl.0009:
+    label: भारत–नेपाल एवं भारत–भूटान संबंध
+    status: machine
+    method: draft
+    source: India–Nepal & India–Bhutan Relations
+  gsp.irl.0010:
+    label: भारत–बांग्लादेश एवं भारत–म्यांमार संबंध
+    status: machine
+    method: draft
+    source: India–Bangladesh & India–Myanmar Relations
+  gsp.irl.0011:
+    label: भारत–श्रीलंका एवं भारत–मालदीव संबंध
+    status: machine
+    method: draft
+    source: India–Sri Lanka & India–Maldives Relations
+  gsp.irl.0012:
+    label: अफगानिस्तान एवं मध्य एशिया
+    status: machine
+    method: draft
+    source: Afghanistan & Central Asia
+  gsp.irl.0013:
+    label: भारत एवं प्रमुख शक्तियाँ
+    status: machine
+    method: draft
+    source: India & Major Powers
+  gsp.irl.0014:
+    label: भारत–अमेरिका एवं कनाडा संबंध
+    status: machine
+    method: draft
+    source: India–USA & Canada Relations
+  gsp.irl.0015:
+    label: भारत–रूस संबंध
+    status: machine
+    method: draft
+    source: India–Russia Relations
+  gsp.irl.0016:
+    label: भारत–यूरोप संबंध
+    status: machine
+    method: draft
+    source: India–Europe Relations
+  gsp.irl.0017:
+    label: भारत–जापान, ऑस्ट्रेलिया एवं पूर्वी एशिया
+    status: machine
+    method: draft
+    source: India–Japan, Australia & East Asia
+  gsp.irl.0018:
+    label: भारत एवं विश्व के क्षेत्र
+    status: machine
+    method: draft
+    source: India & World Regions
+  gsp.irl.0019:
+    label: पश्चिम एशिया एवं खाड़ी
+    status: machine
+    method: draft
+    source: West Asia & the Gulf
+  gsp.irl.0020:
+    label: भारत–अफ्रीका संबंध
+    status: machine
+    method: draft
+    source: India–Africa Relations
+  gsp.irl.0021:
+    label: दक्षिण-पूर्व एशिया एवं आसियान संबंध
+    status: machine
+    method: draft
+    source: Southeast Asia & ASEAN Relations
+  gsp.irl.0022:
+    label: लैटिन अमेरिका एवं कैरिबियन
+    status: machine
+    method: draft
+    source: Latin America & the Caribbean
+  gsp.irl.0023:
+    label: हिंद महासागर क्षेत्र
+    status: machine
+    method: draft
+    source: Indian Ocean Region
+  gsp.irl.0024:
+    label: संयुक्त राष्ट्र
+    status: machine
+    method: draft
+    source: United Nations
+  gsp.irl.0025:
+    label: संयुक्त राष्ट्र की उत्पत्ति एवं अंग
+    status: machine
+    method: draft
+    source: Origin & Organs of the UN
+  gsp.irl.0026:
+    label: सुरक्षा परिषद सुधार एवं भारत
+    status: machine
+    method: draft
+    source: UNSC Reform & India
+  gsp.irl.0027:
+    label: संयुक्त राष्ट्र की विशिष्ट एजेंसियाँ
+    status: machine
+    method: draft
+    source: UN Specialised Agencies
+  gsp.irl.0028:
+    label: संयुक्त राष्ट्र के कोष, कार्यक्रम एवं अन्य निकाय
+    status: machine
+    method: draft
+    source: UN Funds, Programmes & Other Bodies
+  gsp.irl.0029:
+    label: संयुक्त राष्ट्र शांति स्थापना एवं निरस्त्रीकरण
+    status: machine
+    method: draft
+    source: UN Peacekeeping & Disarmament
+  gsp.irl.0030:
+    label: अंतरराष्ट्रीय समूह एवं संगठन
+    status: machine
+    method: draft
+    source: International Groupings & Organisations
+  gsp.irl.0031:
+    label: वैश्विक समूह
+    status: machine
+    method: draft
+    source: Global Groupings
+  gsp.irl.0032:
+    label: क्षेत्रीय संगठन
+    status: machine
+    method: draft
+    source: Regional Organisations
+  gsp.irl.0033:
+    label: सुरक्षा एवं सामरिक साझेदारियाँ
+    status: machine
+    method: draft
+    source: Security & Strategic Partnerships
+  gsp.irl.0034:
+    label: अन्य अंतरराष्ट्रीय निकाय
+    status: machine
+    method: draft
+    source: Other International Bodies
+  gsp.irl.0035:
+    label: वैश्विक मुद्दे
+    status: machine
+    method: draft
+    source: Global Issues
+  gsp.irl.0036:
+    label: वैश्विक संघर्ष एवं संवेदनशील क्षेत्र
+    status: machine
+    method: draft
+    source: Global Conflicts & Hotspots
+  gsp.irl.0037:
+    label: समुद्री कानून एवं वैश्विक साझा क्षेत्र
+    status: machine
+    method: draft
+    source: Law of the Sea & Global Commons
+  gsp.irl.0038:
+    label: वैश्विक आतंकवाद-रोधी सहयोग
+    status: machine
+    method: draft
+    source: Global Counter-Terrorism Cooperation
+  gsp.irl.0039:
+    label: शरणार्थी, प्रवास एवं वैश्विक स्वास्थ्य
+    status: machine
+    method: draft
+    source: Refugees, Migration & Global Health
+  gsp.irl.0040:
+    label: विकासशील देश एवं ग्लोबल साउथ
+    status: machine
+    method: draft
+    source: Developing Countries & the Global South
+  gsp.irl.0041:
+    label: अंतरराष्ट्रीय कानून एवं विवाद
+    status: machine
+    method: draft
+    source: International Law & Disputes
+  gsp.irl.0042:
+    label: भारतीय प्रवासी
+    status: machine
+    method: draft
+    source: Indian Diaspora
+  gsp.irl.0043:
+    label: प्रवासी नीति एवं विदेश में बसे भारतीय
+    status: machine
+    method: draft
+    source: Diaspora Policy & Overseas Indians
+  gsp.irl.0044:
+    label: निकासी अभियान
+    status: machine
+    method: draft
+    source: Evacuation Operations
+  gsp.irl.0045:
+    label: सैन्य अभ्यास
+    status: machine
+    method: draft
+    source: Military Exercises
+  gsp.irl.0046:
+    label: मानवाधिकार संधियाँ
+    aliases:
+    - मानवाधिकारों की सार्वभौम घोषणा
+    status: machine
+    method: draft
+    source: Human Rights Instruments
+  gsp.map.0001:
+    label: मानचित्रण
+    status: machine
+    method: draft
+    source: Mapping
+  gsp.map.0002:
+    label: भारत का मानचित्रण
+    status: machine
+    method: draft
+    source: India Mapping
+  gsp.map.0003:
+    label: भारत की नदियाँ
+    status: machine
+    method: draft
+    source: Rivers of India
+  gsp.map.0004:
+    label: हिमालयी नदियाँ
+    status: machine
+    method: draft
+    source: Himalayan Rivers
+  gsp.map.0005:
+    label: प्रायद्वीपीय नदियाँ
+    status: machine
+    method: draft
+    source: Peninsular Rivers
+  gsp.map.0006:
+    label: बाँध, जलाशय एवं झीलें
+    status: machine
+    method: draft
+    source: Dams, Reservoirs & Lakes
+  gsp.map.0007:
+    label: पर्वत, शिखर एवं दर्रे
+    status: machine
+    method: draft
+    source: Mountains, Peaks & Passes
+  gsp.map.0008:
+    label: हिमालय की श्रेणियाँ, शिखर एवं हिमनद
+    status: machine
+    method: draft
+    source: Himalayan Ranges, Peaks & Glaciers
+  gsp.map.0009:
+    label: हिमालय के दर्रे
+    status: machine
+    method: draft
+    source: Himalayan Passes
+  gsp.map.0010:
+    label: प्रायद्वीपीय पहाड़ियाँ, शिखर एवं दर्रे
+    status: machine
+    method: draft
+    source: Peninsular Hills, Peaks & Passes
+  gsp.map.0011:
+    label: संरक्षित क्षेत्र
+    status: machine
+    method: draft
+    source: Protected Areas
+  gsp.map.0012:
+    label: राष्ट्रीय उद्यान एवं बाघ अभयारण्य
+    status: machine
+    method: draft
+    source: National Parks & Tiger Reserves
+  gsp.map.0013:
+    label: रामसर स्थल
+    status: machine
+    method: draft
+    source: Ramsar Sites
+  gsp.map.0014:
+    label: जैवमंडल आरक्षित क्षेत्र
+    status: machine
+    method: draft
+    source: Biosphere Reserves
+  gsp.map.0015:
+    label: तट, द्वीप एवं जलमार्ग
+    status: machine
+    method: draft
+    source: Coasts, Islands & Channels
+  gsp.map.0016:
+    label: बंदरगाह, जलमार्ग एवं गलियारे
+    status: machine
+    method: draft
+    source: Ports, Waterways & Corridors
+  gsp.map.0017:
+    label: सीमाएँ, रेखाएँ एवं सामरिक अवस्थितियाँ
+    status: machine
+    method: draft
+    source: Borders, Lines & Strategic Locations
+  gsp.map.0018:
+    label: विश्व का मानचित्रण
+    status: machine
+    method: draft
+    source: World Mapping
+  gsp.map.0019:
+    label: महासागर, सागर एवं खाड़ियाँ
+    status: machine
+    method: draft
+    source: Oceans, Seas & Gulfs
+  gsp.map.0020:
+    label: जलडमरूमध्य, नहरें एवं चोकपॉइंट
+    status: machine
+    method: draft
+    source: Straits, Canals & Chokepoints
+  gsp.map.0021:
+    label: अंतरराष्ट्रीय सीमाएँ
+    status: machine
+    method: draft
+    source: International Boundaries
+  gsp.map.0022:
+    label: विश्व की नदियाँ, झीलें, पर्वत एवं मरुस्थल
+    status: machine
+    method: draft
+    source: World Rivers, Lakes, Mountains & Deserts
+  gsp.map.0023:
+    label: चर्चित स्थान
+    status: machine
+    method: draft
+    source: Places in News
+  gsp.map.0030:
+    label: भारत के जलप्रपात
+    status: machine
+    method: draft
+    source: Waterfalls of India
+  gsp.pol.0001:
+    label: राजव्यवस्था एवं शासन
+    aliases:
+    - भारतीय राजव्यवस्था
+    - राजव्यवस्था
+    status: machine
+    method: draft
+    source: Polity & Governance
+  gsp.pol.0002:
+    label: संविधान का निर्माण
+    status: machine
+    method: draft
+    source: Making of the Constitution
+  gsp.pol.0003:
+    label: रेगुलेटिंग एवं चार्टर अधिनियम (1773–1853)
+    status: machine
+    method: draft
+    source: Regulating & Charter Acts (1773–1853)
+  gsp.pol.0004:
+    label: भारत शासन अधिनियम (1858–1947)
+    status: machine
+    method: draft
+    source: Government of India Acts (1858–1947)
+  gsp.pol.0005:
+    label: भारतीय परिषद अधिनियम (1861, 1892, 1909)
+    status: machine
+    method: draft
+    source: Indian Councils Acts (1861, 1892, 1909)
+  gsp.pol.0006:
+    label: भारत शासन अधिनियम 1919
+    status: machine
+    method: draft
+    source: Government of India Act 1919
+  gsp.pol.0007:
+    label: भारत शासन अधिनियम 1935
+    status: machine
+    method: draft
+    source: Government of India Act 1935
+  gsp.pol.0008:
+    label: भारतीय स्वतंत्रता अधिनियम 1947
+    status: machine
+    method: draft
+    source: Indian Independence Act 1947
+  gsp.pol.0009:
+    label: संविधान सभा
+    status: machine
+    method: draft
+    source: Constituent Assembly
+  gsp.pol.0010:
+    label: संरचना एवं समितियाँ
+    status: machine
+    method: draft
+    source: Composition & Committees
+  gsp.pol.0011:
+    label: उद्देश्य प्रस्ताव एवं अंगीकरण
+    status: machine
+    method: draft
+    source: Objectives Resolution & Adoption
+  gsp.pol.0012:
+    label: प्रमुख विशेषताएँ एवं उद्देशिका
+    status: machine
+    method: draft
+    source: Salient Features & Preamble
+  gsp.pol.0013:
+    label: संविधान की प्रमुख विशेषताएँ
+    status: machine
+    method: draft
+    source: Salient Features of the Constitution
+  gsp.pol.0014:
+    label: संविधान के स्रोत
+    status: machine
+    method: draft
+    source: Sources of the Constitution
+  gsp.pol.0015:
+    label: संघात्मक एवं एकात्मक विशेषताएँ
+    status: machine
+    method: draft
+    source: Federal & Unitary Features
+  gsp.pol.0016:
+    label: संसदीय प्रणाली
+    status: machine
+    method: draft
+    source: Parliamentary System
+  gsp.pol.0017:
+    label: उद्देशिका
+    aliases:
+    - प्रस्तावना
+    status: machine
+    method: draft
+    source: Preamble
+  gsp.pol.0018:
+    label: उद्देशिका के प्रमुख शब्द
+    status: machine
+    method: draft
+    source: Key Words of the Preamble
+  gsp.pol.0019:
+    label: 'उद्देशिका: संशोधन एवं न्यायिक निर्णय'
+    status: machine
+    method: draft
+    source: 'Preamble: Amendment & Case Law'
+  gsp.pol.0020:
+    label: संविधान के भाग एवं अनुसूचियाँ
+    status: machine
+    method: draft
+    source: Parts & Schedules of the Constitution
+  gsp.pol.0021:
+    label: संघ, राज्यक्षेत्र एवं नागरिकता
+    status: machine
+    method: draft
+    source: Union, Territory & Citizenship
+  gsp.pol.0022:
+    label: संघ और उसका राज्यक्षेत्र (अनु. 1–4)
+    status: machine
+    method: draft
+    source: Union & its Territory (Arts 1–4)
+  gsp.pol.0023:
+    label: नागरिकता (अनु. 5–11)
+    status: machine
+    method: draft
+    source: Citizenship (Arts 5–11)
+  gsp.pol.0024:
+    label: मौलिक अधिकार
+    status: machine
+    method: draft
+    source: Fundamental Rights
+  gsp.pol.0025:
+    label: राज्य की परिभाषा एवं अनुच्छेद 13
+    status: machine
+    method: draft
+    source: Definition of State & Article 13
+  gsp.pol.0026:
+    label: समता का अधिकार (अनु. 14–18)
+    status: machine
+    method: draft
+    source: Right to Equality (Arts 14–18)
+  gsp.pol.0027:
+    label: स्वतंत्रता का अधिकार (अनु. 19–22)
+    status: machine
+    method: draft
+    source: Right to Freedom (Arts 19–22)
+  gsp.pol.0028:
+    label: 'अनुच्छेद 19: छह स्वतंत्रताएँ'
+    status: machine
+    method: draft
+    source: 'Article 19: Six Freedoms'
+  gsp.pol.0029:
+    label: 'अनुच्छेद 20–21: प्राण एवं दैहिक स्वतंत्रता'
+    status: machine
+    method: draft
+    source: 'Articles 20–21: Life & Personal Liberty'
+  gsp.pol.0030:
+    label: 'अनुच्छेद 21क: शिक्षा का अधिकार'
+    status: machine
+    method: draft
+    source: 'Article 21A: Right to Education'
+  gsp.pol.0031:
+    label: 'अनुच्छेद 22: गिरफ्तारी एवं निवारक निरोध'
+    status: machine
+    method: draft
+    source: 'Article 22: Arrest & Preventive Detention'
+  gsp.pol.0032:
+    label: शोषण के विरुद्ध अधिकार (अनु. 23–24)
+    status: machine
+    method: draft
+    source: Right against Exploitation (Arts 23–24)
+  gsp.pol.0033:
+    label: धर्म की स्वतंत्रता का अधिकार (अनु. 25–28)
+    status: machine
+    method: draft
+    source: Freedom of Religion (Arts 25–28)
+  gsp.pol.0034:
+    label: संस्कृति एवं शिक्षा संबंधी अधिकार (अनु. 29–30)
+    status: machine
+    method: draft
+    source: Cultural & Educational Rights (Arts 29–30)
+  gsp.pol.0035:
+    label: संवैधानिक उपचार एवं रिट (अनु. 32)
+    status: machine
+    method: draft
+    source: Constitutional Remedies & Writs (Art 32)
+  gsp.pol.0036:
+    label: अनुसूचित जाति, जनजाति एवं अल्पसंख्यकों के लिए रक्षोपाय
+    status: machine
+    method: draft
+    source: Safeguards for SCs, STs & Minorities
+  gsp.pol.0037:
+    label: व्यावृत्ति खंड एवं मौलिक अधिकारों की सीमाएँ
+    status: machine
+    method: draft
+    source: Saving Clauses & Limits on FRs (Arts 31A–31C, 33–35)
+  gsp.pol.0038:
+    label: संपत्ति का अधिकार (अनु. 300क)
+    status: machine
+    method: draft
+    source: Right to Property (Art 300A)
+  gsp.pol.0039:
+    label: नीति निदेशक तत्त्व एवं मौलिक कर्तव्य
+    status: machine
+    method: draft
+    source: DPSP & Fundamental Duties
+  gsp.pol.0040:
+    label: राज्य के नीति निदेशक तत्त्व (भाग IV)
+    status: machine
+    method: draft
+    source: Directive Principles (Part IV)
+  gsp.pol.0041:
+    label: नीति निदेशक तत्त्वों का वर्गीकरण
+    status: machine
+    method: draft
+    source: Classification of DPSPs
+  gsp.pol.0042:
+    label: मौलिक अधिकार बनाम नीति निदेशक तत्त्व
+    status: machine
+    method: draft
+    source: 'FR vs DPSP: Conflict & Case Law'
+  gsp.pol.0043:
+    label: मौलिक कर्तव्य (भाग IV-क)
+    status: machine
+    method: draft
+    source: Fundamental Duties (Part IV-A)
+  gsp.pol.0044:
+    label: संविधान संशोधन एवं मूल ढाँचा
+    status: machine
+    method: draft
+    source: Amendment & Basic Structure
+  gsp.pol.0045:
+    label: संशोधन प्रक्रिया (अनु. 368)
+    status: machine
+    method: draft
+    source: Amendment Procedure (Art 368)
+  gsp.pol.0046:
+    label: महत्त्वपूर्ण संशोधन
+    status: machine
+    method: draft
+    source: Important Amendments
+  gsp.pol.0047:
+    label: 42वाँ एवं 44वाँ संशोधन
+    status: machine
+    method: draft
+    source: 42nd & 44th Amendments
+  gsp.pol.0048:
+    label: हाल के संशोधन (101वें से आगे)
+    status: machine
+    method: draft
+    source: Recent Amendments (101st onwards)
+  gsp.pol.0049:
+    label: मूल ढाँचे का सिद्धांत
+    status: machine
+    method: draft
+    source: Basic Structure Doctrine
+  gsp.pol.0050:
+    label: संघ की कार्यपालिका
+    status: machine
+    method: draft
+    source: Union Executive
+  gsp.pol.0051:
+    label: राष्ट्रपति
+    status: machine
+    method: draft
+    source: President
+  gsp.pol.0052:
+    label: राष्ट्रपति का निर्वाचन एवं महाभियोग
+    status: machine
+    method: draft
+    source: Election & Impeachment of the President
+  gsp.pol.0053:
+    label: राष्ट्रपति की शक्तियाँ
+    status: machine
+    method: draft
+    source: Powers of the President
+  gsp.pol.0054:
+    label: उपराष्ट्रपति
+    status: machine
+    method: draft
+    source: Vice-President
+  gsp.pol.0055:
+    label: प्रधानमंत्री एवं मंत्रिपरिषद
+    status: machine
+    method: draft
+    source: Prime Minister & Council of Ministers
+  gsp.pol.0056:
+    label: महान्यायवादी एवं सॉलिसिटर जनरल
+    status: machine
+    method: draft
+    source: Attorney General & Solicitor General
+  gsp.pol.0057:
+    label: संसद
+    status: machine
+    method: draft
+    source: Parliament
+  gsp.pol.0058:
+    label: 'लोकसभा एवं राज्यसभा: संरचना'
+    status: machine
+    method: draft
+    source: 'Lok Sabha & Rajya Sabha: Composition'
+  gsp.pol.0059:
+    label: 'सदस्यता: अर्हताएँ एवं निरर्हताएँ'
+    status: machine
+    method: draft
+    source: 'Membership: Qualifications & Disqualifications'
+  gsp.pol.0060:
+    label: पीठासीन अधिकारी
+    status: machine
+    method: draft
+    source: Presiding Officers
+  gsp.pol.0061:
+    label: संसद के सत्र एवं संसदीय उपकरण
+    status: machine
+    method: draft
+    source: Sessions & Parliamentary Devices
+  gsp.pol.0062:
+    label: विधेयक एवं विधायी प्रक्रिया
+    status: machine
+    method: draft
+    source: Bills & Legislative Procedure
+  gsp.pol.0063:
+    label: धन विधेयक एवं वित्त विधेयक
+    status: machine
+    method: draft
+    source: Money Bill & Financial Bills
+  gsp.pol.0064:
+    label: संयुक्त बैठक
+    status: machine
+    method: draft
+    source: Joint Sitting
+  gsp.pol.0065:
+    label: संसद में बजट
+    status: machine
+    method: draft
+    source: Budget in Parliament
+  gsp.pol.0066:
+    label: संसदीय समितियाँ
+    status: machine
+    method: draft
+    source: Parliamentary Committees
+  gsp.pol.0067:
+    label: संसदीय विशेषाधिकार
+    status: machine
+    method: draft
+    source: Parliamentary Privileges
+  gsp.pol.0068:
+    label: प्रत्यायोजित विधान एवं संसदीय नियंत्रण
+    status: machine
+    method: draft
+    source: Delegated Legislation & Parliamentary Control
+  gsp.pol.0069:
+    label: न्यायपालिका
+    status: machine
+    method: draft
+    source: Judiciary
+  gsp.pol.0070:
+    label: सर्वोच्च न्यायालय
+    aliases:
+    - उच्चतम न्यायालय
+    status: machine
+    method: draft
+    source: Supreme Court
+  gsp.pol.0071:
+    label: 'न्यायाधीशों की नियुक्ति: कॉलेजियम एवं NJAC'
+    status: machine
+    method: draft
+    source: 'Appointment of Judges: Collegium & NJAC'
+  gsp.pol.0072:
+    label: सर्वोच्च न्यायालय का क्षेत्राधिकार
+    status: machine
+    method: draft
+    source: Jurisdiction of the Supreme Court
+  gsp.pol.0073:
+    label: उच्च न्यायालय
+    status: machine
+    method: draft
+    source: High Courts
+  gsp.pol.0074:
+    label: अधीनस्थ न्यायालय
+    status: machine
+    method: draft
+    source: Subordinate Courts
+  gsp.pol.0075:
+    label: न्यायिक पुनर्विलोकन, सक्रियता एवं जनहित याचिका
+    status: machine
+    method: draft
+    source: Judicial Review, Activism & PIL
+  gsp.pol.0076:
+    label: अधिकरण (अनु. 323क–323ख)
+    status: machine
+    method: draft
+    source: Tribunals (Arts 323A–323B)
+  gsp.pol.0077:
+    label: न्यायिक सुधार एवं वैकल्पिक विवाद समाधान
+    status: machine
+    method: draft
+    source: Judicial Reforms & ADR
+  gsp.pol.0078:
+    label: राज्य सरकार
+    status: machine
+    method: draft
+    source: State Government
+  gsp.pol.0079:
+    label: राज्यपाल
+    status: machine
+    method: draft
+    source: Governor
+  gsp.pol.0080:
+    label: मुख्यमंत्री एवं राज्य मंत्रिपरिषद
+    status: machine
+    method: draft
+    source: Chief Minister & State Council of Ministers
+  gsp.pol.0081:
+    label: राज्य विधानमंडल
+    status: machine
+    method: draft
+    source: State Legislature
+  gsp.pol.0082:
+    label: महाधिवक्ता
+    status: machine
+    method: draft
+    source: Advocate General
+  gsp.pol.0083:
+    label: संघवाद एवं केंद्र–राज्य संबंध
+    status: machine
+    method: draft
+    source: Federalism & Centre–State Relations
+  gsp.pol.0084:
+    label: विधायी संबंध (सातवीं अनुसूची)
+    status: machine
+    method: draft
+    source: Legislative Relations (Seventh Schedule)
+  gsp.pol.0085:
+    label: प्रशासनिक संबंध
+    status: machine
+    method: draft
+    source: Administrative Relations
+  gsp.pol.0086:
+    label: वित्तीय संबंध
+    status: machine
+    method: draft
+    source: Financial Relations
+  gsp.pol.0087:
+    label: अंतर्राज्यीय संबंध
+    status: machine
+    method: draft
+    source: Inter-State Relations
+  gsp.pol.0088:
+    label: संघवाद पर बहस एवं आयोग
+    status: machine
+    method: draft
+    source: Federalism Debates & Commissions
+  gsp.pol.0089:
+    label: आपात उपबंध
+    status: machine
+    method: draft
+    source: Emergency Provisions
+  gsp.pol.0090:
+    label: राष्ट्रीय आपातकाल (अनु. 352)
+    status: machine
+    method: draft
+    source: National Emergency (Art 352)
+  gsp.pol.0091:
+    label: राष्ट्रपति शासन (अनु. 356)
+    status: machine
+    method: draft
+    source: President's Rule (Art 356)
+  gsp.pol.0092:
+    label: वित्तीय आपातकाल (अनु. 360)
+    status: machine
+    method: draft
+    source: Financial Emergency (Art 360)
+  gsp.pol.0093:
+    label: विशेष उपबंध एवं राज्यक्षेत्र
+    status: machine
+    method: draft
+    source: Special Provisions & Territories
+  gsp.pol.0094:
+    label: केंद्रशासित प्रदेश एवं दिल्ली
+    status: machine
+    method: draft
+    source: Union Territories & Delhi
+  gsp.pol.0095:
+    label: अनुसूचित एवं जनजातीय क्षेत्र (पाँचवीं व छठी अनुसूची)
+    status: machine
+    method: draft
+    source: Scheduled & Tribal Areas (Fifth & Sixth Schedules)
+  gsp.pol.0096:
+    label: राज्यों के लिए विशेष उपबंध (अनु. 371 श्रृंखला)
+    status: machine
+    method: draft
+    source: Special Provisions for States (Art 371 series)
+  gsp.pol.0097:
+    label: 'जम्मू-कश्मीर: अनुच्छेद 370 एवं पुनर्गठन'
+    status: machine
+    method: draft
+    source: 'Jammu & Kashmir: Article 370 & Reorganisation'
+  gsp.pol.0098:
+    label: स्थानीय स्वशासन
+    status: machine
+    method: draft
+    source: Local Self-Government
+  gsp.pol.0099:
+    label: पंचायती राज (73वाँ संशोधन)
+    status: machine
+    method: draft
+    source: Panchayati Raj (73rd Amendment)
+  gsp.pol.0100:
+    label: विकास एवं समितियाँ
+    status: machine
+    method: draft
+    source: Evolution & Committees
+  gsp.pol.0101:
+    label: नगरपालिकाएँ (74वाँ संशोधन)
+    status: machine
+    method: draft
+    source: Municipalities (74th Amendment)
+  gsp.pol.0102:
+    label: स्थानीय निकायों को हस्तांतरण एवं पेसा
+    status: machine
+    method: draft
+    source: Devolution to Local Bodies & PESA
+  gsp.pol.0103:
+    label: सहकारी समितियाँ (भाग IX-ख)
+    status: machine
+    method: draft
+    source: Co-operative Societies (Part IX-B)
+  gsp.pol.0104:
+    label: चुनाव एवं राजनीतिक दल
+    status: machine
+    method: draft
+    source: Elections & Political Parties
+  gsp.pol.0105:
+    label: निर्वाचन प्रणाली एवं परिसीमन
+    status: machine
+    method: draft
+    source: Electoral System & Delimitation
+  gsp.pol.0106:
+    label: लोक प्रतिनिधित्व अधिनियम
+    status: machine
+    method: draft
+    source: Representation of the People Acts
+  gsp.pol.0107:
+    label: दल-बदल विरोधी कानून (दसवीं अनुसूची)
+    status: machine
+    method: draft
+    source: Anti-Defection Law (Tenth Schedule)
+  gsp.pol.0108:
+    label: राजनीतिक दल एवं दबाव समूह
+    status: machine
+    method: draft
+    source: Political Parties & Pressure Groups
+  gsp.pol.0109:
+    label: चुनाव सुधार
+    status: machine
+    method: draft
+    source: Electoral Reforms
+  gsp.pol.0110:
+    label: संवैधानिक निकाय
+    status: machine
+    method: draft
+    source: Constitutional Bodies
+  gsp.pol.0111:
+    label: निर्वाचन आयोग
+    status: machine
+    method: draft
+    source: Election Commission
+  gsp.pol.0112:
+    label: संघ लोक सेवा आयोग एवं राज्य लोक सेवा आयोग
+    status: machine
+    method: draft
+    source: UPSC & State PSCs
+  gsp.pol.0113:
+    label: वित्त आयोग
+    status: machine
+    method: draft
+    source: Finance Commission
+  gsp.pol.0114:
+    label: नियंत्रक एवं महालेखा परीक्षक (CAG)
+    status: machine
+    method: draft
+    source: Comptroller & Auditor General (CAG)
+  gsp.pol.0115:
+    label: अनुसूचित जाति, जनजाति एवं पिछड़ा वर्ग राष्ट्रीय आयोग
+    status: machine
+    method: draft
+    source: National Commissions for SCs, STs & BCs
+  gsp.pol.0116:
+    label: जीएसटी परिषद (अनु. 279क)
+    status: machine
+    method: draft
+    source: GST Council (Art 279A)
+  gsp.pol.0117:
+    label: गैर-संवैधानिक निकाय
+    status: machine
+    method: draft
+    source: Non-Constitutional Bodies
+  gsp.pol.0118:
+    label: सांविधिक निकाय
+    status: machine
+    method: draft
+    source: Statutory Bodies
+  gsp.pol.0119:
+    label: कार्यकारी निकाय
+    status: machine
+    method: draft
+    source: Executive Bodies
+  gsp.pol.0120:
+    label: नियामक एवं अर्ध-न्यायिक निकाय
+    status: machine
+    method: draft
+    source: Regulatory & Quasi-Judicial Bodies
+  gsp.pol.0121:
+    label: अन्य संवैधानिक उपबंध
+    status: machine
+    method: draft
+    source: Other Constitutional Provisions
+  gsp.pol.0122:
+    label: संघ एवं राज्यों के अधीन सेवाएँ (भाग XIV)
+    status: machine
+    method: draft
+    source: Services under the Union & States (Part XIV)
+  gsp.pol.0123:
+    label: राजभाषा (भाग XVII)
+    status: machine
+    method: draft
+    source: Official Language (Part XVII)
+  gsp.pol.0124:
+    label: शासन
+    status: machine
+    method: draft
+    source: Governance
+  gsp.pol.0125:
+    label: सुशासन एवं प्रशासनिक सुधार
+    status: machine
+    method: draft
+    source: Good Governance & Administrative Reforms
+  gsp.pol.0126:
+    label: पारदर्शिता एवं जवाबदेही
+    status: machine
+    method: draft
+    source: Transparency & Accountability
+  gsp.pol.0127:
+    label: सूचना का अधिकार अधिनियम 2005
+    status: machine
+    method: draft
+    source: RTI Act 2005
+  gsp.pol.0128:
+    label: नागरिक चार्टर एवं सामाजिक अंकेक्षण
+    status: machine
+    method: draft
+    source: Citizen's Charter & Social Audit
+  gsp.pol.0129:
+    label: ई-शासन एवं डिजिटल इंडिया
+    status: machine
+    method: draft
+    source: E-Governance & Digital India
+  gsp.pol.0130:
+    label: 'सिविल सेवाएँ: भूमिका एवं सुधार'
+    status: machine
+    method: draft
+    source: 'Civil Services: Role & Reforms'
+  gsp.pol.0131:
+    label: लोक नीति एवं कल्याण वितरण
+    status: machine
+    method: draft
+    source: Public Policy & Welfare Delivery
+  gsp.pol.0146:
+    label: आधार एवं डिजिटल पहचान
+    status: machine
+    method: draft
+    source: Aadhaar & Digital Identity
+  gsp.pol.0147:
+    label: आपराधिक प्रक्रिया, जमानत एवं कारागार
+    status: machine
+    method: draft
+    source: Criminal Procedure, Bail & Prisons
+  gsp.pol.0148:
+    label: विधि व्यवसाय एवं बार काउंसिल
+    status: machine
+    method: draft
+    source: Legal Profession & Bar Councils
+  gsp.pol.0149:
+    label: राज्य सचिवालय एवं मुख्य सचिव
+    status: machine
+    method: draft
+    source: State Secretariat & Chief Secretary
+  gsp.pol.0150:
+    label: मंत्रालयों के बोर्ड एवं संबद्ध निकाय
+    status: machine
+    method: draft
+    source: Boards & Attached Bodies of Ministries
+  gsp.pol.0151:
+    label: राजनीतिक सिद्धांत
+    status: machine
+    method: draft
+    source: Political Theory
+  gsp.pol.0152:
+    label: राज्य, संप्रभुता और वैधता
+    status: machine
+    method: draft
+    source: State, Sovereignty & Legitimacy
+  gsp.pol.0153:
+    label: लोकतंत्र और सरकार के रूप
+    status: machine
+    method: draft
+    source: Democracy & Forms of Government
+  gsp.pol.0154:
+    label: स्वतंत्रता, समानता, अधिकार और न्याय
+    status: machine
+    method: draft
+    source: Liberty, Equality, Rights & Justice
+  gsp.pol.0155:
+    label: राजनीतिक संस्कृति और नागरिक समाज
+    status: machine
+    method: draft
+    source: Political Culture & Civil Society
+  gsp.pol.0156:
+    label: राजनीतिक विचारक
+    status: machine
+    method: draft
+    source: Political Thinkers
+  gsp.pol.0157:
+    label: कर्नाटक सिविल सेवा नियम
+    status: machine
+    method: draft
+    source: Karnataka Civil Services Rules (KCSR)
+  gsp.pol.0158:
+    label: कर्नाटक वित्तीय संहिता और कोषागार नियम
+    status: machine
+    method: draft
+    source: Karnataka Financial Code & Treasury Rules
+  gsp.pol.0159:
+    label: कर्नाटक सार्वजनिक खरीद में पारदर्शिता अधिनियम
+    status: machine
+    method: draft
+    source: Karnataka Transparency in Public Procurements Act
+  gsp.qnt.0001:
+    label: मात्रात्मक अभियोग्यता एवं आँकड़ा निर्वचन
+    status: machine
+    method: draft
+    source: Quantitative Aptitude & Data Interpretation
+  gsp.qnt.0002:
+    label: संख्या पद्धति एवं सरलीकरण
+    status: machine
+    method: draft
+    source: Number System & Simplification
+  gsp.qnt.0003:
+    label: संख्या पद्धति
+    status: machine
+    method: draft
+    source: Number System
+  gsp.qnt.0004:
+    label: म.स. एवं ल.स.
+    aliases:
+    - HCF
+    - LCM
+    - महत्तम समापवर्तक
+    - लघुत्तम समापवर्त्य
+    status: machine
+    method: draft
+    source: HCF & LCM
+  gsp.qnt.0005:
+    label: भिन्न, दशमलव एवं सरलीकरण
+    status: machine
+    method: draft
+    source: Fractions, Decimals & Simplification
+  gsp.qnt.0006:
+    label: घात, मूल एवं करणी
+    status: machine
+    method: draft
+    source: Powers, Roots & Surds
+  gsp.qnt.0007:
+    label: अंकगणित
+    status: machine
+    method: draft
+    source: Arithmetic
+  gsp.qnt.0008:
+    label: प्रतिशत
+    status: machine
+    method: draft
+    source: Percentages
+  gsp.qnt.0009:
+    label: अनुपात, समानुपात एवं साझेदारी
+    status: machine
+    method: draft
+    source: Ratio, Proportion & Partnership
+  gsp.qnt.0010:
+    label: औसत एवं आयु
+    status: machine
+    method: draft
+    source: Averages & Ages
+  gsp.qnt.0011:
+    label: लाभ, हानि एवं छूट
+    status: machine
+    method: draft
+    source: Profit, Loss & Discount
+  gsp.qnt.0012:
+    label: साधारण एवं चक्रवृद्धि ब्याज
+    status: machine
+    method: draft
+    source: Simple & Compound Interest
+  gsp.qnt.0013:
+    label: समय एवं कार्य
+    status: machine
+    method: draft
+    source: Time & Work
+  gsp.qnt.0014:
+    label: समय, चाल एवं दूरी
+    status: machine
+    method: draft
+    source: Time, Speed & Distance
+  gsp.qnt.0015:
+    label: मिश्रण एवं एलिगेशन
+    status: machine
+    method: draft
+    source: Mixtures & Alligation
+  gsp.qnt.0016:
+    label: बीजगणित
+    status: machine
+    method: draft
+    source: Algebra
+  gsp.qnt.0017:
+    label: रैखिक एवं द्विघात समीकरण
+    status: machine
+    method: draft
+    source: Linear & Quadratic Equations
+  gsp.qnt.0018:
+    label: बीजीय सर्वसमिकाएँ एवं असमिकाएँ
+    status: machine
+    method: draft
+    source: Algebraic Identities & Inequalities
+  gsp.qnt.0019:
+    label: श्रेढ़ियाँ
+    status: machine
+    method: draft
+    source: Progressions
+  gsp.qnt.0020:
+    label: लघुगणक
+    status: machine
+    method: draft
+    source: Logarithms
+  gsp.qnt.0021:
+    label: ज्यामिति एवं क्षेत्रमिति
+    status: machine
+    method: draft
+    source: Geometry & Mensuration
+  gsp.qnt.0022:
+    label: रेखाएँ, कोण एवं त्रिभुज
+    status: machine
+    method: draft
+    source: Lines, Angles & Triangles
+  gsp.qnt.0023:
+    label: वृत्त, चतुर्भुज एवं बहुभुज
+    status: machine
+    method: draft
+    source: Circles, Quadrilaterals & Polygons
+  gsp.qnt.0024:
+    label: निर्देशांक ज्यामिति
+    status: machine
+    method: draft
+    source: Coordinate Geometry
+  gsp.qnt.0025:
+    label: द्विविमीय क्षेत्रमिति
+    status: machine
+    method: draft
+    source: Mensuration 2D
+  gsp.qnt.0026:
+    label: त्रिविमीय क्षेत्रमिति
+    status: machine
+    method: draft
+    source: Mensuration 3D
+  gsp.qnt.0027:
+    label: त्रिकोणमिति
+    status: machine
+    method: draft
+    source: Trigonometry
+  gsp.qnt.0028:
+    label: त्रिकोणमितीय अनुपात एवं सर्वसमिकाएँ
+    status: machine
+    method: draft
+    source: Trigonometric Ratios & Identities
+  gsp.qnt.0029:
+    label: ऊँचाई एवं दूरी
+    status: machine
+    method: draft
+    source: Heights & Distances
+  gsp.qnt.0030:
+    label: गणना, प्रायिकता एवं सांख्यिकी
+    status: machine
+    method: draft
+    source: Counting, Probability & Statistics
+  gsp.qnt.0031:
+    label: क्रमचय एवं संचय
+    status: machine
+    method: draft
+    source: Permutations & Combinations
+  gsp.qnt.0032:
+    label: प्रायिकता
+    status: machine
+    method: draft
+    source: Probability
+  gsp.qnt.0033:
+    label: समुच्चय एवं वेन आरेख (मात्रात्मक)
+    status: machine
+    method: draft
+    source: Sets & Venn Diagrams (Quantitative)
+  gsp.qnt.0034:
+    label: मूल सांख्यिकी
+    status: machine
+    method: draft
+    source: Basic Statistics
+  gsp.qnt.0035:
+    label: संख्या श्रृंखला
+    status: machine
+    method: draft
+    source: Number Series
+  gsp.qnt.0036:
+    label: संख्या श्रृंखला के पैटर्न
+    status: machine
+    method: draft
+    source: Number Series Patterns
+  gsp.qnt.0037:
+    label: आँकड़ा निर्वचन
+    status: machine
+    method: draft
+    source: Data Interpretation
+  gsp.qnt.0038:
+    label: तालिकाएँ एवं केसलेट
+    status: machine
+    method: draft
+    source: Tables & Caselets
+  gsp.qnt.0039:
+    label: दंड एवं रेखा आलेख
+    status: machine
+    method: draft
+    source: Bar & Line Graphs
+  gsp.qnt.0040:
+    label: पाई चार्ट एवं मिश्रित आलेख
+    status: machine
+    method: draft
+    source: Pie Charts & Mixed Graphs
+  gsp.qnt.0041:
+    label: आँकड़ा पर्याप्तता (मात्रात्मक)
+    status: machine
+    method: draft
+    source: Data Sufficiency (Quantitative)
+  gsp.rsn.0001:
+    label: तर्कशक्ति एवं मानसिक योग्यता
+    status: machine
+    method: draft
+    source: Reasoning & Mental Ability
+  gsp.rsn.0002:
+    label: शाब्दिक तर्कशक्ति
+    status: machine
+    method: draft
+    source: Verbal Reasoning
+  gsp.rsn.0003:
+    label: सादृश्यता एवं वर्गीकरण
+    status: machine
+    method: draft
+    source: Analogy & Classification
+  gsp.rsn.0004:
+    label: कूटलेखन–कूटवाचन
+    status: machine
+    method: draft
+    source: Coding–Decoding
+  gsp.rsn.0005:
+    label: रक्त संबंध
+    status: machine
+    method: draft
+    source: Blood Relations
+  gsp.rsn.0006:
+    label: दिशा ज्ञान
+    status: machine
+    method: draft
+    source: Direction Sense
+  gsp.rsn.0007:
+    label: क्रम, श्रेणीकरण एवं वर्णमाला परीक्षण
+    status: machine
+    method: draft
+    source: Order, Ranking & Alphabet Tests
+  gsp.rsn.0008:
+    label: घड़ी एवं कैलेंडर
+    status: machine
+    method: draft
+    source: Clocks & Calendars
+  gsp.rsn.0009:
+    label: कूटबद्ध असमिकाएँ एवं गणितीय संक्रियाएँ
+    status: machine
+    method: draft
+    source: Coded Inequalities & Mathematical Operations
+  gsp.rsn.0010:
+    label: इनपुट–आउटपुट एवं तार्किक क्रम
+    status: machine
+    method: draft
+    source: Input–Output & Logical Sequence
+  gsp.rsn.0011:
+    label: विश्लेषणात्मक तर्कशक्ति एवं पहेलियाँ
+    status: machine
+    method: draft
+    source: Analytical Reasoning & Puzzles
+  gsp.rsn.0012:
+    label: बैठक व्यवस्था
+    status: machine
+    method: draft
+    source: Seating Arrangement
+  gsp.rsn.0013:
+    label: पहेलियाँ
+    status: machine
+    method: draft
+    source: Puzzles
+  gsp.rsn.0014:
+    label: न्याय निगमन
+    aliases:
+    - सिलॉजिज़्म
+    status: machine
+    method: draft
+    source: Syllogism
+  gsp.rsn.0015:
+    label: तार्किक वेन आरेख
+    status: machine
+    method: draft
+    source: Logical Venn Diagrams
+  gsp.rsn.0016:
+    label: आँकड़ा पर्याप्तता (तार्किक)
+    status: machine
+    method: draft
+    source: Data Sufficiency (Logical)
+  gsp.rsn.0017:
+    label: आलोचनात्मक तर्कशक्ति
+    status: machine
+    method: draft
+    source: Critical Reasoning
+  gsp.rsn.0018:
+    label: कथन एवं पूर्वधारणा
+    status: machine
+    method: draft
+    source: Statement & Assumption
+  gsp.rsn.0019:
+    label: कथन एवं तर्क
+    status: machine
+    method: draft
+    source: Statement & Argument
+  gsp.rsn.0020:
+    label: निष्कर्ष एवं अनुमान
+    status: machine
+    method: draft
+    source: Conclusions & Inferences
+  gsp.rsn.0021:
+    label: कार्यवाही एवं कारण–प्रभाव
+    status: machine
+    method: draft
+    source: Course of Action & Cause–Effect
+  gsp.rsn.0022:
+    label: तर्क मूल्यांकन
+    status: machine
+    method: draft
+    source: Argument Evaluation
+  gsp.rsn.0023:
+    label: अशाब्दिक तर्कशक्ति
+    status: machine
+    method: draft
+    source: Non-Verbal Reasoning
+  gsp.rsn.0024:
+    label: आकृति श्रेणी, सादृश्यता एवं वर्गीकरण
+    status: machine
+    method: draft
+    source: Figure Series, Analogy & Classification
+  gsp.rsn.0025:
+    label: दर्पण प्रतिबिंब, कागज़ मोड़ना एवं अंतर्निहित आकृतियाँ
+    status: machine
+    method: draft
+    source: Mirror Images, Paper Folding & Embedded Figures
+  gsp.rsn.0026:
+    label: घन एवं पासे
+    status: machine
+    method: draft
+    source: Cubes & Dice
+  gsp.rsn.0027:
+    label: आकृतियों की गिनती
+    status: machine
+    method: draft
+    source: Counting Figures
+  gsp.rsn.0028:
+    label: बोधगम्यता एवं निर्णयन
+    status: machine
+    method: draft
+    source: Comprehension & Decision Making
+  gsp.rsn.0029:
+    label: पठन बोधगम्यता
+    aliases:
+    - पठन बोध
+    - अनुच्छेद बोध
+    status: machine
+    method: draft
+    source: Reading Comprehension
+  gsp.rsn.0030:
+    label: निर्णयन एवं समस्या समाधान
+    status: machine
+    method: draft
+    source: Decision Making & Problem Solving
+  gsp.rsn.0031:
+    label: अंतर्वैयक्तिक एवं संप्रेषण कौशल
+    status: machine
+    method: draft
+    source: Interpersonal & Communication Skills
+  gsp.rsn.0032:
+    label: तार्किक कथन (यदि-तो, या-अथवा)
+    status: machine
+    method: draft
+    source: Logical Statements (If-Then, Either-Or)
+  gsp.sci.0001:
+    label: विज्ञान एवं प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Science & Technology
+  gsp.sci.0002:
+    label: भौतिकी
+    status: machine
+    method: draft
+    source: Physics
+  gsp.sci.0003:
+    label: मात्रक एवं मापन
+    status: machine
+    method: draft
+    source: Units & Measurement
+  gsp.sci.0004:
+    label: गति, बल एवं गुरुत्वाकर्षण
+    status: machine
+    method: draft
+    source: Motion, Force & Gravitation
+  gsp.sci.0005:
+    label: ऊष्मा एवं ऊष्मागतिकी
+    status: machine
+    method: draft
+    source: Heat & Thermodynamics
+  gsp.sci.0006:
+    label: तरंगें एवं ध्वनि
+    status: machine
+    method: draft
+    source: Waves & Sound
+  gsp.sci.0007:
+    label: प्रकाश एवं प्रकाशिकी
+    status: machine
+    method: draft
+    source: Light & Optics
+  gsp.sci.0008:
+    label: विद्युत एवं चुंबकत्व
+    status: machine
+    method: draft
+    source: Electricity & Magnetism
+  gsp.sci.0009:
+    label: आधुनिक भौतिकी
+    status: machine
+    method: draft
+    source: Modern Physics
+  gsp.sci.0010:
+    label: रसायन विज्ञान
+    status: machine
+    method: draft
+    source: Chemistry
+  gsp.sci.0011:
+    label: द्रव्य एवं परमाणु संरचना
+    status: machine
+    method: draft
+    source: Matter & Atomic Structure
+  gsp.sci.0012:
+    label: आवर्त सारणी एवं तत्त्व
+    status: machine
+    method: draft
+    source: Periodic Table & Elements
+  gsp.sci.0013:
+    label: रासायनिक अभिक्रियाएँ, अम्ल, क्षार एवं लवण
+    status: machine
+    method: draft
+    source: Chemical Reactions, Acids, Bases & Salts
+  gsp.sci.0014:
+    label: धातु, अधातु एवं मिश्रधातु
+    status: machine
+    method: draft
+    source: Metals, Non-Metals & Alloys
+  gsp.sci.0015:
+    label: कार्बन एवं कार्बनिक रसायन
+    status: machine
+    method: draft
+    source: Carbon & Organic Chemistry
+  gsp.sci.0016:
+    label: दैनिक जीवन में रसायन
+    status: machine
+    method: draft
+    source: Chemistry in Everyday Life
+  gsp.sci.0017:
+    label: जीव विज्ञान
+    status: machine
+    method: draft
+    source: Biology
+  gsp.sci.0018:
+    label: कोशिका जीव विज्ञान
+    status: machine
+    method: draft
+    source: Cell Biology
+  gsp.sci.0019:
+    label: आनुवंशिकी एवं विकास
+    status: machine
+    method: draft
+    source: Genetics & Evolution
+  gsp.sci.0020:
+    label: पादप जीव विज्ञान
+    status: machine
+    method: draft
+    source: Plant Biology
+  gsp.sci.0021:
+    label: जंतु जगत
+    status: machine
+    method: draft
+    source: Animal Kingdom
+  gsp.sci.0022:
+    label: सूक्ष्मजीव
+    status: machine
+    method: draft
+    source: Microorganisms
+  gsp.sci.0023:
+    label: मानव शरीर एवं स्वास्थ्य
+    status: machine
+    method: draft
+    source: Human Body & Health
+  gsp.sci.0024:
+    label: मानव शरीर के तंत्र
+    status: machine
+    method: draft
+    source: Human Body Systems
+  gsp.sci.0025:
+    label: पोषण एवं अभावजन्य रोग
+    status: machine
+    method: draft
+    source: Nutrition & Deficiency Diseases
+  gsp.sci.0026:
+    label: रोग एवं रोगजनक
+    status: machine
+    method: draft
+    source: Diseases & Pathogens
+  gsp.sci.0027:
+    label: प्रतिरक्षा एवं टीके
+    status: machine
+    method: draft
+    source: Immunity & Vaccines
+  gsp.sci.0028:
+    label: चिकित्सा पद्धतियाँ एवं आयुष
+    status: machine
+    method: draft
+    source: Systems of Medicine & AYUSH
+  gsp.sci.0029:
+    label: जन स्वास्थ्य कार्यक्रम
+    status: machine
+    method: draft
+    source: Public Health Programmes
+  gsp.sci.0030:
+    label: अंतरिक्ष प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Space Technology
+  gsp.sci.0031:
+    label: भारतीय अंतरिक्ष कार्यक्रम एवं संस्थाएँ
+    status: machine
+    method: draft
+    source: Indian Space Programme & Institutions
+  gsp.sci.0032:
+    label: प्रक्षेपण यान
+    status: machine
+    method: draft
+    source: Launch Vehicles
+  gsp.sci.0033:
+    label: उपग्रह एवं उनके अनुप्रयोग
+    status: machine
+    method: draft
+    source: Satellites & Applications
+  gsp.sci.0034:
+    label: भारत के अंतरिक्ष मिशन
+    status: machine
+    method: draft
+    source: Indian Space Missions
+  gsp.sci.0035:
+    label: वैश्विक अंतरिक्ष कार्यक्रम
+    status: machine
+    method: draft
+    source: Global Space Programmes
+  gsp.sci.0036:
+    label: खगोल विज्ञान एवं ब्रह्मांड विज्ञान
+    status: machine
+    method: draft
+    source: Astronomy & Cosmology
+  gsp.sci.0037:
+    label: अंतरिक्ष नीति, वाणिज्य एवं मलबा
+    status: machine
+    method: draft
+    source: Space Policy, Commerce & Debris
+  gsp.sci.0038:
+    label: रक्षा प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Defence Technology
+  gsp.sci.0039:
+    label: मिसाइलें
+    status: machine
+    method: draft
+    source: Missiles
+  gsp.sci.0040:
+    label: विमान एवं ड्रोन
+    status: machine
+    method: draft
+    source: Aircraft & Drones
+  gsp.sci.0041:
+    label: नौसैनिक प्लेटफॉर्म
+    status: machine
+    method: draft
+    source: Naval Platforms
+  gsp.sci.0042:
+    label: थल प्रणालियाँ
+    status: machine
+    method: draft
+    source: Land Systems
+  gsp.sci.0043:
+    label: रक्षा अनुसंधान एवं स्वदेशीकरण
+    status: machine
+    method: draft
+    source: Defence R&D & Indigenisation
+  gsp.sci.0044:
+    label: नाभिकीय प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Nuclear Technology
+  gsp.sci.0045:
+    label: भारत का नाभिकीय कार्यक्रम
+    status: machine
+    method: draft
+    source: India's Nuclear Programme
+  gsp.sci.0046:
+    label: नाभिकीय रिएक्टर एवं ईंधन
+    status: machine
+    method: draft
+    source: Nuclear Reactors & Fuel
+  gsp.sci.0047:
+    label: नाभिकीय संधियाँ एवं व्यवस्थाएँ
+    status: machine
+    method: draft
+    source: Nuclear Treaties & Regimes
+  gsp.sci.0048:
+    label: बृहद् विज्ञान सुविधाएँ
+    status: machine
+    method: draft
+    source: Big-Science Facilities
+  gsp.sci.0049:
+    label: सूचना-संचार एवं उभरती प्रौद्योगिकियाँ
+    status: machine
+    method: draft
+    source: ICT & Emerging Technologies
+  gsp.sci.0050:
+    label: दूरसंचार एवं इंटरनेट
+    status: machine
+    method: draft
+    source: Telecom & Internet
+  gsp.sci.0051:
+    label: कृत्रिम बुद्धिमत्ता एवं रोबोटिक्स
+    status: machine
+    method: draft
+    source: Artificial Intelligence & Robotics
+  gsp.sci.0052:
+    label: क्वांटम प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Quantum Technology
+  gsp.sci.0053:
+    label: अर्धचालक एवं इलेक्ट्रॉनिक्स
+    status: machine
+    method: draft
+    source: Semiconductors & Electronics
+  gsp.sci.0054:
+    label: ब्लॉकचेन, आईओटी एवं अन्य प्रौद्योगिकियाँ
+    status: machine
+    method: draft
+    source: Blockchain, IoT & Other Technologies
+  gsp.sci.0055:
+    label: सार्वजनिक क्षेत्र में सूचना प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: IT in the Public Domain
+  gsp.sci.0056:
+    label: जैव प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Biotechnology
+  gsp.sci.0057:
+    label: आनुवंशिक अभियांत्रिकी एवं जीनोम संपादन
+    status: machine
+    method: draft
+    source: Genetic Engineering & Genome Editing
+  gsp.sci.0058:
+    label: जीनोमिक्स, स्टेम कोशिकाएँ एवं क्लोनिंग
+    status: machine
+    method: draft
+    source: Genomics, Stem Cells & Cloning
+  gsp.sci.0059:
+    label: कृषि जैव प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Agricultural Biotechnology
+  gsp.sci.0060:
+    label: चिकित्सा जैव प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Medical Biotechnology
+  gsp.sci.0061:
+    label: खाद्य जैव प्रौद्योगिकी एवं खाद्य सुरक्षा
+    status: machine
+    method: draft
+    source: Food Biotechnology & Food Safety
+  gsp.sci.0062:
+    label: जैव प्रौद्योगिकी नीति एवं जैव सुरक्षा
+    status: machine
+    method: draft
+    source: Biotech Policy & Biosafety
+  gsp.sci.0063:
+    label: ऊर्जा एवं पदार्थ प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Energy & Materials Technology
+  gsp.sci.0064:
+    label: नवीकरणीय ऊर्जा प्रौद्योगिकियाँ
+    status: machine
+    method: draft
+    source: Renewable Energy Technologies
+  gsp.sci.0065:
+    label: हाइड्रोजन, ईंधन सेल एवं बैटरियाँ
+    status: machine
+    method: draft
+    source: Hydrogen, Fuel Cells & Batteries
+  gsp.sci.0066:
+    label: जैव ईंधन
+    status: machine
+    method: draft
+    source: Biofuels
+  gsp.sci.0067:
+    label: नैनो प्रौद्योगिकी एवं उन्नत पदार्थ
+    status: machine
+    method: draft
+    source: Nanotechnology & Advanced Materials
+  gsp.sci.0068:
+    label: कृषि विज्ञान
+    status: machine
+    method: draft
+    source: Agricultural Science
+  gsp.sci.0069:
+    label: फसल विज्ञान एवं फसल सुरक्षा
+    status: machine
+    method: draft
+    source: Crop Science & Protection
+  gsp.sci.0070:
+    label: मृदा एवं जल प्रबंधन
+    status: machine
+    method: draft
+    source: Soil & Water Management
+  gsp.sci.0071:
+    label: बागवानी एवं रेशम उत्पादन
+    status: machine
+    method: draft
+    source: Horticulture & Sericulture
+  gsp.sci.0072:
+    label: पशुपालन एवं मत्स्य विज्ञान
+    status: machine
+    method: draft
+    source: Animal Husbandry & Fisheries Science
+  gsp.sci.0073:
+    label: कृषि यंत्रीकरण एवं फसलोत्तर प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Farm Mechanisation & Post-Harvest Technology
+  gsp.sci.0074:
+    label: कृषि अनुसंधान प्रणाली
+    status: machine
+    method: draft
+    source: Agricultural Research System
+  gsp.sci.0075:
+    label: विज्ञान-प्रौद्योगिकी नीति, संस्थाएँ एवं उपलब्धियाँ
+    status: machine
+    method: draft
+    source: S&T Policy, Institutions & Achievements
+  gsp.sci.0076:
+    label: विज्ञान-प्रौद्योगिकी नीतियाँ एवं प्रौद्योगिकी मिशन
+    status: machine
+    method: draft
+    source: S&T Policies & Technology Missions
+  gsp.sci.0077:
+    label: अनुसंधान निकाय एवं संस्थान
+    status: machine
+    method: draft
+    source: Research Bodies & Institutes
+  gsp.sci.0078:
+    label: भारतीय वैज्ञानिक एवं उपलब्धियाँ
+    status: machine
+    method: draft
+    source: Indian Scientists & Achievements
+  gsp.sci.0079:
+    label: विकास के लिए विज्ञान-प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: S&T for Development
+  gsp.sci.0080:
+    label: विज्ञान-प्रौद्योगिकी में बौद्धिक संपदा
+    status: machine
+    method: draft
+    source: Intellectual Property in S&T
+  gsp.sci.0081:
+    label: वैज्ञानिक खोजें एवं आविष्कार
+    status: machine
+    method: draft
+    source: Scientific Discoveries & Inventions
+  gsp.sci.0087:
+    label: जैव-आधारित पदार्थ
+    status: machine
+    method: draft
+    source: Bio-based Materials
+  gsp.sci.0088:
+    label: संवेदक एवं एमईएमएस
+    aliases:
+    - सेंसर
+    status: machine
+    method: draft
+    source: Sensors & MEMS
+  gsp.sci.0089:
+    label: रडार प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Radar Technology
+  gsp.sci.0090:
+    label: स्वच्छ कोयला प्रौद्योगिकियाँ
+    status: machine
+    method: draft
+    source: Clean Coal Technologies
+  gsp.sci.0091:
+    label: विस्फोटक एवं ऊर्जावान पदार्थ
+    status: machine
+    method: draft
+    source: Explosives & Energetic Materials
+  gsp.sec.0001:
+    label: आंतरिक सुरक्षा
+    status: machine
+    method: draft
+    source: Internal Security
+  gsp.sec.0002:
+    label: सुरक्षा ढाँचा एवं बल
+    status: machine
+    method: draft
+    source: Security Framework & Forces
+  gsp.sec.0003:
+    label: 'आंतरिक सुरक्षा: अवधारणाएँ एवं चुनौतियाँ'
+    status: machine
+    method: draft
+    source: 'Internal Security: Concepts & Challenges'
+  gsp.sec.0004:
+    label: सुरक्षा एवं खुफिया एजेंसियाँ
+    status: machine
+    method: draft
+    source: Security & Intelligence Agencies
+  gsp.sec.0005:
+    label: सशस्त्र बल एवं केंद्रीय सशस्त्र पुलिस बल
+    status: machine
+    method: draft
+    source: Armed Forces & Central Armed Police Forces
+  gsp.sec.0006:
+    label: सुरक्षा कानून
+    status: machine
+    method: draft
+    source: Security Laws
+  gsp.sec.0007:
+    label: आतंकवाद एवं उग्रवाद
+    status: machine
+    method: draft
+    source: Terrorism & Extremism
+  gsp.sec.0008:
+    label: भारत में आतंकवाद
+    status: machine
+    method: draft
+    source: Terrorism in India
+  gsp.sec.0009:
+    label: वामपंथी उग्रवाद
+    aliases:
+    - नक्सलवाद
+    status: machine
+    method: draft
+    source: Left Wing Extremism
+  gsp.sec.0010:
+    label: पूर्वोत्तर उग्रवाद एवं जातीय संघर्ष
+    status: machine
+    method: draft
+    source: North-East Insurgency & Ethnic Conflict
+  gsp.sec.0011:
+    label: कट्टरपंथ एवं धार्मिक उग्रवाद
+    status: machine
+    method: draft
+    source: Radicalisation & Religious Extremism
+  gsp.sec.0012:
+    label: आतंकवाद-रोधी एवं उग्रवाद-रोधी उपाय
+    status: machine
+    method: draft
+    source: Counter-Terrorism & Counter-Insurgency
+  gsp.sec.0013:
+    label: सीमा प्रबंधन
+    status: machine
+    method: draft
+    source: Border Management
+  gsp.sec.0014:
+    label: सीमा सुरक्षा एवं सीमा विकास
+    status: machine
+    method: draft
+    source: Border Guarding & Development
+  gsp.sec.0015:
+    label: पश्चिमी एवं उत्तरी सीमाएँ
+    status: machine
+    method: draft
+    source: Western & Northern Borders
+  gsp.sec.0016:
+    label: पूर्वी सीमाएँ
+    status: machine
+    method: draft
+    source: Eastern Borders
+  gsp.sec.0017:
+    label: तटीय एवं समुद्री सुरक्षा
+    status: machine
+    method: draft
+    source: Coastal & Maritime Security
+  gsp.sec.0018:
+    label: साइबर सुरक्षा एवं संचार नेटवर्क
+    status: machine
+    method: draft
+    source: Cyber Security & Communication Networks
+  gsp.sec.0019:
+    label: साइबर खतरे एवं साइबर अपराध
+    status: machine
+    method: draft
+    source: Cyber Threats & Cyber Crime
+  gsp.sec.0020:
+    label: सोशल मीडिया, फर्जी खबरें एवं सूचना युद्ध
+    status: machine
+    method: draft
+    source: Social Media, Fake News & Information Warfare
+  gsp.sec.0021:
+    label: महत्त्वपूर्ण अवसंरचना एवं डेटा सुरक्षा
+    status: machine
+    method: draft
+    source: Critical Infrastructure & Data Security
+  gsp.sec.0022:
+    label: संगठित अपराध एवं आर्थिक सुरक्षा
+    status: machine
+    method: draft
+    source: Organised Crime & Economic Security
+  gsp.sec.0023:
+    label: धन शोधन एवं आतंक वित्तपोषण
+    aliases:
+    - मनी लॉन्ड्रिंग
+    status: machine
+    method: draft
+    source: Money Laundering & Terror Financing
+  gsp.sec.0024:
+    label: मादक पदार्थों की तस्करी एवं नार्को-आतंकवाद
+    status: machine
+    method: draft
+    source: Drug Trafficking & Narco-Terrorism
+  gsp.sec.0025:
+    label: तस्करी, जालसाज़ी एवं संगठित अपराध नेटवर्क
+    status: machine
+    method: draft
+    source: Smuggling, Counterfeiting & Organised Crime Networks
+  gsp.sec.0026:
+    label: काला धन एवं आर्थिक अपराध
+    status: machine
+    method: draft
+    source: Black Money & Economic Offences
+  gsp.sec.0027:
+    label: पुलिस व्यवस्था एवं आंतरिक व्यवस्था
+    status: machine
+    method: draft
+    source: Policing & Internal Order
+  gsp.sec.0028:
+    label: पुलिस सुधार एवं आधुनिकीकरण
+    status: machine
+    method: draft
+    source: Police Reforms & Modernisation
+  gsp.sec.0029:
+    label: सांप्रदायिक एवं भीड़ हिंसा
+    status: machine
+    method: draft
+    source: Communal & Mob Violence
+  gsp.soc.0001:
+    label: समाज एवं सामाजिक न्याय
+    status: machine
+    method: draft
+    source: Society & Social Justice
+  gsp.soc.0002:
+    label: भारतीय समाज
+    status: machine
+    method: draft
+    source: Indian Society
+  gsp.soc.0003:
+    label: भारत की विविधता एवं एकता
+    status: machine
+    method: draft
+    source: Diversity & Unity of India
+  gsp.soc.0004:
+    label: परिवार, विवाह एवं नातेदारी
+    status: machine
+    method: draft
+    source: Family, Marriage & Kinship
+  gsp.soc.0005:
+    label: जाति व्यवस्था
+    status: machine
+    method: draft
+    source: Caste System
+  gsp.soc.0006:
+    label: धर्म एवं पंथनिरपेक्षता
+    status: machine
+    method: draft
+    source: Religion & Secularism
+  gsp.soc.0007:
+    label: भारत की जनजातियाँ
+    status: machine
+    method: draft
+    source: Tribes in India
+  gsp.soc.0008:
+    label: ग्राम समुदाय एवं कृषक समाज
+    status: machine
+    method: draft
+    source: Village Community & Agrarian Society
+  gsp.soc.0009:
+    label: सामाजिक परिवर्तन एवं समाजशास्त्रीय अवधारणाएँ
+    status: machine
+    method: draft
+    source: Social Change & Sociological Concepts
+  gsp.soc.0010:
+    label: सामाजिक मुद्दे एवं आंदोलन
+    status: machine
+    method: draft
+    source: Social Issues & Movements
+  gsp.soc.0011:
+    label: सांप्रदायिकता, क्षेत्रवाद एवं भाषावाद
+    status: machine
+    method: draft
+    source: Communalism, Regionalism & Linguism
+  gsp.soc.0012:
+    label: सामाजिक बुराइयाँ
+    status: machine
+    method: draft
+    source: Social Evils
+  gsp.soc.0013:
+    label: वैश्वीकरण एवं भारतीय समाज
+    status: machine
+    method: draft
+    source: Globalisation & Indian Society
+  gsp.soc.0014:
+    label: नगरीकरण एवं शहरी सामाजिक समस्याएँ
+    status: machine
+    method: draft
+    source: Urbanisation & Urban Social Problems
+  gsp.soc.0015:
+    label: सामाजिक आंदोलन
+    status: machine
+    method: draft
+    source: Social Movements
+  gsp.soc.0016:
+    label: युवा एवं बदलते मूल्य
+    status: machine
+    method: draft
+    source: Youth & Changing Values
+  gsp.soc.0017:
+    label: जनसंख्या संबंधी मुद्दे
+    status: machine
+    method: draft
+    source: Population Issues
+  gsp.soc.0018:
+    label: जनसंख्या प्रवृत्तियाँ एवं नीति
+    status: machine
+    method: draft
+    source: Population Trends & Policy
+  gsp.soc.0019:
+    label: जनसांख्यिकीय लाभांश एवं वृद्धावस्था
+    status: machine
+    method: draft
+    source: Demographic Dividend & Ageing
+  gsp.soc.0020:
+    label: प्रवास एवं समाज
+    status: machine
+    method: draft
+    source: Migration & Society
+  gsp.soc.0021:
+    label: महिला एवं लैंगिक मुद्दे
+    status: machine
+    method: draft
+    source: Women & Gender
+  gsp.soc.0022:
+    label: महिलाओं की स्थिति एवं लैंगिक अंतराल
+    status: machine
+    method: draft
+    source: Status of Women & Gender Gaps
+  gsp.soc.0023:
+    label: महिलाओं के लिए कानून
+    status: machine
+    method: draft
+    source: Laws for Women
+  gsp.soc.0024:
+    label: महिलाओं के लिए योजनाएँ एवं संस्थाएँ
+    status: machine
+    method: draft
+    source: Schemes & Institutions for Women
+  gsp.soc.0025:
+    label: महिला संगठन एवं आंदोलन
+    status: machine
+    method: draft
+    source: Women's Organisations & Movements
+  gsp.soc.0026:
+    label: बच्चे
+    status: machine
+    method: draft
+    source: Children
+  gsp.soc.0027:
+    label: बाल अधिकार एवं संरक्षण कानून
+    status: machine
+    method: draft
+    source: Child Rights & Protection Laws
+  gsp.soc.0028:
+    label: बाल विकास एवं पोषण योजनाएँ
+    status: machine
+    method: draft
+    source: Child Development & Nutrition Schemes
+  gsp.soc.0029:
+    label: कमज़ोर वर्ग एवं सामाजिक न्याय
+    status: machine
+    method: draft
+    source: Vulnerable Sections & Social Justice
+  gsp.soc.0030:
+    label: अनुसूचित जातियाँ एवं अस्पृश्यता
+    status: machine
+    method: draft
+    source: Scheduled Castes & Untouchability
+  gsp.soc.0031:
+    label: अनुसूचित जनजातियाँ एवं जनजातीय कल्याण
+    status: machine
+    method: draft
+    source: Scheduled Tribes & Tribal Welfare
+  gsp.soc.0032:
+    label: पिछड़े वर्ग एवं आरक्षण
+    status: machine
+    method: draft
+    source: Backward Classes & Reservation
+  gsp.soc.0033:
+    label: अल्पसंख्यक
+    status: machine
+    method: draft
+    source: Minorities
+  gsp.soc.0034:
+    label: दिव्यांगजन
+    status: machine
+    method: draft
+    source: Persons with Disabilities
+  gsp.soc.0035:
+    label: ट्रांसजेंडर व्यक्ति एवं एलजीबीटीक्यू+ अधिकार
+    status: machine
+    method: draft
+    source: Transgender Persons & LGBTQ+ Rights
+  gsp.soc.0036:
+    label: वरिष्ठ नागरिक
+    status: machine
+    method: draft
+    source: Senior Citizens
+  gsp.soc.0037:
+    label: बंधुआ मज़दूरी, मानव तस्करी एवं असंगठित श्रमिक
+    status: machine
+    method: draft
+    source: Bonded Labour, Trafficking & Informal Workers
+  gsp.soc.0038:
+    label: 'सामाजिक क्षेत्र: शिक्षा, स्वास्थ्य एवं भुखमरी'
+    status: machine
+    method: draft
+    source: 'Social Sector: Education, Health & Hunger'
+  gsp.soc.0039:
+    label: शिक्षा
+    status: machine
+    method: draft
+    source: Education
+  gsp.soc.0040:
+    label: स्वास्थ्य नीति एवं संकेतक
+    status: machine
+    method: draft
+    source: Health Policy & Indicators
+  gsp.soc.0041:
+    label: भुखमरी एवं कुपोषण
+    status: machine
+    method: draft
+    source: Hunger & Malnutrition
+  gsp.soc.0042:
+    label: सामाजिक सुरक्षा एवं कल्याण वितरण
+    status: machine
+    method: draft
+    source: Social Security & Welfare Delivery
+  gsp.soc.0048:
+    label: शहरी अधिकार एवं समावेशी शहर
+    status: machine
+    method: draft
+    source: Urban Rights & Inclusive Cities
+  gsp.eco.0091:
+    label: "सड़क सुरक्षा एवं मोटर वाहन विनियमन"
+    status: machine
+    method: draft
+    source: "Road Safety & Motor Vehicle Regulation"

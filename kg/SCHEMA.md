@@ -27,15 +27,16 @@ This replaces the old graph (`src/data/knowledge_graph*.json`, `knowledge_graph.
 | `tch` Teaching | Teaching exams | 5 | KARTET, CTET, GPSTR, HSTR, KSET P-1, UGC-NET P-1 |
 | `lng` Languages | Kannada & English | 5 | KPSC, KEA, KSP, SSC language papers, CSAT comprehension |
 | `epf` EPFO | EPFO-specific subjects | 5 | EPFO EO/AO, APFC |
+| `civ` Civil Engineering | Technical subjects of civil engineering | 5 | KPSC/KEA AE/AEE (Civil) technical papers |
 | `ent` Entities | Shared registry of entities, including the gazetteer of places | — | All maps |
 
-**Shared concept base** = the Prelims-style maps (`gsp`, `tch`, `lng`, `epf`) plus `ent`. Mains maps (`gsm`, `ant`) do not define facts; their themes **link** to concept and entity nodes.
+**Shared concept base** = the Prelims-style maps (`gsp`, `tch`, `lng`, `epf`, `civ`) plus `ent`. Mains maps (`gsm`, `ant`) do not define facts; their themes **link** to concept and entity nodes.
 
 ---
 
 ## 3. Levels
 
-### Prelims-style maps (`gsp`, `tch`, `lng`, `epf`): 5 levels
+### Prelims-style maps (`gsp`, `tch`, `lng`, `epf`, `civ`): 5 levels
 | L | Name | Example (Polity) | Example (Mapping) |
 |---|---|---|---|
 | 1 | Subject | Polity & Governance | Mapping |
@@ -177,7 +178,20 @@ Paper-I and Paper-II. Level 2 and 2s are verbatim from the official UPSC CSE not
 - Reuse across streams: where a stream's syllabus covers a Prelims topic (e.g. UGC-NET Paper 1 reasoning, DI, ICT, environment;
   CSAT comprehension for General English; Kannada literature for General Kannada), the Prelims topic keeps its home and gets
   `also_in` to the stream's area plus the stream's exam tags. It is not copied.
-- Exam groups for these streams in `exams.yaml`: `teaching_school`, `teaching_higher`, `karnataka_language`, `epfo_exams`.
+- Exam groups for these streams in `exams.yaml`: `teaching_school`, `teaching_higher`, `karnataka_language`, `epfo_exams`,
+  `civil_engineering_exams`.
+
+### Civil Engineering (`civ`)
+- Technical-paper subjects for AE/AEE (Civil) recruitment, built from the KPSC AE/AEE syllabus and the GATE CE syllabus.
+- Subject codes: `mec` Engineering Mechanics & Strength of Materials, `str` Structural Analysis, `rcc` Concrete Structures,
+  `stl` Steel Structures, `bmc` Building Materials & Construction, `gte` Geotechnical Engineering, `flu` Fluid Mechanics &
+  Hydraulics, `wre` Water Resources Engineering, `env` Environmental Engineering, `trn` Transportation Engineering,
+  `sur` Surveying, `cpm` Construction Management, Estimation & Costing, `mat` Engineering Mathematics.
+- `civ.mat` is technical engineering mathematics (GATE Section 1) for engineering papers only. General maths, aptitude and
+  CSAT questions never use it; they stay on `gsp.qnt` / `gsp.rsn`. Its tags come only from `civil_engineering_exams`.
+- Exams: `kpsc.aee_civil` (AE/AEE technical paper) and `gate.ce` (GATE CE, English only).
+- General ecology and environment topics keep their home in `gsp.env`; `civ.env` covers the engineering side (treatment,
+  design and management).
 
 ---
 
@@ -282,7 +296,7 @@ kg/
   gsp/<subject>.yaml        one file per GS Prelims subject
   gsm/<paper>.yaml          GS Mains papers
   ant/paper1.yaml, paper2.yaml
-  tch/, lng/, epf/          other streams
+  tch/, lng/, epf/, civ/    other streams
   ent/<entity_type>.yaml    entity registry (places = gazetteer)
   tools/build.py            validate + generate (`--check` = validate only)
   review/<map>-<subject>.csv GENERATED review sheets

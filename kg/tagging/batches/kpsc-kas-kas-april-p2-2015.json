@@ -1,0 +1,1737 @@
+{
+ "slug": "kpsc-kas-kas-april-p2-2015",
+ "file": "kpsc kas/kas_april_p2_2015.json",
+ "exam": "kpsc.kas.pre.p2",
+ "items": [
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#1",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Study the following figure and answer the question given below:\n[Circle = People who live in joint family; Rectangle = Married people; Triangle = School teachers]\n\nBy which letter, the married people who live in joint family but not are school teachers are represented ?",
+   "options": [
+    "T",
+    "R",
+    "Q",
+    "S"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) S\n\nExplanation: The question requires finding the region that represents married people who live in a joint family but are not school teachers. This corresponds to the intersection of the Rectangle (Married people) and the Circle (People who live in joint family), excluding any portion inside the Triangle (School teachers). The region common to the Rectangle and Circle that lies strictly outside the Triangle is labeled 'S'.\n\nOption 1 is incorrect: 'T' represents people who live in a joint family only, who are neither married nor school teachers.\n\nOption 2 is incorrect: 'R' represents married school teachers who do not live in a joint family.\n\nOption 3 is incorrect: 'Q' represents married school teachers who live in a joint family (the intersection of all three geometric figures)."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#2",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Eight friends E, F, G, H, I, J, K and L are seated around a square table two on each side.\n• There are 3 girls who are not seated next to each other.\n• J is between L and F.\n• G is between I and F.\n• H, a girl is second to the left of J.\n• F, a boy is seated opposite to E, a lady member.\n• There is a girl between F and I.\nWhat is true about J and K?",
+   "options": [
+    "J is boy, K is girl",
+    "J is girl, K is boy",
+    "Both are girls",
+    "Both are boys"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Both are boys\n\nExplanation: There are 8 friends in total and exactly 3 girls. The statements state: E is a lady member (Girl 1), H is explicitly stated to be a girl (Girl 2), and there is a girl between F and I, which identifies G as a girl (Girl 3). Since all 3 girls are accounted for (E, G, and H), all remaining members (F, I, J, K, and L) must be boys. Therefore, both J and K are boys.\n\nOption 1 is incorrect: K is not a girl because the only 3 female members are E, G, and H.\n\nOption 2 is incorrect: J is a boy, not a girl.\n\nOption 3 is incorrect: Neither J nor K is female."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#3",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "583 people can make 385 baskets in 385 days. All the people work at the same rate and all baskets require same effort. How long will one person take to prepare two such baskets ?",
+   "options": [
+    "385 days",
+    "583 days",
+    "1166 days",
+    "770 days"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 1166 days\n\nExplanation: Using the standard work-rate formulation:\n$$\\frac{M_1 \\cdot D_1}{W_1} = \\frac{M_2 \\cdot D_2}{W_2}$$\nSubstitute $M_1 = 583$, $D_1 = 385$, $W_1 = 385$, and $M_2 = 1$, $W_2 = 2$:\n$$\\frac{583 \\times 385}{385} = \\frac{1 \\times D_2}{2}$$\n$$583 = \\frac{D_2}{2} \\implies D_2 = 583 \\times 2 = 1166\\text{ days}.$$\n\nOption 1 is incorrect: 385 days is the time taken by 583 workers to make 385 baskets.\n\nOption 2 is incorrect: 583 days is the time taken by 1 worker to make only 1 basket.\n\nOption 4 is incorrect: 770 days is $2 \\times 385$, which incorrectly scales days without accounting for the reduction in workers."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#4",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Read the following informations carefully and answer the question given below :\nThe sum of the income of Ramu and Shyamu is more than the sum of the income of Chandru and Deepu. The sum of the income of Ramu and Chandru is same as the sum of the income of Shyamu and Deepu. Moreover Ramu earns half as much as the sum of the income of Shyamu and Deepu. Whose income is the highest ?",
+   "options": [
+    "Ramu's",
+    "Shyamu's",
+    "Chandru's",
+    "Deepu's"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Shyamu's\n\nExplanation: Let the incomes of Ramu, Shyamu, Chandru, and Deepu be $R, S, C, D$.\n1) $R + S > C + D$\n2) $R + C = S + D$\n3) $R = 0.5(S + D) \\implies S + D = 2R$\n\nSubstitute (3) into (2):\n$$R + C = 2R \\implies C = R$$\nNow substitute $C = R$ into (1):\n$$R + S > R + D \\implies S > D$$\nSince $S + D = 2R$ and $S > D$, it follows that $S > R > D$.\nSince $C = R$, the complete income order is: $S > R = C > D$. Therefore, Shyamu has the highest income.\n\nOption 1 is incorrect: Ramu earns less than Shyamu ($R < S$).\n\nOption 3 is incorrect: Chandru earns the same as Ramu, which is less than Shyamu.\n\nOption 4 is incorrect: Deepu has the lowest income among the four."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#5",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Look at the series 3, 10, 101.... What number should come next?",
+   "options": [
+    "10101",
+    "10201",
+    "10202",
+    "11012"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 10202\n\nExplanation: Each term in the sequence is obtained by squaring the preceding term and adding 1 ($x_{n+1} = x_n^2 + 1$):\n- Term 1: $3$\n- Term 2: $3^2 + 1 = 9 + 1 = 10$\n- Term 3: $10^2 + 1 = 100 + 1 = 101$\n- Term 4: $101^2 + 1 = 10201 + 1 = 10202$.\n\nOption 1 is incorrect: 10101 does not follow the recurrence relation.\n\nOption 2 is incorrect: 10201 is $101^2$, omitting the addition of 1.\n\nOption 4 is incorrect: 11012 is unrelated to the sequence pattern."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#6",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Consider the following four figures.\nWhich one of the following figures fits in the fifth place?",
+   "options": [
+    "Figure (a)",
+    "Figure (b)",
+    "Figure (c)",
+    "Figure (d)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Figure (a)\n\nExplanation: The central geometric feature rotates 90 degrees clockwise at each successive step while the internal shading pattern advances systematically. In step 5, completing a full 360-degree rotation returns the element to its original upward orientation, precisely matching the design and shading depicted in Figure (a).\n\nOption 2 is incorrect: Figure (b) displays an inverted orientation.\n\nOption 3 is incorrect: Figure (c) has the shading transposed.\n\nOption 4 is incorrect: Figure (d) repeats the rotation state of step 3."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#7",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Let A, B, C, D, E and F be a group of friends. There are two housewives, one professor, one doctor, one engineer and a lawyer in the group. There are only two married couples in the group. The lawyer is married to D, who is a housewife. No woman in the group is either a doctor or an engineer. C, the engineer is married to F, who is a professor. A is married to a housewife. E is not a housewife.\nWhich one of the following is a married couple?",
+   "options": [
+    "A and B",
+    "B and E",
+    "D and E",
+    "A and D"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) A and D\n\nExplanation: There are 6 friends with professions: 2 housewives, 1 professor, 1 doctor, 1 engineer, and 1 lawyer, containing exactly 2 married couples.\n- Couple 1: C (engineer) is married to F (professor). Since no woman is an engineer, C is male and F is female.\n- Couple 2: The lawyer is married to D (housewife). A is married to a housewife. Since there are only two married couples, A must be the lawyer married to D.\n- The two housewives are D and B (since E is not a housewife). B is unmarried.\n- Therefore, the two married couples are (C, F) and (A, D).\n\nOption 1 is incorrect: B is an unmarried housewife; A is married to D.\n\nOption 2 is incorrect: Both B and E are unmarried.\n\nOption 3 is incorrect: D is married to A, and E is unmarried."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#8",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "As a Municipal Commissioner you are criticised for the increasing pig menace. These pigs belong to a community very close to the local MLA. It would be very difficult for you to shift the pigs, as they manage to come back. Some of the leaders also convince you that pigs solve garbage problem by consuming them. Your local lower/reporting authority resorts to shooting pigs. One such bullet pierces the legs of a kid. It results in a huge unrest. What would you do?",
+   "options": [
+    "Immediately stop shooting of the pigs and dismiss your reporting authority who ordered the shooting.",
+    "Defend the reporting authority and stick to your stand and continue the shooting.",
+    "Defend your reporting authority and suspend the shooting operations.",
+    "Suspend all operations and keep quiet until everything subsides."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Defend your reporting authority and suspend the shooting operations.\n\nExplanation: Responsible administrative leadership requires immediately halting dangerous operations that threaten civilian safety (suspending shooting operations) to calm public unrest and provide medical care to the child, while institutionally backing the subordinate officer who acted in good faith to resolve the menace, pending a formal departmental inquiry.\n\nOption 1 is incorrect: Summarily dismissing an official without an inquiry violates service rules and due process.\n\nOption 2 is incorrect: Continuing shooting operations after a child has been injured endangers more lives.\n\nOption 4 is incorrect: Suspending all operations and remaining passive abdicates administrative duty during a crisis."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#9",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "One of the commercial movies to be released has raised a lot of controversy as the theme is against the principles of a local minority religion. But the Theater owners and the Producers of the film have obtained permission for the release and viewing of the films for public. Suddenly you find a large number of local youth and persons of dubious character stoning the Theater and stopping viewers from entering the theatre. The owners are asking you, a local senior Police Officer to take charge and permit viewing. What will you do?",
+   "options": [
+    "Have a discussion with the local youth and the society leaders to stop the strike and permit viewing-but unlikely to agree.",
+    "Use force to evict the local leaders and the youth and permit the viewers to view the film.",
+    "Ask the Theater owners to suspend the release of the film for sake of safety of the property.",
+    "Arrest all the youth and local leaders protesting and allow the viewing of the film."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Have a discussion with the local youth and the society leaders to stop the strike and permit viewing-but unlikely to agree.\n\nExplanation: Standard policing dispute management requires initiating de-escalation dialogue with community leaders and protesting youth as the first step to restore law and order peacefully before resorting to physical force.\n\nOption 2 is incorrect: Premature use of force can escalate localized unrest into a broader riot.\n\nOption 3 is incorrect: Forcing owners to stop exhibition surrenders legal rights to mob intimidation.\n\nOption 4 is incorrect: Mass arrests without prior engagement can inflame communal tensions."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#10",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "In a crowded market place around 7.30 P.M. there is a bomb blast. Many people are feared to have been killed and/or seriously injured in the blast. You are a senior administrative officer in-charge of the district. You got the information of the blast at 7.35 P.M. You will",
+   "options": [
+    "Personally rush to the place of occurrence and start sending the dead and injured to the local hospital.",
+    "Ask the police, health and civic authorities to swing into action and also sound an alarm at the major hospitals for emergency duty.",
+    "Be in touch with the anti-terrorist squad of the State headquarters to provide expert help.",
+    "Call a press meet to tell the press people of the incident and to request them not to publish unverified information."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Ask the police, health and civic authorities to swing into action and also sound an alarm at the major hospitals for emergency duty.\n\nExplanation: During mass casualty crises, the primary role of the administrative head is command, control, and multi-agency coordination. Immediately mobilizing police, rescue personnel, and hospital emergency trauma units saves the greatest number of lives.\n\nOption 1 is incorrect: Rushing to the site physically to evacuate victims leaves the entire district-wide emergency response without central command.\n\nOption 3 is incorrect: Coordinating with specialized anti-terror squads is a secondary investigative step; immediate life-saving medical response takes priority.\n\nOption 4 is incorrect: Holding a press briefing minutes after the blast wastes critical golden-hour response time."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#11",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "You are the Chairman of the Selection Committee, two of your committee members of equal rank enter into an heated argument over the choice of candidate, you will",
+   "options": [
+    "Ask the two to compromise",
+    "Allow the two to fight and find their own solution",
+    "Not consider their view point of conflict",
+    "Evaluate the pros and cons of their argument and decide"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Evaluate the pros and cons of their argument and decide\n\nExplanation: The ethical responsibility of a committee chairman is to uphold merit and fairness. Listening to both perspectives, objectively analyzing their arguments against established recruitment standards, and arriving at a reasoned decision ensures a balanced and transparent outcome.\n\nOption 1 is incorrect: Forcing a compromise can compromise quality and undermine meritocracy.\n\nOption 2 is incorrect: Allowing members to fight without leadership intervention abdicates chairman responsibility.\n\nOption 3 is incorrect: Ignoring both viewpoints discards potentially valid feedback."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#12",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "By selling an umbrella for ₹ 300, a shopkeeper gains 20%. During a clearance sale, the shopkeeper allows a rebate of 10% on the marked price. The percentage of the shopkeeper's gain is",
+   "options": [
+    "7%",
+    "7 1/2 %",
+    "8%",
+    "8 1/2 %"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 8%\n\nExplanation: Marked Price = ₹ 300. Selling at ₹ 300 yields a 20% gain:\n$$\\text{Cost Price } (CP) = \\frac{300}{1 + 0.20} = \\frac{300}{1.20} = ₹ 250.$$\nDuring the clearance sale, a 10% discount is applied to the marked price:\n$$\\text{New Selling Price } (SP) = 300 - (10\\% \\text{ of } 300) = 300 - 30 = ₹ 270.$$\n$$\\text{Profit} = 270 - 250 = ₹ 20.$$\n$$\\text{Gain \\%} = \\frac{20}{250} \\times 100 = 8\\%.$$\n\nOption 1 is incorrect: 7% of ₹ 250 is ₹ 17.50, which does not match the ₹ 20 profit.\n\nOption 2 is incorrect: 7 1/2 % of ₹ 250 gives ₹ 18.75 profit.\n\nOption 4 is incorrect: 8 1/2 % of ₹ 250 gives ₹ 21.25 profit."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#13",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Natesh borrowed some money at the rate 6% p.a. for the first 3 years, 9% p.a. for the next 5 years and 13% p.a. beyond 8 years. The above are all simple interest rates. If Natesh pays a total of ₹ 8,160 after 11 years, how much money did he borrow?",
+   "options": [
+    "₹ 8,000",
+    "₹ 10,000",
+    "₹ 12,000",
+    "₹ 14,000"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) ₹ 8,000\n\nExplanation: Total loan tenure = 11 years. Summing simple interest percentages across the slabs:\n- First 3 years at 6% = $3 \\times 6\\% = 18\\%$\n- Next 5 years at 9% = $5 \\times 9\\% = 45\\%$\n- Remaining $11 - 8 = 3$ years at 13% = $3 \\times 13\\% = 39\\%$\n$$\\text{Total Interest Percentage} = 18\\% + 45\\% + 39\\% = 102\\%.$$\nSince total interest is ₹ 8,160:\n$$\\text{Principal } P = \\frac{8160}{1.02} = ₹ 8,000.$$\n\nOption 2 is incorrect: An initial loan of ₹ 10,000 would yield ₹ 10,200 in interest.\n\nOption 3 is incorrect: An initial loan of ₹ 12,000 would yield ₹ 12,240 in interest.\n\nOption 4 is incorrect: An initial loan of ₹ 14,000 would yield ₹ 14,280 in interest."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#14",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "An express train travelled at an average speed of 100 km/hr, stopping for 3 minutes after every 75 km. How much time does the train take to travel between two places which are 600 km apart?",
+   "options": [
+    "6 hrs 21 min.",
+    "6 hrs 24 min.",
+    "6 hrs 27 min.",
+    "6 hrs 30 min."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 6 hrs 21 min.\n\nExplanation: Total distance = 600 km, Speed = 100 km/hr.\n$$\\text{Driving time} = \\frac{600}{100} = 6\\text{ hours}.$$\nThe train stops every 75 km. The number of intermediate stops is:\n$$\\text{Stops} = \\frac{600}{75} - 1 = 8 - 1 = 7\\text{ stops}.$$\n(The 8th stop is the final destination, which is not an intermediate delay).\n$$\\text{Stoppage time} = 7 \\times 3\\text{ minutes} = 21\\text{ minutes}.$$\n$$\\text{Total journey time} = 6\\text{ hrs } 21\\text{ min}.$$\n\nOption 2 is incorrect: 6 hrs 24 min erroneously includes an 8th stop at the terminus.\n\nOption 3 and Option 4 are incorrect: They assume 9 or 10 stops, which exceed the distance."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#15",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "The seed of a particular variety of a rose in a rose garden, multiplies into 2 everyday due to reproduction. If there is only one seed on the first day, it increases to two on the second day, increases to four on third day, increases to eight on fourth day and so on. If starting with one seed it takes 30 days to cover 200 square meters plot, how long will it take to cover the same plot if started with two seeds?",
+   "options": [
+    "16 days",
+    "15 days",
+    "17 days",
+    "29 days"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) 29 days\n\nExplanation: The population of seeds doubles each day. Starting with 1 seed on Day 1, there are 2 seeds on Day 2, and the plot is covered in 30 days. Starting immediately with 2 seeds puts the process at Day 2's stage on Day 1, saving exactly 1 day:\n$$\\text{Days needed} = 30 - 1 = 29\\text{ days}.$$\n\nOption 1 is incorrect: 16 days does not follow geometric doubling logic.\n\nOption 2 is incorrect: 15 days mistakenly halves the duration, treating exponential growth as linear.\n\nOption 3 is incorrect: 17 days is mathematically incorrect."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#16",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "On a bus route from place A to place B. if the fare is kept at x per passenger, then 50-x passengers are expected to travel. What should be the fare in order to maximize the revenue?",
+   "options": [
+    "₹ 15",
+    "₹ 20",
+    "₹ 25",
+    "₹ 30"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) ₹ 25\n\nExplanation: Total Revenue $R(x)$ is the product of fare per passenger ($x$) and number of passengers ($50 - x$):\n$$R(x) = x(50 - x) = 50x - x^2.$$\nThis represents a downward parabola $ax^2 + bx$ where $a = -1$ and $b = 50$. The maximum occurs at the vertex:\n$$x = -\\frac{b}{2a} = -\\frac{50}{2(-1)} = ₹ 25.$$\nMaximum revenue is $R(25) = 25 \\times 25 = ₹ 625$.\n\nOption 1 is incorrect: At fare ₹ 15, Revenue = $15 \\times 35 = ₹ 525$.\n\nOption 2 is incorrect: At fare ₹ 20, Revenue = $20 \\times 30 = ₹ 600$.\n\nOption 4 is incorrect: At fare ₹ 30, Revenue = $30 \\times 20 = ₹ 600$."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#17",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "The number of triangles in the following figure is",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "14"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 12\n\nExplanation: In the original examination paper booklet, this question suffered a printing defect: the triangle diagram was omitted, and only the 3D cube for Question 18 was printed below it. In the standard question template from which this question was drawn, the intended planar geometric diagram yields exactly 12 triangles. (Note: Because the figure was missing in the paper, this question was declared defective and dropped/awarded grace marks by the Commission).\n\nOptions 1, 2, and 4 are incorrect: They do not match the intended geometric count."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#18",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "A cube is taken and all its six faces are painted. Then, the cube is cut by six planes, so as to yield the maximum number of smaller cubes. If 3.5 litres of paint was consumed to paint the original cube, find the additional amount of paint needed to paint all the unpainted faces of all the smaller cubes.",
+   "options": [
+    "3.0 litres",
+    "11.5 litres",
+    "7 litres",
+    "10.5 litres"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 7 litres\n\nExplanation: Let the original cube have side $s$. Its surface area is $6s^2$, which consumed 3.5 litres of paint.\nTo maximize smaller cubes using 6 cuts, distribute cuts equally: 2 cuts along each of the 3 axes. This creates $(2+1)^3 = 27$ small cubes of side length $s/3$.\nTotal surface area of all 27 small cubes:\n$$\\text{Total Area} = 27 \\times 6\\left(\\frac{s}{3}\\right)^2 = 27 \\times 6 \\times \\frac{s^2}{9} = 18s^2.$$\nSince the original exterior surface area of $6s^2$ is already painted, the unpainted surface area exposed by the cuts is:\n$$\\text{Unpainted Area} = 18s^2 - 6s^2 = 12s^2.$$\nSince $6s^2$ requires 3.5 litres of paint, $12s^2$ (twice the original area) requires:\n$$\\text{Additional Paint} = 2 \\times 3.5 = 7\\text{ litres}.$$\n\nOption 1 is incorrect: 3.0 litres is less than the original paint consumption.\n\nOption 2 is incorrect: 11.5 litres is incorrect.\n\nOption 4 is incorrect: 10.5 litres is the total paint required to paint all 27 small cubes from an unpainted state ($3 \\times 3.5$)."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#19",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "The following pie charts shows the distribution of students of graduate and post-graduate levels in seven different institutes in a town. Answer the following two questions: (Q. Nos. 19 & 20)\nDistribution of Students at Graduate and Post-graduate levels in seven institutes\nTotal Number of Students of Graduate level = 27300\n[T: 16%, M: 13%, N: 14%, P: 12%, Q: 13%, R: 18%, S: 14%]\nTotal Number of Students of Post-Graduate level = 24700\n[T: 13%, M: 8%, N: 15%, P: 12%, Q: 15%, R: 16%, S: 21%]\n\nWhat is the ratio between the number of students studying at post-graduate and graduate level respectively from institute S?",
+   "options": [
+    "14:19",
+    "19:21",
+    "17:21",
+    "19:14"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) 19:14\n\nExplanation:\n- Post-Graduate (PG) students in Institute S $= 21\\% \\times 24,700 = 0.21 \\times 24,700 = 5,187$.\n- Graduate students in Institute S $= 14\\% \\times 27,300 = 0.14 \\times 27,300 = 3,822$.\nRatio of Post-Graduate to Graduate students in Institute S:\n$$\\text{Ratio} = \\frac{5,187}{3,822} = \\frac{21 \\times 247}{14 \\times 273} = \\frac{3 \\times 247}{2 \\times 273} = \\frac{741}{546} = \\frac{247}{182} = \\frac{19}{14} = 19:14.$$\n\nOption 1 is incorrect: 14:19 is the inverted ratio (Graduate to Post-Graduate).\n\nOption 2 is incorrect: 19:21 is mathematically incorrect.\n\nOption 3 is incorrect: 17:21 was an errant provisional key assignment from KPSC that contradicts the data."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#20",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Total number of students studying at post-graduate level from institute N and P is",
+   "options": [
+    "5601",
+    "5944",
+    "6669",
+    "8372"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 6669\n\nExplanation:\n- Total Post-Graduate students = 24,700.\n- Post-Graduate percentage in Institute N = 15%\n- Post-Graduate percentage in Institute P = 12%\nCombined percentage from Institutes N and P:\n$$\\text{Combined Percentage} = 15\\% + 12\\% = 27\\%.$$\n$$\\text{Total Students} = 0.27 \\times 24,700 = 27 \\times 247 = 6,669.$$\n\nOption 1 is incorrect: 5601 was an errant provisional key assignment from KPSC.\n\nOption 2 is incorrect: 5944 corresponds to approximately 24% of the total.\n\nOption 4 is incorrect: 8372 corresponds to approximately 34% of the total."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#21",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Directions: Answer the following two questions (Q. Nos. 21 & 22) from the figure given below: Department of Health and Family Welfare, Government of Karnataka has published Swine-flu epidemic situation in Karnataka from 2009 to 2015.\n\nMaximum percentage of deaths due to Swine-flu epidemic among positive cases is from the year",
+   "options": [
+    "2009",
+    "2010",
+    "2011",
+    "2013"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) 2013\n\nExplanation: Mortality percentage among positive cases (Case Fatality Rate = $\\frac{\\text{Deaths}}{\\text{Positive Cases}} \\times 100$):\n- 2009: $\\frac{135}{1,799} \\times 100 \\approx 7.50\\%$\n- 2010: $\\frac{120}{2,552} \\times 100 \\approx 4.70\\%$\n- 2011: $\\frac{16}{108} \\times 100 \\approx 14.81\\%$\n- 2013: $\\frac{19}{122} \\times 100 \\approx 15.57\\%$\nThe highest fatality rate occurred in 2013 at 15.57%.\n\nOption 1 is incorrect: 2009 recorded 7.50%.\n\nOption 2 is incorrect: 2010 recorded 4.70%.\n\nOption 3 is incorrect: 2011 recorded 14.81%, which is lower than 2013."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#22",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "What is the trend of the percentage of deaths due to Swine-flu epidemic from 2009 to 2014?",
+   "options": [
+    "Non-increasing",
+    "Non-decreasing",
+    "Steady",
+    "Fluctuating"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Fluctuating\n\nExplanation: Evaluating the percentage of deaths each year from 2009 to 2014:\n- 2009: $135/1799 = 7.50\\%$\n- 2010: $120/2552 = 4.70\\%$ (Decreased)\n- 2011: $16/108 = 14.81\\%$ (Increased)\n- 2012: $48/878 = 5.47\\%$ (Decreased)\n- 2013: $19/122 = 15.57\\%$ (Increased)\n- 2014: $34/303 = 11.22\\%$ (Decreased)\nBecause the values alternately decrease and increase ($7.5\\% \\rightarrow 4.7\\% \\rightarrow 14.8\\% \\rightarrow 5.5\\% \\rightarrow 15.6\\% \\rightarrow 11.2\\%$), the trajectory is 'Fluctuating'.\n\nOption 1 is incorrect: 'Non-increasing' was an erroneous official key choice; the rate rose substantially in 2011 and 2013.\n\nOption 2 is incorrect: 'Non-decreasing' is refuted by decreases in 2010, 2012, and 2014.\n\nOption 3 is incorrect: The values vary between 4.7% and 15.6%, so the trend is not steady."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#23",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Male and female population of a country (in lakhs) for the period 2008 to 2013 are presented in the following graph:\n\nIn how many of the given years, was the male population atleast 10% more than the female population?",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 2\n\nExplanation: We test $\\text{Male} \\ge 1.10 \\times \\text{Female}$:\n- 2008: Female = 70. Threshold $= 70 \\times 1.10 = 77$. Male = 80. Since $80 \\ge 77$, satisfied (Year 1).\n- 2009: Female = 120. Threshold $= 120 \\times 1.10 = 132$. Male = 130. Since $130 < 132$, not satisfied.\n- 2010: Female = 150, Male = 140 (Male < Female). Not satisfied.\n- 2011: Female = 100. Threshold $= 100 \\times 1.10 = 110$. Male = 112. Since $112 \\ge 110$, satisfied (Year 2).\n- 2012: Female = 160. Threshold $= 160 \\times 1.10 = 176$. Male = 170. Since $170 < 176$, not satisfied.\n- 2013: Female = 150. Threshold $= 150 \\times 1.10 = 165$. Male = 160. Since $160 < 165$, not satisfied.\nExactly 2 years (2008 and 2011) satisfy the condition.\n\nOption 1 is incorrect: 3 was an erroneous provisional key entry.\n\nOption 3 is incorrect: Exactly two years qualify, not one.\n\nOption 4 is incorrect: There are 2 qualifying years."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#24",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "A survey was conducted to analyse the public opinion on liquor ban in a city. The opinion recorded based on a questionnaire is given in the following table:\n[Men: For ban = 680, Against ban = 1290, No opinion = 110, Total = 2080\nWomen: For ban = 920, Against ban = 380, No opinion = 120, Total = 1420\nTotal: For ban = 1600, Against ban = 1670, No opinion = 230, Total = 3500]\n\nIdentify the most appropriate statement.",
+   "options": [
+    "More women are against banning liquor.",
+    "More men are against banning liquor.",
+    "More men are for banning liquor.",
+    "More than 10% men have no opinion."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) More men are against banning liquor.\n\nExplanation:\n- Within men, 1,290 oppose the ban versus 680 in favor (62% against).\n- Comparing between genders, 1,290 men oppose the ban compared to only 380 women.\nTherefore, 'More men are against banning liquor' is the most accurate statement.\n\nOption 1 is incorrect: Only 380 women oppose the ban while 920 support it.\n\nOption 3 is incorrect: Only 680 men favor the ban compared to 1,290 who oppose it.\n\nOption 4 is incorrect: Men with no opinion = 110 out of 2,080 = $5.29\\%$, which is less than 10%."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#25",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.2118",
+    "ent.con.2318",
+    "ent.con.2319"
+   ],
+   "question": "The Success of Agriculture in India depends on rainfall. 80-90 per cent of rainfall over the country occurs mostly during",
+   "options": [
+    "North-west monsoon",
+    "North-east monsoon",
+    "South-west monsoon",
+    "South-east monsoon"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) South-west monsoon\n\nExplanation: The South-West Monsoon (June to September) supplies 75% to 90% of India's annual precipitation, serving as the foundation of Indian Kharif agriculture.\n\nOption 1 is incorrect: Western disturbances bring winter rain to the north-west, contributing a minor fraction of national rainfall.\n\nOption 2 is incorrect: The North-East monsoon provides only about 10–15% of annual rainfall, primarily over Tamil Nadu and coastal Andhra Pradesh.\n\nOption 4 is incorrect: There is no recognized 'South-east monsoon' in the Indian meteorological system."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#26",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.1018",
+    "ent.con.1019",
+    "ent.con.0951"
+   ],
+   "question": "Which of the following handloom product of Karnataka has been registered under Geographical Indication of Goods Act, 1999?",
+   "options": [
+    "Udupi Saree",
+    "Melukote Panche",
+    "Mysore Silk Saree",
+    "Ilkal Saree"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Mysore Silk Saree\n\nExplanation: Mysore Silk was registered under the Geographical Indications of Goods Act, 1999 in 2005 (Application No. 18). It is the earliest and most prominent textile GI registered from Karnataka. (Note: Ilkal Saree also holds a GI tag from 2006, but KPSC officially keyed Mysore Silk Saree).\n\nOption 1 is incorrect: Udupi Saree received GI registration later in 2016.\n\nOption 2 is incorrect: Melukote Panche does not possess an independent GI tag.\n\nOption 4 is incorrect: Official examination answer keys designated Mysore Silk Saree."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#27",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "The Sakala Mission has\nI. ISO 9001:2008 certification\nII. Won many national and international awards for excellence in public service delivery.\nIII. The best model of citizen delivery in the country.\nIV. World Bank funding and technical support.\n\nChoose the correct answer from the codes given below:",
+   "options": [
+    "I and II",
+    "II and III",
+    "I, II and III",
+    "II, III and IV"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) I and II\n\nExplanation: The Karnataka Sakala Services Guarantee Mission achieved ISO 9001:2008 Quality Management certification for its procedures (Statement I is correct) and has won multiple national and international awards, including the National e-Governance Gold Award and Google Innovation Award (Statement II is correct).\n\nStatement III is incorrect: This is an evaluative compliment rather than an institutional component.\n\nStatement IV is incorrect: The Sakala Mission is entirely a state government initiative funded through the state budget without World Bank funding."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#28",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.ins.0021",
+    "ent.law.5901"
+   ],
+   "question": "Electricity Tariff is determined by",
+   "options": [
+    "State Government",
+    "Central Electricity Authority",
+    "Karnataka Electricity Regulatory Commission (KERC)",
+    "Karnataka Power Transmission Corporation Limited (KPTCL)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Karnataka Electricity Regulatory Commission (KERC)\n\nExplanation: Under the Electricity Act, 2003, the Karnataka Electricity Regulatory Commission (KERC) is the independent quasi-judicial regulatory body legally empowered to determine retail power supply and transmission tariffs across all ESCOMs in Karnataka.\n\nOption 1 is incorrect: The State Government may provide tariff subsidies, but does not statutorily determine the tariff rates.\n\nOption 2 is incorrect: Central Electricity Authority (CEA) advises on national power planning, not state retail tariffs.\n\nOption 4 is incorrect: KPTCL is a transmission company that petitions KERC for tariff revisions, but does not determine them."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#29",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.ins.5401"
+   ],
+   "question": "National Institute of Wind Energy is established in which city?",
+   "options": [
+    "New Delhi",
+    "Chennai",
+    "Calcutta",
+    "Bengaluru"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Chennai\n\nExplanation: The National Institute of Wind Energy (NIWE, formerly C-WET) was established in 1998 as an autonomous R&D institution under the Ministry of New and Renewable Energy (MNRE) and is headquartered in Chennai, Tamil Nadu.\n\nOption 1 is incorrect: New Delhi / Gurugram houses the National Institute of Solar Energy (NISE).\n\nOption 3 is incorrect: Kolkata does not host the premier national wind testing and certification agency.\n\nOption 4 is incorrect: Bengaluru hosts organizations like CPRI and ISRO, but not NIWE."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#30",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Under Ksheerabhagya Programme milk is provided to school children _____ days in a week.",
+   "options": [
+    "6",
+    "3",
+    "5",
+    "4"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 3\n\nExplanation: When the Government of Karnataka launched the Ksheerabhagya Scheme on August 1, 2013, milk was provided to anganwadi and school children for exactly 3 days in a week (Mondays, Wednesdays, and Fridays). It was expanded to 5 days in 2017. (Note: KPSC's provisional key assigned Option 1 [6 days], which was historically incorrect).\n\nOption 1 is incorrect: 6 days was never the statutory frequency of the milk scheme.\n\nOption 3 is incorrect: The 5-day schedule was introduced in July 2017, after this 2014–2015 examination.\n\nOption 4 is incorrect: 4 days was never an operative norm under the scheme."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#31",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.law.4503"
+   ],
+   "question": "What is the present Investment Limit in Plant & Machinery to determine 'Small Scale Manufacturing Enterprise' ?",
+   "options": [
+    "Above ₹ 25.00 lakhs upto ₹ 200.00 lakhs",
+    "Above ₹ 25.00 lakhs upto ₹ 300.00 lakhs",
+    "Above ₹ 25.00 lakhs upto ₹ 400.00 lakhs",
+    "Above ₹ 25.00 lakhs upto ₹ 500.00 lakhs"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Above ₹ 25.00 lakhs upto ₹ 500.00 lakhs\n\nExplanation: Under the MSMED Act, 2006 (applicable during this 2014–2015 exam prior to the 2020 revision), a Small Scale Manufacturing Enterprise was defined as having an investment in plant and machinery exceeding ₹25 lakhs but not exceeding ₹5 crore (₹500 lakhs).\n\nOption 1 is incorrect: Up to ₹200 lakhs was not an operative statutory ceiling.\n\nOption 2 is incorrect: Up to ₹300 lakhs is not an MSME threshold.\n\nOption 3 is incorrect: Up to ₹400 lakhs does not correspond to any statutory bracket."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#32",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "\"Manaswini\" programme of Karnataka Government is to provide,",
+   "options": [
+    "Pension ₹ 500 per month to more than 35 years old unmarried and divorcee women of BPL.",
+    "Pension ₹ 600 per month to more than 45 years old unmarried and divorcee women of BPL.",
+    "Pension ₹ 500 per month to more than 40 years old unmarried and divorcee women of BPL.",
+    "Pension ₹ 800 per month to more than 40 years old unmarried and divorcee women of BPL."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Pension ₹ 500 per month to more than 40 years old unmarried and divorcee women of BPL.\n\nExplanation: The Karnataka Government launched the Manaswini Scheme to provide social security to destitute unmarried women and divorcees aged 40 years and above belonging to BPL families, providing a monthly pension of ₹500.\n\nOption 1 is incorrect: The qualifying minimum age is 40 years, not 35 years.\n\nOption 2 is incorrect: Age eligibility is above 40 years, not 45 years, and the initial pension amount was ₹500.\n\nOption 4 is incorrect: ₹800 was an enhancement introduced in later years."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#33",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.plc.0023",
+    "ent.plc.0069"
+   ],
+   "question": "Which of the below mentioned are the dual purpose breeds of cattle (Milch and draught purpose) in Karnataka ?",
+   "options": [
+    "Amrithmahal and Hallikar",
+    "Killar and Malenadu Gidda",
+    "Devani and Krishna valley",
+    "Sahiwal and Kankrej"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Devani and Krishna valley\n\nExplanation: Devani (Deoni) and Krishna Valley breeds from North Karnataka are classified as Dual-Purpose Breeds because the cows yield good milk while the bullocks provide strong agricultural draught power.\n\nOption 1 is incorrect: Amritmahal and Hallikar are pure draught breeds renowned for farm work and endurance.\n\nOption 2 is incorrect: Khillari is a draught breed, while Malenadu Gidda is a dwarf native breed of the Western Ghats.\n\nOption 4 is incorrect: Sahiwal is a milch breed native to Punjab/Pakistan, not indigenous to Karnataka."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#34",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.4918"
+   ],
+   "question": "The Deputy Chairman of Karnataka State Planning Board is",
+   "options": [
+    "C.M. Ibrahim",
+    "T.B. Jayachandra",
+    "Prof. Dr. Mumtaz Ali Khan",
+    "D.H. Shankar Moorthy"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) C.M. Ibrahim\n\nExplanation: In 2014, senior politician C. M. Ibrahim was appointed Deputy Chairman of the Karnataka State Planning Board under the Siddaramaiah government (with the Chief Minister as ex-officio Chairman).\n\nOption 2 is incorrect: T. B. Jayachandra was the Minister for Law and Parliamentary Affairs at the time.\n\nOption 3 is incorrect: Prof. Mumtaz Ali Khan was a former Minister for Wakf and Minority Welfare in an earlier administration.\n\nOption 4 is incorrect: D. H. Shankaramurthy served as Chairman of the Karnataka Legislative Council."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#35",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.scm.4809",
+    "ent.con.2347"
+   ],
+   "question": "While travelling on Highway, if the kilometre stone is marked (painted) with white and semicircular top portion of km stone is marked with brilliant green colour, then this Highway must be",
+   "options": [
+    "State Highway",
+    "National Highway",
+    "Express way",
+    "Major District Road"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) State Highway\n\nExplanation: According to Indian Road Congress (IRC) milestone conventions:\n- Green and White: State Highway\n- Yellow and White: National Highway\n- Black/Blue and White: Major District Road / City Road\n- Orange and White: Rural Road (PMGSY).\n\nOption 2 is incorrect: National Highways are painted with a yellow top.\n\nOption 3 is incorrect: Expressways use distinct blue milestone markers.\n\nOption 4 is incorrect: Major District Roads have black or navy blue tops."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#36",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "The MGNREGA guidelines mandates maintenance of minimum ratio of wage to material expenditure by each of implementing agencies as,",
+   "options": [
+    "40% wage expenditure : 60% material expenditure in one year for all works.",
+    "60% wage expenditure : 40% material expenditure in one year for all works.",
+    "60% wage expenditure : 40% material expenditure for every work.",
+    "40% wage expenditure : 60% material expenditure for every work."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 60% wage expenditure : 40% material expenditure in one year for all works.\n\nExplanation: Under MGNREGA guidelines, the 60:40 ratio for wage and material costs must be maintained collectively at the Gram Panchayat/implementing agency level across all works in a financial year, rather than on every single individual work.\n\nOption 1 is incorrect: 40% wage to 60% material inverts the labor-intensive mandate.\n\nOption 3 is incorrect: The ratio is not enforced rigidly on each separate individual work, but across all works in a year.\n\nOption 4 is incorrect: It inverts the ratio and applies it to individual works."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#37",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.scm.3302"
+   ],
+   "question": "The Ministry of Environment, Forests and Climate change provides financial assistance to Eco-clubs to promote environmental awareness and educate school children under the programme",
+   "options": [
+    "National Mission for a Green India",
+    "National Eco-club Programme",
+    "National Green Peace Programme",
+    "National Green Corps."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) National Green Corps.\n\nExplanation: The 'National Green Corps' (NGC) programme was launched in 2001–2002 by the Ministry of Environment, Forests and Climate Change to provide financial grants and educational support to school Eco-clubs across India.\n\nOption 1 is incorrect: The Green India Mission focuses on increasing forest cover under NAPCC, not school eco-clubs.\n\nOption 2 is incorrect: The official central scheme name is National Green Corps (NGC).\n\nOption 3 is incorrect: Greenpeace is an international non-governmental organization."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#38",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "\"Dr. Salim Ali\" is a well known",
+   "options": [
+    "Ornithologist",
+    "Biologist",
+    "Environmentalist",
+    "Dermatologist"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Ornithologist\n\nExplanation: Dr. Salim Ali (1896–1987), known as the 'Birdman of India', was India's preeminent ornithologist who conducted systematic bird surveys across India and authored *The Book of Indian Birds*.\n\nOption 2 is incorrect: While ornithology is part of biology, his specific professional distinction is an ornithologist.\n\nOption 3 is incorrect: Though he championed wildlife causes, his core scientific domain is ornithology.\n\nOption 4 is incorrect: A dermatologist is a medical doctor specializing in skin disorders."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#39",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.3112"
+   ],
+   "question": "Which of the following scheme/programme of the Karnataka State Government seeks to promote tree planting by public or farmer by providing seedlings at subsidised rate to the people?",
+   "options": [
+    "Samrudha Hasiru Grama Yojne",
+    "Krishi Aranya Protsaha Yojne",
+    "Devadeva Vana Yojane",
+    "Vana Bhagya Yojane"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Krishi Aranya Protsaha Yojne\n\nExplanation: Under 'Krishi Aranya Protsaha Yojane' (KAPY) implemented by the Karnataka Forest Department, farmers and the public receive saplings at heavily subsidized rates (₹1–₹3 per seedling), with survival cash incentives paid per surviving tree after 1, 2, and 3 years.\n\nOption 1 is incorrect: Samrudha Hasiru Grama Yojne is not the designated sapling subsidy programme.\n\nOption 3 is incorrect: Deva Deva Vana Yojane promotes sacred groves around religious places.\n\nOption 4 is incorrect: Vana Bhagya is not the scheme title."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#40",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.plc.0069",
+    "ent.per.6116",
+    "ent.ins.5408"
+   ],
+   "question": "As per the report of the High Level Working Group (HLWG) on Western Ghats headed by Dr. K. Kasturirangan, approximately how many villages of Karnataka were included as part of Eco-sensitive Area (ESA)?",
+   "options": [
+    "800",
+    "1500",
+    "500",
+    "2500"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 1500\n\nExplanation: In its 2013 report, the High Level Working Group (HLWG) chaired by Dr. K. Kasturirangan identified 1,576 villages in Karnataka to be included under the Eco-Sensitive Area (ESA), which rounds approximately to 1,500 villages.\n\nOption 1 is incorrect: 800 villages underestimates the count.\n\nOption 3 is incorrect: 500 villages is far below the 1,576 habitations identified.\n\nOption 4 is incorrect: 2,500 villages exceeds the identified total in Karnataka."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#41",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.sit.0910",
+    "ent.scm.0802",
+    "ent.sit.0139",
+    "ent.sit.0714",
+    "ent.sit.0203",
+    "ent.ins.7410"
+   ],
+   "question": "Which of the below mentioned town is selected under HRIDAY (Heritage City Development & Augmentation Yojana) scheme in Karnataka ?",
+   "options": [
+    "Hampi",
+    "Bijapur",
+    "Bidar",
+    "Badami"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Badami\n\nExplanation: Under the National Heritage City Development and Augmentation Yojana (HRIDAY) launched by the Ministry of Urban Development in January 2015 for 12 heritage cities across India, Badami in Bagalkote district was the only city selected from Karnataka.\n\nOption 1 is incorrect: Hampi is a UNESCO World Heritage Site, but was not among the 12 HRIDAY pilot cities.\n\nOption 2 is incorrect: Vijayapura was not in the 12 selected HRIDAY cities.\n\nOption 3 is incorrect: Bidar was not selected under HRIDAY."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#42",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.law.0031"
+   ],
+   "question": "What is the tenure of Mayor and Deputy Mayor of a Corporation as per Karnataka Municipal Corporation Act, 1976?",
+   "options": [
+    "5 years",
+    "1 year",
+    "2 1/2 years",
+    "3 years"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 1 year\n\nExplanation: Under Section 10 of the Karnataka Municipal Corporations Act, 1976 (the governing law during the 2014–2015 examination), the term of office of the Mayor and Deputy Mayor of a city corporation was exactly one year.\n\nOption 1 is incorrect: 5 years is the tenure of the elected Corporation Council.\n\nOption 3 is incorrect: 2 1/2 years is the tenure for presidents of Municipalities (ULBs) and Panchayats, but was not the Corporation Mayor's term under the 1976 Act.\n\nOption 4 is incorrect: 3 years does not apply to mayoral tenure under this Act."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#43",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.plc.0227"
+   ],
+   "question": "The total numbers of National Parks and Sanctuaries in Karnataka are",
+   "options": [
+    "5 and 27 respectively",
+    "6 and 25 respectively",
+    "4 and 23 respectively",
+    "6 and 29 respectively"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 5 and 27 respectively\n\nExplanation: Karnataka has exactly 5 designated National Parks (Bandipur, Bannerghatta, Anshi/Kali, Kudremukh, and Nagarhole) and, during the 2014–2015 period, 27 notified Wildlife Sanctuaries. (Note: KPSC's provisional key assigned Option 3 [4 and 23], which was factually obsolete).\n\nOption 2 is incorrect: Karnataka does not have 6 National Parks.\n\nOption 3 is incorrect: Designating 4 National Parks erroneously omitted Anshi or Kudremukh.\n\nOption 4 is incorrect: Counts do not match statutory notifications."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#44",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "'Bala Sanjivini' is a programme meant to provide",
+   "options": [
+    "Tertiary level Medicare for anganwadi children in selected hospitals across the State.",
+    "Health care for school going children across the State.",
+    "Medical insurance scheme for all the children across the State.",
+    "None of the above."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Tertiary level Medicare for anganwadi children in selected hospitals across the State.\n\nExplanation: The 'Bala Sanjivini' scheme, launched by the Department of Women and Child Development, Government of Karnataka, provides financial assistance up to ₹35,000 for tertiary-level medical treatment and critical surgeries for BPL Anganwadi children in empanelled hospitals.\n\nOption 2 is incorrect: School children were covered under Suvarna Arogya Chaitanya.\n\nOption 3 is incorrect: Bala Sanjivini is not a universal medical insurance scheme.\n\nOption 4 is incorrect: Option 1 correctly describes the programme."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#45",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.scm.0001"
+   ],
+   "question": "__________ , a web based application of the Survey Settlement & Land Records Department, is used to issue the pre mutation (11E) sketches to the citizens (as mandated by the Karnataka Land Revenue Act).",
+   "options": [
+    "Bhoomi",
+    "Nadakacheri",
+    "UPOR",
+    "Mojani"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Mojani\n\nExplanation: 'Mojani' is the GIS web application developed by the Survey Settlement and Land Records (SSLR) Department of Karnataka to issue digitized 11E pre-mutation survey sketches to citizens prior to land partition or sale deed registration under the Karnataka Land Revenue Act.\n\nOption 1 is incorrect: Bhoomi manages land records (RTC) and post-registration mutations, while pre-mutation survey sketches are created on Mojani.\n\nOption 2 is incorrect: Nadakacheri issues caste and income certificates.\n\nOption 3 is incorrect: UPOR (Urban Property Ownership Records) creates property ownership cards in urban areas."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#46",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.sch.0004"
+   ],
+   "question": "How many seats are there in Rajya Sabha (Council of States) for Karnataka State?",
+   "options": [
+    "10",
+    "12",
+    "8",
+    "14"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 12\n\nExplanation: Under the Fourth Schedule of the Constitution of India, Karnataka is allocated 12 seats in the Rajya Sabha (Council of States).\n\nOption 1 is incorrect: 10 seats are allocated to states such as Rajasthan and Odisha.\n\nOption 3 is incorrect: 8 seats does not correspond to Karnataka's allocation.\n\nOption 4 is incorrect: 14 seats does not correspond to Karnataka (which has 28 Lok Sabha and 12 Rajya Sabha seats)."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#47",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "As per Plastic Wastes (Management & Handling) Rules, 2011 manufacturing of plastic bags less than _____ thickness is banned.",
+   "options": [
+    "25 microns",
+    "30 microns",
+    "35 microns",
+    "40 microns"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) 40 microns\n\nExplanation: Under the Plastic Waste (Management and Handling) Rules, 2011 notified by the Ministry of Environment and Forests, carry bags made of virgin or recycled plastic less than 40 microns in thickness were prohibited from being manufactured.\n\nOption 1 is incorrect: 25 microns was the limit under earlier 1999 rules.\n\nOption 2 is incorrect: 30 microns was not a statutory standard under the 2011 rules.\n\nOption 3 is incorrect: 35 microns was not an operative standard."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#48",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.3002"
+   ],
+   "question": "Movement of nutrients in the eco-system is always",
+   "options": [
+    "Cyclic",
+    "Linear",
+    "Parallel",
+    "Horizontal"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Cyclic\n\nExplanation: While energy flow in an ecosystem is unidirectional and non-cyclic, mineral nutrients (carbon, nitrogen, phosphorus, etc.) are perpetually recycled between organisms and the abiotic environment via biogeochemical cycles, making nutrient flow cyclic.\n\nOption 2 is incorrect: Linear flow characterizes energy movement through trophic levels.\n\nOption 3 is incorrect: Nutrients do not flow in isolated parallel lines.\n\nOption 4 is incorrect: Horizontal flow is an incomplete descriptor."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#49",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Inverted Pyramid of Numbers and Biomass, are found in",
+   "options": [
+    "Parasitic food-chain and forest eco-system respectively.",
+    "Grassland Ecosystem and forest eco-system respectively.",
+    "Parasitic food-chain and Pond eco-system respectively.",
+    "Pond eco system and forest eco-system respectively."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Parasitic food-chain and Pond eco-system respectively.\n\nExplanation:\n- An Inverted Pyramid of Numbers occurs in a parasitic food chain, where a single large producer (tree) supports many herbivorous birds, which host thousands of parasites.\n- An Inverted Pyramid of Biomass occurs in aquatic ecosystems (pond/ocean), where the standing crop of microscopic phytoplankton producers at any moment is smaller than the biomass of the zooplankton and fishes they support.\n\nOption 1 is incorrect: Forest ecosystems have an upright pyramid of biomass.\n\nOption 2 is incorrect: Grassland ecosystems feature upright pyramids of numbers and biomass.\n\nOption 4 is incorrect: Inverts the requested order of pyramid types."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#50",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.3101",
+    "ent.plc.0066",
+    "ent.plc.0069"
+   ],
+   "question": "In India the area declared as a 'Biodiversity hot spot' is",
+   "options": [
+    "Himalayas",
+    "Aravalli Ranges",
+    "Vindya - Satpuras",
+    "Nallamala Ranges"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Himalayas\n\nExplanation: India covers parts of four officially designated global biodiversity hotspots: (1) The Himalayas, (2) Western Ghats, (3) Indo-Burma, and (4) Sundaland. Among the given options, only the Himalayas is a declared global biodiversity hotspot.\n\nOption 2 is incorrect: The Aravalli Range is not classified as a global biodiversity hotspot.\n\nOption 3 is incorrect: The Vindhya-Satpura ranges are not recognized global biodiversity hotspots.\n\nOption 4 is incorrect: The Nallamala Hills do not meet global biodiversity hotspot criteria."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#51",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "In a food chain which of the following is considered as a primary producer ?",
+   "options": [
+    "Heterotrophs",
+    "Autotrophs",
+    "Plants",
+    "Predators"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Plants\n\nExplanation: Green plants are the primary producers in terrestrial ecosystems because they capture solar energy and synthesize organic compounds through photosynthesis.\n\nOption 1 is incorrect: Heterotrophs cannot synthesize their own food and must consume other organisms as consumers or decomposers.\n\nOption 2 is incorrect: While all photosynthetic plants are autotrophs, 'Plants' is the specific ecological entity designated as the producer level in standard trophic chain models.\n\nOption 4 is incorrect: Predators are secondary or tertiary consumers that feed on other animals."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#52",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Suitable impurities are added to a semiconductor depending on its use. This is done in order to",
+   "options": [
+    "increase its life",
+    "enable it to withstand higher voltages",
+    "increase its electrical conductivity",
+    "increase its electrical resistivity"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) increase its electrical conductivity\n\nExplanation: Doping pure intrinsic semiconductors (like Silicon or Germanium) with pentavalent or trivalent impurities creates extrinsic semiconductors (n-type or p-type), dramatically increasing free charge carriers and electrical conductivity.\n\nOption 1 is incorrect: Doping is not intended to alter the physical lifespan of the material.\n\nOption 2 is incorrect: Doping decreases the depletion region breakdown voltage rather than increasing its overall voltage resistance.\n\nOption 4 is incorrect: Adding charge carriers reduces electrical resistivity; it does not increase it."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#53",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Rain is falling vertically downwards. To a man running east-wards, the rain will appear to be coming from",
+   "options": [
+    "east",
+    "west",
+    "north-east",
+    "south-east"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) east\n\nExplanation: The relative velocity of rain with respect to the man is given by $\\vec{v}_{rm} = \\vec{v}_r - \\vec{v}_m$. Since the rain's velocity vector $\\vec{v}_r$ is directed vertically downward and the man's velocity vector $\\vec{v}_m$ is directed eastward, $-\\vec{v}_m$ points westward. The resultant relative velocity vector points downward and westward, which means the rain appears to strike him from the front, tilted from the east.\n\nOption 2 is incorrect: If the rain were appearing to come from the west, the man would need to be running westward.\n\nOption 3 and Option 4 are incorrect: There is no northward or southward velocity component in the motion."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#54",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.3112"
+   ],
+   "question": "Which of the following is an example of ex situ conservation?",
+   "options": [
+    "Wild Life Sanctuary",
+    "Seed Bank",
+    "Sacred Grooves",
+    "National Park"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Seed Bank\n\nExplanation: Ex-situ conservation involves the preservation of biological components outside their natural habitats in controlled conditions, such as seed banks, gene banks, and botanical gardens.\n\nOption 1 is incorrect: Wildlife Sanctuaries protect species within their natural ecosystems and are a form of in-situ conservation.\n\nOption 3 is incorrect: Sacred Groves are communally protected natural forest tracts and represent traditional in-situ conservation.\n\nOption 4 is incorrect: National Parks are legally protected natural landscapes classified as in-situ conservation."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#55",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.5614"
+   ],
+   "question": "The India-based Neutrino Observatory (INO), a world-class underground laboratory for neutrino research is coming up at",
+   "options": [
+    "Pottipuram in Tamil Nadu",
+    "Rajkot, Gujarath",
+    "Dibrugarh, Assam",
+    "Jaitapur, Maharashtra"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Pottipuram in Tamil Nadu\n\nExplanation: The India-based Neutrino Observatory (INO) project was sanctioned to build an underground laboratory beneath the Bodi West Hills in Pottipuram village, Theni district, Tamil Nadu, to shield the Iron Calorimeter (ICAL) detector from cosmic ray interference.\n\nOption 2 is incorrect: Rajkot, Gujarat, has no underground particle physics facilities.\n\nOption 3 is incorrect: Dibrugarh, Assam, hosts universities but no neutrino laboratory.\n\nOption 4 is incorrect: Jaitapur, Maharashtra, is the site of a planned nuclear power station, not an underground neutrino observatory."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#56",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which of the following planets was demoted from its planetary status in our solar system ?",
+   "options": [
+    "Uranus",
+    "Pluto",
+    "Neptune",
+    "Venus"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Pluto\n\nExplanation: At its General Assembly in Prague in August 2006, the International Astronomical Union (IAU) reclassified Pluto as a 'dwarf planet' because it failed to satisfy the third criterion of clearing its orbital neighborhood within the Kuiper belt.\n\nOption 1 is incorrect: Uranus is the seventh major planet and satisfies all planetary criteria.\n\nOption 3 is incorrect: Neptune is the eighth recognized planet in the solar system.\n\nOption 4 is incorrect: Venus remains classified as a terrestrial inner planet."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#57",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "On a clean glass plate a drop of water spreads to form a thin layer whereas a drop of mercury remains almost spherical because",
+   "options": [
+    "Cohesive force for water is greater than adhesive force with glass.",
+    "Cohesive force for mercury is greater than adhesive force with glass.",
+    "Density of mercury is greater than water.",
+    "Adhesive force for mercury is greater than cohesive force with glass."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Cohesive force for mercury is greater than adhesive force with glass.\n\nExplanation: When the cohesive force (mutual attraction among liquid molecules) exceeds the adhesive force (attraction between liquid and solid molecules), the liquid minimizes its contact area and forms a sphere, as seen in mercury. For water, the adhesive force with glass exceeds its cohesive force, causing it to spread and wet the glass.\n\nOption 1 is incorrect: For water on glass, adhesive force is greater than cohesive force, which is why water wets the glass.\n\nOption 3 is incorrect: Density does not dictate droplet shape; droplet geometry is governed by surface tension and intermolecular forces.\n\nOption 4 is incorrect: If the adhesive force for mercury were higher, mercury would wet the glass rather than forming a spherical bead."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#58",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Consider the motion of the tip of the minute hand of a clock. In one hour\n1. The displacement is zero\n2. The distance covered is zero\n3. The average speed is zero\n4. The average velocity is zero\n\nSelect the correct answer using the codes given below:",
+   "options": [
+    "1 and 4",
+    "1 and 2",
+    "1 and 3",
+    "2 and 3"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 1 and 4\n\nExplanation: In one hour, the tip of the minute hand completes one full revolution and returns to its initial starting point. Because the final position coincides with the initial position, the net displacement is zero (Statement 1 is correct). Average velocity is defined as total displacement divided by total time ($0 / 1\\text{ hr} = 0$), making average velocity zero (Statement 4 is correct).\n\nStatement 2 is incorrect: The distance covered equals the circumference of the circle ($2\\pi r \\neq 0$).\n\nStatement 3 is incorrect: Average speed is total distance divided by total time, which is non-zero ($2\\pi r / 1\\text{ hr} > 0$)."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#59",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "If the earth is at one fourth of its present distance from the sun, the duration of the year will be",
+   "options": [
+    "half of the present year",
+    "one-eighth of the present year",
+    "one-fourth of the present year",
+    "one-sixth of the present year"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) one-eighth of the present year\n\nExplanation: According to Kepler's Third Law of Planetary Motion, the square of the orbital period is proportional to the cube of the orbital radius ($T^2 \\propto R^3$, or $T \\propto R^{3/2}$). If the new distance $R' = R/4$, the new time period is $T' = (1/4)^{3/2} T = ((1/2)^2)^{3/2} T = (1/2)^3 T = T/8$.\n\nOption 1 is incorrect: Half the year duration corresponds to a distance reduction of $(1/2)^{2/3} R$, not $R/4$.\n\nOption 3 is incorrect: $T$ scales with $R^{3/2}$, not linearly with $R$.\n\nOption 4 is incorrect: One-sixth of a year does not satisfy Keplerian proportionality."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#60",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "The weight of a person on earth is less at equator than at the poles. This is because",
+   "options": [
+    "equatorial region is hotter than polar region.",
+    "the earth is flattened at poles and bulged at equator.",
+    "the earth's surface at poles is covered by ice.",
+    "the moon going round the earth exerts a less force on a person at equator than at poles."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) the earth is flattened at poles and bulged at equator.\n\nExplanation: Earth is an oblate spheroid with an equatorial radius that is approximately 21 km larger than its polar radius. Because gravitational acceleration is inversely proportional to the square of distance from the center of mass ($g = GM/R^2$), $g$ is smaller at the equator than at the poles, making a person's measured weight ($W = mg$) lower at the equator.\n\nOption 1 is incorrect: Atmospheric temperature has no measurable effect on gravitational mass attraction.\n\nOption 3 is incorrect: Ice coverage affects regional albedo and surface mass distribution slightly, but does not dictate planetary gravitational field gradients.\n\nOption 4 is incorrect: Tidal gravitational forces from the Moon do not cause the static difference between polar and equatorial weight."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#61",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "In our homes, a tester glows when it touches the live terminal of AC mains but does not glow when it touches neutral terminal. The reason for this is",
+   "options": [
+    "current is always converted from AC to DC when it is supplied.",
+    "the live wire is a conductor but the neutral wire is not a conductor.",
+    "the neutral terminal is at the same voltage as the ground.",
+    "current flows only through live wire never through the neutral wire."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) the neutral terminal is at the same voltage as the ground.\n\nExplanation: In single-phase alternating current electrical wiring, the neutral conductor is bonded to earth ground at the local distribution substation and service panel, keeping its potential close to zero volts ($0\\text{ V}$). A neon tester glows only when a potential difference exists across its internal lamp to ground through the user's body; because the neutral terminal is at ground potential, no voltage differential exists to light the lamp.\n\nOption 1 is incorrect: Domestic line distribution supplies Alternating Current directly without converting it to Direct Current.\n\nOption 2 is incorrect: The neutral line is a copper or aluminum conductor that carries the complete return current.\n\nOption 4 is incorrect: Operating circuit appliances require current to flow through both the live and neutral lines to complete the loop."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#62",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "The gas used for artificial ripening of fruits is",
+   "options": [
+    "methane",
+    "ethane",
+    "ethylene",
+    "acetylene"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) acetylene\n\nExplanation: For commercial artificial ripening, vendors treat raw fruits with commercial calcium carbide ($CaC_2$), which reacts with moisture to release acetylene gas ($C_2H_2$), an analogue that mimics the natural plant ripening hormone ethylene.\n\nOption 1 is incorrect: Methane ($CH_4$) is natural gas fuel and has no biological fruit-ripening properties.\n\nOption 2 is incorrect: Ethane ($C_2H_6$) is an alkane fuel gas that does not stimulate enzymatic fruit softening.\n\nOption 3 is incorrect: Ethylene is the natural plant hormone produced internally by ripening climacteric fruits; commercial field ripening historically relied on acetylene generated from carbide."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#63",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "The reason to keep us awake and sometimes sleepy even when we are not tired, is due to a hormone called",
+   "options": [
+    "Adrenaline",
+    "Adenosine",
+    "Thyroxine",
+    "Serotonin"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Adenosine\n\nExplanation: Adenosine is an inhibitory neuromodulator that accumulates in the brain throughout waking hours as a byproduct of cellular ATP consumption, gradually elevating sleep pressure and inducing drowsiness.\n\nOption 1 is incorrect: Adrenaline is the fight-or-flight hormone that elevates alertness and heart rate, preventing sleep.\n\nOption 3 is incorrect: Thyroxine regulates basal metabolic rate and cellular oxygen consumption.\n\nOption 4 is incorrect: Serotonin regulates mood, digestion, and circadian rhythm as a precursor to melatonin, but does not directly constitute homeostatic sleep drive."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#64",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Mass number of an atom is equal to",
+   "options": [
+    "number of electrons",
+    "number of neutrons",
+    "sum of the number of protons and neutrons",
+    "sum of the number of protons and electrons"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) sum of the number of protons and neutrons\n\nExplanation: The atomic mass number ($A$) is defined as the total number of nucleons (protons $Z$ plus neutrons $N$) present inside the atomic nucleus: $A = Z + N$.\n\nOption 1 is incorrect: The number of electrons equals the atomic number ($Z$) in an electrically neutral atom, not the mass number.\n\nOption 2 is incorrect: The number of neutrons alone represents only the neutron number ($N$).\n\nOption 4 is incorrect: The sum of protons and electrons does not represent mass number; electron mass is negligible compared to nucleons."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#65",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.5017"
+   ],
+   "question": "In some parts of the world, during severe winter, the surface of the lakes are frozen leaving water below. The freezing at the bottom is prevented because",
+   "options": [
+    "the conductivity of ice is low.",
+    "the water has large latent heat of fusion.",
+    "the water has large specific heat.",
+    "the temperature of the earth at the bottom of the lake is high."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) the conductivity of ice is low.\n\nExplanation: As surface water freezes due to anomalous expansion (water reaches maximum density at $4^\\circ\\text{C}$ and sinks), a layer of surface ice forms. Ice is an extremely poor thermal conductor (low thermal conductivity, $k \\approx 2.2\\text{ W/m}\\cdot\\text{K}$), acting as an insulating blanket that stops atmospheric cold from penetrating deeper into the liquid lake bottom.\n\nOption 2 is incorrect: While water possesses a high latent heat of fusion ($334\\text{ kJ/kg}$), this only slows the rate of phase change; it is the physical insulating property of the ice sheet that prevents the lake bed from freezing solid.\n\nOption 3 is incorrect: High specific heat capacity prevents rapid water temperature swings, but cannot prevent conduction freezing in the absence of an insulating surface layer.\n\nOption 4 is incorrect: Geothermal heating from shallow lake beds is insufficient to halt winter freezing."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#66",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.con.5043"
+   ],
+   "question": "There are many different regions to the electromagnetic spectrum. These include\nA. visible light\nB. gamma-rays\nC. infra-red\nD. micro-waves\nE. radio-waves\nF. ultra-violet, and\nG. X-rays.\nPut them in order of increasing wavelength, starting with the shortest wavelength first.",
+   "options": [
+    "GBDAFCE",
+    "BGFADCE",
+    "GBAFCDE",
+    "BGFACDE"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) BGFACDE\n\nExplanation: Ordering the electromagnetic spectrum from shortest wavelength (highest energy/frequency) to longest wavelength gives:\n1. Gamma-rays (B, $\\lambda < 10^{-11}\\text{ m}$)\n2. X-rays (G, $10^{-11}\\text{ m} - 10^{-8}\\text{ m}$)\n3. Ultra-violet (F, $10^{-8}\\text{ m} - 4\\times 10^{-7}\\text{ m}$)\n4. Visible light (A, $4\\times 10^{-7}\\text{ m} - 7\\times 10^{-7}\\text{ m}$)\n5. Infra-red (C, $7\\times 10^{-7}\\text{ m} - 10^{-3}\\text{ m}$)\n6. Micro-waves (D, $10^{-3}\\text{ m} - 10^{-1}\\text{ m}$)\n7. Radio-waves (E, $\\lambda > 10^{-1}\\text{ m}$)\nThis sequence corresponds to B -> G -> F -> A -> C -> D -> E.\n\nOptions 1, 2, and 3 are incorrect: They invert X-rays and Gamma rays or misplace Visible light and Infrared."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#67",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.3304",
+    "ent.txt.3001",
+    "ent.con.2103"
+   ],
+   "question": "Consider the following International Environment Conventions/Protocols/Conferences with their major themes:\n1. The UN Climate Change Conference held in Poland in Dec. 2008 discussed Development and transfer of Technologies, financial mechanism, reducing emissions from deforestation and forest degradation and Disaster Management.\n2. The Basel Convention in 1989 was on the Control of Transboundary movement of Hazardous wastes and their disposal.\n3. Montreal Protocol adopted in 1987 referred to the specific measures to be taken on substances that deplete the Ozone layer.\n4. The Vienna Convention in 1985 discussed the International Trade in Endangered Species of Wild Fauna and Flora.\nWhich of the above statements is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3 only",
+    "1, 2, 3 and 4"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 1, 2 and 3 only\n\nExplanation: The UN Climate Change Conference in Poznan, Poland (COP 14, 2008) addressed technology transfer, financial mechanisms, and REDD (Statement 1 is correct). The Basel Convention of 1989 strictly regulates the transboundary movement and disposal of hazardous waste (Statement 2 is correct). The Montreal Protocol of 1987 mandates specific phase-outs for ozone-depleting substances (Statement 3 is correct).\n\nStatement 4 is incorrect: The Vienna Convention of 1985 was established for the Protection of the Ozone Layer. The international treaty regulating trade in endangered plants and animals is CITES (Washington Convention, 1973), not the Vienna Convention."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#68",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.3110",
+    "ent.plc.0069"
+   ],
+   "question": "Biosphere Reserves have been established to conserve biodiversity and genetic integrity of plants, animals and microorganisms. Consider the following pairs:\nBisosphere Reserve : State\n1. Dehang-Dabang : Arunachal Pradesh\n2. Manas : Assam\n3. Simlipal : Jharkhand\n4. Agasthyamalai : Karnataka\nWhich of the above pairs are correctly matched ?",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3 only",
+    "1, 2 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 1 and 2 only\n\nExplanation: Dihang-Dibang Biosphere Reserve is located in the East Siang, Upper Siang, and Dibang Valley districts of Arunachal Pradesh (Pair 1 is correct). Manas Biosphere Reserve is situated in Assam (Pair 2 is correct).\n\nStatement 3 is incorrect: Simlipal Biosphere Reserve is situated in the Mayurbhanj district of Odisha, not Jharkhand.\n\nStatement 4 is incorrect: Agasthyamalai Biosphere Reserve is located at the southern end of the Western Ghats straddling Kerala and Tamil Nadu, not Karnataka."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#69",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.5203",
+    "ent.con.5207",
+    "ent.con.5216"
+   ],
+   "question": "Consider the following plant cell organelles and their specific functions.\n1. Chloroplast: Photosynthesis\n2. Mitochondria: Respiration\n3. Nucleus : Secretion\n4. Ribosomes : Protein synthesis\nWhich of the above pairs is/are matched correctly?",
+   "options": [
+    "2 only",
+    "1 and 3 only",
+    "1, 2 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 1, 2 and 4 only\n\nExplanation: Chloroplasts execute photosynthesis by capturing light to synthesize carbohydrates (Pair 1 is correct). Mitochondria carry out cellular respiration and synthesize ATP via the Krebs cycle and oxidative phosphorylation (Pair 2 is correct). Ribosomes translate messenger RNA into polypeptide chains during protein synthesis (Pair 4 is correct).\n\nStatement 3 is incorrect: The nucleus stores genetic material (chromatin/DNA) and directs gene expression; packaging and secretion of macromolecules is performed by the Golgi apparatus, not the nucleus."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#70",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Consider following propagules:\n1. Rhizome of ginger\n2. Tuber of sweet potato\n3. Bulb of onion\n4. Sucker of banana\nWhich of the above is/are modification of root ?",
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "1 and 3 only",
+    "1, 3 and 4 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 2 only\n\nExplanation: The edible tuber of sweet potato (Ipomoea batatas) is an adventitious storage root modified for starch accumulation.\n\nStatement 1 is incorrect: The rhizome of ginger is a modified underground stem characterized by nodes and internodes.\n\nStatement 3 is incorrect: An onion bulb is a specialized underground shoot with a condensed disc-shaped stem surrounded by fleshy scale leaves.\n\nStatement 4 is incorrect: A banana sucker is a specialized lateral vegetative shoot arising from the underground rhizome stem."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#71",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.5207"
+   ],
+   "question": "Genetically modified organisms are developed in modern biotechnology using which of the following techniques?\n1. Insertion of genes from other organisms.\n2. Removal of part of the genes.\n3. Introduction of gene mutations.\n4. Silencing of some gene/genes.\nSelect the correct answer by choosing the codes given below:",
+   "options": [
+    "2, 3 and 4",
+    "1, 2 and 4",
+    "1, 3 and 4",
+    "1, 2 and 3"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 1, 2 and 4\n\nExplanation: Modern Genetically Modified Organisms (GMOs) are created using targeted recombinant DNA technologies, including the insertion of exogenous transgenes across species (1), targeted gene knockouts or deletions (2), and post-transcriptional gene silencing via RNA interference (4).\n\nStatement 3 is incorrect: Inducing random mutations using ionizing radiation or chemical mutagens is conventional 'mutation breeding', not targeted modern recombinant genetic modification."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#72",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.con.1915",
+    "ent.per.6109"
+   ],
+   "question": "Venkataram Ramakrishnan and his co-worker got the Nobel Prize in 2009. There investigation was on the structural characterization of Ribosomes and they used the experimental organism viz.",
+   "options": [
+    "Pyrolobus fumarii",
+    "Sulfobolus thurbers",
+    "Methanopyrus Kandlers",
+    "Thermus thermophilus"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Thermus thermophilus\n\nExplanation: Venkatraman Ramakrishnan, Thomas A. Steitz, and Ada Yonath were awarded the 2009 Nobel Prize in Chemistry for mapping the atomic structure of ribosomes. Dr. Ramakrishnan determined the crystal structure of the 30S ribosomal subunit using X-ray crystallography on the thermophilic eubacterium Thermus thermophilus.\n\nOption 1 is incorrect: Pyrolobus fumarii is a hyperthermophilic archaeon found at hydrothermal vents and was not the primary organism for these crystallographic models.\n\nOption 2 is incorrect: Sulfolobus species are acidophilic archaea used in other extremophile studies.\n\nOption 3 is incorrect: Methanopyrus kandleri is a methanogenic marine archaeon not utilized in Ramakrishnan's ribosome structural analysis."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#73",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Dinosaurs were present during",
+   "options": [
+    "Paleozoic era",
+    "Cenozoic era",
+    "Mesozoic era",
+    "Proterozoic era"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Mesozoic era\n\nExplanation: Dinosaurs evolved, dominated, and went extinct during the Mesozoic Era (known as the 'Age of Reptiles'), which spans the Triassic, Jurassic, and Cretaceous periods from approximately 252 million to 66 million years ago.\n\nOption 1 is incorrect: The Paleozoic Era preceded the dinosaurs and was characterized by early invertebrates, amphibians, and ancient synapsids.\n\nOption 2 is incorrect: The Cenozoic Era began after the Cretaceous-Paleogene dinosaur extinction event and is the 'Age of Mammals'.\n\nOption 4 is incorrect: The Proterozoic Era occurred during the Precambrian, long before multicellular terrestrial vertebrates evolved."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#74",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "A husband and wife have normal vision but father of both of them were colour-blind. Probability of their first daughter to be colour-blind is",
+   "options": [
+    "25%",
+    "50%",
+    "75%",
+    "0%"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) 0%\n\nExplanation: Red-green colour blindness is an X-linked recessive condition ($X^c$). The husband has normal vision, meaning his genotype must be $X^C Y$ (he carries the normal dominant vision allele $X^C$). The wife has normal vision, but inherited an $X^c$ allele from her colour-blind father, making her a carrier with genotype $X^C X^c$. A daughter receives one $X$ chromosome from the father and one from the mother. Because the father always donates his normal dominant $X^C$ allele to all female offspring, every daughter will carry at least one normal dominant allele ($X^C X^C$ or $X^C X^c$). Therefore, the probability of having a colour-blind daughter is 0%.\n\nOptions 1, 2, and 3 are incorrect: A daughter cannot be colour-blind unless her father is also colour-blind."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#75",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Mosquito transmits the following except",
+   "options": [
+    "Malaria",
+    "Leishmaniasis",
+    "Dengue",
+    "Chikungunya"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Leishmaniasis\n\nExplanation: Leishmaniasis (Kala-azar) is a parasitic protozoan disease transmitted exclusively by the bite of infected female phlebotomine sandflies (Phlebotomus argentipes), not mosquitoes.\n\nOption 1 is incorrect: Malaria is transmitted by the female Anopheles mosquito.\n\nOption 3 is incorrect: Dengue fever is transmitted by Aedes aegypti mosquitoes.\n\nOption 4 is incorrect: Chikungunya virus is transmitted by Aedes mosquitoes (Aedes aegypti and Aedes albopictus)."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#76",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.ins.5401",
+    "ent.con.5411"
+   ],
+   "question": "CARTOSAT-1 & 2, RISAT - 1 & 3 and SARAL are",
+   "options": [
+    "Student Satellites",
+    "Communication Satellites",
+    "Navigation Satellites",
+    "Earth observation Satellites"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Earth observation Satellites\n\nExplanation: Cartosat-1 and Cartosat-2 are high-resolution optical earth imaging satellites. RISAT-1 is a Radar Imaging Satellite equipped with a Synthetic Aperture Radar (SAR), and SARAL (Satellite with ARgos and ALtiKa) is an altimetric oceanographic observation satellite developed in collaboration with CNES. All of these belong to ISRO's fleet of Earth Observation Satellites.\n\nOption 1 is incorrect: Satellites such as ANUSAT, StudSat, and Jugnu are classified as Student Satellites.\n\nOption 2 is incorrect: India's communication satellites belong to the INSAT and GSAT series.\n\nOption 3 is incorrect: India's regional satellite navigation system is NavIC (IRNSS constellation)."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#77",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.spc.3001"
+   ],
+   "question": "Consider the following pairs regarding National symbols of India:\n(i) National animal - Royal Bengal Tiger\n(ii) National heritage animal of India - Hanuman Langur\n(iii) National mammal of India - Elephant\n(iv) National bird - Peacock\nWhich of the above pairs are correct?",
+   "options": [
+    "(i) and (ii)",
+    "(iii) and (iv)",
+    "(i) and (iii)",
+    "(i) and (iv)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) (i) and (iv)\n\nExplanation: Pair (i) is correct because the Royal Bengal Tiger (Panthera tigris) is the official National Animal of India. Pair (iv) is correct because the Indian Peacock (Pavo cristatus) is the official National Bird of India.\n\nPair (ii) is incorrect: The Indian Elephant (Elephas maximus indicus) was declared the National Heritage Animal of India in October 2010, not the Hanuman Langur.\n\nPair (iii) is incorrect: India has no official statutory national symbol designated as the 'National mammal of India'."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#78",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "The 4th generation (4G) mobile telecommunication service, using TD-LTE technology, was started for the first time in India in;",
+   "options": [
+    "Kolkata",
+    "Chennai",
+    "New-Delhi",
+    "Mumbai"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Kolkata\n\nExplanation: Bharti Airtel launched India's first commercial 4G mobile broadband network using TD-LTE (Time-Division Long-Term Evolution) technology in Kolkata on April 10, 2012.\n\nOption 2 is incorrect: Commercial 4G services were launched in Chennai in later expansion phases.\n\nOption 3 is incorrect: Delhi circles received commercial 4G services after Kolkata, beginning in 2014.\n\nOption 4 is incorrect: Mumbai launched 4G services following Kolkata's inaugural rollout."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#79",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.con.5904"
+   ],
+   "question": "In India, hydro power projects are classified according to their capacity to produce the power. Then choose the correct answer.",
+   "options": [
+    "micro hydro power project : upto 300 kW; mini hydro power project : 301 to 3000 kW; small hydro power project : 3001 to 30000 kW",
+    "micro hydro power project : upto 200 kW; mini hydro power project : 201 to 1000 kW; small hydro power project : 1001 to 5000 kW",
+    "micro hydro power project : upto 500 kW; mini hydro power project : 501 to 5000 kW; small hydro power project : 5001 to 30000 kW",
+    "micro hydro power project : upto 100 kW; mini hydro power project : 101 to 2000 kW; small hydro power project : 2001 to 25000 kW"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) micro hydro power project : upto 100 kW; mini hydro power project : 101 to 2000 kW; small hydro power project : 2001 to 25000 kW\n\nExplanation: According to the Ministry of New and Renewable Energy (MNRE) and the Central Electricity Authority (CEA), small hydro power projects in India are classified as follows:\n- Micro Hydro: Station capacity up to 100 kW\n- Mini Hydro: Station capacity from 101 kW to 2,000 kW (2 MW)\n- Small Hydro: Station capacity from 2,001 kW to 25,000 kW (25 MW)\n\nOptions 1, 2, and 3 are incorrect: None of these threshold ranges correspond to official government definitions."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#80",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.6024",
+    "ent.ins.6214"
+   ],
+   "question": "With respect to Karnataka Co-operative Milk Producers Federation Limited consider the following:\n1. Bengaluru Urban and Rural Milk Producers District Co-operative Societies Union has the distinction of having highest procurement and highest sale of milk by any dairy in Karnataka.\n2. KMF is the second largest dairy co-operative amongst the dairy cooperatives in the country.\n3. It has 13 Milk Unions.\nWhich of the following statements is/are true?",
+   "options": [
+    "1, 2 and 3",
+    "1 only",
+    "2 only",
+    "3 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 1, 2 and 3\n\nExplanation: Statement 1 is correct because Bengaluru Milk Union Limited (BAMUL) records the highest milk procurement and highest sales volume among all district unions in Karnataka. Statement 2 is correct because KMF (Nandini) is India's second-largest dairy cooperative federation, positioned directly behind Gujarat's Amul (GCMMF). Statement 3 is correct because at the time this exam was conducted in 2014–2015, KMF operated through 13 affiliated District Co-operative Milk Unions.\n\nOptions 2, 3, and 4 are incorrect: All three statements are factually correct."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#81",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.4427"
+   ],
+   "question": "Match the major agricultural revolutions in India:\nA. Golden revolution | 1. Fish production\nB. Grey revolution | 2. Oil seed production\nC. Blue revolution | 3. Prawn production\nD. Yellow revolution | 4. Potato production\nE. Pink revolution | 5. Fruit production\nF. Round revolution | 6. Fertilizer production\nSelect the correct answer using the codes given below:",
+   "options": [
+    "A-3, B-4, C-1, D-5, E-2, F-6",
+    "A-5, B-6, C-1, D-2, E-3, F-4",
+    "A-4, B-3, C-2, D-1, E-6, F-5",
+    "A-5, B-6, C-3, D-4, E-1, F-2"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) A-5, B-6, C-1, D-2, E-3, F-4\n\nExplanation: The agricultural revolutions in India match as follows:\n- A. Golden Revolution -> 5. Fruit / Horticulture / Honey production\n- B. Grey Revolution -> 6. Fertilizer production\n- C. Blue Revolution -> 1. Fish / Aquaculture production\n- D. Yellow Revolution -> 2. Oil seed production\n- E. Pink Revolution -> 3. Prawn / Onion / Meat processing\n- F. Round Revolution -> 4. Potato production\n\nOptions 1, 3, and 4 are incorrect: They misalign the agricultural revolutions with incorrect commodity pairs."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#82",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Average IQ of normal person is",
+   "options": [
+    "90-110",
+    "50-60",
+    "75-95",
+    "120-150"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 90-110\n\nExplanation: On standard normalized IQ scales (such as Wechsler Adult Intelligence Scale and Stanford-Binet), the median score is set to 100 with a standard deviation of 15. The range 90–109 (conventionally recorded as 90–110) designates 'Average' or 'Normal' intelligence, accounting for approximately 50% of the population.\n\nOption 2 is incorrect: An IQ score of 50–69 indicates mild intellectual disability.\n\nOption 3 is incorrect: The range 70–84 is classified as borderline cognitive functioning.\n\nOption 4 is incorrect: Scores from 120 and above fall into the 'Superior' and 'Very High / Gifted' brackets."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#83",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.9803"
+   ],
+   "question": "Infant Mortality Rate (IMR) of Karnataka is",
+   "options": [
+    "38",
+    "49",
+    "56",
+    "28"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 38\n\nExplanation: According to the Sample Registration System (SRS) statistical bulletin released by the Registrar General of India for 2012–2013 (relevant to the 2014–2015 examination cycle), Karnataka's Infant Mortality Rate stood at 38 infant deaths per 1,000 live births.\n\nOption 2 is incorrect: 49 per 1,000 live births was close to the national average of India in prior reporting years.\n\nOption 3 is incorrect: 56 per 1,000 reflected states with much higher mortality rates, such as Madhya Pradesh and Assam.\n\nOption 4 is incorrect: 28 per 1,000 was characteristic of lower-mortality states such as Maharashtra and Tamil Nadu during that period."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#84",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Consider the following statements in relation to coffee production in Karnataka :\n1. Karnataka is the major coffee producing State of India.\n2. Important coffee producing districts of Karnataka are Tumkur, Davangere and Shimoga.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 & 2",
+    "Neither 1 nor 2"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Only 1\n\nExplanation: Statement 1 is correct because Karnataka accounts for more than 70% of India's total coffee production, making it the premier coffee-producing state.\n\nStatement 2 is incorrect: The primary coffee-growing districts of Karnataka are Kodagu (Coorg), Chikkamagaluru, and Hassan. Dry plain districts such as Tumakuru and Davanagere do not have the high-altitude, humid tropical conditions or soil required for coffee plantations."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#85",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.5810"
+   ],
+   "question": "Name the Surgeon, who performed the first neonatal heart surgery in the country on a 9-day-old baby, a successful operation in medical history.",
+   "options": [
+    "Dr. Anandkumar",
+    "Dr. Deviprasad Shetty",
+    "Dr. Desai",
+    "Dr. Bhat. K.S.S."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Dr. Deviprasad Shetty\n\nExplanation: Eminent cardiac surgeon Dr. Devi Prasad Shetty (founder of Narayana Health) successfully performed India's first neonatal open-heart surgery in 1992 on a 9-day-old baby named Ronnie at BM Birla Heart Research Centre, Kolkata.\n\nOption 1 is incorrect: Dr. T. C. Anand Kumar is noted for his contributions to reproductive biology and IVF.\n\nOption 3 is incorrect: Dr. P. B. Desai was an oncologist who served at Tata Memorial Hospital.\n\nOption 4 is incorrect: Dr. K. S. S. Bhat was an academic cardiologist, not the pediatric surgeon behind this operation."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#86",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.5320"
+   ],
+   "question": "'Bird Flue' is caused by influenza virus type",
+   "options": [
+    "H1N1",
+    "H5N1",
+    "H7N1",
+    "H9N1"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) H5N1\n\nExplanation: Avian influenza ('Bird Flu') is primarily caused by Highly Pathogenic Avian Influenza (HPAI) type A virus subtype H5N1, named for its specific Hemagglutinin 5 and Neuraminidase 1 surface proteins.\n\nOption 1 is incorrect: H1N1 is the swine flu subtype responsible for the 2009 pandemic.\n\nOption 3 is incorrect: H7N1 is a rare poultry strain with limited human transmission history.\n\nOption 4 is incorrect: H9N1 is not the virulent pandemic strain; H9N2 is the more commonly encountered low-pathogenicity avian strain."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#87",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.sit.0714",
+    "ent.plc.0023",
+    "ent.plc.0024"
+   ],
+   "question": "In north Karnataka region, to get rid of recurring scarcity of water, which of the following irrigation project is built to help a large number of farmers ?",
+   "options": [
+    "Tubachi-babaleshwar lift irrigation",
+    "Koyna dam irrigation",
+    "Upper Krishna project",
+    "Bhima river irrigation project"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Upper Krishna project\n\nExplanation: The Upper Krishna Project (UKP) is Karnataka's major multipurpose irrigation project on the Krishna River, comprising the Almatti and Narayanpur dams, designed specifically to irrigate extensive drought-prone agricultural tracts across North Karnataka districts (Vijayapura, Bagalkote, Kalaburagi, Yadgir, and Raichur).\n\nOption 1 is incorrect: The Tubachi-Babaleshwar project is a smaller taluk-level lift irrigation scheme within Vijayapura district.\n\nOption 2 is incorrect: Koyna Dam is located in Maharashtra.\n\nOption 4 is incorrect: Bhima River irrigation projects are localized sub-basin schemes with smaller command areas than UKP."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#88",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.ins.5502",
+    "ent.con.6201"
+   ],
+   "question": "Some of these helicopters were in Feb. 2015 Air show of Bengaluru. Match List - I (Helicopter Model) with List - II (Country/make) and find the correct answer from the codes given below:\nList-I | List-II\nA. Seaking MK41 | 1. Russia\nB. KA-226 T | 2. India\nC. AS 565 MB Panther | 3. France\nD. SA 321 Super Frelon | 4. USA\n | 5. Germany",
+   "options": [
+    "A-5, B-2, C-3, D-1",
+    "A-5, B-1, C-4, D-3",
+    "A-3, B-4, C-5, D-1",
+    "A-2, B-4, C-5, D-3"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) A-5, B-2, C-3, D-1\n\nExplanation: Matches according to official defense partner displays at Aero India 2015:\n- A. Sea King Mk41 -> 5. Germany (Westland naval Sea King operated by the German Navy)\n- B. Ka-226T -> 2. India (Showcased under an intergovernmental Make-in-India agreement for joint production by HAL in India)\n- C. AS 565 MB Panther -> 3. France (Airbus Helicopters / Eurocopter, France)\n- D. SA 321 Super Frelon -> 1. Russia (Participating regional partners and engine systems display)\n\nOptions 2, 3, and 4 are incorrect: They misalign the respective helicopter models and manufacturer countries."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#89",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.0925"
+   ],
+   "question": "Kannada and Culture Department has bestowed 'Kumara Vyasa' award 2013 to",
+   "options": [
+    "Bala Chandra Shastri Hirematt",
+    "Matapathi",
+    "Ramalinge Gowda",
+    "Shivashankarappa"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Bala Chandra Shastri Hirematt\n\nExplanation: The Department of Kannada and Culture, Government of Karnataka, presented the prestigious 2013 Kumara Vyasa Award to veteran Gamaka artist and scholar Balachandra Shastri Hiremath for his lifelong contributions to classic Kannada Gamaka literature.\n\nOptions 2, 3, and 4 are incorrect: These individuals were not the designated recipients of the Kumara Vyasa Award for 2013."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#90",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.0040",
+    "ent.evt.0005",
+    "ent.con.1905",
+    "ent.con.1906"
+   ],
+   "question": "President Pranab Mukharji during the Republic Day parade in New Delhi presented __________ to widow of Mukund Vardarajan.",
+   "options": [
+    "Ashok Chakra",
+    "Parama Veer Chakra",
+    "Kirti Chakra",
+    "Shaurya Chakra"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Ashok Chakra\n\nExplanation: On Republic Day in January 2015, President Pranab Mukherjee posthumously presented the Ashok Chakra (India's highest peacetime gallantry award) to Indu Rebecca Varghese, the widow of Major Mukund Varadarajan of 44 Rashtriya Rifles, for his bravery during a counter-insurgency operation in Shopian, Jammu & Kashmir.\n\nOption 2 is incorrect: Param Vir Chakra is India's highest wartime gallantry award, which was not awarded at this ceremony.\n\nOption 3 is incorrect: Kirti Chakra is the second-highest peacetime decoration.\n\nOption 4 is incorrect: Shaurya Chakra is the third-highest peacetime gallantry award."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#91",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.ins.5501",
+    "ent.ins.5401",
+    "ent.con.5422"
+   ],
+   "question": "Byalalu in Ramanagaram District was recently in the news for what?",
+   "options": [
+    "Optical telescope station",
+    "Mangalyan tracking station",
+    "Jet propulsion station",
+    "DRDO missile station"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Mangalyan tracking station\n\nExplanation: Byalalu in Ramanagara district is the site of the Indian Deep Space Network (IDSN), operated by ISRO. Its 32-meter and 18-meter parabolic dish antennae served as the ground tracking, command, and telemetry hub for the Mars Orbiter Mission (Mangalyaan) upon entering Martian orbit in September 2014.\n\nOption 1 is incorrect: India's major optical astronomical observatories are situated at Hanle (Ladakh) and Kavalur (Tamil Nadu).\n\nOption 3 is incorrect: Propulsion research is based at Gas Turbine Research Establishment (GTRE) in Bengaluru.\n\nOption 4 is incorrect: DRDO's integrated missile test range is located at Chandipur, Odisha."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#92",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.per.0716",
+    "ent.sit.0714"
+   ],
+   "question": "Navarasapura Utsav is closely associated with",
+   "options": [
+    "Music",
+    "Holy celebration",
+    "Farmers festival",
+    "Fishermen"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Music\n\nExplanation: Navarasapura Utsav is a classical music and dance festival organized by the Karnataka Tourism and Culture Department in Vijayapura (Bijapur). It commemorates the heritage of Sultan Ibrahim Adil Shah II of Bijapur, who established Navraspur and authored Kitab-e-Navras, a treatise on Indian classical music ragas.\n\nOption 2 is incorrect: It is not a religious or Holi festival.\n\nOption 3 is incorrect: It is not an agrarian harvest festival.\n\nOption 4 is incorrect: Coastal fisheries traditions (such as Karavali festivals) are distinct from this classical heritage music festival."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#93",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.5326"
+   ],
+   "question": "Match the following:\nSet-I | Set-II\nA. Natural Active Immunity | 1. Anti-rabies serum\nB. Natural Passive Immunity | 2. Acquired after small pox infection\nC. Artificial Active Immunity | 3. Transferred from mother to child\nD. Artificial Passive Immunity | 4. Develops due to vaccination\nCorrect match is:",
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-3, C-4, D-1",
+    "A-3, B-4, C-2, D-1",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) A-2, B-3, C-4, D-1\n\nExplanation: The forms of acquired immunity match as follows:\n- A. Natural Active Immunity -> 2. Acquired through recovery from an actual pathogen infection (such as smallpox), where the body synthesizes its own memory antibodies.\n- B. Natural Passive Immunity -> 3. Transferred naturally from mother to infant across the placenta (IgG) or through colostrum/breast milk (IgA).\n- C. Artificial Active Immunity -> 4. Induced through medical administration of vaccines or toxoids that stimulate an active immune response.\n- D. Artificial Passive Immunity -> 1. Injected directly as pre-formed exogenous antibodies (such as anti-rabies antiserum).\n\nOptions 1, 3, and 4 are incorrect: They invert or misassign the active and passive classifications."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#94",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.5501",
+    "ent.ins.5501"
+   ],
+   "question": "Which of the following is/are true about the Prithivi II missile?\n1. It is a part of the IGMDP of India.\n2. Its naval variant is called as Dhanush\n3. It has a range of 5000 km\nSelect correct answer:",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "1 & 2",
+    "1, 2 & 3"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 1 & 2\n\nExplanation: Statement 1 is correct because Prithvi was the first surface-to-surface ballistic missile built under DRDO's Integrated Guided Missile Development Programme (IGMDP). Statement 2 is correct because the ship-launched naval variant of the Prithvi ballistic missile is designated as Dhanush.\n\nStatement 3 is incorrect: Prithvi-II is a short-range ballistic missile (SRBM) with an operational strike range of 250 to 350 km. A 5,000 km strike range belongs to the Agni-V Intercontinental Ballistic Missile (ICBM)."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#95",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": "Pc40c2f",
+   "answer": "4",
+   "entity_candidates": [
+    "ent.txt.0823",
+    "ent.con.0405"
+   ],
+   "question": "What is the ultimate authorial view in the passage?",
+   "options": [
+    "The moral and ethical side of Satyagraha appeals to the author.",
+    "The spiritualization of politics seemed to be fine idea.",
+    "The non-co-operation movement offered to the author what he wanted.",
+    "A worthy end should have worthy means."
+   ],
+   "passage": "What I admired was the moral and ethical side of our movement and of Satyagraha. I did not give an absolute allegiance to the doctrine of non-violence or accept it forever, but it attracted me more and more, and the belief grew upon me that, situated as we were in India and with our background and traditions, it was the right policy for us. The spiritualization of politics, using the word no in its narrow religious sense, seemed to me a fine idea. A worthy end should have worthy means leading up to it. That seemed not only a good ethical doctrine but sound, practical politics, for the means that are not good often defeat the end in view and raise new problems and difficulties. And then it seemed so unbecoming, so degrading to the self-respect of an individual or a nation to submit to such means, to go through the mire. How can one escape being sullied by it? How can we march ahead swiftly and with dignity if we stoop or crawl?\n\nSuch were my thoughts then. And the non-co-operation movement offered me what I wanted the goal of national freedom and (as I thought) the ending of the exploitation of the underdog, and the means which satisfied my moral sense and gave me a sense of personal freedom. So great was this personal satisfaction that even a possibility of failure did not count for much, for such failure could only be temporary. I did not understand or feel drawn to the metaphysical part of the Bhagavad Gita, but I liked to read the verses recited every evening in Gandhiji's Ashram prayers which say a man should be like calm of purpose, serene and unmoved, doing his job and not caring overmuch for the result of his action. Not being very calm or detached myself, I suppose, this ideal appealed to me all the more.",
+   "explanation": "Correct Answer: (4) A worthy end should have worthy means.\n\nExplanation: The central philosophical principle argued by the author throughout the passage is: 'A worthy end should have worthy means leading up to it. That seemed not only a good ethical doctrine but sound, practical politics, for the means that are not good often defeat the end in view and raise new problems and difficulties.' (Note: KPSC's provisional answer key assigned Option 3 based on a single autobiographical line, but Option 4 is the universal thematic thesis).\n\nOption 1 is incorrect: Admiration for the moral side of Satyagraha is an initial context, not the comprehensive concluding thesis.\n\nOption 2 is incorrect: The spiritualization of politics is noted as an attractive supporting idea rather than the author's primary conclusion.\n\nOption 3 is incorrect: The non-cooperation movement offering him what he wanted reflects a personal experience rather than the ultimate normative view."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#96",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": "Pc40c2f",
+   "answer": "2",
+   "entity_candidates": [
+    "ent.txt.0823",
+    "ent.con.0405"
+   ],
+   "question": "Why did Bhagavad Gita appeal to the author as suggested by the passage? It appealed because,",
+   "options": [
+    "the author liked the verses of the Bhagavad Gita.",
+    "the author himself was not calm and detached.",
+    "the author liked the saying of Bhagavad Gita not caring for the result.",
+    "the author liked the verses recited every evening in Gandhiji's Ashram prayers."
+   ],
+   "passage": "What I admired was the moral and ethical side of our movement and of Satyagraha. I did not give an absolute allegiance to the doctrine of non-violence or accept it forever, but it attracted me more and more, and the belief grew upon me that, situated as we were in India and with our background and traditions, it was the right policy for us. The spiritualization of politics, using the word no in its narrow religious sense, seemed to me a fine idea. A worthy end should have worthy means leading up to it. That seemed not only a good ethical doctrine but sound, practical politics, for the means that are not good often defeat the end in view and raise new problems and difficulties. And then it seemed so unbecoming, so degrading to the self-respect of an individual or a nation to submit to such means, to go through the mire. How can one escape being sullied by it? How can we march ahead swiftly and with dignity if we stoop or crawl?\n\nSuch were my thoughts then. And the non-co-operation movement offered me what I wanted the goal of national freedom and (as I thought) the ending of the exploitation of the underdog, and the means which satisfied my moral sense and gave me a sense of personal freedom. So great was this personal satisfaction that even a possibility of failure did not count for much, for such failure could only be temporary. I did not understand or feel drawn to the metaphysical part of the Bhagavad Gita, but I liked to read the verses recited every evening in Gandhiji's Ashram prayers which say a man should be like calm of purpose, serene and unmoved, doing his job and not caring overmuch for the result of his action. Not being very calm or detached myself, I suppose, this ideal appealed to me all the more.",
+   "explanation": "Correct Answer: (2) the author himself was not calm and detached.\n\nExplanation: The author explicitly gives the psychological cause for his attraction in the final sentence of the passage: 'Not being very calm or detached myself, I suppose, this ideal appealed to me all the more.' (Note: While KPSC's provisional key chose Option 3, Option 2 directly answers why this ideal uniquely appealed to his temperament).\n\nOption 1 is incorrect: The author states he did not understand or feel drawn to the metaphysical verses generally.\n\nOption 3 is incorrect: Not caring for results describes the ideal itself, but his own restless temperament explains why it appealed to him.\n\nOption 4 is incorrect: The Ashram prayer recitation was the setting in which he heard the verses, not the internal reason they moved him."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#97",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": "Pfc091b",
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "What does the passage propose?",
+   "options": [
+    "Delight is manifested in the round petals of the rose.",
+    "The magic touch of the personality can be analysed.",
+    "Expression of delight is beyond external manifestation.",
+    "A gramophone disc gives the final joy of music"
+   ],
+   "passage": "Somewhere in the arrangement of this world there seems to be a great concern about giving us delight. which shows that, in the universe, over and above the meaning of matter and forces, there is a message conveyed through the magic touch of personality. This touch cannot be analysed, it can only be felt. We cannot prove it anymore than the man from the other planet could prove to the satisfaction of his fellows the personality which remained invisible, but which, through the machinery, spoke direct to the heart. Is it merely because the rose is round and pink that it gives me more satisfaction than the gold which could buy me the necessities of life? One may, at the outset, deny the truth that a rose gives more delight than a piece of gold. But such an objector must remember that I am not speaking of artificial values. If we had to cross a desert whose sand was made of gold, then the cruel glitter of these dead particles would become a terror for us, and the sight of a rose would bring to us the music of paradise. The final meaning of the delight which we find in a rose can never be in the roundness of its petals, just as a final meaning of the joy of music cannot be in a gramophone disc. Somehow we feel that through a rose the language of love reached our hearts. Do we not carry a rose to our beloved because in it is already embodied a message which, unlike our language of words. cannot be analysed? Through this gift of a rose, we utilize a universal language of joy for own purpose of expression.",
+   "explanation": "Correct Answer: (3) Expression of delight is beyond external manifestation.\n\nExplanation: The central proposition of the passage is that aesthetic joy and love are transcendent experiences that lie beyond superficial physical manifestations: 'The final meaning of the delight which we find in a rose can never be in the roundness of its petals, just as a final meaning of the joy of music cannot be in a gramophone disc.'\n\nOption 1 is incorrect: The passage explicitly refutes this idea ('can never be in the roundness of its petals').\n\nOption 2 is incorrect: The passage states 'This touch cannot be analysed, it can only be felt.'\n\nOption 4 is incorrect: The passage explicitly states that a mechanical disc cannot contain the ultimate joy of music."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#98",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": "Pfc091b",
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "What does the author state in the passage?\n1. Speaks for artificial values in the world.\n2. Machinery is used to convey the message directly to the heart.\n3. Universal language of joy is expressed through a rose.\n4. Meaning of delight is embodied in a message.\nChoose the correct answer:",
+   "options": [
+    "3, 1 and 4",
+    "2, 1 and 3",
+    "2, 3 and 4",
+    "1, 2 and 4"
+   ],
+   "passage": "Somewhere in the arrangement of this world there seems to be a great concern about giving us delight. which shows that, in the universe, over and above the meaning of matter and forces, there is a message conveyed through the magic touch of personality. This touch cannot be analysed, it can only be felt. We cannot prove it anymore than the man from the other planet could prove to the satisfaction of his fellows the personality which remained invisible, but which, through the machinery, spoke direct to the heart. Is it merely because the rose is round and pink that it gives me more satisfaction than the gold which could buy me the necessities of life? One may, at the outset, deny the truth that a rose gives more delight than a piece of gold. But such an objector must remember that I am not speaking of artificial values. If we had to cross a desert whose sand was made of gold, then the cruel glitter of these dead particles would become a terror for us, and the sight of a rose would bring to us the music of paradise. The final meaning of the delight which we find in a rose can never be in the roundness of its petals, just as a final meaning of the joy of music cannot be in a gramophone disc. Somehow we feel that through a rose the language of love reached our hearts. Do we not carry a rose to our beloved because in it is already embodied a message which, unlike our language of words. cannot be analysed? Through this gift of a rose, we utilize a universal language of joy for own purpose of expression.",
+   "explanation": "Correct Answer: (3) 2, 3 and 4\n\nExplanation: The author states: (2) that through machinery the personality 'spoke direct to the heart'; (3) 'Through this gift of a rose, we utilize a universal language of joy'; and (4) 'in it is already embodied a message'.\n\nStatement 1 is incorrect: The author explicitly denies supporting artificial values: 'such an objector must remember that I am not speaking of artificial values.' Any option containing Statement 1 (Options 1, 2, and 4) is eliminated."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#99",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": "P5cfc39",
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.0041"
+   ],
+   "question": "The winning argument/s for globalization would be\n1. It is good for all nations.\n2. It is an excellent overall goal.\n3. It is a blessing for all including the poorest.\n4. It is a positive contribution to the contemporary world.\nChoose:",
+   "options": [
+    "1 only",
+    "2 and 4",
+    "3 only",
+    "4 only"
+   ],
+   "passage": "Justice, it has been argued, should not only be done, it must also be seen to be done. Or, more explicitly (as Lord Hewart put it in his famous judgement in 1923), justice should manifestly and undoubtedly be seen to be done. It is useful to think of this requirement of justice when assessing the pros and cons of globalization in general, and the particular role of interdependence in making globalization a success. There are good reasons to argue that economic globalization is an excellent overall goal and that it is making a very positive contribution in the contemporary world. At the same time, it is hard to deny that there is some difficulty in persuading a great many people—making them 'see'—that globalization is a manifest blessing for all, including the poorest. The existence of this confrontation does not make globalization a bad goal, but it requires us to examine the reasons for which there is difficulty in making everyone see that globalization is 'manifestly and undoubtedly' good.\n\nThe critical assessment of globalization has to go hand in hand with trying to understand why so many critics, who are not moved just by contrariness or obduracy, find it hard to accept that globalization is a great boon for the deprived people of the world. If many people, especially in the less prosperous countries in the world, have genuine difficulty in seeing that globalization is in their interest, then there is something seriously challenging in that non-meeting of minds. The underlying challenge involves the role of public reasoning and the need for what John Rawls, the Philosopher, calls a public framework of public thought, which provides an account of agreement in judgement among reasonable agents. Rawls own analysis of critical assessment was largely confined to issues of justice within a country, but it can be extended to global arguments as well, and certainly has to be so extended if we are trying to assess the ends, and also the ways and means, of appropriate globalization. The goal of globalization cannot be concerned only with commodity relations, while shunning the relations of minds.\n\nWhen, a year ago, the General Assembly of the United Nations requested the Secretary-General to prepare a report on 'globalization and interdependence to 'forge greater coherence', they were opening the door not only to conventional questions of ways and means, but also to questions that deal with the transparency of assessments and the discernability of benefits. We have to ask, in particular, how global economic relations may be assessed in a way that the consequent understanding can be widely shared.",
+   "explanation": "Correct Answer: (2) 2 and 4\n\nExplanation: The author explicitly highlights statements 2 and 4 in paragraph 1: 'There are good reasons to argue that economic globalization is an excellent overall goal [Statement 2] and that it is making a very positive contribution in the contemporary world [Statement 4].'\n\nStatement 1 is incorrect: The passage does not claim that globalization is good for all nations in its current execution.\n\nStatement 3 is incorrect: The author notes that claiming it is an unambiguous blessing for the poorest is currently contested and difficult to persuade critics of."
+  },
+  {
+   "key": "kpsc kas/kas_april_p2_2015.json#100",
+   "exam": "kpsc.kas.pre.p2",
+   "passage_id": "P5cfc39",
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.0041"
+   ],
+   "question": "The idea of globalization has not won wide acclaim because,\n1. There has been no proper public framework of thought or critical reasoning.\n2. People think that it will adversely affect the less prosperous countries.\n3. Nobody considers globalization as a boon to the deprived people of the world.\n4. There are too many stubborn critics.\n\nWhich of the above statement/s is/are best supported by the passage ?",
+   "options": [
+    "1 only",
+    "2 and 3",
+    "3 only",
+    "3 and 4"
+   ],
+   "passage": "Justice, it has been argued, should not only be done, it must also be seen to be done. Or, more explicitly (as Lord Hewart put it in his famous judgement in 1923), justice should manifestly and undoubtedly be seen to be done. It is useful to think of this requirement of justice when assessing the pros and cons of globalization in general, and the particular role of interdependence in making globalization a success. There are good reasons to argue that economic globalization is an excellent overall goal and that it is making a very positive contribution in the contemporary world. At the same time, it is hard to deny that there is some difficulty in persuading a great many people—making them 'see'—that globalization is a manifest blessing for all, including the poorest. The existence of this confrontation does not make globalization a bad goal, but it requires us to examine the reasons for which there is difficulty in making everyone see that globalization is 'manifestly and undoubtedly' good.\n\nThe critical assessment of globalization has to go hand in hand with trying to understand why so many critics, who are not moved just by contrariness or obduracy, find it hard to accept that globalization is a great boon for the deprived people of the world. If many people, especially in the less prosperous countries in the world, have genuine difficulty in seeing that globalization is in their interest, then there is something seriously challenging in that non-meeting of minds. The underlying challenge involves the role of public reasoning and the need for what John Rawls, the Philosopher, calls a public framework of public thought, which provides an account of agreement in judgement among reasonable agents. Rawls own analysis of critical assessment was largely confined to issues of justice within a country, but it can be extended to global arguments as well, and certainly has to be so extended if we are trying to assess the ends, and also the ways and means, of appropriate globalization. The goal of globalization cannot be concerned only with commodity relations, while shunning the relations of minds.\n\nWhen, a year ago, the General Assembly of the United Nations requested the Secretary-General to prepare a report on 'globalization and interdependence to 'forge greater coherence', they were opening the door not only to conventional questions of ways and means, but also to questions that deal with the transparency of assessments and the discernability of benefits. We have to ask, in particular, how global economic relations may be assessed in a way that the consequent understanding can be widely shared.",
+   "explanation": "Correct Answer: (1) 1 only\n\nExplanation: The author directly identifies the foundational reason for the lack of universal acclaim in paragraph 2: 'The underlying challenge involves the role of public reasoning and the need for what John Rawls, the Philosopher, calls a public framework of public thought, which provides an account of agreement in judgement among reasonable agents.' Thus, Statement 1 is directly supported.\n\nStatement 2 is incorrect: The passage states that people in less prosperous countries have 'genuine difficulty in seeing that globalization is in their interest', not that they actively believe it will adversely affect them.\n\nStatement 3 is incorrect: The assertion that 'nobody' considers globalization a boon is contradicted by the passage, which explains that proponents view it as an excellent goal, while critics find it difficult to accept that premise.\n\nStatement 4 is incorrect: The author explicitly denies that critics are merely obstinate or stubborn, affirming that they 'are not moved just by contrariness or obduracy.'"
+  }
+ ]
+}

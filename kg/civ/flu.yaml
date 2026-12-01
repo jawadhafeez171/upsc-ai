@@ -1,0 +1,26 @@
+# Civil Engineering map: Fluid Mechanics & Hydraulics (code flu).
+map: civ
+subject: flu
+nodes:
+
+- id: civ.flu.0001
+  level: 1
+  label: "Fluid Mechanics & Hydraulics"
+  aliases: ["Fluid Mechanics", "Hydraulics", "Hydraulic Machines"]
+  description: "Fluid properties, statics, kinematics, flow through pipes and channels and hydraulic machines."
+  exam_tags: {set: [civil_engineering_exams]}
+  sources: ["KPSC AE/AEE (Civil) technical-paper syllabus", "GATE Civil Engineering syllabus"]
+
+- {id: civ.flu.0002, level: 2, home: civ.flu.0001, label: "Fluid Properties & Statics", aliases: ["Viscosity", "Hydrostatic Pressure", "Buoyancy", "Forces on Immersed Bodies"], description: "Properties of fluids, pressure measurement, forces on surfaces and buoyancy."}
+
+- {id: civ.flu.0003, level: 2, home: civ.flu.0001, label: "Fluid Kinematics & Dynamics", aliases: ["Bernoulli's Equation", "Continuity Equation", "Momentum Equation"], description: "Types of flow, continuity, energy and momentum equations."}
+
+- {id: civ.flu.0004, level: 2, home: civ.flu.0001, label: "Flow Measurement", aliases: ["Venturimeter", "Orifice", "Notches and Weirs", "Pitot Tube", "Sharp-Crested Weir"], description: "Flow-measuring devices."}
+
+- {id: civ.flu.0005, level: 2, home: civ.flu.0001, label: "Flow Through Pipes", aliases: ["Darcy-Weisbach", "Hazen-Williams", "Pipe Networks", "Water Hammer"], description: "Head losses, pipes in series and parallel, networks and water hammer."}
+
+- {id: civ.flu.0006, level: 2, home: civ.flu.0001, label: "Open Channel Flow", aliases: ["Manning's Formula", "Hydraulic Jump", "Most Economical Section", "Gradually Varied Flow", "Water Surface Profiles", "Specific Energy", "Critical Flow"], description: "Uniform and varied flow, specific energy and hydraulic jump."}
+
+- {id: civ.flu.0007, level: 2, home: civ.flu.0001, label: "Boundary Layer & Dimensional Analysis", aliases: ["Reynolds Number", "Buckingham Pi", "Model Analysis", "Potential Flow", "Lift and Drag", "Laminar Flow", "Turbulent Flow"], description: "Laminar and turbulent flow, boundary layers, dimensional analysis and models."}
+
+- {id: civ.flu.0008, level: 2, home: civ.flu.0001, label: "Hydraulic Machines", aliases: ["Pumps", "Turbines", "Centrifugal Pump", "Pelton Wheel"], description: "Turbines, centrifugal and reciprocating pumps."}

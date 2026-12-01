@@ -1,0 +1,29 @@
+# Civil Engineering map: Building Materials & Construction (code bmc).
+map: civ
+subject: bmc
+nodes:
+
+- id: civ.bmc.0001
+  level: 1
+  label: "Building Materials & Construction"
+  aliases: ["Building Materials", "Construction Technology", "Building Construction"]
+  description: "Properties of building materials and methods of building construction."
+  exam_tags: {set: [civil_engineering_exams]}
+  sources: ["KPSC AE/AEE (Civil) technical-paper syllabus", "GATE Civil Engineering syllabus"]
+
+- {id: civ.bmc.0002, level: 2, home: civ.bmc.0001, label: "Building Materials", aliases: ["Construction Materials"], description: "Properties, classification and tests of building materials."}
+- {id: civ.bmc.0003, level: 3, home: civ.bmc.0002, label: "Stones & Bricks", aliases: ["Building Stones", "Brick Classification", "Efflorescence"], description: "Properties and tests of stones and bricks."}
+- {id: civ.bmc.0004, level: 3, home: civ.bmc.0002, label: "Cement & Lime", aliases: ["Lime", "Setting of Cement"], description: "Manufacture, types and tests of cement and lime."}
+- {id: civ.bmc.0005, level: 3, home: civ.bmc.0002, label: "Timber", aliases: ["Seasoning of Timber", "Defects in Timber"], description: "Structure, seasoning, defects and preservation of timber."}
+- {id: civ.bmc.0006, level: 3, home: civ.bmc.0002, label: "Mortar, Paints & Other Materials", aliases: ["Mortar", "Paints", "Glass", "Plastics", "Bitumen"], description: "Mortar, paints, varnishes, glass and miscellaneous materials."}
+
+- {id: civ.bmc.0007, level: 2, home: civ.bmc.0001, label: "Building Construction", aliases: ["Construction Practices"], description: "Elements and methods of building construction."}
+- {id: civ.bmc.0008, level: 3, home: civ.bmc.0007, label: "Foundations", aliases: ["Shallow Foundation", "Pile Foundation"], description: "Types of foundations and their construction."}
+- {id: civ.bmc.0009, level: 3, home: civ.bmc.0007, label: "Masonry", aliases: ["Brick Masonry", "Stone Masonry", "English Bond", "Flemish Bond"], description: "Bonds and construction of masonry walls."}
+- {id: civ.bmc.0010, level: 3, home: civ.bmc.0007, label: "Floors, Roofs, Doors & Windows", aliases: ["Flooring", "Roofing", "Lintels", "Arches"], description: "Construction of floors, roofs, openings, lintels and arches."}
+- {id: civ.bmc.0011, level: 3, home: civ.bmc.0007, label: "Damp Proofing & Finishes", aliases: ["DPC", "Plastering", "Pointing"], description: "Damp proofing, plastering, pointing and finishes."}
+- {id: civ.bmc.0012, level: 3, home: civ.bmc.0007, label: "Formwork, Scaffolding & Shoring", aliases: ["Formwork", "Scaffolding", "Underpinning"], description: "Temporary works in construction."}
+
+- {id: civ.bmc.0013, level: 2, home: civ.bmc.0001, label: "Building Planning & Bye-laws", aliases: ["Building Bye-laws", "National Building Code", "FAR"], description: "Planning principles, NBC provisions and building bye-laws."}
+
+- {id: civ.bmc.0014, level: 3, home: civ.bmc.0002, label: "Structural Steel", aliases: ["Steel Composition", "Mild Steel", "HYSD Bars", "TMT Bars"], description: "Composition, properties and behaviour of steel used in construction."}

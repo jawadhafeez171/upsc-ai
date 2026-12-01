@@ -1,0 +1,800 @@
+# kn labels for civ nodes. Keyed by node ID; see kg/SCHEMA.md section 12a.
+# method: rule = pattern rule (rules.yaml); original/wikidata = native or Wikidata name; draft = drafted with glossary.yaml; manual = by hand.
+# status: machine = not yet checked by a person; reviewed = checked. Re-running the fill keeps reviewed/manual entries.
+lang: kn
+entries:
+  civ.bmc.0001:
+    label: ಕಟ್ಟಡ ಸಾಮಗ್ರಿಗಳು ಮತ್ತು ನಿರ್ಮಾಣ
+    status: machine
+    method: draft
+    source: Building Materials & Construction
+  civ.bmc.0002:
+    label: ಕಟ್ಟಡ ಸಾಮಗ್ರಿಗಳು
+    status: machine
+    method: draft
+    source: Building Materials
+  civ.bmc.0003:
+    label: ಕಲ್ಲುಗಳು ಮತ್ತು ಇಟ್ಟಿಗೆಗಳು
+    status: machine
+    method: draft
+    source: Stones & Bricks
+  civ.bmc.0004:
+    label: ಸಿಮೆಂಟ್ ಮತ್ತು ಸುಣ್ಣ
+    status: machine
+    method: draft
+    source: Cement & Lime
+  civ.bmc.0005:
+    label: ಮರಮುಟ್ಟು
+    status: machine
+    method: draft
+    source: Timber
+  civ.bmc.0006:
+    label: ಗಾರೆ, ಬಣ್ಣಗಳು ಮತ್ತು ಇತರ ಸಾಮಗ್ರಿಗಳು
+    status: machine
+    method: draft
+    source: Mortar, Paints & Other Materials
+  civ.bmc.0007:
+    label: ಕಟ್ಟಡ ನಿರ್ಮಾಣ
+    status: machine
+    method: draft
+    source: Building Construction
+  civ.bmc.0008:
+    label: ಅಡಿಪಾಯಗಳು
+    status: machine
+    method: draft
+    source: Foundations
+  civ.bmc.0009:
+    label: ಕಲ್ಲು ಮತ್ತು ಇಟ್ಟಿಗೆ ಕಟ್ಟಡ ಕೆಲಸ
+    status: machine
+    method: draft
+    source: Masonry
+  civ.bmc.0010:
+    label: ನೆಲಹಾಸು, ಚಾವಣಿ, ಬಾಗಿಲುಗಳು ಮತ್ತು ಕಿಟಕಿಗಳು
+    status: machine
+    method: draft
+    source: Floors, Roofs, Doors & Windows
+  civ.bmc.0011:
+    label: ತೇವ ನಿರೋಧಕ ಮತ್ತು ಅಂತಿಮ ಸಿಂಗಾರ
+    status: machine
+    method: draft
+    source: Damp Proofing & Finishes
+  civ.bmc.0012:
+    label: ಅಚ್ಚುಕಟ್ಟು, ಅಟ್ಟಣೆ ಮತ್ತು ಆಧಾರ ಕೆಲಸ
+    status: machine
+    method: draft
+    source: Formwork, Scaffolding & Shoring
+  civ.bmc.0013:
+    label: ಕಟ್ಟಡ ಯೋಜನೆ ಮತ್ತು ಉಪನಿಯಮಗಳು
+    status: machine
+    method: draft
+    source: Building Planning & Bye-laws
+  civ.bmc.0014:
+    label: ರಚನಾತ್ಮಕ ಉಕ್ಕು
+    status: machine
+    method: draft
+    source: Structural Steel
+  civ.cpm.0001:
+    label: ನಿರ್ಮಾಣ ನಿರ್ವಹಣೆ, ಅಂದಾಜು ಮತ್ತು ವೆಚ್ಚ ಲೆಕ್ಕಾಚಾರ
+    status: machine
+    method: draft
+    source: Construction Management, Estimation & Costing
+  civ.cpm.0002:
+    label: ನಿರ್ಮಾಣ ಯೋಜನೆ ಮತ್ತು ವೇಳಾಪಟ್ಟಿ
+    status: machine
+    method: draft
+    source: Construction Planning & Scheduling
+  civ.cpm.0003:
+    label: ಜಾಲ ತಂತ್ರಗಳು
+    status: machine
+    method: draft
+    source: Network Techniques
+  civ.cpm.0004:
+    label: ಯೋಜನಾ ಪ್ಲಾನ್‌ಗಳು ಮತ್ತು ವೇಳಾಪಟ್ಟಿ
+    status: machine
+    method: draft
+    source: Project Plans & Scheduling
+  civ.cpm.0005:
+    label: ನಿರ್ವಹಣಾ ತತ್ವಗಳು ಮತ್ತು ಸಾಮಗ್ರಿ ನಿರ್ವಹಣೆ
+    status: machine
+    method: draft
+    source: Management Principles & Materials Management
+  civ.cpm.0006:
+    label: ನಿರ್ಮಾಣ ಉಪಕರಣಗಳು ಮತ್ತು ಸುರಕ್ಷತೆ
+    status: machine
+    method: draft
+    source: Construction Equipment & Safety
+  civ.cpm.0007:
+    label: ಅಂದಾಜು ಮತ್ತು ವೆಚ್ಚ ಲೆಕ್ಕಾಚಾರ
+    status: machine
+    method: draft
+    source: Estimation & Costing
+  civ.cpm.0008:
+    label: ವಿಶಿಷ್ಟ ವಿವರಣೆಗಳು, ಟೆಂಡರ್‌ಗಳು ಮತ್ತು ಒಪ್ಪಂದಗಳು
+    status: machine
+    method: draft
+    source: Specifications, Tenders & Contracts
+  civ.env.0001:
+    label: ಪರಿಸರ ಎಂಜಿನಿಯರಿಂಗ್
+    status: machine
+    method: draft
+    source: Environmental Engineering
+  civ.env.0002:
+    label: ನೀರು ಸರಬರಾಜು ಎಂಜಿನಿಯರಿಂಗ್
+    status: machine
+    method: draft
+    source: Water Supply Engineering
+  civ.env.0003:
+    label: ನೀರಿನ ಬೇಡಿಕೆ ಮತ್ತು ಜನಸಂಖ್ಯಾ ಮುನ್ಸೂಚನೆ
+    status: machine
+    method: draft
+    source: Water Demand & Population Forecasting
+  civ.env.0004:
+    label: ನೀರಿನ ಗುಣಮಟ್ಟ
+    status: machine
+    method: draft
+    source: Water Quality
+  civ.env.0005:
+    label: ನೀರಿನ ಸಂಸ್ಕರಣೆ
+    status: machine
+    method: draft
+    source: Water Treatment
+  civ.env.0006:
+    label: ಸೋಂಕು ನಿವಾರಣೆ ಮತ್ತು ವಿಶೇಷ ಸಂಸ್ಕರಣೆ
+    status: machine
+    method: draft
+    source: Disinfection & Special Treatment
+  civ.env.0007:
+    label: ನೀರಿನ ಸಾಗಣೆ ಮತ್ತು ವಿತರಣೆ
+    status: machine
+    method: draft
+    source: Conveyance & Distribution
+  civ.env.0008:
+    label: ತ್ಯಾಜ್ಯನೀರು ಎಂಜಿನಿಯರಿಂಗ್
+    status: machine
+    method: draft
+    source: Wastewater Engineering
+  civ.env.0009:
+    label: ಒಳಚರಂಡಿ ವ್ಯವಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Sewerage Systems
+  civ.env.0010:
+    label: ಕೊಳಚೆನೀರಿನ ಗುಣಲಕ್ಷಣಗಳು
+    status: machine
+    method: draft
+    source: Sewage Characteristics
+  civ.env.0011:
+    label: ಕೊಳಚೆನೀರಿನ ಸಂಸ್ಕರಣೆ
+    status: machine
+    method: draft
+    source: Sewage Treatment
+  civ.env.0012:
+    label: ಕೆಸರು ಸಂಸ್ಕರಣೆ ಮತ್ತು ವಿಲೇವಾರಿ
+    status: machine
+    method: draft
+    source: Sludge Treatment & Disposal
+  civ.env.0013:
+    label: ಘನತ್ಯಾಜ್ಯ ನಿರ್ವಹಣೆ
+    status: machine
+    method: draft
+    source: Solid Waste Management
+  civ.env.0014:
+    label: ಪುರಸಭಾ ಘನತ್ಯಾಜ್ಯ
+    status: machine
+    method: draft
+    source: Municipal Solid Waste
+  civ.env.0015:
+    label: ಅಪಾಯಕಾರಿ ತ್ಯಾಜ್ಯ ಮತ್ತು ಇ-ತ್ಯಾಜ್ಯ
+    status: machine
+    method: draft
+    source: Hazardous & E-Waste
+  civ.env.0016:
+    label: ವಾಯು ಮತ್ತು ಶಬ್ದ ಮಾಲಿನ್ಯ
+    status: machine
+    method: draft
+    source: Air & Noise Pollution
+  civ.env.0017:
+    label: ಪರಿಸರ ಪ್ರಭಾವ ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ಪರಿಸರ ವಿಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Environmental Impact Assessment & Ecology
+  civ.flu.0001:
+    label: ದ್ರವ ಯಂತ್ರಶಾಸ್ತ್ರ ಮತ್ತು ಜಲಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Fluid Mechanics & Hydraulics
+  civ.flu.0002:
+    label: ದ್ರವದ ಗುಣಲಕ್ಷಣಗಳು ಮತ್ತು ದ್ರವಸ್ಥಿತಿಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Fluid Properties & Statics
+  civ.flu.0003:
+    label: ದ್ರವ ಚಲನಶಾಸ್ತ್ರ ಮತ್ತು ಗತಿಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Fluid Kinematics & Dynamics
+  civ.flu.0004:
+    label: ಹರಿವಿನ ಮಾಪನ
+    status: machine
+    method: draft
+    source: Flow Measurement
+  civ.flu.0005:
+    label: ಕೊಳವೆಗಳ ಮೂಲಕ ಹರಿವು
+    status: machine
+    method: draft
+    source: Flow Through Pipes
+  civ.flu.0006:
+    label: ತೆರೆದ ಕಾಲುವೆ ಹರಿವು
+    status: machine
+    method: draft
+    source: Open Channel Flow
+  civ.flu.0007:
+    label: ಗಡಿ ಪದರ ಮತ್ತು ಆಯಾಮ ವಿಶ್ಲೇಷಣೆ
+    status: machine
+    method: draft
+    source: Boundary Layer & Dimensional Analysis
+  civ.flu.0008:
+    label: ಜಲಚಾಲಿತ ಯಂತ್ರಗಳು
+    status: machine
+    method: draft
+    source: Hydraulic Machines
+  civ.gte.0001:
+    label: ಭೂತಾಂತ್ರಿಕ ಎಂಜಿನಿಯರಿಂಗ್
+    status: machine
+    method: draft
+    source: Geotechnical Engineering
+  civ.gte.0002:
+    label: ಮಣ್ಣಿನ ಗುಣಲಕ್ಷಣಗಳು ಮತ್ತು ವರ್ಗೀಕರಣ
+    status: machine
+    method: draft
+    source: Soil Properties & Classification
+  civ.gte.0003:
+    label: ಹಂತ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Phase Relationships
+  civ.gte.0004:
+    label: ಸೂಚ್ಯಂಕ ಗುಣಲಕ್ಷಣಗಳು ಮತ್ತು ವರ್ಗೀಕರಣ
+    status: machine
+    method: draft
+    source: Index Properties & Classification
+  civ.gte.0005:
+    label: ಮಣ್ಣಿನ ನೀರು ಮತ್ತು ಪ್ರವೇಶಸಾಧ್ಯತೆ
+    status: machine
+    method: draft
+    source: Soil Water & Permeability
+  civ.gte.0006:
+    label: ಸಂಕುಚನ ಮತ್ತು ಘನೀಕರಣ
+    status: machine
+    method: draft
+    source: Compaction & Consolidation
+  civ.gte.0007:
+    label: ಮಣ್ಣಿನ ಕತ್ತರಿ ಸಾಮರ್ಥ್ಯ
+    status: machine
+    method: draft
+    source: Shear Strength of Soil
+  civ.gte.0008:
+    label: ಮಣ್ಣಿನ ಒತ್ತಡ ಮತ್ತು ಇಳಿಜಾರು ಸ್ಥಿರತೆ
+    status: machine
+    method: draft
+    source: Earth Pressure & Slope Stability
+  civ.gte.0009:
+    label: ಅಡಿಪಾಯ ಎಂಜಿನಿಯರಿಂಗ್
+    status: machine
+    method: draft
+    source: Foundation Engineering
+  civ.gte.0010:
+    label: ಭಾರಧಾರಣ ಸಾಮರ್ಥ್ಯ
+    status: machine
+    method: draft
+    source: Bearing Capacity
+  civ.gte.0011:
+    label: ಸ್ತಂಭ ಮತ್ತು ಆಳ ಅಡಿಪಾಯಗಳು
+    status: machine
+    method: draft
+    source: Pile & Deep Foundations
+  civ.gte.0012:
+    label: ಸ್ಥಳ ತನಿಖೆ
+    status: machine
+    method: draft
+    source: Site Investigation
+  civ.gte.0013:
+    label: ಶಿಲಾ ಯಂತ್ರಶಾಸ್ತ್ರ ಮತ್ತು ನೆಲ ಸುಧಾರಣೆ
+    status: machine
+    method: draft
+    source: Rock Mechanics & Ground Improvement
+  civ.gte.0014:
+    label: ಮಣ್ಣಿನಲ್ಲಿ ಒತ್ತಡ ಹಂಚಿಕೆ
+    status: machine
+    method: draft
+    source: Stress Distribution in Soils
+  civ.gte.0015:
+    label: ಆಳವಿಲ್ಲದ ಅಡಿಪಾಯಗಳು ಮತ್ತು ಕುಸಿತ
+    status: machine
+    method: draft
+    source: Shallow Foundations & Settlement
+  civ.mat.0001:
+    label: ಎಂಜಿನಿಯರಿಂಗ್ ಗಣಿತ
+    status: machine
+    method: draft
+    source: Engineering Mathematics
+  civ.mat.0002:
+    label: ರೇಖೀಯ ಬೀಜಗಣಿತ
+    status: machine
+    method: draft
+    source: Linear Algebra
+  civ.mat.0003:
+    label: ಕಲನಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Calculus
+  civ.mat.0004:
+    label: ಸಾಮಾನ್ಯ ಅವಕಲ ಸಮೀಕರಣಗಳು
+    status: machine
+    method: draft
+    source: Ordinary Differential Equations
+  civ.mat.0005:
+    label: ಆಂಶಿಕ ಅವಕಲ ಸಮೀಕರಣಗಳು
+    status: machine
+    method: draft
+    source: Partial Differential Equations
+  civ.mat.0006:
+    label: ಎಂಜಿನಿಯರ್‌ಗಳಿಗೆ ಸಂಭವನೀಯತೆ ಮತ್ತು ಸಂಖ್ಯಾಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Probability & Statistics for Engineers
+  civ.mat.0007:
+    label: ಸಂಖ್ಯಾತ್ಮಕ ವಿಧಾನಗಳು
+    status: machine
+    method: draft
+    source: Numerical Methods
+  civ.mec.0001:
+    label: ಎಂಜಿನಿಯರಿಂಗ್ ಯಂತ್ರಶಾಸ್ತ್ರ ಮತ್ತು ಸಾಮಗ್ರಿಗಳ ಸಾಮರ್ಥ್ಯ
+    status: machine
+    method: draft
+    source: Engineering Mechanics & Strength of Materials
+  civ.mec.0002:
+    label: ಎಂಜಿನಿಯರಿಂಗ್ ಯಂತ್ರಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Engineering Mechanics
+  civ.mec.0003:
+    label: ಬಲಗಳು, ಭ್ರಾಮಕಗಳು ಮತ್ತು ಸಮತೋಲನ
+    status: machine
+    method: draft
+    source: Forces, Moments & Equilibrium
+  civ.mec.0004:
+    label: ಗುರುತ್ವ ಕೇಂದ್ರ ಮತ್ತು ಜಡತ್ವ ಭ್ರಾಮಕ
+    status: machine
+    method: draft
+    source: Centroid & Moment of Inertia
+  civ.mec.0005:
+    label: ಘರ್ಷಣೆ ಮತ್ತು ಗತಿಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Friction & Dynamics
+  civ.mec.0006:
+    label: ಸರಳ ಪ್ರತಿಬಲ ಮತ್ತು ವಿಕೃತಿ
+    status: machine
+    method: draft
+    source: Simple Stresses & Strains
+  civ.mec.0007:
+    label: ಪ್ರತಿಬಲ, ವಿಕೃತಿ ಮತ್ತು ಹುಕ್‌ನ ನಿಯಮ
+    status: machine
+    method: draft
+    source: Stress, Strain & Hooke's Law
+  civ.mec.0008:
+    label: ಸ್ಥಿತಿಸ್ಥಾಪಕ ಸ್ಥಿರಾಂಕಗಳು
+    status: machine
+    method: draft
+    source: Elastic Constants
+  civ.mec.0009:
+    label: ಬದಲಾಗುವ ಅಡ್ಡಛೇದದ ಸರಳುಗಳು ಮತ್ತು ಉಷ್ಣ ಪ್ರತಿಬಲಗಳು
+    status: machine
+    method: draft
+    source: Bars of Varying Section & Thermal Stresses
+  civ.mec.0010:
+    label: ಸಂಯುಕ್ತ ಪ್ರತಿಬಲಗಳು ಮತ್ತು ಮೋರ್ ವೃತ್ತ
+    status: machine
+    method: draft
+    source: Compound Stresses & Mohr's Circle
+  civ.mec.0011:
+    label: ವಿಕೃತಿ ಶಕ್ತಿ
+    status: machine
+    method: draft
+    source: Strain Energy
+  civ.mec.0012:
+    label: ಕತ್ತರಿ ಬಲ ಮತ್ತು ಬಾಗುವ ಭ್ರಾಮಕ
+    status: machine
+    method: draft
+    source: Shear Force & Bending Moment
+  civ.mec.0013:
+    label: ತೊಲೆಗಳ ಕತ್ತರಿ ಬಲ ಮತ್ತು ಬಾಗುವ ಭ್ರಾಮಕ ರೇಖಾಚಿತ್ರಗಳು
+    status: machine
+    method: draft
+    source: SFD & BMD of Beams
+  civ.mec.0014:
+    label: ಬಾಗುವ ಪ್ರತಿಬಲಗಳು
+    status: machine
+    method: draft
+    source: Bending Stresses
+  civ.mec.0015:
+    label: ತೊಲೆಗಳಲ್ಲಿ ಕತ್ತರಿ ಪ್ರತಿಬಲಗಳು
+    status: machine
+    method: draft
+    source: Shear Stresses in Beams
+  civ.mec.0016:
+    label: ತೊಲೆಗಳ ವಿಚಲನ
+    status: machine
+    method: draft
+    source: Deflection of Beams
+  civ.mec.0017:
+    label: ತಿರುಚುವಿಕೆ, ಸ್ತಂಭಗಳು ಮತ್ತು ಸಿಲಿಂಡರ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Torsion, Columns & Cylinders
+  civ.mec.0018:
+    label: ದಂಡಗಳ ತಿರುಚುವಿಕೆ
+    status: machine
+    method: draft
+    source: Torsion of Shafts
+  civ.mec.0019:
+    label: ಸ್ತಂಭಗಳು ಮತ್ತು ಆಧಾರ ಸರಳುಗಳು
+    status: machine
+    method: draft
+    source: Columns & Struts
+  civ.mec.0020:
+    label: ತೆಳು ಮತ್ತು ದಪ್ಪ ಸಿಲಿಂಡರ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Thin & Thick Cylinders
+  civ.mec.0021:
+    label: ಸ್ಪ್ರಿಂಗ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Springs
+  civ.rcc.0001:
+    label: ಕಾಂಕ್ರೀಟ್ ರಚನೆಗಳು
+    status: machine
+    method: draft
+    source: Concrete Structures
+  civ.rcc.0002:
+    label: ಕಾಂಕ್ರೀಟ್ ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Concrete Technology
+  civ.rcc.0003:
+    label: ಕಾಂಕ್ರೀಟ್‌ಗಾಗಿ ಸಿಮೆಂಟ್ ಮತ್ತು ಜಲ್ಲಿ
+    status: machine
+    method: draft
+    source: Cement & Aggregates for Concrete
+  civ.rcc.0004:
+    label: ತಾಜಾ ಮತ್ತು ಗಟ್ಟಿಯಾದ ಕಾಂಕ್ರೀಟ್‌ನ ಗುಣಲಕ್ಷಣಗಳು
+    status: machine
+    method: draft
+    source: Properties of Fresh & Hardened Concrete
+  civ.rcc.0005:
+    label: ಕಾಂಕ್ರೀಟ್ ಮಿಶ್ರಣ ವಿನ್ಯಾಸ
+    status: machine
+    method: draft
+    source: Concrete Mix Design
+  civ.rcc.0006:
+    label: ಮಿಶ್ರಕಗಳು ಮತ್ತು ವಿಶೇಷ ಕಾಂಕ್ರೀಟ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Admixtures & Special Concretes
+  civ.rcc.0007:
+    label: ವಿನ್ಯಾಸ ತತ್ವಗಳು
+    status: machine
+    method: draft
+    source: Design Philosophies
+  civ.rcc.0008:
+    label: ಆರ್‌ಸಿಸಿ ಭಾಗಗಳ ವಿನ್ಯಾಸ
+    status: machine
+    method: draft
+    source: Design of RCC Members
+  civ.rcc.0009:
+    label: ತೊಲೆಗಳು
+    status: machine
+    method: draft
+    source: Beams
+  civ.rcc.0010:
+    label: ಚಪ್ಪಡಿಗಳು
+    status: machine
+    method: draft
+    source: Slabs
+  civ.rcc.0011:
+    label: ಸ್ತಂಭಗಳು
+    status: machine
+    method: draft
+    source: Columns
+  civ.rcc.0012:
+    label: ಅಡಿಪಾದಗಳು ಮತ್ತು ಉಳಿಕೆ ಗೋಡೆಗಳು
+    status: machine
+    method: draft
+    source: Footings & Retaining Walls
+  civ.rcc.0013:
+    label: ನೀರಿನ ತೊಟ್ಟಿಗಳು
+    status: machine
+    method: draft
+    source: Water Tanks
+  civ.rcc.0014:
+    label: ಪೂರ್ವಒತ್ತಡದ ಕಾಂಕ್ರೀಟ್
+    status: machine
+    method: draft
+    source: Prestressed Concrete
+  civ.stl.0001:
+    label: ಉಕ್ಕಿನ ರಚನೆಗಳು
+    status: machine
+    method: draft
+    source: Steel Structures
+  civ.stl.0002:
+    label: ಜೋಡಣೆಗಳು
+    status: machine
+    method: draft
+    source: Connections
+  civ.stl.0003:
+    label: ಎಳೆತ ಮತ್ತು ಸಂಪೀಡನ ಭಾಗಗಳು
+    status: machine
+    method: draft
+    source: Tension & Compression Members
+  civ.stl.0004:
+    label: ತೊಲೆಗಳು ಮತ್ತು ಪ್ಲೇಟ್ ಗರ್ಡರ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Beams & Plate Girders
+  civ.stl.0005:
+    label: ಸ್ತಂಭದ ಬುಡಗಳು ಮತ್ತು ಚಾವಣಿ ಟ್ರಸ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Column Bases & Roof Trusses
+  civ.stl.0006:
+    label: ಉಕ್ಕಿನ ಪ್ಲಾಸ್ಟಿಕ್ ವಿನ್ಯಾಸ
+    status: machine
+    method: draft
+    source: Plastic Design of Steel
+  civ.str.0001:
+    label: ರಚನಾತ್ಮಕ ವಿಶ್ಲೇಷಣೆ
+    status: machine
+    method: draft
+    source: Structural Analysis
+  civ.str.0002:
+    label: ನಿರ್ಧಾರಿತ ರಚನೆಗಳು
+    status: machine
+    method: draft
+    source: Determinate Structures
+  civ.str.0003:
+    label: ಅನಿರ್ಧಾರ್ಯತೆಯ ಮಟ್ಟ
+    status: machine
+    method: draft
+    source: Degree of Indeterminacy
+  civ.str.0004:
+    label: ಟ್ರಸ್‌ಗಳ ವಿಶ್ಲೇಷಣೆ
+    status: machine
+    method: draft
+    source: Analysis of Trusses
+  civ.str.0005:
+    label: ಕಮಾನುಗಳು ಮತ್ತು ಕೇಬಲ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Arches & Cables
+  civ.str.0006:
+    label: ಅನಿರ್ಧಾರಿತ ರಚನೆಗಳು
+    status: machine
+    method: draft
+    source: Indeterminate Structures
+  civ.str.0007:
+    label: ಬಲ ವಿಧಾನಗಳು
+    status: machine
+    method: draft
+    source: Force Methods
+  civ.str.0008:
+    label: ಸ್ಥಳಾಂತರ ವಿಧಾನಗಳು
+    status: machine
+    method: draft
+    source: Displacement Methods
+  civ.str.0009:
+    label: ಮ್ಯಾಟ್ರಿಕ್ಸ್ ವಿಧಾನಗಳು
+    status: machine
+    method: draft
+    source: Matrix Methods
+  civ.str.0010:
+    label: ಶಕ್ತಿ ಪ್ರಮೇಯಗಳು
+    status: machine
+    method: draft
+    source: Energy Theorems
+  civ.str.0011:
+    label: ಪ್ರಭಾವ ರೇಖೆಗಳು ಮತ್ತು ಚಲಿಸುವ ಭಾರಗಳು
+    status: machine
+    method: draft
+    source: Influence Lines & Moving Loads
+  civ.str.0012:
+    label: ಪ್ಲಾಸ್ಟಿಕ್ ವಿಶ್ಲೇಷಣೆ ಮತ್ತು ರಚನಾತ್ಮಕ ಗತಿಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Plastic Analysis & Structural Dynamics
+  civ.sur.0001:
+    label: ಭೂಮಾಪನ
+    status: machine
+    method: draft
+    source: Surveying
+  civ.sur.0002:
+    label: ಮೂಲತತ್ವಗಳು ಮತ್ತು ರೇಖೀಯ ಅಳತೆ
+    status: machine
+    method: draft
+    source: Fundamentals & Linear Measurement
+  civ.sur.0003:
+    label: ದಿಕ್ಸೂಚಿ ಭೂಮಾಪನ
+    status: machine
+    method: draft
+    source: Compass Surveying
+  civ.sur.0004:
+    label: ಮಟ್ಟಗಾರಿಕೆ ಮತ್ತು ಸಮೋನ್ನತ ರೇಖೆಗಳು
+    status: machine
+    method: draft
+    source: Levelling & Contouring
+  civ.sur.0005:
+    label: ಥಿಯೋಡೋಲೈಟ್ ಮತ್ತು ಸಂಚಾರ ಮಾಪನ
+    status: machine
+    method: draft
+    source: Theodolite & Traversing
+  civ.sur.0006:
+    label: ಟ್ಯಾಕಿಯೋಮೆಟ್ರಿ ಮತ್ತು ತ್ರಿಕೋನಮಿತೀಯ ಮಟ್ಟಗಾರಿಕೆ
+    status: machine
+    method: draft
+    source: Tacheometry & Trigonometric Levelling
+  civ.sur.0007:
+    label: ವಕ್ರರೇಖೆಗಳು
+    status: machine
+    method: draft
+    source: Curves
+  civ.sur.0008:
+    label: ಸಮತಲ ಮೇಜು ಮಾಪನ ಮತ್ತು ವಿಸ್ತೀರ್ಣ-ಘನಫಲ ಲೆಕ್ಕಾಚಾರ
+    status: machine
+    method: draft
+    source: Plane Table & Area-Volume Computation
+  civ.sur.0009:
+    label: ಛಾಯಾಮಾಪನ, ದೂರಸಂವೇದಿ ಮತ್ತು ಜಿಐಎಸ್
+    status: machine
+    method: draft
+    source: Photogrammetry, Remote Sensing & GIS
+  civ.sur.0010:
+    label: ಕ್ಷೇತ್ರ ಖಗೋಳಶಾಸ್ತ್ರ ಮತ್ತು ಭೂಗಣಿತ
+    status: machine
+    method: draft
+    source: Field Astronomy & Geodesy
+  civ.sur.0011:
+    label: ಭೂಮಾಪನ ದೋಷಗಳು, ನಕ್ಷೆಗಳು ಮತ್ತು ಪ್ರಕ್ಷೇಪಗಳು
+    status: machine
+    method: draft
+    source: Survey Errors, Maps & Projections
+  civ.trn.0001:
+    label: ಸಾರಿಗೆ ಎಂಜಿನಿಯರಿಂಗ್
+    status: machine
+    method: draft
+    source: Transportation Engineering
+  civ.trn.0002:
+    label: ಹೆದ್ದಾರಿ ಎಂಜಿನಿಯರಿಂಗ್
+    status: machine
+    method: draft
+    source: Highway Engineering
+  civ.trn.0003:
+    label: ಹೆದ್ದಾರಿ ಯೋಜನೆ ಮತ್ತು ಮಾರ್ಗರೇಖೆ
+    status: machine
+    method: draft
+    source: Highway Planning & Alignment
+  civ.trn.0004:
+    label: ಜ್ಯಾಮಿತೀಯ ವಿನ್ಯಾಸ
+    status: machine
+    method: draft
+    source: Geometric Design
+  civ.trn.0005:
+    label: ಹೆದ್ದಾರಿ ಸಾಮಗ್ರಿಗಳು ಮತ್ತು ಪಾದಚಾರಿ ಹಾಸು ವಿನ್ಯಾಸ
+    status: machine
+    method: draft
+    source: Highway Materials & Pavement Design
+  civ.trn.0006:
+    label: ಹೆದ್ದಾರಿ ನಿರ್ಮಾಣ ಮತ್ತು ನಿರ್ವಹಣೆ
+    status: machine
+    method: draft
+    source: Highway Construction & Maintenance
+  civ.trn.0007:
+    label: ಸಂಚಾರ ಎಂಜಿನಿಯರಿಂಗ್
+    status: machine
+    method: draft
+    source: Traffic Engineering
+  civ.trn.0008:
+    label: ರೈಲ್ವೆ ಎಂಜಿನಿಯರಿಂಗ್
+    status: machine
+    method: draft
+    source: Railway Engineering
+  civ.trn.0009:
+    label: ವಿಮಾನ ನಿಲ್ದಾಣ, ಹಡಗುಕಟ್ಟೆ ಮತ್ತು ಬಂದರು ಎಂಜಿನಿಯರಿಂಗ್
+    status: machine
+    method: draft
+    source: Airport, Docks & Harbour Engineering
+  civ.trn.0010:
+    label: ಸೇತುವೆಗಳು ಮತ್ತು ಸುರಂಗಗಳು
+    status: machine
+    method: draft
+    source: Bridges & Tunnels
+  civ.trn.0011:
+    label: ಸಾರಿಗೆ ಯೋಜನೆ
+    status: machine
+    method: draft
+    source: Transportation Planning
+  civ.wre.0001:
+    label: ಜಲಸಂಪನ್ಮೂಲ ಎಂಜಿನಿಯರಿಂಗ್
+    status: machine
+    method: draft
+    source: Water Resources Engineering
+  civ.wre.0002:
+    label: ಜಲವಿಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Hydrology
+  civ.wre.0003:
+    label: ಜಲಚಕ್ರ ಮತ್ತು ಮಳೆ
+    status: machine
+    method: draft
+    source: Hydrological Cycle & Precipitation
+  civ.wre.0004:
+    label: ಹರಿಯುವ ನೀರು ಮತ್ತು ಜಲಾಲೇಖಗಳು
+    status: machine
+    method: draft
+    source: Runoff & Hydrographs
+  civ.wre.0005:
+    label: ಪ್ರವಾಹಗಳು ಮತ್ತು ಜಲಾಶಯಗಳು
+    status: machine
+    method: draft
+    source: Floods & Reservoirs
+  civ.wre.0006:
+    label: ಅಂತರ್ಜಲ ಜಲವಿಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Groundwater Hydrology
+  civ.wre.0007:
+    label: ಜಲಧರಗಳು ಮತ್ತು ಅವುಗಳ ಗುಣಲಕ್ಷಣಗಳು
+    status: machine
+    method: draft
+    source: Aquifers & Their Properties
+  civ.wre.0008:
+    label: ಬಾವಿ ಜಲಚಲನಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Well Hydraulics
+  civ.wre.0009:
+    label: ಕೊಳವೆಬಾವಿಗಳು ಮತ್ತು ತೆರೆದ ಬಾವಿಗಳು
+    status: machine
+    method: draft
+    source: Tube Wells & Open Wells
+  civ.wre.0010:
+    label: ನೀರಾವರಿ ಎಂಜಿನಿಯರಿಂಗ್
+    status: machine
+    method: draft
+    source: Irrigation Engineering
+  civ.wre.0011:
+    label: ಬೆಳೆ ನೀರಿನ ಅಗತ್ಯ
+    status: machine
+    method: draft
+    source: Crop Water Requirement
+  civ.wre.0012:
+    label: ನೀರಾವರಿ ವಿಧಾನಗಳು
+    status: machine
+    method: draft
+    source: Methods of Irrigation
+  civ.wre.0013:
+    label: ಕಾಲುವೆಗಳು
+    status: machine
+    method: draft
+    source: Canals
+  civ.wre.0014:
+    label: ಅಣೆಕಟ್ಟುಗಳು ಮತ್ತು ಜಲರಚನೆಗಳು
+    status: machine
+    method: draft
+    source: Dams & Hydraulic Structures
+  civ.wre.0015:
+    label: ನದಿ ಎಂಜಿನಿಯರಿಂಗ್ ಮತ್ತು ನೀರು ನಿರ್ವಹಣೆ
+    status: machine
+    method: draft
+    source: River Engineering & Water Management

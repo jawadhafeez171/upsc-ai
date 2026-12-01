@@ -1,0 +1,265 @@
+# hi labels for lng nodes. Keyed by node ID; see kg/SCHEMA.md section 12a.
+# method: rule = pattern rule (rules.yaml); original/wikidata = native or Wikidata name; draft = drafted with glossary.yaml; manual = by hand.
+# status: machine = not yet checked by a person; reviewed = checked. Re-running the fill keeps reviewed/manual entries.
+lang: hi
+entries:
+  lng.eng.0001:
+    label: सामान्य अंग्रेज़ी
+    status: machine
+    method: draft
+    source: General English
+  lng.eng.0002:
+    label: अंग्रेज़ी व्याकरण
+    status: machine
+    method: draft
+    source: English Grammar
+  lng.eng.0003:
+    label: शब्द-भेद (अंग्रेज़ी)
+    status: machine
+    method: draft
+    source: Parts of Speech
+  lng.eng.0004:
+    label: काल (अंग्रेज़ी)
+    status: machine
+    method: draft
+    source: Tenses
+  lng.eng.0005:
+    label: कर्ता–क्रिया अन्विति
+    status: machine
+    method: draft
+    source: Subject–Verb Agreement
+  lng.eng.0006:
+    label: कर्तृवाच्य और कर्मवाच्य (अंग्रेज़ी)
+    status: machine
+    method: draft
+    source: Active & Passive Voice
+  lng.eng.0007:
+    label: प्रत्यक्ष और अप्रत्यक्ष कथन
+    status: machine
+    method: draft
+    source: Direct & Indirect Speech
+  lng.eng.0008:
+    label: मोडल, सशर्त वाक्य और असमापिका क्रियाएँ
+    status: machine
+    method: draft
+    source: Modals, Conditionals & Non-Finites
+  lng.eng.0009:
+    label: वाक्य, उपवाक्य और प्रश्न-टैग
+    status: machine
+    method: draft
+    source: Sentences, Clauses & Question Tags
+  lng.eng.0010:
+    label: विराम चिह्न (अंग्रेज़ी)
+    status: machine
+    method: draft
+    source: Punctuation
+  lng.eng.0011:
+    label: अंग्रेज़ी शब्दावली
+    status: machine
+    method: draft
+    source: English Vocabulary
+  lng.eng.0012:
+    label: पर्यायवाची और विलोम शब्द (अंग्रेज़ी)
+    status: machine
+    method: draft
+    source: Synonyms & Antonyms
+  lng.eng.0013:
+    label: अनेक शब्दों के लिए एक शब्द
+    status: machine
+    method: draft
+    source: One-Word Substitution
+  lng.eng.0014:
+    label: मुहावरे और वाक्यांश (अंग्रेज़ी)
+    status: machine
+    method: draft
+    source: Idioms & Phrases
+  lng.eng.0015:
+    label: फ़्रेज़ल क्रियाएँ
+    status: machine
+    method: draft
+    source: Phrasal Verbs
+  lng.eng.0016:
+    label: वर्तनी और भ्रामक शब्द
+    status: machine
+    method: draft
+    source: Spelling & Confusable Words
+  lng.eng.0017:
+    label: विदेशी शब्द और वाक्यांश
+    status: machine
+    method: draft
+    source: Foreign Words & Phrases
+  lng.eng.0018:
+    label: मौखिक योग्यता
+    status: machine
+    method: draft
+    source: Verbal Ability
+  lng.eng.0019:
+    label: त्रुटि पहचान
+    status: machine
+    method: draft
+    source: Error Spotting
+  lng.eng.0020:
+    label: वाक्य सुधार
+    status: machine
+    method: draft
+    source: Sentence Improvement
+  lng.eng.0021:
+    label: रिक्त स्थान और क्लोज़ टेस्ट
+    status: machine
+    method: draft
+    source: Fill in the Blanks & Cloze Test
+  lng.eng.0022:
+    label: वाक्य पुनर्व्यवस्था
+    status: machine
+    method: draft
+    source: Para Jumbles & Sentence Arrangement
+  lng.eng.0023:
+    label: अंग्रेज़ी बोधगम्यता और लेखन
+    status: machine
+    method: draft
+    source: English Comprehension & Writing
+  lng.eng.0024:
+    label: सारांश लेखन (अंग्रेज़ी)
+    status: machine
+    method: draft
+    source: Précis Writing
+  lng.eng.0025:
+    label: पत्र, ईमेल और रिपोर्ट लेखन
+    status: machine
+    method: draft
+    source: Letter, Email & Report Writing
+  lng.eng.0026:
+    label: निबंध और अनुच्छेद लेखन
+    status: machine
+    method: draft
+    source: Essay & Paragraph Writing
+  lng.eng.0027:
+    label: अलंकार (अंग्रेज़ी)
+    status: machine
+    method: draft
+    source: Figures of Speech
+  lng.kan.0001:
+    label: सामान्य कन्नड़
+    status: machine
+    method: draft
+    source: General Kannada
+  lng.kan.0002:
+    label: कन्नड़ व्याकरण
+    status: machine
+    method: draft
+    source: Kannada Grammar
+  lng.kan.0003:
+    label: कन्नड़ वर्णमाला
+    status: machine
+    method: draft
+    source: Kannada Alphabet
+  lng.kan.0004:
+    label: संधि (कन्नड़)
+    status: machine
+    method: draft
+    source: Sandhi
+  lng.kan.0005:
+    label: समास (कन्नड़)
+    status: machine
+    method: draft
+    source: Samasa
+  lng.kan.0006:
+    label: विभक्ति और प्रत्यय (कन्नड़)
+    status: machine
+    method: draft
+    source: Vibhakti & Pratyaya
+  lng.kan.0007:
+    label: संज्ञा, सर्वनाम और अव्यय (कन्नड़)
+    status: machine
+    method: draft
+    source: Nouns, Pronouns & Avyayas
+  lng.kan.0008:
+    label: क्रिया, काल और प्रयोग (कन्नड़)
+    status: machine
+    method: draft
+    source: Verbs, Tense & Voice
+  lng.kan.0009:
+    label: छंद और अलंकार (कन्नड़)
+    status: machine
+    method: draft
+    source: Chandassu & Alankara
+  lng.kan.0010:
+    label: विराम चिह्न और वाक्य संरचना (कन्नड़)
+    status: machine
+    method: draft
+    source: Punctuation & Sentence Structure
+  lng.kan.0011:
+    label: कन्नड़ शब्दावली और प्रयोग
+    status: machine
+    method: draft
+    source: Kannada Vocabulary & Usage
+  lng.kan.0012:
+    label: तत्सम, तद्भव और विदेशी शब्द (कन्नड़)
+    status: machine
+    method: draft
+    source: Tatsama, Tadbhava & Loanwords
+  lng.kan.0013:
+    label: पर्यायवाची, विलोम और अनेकार्थी शब्द (कन्नड़)
+    status: machine
+    method: draft
+    source: Synonyms, Antonyms & Homonyms
+  lng.kan.0014:
+    label: कहावतें और मुहावरे (कन्नड़)
+    status: machine
+    method: draft
+    source: Proverbs & Idioms
+  lng.kan.0015:
+    label: द्विरुक्ति और जोड़ुनुडि
+    status: machine
+    method: draft
+    source: Dvirukti & Jodunudi
+  lng.kan.0016:
+    label: शुद्ध प्रयोग और वर्तनी (कन्नड़)
+    status: machine
+    method: draft
+    source: Correct Usage & Spelling
+  lng.kan.0017:
+    label: कन्नड़ बोधगम्यता और लेखन
+    status: machine
+    method: draft
+    source: Kannada Comprehension & Writing
+  lng.kan.0018:
+    label: कन्नड़ गद्यांश बोधगम्यता
+    status: machine
+    method: draft
+    source: Kannada Comprehension
+  lng.kan.0019:
+    label: कन्नड़ में सारांश लेखन
+    status: machine
+    method: draft
+    source: Precis Writing in Kannada
+  lng.kan.0020:
+    label: कन्नड़ में पत्र और निबंध लेखन
+    status: machine
+    method: draft
+    source: Letter & Essay Writing in Kannada
+  lng.kan.0021:
+    label: 'अनुवाद: अंग्रेज़ी ↔ कन्नड़'
+    status: machine
+    method: draft
+    source: 'Translation: English ↔ Kannada'
+  lng.kan.0022:
+    label: भाषा प्रश्नपत्रों के लिए कन्नड़ साहित्य
+    status: machine
+    method: draft
+    source: Kannada Literature for Language Papers
+  lng.kan.0023:
+    label: कन्नड़ लेखकों के उपनाम और उपाधियाँ
+    status: machine
+    method: draft
+    source: Pen Names & Titles of Kannada Writers
+  lng.kan.0024:
+    label: कन्नड़ साहित्य के युग
+    status: machine
+    method: draft
+    source: Periods of Kannada Literature
+  lng.kan.0025:
+    label: कन्नड़ बोलियाँ और मानक रूप
+    status: machine
+    method: draft
+    source: Dialects & Standard Forms

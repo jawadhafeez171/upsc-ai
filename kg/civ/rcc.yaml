@@ -1,0 +1,29 @@
+# Civil Engineering map: Concrete Structures (code rcc).
+map: civ
+subject: rcc
+nodes:
+
+- id: civ.rcc.0001
+  level: 1
+  label: "Concrete Structures"
+  aliases: ["RCC Design", "Reinforced Concrete", "Prestressed Concrete"]
+  description: "Concrete technology and limit-state design of reinforced and prestressed concrete members."
+  exam_tags: {set: [civil_engineering_exams]}
+  sources: ["KPSC AE/AEE (Civil) technical-paper syllabus", "GATE Civil Engineering syllabus"]
+
+- {id: civ.rcc.0002, level: 2, home: civ.rcc.0001, label: "Concrete Technology", aliases: ["Concrete", "Concrete Mix Design"], description: "Ingredients, properties and testing of concrete."}
+- {id: civ.rcc.0003, level: 3, home: civ.rcc.0002, label: "Cement & Aggregates for Concrete", aliases: ["OPC", "PPC", "Fineness Modulus", "Hydration of Cement", "Mineral Admixtures"], description: "Types of cement, aggregates and their tests."}
+- {id: civ.rcc.0004, level: 3, home: civ.rcc.0002, label: "Properties of Fresh & Hardened Concrete", aliases: ["Workability", "Slump Test", "Water-Cement Ratio", "Curing", "Creep", "Shrinkage"], description: "Workability, strength, durability and curing."}
+- {id: civ.rcc.0005, level: 3, home: civ.rcc.0002, label: "Concrete Mix Design", aliases: ["IS 10262", "Nominal Mix", "Design Mix"], description: "Mix proportioning methods."}
+- {id: civ.rcc.0006, level: 3, home: civ.rcc.0002, label: "Admixtures & Special Concretes", aliases: ["Plasticizers", "Ready Mix Concrete", "Self-Compacting Concrete"], description: "Chemical admixtures and special concretes."}
+
+- {id: civ.rcc.0007, level: 2, home: civ.rcc.0001, label: "Design Philosophies", aliases: ["Working Stress Method", "Limit State Method", "IS 456"], description: "Working stress and limit state design under IS 456."}
+
+- {id: civ.rcc.0008, level: 2, home: civ.rcc.0001, label: "Design of RCC Members", aliases: ["Reinforced Concrete Design"], description: "Limit state design of beams, slabs, columns and footings."}
+- {id: civ.rcc.0009, level: 3, home: civ.rcc.0008, label: "Beams", aliases: ["Singly Reinforced Beam", "Doubly Reinforced Beam", "T-Beam", "Bond", "Development Length"], description: "Flexure, shear, bond and development length of beams."}
+- {id: civ.rcc.0010, level: 3, home: civ.rcc.0008, label: "Slabs", aliases: ["One-Way Slab", "Two-Way Slab", "Flat Slab"], description: "Design of one-way, two-way and flat slabs."}
+- {id: civ.rcc.0011, level: 3, home: civ.rcc.0008, label: "Columns", aliases: ["Axially Loaded Column", "Short Column", "Long Column"], description: "Design of short and slender columns."}
+- {id: civ.rcc.0012, level: 3, home: civ.rcc.0008, label: "Footings & Retaining Walls", aliases: ["Isolated Footing", "Combined Footing", "Retaining Wall"], description: "Design of footings, retaining walls and staircases."}
+- {id: civ.rcc.0013, level: 3, home: civ.rcc.0008, label: "Water Tanks", aliases: ["Circular Tank", "Overhead Tank", "IS 3370"], description: "Design of water-retaining structures."}
+
+- {id: civ.rcc.0014, level: 2, home: civ.rcc.0001, label: "Prestressed Concrete", aliases: ["Pre-tensioning", "Post-tensioning", "Loss of Prestress"], description: "Principles, methods and losses of prestress."}

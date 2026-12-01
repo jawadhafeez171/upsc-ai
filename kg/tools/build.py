@@ -23,11 +23,11 @@ KG = ROOT / "kg"
 OUT_JSON = ROOT / "src" / "data" / "kg"
 OUT_REVIEW = KG / "review"
 
-MAPS = {"gsp", "gsm", "ant", "tch", "lng", "epf", "ent"}
-PRELIMS_MAPS = {"gsp", "tch", "lng", "epf"}
+MAPS = {"gsp", "gsm", "ant", "tch", "lng", "epf", "civ", "ent"}
+PRELIMS_MAPS = {"gsp", "tch", "lng", "epf", "civ"}
 PRELIMS_KINDS = {1: "subject", 2: "area", 3: "topic", 4: "subtopic", 5: "entity"}
 MAINS_KINDS = {1: "paper", 2: "syllabus_line", 3: "theme", 4: "dimension"}
-ID_RE = re.compile(r"^(gsp|gsm|ant|tch|lng|epf|ent)\.[a-z]{3}\.\d{4}$")
+ID_RE = re.compile(r"^(gsp|gsm|ant|tch|lng|epf|civ|ent)\.[a-z]{3}\.\d{4}$")
 RELS = {"part_of", "located_in", "led_to", "caused_by", "preceded_by", "succeeded_by", "founded_by",
         "built_by", "ruled_by", "influenced", "governed_by", "established_under", "amended_by",
         "judgment_on", "example_of", "evidence_for", "same_as"}

@@ -1,0 +1,2168 @@
+{
+ "slug": "upsc-capf-CAPF-2023-Paper1-GS",
+ "file": "upsc_capf/CAPF_2023_Paper1_GS.json",
+ "exam": "upsc.capf.p1",
+ "items": [
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#1",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "Pointing towards a photograph Mr. Ajit said, “She is my father’s wife’s son’s only sister.” What is the relation of the person in the photograph with Mr. Ajit ?",
+   "options": [
+    "Daughter",
+    "Mother’s sister",
+    "Cousin",
+    "Sister"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nFather's wife = Mr. Ajit's mother. Mother's son = Mr. Ajit himself (the most direct reading, since no other son is mentioned). The only sister of that son is Mr. Ajit's own sister. Hence the person in the photograph is his sister."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#2",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "Three circles of radius 5 cm each, touch each other. If the points of contact are P, Q and R, then what is the area of the triangle PQR in sq. cm ?",
+   "options": [
+    "25√3 / 6",
+    "25√3 / 4",
+    "25√3 / 2",
+    "25√3"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nThe centres of the three equal circles form an equilateral triangle of side 10 cm (5+5). The points of contact P, Q, R are the midpoints of the sides of this triangle, so triangle PQR is also equilateral with side 5 cm. Area = (√3/4)×5² = 25√3/4 sq. cm."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#3",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "The right-angled triangle ABC is such that ∠B = 90°. Point D is picked on BC such that triangles ABC and DBA are similar. If AB : BC = m : n, what is Δ ABC : Δ ABD, where Δ denotes the area of a triangle ?",
+   "options": [
+    "n : m",
+    "n² : m²",
+    "(m + n) : n",
+    "(m + n)² : n²"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nLet AB = mk, BC = nk. Since ΔDBA ~ ΔABC (correspondence D↔A, B↔B, A↔C), BD/AB = AB/BC, so BD = AB²/BC = m²k/n. Both ΔABC and ΔABD share angle B, so their areas are proportional to BC·AB and BD·AB respectively. Thus ΔABC : ΔABD = BC : BD = nk : (m²k/n) = n² : m²."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#4",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [],
+   "question": "On a large ground, there is a straight tall vertical wall of length 28 m. A goat is tied to a point on the ground which is at the middle of the wall, using a rope. If the length of the rope is 21 m, what is the area of the region (in sq. m) around the wall that the goat can access ?",
+   "options": [
+    "847",
+    "851",
+    "693",
+    "654"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nThe goat is tied at the middle of a flat wall (14 m to each end). On the side it is tied, it grazes a semicircle of radius 21 m: (1/2)×(22/7)×21² = 693 sq. m. Since the rope (21 m) exceeds the half-wall length (14 m) by 7 m, at each end the goat can swing around onto the other side, sweeping an additional half-circle of radius 7 m there (the wall's end is a free point, allowing a 180° sweep): 2×(1/2)×(22/7)×7² = 154 sq. m. Total = 693 + 154 = 847 sq. m."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#5",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "A rectangular wall is divided into four squares of equal size where there are two rows each having two squares. The top left square is coloured with green. If, including green, there are three colours available and each square is coloured using any one of these three colours such that no two adjacent squares get painted with the same colour; then how many colour combinations are possible ?",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nLet the squares be TL(green, fixed), TR, BL, BR, with TL adjacent to TR and BL, and BR adjacent to TR and BL (diagonal squares are not adjacent). TR and BL each have 2 choices (any colour except green). For each of the 4 combinations of (TR, BL): if TR = BL, BR has 2 choices (2 such cases); if TR ≠ BL, BR is forced to be green (2 such cases). Total = 2×2 + 2×1 = 6."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#6",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.arl.0084",
+    "ent.arl.0085",
+    "ent.evt.0514"
+   ],
+   "question": "Which of the following statements about National Emergency is/are correct ?\n1. A Proclamation of Emergency may be made by the President only when the security of India or any part thereof is threatened by war or external aggression or armed rebellion.\n2. The Government of India acquires power to give directions to a State on any matter.\n3. The Proclamation of Emergency does not suspend the State legislature.\n4. The Proclamation of Emergency can continue for a maximum period of six months at a time only if approved by resolutions of both the Houses of Parliament.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1, 2 and 3 only",
+    "2, 3 and 4 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nStatements 1, 2 and 3 correctly describe Article 352 (grounds for National Emergency), Article 353 (Union's power to direct States on any matter during Emergency), and the fact that a National Emergency by itself does not suspend a State legislature (unlike President's Rule under Article 356). Statement 4, as worded, glosses over the requirement of a special majority for parliamentary approval of continuation, which is why it is treated as not fully correct here."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#7",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [],
+   "question": "Which one of the following statements with regard to the impeachment of a Judge of the Supreme Court of India is not correct ?",
+   "options": [
+    "A motion addressed to the President, signed by at least 100 members of both the Houses of the Parliament is delivered to the Speaker.",
+    "The motion is investigated by a Committee of three (2 Judges of the Supreme Court and a distinguished Jurist).",
+    "If the Committee finds the Judge guilty of misbehaviour or that he suffers from incapacity, the motion together with the report of the Committee is taken up for consideration in the House where the motion is pending.",
+    "The Judge will be removed after the President gives his order for removal."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nUnder the Judges (Inquiry) Act, 1968, the removal motion is signed by not less than 100 members of the Lok Sabha OR not less than 50 members of the Rajya Sabha (given to the Speaker or Chairman respectively) — it is not a single motion jointly signed by 100 members of both Houses together, as stated in (a). Options (b), (c) and (d) correctly describe the inquiry committee, the House procedure, and the final removal process."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#8",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.con.4606",
+    "ent.ins.7501"
+   ],
+   "question": "Which of the following are India's G20 priorities ?\n1. Green Development\n2. Women-led Development\n3. Climate Finance\n4. Digital Public Infrastructure\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3 only",
+    "3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nDuring India's G20 presidency (2023), Green Development, Women-led Development, Climate Finance and Digital Public Infrastructure were all explicitly highlighted as key priority areas."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#9",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.ins.7601",
+    "ent.con.1201"
+   ],
+   "question": "Which of the following are the objectives of SAARC ?\n1. To promote the welfare of the peoples of South Asia and to improve the quality of life\n2. To promote and strengthen collective self-reliance among the countries of South Asia\n3. To contribute to mutual trust, understanding and appreciation of one another's problems\n4. To work towards ending cross-border terrorism\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3 only",
+    "1, 2, 3 and 4",
+    "3 and 4 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nThe SAARC Charter (1985) explicitly lists welfare of peoples, collective self-reliance and mutual trust/understanding as founding objectives. Ending cross-border terrorism, while addressed later through the SAARC Regional Convention on Suppression of Terrorism, is not one of the Charter's original founding objectives."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#10",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "Pure, demineralized water, free from all soluble mineral salts is obtained by which of the following method ?",
+   "options": [
+    "Passing water through microfiltration membrane",
+    "Calgon's method",
+    "Passing water through a cation exchange and an anion exchange resin bed",
+    "By boiling"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nDeionization/demineralization is achieved by passing water successively through a cation-exchange resin (which replaces cations with H⁺) and an anion-exchange resin (which replaces anions with OH⁻); H⁺ and OH⁻ combine to form water, leaving water free of all dissolved mineral salts. Microfiltration removes suspended particles, Calgon's method (sodium hexametaphosphate) only softens water, and boiling only removes temporary hardness."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#11",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [
+    "ent.con.5116"
+   ],
+   "question": "Consider the following redox reaction :\n2Cu₂O (s) + Cu₂S (s) → 6Cu (s) + SO₂ (g)\nIdentify the species among the following acting as oxidant and reductant, respectively :",
+   "options": [
+    "Cu(I) and S of Cu₂S",
+    "Cu and S of SO₂",
+    "Cu and O of SO₂",
+    "Cu(I) and O of SO₂"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nCu is +1 in both Cu₂O and Cu₂S, and is reduced to Cu(0) in the products, so Cu(I) is the oxidant (it gains electrons). S is −2 in Cu₂S and is oxidised to +4 in SO₂, so the S of Cu₂S is the reductant (it loses electrons)."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#12",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "Which one of the following statements is not correct regarding the setting of cement ?",
+   "options": [
+    "The addition of a small percentage of gypsum (CaSO₄) lengthens the setting period of cement.",
+    "According to the colloidal theory, gels of hydrated silicates are formed and when these gels harden, the set cement loses strength.",
+    "Tricalcium silicate is responsible for the initial setting of cement.",
+    "Dicalcium silicate and tricalcium silicate are responsible for the final strength which occurs in about a year."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nThe initial (flash) setting of cement is actually caused by tricalcium aluminate (C₃A), which is why gypsum is added — to retard this rapid reaction. Tricalcium silicate (C₃S) is mainly responsible for early strength development, not initial setting, making statement (c) incorrect. Statements (a), (b) and (d) correctly describe the role of gypsum, the colloidal (gel) theory, and long-term strength gain."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#13",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "Which one is the most abundant of all the elements on Earth ?",
+   "options": [
+    "Silicon",
+    "Aluminium",
+    "Carbon",
+    "Oxygen"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nOxygen is the most abundant element in the Earth's crust (and overall, in the Earth's crust-ocean-atmosphere system), making up roughly 46% by mass, ahead of silicon (~28%) and aluminium (~8%)."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#14",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "Which one of the following metals does not react with oxygen directly ?",
+   "options": [
+    "Ti",
+    "Fe",
+    "Pt",
+    "Zn"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nPlatinum is a noble metal and does not react directly with oxygen under ordinary conditions, unlike titanium, iron and zinc, which all form oxides on reaction with oxygen."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#15",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.txt.0103"
+   ],
+   "question": "Consider the following observations about the largest stupa at Sanchi :\n1. Going by information available from the inscriptions on the railings of the stupa, the construction of part of one of its gateways was financed by the Guild of Ivory workers.\n2. In its original early form, this stupa was plain except for the stone railings and gateways, which were richly carved.\n3. The panels on the four gateways contain sculptures only in the front and have no sculptures on the rear side.\n4. In 1918, when the stupa was discovered, all of its four gates were intact but the mound was in poor condition.\n5. Art historians have established clear connections between the sculptures of the stupa with events described in Jataka Tales.\n6. War scenes have also been depicted in these sculptures.\nWhich of the observations given above are correct ?",
+   "options": [
+    "1, 2, 3 and 4 only",
+    "2, 3, 4 and 5 only",
+    "3, 4, 5 and 6 only",
+    "1, 2, 5 and 6 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nObservations 1, 2, 5 and 6 are historically accurate about the Great Stupa at Sanchi. Observation 3 is incorrect — the gateway panels were carved with sculptures on both front and rear faces. Observation 4 is also incorrect — the stupa's rediscovery is generally dated much earlier (early 19th century), and not all four gateways were found intact."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#16",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.per.0146",
+    "ent.txt.0126",
+    "ent.per.0154",
+    "ent.per.0158",
+    "ent.sit.0140",
+    "ent.per.0167",
+    "ent.txt.0128"
+   ],
+   "question": "Which of the following pairs are correctly matched ?\n(Inscription / Event) (Time Period)\n1. Prayag Prashasti by Harishena : 4th century CE\n2. Chinese traveller Fa Xian's Account : 6th century CE\n3. Mudrarakshasa of Vishakhadatta : 5th century CE\n4. Harshacharita of Banabhatta : 6th century CE\n5. Aihole Prashasti of Ravikirti : 7th century CE\n6. Kavirajamarga of Amoghavarsha : 8th century CE\nSelect the correct answer using the code given below :",
+   "options": [
+    "1, 2 and 3 only",
+    "2, 3 and 4 only",
+    "4, 5 and 6 only",
+    "1, 3 and 5 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nPrayag Prashasti (4th century CE, Samudragupta's reign) and Aihole Prashasti (7th century CE, 634 CE) are correctly dated, and Mudrarakshasa is conventionally placed around the 5th century CE. Fa Xian actually visited India in the early 5th century CE (not 6th), Harshacharita belongs to the 7th century CE (Harsha's reign, not 6th), and Kavirajamarga belongs to the 9th century CE (Amoghavarsha I, not 8th) — so pairs 2, 4 and 6 are mismatched."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#17",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [
+    "ent.con.2403"
+   ],
+   "question": "Which one of the following statements is correct ?",
+   "options": [
+    "Brahmi, used for writing many Ashokan inscriptions, shows local variations.",
+    "The system of hieroglyphic writing was developed in ancient Mesopotamia.",
+    "The system of cuneiform writing developed around 3rd millennium BCE in Egypt.",
+    "An ancient script, Kharoshthi was widely used in the southern part of India."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nBrahmi, the script used for most Ashokan edicts, indeed shows regional/local variations across the subcontinent. Hieroglyphic writing developed in ancient Egypt (not Mesopotamia); cuneiform developed in Mesopotamia (not Egypt); and Kharoshthi was used mainly in the north-western part of the subcontinent (Gandhara region), not the south."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#18",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.txt.0101",
+    "ent.per.0121"
+   ],
+   "question": "Which of the following activities was not a part of the daily time-table for a King as prescribed in Arthashastra ?",
+   "options": [
+    "Receive reports on defense",
+    "Visit the town incognito",
+    "Receive revenue in cash",
+    "Consult his Council of Ministers"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nKautilya's Arthashastra prescribes a detailed daily schedule (divided into eight parts) for the king covering defense reports, revenue and expenditure review, and consultation with ministers/council. Going about the town incognito (using spies for surveillance is a separate function of the state, not a scheduled personal daily activity of the king) is not part of this fixed time-table."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#19",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.con.5207"
+   ],
+   "question": "Which organelle other than nucleus in eukaryotic cells has its own DNA, ribosomes and proteins ?",
+   "options": [
+    "Golgi",
+    "Mitochondria",
+    "Lysosomes",
+    "Nucleosomes"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nMitochondria are semi-autonomous organelles possessing their own circular DNA, ribosomes (70S type) and the ability to synthesize some of their own proteins, supporting the endosymbiotic theory of their origin."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#20",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.con.5207"
+   ],
+   "question": "For protein synthesis, the amino acids are recognized and carried by :",
+   "options": [
+    "mRNA",
+    "snRNA",
+    "miRNA",
+    "tRNA"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\ntRNA (transfer RNA) recognizes specific amino acids (via aminoacyl-tRNA synthetase enzymes) and carries them to the ribosome, matching its anticodon to the mRNA codon during translation."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#21",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "In vertebrates, smooth endoplasmic reticulum in cells of which organ plays a crucial role in detoxification of toxic compounds ?",
+   "options": [
+    "Spleen",
+    "Intestine",
+    "Kidney",
+    "Liver"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nLiver cells (hepatocytes) contain abundant smooth endoplasmic reticulum, which houses enzymes (like cytochrome P450) responsible for detoxifying drugs and other toxic compounds."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#22",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [],
+   "question": "The rate of an enzyme catalyzed reaction depends :",
+   "options": [
+    "upon substrate concentration, temperature and pH.",
+    "only on substrate concentration and pH, but not on temperature.",
+    "only on substrate concentration and temperature, but not on pH.",
+    "only on temperature, but not on pH and substrate concentration."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nEnzyme activity is influenced jointly by substrate concentration (rate increases till saturation), temperature (rate increases up to an optimum, then denatures the enzyme), and pH (each enzyme has an optimum pH range outside which activity falls)."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#23",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "Both starch and glycogen are made up of glucose, however :",
+   "options": [
+    "starch is present in liver and glycogen is present in red blood cells.",
+    "glycogen is made in animal cells, but starch is made in plant cells.",
+    "both starch and glycogen are present in animal and plant cells.",
+    "both starch and glycogen are present in plant cells only."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nStarch is the storage polysaccharide of plants, while glycogen is the storage polysaccharide of animals (and fungi) — both are glucose polymers but are made and stored in different kingdoms."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#24",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "In some viral infections, number of platelets are reduced quickly. Platelets are essential because :",
+   "options": [
+    "they along with red blood cells carry oxygen.",
+    "platelets are important to carry food to cells through blood.",
+    "platelets remove carbon dioxide from blood.",
+    "platelets have a role in blood clotting."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nPlatelets (thrombocytes) play a key role in blood clotting (haemostasis); a sharp drop in platelet count, as seen in dengue and some other viral infections, increases the risk of uncontrolled bleeding."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#25",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.con.0503"
+   ],
+   "question": "The focus of the Second Five Year Plan was :",
+   "options": [
+    "establishment of a self-reliant and self-generating economy with emphasis on agriculture.",
+    "rapid industrialization with emphasis on the development of basic and heavy industries.",
+    "removal of poverty and attainment of self-reliance.",
+    "acceleration of food-grain production and increase in employment opportunities and overall productivity."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nThe Second Five Year Plan (1956-61), based on the Mahalanobis model, emphasized rapid industrialization with a focus on the development of basic and heavy industries (like steel)."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#26",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.con.4702"
+   ],
+   "question": "An Indian businessperson buys shares in a British car company. This transaction will be reflected in :",
+   "options": [
+    "Balance of Trade, but not in Balance of Payments.",
+    "Balance of Payments, but not in Balance of Trade.",
+    "both Balance of Payments and Balance of Trade.",
+    "neither Balance of Payments nor Balance of Trade."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nBuying shares of a foreign company is a capital account transaction (portfolio investment), which is recorded in the Balance of Payments. The Balance of Trade only records trade in physical goods (exports minus imports), so this transaction does not appear there."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#27",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.con.4504"
+   ],
+   "question": "Which of the following are High Frequency Indicators of the Indian economy ?\n1. Power Consumption\n2. IIP General Index\n3. 10-year G-sec yield\nSelect the correct answer using the code below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nThe Ministry of Finance's High Frequency Indicators dashboard tracks a wide range of real-time economic signals, including power consumption, the IIP General Index (industrial output), and financial market indicators such as the 10-year G-sec yield."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#28",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "Suppose an Indian citizen makes an investment abroad and earns a positive return on her investment. Which of the following is correct ?",
+   "options": [
+    "Her income is part of India's GDP, but not part of India's national income.",
+    "Her income is part of India's national income, but not part of India's GDP.",
+    "Her income is part of both India's GDP and national income.",
+    "Her income is neither part of India's GDP, nor its national income."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nGDP measures output produced within the domestic territory, so income earned abroad is excluded from it. National income (GNI-based) includes income earned by a country's residents/citizens anywhere in the world, so this foreign investment income is part of India's national income but not its GDP."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#29",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.con.4209"
+   ],
+   "question": "If the Cash Reserve Ratio is lowered by the RBI, supply of money in the economy will :",
+   "options": [
+    "remain unchanged.",
+    "decrease.",
+    "increase.",
+    "have ambiguous impact."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nLowering CRR means banks need to keep less of their deposits as reserves with the RBI, leaving more funds available for lending, which increases the money supply in the economy."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#30",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.con.3205"
+   ],
+   "question": "Which one of the following is the main cause of the acid rains ?",
+   "options": [
+    "The Sun causes heating of upper layer of atmosphere.",
+    "The burning of fossil fuels releases oxides of carbon, nitrogen and sulphur in the atmosphere.",
+    "The electrical charges are produced due to friction amongst clouds.",
+    "The atmosphere of the Earth contains acids."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nBurning of fossil fuels releases sulphur dioxide and nitrogen oxides (and carbon oxides) into the atmosphere, which combine with water vapour to form sulphuric and nitric acids, causing acid rain."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#31",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [],
+   "question": "Biogas is considered to be an excellent fuel which burns without smoke. The main constituent of biogas is :",
+   "options": [
+    "methane",
+    "hydrogen",
+    "carbon dioxide",
+    "hydrogen sulphide"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nBiogas, produced by anaerobic digestion of organic matter, is mainly composed of methane (about 55-65%), along with carbon dioxide and small amounts of other gases."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#32",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [
+    "ent.con.2103"
+   ],
+   "question": "The depletion in atmospheric ozone layer in the last century was due to :",
+   "options": [
+    "chlorofluorocarbon",
+    "carbon monoxide",
+    "methane",
+    "pesticides"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nChlorofluorocarbons (CFCs), once widely used in refrigerants and aerosols, release chlorine atoms in the stratosphere that catalytically destroy ozone molecules, causing ozone layer depletion."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#33",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "Which one of the following holds true for a freely falling object ?",
+   "options": [
+    "It moves with a uniform velocity.",
+    "It moves with a uniform speed.",
+    "It moves with a non-uniform acceleration.",
+    "It moves with a uniform acceleration."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nA freely falling object accelerates uniformly under gravity (g ≈ 9.8 m/s², constant, ignoring air resistance), so its velocity keeps increasing at a constant rate — it does not move with uniform velocity or speed."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#34",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "A sound wave of frequency of 2 kHz has a wavelength of 35 cm in a given medium. How long will it take to travel a distance of 2.1 km through the medium ?",
+   "options": [
+    "30 s",
+    "2.1 s",
+    "3.0 s",
+    "4.1 s"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nSpeed of the wave v = frequency × wavelength = 2000 Hz × 0.35 m = 700 m/s. Time = distance/speed = 2100 m / 700 m/s = 3.0 s."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#35",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "Which one of the following conservation laws is a consequence of the Newton's third law of motion ?",
+   "options": [
+    "Conservation of energy",
+    "Conservation of momentum",
+    "Conservation of charge",
+    "Conservation of mass"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nNewton's third law (action-reaction pairs are equal and opposite) implies that for an isolated system, the internal forces cancel out in pairs, leading directly to the law of conservation of momentum."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#36",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "Which one of the following is a permeable rock that allows water to pass through it ?",
+   "options": [
+    "Granite",
+    "Limestone",
+    "Quartzite",
+    "Sill"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nLimestone is a permeable, soluble rock — water percolates through joints and bedding planes, and its solubility (leading to karst features) further increases secondary permeability. Granite, quartzite and sill (an igneous intrusion) are all largely impermeable crystalline rocks."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#37",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "Which one of the following is the deepest, inland and protected port on the east coast of India ?",
+   "options": [
+    "Chennai",
+    "Paradip",
+    "Tuticorin",
+    "Visakhapatnam"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nVisakhapatnam is known as the deepest inland and landlocked (well-protected, natural harbour) port on India's east coast."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#38",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "The greatest diversity of animal and plant species is found in :",
+   "options": [
+    "Temperate forests",
+    "Deserts and Savannas",
+    "Arctic and Alpine systems",
+    "Tropical moist forests"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nTropical moist (rain) forests, due to their high temperature, rainfall and structural complexity, harbour the greatest biodiversity of plant and animal species on Earth."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#39",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [],
+   "question": "Which one among the following statements about 'Drumlin' is correct ?",
+   "options": [
+    "It is a streamlined hill moulded in glacial drift on the till plains.",
+    "It is a city located in central Europe.",
+    "It is a river.",
+    "It is a narrow road in Tibet."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nA drumlin is a streamlined, elongated hill of glacial till (glacial drift) formed on till plains by the movement of glaciers, typically with a steeper stoss (up-glacier) side and a gentler lee side."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#40",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "Which one of the following is the busiest sea route and links two industrially developed regions of the world ?",
+   "options": [
+    "Mediterranean — Indian Ocean sea route",
+    "The Northern Atlantic sea route",
+    "Cape of Good Hope sea route",
+    "The North Pacific sea route"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nThe Northern Atlantic sea route, connecting the industrialized regions of Western Europe and North America (eastern USA/Canada), is the world's busiest sea trade route."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#41",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "Using the code given below identify the type of farming on the basis of given characteristics :\n1. The produce is consumed entirely or mainly by the family who work the land and their livestock.\n2. If a small surplus is produced, it may be sold or bartered.\n3. It is generally small scale and labour intensive with little or no technological input.\nCode :",
+   "options": [
+    "Extensive farming",
+    "Intensive farming",
+    "Subsistence farming",
+    "Commercial farming"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nThese characteristics — produce mainly consumed by the farming family, occasional small surplus, small scale, labour-intensive with low technology — are the defining features of subsistence farming."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#42",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "Car A takes 1 hour more than car B, which travels at a speed of 60 km per hour, to cover some fixed distance. If car A had doubled its speed, it could cover the distance in 1 hour less time than car B travelling at 60 km per hour. What is the original speed of car A in km per hour ?",
+   "options": [
+    "30",
+    "40",
+    "45",
+    "50"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nLet A's original speed be s and distance be d. Then d/s = d/60 + 1, and d/(2s) = d/60 - 1. Solving these two equations simultaneously gives s = 45 km/h."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#43",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "There are three pipes at the bottom of a water tank with their draining capacity in ratio 1 : 2 : 3. When all three of them are on, it takes 1 hour to drain out the full tank. If A and C are on but B is off, then how much time, in minutes, will it take to empty out a full tank of water ?",
+   "options": [
+    "75",
+    "90",
+    "105",
+    "120"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nLet the rates of A, B, C be k, 2k, 3k tanks/hour. Together: 6k = 1 tank/hour, so k = 1/6. With B off, rate of A+C = k+3k = 4k = 4/6 = 2/3 tank/hour. Time = 1/(2/3) = 1.5 hours = 90 minutes."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#44",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "Assume that the Earth is a spherical ball with no rise or fall on its surface, so that one can travel along any direction. If you have travelled from a point P on the Earth's surface, in a fixed direction, a distance equal to half the Earth's circumference, which direction do you have to travel to return to P so that the distance required to travel is minimum ?",
+   "options": [
+    "East only",
+    "West only",
+    "East or West but not any other direction",
+    "Any fixed direction"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nHaving travelled half the Earth's circumference, you are now at the point diametrically opposite (antipodal) to P. From the antipodal point, every direction lies along a great circle passing through P at exactly half the circumference's distance, so any fixed direction gives the same minimum return distance.\n\n(Note: the original question's exact numeric phrasing was partly illegible in the scanned source; it has been reconstructed here to match its evident intent and the official answer key.)"
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#45",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "If x and y are two-digit prime numbers such that y is obtained from x by interchanging its digits and x - y = 36, then what is the value of xy ?",
+   "options": [
+    "1611",
+    "2701",
+    "4031",
+    "5603"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nLet x = 10a+b, y = 10b+a. Then x - y = 9(a-b) = 36, so a-b = 4. Testing two-digit primes with digits differing by 4: x = 73 (prime), y = 37 (prime), and 73-37 = 36 checks out. So xy = 73×37 = 2701."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#46",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "Sixty-four cubes of sides 2 cm each are combined to form a cube of side 8 cm. If four of the smaller cubes along the diagonal of a surface are removed from the surface of the large cube, which one of the following statements about the surface area of this solid object is true ?",
+   "options": [
+    "It is equal to the surface area of the large cube.",
+    "It is less than the surface area of the large cube.",
+    "It is more than the surface area of the large cube.",
+    "Insufficient data"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nThe 4x4 diagonal of a face passes through 2 corner small-cubes (each with 3 faces exposed to the exterior) and 2 non-corner surface small-cubes (each with only 1 face exposed). Removing a corner cube swaps 3 exterior faces for 3 newly exposed interior faces — no net change. Removing a non-corner surface cube removes 1 exterior face but exposes 5 new interior faces of its neighbours — a net increase of 4 unit-face areas each. So overall, the surface area increases, making it more than that of the original large cube."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#47",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [
+    "ent.ins.0602"
+   ],
+   "question": "Which of the following statements about Organization for Security and Cooperation in Europe (OSCE) are correct ?\n1. There are total 57 states from Europe, Central Asia and America.\n2. It offers a forum for political negotiations and decision-making in the field of early warning, conflict prevention, crisis management and post-conflict rehabilitation.\n3. OSCE has the primary responsibility of providing military security in the European Region.\n4. The decisions of OSCE are legally binding.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3 only",
+    "1, 2, 3 and 4",
+    "3 and 4 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nOSCE has 57 participating states across Europe, Central Asia and North America, and functions as a forum for political dialogue on early warning, conflict prevention, crisis management and post-conflict rehabilitation. However, OSCE is not a collective military-defense body (unlike NATO) and its decisions are only politically binding, not legally binding."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#48",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.ins.7701",
+    "ent.con.5317"
+   ],
+   "question": "Which of the following statements about Quad is/are correct ?\n1. It is a group of four countries, namely, India, Australia, USA and France.\n2. Maritime cooperation is an important binding force among members of the Quad.\n3. The Quad members formed a working group on COVID-19 vaccines.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nThe Quad comprises India, Australia, USA and Japan (not France), so statement 1 is incorrect. Maritime cooperation and security is indeed a core binding theme of the Quad, and the Quad Vaccine Partnership/working group on COVID-19 vaccines was formed in 2021, so statements 2 and 3 are correct."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#49",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [
+    "ent.ins.0001"
+   ],
+   "question": "The National Human Rights Commission was established under the statute of :",
+   "options": [
+    "The Protection of Human Rights Act, 1993",
+    "The Protection and Implementation of Human Rights Act, 1993",
+    "The Human Rights Act, 1993",
+    "The Human Rights Commission Act, 1993"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nThe National Human Rights Commission (NHRC) was established in 1993 under the Protection of Human Rights Act, 1993."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#50",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "Which of the following is/are not an official language(s) of the United Nations ?\n1. Arabic\n2. German\n3. Spanish\n4. Chinese\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 3 only",
+    "1 and 4 only",
+    "1 and 2 only",
+    "2 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nThe six official languages of the United Nations are Arabic, Chinese, English, French, Russian and Spanish. German is not among them."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#51",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "The method used in separating a mixture of two miscible liquids having sufficient difference in their boiling points is :",
+   "options": [
+    "Filtration",
+    "Solvent Extraction",
+    "Centrifugation",
+    "Simple Distillation"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nWhen two miscible liquids have a sufficiently large difference in boiling points, simple distillation — heating the mixture and condensing the vapour of the lower-boiling liquid — is enough to separate them."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#52",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [
+    "ent.con.5124"
+   ],
+   "question": "Which one of the following statements is correct ?",
+   "options": [
+    "Alloys are mixtures.",
+    "Alloys are compounds.",
+    "Alloys are always made up of metals.",
+    "All alloys contain carbon as one of their components."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nAlloys are homogeneous mixtures (usually solid solutions) of two or more elements, at least one of which is a metal; they are not chemical compounds, need not always be all-metal (e.g., steel contains carbon, a non-metal), and don't all contain carbon."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#53",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.con.5128"
+   ],
+   "question": "The common element in graphite, fullerene, diamond and graphene is :",
+   "options": [
+    "Oxygen",
+    "Nitrogen",
+    "Hydrogen",
+    "Carbon"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nGraphite, fullerene, diamond and graphene are all allotropes of carbon, differing only in the arrangement/bonding pattern of carbon atoms."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#54",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "The gas generated on reacting zinc with dilute sulphuric acid is :",
+   "options": [
+    "Oxygen",
+    "Helium",
+    "Hydrogen",
+    "Nitrogen"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nZinc reacts with dilute sulphuric acid to give zinc sulphate and hydrogen gas: Zn + H₂SO₄ → ZnSO₄ + H₂↑."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#55",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [],
+   "question": "An aqueous solution of a salt is known as brine. The salt is :",
+   "options": [
+    "Sodium chloride",
+    "Potassium chloride",
+    "Calcium chloride",
+    "Sodium nitrate"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nBrine is the common name for an aqueous solution of sodium chloride (common salt)."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#56",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.cmt.0301"
+   ],
+   "question": "Which one of the following commissions was not associated with public services in India ?",
+   "options": [
+    "Aitchison Commission",
+    "Islington Commission",
+    "Lee Commission",
+    "Radhakrishnan Commission"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nAitchison Commission (1886), Islington Commission (1912) and Lee Commission (1924) all examined the structure of public/civil services in India. The Radhakrishnan Commission (1948-49) was the University Education Commission, unrelated to public services."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#57",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.per.0415"
+   ],
+   "question": "Who among the following was popularly known as 'Lokahitwadi' ?",
+   "options": [
+    "Keshub Chandra Sen",
+    "Gopal Hari Deshmukh",
+    "M. G. Ranade",
+    "Bal Gangadhar Tilak"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nGopal Hari Deshmukh, a 19th-century Maharashtrian social reformer, was popularly known by the pen name 'Lokahitwadi' for his reformist essays. (The exact wording of this question was partly illegible in the scanned source and has been reconstructed to match the official answer key.)"
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#58",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [
+    "ent.sit.0117",
+    "ent.sit.0122",
+    "ent.sit.0123"
+   ],
+   "question": "Match List-I with List-II and select the correct answer using the code given below the Lists :\nList-I (Harappan Site)      List-II (Location)\nA. Nageshwar                1. Uttar Pradesh\nB. Alamgirpur                2. Rajasthan\nC. Kalibangan                3. Saurashtra\nD. Rakhigarhi                4. Haryana\nCode : A B C D",
+   "options": [
+    "3 1 2 4",
+    "4 2 1 3",
+    "4 1 2 3",
+    "3 2 1 4"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nNageshwar is located in Saurashtra (Gujarat) — 3; Alamgirpur is in Uttar Pradesh — 1; Kalibangan is in Rajasthan — 2; Rakhigarhi is in Haryana — 4. So the correct code is A-3, B-1, C-2, D-4."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#59",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.per.0333"
+   ],
+   "question": "Which one of the following pairs of books and their authors is correctly matched ?",
+   "options": [
+    "Bandi Jiwan : Sachindranath Sanyal",
+    "The Philosophy of the Bomb : Bhagwati Charan Vohra",
+    "Indian Unrest : Annie Besant",
+    "Desher Katha : Sakharam Ganesh Deuskar"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nAs per the official answer key, 'Indian Unrest' is paired with Annie Besant, who wrote extensively on the political unrest and Home Rule agitation in India during this period. (Note: some other sources credit the specifically-titled 1910 book 'Indian Unrest' to the British journalist Valentine Chirol; the official key for this exam, however, treats the given pairing as the correct match, and the answer here follows that key.)"
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#60",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "Which of the following is/are important markers for the archaeologists to identify an archaeological site as a 'center of craft production' ?\n1. Evidence of raw materials such as stone nodules, whole shells, etc.\n2. Geographical expanse of the site\n3. Evidence of unfinished objects, rejects and waste material\n4. Evidence of variety of pottery\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 4 only",
+    "3 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nEvidence of raw materials (indicating input to production) and evidence of unfinished objects/rejects/waste (indicating the actual manufacturing process) are the specific, direct markers of a craft-production centre. The site's geographical expanse and mere pottery variety are not specific indicators of craft production."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#61",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "In humans, urea is mainly formed from the metabolism of which one of the following components of food ?",
+   "options": [
+    "Fatty acids",
+    "Vitamins",
+    "Amino acids",
+    "Glucose"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nUrea is the end product of protein/amino acid metabolism — deamination of amino acids releases ammonia, which the liver converts to urea via the urea cycle for excretion."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#62",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [],
+   "question": "The lymph is mainly formed from the plasma of blood and it surrounds the cells. The main difference between blood and lymph is :",
+   "options": [
+    "Lymph does not contain red blood cells.",
+    "Lymph does not contain white blood cells.",
+    "Lymph contains both red blood cells and white blood cells.",
+    "Lymph does not contain any cells."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nLymph is formed from blood plasma that leaks into tissue spaces; it lacks red blood cells (which stay within blood vessels) but does contain white blood cells (especially lymphocytes), which is the key structural difference from blood."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#63",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "For the digestion of carbohydrate, protein and fat, enzymes such as amylase, trypsin and lipase are required. It is secreted into the duodenum through :",
+   "options": [
+    "Bile",
+    "Plasma",
+    "Lymph",
+    "Pancreatic juice"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nAmylase, trypsin and lipase are all pancreatic enzymes, secreted as pancreatic juice via the pancreatic duct into the duodenum."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#64",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "Lactic acid is formed in the muscles during exercise or running. It is formed :",
+   "options": [
+    "to give extra energy from fat.",
+    "to give extra oxygen from lungs.",
+    "to give extra energy from glucose.",
+    "to give extra energy from vitamins."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nDuring intense exercise, when oxygen supply is insufficient, muscle cells break down glucose anaerobically (anaerobic glycolysis) to quickly generate extra energy, producing lactic acid as a by-product."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#65",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.ins.4201",
+    "ent.con.4308"
+   ],
+   "question": "Fiscal deficit in the Union Budget means :",
+   "options": [
+    "the difference between current expenditure and current revenue.",
+    "net increase in the borrowings of the Union Government from the Reserve Bank of India.",
+    "the sum of budgetary deficits and the net increase in internal and external borrowings.",
+    "None of the above"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nFiscal deficit is defined as the sum of the budgetary deficit and the government's net additional (internal plus external) borrowings/liabilities needed to bridge the gap between total expenditure and total non-borrowed receipts."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#66",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [],
+   "question": "Which one of the following is the largest component of revenue expenditure in the Union Budget 2022-23 ?",
+   "options": [
+    "Interest payments",
+    "Defense expenditure",
+    "Expenditure on healthcare",
+    "Subsidies"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nInterest payments on government debt have consistently been the single largest component of revenue expenditure in recent Union Budgets, including 2022-23."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#67",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.con.4708",
+    "ent.con.4718"
+   ],
+   "question": "Adequacy of foreign exchange reserves of a country is captured by which of the following indicators ?\n1. Reserves to import ratio\n2. Reserves to external debt ratio\n3. Reserves to GDP ratio\n4. Reserves to monetary aggregates\nSelect the correct answer using the code below :",
+   "options": [
+    "1 and 3 only",
+    "1, 2, 3 and 4",
+    "2, 3 and 4 only",
+    "1, 2 and 4 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nStandard reserve-adequacy metrics used by the RBI/IMF include import cover (reserves-to-import ratio), reserves-to-external-debt ratio, and reserves-to-broad-money (monetary aggregates) ratio. Reserves-to-GDP ratio is not among the conventionally used adequacy indicators."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#68",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.con.4312"
+   ],
+   "question": "If all the people of the economy increase the proportion of income they save, the total value of savings in the economy will either decrease or remain unchanged. This phenomenon is known as :",
+   "options": [
+    "Crowding out",
+    "Crowding in",
+    "Paradox of thrift",
+    "Paradox of prosperity"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nThis is the classic Keynesian 'paradox of thrift' — when everyone tries to save more, aggregate demand and income fall, which can leave total savings unchanged or even reduced."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#69",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.con.4209",
+    "ent.con.4210"
+   ],
+   "question": "The banks are required to maintain a certain ratio between their cash in hand and total assets. This ratio is known as :",
+   "options": [
+    "Cash Reserve Ratio (CRR)",
+    "Statutory Liquidity Ratio (SLR)",
+    "Central Bank Reserve (CBR)",
+    "Statutory Bank Ratio (SBR)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nThe Statutory Liquidity Ratio (SLR) requires banks to maintain a prescribed percentage of their net demand and time liabilities in liquid assets (cash, gold, approved securities). CRR, by contrast, specifically refers to cash reserves banks must keep with the RBI, not cash in hand relative to total assets."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#70",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "x",
+   "entity_candidates": [],
+   "question": "A simple harmonic motion of a particle is represented as, y = 10 cos ωt 10. The acceleration of the particle at time t = π/(2ω) will be : (symbols here carry their usual meanings)",
+   "options": [
+    "10ω",
+    "−10ω²",
+    "0",
+    "10/ω"
+   ],
+   "passage": "",
+   "explanation": "This question has been officially nullified (no correct answer awarded) — marked \"X\" in the official answer key. The printed equation \"y = 10 cos ωt 10\" contains an evident typographical error in the source paper, making the displacement equation ambiguous, which is the likely reason the question was dropped from evaluation."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#71",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [],
+   "question": "A wire of resistance R is cut into four equal parts. These parts are then connected in parallel. If the equivalent resistance of this combination is R', then the ratio R'/R is :",
+   "options": [
+    "1/16",
+    "1/4",
+    "4",
+    "16"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nEach part has resistance R/4. For four equal resistors R/4 in parallel: 1/R' = 4/(R/4) = 16/R, so R' = R/16, giving R'/R = 1/16."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#72",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [],
+   "question": "In experiment #1, a bar magnet is moved towards a conducting wire loop axially, with the magnet's north pole facing the loop. In experiment #2, the same process as in experiment #1 is repeated except that the south pole of the magnet faces the loop. Which one of the following statements is true in this context ?",
+   "options": [
+    "The direction of current in the loop will be of opposite nature in both the experiments.",
+    "The direction of current in the loop will be the same in both the experiments.",
+    "No current will flow in either of the two experiments.",
+    "More current will flow in the loop in experiment #1."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nBy Lenz's law, the induced current opposes the change in magnetic flux. Since approaching with the north pole versus the south pole reverses the direction of the flux being established through the loop, the induced current's direction is reversed between the two experiments."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#73",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [],
+   "question": "Which one of the following correctly explains the change in seasons on Earth ?",
+   "options": [
+    "Tilt of the Earth's axis",
+    "Rotation of the Earth on its own axis",
+    "Revolution of the Moon around the Sun",
+    "Interaction of the Earth with other planets"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nThe 23.5° tilt of the Earth's rotational axis relative to its orbital plane, combined with its revolution around the Sun, causes the changing angle of sunlight and hence the seasons."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#74",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [
+    "ent.plc.0001",
+    "ent.plc.0007",
+    "ent.plc.0010",
+    "ent.plc.0018"
+   ],
+   "question": "Consider the following statements :\n1. The Great Northern Plains are formed by basins of three distinct river systems — the Indus, the Ganga and the Brahmaputra.\n2. They are one of the most densely populated areas on Earth.\n3. Between the Yamuna at Delhi and the Bay of Bengal, nearly 1600 km away, there is a drop of only 200 metres in elevation.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1, 2 and 3",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nAll three statements are factually accurate: the Great Northern Plains are formed by the Indus, Ganga and Brahmaputra river systems, they are among the most densely populated regions on Earth, and the very gentle gradient (about 200 m drop over ~1600 km) between Delhi and the Bay of Bengal is a well-documented feature."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#75",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "Consider the following statements :\n1. Many of the world's largest mountain chains exist beneath the sea.\n2. Some mountain chains are revealed as island arcs.\n3. The mid-oceanic ridges form the longest mountain chains.\n4. The mid-Atlantic ridge rises thirty-three metres above the floor of the Atlantic.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "3 and 4 only",
+    "1, 2 and 4 only",
+    "1, 2 and 3 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nStatements 1, 2 and 3 are correct: much of the world's longest mountain systems lie underwater as mid-oceanic ridges, and some undersea ranges emerge as island arcs. Statement 4 is incorrect — the mid-Atlantic ridge actually rises roughly 2,000-3,000 metres above the surrounding ocean floor, not merely thirty-three metres."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#76",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.con.2204",
+    "ent.con.2412"
+   ],
+   "question": "Match List-I with List-II and select the correct answer using the code given below the Lists :\nList-I (Temperate Grassland)     List-II (Region)\nA. Prairies                       1. Eurasia\nB. Steppes                        2. South Africa\nC. Pampas                         3. North America\nD. Veldt                          4. South America\nCode : A B C D",
+   "options": [
+    "2 1 4 3",
+    "2 4 1 3",
+    "3 1 4 2",
+    "3 4 1 2"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nPrairies are the temperate grasslands of North America (3); Steppes are those of Eurasia (1); Pampas are those of South America (4); and Veldt is the temperate grassland of South Africa (2). So the correct code is A-3, B-1, C-4, D-2."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#77",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.con.2332",
+    "ent.con.2610"
+   ],
+   "question": "Consider the following statements about millets :\n1. Millets are often referred to as climate-resilient crops because they can grow on arid lands with minimal inputs and maintenance.\n2. Millets are a good source of minerals, dietary fibre, antioxidants and protein.\n3. Millets, including sorghum, account for less than 3% of the global grains trade.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nAll three statements about millets are factually correct — they are drought-tolerant/climate-resilient, nutritionally rich, and account for a very small share of global grain trade, which is why 2023 was observed as the International Year of Millets."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#78",
+   "exam": "upsc.capf.p1",
+   "passage_id": "P960992",
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "For how many pairs of vowels is the chance of occurrence of any one of the two more than 34% in the book ?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "passage": "Directions : The next three items are based on a survey on occurrence of vowels in a certain book irrespective of whether they are in upper or lower case.\nVowel: A, E, I, O, U | Percentage: 20, 45, 15, 8, 12",
+   "explanation": "Correct Answer: (b)\n\nFor each pair, P(either one) = sum of their percentages. Checking all 10 pairs: A+E=65, A+I=35, A+O=28, A+U=32, E+I=60, E+O=53, E+U=57, I+O=23, I+U=27, O+U=20. Those exceeding 34% are: A-E, A-I, E-I, E-O, E-U — a total of 5 pairs."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#79",
+   "exam": "upsc.capf.p1",
+   "passage_id": "P960992",
+   "answer": "a",
+   "entity_candidates": [],
+   "question": "Among the three vowels which occur minimum number of times, what is the percentage of occurrence of the letter that occurs the maximum number of times among them ?",
+   "options": [
+    "42 6/7 %",
+    "41 5/7 %",
+    "40 4/7 %",
+    "39 2/7 %"
+   ],
+   "passage": "Directions : The next three items are based on a survey on occurrence of vowels in a certain book irrespective of whether they are in upper or lower case.\nVowel: A, E, I, O, U | Percentage: 20, 45, 15, 8, 12",
+   "explanation": "Correct Answer: (a)\n\nThe three vowels with the lowest occurrence are O(8%), U(12%) and I(15%). Among these three, I has the maximum occurrence. Its share among these three = 15/(8+12+15) × 100 = 15/35 × 100 = 42 6/7 %."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#80",
+   "exam": "upsc.capf.p1",
+   "passage_id": "P960992",
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "If 'O' and 'U', irrespective of upper or lower case, occur exactly 5040 times, then how many times does the letter 'E' occur in the book in the upper or the lower case ?",
+   "options": [
+    "11840",
+    "11600",
+    "11430",
+    "11340"
+   ],
+   "passage": "Directions : The next three items are based on a survey on occurrence of vowels in a certain book irrespective of whether they are in upper or lower case.\nVowel: A, E, I, O, U | Percentage: 20, 45, 15, 8, 12",
+   "explanation": "Correct Answer: (d)\n\nO+U together account for 8%+12% = 20% of vowel occurrences = 5040, so 1% = 252 occurrences. E accounts for 45%, so E's count = 45×252 = 11340."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#81",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "Suppose a, b and c are three distinct natural numbers such that a + b + c = abc. Consider the following statements :\n1. The arithmetic mean of a, b and c is a natural number.\n2. The harmonic mean of a, b and c lies between 1 and 2.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nFor distinct natural numbers, the only solution to a+b+c = abc is {1, 2, 3} (since 1+2+3=6=1×2×3). Their arithmetic mean = 6/3 = 2, a natural number — statement 1 true. Their harmonic mean = 3/(1/1+1/2+1/3) = 3/1.833 ≈ 1.636, which lies between 1 and 2 — statement 2 true."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#82",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "How many three-digit numbers are possible such that the difference between the original number and the number obtained by reversing the digits is 396 ? (no digit is repeated)",
+   "options": [
+    "4",
+    "5",
+    "50",
+    "40"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nLet the number be 100a+10b+c; reversed is 100c+10b+a. Their difference = 99(a-c) = 396, so a-c = 4. With a,c both from 1-9 (so the reversed number stays 3-digit) and a-c=4, (a,c) can be (5,1),(6,2),(7,3),(8,4),(9,5) — 5 pairs. For each, b can be any of the remaining 8 digits (excluding a and c). Total = 5×8 = 40."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#83",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "Which of the following statements is/are correct ?\n1. Population ageing is the process by which the share of the older population becomes proportionately lesser.\n2. In most of the developed countries, the population in higher age groups has increased.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nPopulation ageing actually refers to an increasing (not decreasing) share of older people in the population, so statement 1 is incorrect. Statement 2 is correct — most developed countries have seen a rising share of population in higher age groups."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#84",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.arl.0003",
+    "ent.txt.3003",
+    "ent.txt.3005"
+   ],
+   "question": "Which of the following statements is/are correct about 'Action for Climate Empowerment' (ACE) ?\n1. It is a term adopted by the UN Framework Convention on Climate Change.\n2. This term is related to the Paris Agreement.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\n'Action for Climate Empowerment' is a term adopted under the UNFCCC (Article 6) to cover education, training and public awareness on climate change, and it is further reinforced under Article 12 of the Paris Agreement, so both statements are correct."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#85",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.txt.3003",
+    "ent.txt.3005"
+   ],
+   "question": "What is 'Climate Neutral Now' initiative ?\n1. It encourages organizations and other interested stakeholders to act now in order to achieve a carbon neutral world by 2030.\n2. It derives its aims from the Paris Agreement.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\n'Climate Neutral Now', a UNFCCC initiative, actually aims at achieving global climate neutrality by 2050 (not 2030), so statement 1 is incorrect. Statement 2 is correct — its aims are aligned with and derived from the Paris Agreement's temperature goals."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#86",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.ins.1402",
+    "ent.ins.9801"
+   ],
+   "question": "Which of the following statements is/are correct about KAVACH-2023 ?\n1. It is a joint coordination committee of all three wings of India's armed forces to protect India's borders.\n2. It is India's national level hackathon jointly launched to combat and prevent cybercrime.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nKAVACH-2023 is India's national-level hackathon on cybercrime prevention and mitigation, jointly organized by agencies including AICTE and the Indian Cyber Crime Coordination Centre (I4C), not a coordination body of the three armed forces wings, so statement 1 is incorrect while statement 2 is correct."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#87",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.sit.0108"
+   ],
+   "question": "Which one among the following statements with reference to the 'Neolithic Period' is not correct ?",
+   "options": [
+    "The characteristic features of the period included ground and polished stone tools, agriculture, animal domestication and pottery.",
+    "This period is also known as the 'New Stone Age'.",
+    "The characteristic features appeared almost at the same time in various parts of the subcontinent.",
+    "Earliest evidence of agriculture is found from Mehrgarh around 8000 BCE."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nThe Neolithic transition was not simultaneous across the Indian subcontinent — it began at different times in different regions (e.g., earliest at Mehrgarh around 8000 BCE, much later elsewhere), spreading gradually over centuries/millennia, making statement (c) incorrect."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#88",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.con.0108",
+    "ent.con.0123"
+   ],
+   "question": "Which one of the following is not a pottery type ?",
+   "options": [
+    "OCP",
+    "CCE",
+    "NBP",
+    "BRW"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nOCP (Ochre Coloured Pottery), NBP (Northern Black Polished Ware) and BRW (Black and Red Ware) are all well-known ancient Indian pottery types/cultures. 'CCE' does not correspond to any recognized pottery type."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#89",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.sit.0701"
+   ],
+   "question": "Which one of the following political centers finds a mention in Ashokan inscriptions ?",
+   "options": [
+    "Ujjain",
+    "Kaushambi",
+    "Suvarnagiri",
+    "Kandahar"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nSuvarnagiri (near modern Kurnool) is explicitly mentioned in Ashokan inscriptions (e.g., the Brahmagiri minor rock edict) as a provincial/viceregal headquarters of the Mauryan empire."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#90",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "Which one of the following statements with reference to the ancient Indian coins is not correct ?",
+   "options": [
+    "The Indo-Greeks issued the first coins bearing the name and images of rulers.",
+    "The Kushanas issued the first gold coins.",
+    "The Kushana gold coins were different in weight from the coins issued by contemporary Roman emperors.",
+    "These Kushana gold coins have been found from several sites in north India and central Asia."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nKushana gold coins (dinars) were actually modelled on, and closely matched in weight, the Roman aureus of the period — they were not different in weight from contemporary Roman coins, making statement (c) incorrect."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#91",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [],
+   "question": "Consider the following statements about the practice of Vedic sacrifices :\n1. The shrauta (Vedic sacrifices) involved the use of three fires — the garhapatya (householder's fire), ahavaniya (offeratorial fire) and dakshinagni (southern fire).\n2. These fires were supposed to be placed in pits of different shapes, i.e., the garhapatya to be square, ahavaniya to be round and that of the dakshinagni, rectangle-shaped.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nStatement 1 correctly names the three shrauta fires. Statement 2 mis-states their prescribed shapes — traditionally the garhapatya is round/circular, the ahavaniya is square, and the dakshinagni is semi-circular, not as described."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#92",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.con.2228"
+   ],
+   "question": "Trans-Siberian Railway from St. Petersburg to Vladivostok does not run across :",
+   "options": [
+    "Altai range",
+    "Caucasus mountains",
+    "Ural mountains",
+    "Ob and Yenisei rivers"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nThe Trans-Siberian Railway crosses the Ural mountains, runs near the Altai range, and crosses the Ob and Yenisei rivers, but the Caucasus mountains lie far to the south (between the Black and Caspian Seas) and are nowhere near its route."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#93",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.con.2037"
+   ],
+   "question": "Consider the following statements about Barchans :\n1. These landforms are found in Thar desert in India.\n2. The windward side has concave slope with maximum height at the centre.\n3. Two ends of the barchan are called horns.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "3 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nBarchans (crescent-shaped sand dunes) are found in the Thar desert, and their two pointed ends are indeed called horns. Statement 2 is incorrect — the windward side of a barchan has a gentle convex slope, while the leeward side has the steep concave slip face."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#94",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.con.5906"
+   ],
+   "question": "Consider the following statements :\n1. Geothermal energy can be used to produce electricity or its hot water can be used directly for industry, agriculture, bathing and cleaning.\n2. Nuclear energy is often cheaper than some other sources of electricity.\n3. Thermal power stations burn fossil fuels to create steam to drive the turbines.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "1, 2 and 3",
+    "1 and 3 only",
+    "2 and 3 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nStatements 1 and 3 correctly describe geothermal energy use and the working of thermal power stations. Statement 2 is generally incorrect — nuclear power typically involves high upfront capital costs, making it usually more, not less, expensive than several other sources of electricity."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#95",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.txt.3110"
+   ],
+   "question": "Match List-I with List-II and select the correct answer using the code given below the Lists :\nList-I (International Convention)   List-II (Theme)\nA. Stockholm Convention              1. Hazardous chemicals and pesticides in international trade\nB. Minamata Convention               2. Persistent organic pollutants\nC. Basel Convention                  3. Binding instrument on mercury\nD. Rotterdam Convention              4. Transboundary movement of hazardous wastes and their disposal\nCode : A B C D",
+   "options": [
+    "1 4 3 2",
+    "1 3 4 2",
+    "2 4 3 1",
+    "2 3 4 1"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nThe Stockholm Convention deals with persistent organic pollutants (2); the Minamata Convention is the binding instrument on mercury (3); the Basel Convention deals with transboundary movement of hazardous wastes (4); and the Rotterdam Convention deals with hazardous chemicals/pesticides in international trade (1). So the correct code is A-2, B-3, C-4, D-1."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#96",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "The Judgment of the Supreme Court in Peoples' Union for Civil Liberties v. Union of India 2004 is related to which of the following ?",
+   "options": [
+    "Right to Shelter",
+    "Right against Custodial violence",
+    "Right to Information",
+    "Right to Speedy trial"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nIn PUCL v. Union of India (2004), the Supreme Court directed disclosure of candidates' criminal, financial and educational background before elections, grounding this in the voters' right to know as part of the Right to Information/freedom of expression."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#97",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.con.0003",
+    "ent.ins.0028"
+   ],
+   "question": "Which among the following deals with Habeas Corpus ?",
+   "options": [
+    "State of Uttar Pradesh v. Raj Narain and Ors. (1975)",
+    "Additional District Magistrate, Jabalpur v. Shivakant Shukla (1976)",
+    "Mrs. Maneka Gandhi v. Union of India (1978)",
+    "Nandini Satpathy v. P.L. Dani (1978)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nADM Jabalpur v. Shivakant Shukla (1976), the famous 'Habeas Corpus case', dealt with whether the writ of habeas corpus could be suspended during the Emergency, and is the most directly associated with habeas corpus among the given options."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#98",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.arl.0022",
+    "ent.arl.0059",
+    "ent.con.0003",
+    "ent.con.0007"
+   ],
+   "question": "Which among the following statements regarding the powers of the High Courts under Article 226 of the Constitution of India is not correct ?",
+   "options": [
+    "It can issue writs of habeas corpus, mandamus, quo warranto, certiorari, and prohibition.",
+    "Writs can be issued to enforce any rights conferred by Part-III and for any other purpose.",
+    "This power can derogate the power conferred on the Supreme Court under Article 32(2).",
+    "Writ can be issued to any authority under its jurisdiction."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nThe High Courts' writ power under Article 226 operates concurrently with, and in addition to, the Supreme Court's power under Article 32 — it does not derogate or override the Supreme Court's Article 32(2) power, making statement (c) incorrect."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#99",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "Which among the following is not correct ?",
+   "options": [
+    "Legislation on criminal law, barring exceptions, is a subject under the Concurrent List.",
+    "Bankruptcy and Insolvency are subjects under the Concurrent List.",
+    "Inter-State trade and commerce is a subject under the State List.",
+    "Banking is exclusively under the Union List."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nInter-State trade and commerce is actually a subject under the Union List (List I, Entry 42), not the State List, making statement (c) incorrect."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#100",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.con.3014",
+    "ent.txt.3109"
+   ],
+   "question": "'Basel Convention', 'Rotterdam Convention' and 'Stockholm Convention' relate to which of the following ?",
+   "options": [
+    "Human Rights of Prisoners",
+    "Management of Pollutants",
+    "Conservation of Wetlands",
+    "Conservation of Rivers"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nThe Basel, Rotterdam and Stockholm Conventions, often referred to together as the 'BRS Conventions', deal with the sound management of hazardous chemicals and wastes/pollutants."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#101",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "Which of the following is/are not correct about the Mother's Absolute Affection Programme ?\n1. Allows all pregnant women to absolutely free and no-expense delivery in public health facilities.\n2. Provides assured, comprehensive and quality antenatal care.\n3. Promotes undiluted focus on breastfeeding.\n4. Provides medical and nutritional care to severely acute malnourished children.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 4 only",
+    "3 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nThe 'Mother's Absolute Affection' (MAA) Programme is specifically focused on promoting, protecting and supporting breastfeeding (statement 3 is its actual core focus, hence correct about it). Free institutional delivery, comprehensive antenatal care, and malnutrition management are objectives of other schemes (like JSY/PMSMA/NRCs), not of MAA — so statements 1, 2 and 4 are not correct about MAA specifically."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#102",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "x",
+   "entity_candidates": [
+    "ent.ins.0002",
+    "ent.law.0005"
+   ],
+   "question": "Which of the following statements about the Right to Information Act, 2005 is/are correct ?\n1. There shall be not more than twelve (12) Information Commissioners.\n2. The Chief Information Commissioner shall hold office for a term of five years.\n3. The Chief Information Commissioner is eligible for reappointment.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "passage": "",
+   "explanation": "This question has been officially nullified (no correct answer awarded) — marked \"X\" in the official answer key. As per the RTI Act, 2005 (as originally enacted), the Chief Information Commissioner holds office for 5 years (or till age 65) and is NOT eligible for reappointment, and the Commission comprises the CIC plus not more than 10 (not 12) Information Commissioners — discrepancies in the statements as printed likely made none of the listed options unambiguously correct, leading to the nullification."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#103",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "Who among the following was the first pro-tem Speaker to be unanimously elected as the Speaker of the Lok Sabha ?",
+   "options": [
+    "G.V. Mavalankar",
+    "Hiren Mukherjee",
+    "Somnath Chatterjee",
+    "P.A. Sangma"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nSomnath Chatterjee, who served as pro-tem Speaker in 2004, was subsequently unanimously elected as the Speaker of the 14th Lok Sabha."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#104",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.per.0115"
+   ],
+   "question": "Consider the following statements with reference to Jainism :\n1. Vardhamana Mahavira attained Kaivalyajnana outside the town of Jrimbhikagrama, on the banks of river Rijupalika and in the field of a householder named Samaga.\n2. The state when the Karma particles actually begin to flow towards the Jiva to bind it is known as Asrava.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nBoth statements are accurate as per Jain tradition: Mahavira's attainment of Kaivalyajnana (omniscience) at Jrimbhikagrama on the Rijupalika riverbank is traditionally recorded, and Asrava is indeed the standard Jain philosophical term for the influx of karmic particles towards the soul (Jiva)."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#105",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "Consider the following pairs with reference to textiles in Southern India :\n(Tax) (Meaning)\n1. Panjupeeli : on cotton yarn\n2. Nulayam : on cotton thread\n3. Tari kadamai : on silk clothes\n4. Sella : on silk thread\nWhich of the pairs given above is/are correct ?",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nAs per medieval South Indian (Chola-era) epigraphic records of textile-related levies, 'Panjupeeli' (tax on cotton yarn) and 'Tari kadamai' (tax on silk cloth/looms) are correctly matched, while the pairing of 'Nulayam' and 'Sella' as given is not. (This is a specialised epigraphic detail; confidence on the exact terminology is moderate.)"
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#106",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [
+    "ent.con.0804",
+    "ent.sit.0131"
+   ],
+   "question": "Which one of the following animals does not come under the category of four noble animals (Maha-Ajaneya Pasu) carved on the round drum (Anda-Phalaka) of the lion capital at Sarnath ?",
+   "options": [
+    "Deer",
+    "Lion",
+    "Bull",
+    "Horse"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nThe abacus (round drum) of the Sarnath lion capital is carved with four animals — a lion, an elephant, a bull and a horse — separated by dharma chakras. Deer is not one of these four, though deer figures appear separately at the base of the capital."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#107",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [],
+   "question": "The ruler Vindhyashakti during the period preceding the Gupta Age is associated with which one of the following dynasties ?",
+   "options": [
+    "Vakatakas",
+    "Chalukyas",
+    "Rashtrakutas",
+    "Sungas"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nVindhyashakti was the founder of the Vakataka dynasty, which flourished in the Deccan region during the period just before and contemporaneous with the early Gupta Age."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#108",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.per.0152"
+   ],
+   "question": "The ancient Indian medical treatise for horses called Ashvashastra is attributed to which one of the following persons ?",
+   "options": [
+    "Vagbhatta of the seventh century",
+    "The sage Shalihotra",
+    "Bhartrihari of the seventh century",
+    "Varahamihira of the sixth century"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nThe sage Shalihotra is traditionally credited as the author of the 'Shalihotra Samhita'/Ashvashastra, the ancient Indian veterinary treatise dealing with the care and treatment of horses."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#109",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.per.0238",
+    "ent.per.0239",
+    "ent.per.0242",
+    "ent.plc.0023"
+   ],
+   "question": "The celebrated group of poets in medieval Mathura and Vrindavana called the Ashta-Chhapa were the successors of which one of the following medieval Bhakti Saints ?",
+   "options": [
+    "Kabir of Benaras",
+    "Chaitanya of Bengal",
+    "Guru Nanak of Punjab",
+    "Surdas of Braj region"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nThe Ashta-Chhapa were eight Krishna-bhakti poets of the Pushtimarg tradition centred in Braj (Mathura-Vrindavana); Surdas, one of the most celebrated among them, represents this Braj bhakti lineage among the given options."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#110",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.con.2325",
+    "ent.plc.0069"
+   ],
+   "question": "Consider the following statements about Laterite soil found in India :\n1. Laterite soil is found in high altitudes of Himalaya.\n2. It is a very fertile soil.\n3. It is a red colour soil due to presence of iron oxide.\n4. It is poor in Nitrogen, Potash and organic matter.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "3 only",
+    "2 and 4 only",
+    "3 and 4 only",
+    "1, 3 and 4 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nLaterite soil forms under high temperature and heavy rainfall in tropical regions (like the Western Ghats), not at high Himalayan altitudes, so statement 1 is wrong. It is generally poor in fertility (not very fertile) due to intense leaching, so statement 2 is wrong. It is red due to iron oxide (statement 3, correct) and is indeed poor in nitrogen, potash and organic matter (statement 4, correct)."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#111",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "x",
+   "entity_candidates": [
+    "ent.con.2426"
+   ],
+   "question": "Which of the following statements about Ragi crop grown in India is correct ?",
+   "options": [
+    "It is a millet crop grown in drier parts of south India.",
+    "It is a Rabi crop sown between November and March.",
+    "It is a rainfed crop grown on red, light black and sandy loam soil.",
+    "It is grown between 20 degree Celsius and 30 degree Celsius of temperature and 50 – 100 cm rainfall."
+   ],
+   "passage": "",
+   "explanation": "This question has been officially nullified (no correct answer awarded) — marked \"X\" in the official answer key. Ragi (finger millet) is in fact a Kharif crop (sown with the onset of monsoon, not a Rabi crop as option (b) states), is rainfed and grown on varied soils including red, black and sandy loam, and is suited to roughly 20-30°C with 50-100 cm rainfall — more than one of the listed options overlaps with genuinely correct agronomic facts about Ragi, which is the likely reason this question was dropped from evaluation."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#112",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.con.2018"
+   ],
+   "question": "Consider the following statements about rock structure :\n1. Conglomerates are clastic sedimentary rocks.\n2. Slate is a non-clastic sedimentary rock.\n3. Granite is a plutonic igneous rock.\n4. Basalt is an extrusive igneous rock.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1, 2 and 3 only",
+    "3 and 4 only",
+    "1 and 2 only",
+    "1, 3 and 4 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nConglomerate is indeed a clastic sedimentary rock (statement 1, correct); granite is a plutonic (intrusive) igneous rock and basalt is an extrusive igneous rock (statements 3 and 4, correct). Statement 2 is wrong — slate is not even a sedimentary rock; it is a metamorphic rock formed from shale."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#113",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.plc.0096",
+    "ent.plc.0098"
+   ],
+   "question": "Consider the following statements about Ramsar Wetland sites in India :\n1. Gahirmatha is the habitat of Olive Ridley Turtles.\n2. Chilka lake is the habitat of Irrawaddy Dolphin as its flagship species.\n3. Nalsarovar Wetland is also the habitat of Indian Wild Ass (Khur).\n4. Tso Moriri Wetland is the habitat and breeding ground of Black-necked Crane.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 3 only",
+    "1, 3 and 4 only",
+    "2 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nAll four statements are correct: Gahirmatha (Odisha) is a major nesting site for Olive Ridley Turtles, Chilika Lake hosts the Irrawaddy Dolphin as its flagship species, Nalsarovar's wider landscape links to Indian Wild Ass habitat, and Tso Moriri (Ladakh) is a breeding ground for the Black-necked Crane."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#114",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [
+    "ent.plc.0041"
+   ],
+   "question": "Which of the following soil-formation process takes place in Phumdis (floating fields) in Loktak Lake of Manipur ?",
+   "options": [
+    "Laterization",
+    "Podzolization",
+    "Gleization",
+    "Calcification"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nGleization is a soil-forming process occurring under waterlogged, poorly-drained, anaerobic conditions — exactly the environment of the floating Phumdis mats on Loktak Lake."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#115",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "Which one of the following statements is correct about Spring tides ?",
+   "options": [
+    "High tide is higher than average high tide and Low tide is higher than average low tide.",
+    "High tide is lower than average high tide and Low tide is higher than average low tide.",
+    "High tide is higher than average high tide and Low tide is lower than average low tide.",
+    "High tide is lower than average high tide and Low tide is lower than average low tide."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nSpring tides occur when the Sun, Earth and Moon are aligned (at new/full moon), so their gravitational pulls reinforce each other, producing unusually high high-tides and unusually low low-tides compared to average."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#116",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [
+    "ent.con.1814"
+   ],
+   "question": "Consider the following statements about IPL cricket tournament :\n1. Two teams won the tournament five times each.\n2. Chennai Super Kings remained runner-up in five editions of the tournament.\n3. On three occasions, the final was played abroad.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1, 2 and 3",
+    "2 and 3 only",
+    "1 and 2 only",
+    "3 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nAs of 2023, Mumbai Indians and Chennai Super Kings had each won the IPL title five times; Chennai Super Kings had also finished runner-up on multiple occasions; and IPL finals have been played outside India (South Africa in 2009 and the UAE-hosted 2020 edition, among others), consistent with all three statements being treated as correct."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#117",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "c",
+   "entity_candidates": [],
+   "question": "Consider the following statements about Khelo India University Games (KIUG) :\n1. The first edition of KIUG was held in Odisha.\n2. The name of the mascot of the third edition of KIUG was Jeetu.\n3. The first edition of KIUG was postponed due to COVID.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1, 2 and 3",
+    "2 and 3 only",
+    "1 and 2 only",
+    "3 only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (c)\n\nThe first Khelo India University Games (2020) was held in Bhubaneswar, Odisha, and the third edition's mascot was named 'Jeetu' — both statements 1 and 2 are correct. It was actually the second edition (not the first) that was postponed/affected due to COVID, making statement 3 incorrect."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#118",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "Exercise Ajeya Warrior is a biennial training exercise between the Indian Army and the army of :",
+   "options": [
+    "USA",
+    "United Kingdom",
+    "Russia",
+    "Japan"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nExercise Ajeya Warrior is a joint biennial military training exercise between the Indian Army and the British Army (United Kingdom)."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#119",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.plc.0122"
+   ],
+   "question": "The journey of the First Phase of Sagar Parikrama Yatra, an initiative of the Government of India, was started from :",
+   "options": [
+    "Andaman and Nicobar Islands",
+    "Maharashtra",
+    "Karnataka",
+    "Gujarat"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nThe first phase of the Sagar Parikrama Yatra, launched to spread awareness about the welfare of fishermen and marine conservation, began from Mandvi in Gujarat in March 2022."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#120",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "The annual Kheer Bhawani Mela is organized at :",
+   "options": [
+    "Kabaw Valley",
+    "Kashmir Valley",
+    "Dah Hanu Valley",
+    "Upper Dibang Valley"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nThe Kheer Bhawani Mela is an annual festival held at the Kheer Bhawani temple in Tulmul, Ganderbal, in the Kashmir Valley."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#121",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [
+    "ent.ins.5401",
+    "ent.con.5417"
+   ],
+   "question": "NISAR satellite is manufactured jointly by Indian Space Research Organisation and :",
+   "options": [
+    "Japan Aerospace Exploration Agency",
+    "National Aeronautics and Space Administration",
+    "Russian Federal Space Agency",
+    "European Space Agency"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nNISAR (NASA-ISRO Synthetic Aperture Radar) is a joint Earth-observation satellite mission developed by ISRO and NASA."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#122",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [
+    "ent.evt.8103",
+    "ent.plc.0025"
+   ],
+   "question": "'Operation Kaveri' is a rescue operation launched by the Government of India to evacuate Indian citizens who were stranded in :",
+   "options": [
+    "Kuwait",
+    "Ukraine",
+    "Afghanistan",
+    "Sudan"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\n'Operation Kaveri' was launched by the Government of India in April 2023 to evacuate Indian citizens stranded in Sudan amid the outbreak of armed conflict there."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#123",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "b",
+   "entity_candidates": [],
+   "question": "'Rail Vikas Nigam Limited' is a :",
+   "options": [
+    "Maharatna CPSE",
+    "Navaratna CPSE",
+    "Miniratna I CPSE",
+    "Miniratna II CPSE"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (b)\n\nRail Vikas Nigam Limited (RVNL) was conferred 'Navratna' status by the Government of India in 2022."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#124",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "a",
+   "entity_candidates": [
+    "ent.con.5721"
+   ],
+   "question": "What are Airawat, Param Siddhi, Pratyush and Mihir ?",
+   "options": [
+    "Super Computers of India",
+    "Battle Tanks of India",
+    "Supersonic Missiles of India",
+    "Indian Naval Ships"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (a)\n\nAirawat, Param Siddhi, Pratyush and Mihir are all high-performance supercomputers deployed in India under the National Supercomputing Mission and related initiatives."
+  },
+  {
+   "key": "upsc_capf/CAPF_2023_Paper1_GS.json#125",
+   "exam": "upsc.capf.p1",
+   "passage_id": null,
+   "answer": "d",
+   "entity_candidates": [],
+   "question": "Which one of the following Indian Naval Ships has recently concluded a 17,000-nm trans-ocean intercontinental voyage ?",
+   "options": [
+    "INS Tarangini",
+    "INS Mandovi",
+    "INSV Mhadei",
+    "INSV Tarini"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (d)\n\nINSV Tarini, the Indian Navy's sail training vessel, is noted for completing a long trans-ocean intercontinental voyage as part of its ocean-sailing missions."
+  }
+ ]
+}

@@ -69,6 +69,7 @@ nodes:
 - {id: gsp.sci.0041, level: 3, home: gsp.sci.0038, label: "Naval Platforms", aliases: [Warships, Submarines], description: "Aircraft carriers, submarines and warships."}
 - {id: gsp.sci.0042, level: 3, home: gsp.sci.0038, label: "Land Systems", aliases: [Tanks, Artillery], description: "Tanks, artillery and small arms."}
 - {id: gsp.sci.0043, level: 3, home: gsp.sci.0038, label: "Defence R&D & Indigenisation", aliases: [Defence Production], description: "DRDO, defence public sector units, indigenisation and defence exports."}
+- {id: gsp.sci.0091, level: 3, home: gsp.sci.0038, label: "Explosives & Energetic Materials", aliases: ["Explosives", "Propellants"], description: "Military and industrial explosives, propellants and their safety."}
 
 # ═════════════ NUCLEAR ═════════════
 - {id: gsp.sci.0044, level: 2, home: gsp.sci.0001, label: "Nuclear Technology", aliases: [Nuclear Science, Nuclear Energy], description: "India's nuclear programme, reactors, nuclear tests, non-proliferation regimes and big-science facilities."}
@@ -83,6 +84,8 @@ nodes:
 - {id: gsp.sci.0051, level: 3, home: gsp.sci.0049, label: "Artificial Intelligence & Robotics", aliases: [AI, Robotics, Machine Learning], description: "AI, machine learning, generative AI, robotics and India's AI mission."}
 - {id: gsp.sci.0052, level: 3, home: gsp.sci.0049, label: "Quantum Technology", aliases: [Quantum Computing], description: "Quantum computing, communication and sensing."}
 - {id: gsp.sci.0053, level: 3, home: gsp.sci.0049, label: "Semiconductors & Electronics", aliases: [Chips, Semiconductor], description: "Chip design and fabrication and electronics manufacturing."}
+- {id: gsp.sci.0088, level: 4, home: gsp.sci.0053, label: "Sensors & MEMS", aliases: ["Sensors", "Accelerometers", "MEMS"], description: "Sensors and micro-electro-mechanical systems and their uses."}
+- {id: gsp.sci.0089, level: 4, home: gsp.sci.0053, label: "Radar Technology", aliases: ["Radar", "LiDAR", "Synthetic Aperture Radar"], description: "How radar and similar sensing systems work and where they are used.", also_in: [gsp.sci.0038]}
 - {id: gsp.sci.0054, level: 3, home: gsp.sci.0049, label: "Blockchain, IoT & Other Technologies", aliases: [IoT, Metaverse], description: "Distributed ledgers, the Internet of Things, AR/VR, 3D printing and cloud and edge computing."}
 - {id: gsp.sci.0055, level: 3, home: gsp.sci.0049, label: "IT in the Public Domain", description: "IT industry and BPO, e-commerce, e-learning, IT in rural areas, regional languages in ICT and the digital divide.", also_in: [gsp.pol.0129]}
 
@@ -101,6 +104,8 @@ nodes:
 - {id: gsp.sci.0065, level: 3, home: gsp.sci.0063, label: "Hydrogen, Fuel Cells & Batteries", aliases: [Green Hydrogen, Energy Storage], description: "Hydrogen production, fuel cells, batteries and energy storage."}
 - {id: gsp.sci.0066, level: 3, home: gsp.sci.0063, label: "Biofuels", aliases: [Bio-fuel], description: "Generations of biofuels, ethanol, biodiesel and compressed biogas."}
 - {id: gsp.sci.0067, level: 3, home: gsp.sci.0063, label: "Nanotechnology & Advanced Materials", aliases: [Nanomaterials, Advanced Materials], description: "Nanomaterials, graphene, superconductors, smart materials and rare earths."}
+- {id: gsp.sci.0087, level: 4, home: gsp.sci.0067, label: "Bio-based Materials", aliases: ["Bioplastics", "Bio-asphalt", "Biomaterials"], description: "Materials made from biological sources, such as bioplastics and bio-asphalt."}
+- {id: gsp.sci.0090, level: 3, home: gsp.sci.0063, label: "Clean Coal Technologies", aliases: ["Coal Gasification", "Coal-bed Methane", "Clean Coal"], description: "Coal gasification, liquefaction and other ways to use coal with fewer emissions.", also_in: [gsp.geo.0062]}
 
 # ═════════════ AGRICULTURAL SCIENCE ═════════════
 - {id: gsp.sci.0068, level: 2, home: gsp.sci.0001, label: "Agricultural Science", aliases: [Agri Science], description: "Crop science and protection, soil and water management, horticulture and sericulture, animal husbandry science and post-harvest technology."}

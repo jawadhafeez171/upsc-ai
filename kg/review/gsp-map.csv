@@ -1,5 +1,5 @@
 ﻿id,level,tree,label,aliases,description,also_in,exam_tags,status,your_decision
-gsp.map.0001,1,Mapping,Mapping,Map-based Questions; Places; Gazetteer; Location-based Questions,"Locations of rivers, mountains, passes, protected areas, coasts, ports, borders and places in news, in India, the world and Karnataka.",,upsc.cse.pre.gs1; upsc.capf.p1; upsc.epfo.eo_ao; upsc.epfo.apfc; kpsc.kas.pre.p1; kpsc.kas.pre.p2; kpsc.fda_sda; kpsc.group_c; ksp.psi.p2; ksp.pc; kea.fda_sda; kea.group_ab; kea.group_c; kea.ae_je_gk; kea.vao; kea.transport; kea.legislature; kea.gfgc_principal; kea.rfo; kea.welfare_officer; kea.coaching_entrance; ssc.cgl.ga; ssc.chsl.ga; bank.po.ga,draft,
+gsp.map.0001,1,Mapping,Mapping,Map-based Questions; Places; Gazetteer; Location-based Questions,"Locations of rivers, mountains, passes, protected areas, coasts, ports, borders and places in news, in India, the world and Karnataka.",,upsc.cse.pre.gs1; upsc.capf.p1; upsc.epfo.eo_ao; upsc.epfo.apfc; kpsc.kas.pre.p1; kpsc.kas.pre.p2; kpsc.fda_sda; kpsc.group_c; ksp.psi.p1; ksp.psi.p2; ksp.pc; kea.fda_sda; kea.group_ab; kea.group_c; kea.ae_je_gk; kea.vao; kea.transport; kea.legislature; kea.gfgc_principal; kea.rfo; kea.welfare_officer; kea.coaching_entrance; ssc.cgl.ga; ssc.chsl.ga; bank.po.ga,draft,
 gsp.map.0002,2,    India Mapping,India Mapping,,Places in India.,,(same as parent),draft,
 gsp.map.0003,3,        Rivers of India,Rivers of India,,Rivers and tributaries of India.,,(same as parent),draft,
 gsp.map.0004,4,            Himalayan Rivers,Himalayan Rivers,,"Rivers of the Indus, Ganga and Brahmaputra systems.",,(same as parent),draft,
@@ -37,6 +37,7 @@ ent.plc.0030,5,                Sabarmati,Sabarmati,,West-flowing river of Gujara
 ent.plc.0031,5,                Mahi,Mahi,,West-flowing river that crosses the Tropic of Cancer twice.,Peninsular Drainage,(same as parent),draft,
 ent.plc.0032,5,                Luni,Luni,,River of Rajasthan that ends in the Rann of Kutch.,Peninsular Drainage,(same as parent),draft,
 ent.plc.0033,5,                Periyar River,Periyar River,,Longest river of Kerala.,Peninsular Drainage,(same as parent),draft,
+gsp.map.0030,4,            Waterfalls of India,Waterfalls of India,Waterfalls,Major waterfalls of India and the rivers they are on.,,(same as parent),draft,
 gsp.map.0006,3,"        Dams, Reservoirs & Lakes","Dams, Reservoirs & Lakes",,Major dams and natural lakes of India.,,(same as parent),draft,
 ent.plc.0034,5,            Tehri Dam,Tehri Dam,,On the Bhagirathi in Uttarakhand.,,(same as parent),draft,
 ent.plc.0035,5,            Bhakra Nangal Dam,Bhakra Nangal Dam,,On the Sutlej; reservoir is Gobind Sagar.,,(same as parent),draft,
@@ -220,7 +221,7 @@ ent.plc.0195,5,            Golan Heights,Golan Heights,,Plateau between Israel a
 ent.plc.0196,5,            Donbas,Donbas,,Region of eastern Ukraine.,,(same as parent),draft,
 ent.plc.0197,5,            Crimea,Crimea,,Peninsula on the Black Sea.,,(same as parent),draft,
 ent.plc.0198,5,            Sahel,Sahel,,Semi-arid belt south of the Sahara.,Africa,(same as parent),draft,
-gsp.map.0024,2,    Karnataka Mapping,Karnataka Mapping,,Places in Karnataka.,,kpsc.kas.pre.p1; kpsc.kas.pre.p2; kpsc.fda_sda; kpsc.group_c; ksp.psi.p2; ksp.pc; kea.fda_sda; kea.group_ab; kea.group_c; kea.ae_je_gk; kea.vao; kea.transport; kea.legislature; kea.gfgc_principal; kea.rfo; kea.welfare_officer; kea.coaching_entrance,draft,
+gsp.map.0024,2,    Karnataka Mapping,Karnataka Mapping,,Places in Karnataka.,,kpsc.kas.pre.p1; kpsc.kas.pre.p2; kpsc.fda_sda; kpsc.group_c; ksp.psi.p1; ksp.psi.p2; ksp.pc; kea.fda_sda; kea.group_ab; kea.group_c; kea.ae_je_gk; kea.vao; kea.transport; kea.legislature; kea.gfgc_principal; kea.rfo; kea.welfare_officer; kea.coaching_entrance,draft,
 gsp.map.0025,3,        Districts & Divisions of Karnataka,Districts & Divisions of Karnataka,,"Districts, revenue divisions and their distinguishing facts.",,(same as parent),draft,
 ent.plc.0199,5,            Belagavi District,Belagavi District,Belgaum,Largest district of Karnataka by area; Suvarna Vidhana Soudha.,Population & Urbanisation of Karnataka,(same as parent),draft,
 ent.plc.0200,5,            Bengaluru Urban District,Bengaluru Urban District,,Most populous district of Karnataka.,Population & Urbanisation of Karnataka,(same as parent),draft,

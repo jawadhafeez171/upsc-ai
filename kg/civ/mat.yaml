@@ -1,0 +1,21 @@
+# Civil Engineering map: Engineering Mathematics (code mat).
+# Technical engineering mathematics for engineering papers (GATE, AE/AEE). Not for general maths, aptitude or CSAT:
+# those questions stay on gsp.qnt / gsp.rsn. Exam tags are limited to civil_engineering_exams.
+map: civ
+subject: mat
+nodes:
+
+- id: civ.mat.0001
+  level: 1
+  label: "Engineering Mathematics"
+  aliases: ["Engineering Maths", "Technical Mathematics"]
+  description: "Engineering mathematics for technical papers: linear algebra, calculus, differential equations, probability and statistics, and numerical methods. Not used for aptitude or CSAT mathematics."
+  exam_tags: {set: [civil_engineering_exams]}
+  sources: ["GATE Civil Engineering syllabus (Section 1)"]
+
+- {id: civ.mat.0002, level: 2, home: civ.mat.0001, label: "Linear Algebra", aliases: ["Matrix Algebra", "Eigenvalues", "Eigenvectors", "Systems of Linear Equations"], description: "Matrix algebra, systems of linear equations, eigenvalues and eigenvectors."}
+- {id: civ.mat.0003, level: 2, home: civ.mat.0001, label: "Calculus", aliases: ["Limits and Continuity", "Mean Value Theorems", "Taylor Series", "Partial Derivatives", "Vector Calculus", "Line Integral", "Surface Integral"], description: "Single and multivariable calculus, maxima and minima, integrals and vector calculus."}
+- {id: civ.mat.0004, level: 2, home: civ.mat.0001, label: "Ordinary Differential Equations", aliases: ["ODE", "Euler-Cauchy Equation", "Initial Value Problem", "Boundary Value Problem"], description: "First-order and higher-order linear ODEs and initial and boundary value problems."}
+- {id: civ.mat.0005, level: 2, home: civ.mat.0001, label: "Partial Differential Equations", aliases: ["PDE", "Fourier Series", "Separation of Variables", "Diffusion Equation", "Wave Equation", "Laplace Equation"], description: "Fourier series and solutions of diffusion, wave and Laplace equations."}
+- {id: civ.mat.0006, level: 2, home: civ.mat.0001, label: "Probability & Statistics for Engineers", aliases: ["Probability Distributions", "Random Variables", "Poisson Distribution", "Normal Distribution", "Linear Regression"], description: "Probability axioms, conditional probability, random variables, distributions and regression."}
+- {id: civ.mat.0007, level: 2, home: civ.mat.0001, label: "Numerical Methods", aliases: ["Newton-Raphson", "Lagrange Interpolation", "Simpson's Rule", "Trapezoidal Rule", "Runge-Kutta"], description: "Error analysis, roots of equations, interpolation, numerical differentiation and integration, and numerical solution of ODEs."}

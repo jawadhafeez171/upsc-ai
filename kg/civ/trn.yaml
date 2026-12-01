@@ -1,0 +1,28 @@
+# Civil Engineering map: Transportation Engineering (code trn).
+map: civ
+subject: trn
+nodes:
+
+- id: civ.trn.0001
+  level: 1
+  label: "Transportation Engineering"
+  aliases: ["Highway Engineering", "Railway Engineering", "Traffic Engineering"]
+  description: "Highway planning and design, pavements, traffic, railways, airports, bridges and tunnels."
+  exam_tags: {set: [civil_engineering_exams]}
+  sources: ["KPSC AE/AEE (Civil) technical-paper syllabus", "GATE Civil Engineering syllabus"]
+
+- {id: civ.trn.0002, level: 2, home: civ.trn.0001, label: "Highway Engineering", aliases: ["Roads"], description: "Highway planning, geometric design and materials."}
+- {id: civ.trn.0003, level: 3, home: civ.trn.0002, label: "Highway Planning & Alignment", aliases: ["IRC", "Road Classification", "Nagpur Plan"], description: "Development plans, classification and alignment of roads."}
+- {id: civ.trn.0004, level: 3, home: civ.trn.0002, label: "Geometric Design", aliases: ["Super-elevation", "Sight Distance", "Camber", "Horizontal Curves"], description: "Cross-section elements, sight distance, curves and gradients."}
+- {id: civ.trn.0005, level: 3, home: civ.trn.0002, label: "Highway Materials & Pavement Design", aliases: ["Flexible Pavement", "Rigid Pavement", "CBR", "Bitumen", "IRC Pavement Design", "Bituminous Mix"], description: "Pavement materials, tests and design."}
+- {id: civ.trn.0006, level: 3, home: civ.trn.0002, label: "Highway Construction & Maintenance", aliases: ["WBM", "Bituminous Construction", "Road Drainage"], description: "Construction and maintenance of roads."}
+
+- {id: civ.trn.0007, level: 2, home: civ.trn.0001, label: "Traffic Engineering", aliases: ["Traffic Studies", "Traffic Signals", "Intersections", "Webster's Method", "Highway Capacity", "Level of Service", "Peak Hour Factor"], description: "Traffic characteristics, studies, control and road safety."}
+
+- {id: civ.trn.0008, level: 2, home: civ.trn.0001, label: "Railway Engineering", aliases: ["Railways", "Permanent Way", "Gauge", "Cant", "Railway Speed"], description: "Track components, geometric design, points and crossings and stations."}
+
+- {id: civ.trn.0009, level: 2, home: civ.trn.0001, label: "Airport, Docks & Harbour Engineering", aliases: ["Runway", "Taxiway", "Harbour", "Runway Length Corrections", "Exit Taxiway"], description: "Airport planning, runway design, docks and harbours."}
+
+- {id: civ.trn.0010, level: 2, home: civ.trn.0001, label: "Bridges & Tunnels", aliases: ["Bridge Engineering", "Tunnelling"], description: "Types and components of bridges and methods of tunnelling."}
+
+- {id: civ.trn.0011, level: 2, home: civ.trn.0001, label: "Transportation Planning", aliases: ["Four-Step Travel Demand Model", "Trip Generation", "Trip Distribution", "Mode Choice", "Traffic Assignment"], description: "Travel demand modelling and its applications."}

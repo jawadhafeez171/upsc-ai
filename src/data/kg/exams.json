@@ -102,6 +102,13 @@
     "en",
     "kn"
    ]
+  },
+  "gate": {
+   "name": "GATE (IITs / IISc)",
+   "scope": "central",
+   "languages": [
+    "en"
+   ]
   }
  },
  "exams": [
@@ -253,7 +260,8 @@
    "type": "objective",
    "maps": [
     "gsp",
-    "epf"
+    "epf",
+    "lng"
    ],
    "status": "active",
    "languages": [
@@ -268,7 +276,8 @@
    "type": "objective",
    "maps": [
     "gsp",
-    "epf"
+    "epf",
+    "lng"
    ],
    "status": "active",
    "languages": [
@@ -433,6 +442,49 @@
    ]
   },
   {
+   "id": "gate.ce",
+   "name": "GATE – Civil Engineering (CE)",
+   "body": "gate",
+   "type": "objective",
+   "maps": [
+    "civ"
+   ],
+   "status": "planned",
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "id": "kpsc.aee_civil",
+   "name": "KPSC AE/AEE (Civil) – Technical Paper (incl. RDWSD AEE)",
+   "body": "kpsc",
+   "type": "objective",
+   "maps": [
+    "civ"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
+   "id": "ksp.psi.p1",
+   "name": "KSP PSI – Paper I (Essay, Precis & Translation)",
+   "body": "ksp",
+   "type": "descriptive",
+   "maps": [
+    "gsm",
+    "gsp",
+    "lng"
+   ],
+   "status": "active",
+   "languages": [
+    "en",
+    "kn"
+   ]
+  },
+  {
    "id": "ksp.psi.p2",
    "name": "KSP PSI – Paper II (GK)",
    "body": "ksp",
@@ -477,11 +529,12 @@
   },
   {
    "id": "kea.group_ab",
-   "name": "KEA Group A/B – GK paper",
+   "name": "KEA Group A/B – GK and language papers",
    "body": "kea",
    "type": "objective",
    "maps": [
-    "gsp"
+    "gsp",
+    "lng"
    ],
    "status": "active",
    "languages": [
@@ -777,6 +830,7 @@
    "kpsc.kas.pre.p2",
    "kpsc.fda_sda",
    "kpsc.group_c",
+   "ksp.psi.p1",
    "ksp.psi.p2",
    "ksp.pc",
    "kea.fda_sda",
@@ -797,6 +851,10 @@
   "epfo_exams": [
    "upsc.epfo.eo_ao",
    "upsc.epfo.apfc"
+  ],
+  "civil_engineering_exams": [
+   "kpsc.aee_civil",
+   "gate.ce"
   ],
   "teaching_school": [
    "kartet.p1",
@@ -832,6 +890,7 @@
    "kpsc.kas.pre.p2",
    "kpsc.fda_sda",
    "kpsc.group_c",
+   "ksp.psi.p1",
    "ksp.psi.p2",
    "ksp.pc",
    "kea.fda_sda",

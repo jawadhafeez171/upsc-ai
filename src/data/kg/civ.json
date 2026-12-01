@@ -1,0 +1,4621 @@
+{
+ "map": "civ",
+ "schema": "kg/SCHEMA.md",
+ "roots": [
+  "civ.bmc.0001",
+  "civ.cpm.0001",
+  "civ.env.0001",
+  "civ.flu.0001",
+  "civ.gte.0001",
+  "civ.mat.0001",
+  "civ.mec.0001",
+  "civ.rcc.0001",
+  "civ.stl.0001",
+  "civ.str.0001",
+  "civ.sur.0001",
+  "civ.trn.0001",
+  "civ.wre.0001"
+ ],
+ "count": 159,
+ "nodes": {
+  "civ.bmc.0001": {
+   "id": "civ.bmc.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Building Materials & Construction",
+   "aliases": [
+    "Building Materials",
+    "Construction Technology",
+    "Building Construction"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Properties of building materials and methods of building construction.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "civ.bmc.0002",
+    "civ.bmc.0007",
+    "civ.bmc.0013"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.bmc.0002": {
+   "id": "civ.bmc.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Building Materials",
+   "aliases": [
+    "Construction Materials"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Properties, classification and tests of building materials.",
+   "home": "civ.bmc.0001",
+   "ancestors": [
+    "civ.bmc.0001"
+   ],
+   "children": [
+    "civ.bmc.0003",
+    "civ.bmc.0004",
+    "civ.bmc.0005",
+    "civ.bmc.0006",
+    "civ.bmc.0014"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.bmc.0003": {
+   "id": "civ.bmc.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Stones & Bricks",
+   "aliases": [
+    "Building Stones",
+    "Brick Classification",
+    "Efflorescence"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Properties and tests of stones and bricks.",
+   "home": "civ.bmc.0002",
+   "ancestors": [
+    "civ.bmc.0001",
+    "civ.bmc.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.bmc.0004": {
+   "id": "civ.bmc.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Cement & Lime",
+   "aliases": [
+    "Lime",
+    "Setting of Cement"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Manufacture, types and tests of cement and lime.",
+   "home": "civ.bmc.0002",
+   "ancestors": [
+    "civ.bmc.0001",
+    "civ.bmc.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.bmc.0005": {
+   "id": "civ.bmc.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Timber",
+   "aliases": [
+    "Seasoning of Timber",
+    "Defects in Timber"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Structure, seasoning, defects and preservation of timber.",
+   "home": "civ.bmc.0002",
+   "ancestors": [
+    "civ.bmc.0001",
+    "civ.bmc.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.bmc.0006": {
+   "id": "civ.bmc.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "Mortar, Paints & Other Materials",
+   "aliases": [
+    "Mortar",
+    "Paints",
+    "Glass",
+    "Plastics",
+    "Bitumen"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Mortar, paints, varnishes, glass and miscellaneous materials.",
+   "home": "civ.bmc.0002",
+   "ancestors": [
+    "civ.bmc.0001",
+    "civ.bmc.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.bmc.0007": {
+   "id": "civ.bmc.0007",
+   "level": 2,
+   "kind": "area",
+   "label": "Building Construction",
+   "aliases": [
+    "Construction Practices"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Elements and methods of building construction.",
+   "home": "civ.bmc.0001",
+   "ancestors": [
+    "civ.bmc.0001"
+   ],
+   "children": [
+    "civ.bmc.0008",
+    "civ.bmc.0009",
+    "civ.bmc.0010",
+    "civ.bmc.0011",
+    "civ.bmc.0012"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.bmc.0008": {
+   "id": "civ.bmc.0008",
+   "level": 3,
+   "kind": "topic",
+   "label": "Foundations",
+   "aliases": [
+    "Shallow Foundation",
+    "Pile Foundation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Types of foundations and their construction.",
+   "home": "civ.bmc.0007",
+   "ancestors": [
+    "civ.bmc.0001",
+    "civ.bmc.0007"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.bmc.0009": {
+   "id": "civ.bmc.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Masonry",
+   "aliases": [
+    "Brick Masonry",
+    "Stone Masonry",
+    "English Bond",
+    "Flemish Bond"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Bonds and construction of masonry walls.",
+   "home": "civ.bmc.0007",
+   "ancestors": [
+    "civ.bmc.0001",
+    "civ.bmc.0007"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.bmc.0010": {
+   "id": "civ.bmc.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Floors, Roofs, Doors & Windows",
+   "aliases": [
+    "Flooring",
+    "Roofing",
+    "Lintels",
+    "Arches"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Construction of floors, roofs, openings, lintels and arches.",
+   "home": "civ.bmc.0007",
+   "ancestors": [
+    "civ.bmc.0001",
+    "civ.bmc.0007"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.bmc.0011": {
+   "id": "civ.bmc.0011",
+   "level": 3,
+   "kind": "topic",
+   "label": "Damp Proofing & Finishes",
+   "aliases": [
+    "DPC",
+    "Plastering",
+    "Pointing"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Damp proofing, plastering, pointing and finishes.",
+   "home": "civ.bmc.0007",
+   "ancestors": [
+    "civ.bmc.0001",
+    "civ.bmc.0007"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.bmc.0012": {
+   "id": "civ.bmc.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Formwork, Scaffolding & Shoring",
+   "aliases": [
+    "Formwork",
+    "Scaffolding",
+    "Underpinning"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Temporary works in construction.",
+   "home": "civ.bmc.0007",
+   "ancestors": [
+    "civ.bmc.0001",
+    "civ.bmc.0007"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.bmc.0013": {
+   "id": "civ.bmc.0013",
+   "level": 2,
+   "kind": "area",
+   "label": "Building Planning & Bye-laws",
+   "aliases": [
+    "Building Bye-laws",
+    "National Building Code",
+    "FAR"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Planning principles, NBC provisions and building bye-laws.",
+   "home": "civ.bmc.0001",
+   "ancestors": [
+    "civ.bmc.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.bmc.0014": {
+   "id": "civ.bmc.0014",
+   "level": 3,
+   "kind": "topic",
+   "label": "Structural Steel",
+   "aliases": [
+    "Steel Composition",
+    "Mild Steel",
+    "HYSD Bars",
+    "TMT Bars"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Composition, properties and behaviour of steel used in construction.",
+   "home": "civ.bmc.0002",
+   "ancestors": [
+    "civ.bmc.0001",
+    "civ.bmc.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.cpm.0001": {
+   "id": "civ.cpm.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Construction Management, Estimation & Costing",
+   "aliases": [
+    "Construction Planning",
+    "Estimation",
+    "Quantity Surveying",
+    "Project Management"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Construction planning and scheduling, project management, equipment, estimation, specifications and contracts.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "civ.cpm.0002",
+    "civ.cpm.0005",
+    "civ.cpm.0006",
+    "civ.cpm.0007",
+    "civ.cpm.0008"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.cpm.0002": {
+   "id": "civ.cpm.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Construction Planning & Scheduling",
+   "aliases": [
+    "Bar Chart",
+    "CPM",
+    "PERT",
+    "Network Analysis",
+    "Types of Construction Projects"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Project planning, bar charts and network techniques.",
+   "home": "civ.cpm.0001",
+   "ancestors": [
+    "civ.cpm.0001"
+   ],
+   "children": [
+    "civ.cpm.0003",
+    "civ.cpm.0004"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.cpm.0003": {
+   "id": "civ.cpm.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Network Techniques",
+   "aliases": [
+    "Critical Path",
+    "Float",
+    "Dummy Activity",
+    "Event",
+    "AOA Network",
+    "AON Network"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "CPM and PERT networks, floats and crashing.",
+   "home": "civ.cpm.0002",
+   "ancestors": [
+    "civ.cpm.0001",
+    "civ.cpm.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.cpm.0004": {
+   "id": "civ.cpm.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Project Plans & Scheduling",
+   "aliases": [
+    "Construction Schedule",
+    "Resource Levelling",
+    "Project Updating",
+    "Project Monitoring"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Types of project plans and uses of construction schedules.",
+   "home": "civ.cpm.0002",
+   "ancestors": [
+    "civ.cpm.0001",
+    "civ.cpm.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.cpm.0005": {
+   "id": "civ.cpm.0005",
+   "level": 2,
+   "kind": "area",
+   "label": "Management Principles & Materials Management",
+   "aliases": [
+    "Functions of Management",
+    "Inventory Control",
+    "ABC Analysis"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Management functions, inventory and materials management.",
+   "home": "civ.cpm.0001",
+   "ancestors": [
+    "civ.cpm.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.cpm.0006": {
+   "id": "civ.cpm.0006",
+   "level": 2,
+   "kind": "area",
+   "label": "Construction Equipment & Safety",
+   "aliases": [
+    "Earthmoving Equipment",
+    "Construction Safety"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Construction plant and equipment and safety.",
+   "home": "civ.cpm.0001",
+   "ancestors": [
+    "civ.cpm.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.cpm.0007": {
+   "id": "civ.cpm.0007",
+   "level": 2,
+   "kind": "area",
+   "label": "Estimation & Costing",
+   "aliases": [
+    "Estimate",
+    "Bill of Quantities",
+    "Rate Analysis",
+    "Long Wall Short Wall Method",
+    "Centre Line Method"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Types of estimates, measurement, rate analysis and valuation.",
+   "home": "civ.cpm.0001",
+   "ancestors": [
+    "civ.cpm.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.cpm.0008": {
+   "id": "civ.cpm.0008",
+   "level": 2,
+   "kind": "area",
+   "label": "Specifications, Tenders & Contracts",
+   "aliases": [
+    "Specifications",
+    "Tender",
+    "Contract",
+    "Types of Contracts"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Specifications, tendering, contracts and arbitration.",
+   "home": "civ.cpm.0001",
+   "ancestors": [
+    "civ.cpm.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0001": {
+   "id": "civ.env.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Environmental Engineering",
+   "aliases": [
+    "Public Health Engineering",
+    "Sanitary Engineering"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Water supply, wastewater, solid waste, air and noise pollution and environmental impact assessment.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "civ.env.0002",
+    "civ.env.0008",
+    "civ.env.0013",
+    "civ.env.0016",
+    "civ.env.0017"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0002": {
+   "id": "civ.env.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Water Supply Engineering",
+   "aliases": [
+    "Water Supply"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Demand, sources, quality, treatment and distribution of water.",
+   "home": "civ.env.0001",
+   "ancestors": [
+    "civ.env.0001"
+   ],
+   "children": [
+    "civ.env.0003",
+    "civ.env.0004",
+    "civ.env.0005",
+    "civ.env.0006",
+    "civ.env.0007"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0003": {
+   "id": "civ.env.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Water Demand & Population Forecasting",
+   "aliases": [
+    "Per Capita Demand",
+    "Arithmetic Increase",
+    "Geometric Increase"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Water demand and population forecasting methods.",
+   "home": "civ.env.0002",
+   "ancestors": [
+    "civ.env.0001",
+    "civ.env.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0004": {
+   "id": "civ.env.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Water Quality",
+   "aliases": [
+    "Turbidity",
+    "Hardness",
+    "pH",
+    "Coliforms",
+    "Drinking Water Standards",
+    "Water Quality Index"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Physical, chemical and bacteriological quality of water and standards.",
+   "home": "civ.env.0002",
+   "ancestors": [
+    "civ.env.0001",
+    "civ.env.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0005": {
+   "id": "civ.env.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Water Treatment",
+   "aliases": [
+    "Sedimentation",
+    "Coagulation",
+    "Filtration",
+    "Rapid Sand Filter"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Screening, aeration, sedimentation, coagulation and filtration.",
+   "home": "civ.env.0002",
+   "ancestors": [
+    "civ.env.0001",
+    "civ.env.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0006": {
+   "id": "civ.env.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "Disinfection & Special Treatment",
+   "aliases": [
+    "Chlorination",
+    "Break-Point Chlorination",
+    "Softening",
+    "Iron Removal"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Disinfection, softening, iron and manganese removal and desalination.",
+   "home": "civ.env.0002",
+   "ancestors": [
+    "civ.env.0001",
+    "civ.env.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0007": {
+   "id": "civ.env.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Conveyance & Distribution",
+   "aliases": [
+    "Water Mains",
+    "Distribution Systems",
+    "Valves"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Pipes, pumping, distribution layouts and appurtenances.",
+   "home": "civ.env.0002",
+   "ancestors": [
+    "civ.env.0001",
+    "civ.env.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0008": {
+   "id": "civ.env.0008",
+   "level": 2,
+   "kind": "area",
+   "label": "Wastewater Engineering",
+   "aliases": [
+    "Sewerage",
+    "Sewage Treatment"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Collection, characteristics and treatment of sewage.",
+   "home": "civ.env.0001",
+   "ancestors": [
+    "civ.env.0001"
+   ],
+   "children": [
+    "civ.env.0009",
+    "civ.env.0010",
+    "civ.env.0011",
+    "civ.env.0012"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0009": {
+   "id": "civ.env.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Sewerage Systems",
+   "aliases": [
+    "Sewers",
+    "Manholes",
+    "Separate System",
+    "Combined System"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Design and construction of sewers and appurtenances.",
+   "home": "civ.env.0008",
+   "ancestors": [
+    "civ.env.0001",
+    "civ.env.0008"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0010": {
+   "id": "civ.env.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Sewage Characteristics",
+   "aliases": [
+    "BOD",
+    "COD",
+    "Dissolved Oxygen",
+    "Relative Stability"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Physical, chemical and biological characteristics of sewage.",
+   "home": "civ.env.0008",
+   "ancestors": [
+    "civ.env.0001",
+    "civ.env.0008"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0011": {
+   "id": "civ.env.0011",
+   "level": 3,
+   "kind": "topic",
+   "label": "Sewage Treatment",
+   "aliases": [
+    "Activated Sludge",
+    "Trickling Filter",
+    "Oxidation Pond",
+    "Septic Tank",
+    "Tertiary Treatment",
+    "Effluent Discharge Standards",
+    "Reuse of Treated Sewage"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Primary, secondary and low-cost treatment.",
+   "home": "civ.env.0008",
+   "ancestors": [
+    "civ.env.0001",
+    "civ.env.0008"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0012": {
+   "id": "civ.env.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Sludge Treatment & Disposal",
+   "aliases": [
+    "Sludge Digestion",
+    "Sludge Conditioning",
+    "Land Treatment"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Sludge digestion, dewatering and disposal of effluents.",
+   "home": "civ.env.0008",
+   "ancestors": [
+    "civ.env.0001",
+    "civ.env.0008"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0013": {
+   "id": "civ.env.0013",
+   "level": 2,
+   "kind": "area",
+   "label": "Solid Waste Management",
+   "aliases": [
+    "Municipal Solid Waste",
+    "Landfill",
+    "Composting",
+    "Incineration"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Generation, collection, processing and disposal of solid and hazardous wastes.",
+   "home": "civ.env.0001",
+   "ancestors": [
+    "civ.env.0001"
+   ],
+   "children": [
+    "civ.env.0014",
+    "civ.env.0015"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0014": {
+   "id": "civ.env.0014",
+   "level": 3,
+   "kind": "topic",
+   "label": "Municipal Solid Waste",
+   "aliases": [
+    "Landfill",
+    "Composting",
+    "Incineration",
+    "Collection Systems",
+    "Landfill Design",
+    "Energy Recovery"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Generation, collection, processing and disposal of municipal solid waste.",
+   "home": "civ.env.0013",
+   "ancestors": [
+    "civ.env.0001",
+    "civ.env.0013"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0015": {
+   "id": "civ.env.0015",
+   "level": 3,
+   "kind": "topic",
+   "label": "Hazardous & E-Waste",
+   "aliases": [
+    "Hazardous Waste",
+    "E-Waste",
+    "Biomedical Waste"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Characteristics and management of hazardous, e-waste and biomedical wastes.",
+   "home": "civ.env.0013",
+   "ancestors": [
+    "civ.env.0001",
+    "civ.env.0013"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0016": {
+   "id": "civ.env.0016",
+   "level": 2,
+   "kind": "area",
+   "label": "Air & Noise Pollution",
+   "aliases": [
+    "Air Pollution",
+    "Plume Behaviour",
+    "Noise Pollution",
+    "Air Quality Index",
+    "Air Quality Standards"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Sources, meteorology, control of air pollution and noise.",
+   "home": "civ.env.0001",
+   "ancestors": [
+    "civ.env.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.env.0017": {
+   "id": "civ.env.0017",
+   "level": 2,
+   "kind": "area",
+   "label": "Environmental Impact Assessment & Ecology",
+   "aliases": [
+    "EIA",
+    "Ecology",
+    "Biodiversity"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "EIA process and ecological concepts for engineers.",
+   "home": "civ.env.0001",
+   "ancestors": [
+    "civ.env.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.flu.0001": {
+   "id": "civ.flu.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Fluid Mechanics & Hydraulics",
+   "aliases": [
+    "Fluid Mechanics",
+    "Hydraulics",
+    "Hydraulic Machines"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Fluid properties, statics, kinematics, flow through pipes and channels and hydraulic machines.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "civ.flu.0002",
+    "civ.flu.0003",
+    "civ.flu.0004",
+    "civ.flu.0005",
+    "civ.flu.0006",
+    "civ.flu.0007",
+    "civ.flu.0008"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.flu.0002": {
+   "id": "civ.flu.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Fluid Properties & Statics",
+   "aliases": [
+    "Viscosity",
+    "Hydrostatic Pressure",
+    "Buoyancy",
+    "Forces on Immersed Bodies"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Properties of fluids, pressure measurement, forces on surfaces and buoyancy.",
+   "home": "civ.flu.0001",
+   "ancestors": [
+    "civ.flu.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.flu.0003": {
+   "id": "civ.flu.0003",
+   "level": 2,
+   "kind": "area",
+   "label": "Fluid Kinematics & Dynamics",
+   "aliases": [
+    "Bernoulli's Equation",
+    "Continuity Equation",
+    "Momentum Equation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Types of flow, continuity, energy and momentum equations.",
+   "home": "civ.flu.0001",
+   "ancestors": [
+    "civ.flu.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.flu.0004": {
+   "id": "civ.flu.0004",
+   "level": 2,
+   "kind": "area",
+   "label": "Flow Measurement",
+   "aliases": [
+    "Venturimeter",
+    "Orifice",
+    "Notches and Weirs",
+    "Pitot Tube",
+    "Sharp-Crested Weir"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Flow-measuring devices.",
+   "home": "civ.flu.0001",
+   "ancestors": [
+    "civ.flu.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.flu.0005": {
+   "id": "civ.flu.0005",
+   "level": 2,
+   "kind": "area",
+   "label": "Flow Through Pipes",
+   "aliases": [
+    "Darcy-Weisbach",
+    "Hazen-Williams",
+    "Pipe Networks",
+    "Water Hammer"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Head losses, pipes in series and parallel, networks and water hammer.",
+   "home": "civ.flu.0001",
+   "ancestors": [
+    "civ.flu.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.flu.0006": {
+   "id": "civ.flu.0006",
+   "level": 2,
+   "kind": "area",
+   "label": "Open Channel Flow",
+   "aliases": [
+    "Manning's Formula",
+    "Hydraulic Jump",
+    "Most Economical Section",
+    "Gradually Varied Flow",
+    "Water Surface Profiles",
+    "Specific Energy",
+    "Critical Flow"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Uniform and varied flow, specific energy and hydraulic jump.",
+   "home": "civ.flu.0001",
+   "ancestors": [
+    "civ.flu.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.flu.0007": {
+   "id": "civ.flu.0007",
+   "level": 2,
+   "kind": "area",
+   "label": "Boundary Layer & Dimensional Analysis",
+   "aliases": [
+    "Reynolds Number",
+    "Buckingham Pi",
+    "Model Analysis",
+    "Potential Flow",
+    "Lift and Drag",
+    "Laminar Flow",
+    "Turbulent Flow"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Laminar and turbulent flow, boundary layers, dimensional analysis and models.",
+   "home": "civ.flu.0001",
+   "ancestors": [
+    "civ.flu.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.flu.0008": {
+   "id": "civ.flu.0008",
+   "level": 2,
+   "kind": "area",
+   "label": "Hydraulic Machines",
+   "aliases": [
+    "Pumps",
+    "Turbines",
+    "Centrifugal Pump",
+    "Pelton Wheel"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Turbines, centrifugal and reciprocating pumps.",
+   "home": "civ.flu.0001",
+   "ancestors": [
+    "civ.flu.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0001": {
+   "id": "civ.gte.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Geotechnical Engineering",
+   "aliases": [
+    "Soil Mechanics",
+    "Foundation Engineering"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Soil properties, compaction, consolidation, shear strength, earth pressure and foundations.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "civ.gte.0002",
+    "civ.gte.0005",
+    "civ.gte.0006",
+    "civ.gte.0007",
+    "civ.gte.0008",
+    "civ.gte.0009",
+    "civ.gte.0013",
+    "civ.gte.0014"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0002": {
+   "id": "civ.gte.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Soil Properties & Classification",
+   "aliases": [
+    "Index Properties",
+    "Atterberg Limits"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Phase relations, index properties and classification of soils.",
+   "home": "civ.gte.0001",
+   "ancestors": [
+    "civ.gte.0001"
+   ],
+   "children": [
+    "civ.gte.0003",
+    "civ.gte.0004"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0003": {
+   "id": "civ.gte.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Phase Relationships",
+   "aliases": [
+    "Void Ratio",
+    "Porosity",
+    "Degree of Saturation",
+    "Specific Gravity"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Weight-volume relations of soil.",
+   "home": "civ.gte.0002",
+   "ancestors": [
+    "civ.gte.0001",
+    "civ.gte.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0004": {
+   "id": "civ.gte.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Index Properties & Classification",
+   "aliases": [
+    "Liquid Limit",
+    "Plastic Limit",
+    "IS Soil Classification"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Grain size, consistency limits and soil classification.",
+   "home": "civ.gte.0002",
+   "ancestors": [
+    "civ.gte.0001",
+    "civ.gte.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0005": {
+   "id": "civ.gte.0005",
+   "level": 2,
+   "kind": "area",
+   "label": "Soil Water & Permeability",
+   "aliases": [
+    "Permeability",
+    "Seepage",
+    "Effective Stress",
+    "Quicksand",
+    "Capillarity",
+    "Piping",
+    "Uplift Pressure",
+    "Flow Net"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Permeability, seepage, flow nets and effective stress.",
+   "home": "civ.gte.0001",
+   "ancestors": [
+    "civ.gte.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0006": {
+   "id": "civ.gte.0006",
+   "level": 2,
+   "kind": "area",
+   "label": "Compaction & Consolidation",
+   "aliases": [
+    "Proctor Test",
+    "Terzaghi's Consolidation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Compaction tests and theory of consolidation.",
+   "home": "civ.gte.0001",
+   "ancestors": [
+    "civ.gte.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0007": {
+   "id": "civ.gte.0007",
+   "level": 2,
+   "kind": "area",
+   "label": "Shear Strength of Soil",
+   "aliases": [
+    "Mohr-Coulomb",
+    "Direct Shear Test",
+    "Triaxial Test",
+    "Stress Path"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Shear strength parameters and their tests.",
+   "home": "civ.gte.0001",
+   "ancestors": [
+    "civ.gte.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0008": {
+   "id": "civ.gte.0008",
+   "level": 2,
+   "kind": "area",
+   "label": "Earth Pressure & Slope Stability",
+   "aliases": [
+    "Rankine's Theory",
+    "Coulomb's Theory",
+    "Slope Stability",
+    "Sheet Pile",
+    "Bishop's Method",
+    "Infinite Slope"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Lateral earth pressure and stability of slopes.",
+   "home": "civ.gte.0001",
+   "ancestors": [
+    "civ.gte.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0009": {
+   "id": "civ.gte.0009",
+   "level": 2,
+   "kind": "area",
+   "label": "Foundation Engineering",
+   "aliases": [
+    "Bearing Capacity",
+    "Settlement"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Bearing capacity, settlement, pile and well foundations, site investigation.",
+   "home": "civ.gte.0001",
+   "ancestors": [
+    "civ.gte.0001"
+   ],
+   "children": [
+    "civ.gte.0010",
+    "civ.gte.0011",
+    "civ.gte.0012",
+    "civ.gte.0015"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0010": {
+   "id": "civ.gte.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Bearing Capacity",
+   "aliases": [
+    "Terzaghi's Bearing Capacity",
+    "Plate Load Test"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Bearing capacity theories and field tests.",
+   "home": "civ.gte.0009",
+   "ancestors": [
+    "civ.gte.0001",
+    "civ.gte.0009"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0011": {
+   "id": "civ.gte.0011",
+   "level": 3,
+   "kind": "topic",
+   "label": "Pile & Deep Foundations",
+   "aliases": [
+    "Pile Capacity",
+    "Well Foundation",
+    "Group Action",
+    "Negative Skin Friction",
+    "Pile Load Test",
+    "Laterally Loaded Pile"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Piles, wells and deep foundations.",
+   "home": "civ.gte.0009",
+   "ancestors": [
+    "civ.gte.0001",
+    "civ.gte.0009"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0012": {
+   "id": "civ.gte.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Site Investigation",
+   "aliases": [
+    "Boring",
+    "SPT",
+    "Soil Exploration",
+    "Cone Penetration Test",
+    "Plate Load Test"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Methods of soil exploration and sampling.",
+   "home": "civ.gte.0009",
+   "ancestors": [
+    "civ.gte.0001",
+    "civ.gte.0009"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0013": {
+   "id": "civ.gte.0013",
+   "level": 2,
+   "kind": "area",
+   "label": "Rock Mechanics & Ground Improvement",
+   "aliases": [
+    "Rock Mechanics",
+    "Ground Improvement",
+    "Geosynthetics"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Engineering properties of rocks and ground-improvement techniques.",
+   "home": "civ.gte.0001",
+   "ancestors": [
+    "civ.gte.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0014": {
+   "id": "civ.gte.0014",
+   "level": 2,
+   "kind": "area",
+   "label": "Stress Distribution in Soils",
+   "aliases": [
+    "Boussinesq's Theory",
+    "Westergaard's Theory",
+    "Pressure Bulb",
+    "Newmark's Chart"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Vertical stress under point, line and area loads and pressure bulbs.",
+   "home": "civ.gte.0001",
+   "ancestors": [
+    "civ.gte.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.gte.0015": {
+   "id": "civ.gte.0015",
+   "level": 3,
+   "kind": "topic",
+   "label": "Shallow Foundations & Settlement",
+   "aliases": [
+    "Combined Footing",
+    "Raft Foundation",
+    "Contact Pressure",
+    "Settlement Analysis",
+    "Effect of Water Table"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Types of shallow foundations, contact pressure and settlement of footings in sands and clays.",
+   "home": "civ.gte.0009",
+   "ancestors": [
+    "civ.gte.0001",
+    "civ.gte.0009"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mat.0001": {
+   "id": "civ.mat.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Engineering Mathematics",
+   "aliases": [
+    "Engineering Maths",
+    "Technical Mathematics"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Engineering mathematics for technical papers: linear algebra, calculus, differential equations, probability and statistics, and numerical methods. Not used for aptitude or CSAT mathematics.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "civ.mat.0002",
+    "civ.mat.0003",
+    "civ.mat.0004",
+    "civ.mat.0005",
+    "civ.mat.0006",
+    "civ.mat.0007"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mat.0002": {
+   "id": "civ.mat.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Linear Algebra",
+   "aliases": [
+    "Matrix Algebra",
+    "Eigenvalues",
+    "Eigenvectors",
+    "Systems of Linear Equations"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Matrix algebra, systems of linear equations, eigenvalues and eigenvectors.",
+   "home": "civ.mat.0001",
+   "ancestors": [
+    "civ.mat.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mat.0003": {
+   "id": "civ.mat.0003",
+   "level": 2,
+   "kind": "area",
+   "label": "Calculus",
+   "aliases": [
+    "Limits and Continuity",
+    "Mean Value Theorems",
+    "Taylor Series",
+    "Partial Derivatives",
+    "Vector Calculus",
+    "Line Integral",
+    "Surface Integral"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Single and multivariable calculus, maxima and minima, integrals and vector calculus.",
+   "home": "civ.mat.0001",
+   "ancestors": [
+    "civ.mat.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mat.0004": {
+   "id": "civ.mat.0004",
+   "level": 2,
+   "kind": "area",
+   "label": "Ordinary Differential Equations",
+   "aliases": [
+    "ODE",
+    "Euler-Cauchy Equation",
+    "Initial Value Problem",
+    "Boundary Value Problem"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "First-order and higher-order linear ODEs and initial and boundary value problems.",
+   "home": "civ.mat.0001",
+   "ancestors": [
+    "civ.mat.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mat.0005": {
+   "id": "civ.mat.0005",
+   "level": 2,
+   "kind": "area",
+   "label": "Partial Differential Equations",
+   "aliases": [
+    "PDE",
+    "Fourier Series",
+    "Separation of Variables",
+    "Diffusion Equation",
+    "Wave Equation",
+    "Laplace Equation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Fourier series and solutions of diffusion, wave and Laplace equations.",
+   "home": "civ.mat.0001",
+   "ancestors": [
+    "civ.mat.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mat.0006": {
+   "id": "civ.mat.0006",
+   "level": 2,
+   "kind": "area",
+   "label": "Probability & Statistics for Engineers",
+   "aliases": [
+    "Probability Distributions",
+    "Random Variables",
+    "Poisson Distribution",
+    "Normal Distribution",
+    "Linear Regression"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Probability axioms, conditional probability, random variables, distributions and regression.",
+   "home": "civ.mat.0001",
+   "ancestors": [
+    "civ.mat.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mat.0007": {
+   "id": "civ.mat.0007",
+   "level": 2,
+   "kind": "area",
+   "label": "Numerical Methods",
+   "aliases": [
+    "Newton-Raphson",
+    "Lagrange Interpolation",
+    "Simpson's Rule",
+    "Trapezoidal Rule",
+    "Runge-Kutta"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Error analysis, roots of equations, interpolation, numerical differentiation and integration, and numerical solution of ODEs.",
+   "home": "civ.mat.0001",
+   "ancestors": [
+    "civ.mat.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0001": {
+   "id": "civ.mec.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Engineering Mechanics & Strength of Materials",
+   "aliases": [
+    "Mechanics",
+    "SOM",
+    "Strength of Materials"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Statics and dynamics, stresses and strains, bending and shear, torsion, columns and energy methods.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "civ.mec.0002",
+    "civ.mec.0006",
+    "civ.mec.0012",
+    "civ.mec.0016",
+    "civ.mec.0017"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0002": {
+   "id": "civ.mec.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Engineering Mechanics",
+   "aliases": [
+    "Applied Mechanics"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Forces, equilibrium, friction and dynamics of rigid bodies.",
+   "home": "civ.mec.0001",
+   "ancestors": [
+    "civ.mec.0001"
+   ],
+   "children": [
+    "civ.mec.0003",
+    "civ.mec.0004",
+    "civ.mec.0005"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0003": {
+   "id": "civ.mec.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Forces, Moments & Equilibrium",
+   "aliases": [
+    "Free Body Diagram",
+    "Lami's Theorem",
+    "Resultant"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Resultants, moments, couples and equilibrium conditions.",
+   "home": "civ.mec.0002",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0004": {
+   "id": "civ.mec.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Centroid & Moment of Inertia",
+   "aliases": [
+    "Second Moment of Area",
+    "Radius of Gyration"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Centroids, area moments of inertia and parallel-axis theorem.",
+   "home": "civ.mec.0002",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0005": {
+   "id": "civ.mec.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Friction & Dynamics",
+   "aliases": [
+    "Kinematics",
+    "Kinetics",
+    "Work-Energy"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Friction, motion of particles and rigid bodies, impulse and momentum.",
+   "home": "civ.mec.0002",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0006": {
+   "id": "civ.mec.0006",
+   "level": 2,
+   "kind": "area",
+   "label": "Simple Stresses & Strains",
+   "aliases": [
+    "Stress and Strain"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Axial stress, elastic constants and deformation of bars.",
+   "home": "civ.mec.0001",
+   "ancestors": [
+    "civ.mec.0001"
+   ],
+   "children": [
+    "civ.mec.0007",
+    "civ.mec.0008",
+    "civ.mec.0009",
+    "civ.mec.0010",
+    "civ.mec.0011"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0007": {
+   "id": "civ.mec.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Stress, Strain & Hooke's Law",
+   "aliases": [
+    "Young's Modulus",
+    "Stress-Strain Curve"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Normal and shear stress and strain, stress-strain behaviour of materials.",
+   "home": "civ.mec.0006",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0008": {
+   "id": "civ.mec.0008",
+   "level": 3,
+   "kind": "topic",
+   "label": "Elastic Constants",
+   "aliases": [
+    "Poisson's Ratio",
+    "Bulk Modulus",
+    "Modulus of Rigidity"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Relations between E, G, K and Poisson's ratio.",
+   "home": "civ.mec.0006",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0009": {
+   "id": "civ.mec.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Bars of Varying Section & Thermal Stresses",
+   "aliases": [
+    "Tapered Bars",
+    "Composite Bars",
+    "Temperature Stress"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Elongation of tapering and composite bars and thermal stresses.",
+   "home": "civ.mec.0006",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0010": {
+   "id": "civ.mec.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Compound Stresses & Mohr's Circle",
+   "aliases": [
+    "Principal Stresses",
+    "Principal Planes",
+    "Combined Stresses"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Stresses on inclined planes, principal stresses and Mohr's circle.",
+   "home": "civ.mec.0006",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0011": {
+   "id": "civ.mec.0011",
+   "level": 3,
+   "kind": "topic",
+   "label": "Strain Energy",
+   "aliases": [
+    "Resilience",
+    "Impact Loading"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Strain energy, resilience and stresses due to sudden and impact loads.",
+   "home": "civ.mec.0006",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0012": {
+   "id": "civ.mec.0012",
+   "level": 2,
+   "kind": "area",
+   "label": "Shear Force & Bending Moment",
+   "aliases": [
+    "SFD",
+    "BMD"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Shear force and bending moment in determinate beams.",
+   "home": "civ.mec.0001",
+   "ancestors": [
+    "civ.mec.0001"
+   ],
+   "children": [
+    "civ.mec.0013",
+    "civ.mec.0014",
+    "civ.mec.0015"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0013": {
+   "id": "civ.mec.0013",
+   "level": 3,
+   "kind": "topic",
+   "label": "SFD & BMD of Beams",
+   "aliases": [
+    "Point of Contraflexure",
+    "Cantilever",
+    "Simply Supported Beam"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Diagrams for cantilevers and simply supported and overhanging beams.",
+   "home": "civ.mec.0012",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0012"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0014": {
+   "id": "civ.mec.0014",
+   "level": 3,
+   "kind": "topic",
+   "label": "Bending Stresses",
+   "aliases": [
+    "Flexure Formula",
+    "Section Modulus"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Theory of simple bending and section modulus.",
+   "home": "civ.mec.0012",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0012"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0015": {
+   "id": "civ.mec.0015",
+   "level": 3,
+   "kind": "topic",
+   "label": "Shear Stresses in Beams",
+   "aliases": [
+    "Shear Stress Distribution",
+    "Shear Centre"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Shear stress distribution in rectangular, circular and I sections.",
+   "home": "civ.mec.0012",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0012"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0016": {
+   "id": "civ.mec.0016",
+   "level": 2,
+   "kind": "area",
+   "label": "Deflection of Beams",
+   "aliases": [
+    "Slope and Deflection",
+    "Double Integration",
+    "Macaulay's Method",
+    "Moment Area Method",
+    "Conjugate Beam"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Slope and deflection of determinate beams by double integration, Macaulay's, moment-area and conjugate-beam methods.",
+   "home": "civ.mec.0001",
+   "ancestors": [
+    "civ.mec.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0017": {
+   "id": "civ.mec.0017",
+   "level": 2,
+   "kind": "area",
+   "label": "Torsion, Columns & Cylinders",
+   "aliases": [
+    "Torsion of Shafts",
+    "Euler's Formula"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Torsion of shafts, buckling of columns, cylinders and springs.",
+   "home": "civ.mec.0001",
+   "ancestors": [
+    "civ.mec.0001"
+   ],
+   "children": [
+    "civ.mec.0018",
+    "civ.mec.0019",
+    "civ.mec.0020",
+    "civ.mec.0021"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0018": {
+   "id": "civ.mec.0018",
+   "level": 3,
+   "kind": "topic",
+   "label": "Torsion of Shafts",
+   "aliases": [
+    "Polar Moment of Inertia",
+    "Power Transmission"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Shear stress and angle of twist in solid and hollow shafts.",
+   "home": "civ.mec.0017",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0019": {
+   "id": "civ.mec.0019",
+   "level": 3,
+   "kind": "topic",
+   "label": "Columns & Struts",
+   "aliases": [
+    "Euler's Buckling Load",
+    "Rankine's Formula",
+    "Effective Length",
+    "Slenderness Ratio"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Buckling of long columns, end conditions and short columns with eccentric load.",
+   "home": "civ.mec.0017",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0020": {
+   "id": "civ.mec.0020",
+   "level": 3,
+   "kind": "topic",
+   "label": "Thin & Thick Cylinders",
+   "aliases": [
+    "Hoop Stress",
+    "Lame's Theorem"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Stresses in pressure vessels.",
+   "home": "civ.mec.0017",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.mec.0021": {
+   "id": "civ.mec.0021",
+   "level": 3,
+   "kind": "topic",
+   "label": "Springs",
+   "aliases": [
+    "Closely Coiled Helical Spring"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Deflection and stiffness of springs.",
+   "home": "civ.mec.0017",
+   "ancestors": [
+    "civ.mec.0001",
+    "civ.mec.0017"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.rcc.0001": {
+   "id": "civ.rcc.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Concrete Structures",
+   "aliases": [
+    "RCC Design",
+    "Reinforced Concrete",
+    "Prestressed Concrete"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Concrete technology and limit-state design of reinforced and prestressed concrete members.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "civ.rcc.0002",
+    "civ.rcc.0007",
+    "civ.rcc.0008",
+    "civ.rcc.0014"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.rcc.0002": {
+   "id": "civ.rcc.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Concrete Technology",
+   "aliases": [
+    "Concrete",
+    "Concrete Mix Design"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Ingredients, properties and testing of concrete.",
+   "home": "civ.rcc.0001",
+   "ancestors": [
+    "civ.rcc.0001"
+   ],
+   "children": [
+    "civ.rcc.0003",
+    "civ.rcc.0004",
+    "civ.rcc.0005",
+    "civ.rcc.0006"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.rcc.0003": {
+   "id": "civ.rcc.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Cement & Aggregates for Concrete",
+   "aliases": [
+    "OPC",
+    "PPC",
+    "Fineness Modulus",
+    "Hydration of Cement",
+    "Mineral Admixtures"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Types of cement, aggregates and their tests.",
+   "home": "civ.rcc.0002",
+   "ancestors": [
+    "civ.rcc.0001",
+    "civ.rcc.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.rcc.0004": {
+   "id": "civ.rcc.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Properties of Fresh & Hardened Concrete",
+   "aliases": [
+    "Workability",
+    "Slump Test",
+    "Water-Cement Ratio",
+    "Curing",
+    "Creep",
+    "Shrinkage"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Workability, strength, durability and curing.",
+   "home": "civ.rcc.0002",
+   "ancestors": [
+    "civ.rcc.0001",
+    "civ.rcc.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.rcc.0005": {
+   "id": "civ.rcc.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Concrete Mix Design",
+   "aliases": [
+    "IS 10262",
+    "Nominal Mix",
+    "Design Mix"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Mix proportioning methods.",
+   "home": "civ.rcc.0002",
+   "ancestors": [
+    "civ.rcc.0001",
+    "civ.rcc.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.rcc.0006": {
+   "id": "civ.rcc.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "Admixtures & Special Concretes",
+   "aliases": [
+    "Plasticizers",
+    "Ready Mix Concrete",
+    "Self-Compacting Concrete"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Chemical admixtures and special concretes.",
+   "home": "civ.rcc.0002",
+   "ancestors": [
+    "civ.rcc.0001",
+    "civ.rcc.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.rcc.0007": {
+   "id": "civ.rcc.0007",
+   "level": 2,
+   "kind": "area",
+   "label": "Design Philosophies",
+   "aliases": [
+    "Working Stress Method",
+    "Limit State Method",
+    "IS 456"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Working stress and limit state design under IS 456.",
+   "home": "civ.rcc.0001",
+   "ancestors": [
+    "civ.rcc.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.rcc.0008": {
+   "id": "civ.rcc.0008",
+   "level": 2,
+   "kind": "area",
+   "label": "Design of RCC Members",
+   "aliases": [
+    "Reinforced Concrete Design"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Limit state design of beams, slabs, columns and footings.",
+   "home": "civ.rcc.0001",
+   "ancestors": [
+    "civ.rcc.0001"
+   ],
+   "children": [
+    "civ.rcc.0009",
+    "civ.rcc.0010",
+    "civ.rcc.0011",
+    "civ.rcc.0012",
+    "civ.rcc.0013"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.rcc.0009": {
+   "id": "civ.rcc.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Beams",
+   "aliases": [
+    "Singly Reinforced Beam",
+    "Doubly Reinforced Beam",
+    "T-Beam",
+    "Bond",
+    "Development Length"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Flexure, shear, bond and development length of beams.",
+   "home": "civ.rcc.0008",
+   "ancestors": [
+    "civ.rcc.0001",
+    "civ.rcc.0008"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.rcc.0010": {
+   "id": "civ.rcc.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Slabs",
+   "aliases": [
+    "One-Way Slab",
+    "Two-Way Slab",
+    "Flat Slab"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Design of one-way, two-way and flat slabs.",
+   "home": "civ.rcc.0008",
+   "ancestors": [
+    "civ.rcc.0001",
+    "civ.rcc.0008"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.rcc.0011": {
+   "id": "civ.rcc.0011",
+   "level": 3,
+   "kind": "topic",
+   "label": "Columns",
+   "aliases": [
+    "Axially Loaded Column",
+    "Short Column",
+    "Long Column"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Design of short and slender columns.",
+   "home": "civ.rcc.0008",
+   "ancestors": [
+    "civ.rcc.0001",
+    "civ.rcc.0008"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.rcc.0012": {
+   "id": "civ.rcc.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Footings & Retaining Walls",
+   "aliases": [
+    "Isolated Footing",
+    "Combined Footing",
+    "Retaining Wall"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Design of footings, retaining walls and staircases.",
+   "home": "civ.rcc.0008",
+   "ancestors": [
+    "civ.rcc.0001",
+    "civ.rcc.0008"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.rcc.0013": {
+   "id": "civ.rcc.0013",
+   "level": 3,
+   "kind": "topic",
+   "label": "Water Tanks",
+   "aliases": [
+    "Circular Tank",
+    "Overhead Tank",
+    "IS 3370"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Design of water-retaining structures.",
+   "home": "civ.rcc.0008",
+   "ancestors": [
+    "civ.rcc.0001",
+    "civ.rcc.0008"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.rcc.0014": {
+   "id": "civ.rcc.0014",
+   "level": 2,
+   "kind": "area",
+   "label": "Prestressed Concrete",
+   "aliases": [
+    "Pre-tensioning",
+    "Post-tensioning",
+    "Loss of Prestress"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Principles, methods and losses of prestress.",
+   "home": "civ.rcc.0001",
+   "ancestors": [
+    "civ.rcc.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.stl.0001": {
+   "id": "civ.stl.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Steel Structures",
+   "aliases": [
+    "Steel Design",
+    "IS 800"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Design of steel connections, tension and compression members, beams and plate girders.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "civ.stl.0002",
+    "civ.stl.0003",
+    "civ.stl.0004",
+    "civ.stl.0005",
+    "civ.stl.0006"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.stl.0002": {
+   "id": "civ.stl.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Connections",
+   "aliases": [
+    "Bolted Connection",
+    "Welded Connection",
+    "Riveted Joint",
+    "Eccentric Connection",
+    "Beam-Column Connection"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Design of bolted, riveted and welded joints.",
+   "home": "civ.stl.0001",
+   "ancestors": [
+    "civ.stl.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.stl.0003": {
+   "id": "civ.stl.0003",
+   "level": 2,
+   "kind": "area",
+   "label": "Tension & Compression Members",
+   "aliases": [
+    "Tension Member",
+    "Strut",
+    "Built-up Column",
+    "Beam-Column"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Design of tension members, struts, columns, lacing and battening.",
+   "home": "civ.stl.0001",
+   "ancestors": [
+    "civ.stl.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.stl.0004": {
+   "id": "civ.stl.0004",
+   "level": 2,
+   "kind": "area",
+   "label": "Beams & Plate Girders",
+   "aliases": [
+    "Laterally Supported Beam",
+    "Plate Girder",
+    "Gantry Girder"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Design of beams, plate girders and gantry girders.",
+   "home": "civ.stl.0001",
+   "ancestors": [
+    "civ.stl.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.stl.0005": {
+   "id": "civ.stl.0005",
+   "level": 2,
+   "kind": "area",
+   "label": "Column Bases & Roof Trusses",
+   "aliases": [
+    "Slab Base",
+    "Gusseted Base",
+    "Roof Truss"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Column bases and design of industrial roof trusses.",
+   "home": "civ.stl.0001",
+   "ancestors": [
+    "civ.stl.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.stl.0006": {
+   "id": "civ.stl.0006",
+   "level": 2,
+   "kind": "area",
+   "label": "Plastic Design of Steel",
+   "aliases": [
+    "Plastic Moment",
+    "Collapse Load",
+    "Portal Frame"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Plastic analysis and design of steel structures.",
+   "home": "civ.stl.0001",
+   "ancestors": [
+    "civ.stl.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.str.0001": {
+   "id": "civ.str.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Structural Analysis",
+   "aliases": [
+    "Theory of Structures",
+    "Structural Mechanics"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Analysis of determinate and indeterminate structures, trusses, arches, influence lines and matrix methods.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "civ.str.0002",
+    "civ.str.0006",
+    "civ.str.0011",
+    "civ.str.0012"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.str.0002": {
+   "id": "civ.str.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Determinate Structures",
+   "aliases": [
+    "Statically Determinate"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Static and kinematic indeterminacy and analysis of determinate structures.",
+   "home": "civ.str.0001",
+   "ancestors": [
+    "civ.str.0001"
+   ],
+   "children": [
+    "civ.str.0003",
+    "civ.str.0004",
+    "civ.str.0005"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.str.0003": {
+   "id": "civ.str.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Degree of Indeterminacy",
+   "aliases": [
+    "Static Indeterminacy",
+    "Kinematic Indeterminacy"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Determining static and kinematic indeterminacy.",
+   "home": "civ.str.0002",
+   "ancestors": [
+    "civ.str.0001",
+    "civ.str.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.str.0004": {
+   "id": "civ.str.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Analysis of Trusses",
+   "aliases": [
+    "Method of Joints",
+    "Method of Sections"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Forces in members of plane trusses.",
+   "home": "civ.str.0002",
+   "ancestors": [
+    "civ.str.0001",
+    "civ.str.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.str.0005": {
+   "id": "civ.str.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Arches & Cables",
+   "aliases": [
+    "Three-Hinged Arch",
+    "Suspension Cables",
+    "Determinate Arches"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Analysis of arches and cables.",
+   "home": "civ.str.0002",
+   "ancestors": [
+    "civ.str.0001",
+    "civ.str.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.str.0006": {
+   "id": "civ.str.0006",
+   "level": 2,
+   "kind": "area",
+   "label": "Indeterminate Structures",
+   "aliases": [
+    "Statically Indeterminate"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Force and displacement methods for indeterminate beams and frames.",
+   "home": "civ.str.0001",
+   "ancestors": [
+    "civ.str.0001"
+   ],
+   "children": [
+    "civ.str.0007",
+    "civ.str.0008",
+    "civ.str.0009",
+    "civ.str.0010"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.str.0007": {
+   "id": "civ.str.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Force Methods",
+   "aliases": [
+    "Consistent Deformation",
+    "Castigliano's Theorem",
+    "Three-Moment Theorem"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Flexibility-based methods of analysis.",
+   "home": "civ.str.0006",
+   "ancestors": [
+    "civ.str.0001",
+    "civ.str.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.str.0008": {
+   "id": "civ.str.0008",
+   "level": 3,
+   "kind": "topic",
+   "label": "Displacement Methods",
+   "aliases": [
+    "Slope Deflection",
+    "Moment Distribution",
+    "Kani's Method"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Stiffness-based methods of analysis.",
+   "home": "civ.str.0006",
+   "ancestors": [
+    "civ.str.0001",
+    "civ.str.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.str.0009": {
+   "id": "civ.str.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Matrix Methods",
+   "aliases": [
+    "Stiffness Matrix",
+    "Flexibility Matrix"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Matrix stiffness and flexibility methods.",
+   "home": "civ.str.0006",
+   "ancestors": [
+    "civ.str.0001",
+    "civ.str.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.str.0010": {
+   "id": "civ.str.0010",
+   "level": 3,
+   "kind": "topic",
+   "label": "Energy Theorems",
+   "aliases": [
+    "Maxwell's Reciprocal Theorem",
+    "Betti's Law",
+    "Unit Load Method",
+    "Principle of Virtual Work",
+    "Principle of Superposition"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Energy principles for deflection and redundant analysis.",
+   "home": "civ.str.0006",
+   "ancestors": [
+    "civ.str.0001",
+    "civ.str.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.str.0011": {
+   "id": "civ.str.0011",
+   "level": 2,
+   "kind": "area",
+   "label": "Influence Lines & Moving Loads",
+   "aliases": [
+    "ILD",
+    "Muller-Breslau Principle"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Influence lines for beams and trusses under rolling loads.",
+   "home": "civ.str.0001",
+   "ancestors": [
+    "civ.str.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.str.0012": {
+   "id": "civ.str.0012",
+   "level": 2,
+   "kind": "area",
+   "label": "Plastic Analysis & Structural Dynamics",
+   "aliases": [
+    "Plastic Hinge",
+    "Shape Factor",
+    "Vibrations"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Plastic analysis of beams and frames and basics of structural dynamics.",
+   "home": "civ.str.0001",
+   "ancestors": [
+    "civ.str.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.sur.0001": {
+   "id": "civ.sur.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Surveying",
+   "aliases": [
+    "Land Surveying",
+    "Geomatics"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Chain, compass, levelling, theodolite, tacheometric, curve, photogrammetric and modern surveying.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "civ.sur.0002",
+    "civ.sur.0003",
+    "civ.sur.0004",
+    "civ.sur.0005",
+    "civ.sur.0006",
+    "civ.sur.0007",
+    "civ.sur.0008",
+    "civ.sur.0009",
+    "civ.sur.0010",
+    "civ.sur.0011"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.sur.0002": {
+   "id": "civ.sur.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Fundamentals & Linear Measurement",
+   "aliases": [
+    "Chain Surveying",
+    "Ranging",
+    "Principles of Surveying",
+    "Cadastral Survey",
+    "Topographic Survey"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Principles, classification and chain and tape surveying.",
+   "home": "civ.sur.0001",
+   "ancestors": [
+    "civ.sur.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.sur.0003": {
+   "id": "civ.sur.0003",
+   "level": 2,
+   "kind": "area",
+   "label": "Compass Surveying",
+   "aliases": [
+    "Bearing",
+    "Whole Circle Bearing",
+    "Reduced Bearing",
+    "Magnetic Declination",
+    "Local Attraction"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Bearings, declination and compass traversing.",
+   "home": "civ.sur.0001",
+   "ancestors": [
+    "civ.sur.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.sur.0004": {
+   "id": "civ.sur.0004",
+   "level": 2,
+   "kind": "area",
+   "label": "Levelling & Contouring",
+   "aliases": [
+    "Levelling",
+    "Reduced Level",
+    "Contours",
+    "Contour Interval"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Levelling methods, reduction of levels, contours and their characteristics.",
+   "home": "civ.sur.0001",
+   "ancestors": [
+    "civ.sur.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.sur.0005": {
+   "id": "civ.sur.0005",
+   "level": 2,
+   "kind": "area",
+   "label": "Theodolite & Traversing",
+   "aliases": [
+    "Theodolite",
+    "Traverse",
+    "Latitude and Departure",
+    "Triangulation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Theodolite operations, traversing and its adjustment.",
+   "home": "civ.sur.0001",
+   "ancestors": [
+    "civ.sur.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.sur.0006": {
+   "id": "civ.sur.0006",
+   "level": 2,
+   "kind": "area",
+   "label": "Tacheometry & Trigonometric Levelling",
+   "aliases": [
+    "Tacheometry",
+    "Stadia"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Tacheometric surveying and trigonometric levelling.",
+   "home": "civ.sur.0001",
+   "ancestors": [
+    "civ.sur.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.sur.0007": {
+   "id": "civ.sur.0007",
+   "level": 2,
+   "kind": "area",
+   "label": "Curves",
+   "aliases": [
+    "Simple Curve",
+    "Transition Curve",
+    "Vertical Curve"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Setting out of horizontal and vertical curves.",
+   "home": "civ.sur.0001",
+   "ancestors": [
+    "civ.sur.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.sur.0008": {
+   "id": "civ.sur.0008",
+   "level": 2,
+   "kind": "area",
+   "label": "Plane Table & Area-Volume Computation",
+   "aliases": [
+    "Plane Table Surveying",
+    "Simpson's Rule",
+    "Trapezoidal Rule"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Plane tabling and computation of areas and volumes.",
+   "home": "civ.sur.0001",
+   "ancestors": [
+    "civ.sur.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.sur.0009": {
+   "id": "civ.sur.0009",
+   "level": 2,
+   "kind": "area",
+   "label": "Photogrammetry, Remote Sensing & GIS",
+   "aliases": [
+    "Aerial Photogrammetry",
+    "Scale of Photograph",
+    "GPS",
+    "Total Station",
+    "Parallax",
+    "Space Resection",
+    "Camera Calibration",
+    "Flying Height",
+    "Digital Photogrammetry"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Photogrammetry, remote sensing, GIS, GPS and electronic surveying instruments.",
+   "home": "civ.sur.0001",
+   "ancestors": [
+    "civ.sur.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.sur.0010": {
+   "id": "civ.sur.0010",
+   "level": 2,
+   "kind": "area",
+   "label": "Field Astronomy & Geodesy",
+   "aliases": [
+    "Celestial Sphere",
+    "Obliquity of Ecliptic",
+    "Triangulation",
+    "Geodetic Surveying"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Astronomical terms, triangulation and geodetic surveying.",
+   "home": "civ.sur.0001",
+   "ancestors": [
+    "civ.sur.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.sur.0011": {
+   "id": "civ.sur.0011",
+   "level": 2,
+   "kind": "area",
+   "label": "Survey Errors, Maps & Projections",
+   "aliases": [
+    "Errors and Adjustment",
+    "Map Projection",
+    "Coordinate System",
+    "Cartography",
+    "GNSS Surveying"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Errors in surveying and their adjustment, maps, scales, coordinate systems and map projections.",
+   "home": "civ.sur.0001",
+   "ancestors": [
+    "civ.sur.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.trn.0001": {
+   "id": "civ.trn.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Transportation Engineering",
+   "aliases": [
+    "Highway Engineering",
+    "Railway Engineering",
+    "Traffic Engineering"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Highway planning and design, pavements, traffic, railways, airports, bridges and tunnels.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "civ.trn.0002",
+    "civ.trn.0007",
+    "civ.trn.0008",
+    "civ.trn.0009",
+    "civ.trn.0010",
+    "civ.trn.0011"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.trn.0002": {
+   "id": "civ.trn.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Highway Engineering",
+   "aliases": [
+    "Roads"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Highway planning, geometric design and materials.",
+   "home": "civ.trn.0001",
+   "ancestors": [
+    "civ.trn.0001"
+   ],
+   "children": [
+    "civ.trn.0003",
+    "civ.trn.0004",
+    "civ.trn.0005",
+    "civ.trn.0006"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.trn.0003": {
+   "id": "civ.trn.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Highway Planning & Alignment",
+   "aliases": [
+    "IRC",
+    "Road Classification",
+    "Nagpur Plan"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Development plans, classification and alignment of roads.",
+   "home": "civ.trn.0002",
+   "ancestors": [
+    "civ.trn.0001",
+    "civ.trn.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.trn.0004": {
+   "id": "civ.trn.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Geometric Design",
+   "aliases": [
+    "Super-elevation",
+    "Sight Distance",
+    "Camber",
+    "Horizontal Curves"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Cross-section elements, sight distance, curves and gradients.",
+   "home": "civ.trn.0002",
+   "ancestors": [
+    "civ.trn.0001",
+    "civ.trn.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.trn.0005": {
+   "id": "civ.trn.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Highway Materials & Pavement Design",
+   "aliases": [
+    "Flexible Pavement",
+    "Rigid Pavement",
+    "CBR",
+    "Bitumen",
+    "IRC Pavement Design",
+    "Bituminous Mix"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Pavement materials, tests and design.",
+   "home": "civ.trn.0002",
+   "ancestors": [
+    "civ.trn.0001",
+    "civ.trn.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.trn.0006": {
+   "id": "civ.trn.0006",
+   "level": 3,
+   "kind": "topic",
+   "label": "Highway Construction & Maintenance",
+   "aliases": [
+    "WBM",
+    "Bituminous Construction",
+    "Road Drainage"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Construction and maintenance of roads.",
+   "home": "civ.trn.0002",
+   "ancestors": [
+    "civ.trn.0001",
+    "civ.trn.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.trn.0007": {
+   "id": "civ.trn.0007",
+   "level": 2,
+   "kind": "area",
+   "label": "Traffic Engineering",
+   "aliases": [
+    "Traffic Studies",
+    "Traffic Signals",
+    "Intersections",
+    "Webster's Method",
+    "Highway Capacity",
+    "Level of Service",
+    "Peak Hour Factor"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Traffic characteristics, studies, control and road safety.",
+   "home": "civ.trn.0001",
+   "ancestors": [
+    "civ.trn.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.trn.0008": {
+   "id": "civ.trn.0008",
+   "level": 2,
+   "kind": "area",
+   "label": "Railway Engineering",
+   "aliases": [
+    "Railways",
+    "Permanent Way",
+    "Gauge",
+    "Cant",
+    "Railway Speed"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Track components, geometric design, points and crossings and stations.",
+   "home": "civ.trn.0001",
+   "ancestors": [
+    "civ.trn.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.trn.0009": {
+   "id": "civ.trn.0009",
+   "level": 2,
+   "kind": "area",
+   "label": "Airport, Docks & Harbour Engineering",
+   "aliases": [
+    "Runway",
+    "Taxiway",
+    "Harbour",
+    "Runway Length Corrections",
+    "Exit Taxiway"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Airport planning, runway design, docks and harbours.",
+   "home": "civ.trn.0001",
+   "ancestors": [
+    "civ.trn.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.trn.0010": {
+   "id": "civ.trn.0010",
+   "level": 2,
+   "kind": "area",
+   "label": "Bridges & Tunnels",
+   "aliases": [
+    "Bridge Engineering",
+    "Tunnelling"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Types and components of bridges and methods of tunnelling.",
+   "home": "civ.trn.0001",
+   "ancestors": [
+    "civ.trn.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.trn.0011": {
+   "id": "civ.trn.0011",
+   "level": 2,
+   "kind": "area",
+   "label": "Transportation Planning",
+   "aliases": [
+    "Four-Step Travel Demand Model",
+    "Trip Generation",
+    "Trip Distribution",
+    "Mode Choice",
+    "Traffic Assignment"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Travel demand modelling and its applications.",
+   "home": "civ.trn.0001",
+   "ancestors": [
+    "civ.trn.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0001": {
+   "id": "civ.wre.0001",
+   "level": 1,
+   "kind": "subject",
+   "label": "Water Resources Engineering",
+   "aliases": [
+    "Hydrology",
+    "Irrigation Engineering",
+    "Groundwater"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Hydrology, groundwater, irrigation, canals, dams and hydraulic structures.",
+   "home": null,
+   "ancestors": [],
+   "children": [
+    "civ.wre.0002",
+    "civ.wre.0006",
+    "civ.wre.0010",
+    "civ.wre.0014",
+    "civ.wre.0015"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0002": {
+   "id": "civ.wre.0002",
+   "level": 2,
+   "kind": "area",
+   "label": "Hydrology",
+   "aliases": [
+    "Engineering Hydrology"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Hydrological cycle, precipitation, runoff and floods.",
+   "home": "civ.wre.0001",
+   "ancestors": [
+    "civ.wre.0001"
+   ],
+   "children": [
+    "civ.wre.0003",
+    "civ.wre.0004",
+    "civ.wre.0005"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0003": {
+   "id": "civ.wre.0003",
+   "level": 3,
+   "kind": "topic",
+   "label": "Hydrological Cycle & Precipitation",
+   "aliases": [
+    "Rain Gauge",
+    "Evaporation",
+    "Infiltration",
+    "Evapotranspiration",
+    "Watershed"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Water cycle, measurement of rainfall and abstractions.",
+   "home": "civ.wre.0002",
+   "ancestors": [
+    "civ.wre.0001",
+    "civ.wre.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0004": {
+   "id": "civ.wre.0004",
+   "level": 3,
+   "kind": "topic",
+   "label": "Runoff & Hydrographs",
+   "aliases": [
+    "Unit Hydrograph",
+    "Rational Formula",
+    "Streamflow Measurement",
+    "Surface Runoff Models"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Runoff estimation and hydrograph analysis.",
+   "home": "civ.wre.0002",
+   "ancestors": [
+    "civ.wre.0001",
+    "civ.wre.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0005": {
+   "id": "civ.wre.0005",
+   "level": 3,
+   "kind": "topic",
+   "label": "Floods & Reservoirs",
+   "aliases": [
+    "Flood Routing",
+    "Reservoir Capacity",
+    "Sedimentation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Flood estimation, routing and reservoir planning.",
+   "home": "civ.wre.0002",
+   "ancestors": [
+    "civ.wre.0001",
+    "civ.wre.0002"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0006": {
+   "id": "civ.wre.0006",
+   "level": 2,
+   "kind": "area",
+   "label": "Groundwater Hydrology",
+   "aliases": [
+    "Aquifer",
+    "Specific Yield",
+    "Wells"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Aquifers, well hydraulics and groundwater development.",
+   "home": "civ.wre.0001",
+   "ancestors": [
+    "civ.wre.0001"
+   ],
+   "children": [
+    "civ.wre.0007",
+    "civ.wre.0008",
+    "civ.wre.0009"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0007": {
+   "id": "civ.wre.0007",
+   "level": 3,
+   "kind": "topic",
+   "label": "Aquifers & Their Properties",
+   "aliases": [
+    "Confined Aquifer",
+    "Unconfined Aquifer",
+    "Aquiclude",
+    "Porosity"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Types of aquifers, specific yield, storativity and permeability.",
+   "home": "civ.wre.0006",
+   "ancestors": [
+    "civ.wre.0001",
+    "civ.wre.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0008": {
+   "id": "civ.wre.0008",
+   "level": 3,
+   "kind": "topic",
+   "label": "Well Hydraulics",
+   "aliases": [
+    "Dupuit's Equation",
+    "Thiem's Equation",
+    "Drawdown",
+    "Cone of Depression"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Steady flow to wells and pumping tests.",
+   "home": "civ.wre.0006",
+   "ancestors": [
+    "civ.wre.0001",
+    "civ.wre.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0009": {
+   "id": "civ.wre.0009",
+   "level": 3,
+   "kind": "topic",
+   "label": "Tube Wells & Open Wells",
+   "aliases": [
+    "Strainer Tube Well",
+    "Cavity Well",
+    "Recharge"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Construction of wells and groundwater recharge.",
+   "home": "civ.wre.0006",
+   "ancestors": [
+    "civ.wre.0001",
+    "civ.wre.0006"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0010": {
+   "id": "civ.wre.0010",
+   "level": 2,
+   "kind": "area",
+   "label": "Irrigation Engineering",
+   "aliases": [
+    "Irrigation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Water requirement of crops and methods of irrigation.",
+   "home": "civ.wre.0001",
+   "ancestors": [
+    "civ.wre.0001"
+   ],
+   "children": [
+    "civ.wre.0011",
+    "civ.wre.0012",
+    "civ.wre.0013"
+   ],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0011": {
+   "id": "civ.wre.0011",
+   "level": 3,
+   "kind": "topic",
+   "label": "Crop Water Requirement",
+   "aliases": [
+    "Duty",
+    "Delta",
+    "Base Period",
+    "Consumptive Use"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Duty, delta and irrigation requirements.",
+   "home": "civ.wre.0010",
+   "ancestors": [
+    "civ.wre.0001",
+    "civ.wre.0010"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0012": {
+   "id": "civ.wre.0012",
+   "level": 3,
+   "kind": "topic",
+   "label": "Methods of Irrigation",
+   "aliases": [
+    "Drip Irrigation",
+    "Sprinkler Irrigation",
+    "Flow Irrigation",
+    "Well Irrigation"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Surface, sprinkler and drip irrigation.",
+   "home": "civ.wre.0010",
+   "ancestors": [
+    "civ.wre.0001",
+    "civ.wre.0010"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0013": {
+   "id": "civ.wre.0013",
+   "level": 3,
+   "kind": "topic",
+   "label": "Canals",
+   "aliases": [
+    "Canal Design",
+    "Lacey's Theory",
+    "Kennedy's Theory",
+    "Canal Lining"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Design, lining and regulation of canals.",
+   "home": "civ.wre.0010",
+   "ancestors": [
+    "civ.wre.0001",
+    "civ.wre.0010"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0014": {
+   "id": "civ.wre.0014",
+   "level": 2,
+   "kind": "area",
+   "label": "Dams & Hydraulic Structures",
+   "aliases": [
+    "Gravity Dam",
+    "Earth Dam",
+    "Spillway",
+    "Weir",
+    "Bligh's Theory",
+    "Khosla's Theory",
+    "Weir on Permeable Foundation",
+    "Cross Drainage Works",
+    "Seepage through Dams"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Dams, spillways, weirs, barrages and canal structures.",
+   "home": "civ.wre.0001",
+   "ancestors": [
+    "civ.wre.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  },
+  "civ.wre.0015": {
+   "id": "civ.wre.0015",
+   "level": 2,
+   "kind": "area",
+   "label": "River Engineering & Water Management",
+   "aliases": [
+    "River Training",
+    "Waterlogging",
+    "Watershed Management",
+    "River Training Works"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "River training, waterlogging, drainage and watershed management.",
+   "home": "civ.wre.0001",
+   "ancestors": [
+    "civ.wre.0001"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.aee_civil",
+    "gate.ce"
+   ],
+   "status": "draft"
+  }
+ }
+}

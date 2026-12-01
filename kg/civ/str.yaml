@@ -1,0 +1,27 @@
+# Civil Engineering map: Structural Analysis (code str).
+map: civ
+subject: str
+nodes:
+
+- id: civ.str.0001
+  level: 1
+  label: "Structural Analysis"
+  aliases: ["Theory of Structures", "Structural Mechanics"]
+  description: "Analysis of determinate and indeterminate structures, trusses, arches, influence lines and matrix methods."
+  exam_tags: {set: [civil_engineering_exams]}
+  sources: ["KPSC AE/AEE (Civil) technical-paper syllabus", "GATE Civil Engineering syllabus"]
+
+- {id: civ.str.0002, level: 2, home: civ.str.0001, label: "Determinate Structures", aliases: ["Statically Determinate"], description: "Static and kinematic indeterminacy and analysis of determinate structures."}
+- {id: civ.str.0003, level: 3, home: civ.str.0002, label: "Degree of Indeterminacy", aliases: ["Static Indeterminacy", "Kinematic Indeterminacy"], description: "Determining static and kinematic indeterminacy."}
+- {id: civ.str.0004, level: 3, home: civ.str.0002, label: "Analysis of Trusses", aliases: ["Method of Joints", "Method of Sections"], description: "Forces in members of plane trusses."}
+- {id: civ.str.0005, level: 3, home: civ.str.0002, label: "Arches & Cables", aliases: ["Three-Hinged Arch", "Suspension Cables", "Determinate Arches"], description: "Analysis of arches and cables."}
+
+- {id: civ.str.0006, level: 2, home: civ.str.0001, label: "Indeterminate Structures", aliases: ["Statically Indeterminate"], description: "Force and displacement methods for indeterminate beams and frames."}
+- {id: civ.str.0007, level: 3, home: civ.str.0006, label: "Force Methods", aliases: ["Consistent Deformation", "Castigliano's Theorem", "Three-Moment Theorem"], description: "Flexibility-based methods of analysis."}
+- {id: civ.str.0008, level: 3, home: civ.str.0006, label: "Displacement Methods", aliases: ["Slope Deflection", "Moment Distribution", "Kani's Method"], description: "Stiffness-based methods of analysis."}
+- {id: civ.str.0009, level: 3, home: civ.str.0006, label: "Matrix Methods", aliases: ["Stiffness Matrix", "Flexibility Matrix"], description: "Matrix stiffness and flexibility methods."}
+- {id: civ.str.0010, level: 3, home: civ.str.0006, label: "Energy Theorems", aliases: ["Maxwell's Reciprocal Theorem", "Betti's Law", "Unit Load Method", "Principle of Virtual Work", "Principle of Superposition"], description: "Energy principles for deflection and redundant analysis."}
+
+- {id: civ.str.0011, level: 2, home: civ.str.0001, label: "Influence Lines & Moving Loads", aliases: ["ILD", "Muller-Breslau Principle"], description: "Influence lines for beams and trusses under rolling loads."}
+
+- {id: civ.str.0012, level: 2, home: civ.str.0001, label: "Plastic Analysis & Structural Dynamics", aliases: ["Plastic Hinge", "Shape Factor", "Vibrations"], description: "Plastic analysis of beams and frames and basics of structural dynamics."}

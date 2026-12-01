@@ -1,0 +1,1730 @@
+{
+ "slug": "psi-ksp-2024-10-03-civil-psi-402-posts-kea-paper-2",
+ "file": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json",
+ "exam": "ksp.psi.p2",
+ "items": [
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#1",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Which signs should be interchanged to make the equation 10 – 2 + 9 × 2 ÷ 4 = 19 correct?",
+   "options": [
+    "– and ÷",
+    "– and +",
+    "÷ and ×",
+    "× and ÷"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) – and ÷\n\nStep 1: Try option (1): interchange '−' and '÷'. The equation becomes 10 ÷ 2 + 9 × 2 − 4.\nStep 2: Use BODMAS: 10 ÷ 2 = 5 and 9 × 2 = 18.\nStep 3: 5 + 18 − 4 = 19 ✓.\n\nWhy the other options are wrong: Swapping − and + gives 10 + 2 − 9 × 2 ÷ 4 = 7.5; swapping ÷ and × (in either order) gives 10 − 2 + 9 ÷ 2 × 4 = 26. None of these equal 19."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#2",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Find the wrong number in the following series.\n25, 32, 64, 71, 74, 291, 1746",
+   "options": [
+    "291",
+    "1746",
+    "74",
+    "32"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 74\n\nStep 1: Look at how each term comes from the one before. The steps alternate: +7, ×2, +7, ×4, +7, ×6.\nStep 2: 25 + 7 = 32 ✓. 32 × 2 = 64 ✓. 64 + 7 = 71 ✓.\nStep 3: Next should be 71 × 4 = 284, but the series shows 74 ✗.\nStep 4: Continue with 284: 284 + 7 = 291 ✓ and 291 × 6 = 1746 ✓.\nStep 5: So 74 is the wrong number (it should be 284).\n\nWhy the other options are wrong: 291, 1746 and 32 all fit the pattern."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#3",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Out of 150 students, 45 passed in Management, 50 in Accounts, 30 in Costing, 30 in both Management and Accounts, 32 in both Accounts and Costing, 35 in both Management and Costing, and 25 students passed in all three subjects. Find the number of students who passed in at least one subject.",
+   "options": [
+    "53",
+    "63",
+    "43",
+    "73"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 53\n\nStep 1: For three subjects, use the inclusion–exclusion formula: At least one = (M + A + C) − (M∩A + A∩C + M∩C) + (all three).\nStep 2: Sum of single subjects = 45 + 50 + 30 = 125.\nStep 3: Sum of pairs = 30 + 32 + 35 = 97.\nStep 4: At least one = 125 − 97 + 25 = 53.\n\nWhy the other options are wrong: 63, 43 and 73 do not follow the formula.\n\nNote: The data are not fully consistent (for example, 35 passed both Management and Costing, but only 30 passed Costing). 53 is the answer the formula gives and the exam key accepts."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#4",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "A person walking on an escalator at 4 steps per second reaches the other end in 15 seconds. On the way back, walking at the same speed, he reaches the starting point in 45 seconds. How many steps are there on the escalator?",
+   "options": [
+    "60",
+    "90",
+    "72",
+    "45"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 90\n\nStep 1: Let the escalator move e steps per second, and let N be the number of steps.\nStep 2: Going with the escalator: speed = 4 + e steps/s for 15 s, so N = 15(4 + e).\nStep 3: Coming back against it: speed = 4 − e steps/s for 45 s, so N = 45(4 − e).\nStep 4: Set them equal: 60 + 15e = 180 − 45e → 60e = 120 → e = 2.\nStep 5: N = 15 × (4 + 2) = 90 steps. Check: 45 × (4 − 2) = 90 ✓.\n\nWhy the other options are wrong: 60, 72 and 45 do not fit both travel times."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#5",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "If the ticket price of a show is increased by 14%, the number of spectators decreases by 22%. What is the effect on the revenue?",
+   "options": [
+    "Decrease of 10.18%",
+    "Increase of 10.18%",
+    "Decrease of 11.08%",
+    "Increase of 11.08%"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Decrease of 11.08%\n\nStep 1: Revenue = price × number of spectators. Take the original price and spectators as 100 each, so revenue = 100 × 100 = 10000.\nStep 2: New price = 114. New spectators = 78. New revenue = 114 × 78 = 8892.\nStep 3: Change = 8892 − 10000 = −1108, i.e. −11.08% of 10000.\nStep 4: So revenue decreases by 11.08%.\n\nWhy the other options are wrong: 10.18% is a miscalculation, and the revenue goes down, so both 'increase' options are wrong."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#6",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": null,
+   "entity_candidates": [],
+   "question": "In an examination, the minimum pass percentages for girls and boys are 35% and 45% respectively. A boy scores 280 marks and fails by 80 marks. How many more marks does a girl who scores 108 marks need to pass?",
+   "options": [
+    "140",
+    "132",
+    "160",
+    "112"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: None of the given options is correct.\n\nStep 1: The boy scored 280 and failed by 80, so the boys' pass mark = 280 + 80 = 360.\nStep 2: That is 45% of the maximum: 45% of M = 360, so M = 360 × 100/45 = 800.\nStep 3: Girls need 35% of 800 = 280 to pass.\nStep 4: A girl with 108 marks needs 280 − 108 = 172 more marks.\nStep 5: 172 is not among the options.\n\nWhy the other options are wrong: 140, 132, 160 and 112 do not equal 172.\n\nNote: This question has no correct option; it was treated as a grace question."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#7",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "The average of 10 numbers is 40. Later it is found that the numbers 18 and 21 were wrongly read as 81 and 12. What is the correct average of the 10 numbers?",
+   "options": [
+    "63.6",
+    "34.6",
+    "43.6",
+    "24.6"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 34.6\n\nStep 1: Wrong total = 10 × 40 = 400.\nStep 2: Remove the wrong values and add the correct ones: 400 − 81 − 12 + 18 + 21 = 346.\nStep 3: Correct average = 346 ÷ 10 = 34.6.\n\nWhy the other options are wrong: 63.6, 43.6 and 24.6 do not come from the corrected total of 346."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#8",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Of 15 applicants for a job, 5 are women and 10 are men. Two persons are to be selected for the job. The probability that at least one of the selected persons is a woman is ______",
+   "options": [
+    "4/7",
+    "3/7",
+    "1/5",
+    "4/5"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 4/7\n\nStep 1: Ways to choose any 2 of 15: C(15, 2) = (15 × 14) ÷ 2 = 105.\nStep 2: Ways to choose 2 men only (no woman): C(10, 2) = (10 × 9) ÷ 2 = 45.\nStep 3: P(no woman) = 45/105 = 3/7.\nStep 4: P(at least one woman) = 1 − 3/7 = 4/7.\n\nWhy the other options are wrong: 3/7 is the chance of no woman; 1/5 and 4/5 do not come from the counts."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#9",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "An examination paper has 9 questions: 5 questions each have 3 possible answers, 3 questions each have 2 possible answers, and the remaining question has 5 possible answers. How many possible sets of answers are there for all the questions together?",
+   "options": [
+    "9820",
+    "9610",
+    "9720",
+    "8140"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 9720\n\nStep 1: Each question's answer is chosen independently, so multiply the number of choices.\nStep 2: 5 questions with 3 choices: 3⁵ = 243.\nStep 3: 3 questions with 2 choices: 2³ = 8.\nStep 4: 1 question with 5 choices: 5.\nStep 5: Total = 243 × 8 × 5 = 9720.\n\nWhy the other options are wrong: 9820, 9610 and 8140 are not 243 × 8 × 5."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#10",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "If the cube root of 300763 is 67, then the value of ∛300.763 + ∛0.300763 + ∛0.000300763 is ______",
+   "options": [
+    "67.007",
+    "6.347",
+    "71.437",
+    "7.437"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) 7.437\n\nStep 1: ∛300763 = 67 is given. Moving the decimal point 3 places in the number moves it 1 place in the cube root.\nStep 2: ∛300.763 = 6.7 (300.763 = 300763 ÷ 10³).\nStep 3: ∛0.300763 = 0.67 (300763 ÷ 10⁶).\nStep 4: ∛0.000300763 = 0.067 (300763 ÷ 10⁹).\nStep 5: Sum = 6.7 + 0.67 + 0.067 = 7.437.\n\nWhy the other options are wrong: 67.007, 6.347 and 71.437 place the decimal points wrongly."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#11",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "While measuring the side of a square, an error is made and the measurement is recorded 2% too large. What is the percentage error in the calculated area of the square?",
+   "options": [
+    "2%",
+    "2.02%",
+    "4.04%",
+    "4%"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 4.04%\n\nStep 1: Take the true side as 100; the recorded side is 102.\nStep 2: True area = 10000; calculated area = 102² = 10404.\nStep 3: Error = 404 on 10000 = 4.04%.\nStep 4: Shortcut: 2 + 2 + (2 × 2)/100 = 4.04%.\n\nWhy the other options are wrong: 2% is only the side error; 2.02% and 4% miss part of the squaring."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#12",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Find which letter group does not belong to the group. See the groups a, b, c and d in the figure.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) d\n\nStep 1: List the letters in each group. a: N H Z C F D A E Q. b: Z C H F A N Q D E.\nStep 2: Groups a and b use exactly the same nine letters: A, C, D, E, F, H, N, Q, Z.\nStep 3: Group d uses G instead of Q — G appears in no other group.\nStep 4: So d does not belong to the group.\n\nWhy the other options are wrong: Groups a and b share the same letters.\n\nNote: Group c as printed has D twice and no Q, so it also differs; this looks like a printing slip. The provisional answer key accepted both c and d."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#13",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "If 23 October 2024 is a Wednesday, what day of the week was 10 March 2021?",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Wednesday\n\nStep 1: Count the days from 10 March 2021 to 23 October 2024.\nStep 2: 10 March 2021 → 10 March 2024: 365 + 365 + 366 (includes 29 February 2024) = 1096 days.\nStep 3: 10 March 2024 → 23 October 2024: 21 (rest of March) + 30 + 31 + 30 + 31 + 31 + 30 + 23 = 227 days.\nStep 4: Total = 1096 + 227 = 1323 days = 189 × 7 exactly, so there are 0 odd days.\nStep 5: Both dates fall on the same weekday: 10 March 2021 was a Wednesday.\n\nWhy the other options are wrong: Monday, Tuesday and Thursday would need a remainder of 2, 1 or 6 days."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#14",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Study the figure given below carefully and answer the question based on it. Which region represents literate men who are doctors?",
+   "options": [
+    "G",
+    "E",
+    "D",
+    "F"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) E\n\nStep 1: The circle = Literates, the triangle = Doctors, the rectangle = Males.\nStep 2: We need people who are in all three: literate, doctor and male.\nStep 3: The region inside all three shapes is E.\n\nWhy the other options are wrong: G is literate doctors who are not male; D is male doctors who are not literate; F is literate males who are not doctors."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#15",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Which letter of the English alphabet should replace the question mark '?' in the given figure?",
+   "options": [
+    "M",
+    "N",
+    "Q",
+    "R"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) M\n\nStep 1: In each square, add the three numbers and convert the total into a letter (A = 1, B = 2, …).\nStep 2: Top-left: 3 + 4 + 5 = 12 = L ✓. Top-right: 9 + 6 + 4 = 19 = S ✓. Bottom-left: 7 + 1 + 8 = 16 = P ✓.\nStep 3: Bottom-right: 2 + 8 + 3 = 13 = M.\n\nWhy the other options are wrong: N = 14, Q = 17 and R = 18 do not equal 13."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#16",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Eight persons A, B, C, D, E, F, G and H are seated around a circle facing the centre, as shown in the figure. If each of them moves to the 5th place from their position in the anticlockwise direction, then",
+   "options": [
+    "A will face south-east",
+    "C will face west",
+    "E will face north-east",
+    "G will face north"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) A will face south-east\n\nStep 1: From the figure: A = North, B = North-East, C = East, D = South-East, E = South, F = South-West, G = West, H = North-West.\nStep 2: Moving anticlockwise from A (North): H, G, F, E, D — the 5th place is D's seat, which is South-East.\nStep 3: So A will be in the south-east position.\n\nWhy the other options are wrong: Moving 5 places anticlockwise, C goes to F's seat (South-West), E goes to H's seat (North-West) and G goes to B's seat (North-East), so options 2–4 do not match.\n\nNote: Option 1 describes A's new seat (in the south-east). Since everyone faces the centre, A sitting there would actually look towards the north-west."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#17",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "In a certain code, if 'PEN – TAN' is written as '0' (zero), what is the code for 'DEN – COB'?",
+   "options": [
+    "8",
+    "3",
+    "9",
+    "7"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 3\n\nStep 1: Replace each letter with its alphabet position and add.\nStep 2: PEN = 16 + 5 + 14 = 35. TAN = 20 + 1 + 14 = 35. PEN − TAN = 0 ✓ (matches the given code).\nStep 3: DEN = 4 + 5 + 14 = 23. COB = 3 + 15 + 2 = 20.\nStep 4: DEN − COB = 23 − 20 = 3.\n\nWhy the other options are wrong: 8, 9 and 7 do not come from the letter-position rule."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#18",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Consider the following statements about 'Moidams', the mound-burial system of Assam.\nA) 'Moidams' means 'house for the soul'.\nB) It is part of the Tai-Ahom culture.\nC) The mounds were initially built of wood and later of stone and burnt bricks.\nD) The Tai-Ahom people established Charaideo as their first city and made it the royal burial ground.\nChoose the correct answer from the options below.",
+   "options": [
+    "A and B are correct",
+    "A, B and C are correct",
+    "A, B and D are correct",
+    "A, B, C and D are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) A, B, C and D are correct\n\nExplanation: Moidams are Ahom royal burial mounds associated with Charaideo and Tai-Ahom culture.\n\nOption (4) includes all statements; the other combinations omit supported features."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#19",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.0968",
+    "ent.con.0970"
+   ],
+   "question": "With reference to Indian martial arts, which of the following pairs is NOT correct?",
+   "options": [
+    "Gatka – Punjab",
+    "Thoda – Madhya Pradesh",
+    "Inbuan wrestling – Mizoram",
+    "Silambam – Tamil Nadu"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Thoda – Madhya Pradesh\n\nExplanation: Thoda is associated with Himachal Pradesh, rather than Madhya Pradesh.\n\nOption (2) is the mismatch; Gatka–Punjab, Inbuan–Mizoram and Silambam–Tamil Nadu fit."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#20",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Match the following folk songs with the related states.\nFolk song:\na) Sohar\nb) Villu Pattu\nc) Bhoota song\nd) Jhoori\nState:\ni. Kerala\nii. Himachal Pradesh\niii. Tamil Nadu\niv. Bihar\nChoose the correct answer from the options below.",
+   "options": [
+    "a – ii, b – i, c – iii, d – iv",
+    "a – iii, b – iv, c – ii, d – i",
+    "a – ii, b – iv, c – iii, d – i",
+    "a – iv, b – iii, c – i, d – ii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) a – iv, b – iii, c – i, d – ii\n\nExplanation: Sohar: Bihar; Villupattu: Tamil Nadu; Bhuta song: Kerala; Jhuri: Himachal Pradesh.\n\nOption (4) has the intended full mapping; the other codes misassign states."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#21",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.0988",
+    "ent.con.0866"
+   ],
+   "question": "With reference to the Jnanpith Award, which of the following languages, among the 23 eligible languages, have received the award so far?\nA) Kashmiri\nB) Konkani\nC) Manipuri\nD) Santali\nE) English\nChoose the correct answer from the options below.",
+   "options": [
+    "A, B and D are correct",
+    "B, C and D are correct",
+    "A, B and E are correct",
+    "A, B, C, D and E are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) A, B and E are correct\n\nExplanation: Kashmiri, Konkani and English had Jnanpith recipients by the exam date; neither Manipuri nor Santali did.\n\nOption (3), A,B,E, fits the exam-date record; other sets include C or D."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#22",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.ins.1802",
+    "ent.ins.7802"
+   ],
+   "question": "With reference to the 2024 ICC Men's T20 World Cup cricket, which of the following statement/statements is/are correct?\na) It was the 9th edition of the ICC Men's T20 World Cup.\nb) India was the host nation.\nc) India won the T20 World Cup for the second time by defeating Pakistan.\nd) Jasprit Bumrah won the Player of the Tournament award.",
+   "options": [
+    "b only",
+    "b and c only",
+    "a and d only",
+    "a, b, c and d"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a and d only\n\nExplanation: 2024 was the ninth edition and Bumrah was player of the tournament. Hosts were USA and West Indies; India defeated South Africa in the final.\n\nOption (3) accepts a,d; b,c give the wrong hosts and finalist."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#23",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Match the Indian sportspersons with their sports.\nI – Sportsperson:\na) Manika Batra\nb) Harmanpreet Singh\nc) Chirag Shetty\nd) Balraj Panwar\nII – Sport:\ni. Hockey\nii. Table tennis\niii. Rowing\niv. Badminton\nv. Boxing",
+   "options": [
+    "a – v, b – i, c – iii, d – ii",
+    "a – ii, b – i, c – iv, d – iii",
+    "a – ii, b – v, c – iv, d – iii",
+    "a – i, b – iv, c – iii, d – ii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a – ii, b – i, c – iv, d – iii\n\nExplanation: Manika Batra: table tennis; Harmanpreet: hockey; Chirag: badminton; Balraj: rowing.\n\nOption (2) matches all athletes; the other codes misassign their sports."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#24",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which of the following statements regarding the nomination of members of the Anglo-Indian community to the Lok Sabha is correct?",
+   "options": [
+    "The 101st Constitutional Amendment Act provided for this.",
+    "The 104th Constitutional Amendment Act removed this provision.",
+    "The 102nd Constitutional Amendment Act removed this provision.",
+    "The 99th Constitutional Amendment Act removed this provision."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) The 104th Constitutional Amendment Act removed this provision.\n\nExplanation: The 104 th Amendment ended the Anglo-Indian nomination provision.\n\nOption (2) is 104 th; 101 st concerns GST,102 nd NCBC and 99 th NJAC."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#25",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Consider the following statements:\na) Statement 1: On the recommendation of the Acworth Committee report (1921), the Railway Budget was separated from the General Budget in 1924.\nb) Statement 2: The purpose of this separation was to bring flexibility into railway finance.\nWhich of the following options is correct regarding the above statements?",
+   "options": [
+    "Both Statement 1 and Statement 2 are correct",
+    "Statement 1 is correct; Statement 2 is wrong",
+    "Neither Statement 1 nor Statement 2 reflects the objective of this subject",
+    "Statement 1 is wrong; Statement 2 is wrong"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Both Statement 1 and Statement 2 are correct\n\nExplanation: The 1924 separation followed the Acworth Committee of 1921 and sought independent railway finances.\n\nOption (1) accepts both; the other choices wrongly reject one or both."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#26",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Consider the following pairs with reference to Köppen's climatic classification of India.\nRegion — Köppen classification symbol:\na) Coromandel — As\nb) West coast — Amw\nc) Hot desert of Rajasthan — BShw\nWhich of the above pairs is/are correctly matched?",
+   "options": [
+    "a only",
+    "a and b only",
+    "b only",
+    "a, b and c"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a and b only\n\nExplanation: Coromandel: As; west coast: Amw; hot Rajasthan desert: BWhw rather than BShw.\n\nOption (2) accepts a,b; c is the desert/steppe mismatch."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#27",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": null,
+   "entity_candidates": [
+    "ent.plc.0023"
+   ],
+   "question": "In its final award, how much Krishna river water did the Bachawat Tribunal (1973) allocate to the State of Karnataka?",
+   "options": [
+    "1111 TMC",
+    "1011 TMC",
+    "911 TMC",
+    "811 TMC"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: None — no valid listed option\n\nExplanation: KWDT-I allocated Karnataka 734 TMC, absent from the options; 811 was Andhra Pradesh.\n\nNone lists 734."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#28",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.plc.0154",
+    "ent.plc.0155"
+   ],
+   "question": "Some major rivers of Europe and the seas into which they flow are given below. Match them.\nList I (River):\na) Rhine\nb) Don\nc) Volga\nd) Onega\nList II (Sea):\ni. North Sea\nii. Black Sea\niii. Caspian Sea\niv. White Sea",
+   "options": [
+    "a – i, b – ii, c – iii, d – iv",
+    "a – ii, b – iii, c – i, d – iv",
+    "a – iv, b – iii, c – ii, d – i",
+    "a – i, b – iv, c – iii, d – ii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a – i, b – ii, c – iii, d – iv\n\nExplanation: Rhine–North Sea; Don–Black Sea drainage via Sea of Azov; Volga–Caspian; Onega–White Sea. Option 1 is the intended broad drainage mapping; the Don directly enters Azov, so direct-mouth wording is qualified. Candidate grace remains unconfirmed.\n\nOption (1) is the intended drainage mapping; direct-mouth wording needs the Don–Azov qualification. Candidate grace is not treated as confirmed for this series."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#29",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Consider the following with reference to solar power plants.\na) Yelisandra\nb) Itnal\nc) NP Kunta\nd) Yapaladinni\ne) Galiveedu\nWhich of the above places are in Karnataka?",
+   "options": [
+    "a, c and e",
+    "a, b and d",
+    "b, c and d",
+    "b, c and e"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a, b and d\n\nExplanation: Elisandra, Itnal and Yapaladinni are Karnataka locations; NP Kunta and Galiveedu are in Andhra Pradesh. Local place spellings still merit verification.\n\nOption (2) includes a,b,d; the other sets include Andhra Pradesh sites c/e."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#30",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.plc.0209"
+   ],
+   "question": "With reference to the hydroelectric power plants in the Kali river valley, which sequence from the source to the final confluence is correct?",
+   "options": [
+    "Nagjhari – Supa – Kodasalli – Kadra",
+    "Supa – Nagjhari – Kodasalli – Kadra",
+    "Supa – Nagjhari – Kadra – Kodasalli",
+    "Nagjhari – Kodasalli – Supa – Kadra"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Supa – Nagjhari – Kodasalli – Kadra\n\nExplanation: Upstream-to-downstream order on the Kali is Supa, Nagjhari, Kodasalli and Kadra.\n\nOption (2) follows the cascade; the other orders reverse at least one pair."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#31",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Match List I with List II and select the correct answer using the codes given below.\nList I (Institutes):\na) Arid Zone Research Institute\nb) Institute of Wood Science and Technology\nc) Centre for Forest Productivity\nd) Centre for Social Forestry and Environment\nList II (City):\ni. Bengaluru\nii. Allahabad\niii. Jodhpur\niv. Ranchi",
+   "options": [
+    "a – iii, b – i, c – ii, d – iv",
+    "a – iii, b – i, c – iv, d – ii",
+    "a – iii, b – iv, c – ii, d – i",
+    "a – iii, b – iv, c – i, d – ii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a – iii, b – i, c – iv, d – ii\n\nExplanation: Arid-zone institute: Jodhpur; wood science: Bengaluru; forest productivity: Ranchi; social forestry: Allahabad.\n\nOption (2) has all four locations; other codes exchange the last two or misplace wood science."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#32",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Which of the following tribes is NOT correctly matched?",
+   "options": [
+    "Birhor – Chhattisgarh",
+    "Apatani – Arunachal Pradesh",
+    "Kathar – Tamil Nadu",
+    "Jaunsari – Maharashtra"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Jaunsari – Maharashtra\n\nExplanation: Jaunsari belongs to Uttarakhand, rather than Maharashtra.\n\nOption (4) is the mismatch; the other offered tribe–state associations are the intended correct ones."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#33",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.0925",
+    "ent.plc.0227",
+    "ent.plc.0235",
+    "ent.plc.0237",
+    "ent.plc.0238"
+   ],
+   "question": "Consider the following statements about the national parks of Karnataka and choose the correct answer from the options given below.\na) The Moyar river flows through the southern part of Bandipur National Park.\nb) Bannerghatta National Park is part of the elephant wildlife corridor connecting B.R. Hills and the Sathyamangalam forest.\nc) Kudremukh National Park extends over Dakshina Kannada, Udupi and Chikkamagaluru districts.\nd) The special feature of Nagarahole National Park is that it is the only place in the world that is a habitat of the 'Black Panther'.",
+   "options": [
+    "a, b and c are correct",
+    "b, c and d are correct",
+    "a, b and d are correct",
+    "Only a and b are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a, b and c are correct\n\nExplanation: The first three national-park statements fit; black panthers occur elsewhere, so exclusivity is false.\n\nOption (1) accepts a,b,c; all choices retaining d claim false exclusivity."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#34",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Match the following.\na) Inner core\nb) Outer core\nc) Mantle\nd) Crust\ni. 5 – 40 km\nii. 2895 km\niii. 1255 km\niv. 2245 km",
+   "options": [
+    "a – iii, b – i, c – iv, d – ii",
+    "a – ii, b – iii, c – iv, d – i",
+    "a – iv, b – iii, c – ii, d – i",
+    "a – iii, b – iv, c – ii, d – i"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) a – iii, b – iv, c – ii, d – i\n\nExplanation: Layer thicknesses: inner core 1255 km, outer core 2245 km, mantle 2895 km and crust 5–40 km.\n\nOption (4), iii/iv/ii/i, is the intended ordering; other codes exchange layers."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#35",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Three statements are given here about the reflection of light in a plane mirror.\ni) Reflection of light in a plane mirror is an example of irregular reflection.\nii) A plane mirror forms a virtual image of an object.\niii) Multiple images of an object can be obtained by changing the angle between two plane mirrors.\nChoose the correct answer regarding the above statements.",
+   "options": [
+    "Statement (i) is correct but (ii) and (iii) are wrong",
+    "Statement (i) is wrong but (ii) and (iii) are correct",
+    "Statements (i) and (ii) are correct but (iii) is wrong",
+    "Statements (i) and (iii) are correct but (ii) is wrong"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Statement (i) is wrong but (ii) and (iii) are correct\n\nExplanation: A plane mirror gives regular reflection, rather than irregular reflection; virtual and multiple images are possible.\n\nOption (2) makes i false, ii/iii true; other choices misclassify reflection or images."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#36",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Consider the following statements.\nStatement I: When there is a deflationary trend in the economy, the government should increase tax rates.\nStatement II: Taxation is an important instrument of fiscal policy.\nWhich of the following is correct regarding the above statements?",
+   "options": [
+    "Statement 1 is correct but Statement 2 is wrong.",
+    "Statement 1 is wrong but Statement 2 is correct.",
+    "Both statements are correct, and Statement 2 explains Statement 1.",
+    "Both statements are correct, but Statement 2 does not explain Statement 1."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Statement 1 is wrong but Statement 2 is correct.\n\nExplanation: Increasing taxes during deflation reduces demand further; taxation is a fiscal instrument.\n\nOption (2) is the intended incorrect remedy; expansion of demand is the relevant direction."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#37",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "An object is shown being lifted against gravity from point A to point B along four different paths. Identify the correct option from the following.",
+   "options": [
+    "The work done in lifting the object is the same in all four cases.",
+    "The work done is maximum in cases b and c.",
+    "The work done in a is minimum.",
+    "The work done in d is maximum."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) The work done in lifting the object is the same in all four cases.\n\nExplanation: Gravity is conservative: equal changes in height give equal work, independent of the path.\n\nOption (1) gives equal work on all paths; the other rankings wrongly introduce path dependence."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#38",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.con.5015"
+   ],
+   "question": "The freezing point and boiling point of water on different temperature scales are given below.\nTemperature scale — Freezing point — Boiling point:\na) Celsius scale — 0°C — 100°C\nb) Fahrenheit scale — 32°F — 222°F\nc) Kelvin scale — 273 K — 373 K\nThe temperature scales with the correct freezing and boiling points of water are",
+   "options": [
+    "a, b and c",
+    "a and b",
+    "b and c",
+    "a and c"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) a and c\n\nExplanation: Celsius 0/100 and Kelvin 273/373 are correct; Fahrenheit boiling point is 212, rather than 222.\n\nOption (4) retains the correct Celsius/Kelvin statements; the Fahrenheit value is wrong."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#39",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Soft drinks are usually filled in PET bottles. What is the full form of PET?",
+   "options": [
+    "Poly Ethylene Terephthalate",
+    "Poly Ethyl Toluene",
+    "Propyl Ethyl Terephthalate",
+    "Phenyl Ethyl Tolphalate"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Poly Ethylene Terephthalate\n\nExplanation: PET stands for polyethylene terephthalate.\n\nOption (1) expands PET correctly; the other polymer names are different substances."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#40",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.2103",
+    "ent.con.2107"
+   ],
+   "question": "Read the following statements:\na) CO₂ is a major greenhouse gas.\nb) CFCs cause depletion of the ozone layer.\nc) An accidental release of radiation occurred at Three Mile Island.\nd) The greenhouse effect is caused by the addition of agricultural chemicals to water.\nThe correct statements among these are",
+   "options": [
+    "a, b, c only",
+    "b, c, d only",
+    "a, c, d only",
+    "a, b, d only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a, b, c only\n\nExplanation: CO₂ is a greenhouse gas, CFCs deplete ozone and Three Mile Island involved radiation; agricultural water chemicals do not define the greenhouse effect.\n\nOption (1) keeps the correctly matched entries; the agricultural-water pairing is the error."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#41",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.3205"
+   ],
+   "question": "Consider the following statements.\nStatement I: Acid rain has a pH of less than 5.6.\nStatement II: Acid rain contains acids such as nitric acid and sulphuric acid.\nWhich of the following is correct regarding the above statements?",
+   "options": [
+    "Statements I and II are correct, and Statement II explains Statement I.",
+    "Statements I and II are correct, but Statement II does not explain Statement I.",
+    "Statement I is correct but Statement II is wrong.",
+    "Statement I is not correct but Statement II is correct."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Statements I and II are correct, and Statement II explains Statement I.\n\nExplanation: Acid rain has pH below 5.6; nitric and sulfuric acids explain its acidity.\n\nOption (1) follows the acidity statements; alkaline or neutral descriptions do not."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#42",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Consider the following statements.\nStatement I: The resistivity of materials does not depend on the nature of the material and temperature.\nStatement II: Resistivity is a characteristic property of the material of a substance.\nWhich of the following is correct regarding the above statements?",
+   "options": [
+    "Statement I and Statement II are correct, and Statement II is the correct explanation of Statement I.",
+    "Statement I and Statement II are correct, but Statement II is not the correct explanation of Statement I.",
+    "Statement I is correct and Statement II is wrong.",
+    "Statement I is wrong and Statement II is correct."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Statement I is wrong and Statement II is correct.\n\nExplanation: Resistivity depends on material and temperature and is a characteristic material property.\n\nOption (4) includes the correct resistivity statements; geometry alone does not define it."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#43",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "A person shows symptoms such as increased anxiety, dryness of the throat, hair standing on end and sweating. These occur in an emergency situation; the hormones responsible for them are",
+   "options": [
+    "Oxytocin and vasopressin",
+    "Insulin and glucagon",
+    "Oestrogen and progesterone",
+    "Adrenaline and noradrenaline"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Adrenaline and noradrenaline\n\nExplanation: The emergency fight-or-flight response involves adrenaline and noradrenaline.\n\nOption (4) identifies the adrenal emergency hormones; other hormones serve different principal functions."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#44",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Match the following:\nList I (Disease):\na) Goitre\nb) Acromegaly\nc) Diabetes insipidus\nd) Diabetes mellitus\nList II (Deficiency):\ni. Vasopressin\nii. Insulin\niii. Growth hormone\niv. Iodine",
+   "options": [
+    "a – iv, b – iii, c – i, d – ii",
+    "a – i, b – ii, c – iii, d – iv",
+    "a – iii, b – ii, c – i, d – iv",
+    "a – ii, b – iii, c – iv, d – i"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a – iv, b – iii, c – i, d – ii\n\nExplanation: Goitre – iodine (iv), acromegaly – growth hormone (iii), diabetes insipidus – vasopressin/ADH (i), diabetes mellitus – insulin (ii). Option 1 gives the correct hormone links.\n\nOption analysis: Acromegaly is caused by an excess, not a deficiency, of growth hormone, so the list heading is loose, but no other option matches any pair correctly."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#45",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.3201"
+   ],
+   "question": "Which of the following can be used to remove particulate matter from the exhaust of a thermal power plant to reduce pollution?",
+   "options": [
+    "Muffler",
+    "Incinerator",
+    "Electrostatic precipitator",
+    "Catalytic converter"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Electrostatic precipitator\n\nExplanation: Electrostatic precipitators remove exhaust particulates.\n\nOption (3) is the particulate-removal device; other processes measure or treat different properties."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#46",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.plc.0022",
+    "ent.plc.0023",
+    "ent.plc.0024",
+    "ent.plc.0025",
+    "ent.plc.0028",
+    "ent.plc.0210",
+    "ent.plc.0211",
+    "ent.plc.0213"
+   ],
+   "question": "With reference to the major rivers and their tributaries given below, consider List I and List II and match them.\nList I (Rivers):\na) Kaveri\nb) Godavari\nc) Narmada\nd) Krishna\nList II (Tributaries):\ni. Manjra, Wardha, Indravati\nii. Hiran, Banjar, Shakkar\niii. Koyna, Ghataprabha, Bhima\niv. Palar, Hemavati, Kabini",
+   "options": [
+    "a – iii, b – i, c – ii, d – iv",
+    "a – iv, b – i, c – ii, d – iii",
+    "a – i, b – iii, c – ii, d – iv",
+    "a – iv, b – ii, c – iii, d – i"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a – iv, b – i, c – ii, d – iii\n\nExplanation: Cauvery: Harangi, Hemavati, Kabini; Godavari: Manjira, Wardha, Indravati; Narmada: Hiran, Banar, Shakkar; Krishna: Koyna, Ghataprabha, Bhima.\n\nOption (2), iv/i/ii/iii, gives the intended basins; other codes move tributaries to the wrong river."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#47",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.2204",
+    "ent.con.2205",
+    "ent.con.2412"
+   ],
+   "question": "With reference to temperate grasslands, choose the correct answer from the options below.\na) Savanna, Campos, Llanos\nb) Pampas, Prairie, Downs\nc) Savanna, Prairie, Veld\nd) Veld, Savanna, Campos",
+   "options": [
+    "Only d is correct",
+    "a and b are correct",
+    "Only b is correct",
+    "c and d are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Only b is correct\n\nExplanation: Pampas, prairies and downs are temperate grasslands; savanna is tropical.\n\nOption (3) accepts b alone; a,c,d include tropical savanna."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#48",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "With reference to disease-resistant hybrid crop varieties, A is a disease-resistant variety of wheat, B is a disease-resistant variety of cowpea and C is a disease-resistant variety of chilli. Identify A, B and C.",
+   "options": [
+    "A – Pusa Komal, B – Himgiri, C – Pusa Sadabahar",
+    "A – Pusa Sadabahar, B – Pusa Komal, C – Himgiri",
+    "A – Pusa Sadabahar, B – Himgiri, C – Pusa Komal",
+    "A – Himgiri, B – Pusa Komal, C – Pusa Sadabahar"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) A – Himgiri, B – Pusa Komal, C – Pusa Sadabahar\n\nExplanation: Himgiri: wheat; Pusa Komal: cowpea; Pusa Sadabahar: chilli.\n\nOption (4) matches A/B/C; the other codes swap wheat and cowpea or the chilli cultivar."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#49",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Consider the following statements.\nStatement I: It is always easier to roll an object over another object than to slide it.\nStatement II: Rolling friction is smaller than sliding friction.\nChoose the correct option regarding the above statements.",
+   "options": [
+    "Both statements are wrong.",
+    "Statement I is correct but Statement II is wrong.",
+    "Statement I is wrong but Statement II is correct.",
+    "Both statements are correct."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Both statements are correct.\n\nExplanation: Rolling friction is ordinarily lower than sliding friction; both statements are intended to be true.\n\nOption (4) treats both intended statements as true; absolute claims across all materials require qualification."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#50",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Preventing rusting is very necessary. It not only saves money but also prevents unexpected interruptions of service and the failure of important components due to rusting. Which of the following methods is NOT correct for preventing rusting of a metal?",
+   "options": [
+    "Painting the metal surface completely.",
+    "Coating the metal surface with other metals such as Sn and Zn.",
+    "Galvanising.",
+    "Keeping the metal in acidic water."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Keeping the metal in acidic water.\n\nExplanation: Acidic water promotes corrosion; painting, coating and galvanising protect against it.\n\nOption (4) includes the listed protective principles; coating failure can still allow corrosion."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#51",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.per.0435",
+    "ent.ins.0422"
+   ],
+   "question": "With reference to underground activities during the Quit India Movement, consider the following statements:\na) Socialists and Forward Bloc members were heavily involved in underground activities.\nb) Usha Mehta started an underground radio in Pune.\nc) The underground activity aimed at maintaining public morale and providing guidance.\nWhich of the above statements are correct?",
+   "options": [
+    "a and b only",
+    "b and c only",
+    "a and c only",
+    "a, b and c"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a and c only\n\nExplanation: Usha Mehta's underground radio was in Bombay, rather than Pune; statements a and c are true.\n\nOption (3) accepts a,c; choices including the Pune statement are wrong."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#52",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.ins.0411",
+    "ent.plc.0023"
+   ],
+   "question": "With reference to Shyamji Krishna Varma, consider the following.\na) Founding of the Ghadar Party\nb) He started the journal 'The Indian Sociologist'.\nc) He started the Indian Home Rule Society.\nHow many of the above statements is/are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Only two\n\nExplanation: Shyamji founded Indian Sociologist and Indian Home Rule Society, rather than Ghadar Party.\n\nOption (2) accepts the two correct links; all-three wrongly includes Ghadar."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#53",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.0925",
+    "ent.plc.0121"
+   ],
+   "question": "Consider the following:\na) Kollegal\nb) Ballari\nc) Dakshina Kannada\nd) Amindivi\nHow many of the above areas were merged with unified Karnataka from the Madras Province in 1956?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Only two\n\nExplanation: Kollegal and Dakshina Kannada transferred in 1956; Bellary in 1953; Amindivi went to Lakshadweep.\n\nOption (2) is two; including Bellary in 1956 or Amindivi gives an incorrect count."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#54",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.per.0141",
+    "ent.per.0741",
+    "ent.per.0742"
+   ],
+   "question": "With reference to the organisations of the freedom movement in Karnataka, consider the following:\na) Mazzini Club : Gangadhar Rao Deshpande\nb) Charaka Sangha : Hanumantharaya Deshpande\nc) Hindustani Seva Dal : Hardekar Manjappa\nHow many of the above pairs is/are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) None\n\nExplanation: Research articles attribute Mazzini Club to Govindrao Yalgi/Hanumantarao Deshpande and Charaka Sangh leadership to Gangadharrao Deshpande. Hindustani Seva Dal was founded by Dr.N.S.Hardikar, not Hardekar Manjappa. Under founder attribution, none (4) is independently defensible; mere association with revolutionary work is broader and remains a wording qualification.\n\nOption (4) is none under the founder attribution. Gangadharrao supported revolutionary work, so mere association is broader than founding; this historical wording remains qualified."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#55",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.per.0228"
+   ],
+   "question": "Consider the following:\na) Domingo Paes\nb) Afanasy Nikitin\nc) Fernão Nunes\nd) Niccolò de' Conti\nHow many of the above Portuguese travellers visited the Vijayanagara Empire?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Only two\n\nExplanation: Domingo Paes and Fernao Nuniz were Portuguese; Nikitin was Russian and Conti Italian.\n\nOption (2) counts two Portuguese travellers; the other nationalities do not add to that count."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#56",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.sit.0906",
+    "ent.sit.0907",
+    "ent.sit.0708",
+    "ent.sit.0709"
+   ],
+   "question": "With reference to Hoysala temples, consider the following:\na) Ekakuta : Chennakeshava Temple, Belur\nb) Dvikuta : Hoysaleswara Temple, Halebidu\nc) Trikuta : Lakshmi Temple, Doddagaddavalli\nd) Chatushkuta : Veeranarayana Temple, Belavadi\nHow many of the above temples are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Only two\n\nExplanation: Belur's one shrine and Halebidu's two fit; Doddagadavalli's four and Belavadi's three are swapped in the statements.\n\nOption (2) counts two correct pairs; three/all-four accept the swapped classifications."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#57",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.per.0151",
+    "ent.con.5414"
+   ],
+   "question": "Consider the following statements:\na) Aryabhata's 'Aryabhatiya' is a mathematical work of the Gupta period.\nb) 'Romaka Siddhanta', a work on astronomy, belongs to this period.\nc) Owing to the great progress achieved in metallurgy, several bronze images of the Buddha were cast.\nWhich of the above statements are correct with reference to science and technology in the Gupta period?",
+   "options": [
+    "a and b",
+    "a and c",
+    "b and c",
+    "a, b, c and d"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) a, b, c and d\n\nExplanation: All three statements are correct for the Gupta period: Aryabhata's Aryabhatiya, the astronomical Romaka Siddhanta, and advanced metallurgy seen in bronze Buddha images (e.g. the Sultanganj Buddha). Option 4 is the only choice that includes all of them.\n\nOption analysis: Option 4 also mentions a non-existent statement d (a printing error), but options 1–3 each leave out a true statement."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#58",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "With reference to tribal revolts, consider the following:\na) Kol revolt\nb) Rampa revolt\nc) Santhal revolt\nd) Munda revolt\nWhich of the above revolts took place in the Chota Nagpur region?",
+   "options": [
+    "a and b only",
+    "a, c and d only",
+    "b, c and d only",
+    "a, b, c and d"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a, c and d only\n\nExplanation: Kol, Santhal and Munda are associated with Chotanagpur; Rampa with Andhra.\n\nOption (2) accepts a,c,d in the textbook regional grouping; all choices including Rampa are wrong."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#59",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.per.0108",
+    "ent.evt.0102",
+    "ent.evt.0103",
+    "ent.evt.0104",
+    "ent.evt.0105"
+   ],
+   "question": "With reference to Buddhist councils and royal patronage, consider the following pairs:\na) First Buddhist Council : Shishunaga\nb) Second Buddhist Council : Haryanka\nc) Third Buddhist Council : Maurya\nd) Fourth Buddhist Council : Kushana\nWhich of the above pairs are correctly matched?",
+   "options": [
+    "a, b and c",
+    "b and d",
+    "c and d",
+    "b, c and d"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) c and d\n\nExplanation: Third council: Mauryan; fourth: Kushan. First: Haryanka; second: Shishunaga, so the first two are swapped.\n\nOption (3) accepts c,d; a,b are swapped."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#60",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.0923",
+    "ent.txt.0104",
+    "ent.per.0157"
+   ],
+   "question": "With reference to the Rajatarangini, consider the following statements:\na) The Rajatarangini was written in the Prakrit language.\nb) The book is referred to as 'The River of Kings'.\nc) The book describes the history of Harshavardhana.\nHow many of the above statements is/are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Only one\n\nExplanation: Rajatarangini is a Sanskrit history of Kashmir; its River of Kings description is correct.\n\nOption (1) counts b alone; a,c are false."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#61",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.ins.7407"
+   ],
+   "question": "The World Health Organization has declared the spread of Monkeypox (Mpox) a Public Health Emergency of International Concern. In this regard, which of the following statements are correct?\na) The monkeypox virus belongs to the same family as the smallpox virus.\nb) The disease spreads through direct skin contact.\nc) It is also a disease transmitted from animals (zoonotic).\nd) Variants of monkeypox are called clades.\nChoose the correct answer from the options below.",
+   "options": [
+    "a and c are correct",
+    "a, b and c are correct",
+    "a, c and d are correct",
+    "a, b, c and d are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) a, b, c and d are correct\n\nExplanation: Mpox is related to Orthopoxvirus, zoonotic and transmissible by contact, with recognised clades.\n\nOption (4) includes all four intended features; the other combinations omit a supported one."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#62",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Which of the following statements is correct regarding LK-99, which was recently in the news?",
+   "options": [
+    "As claimed by Korean scientists, it is a lead-based compound that is presumed to have superconducting properties.",
+    "It is a variant of the COVID virus recently identified in an EU laboratory.",
+    "It is an additive to petroleum fuel for more efficient functioning of BS-6 engines.",
+    "It is the name of an island discovered near the South Pole."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) As claimed by Korean scientists, it is a lead-based compound that is presumed to have superconducting properties.\n\nExplanation: LK-99 refers to a proposed Korean lead-based superconductor. The option describes a claim, not established scientific confirmation.\n\nOption (1) identifies the claim; it is not a COVID variant, fuel additive or island."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#63",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Match the following correctly.\nPlaces recently in the news:\na) Kursk\nb) Tigray\nc) St. Martin's Island\nd) Kachin\ne) Nagorno-Karabakh\nRelated countries:\ni. Myanmar\nii. Russia\niii. Azerbaijan\niv. Ethiopia\nv. Bangladesh\nChoose the correct answer from the options below.",
+   "options": [
+    "a – ii, b – i, c – iii, d – iv, e – v",
+    "a – iii, b – ii, c – v, d – i, e – iv",
+    "a – ii, b – iv, c – v, d – i, e – iii",
+    "a – v, b – iv, c – i, d – ii, e – iii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a – ii, b – iv, c – v, d – i, e – iii\n\nExplanation: Kursk: Russia; Tigray: Ethiopia; St Martin's: Bangladesh; Kachin: Myanmar; Nagorno-Karabakh: Azerbaijan.\n\nOption (3), ii/iv/v/i/iii, matches all five; other codes misassign countries."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#64",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.plc.0013"
+   ],
+   "question": "With reference to the Union Budget 2024–25 of the Government of India:\na) The Purvodaya scheme aims at the development of Bihar, Jharkhand, Madhya Pradesh, Chhattisgarh, Andhra Pradesh and West Bengal.\nb) A plan to develop the Amritsar–Kolkata Industrial Corridor, including Patna in Bihar.\nc) Allocation of additional funds for the Hyderabad–Bengaluru Industrial Corridor.\nd) Allocation of additional funds for linking the Kosi and Mechi rivers.\nChoose the correct answer from the options below.",
+   "options": [
+    "a and c are correct",
+    "a and b are correct",
+    "c and d are correct",
+    "a, b, c and d are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) c and d are correct\n\nExplanation: Purvodaya includes Odisha and excludes MP/Chhattisgarh; the industrial node is Gaya, rather than Patna. Corridor and Kosi-Mechi statements fit.\n\nOption (3) accepts c,d; a has the wrong state list and b the wrong industrial-node city."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#65",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Consider the following statements regarding the Pradhan Mantri JI-VAN Yojana.\na) Its aim is to promote second-generation (2G) biofuel (2G ethanol), which is produced from non-food crops, agricultural residue or waste.\nb) Ethanol produced under this scheme must compulsorily be supplied to Oil Marketing Companies (OMCs) for blending.\nc) In 2G biofuel technology, sugar syrups are used for ethanol production.\nd) India's first 2G ethanol bio-refinery project was started at Bathinda in Punjab.\nChoose the correct answer from the options below.",
+   "options": [
+    "a and b are correct",
+    "a, b and c are correct",
+    "a, b and d are correct",
+    "a, b, c and d are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a and b are correct\n\nExplanation: Second-generation ethanol uses non-food biomass; molasses is not 2 G. The cited first refinery is Panipat, rather than Bathinda.\n\nOption (1) accepts a,b; c/d give the wrong feedstock and first-refinery location."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#66",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "The Göbekli Tepe site has recently been in the news. What is this site related to?",
+   "options": [
+    "An archaeological site in Turkey",
+    "A conflict-affected area of Ukraine",
+    "The place in the Pacific Ocean where 'dark oxygen' was discovered",
+    "A missile testing site in Iran"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) An archaeological site in Turkey\n\nExplanation: Göbekli Tepe is an archaeological site in Türkiye.\n\nOption (1) is Türkiye archaeology; the other descriptions concern different places/events."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#67",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.plc.0023"
+   ],
+   "question": "Which of the following statements are correct regarding the 10th Karnataka Bird Festival held in 2024?\na) The event was jointly organised by the Karnataka Forest Department, Jungle Lodges and Resorts, and the Karnataka Eco-Tourism Development Board.\nb) The event was held in the Krishna river area of Bagalkot.\nc) The state bird of Karnataka, the Indian Roller (Neelakanta), was the mascot of the event.\nd) It was decided to set up a separate cell for research on birds.",
+   "options": [
+    "a and b only",
+    "b and c only",
+    "c and d only",
+    "a and d only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a and b only\n\nExplanation: The dated organiser listing places the tenth festival in Bagalkote on 26–28 January 2024 with Greater Flamingo as mascot. Statements a,b fit option 1; c is false. The research-cell claim d remains unverified and is not endorsed. The earlier location error remains in the separate review history.\n\nOption (1) is supported by organisers/location; c is false and d remains unverified."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#68",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.4703",
+    "ent.con.4336"
+   ],
+   "question": "What is the purpose of the Amitabh Kant Committee constituted in 2023?",
+   "options": [
+    "To review stalled real estate projects and revive them.",
+    "To give suggestions to reduce the trade deficit and take measures to promote exports.",
+    "To provide a clear roadmap to revive the telecom company (BSNL).",
+    "To give suggestions to reduce the subsidy on chemical fertilisers."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) To review stalled real estate projects and revive them.\n\nExplanation: The 2023 Amitabh Kant committee addressed stalled real-estate projects.\n\nOption (1) is stalled real estate; trade, BSNL and fertiliser subsidy are unrelated mandates."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#69",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.ins.7701",
+    "ent.ins.7703"
+   ],
+   "question": "Which of the following countries are members of both the QUAD and the Middle East Quad (I2U2)?\na) India\nb) Australia\nc) USA\nd) UAE\nChoose the correct answer from the options below.",
+   "options": [
+    "a and d",
+    "a and c",
+    "c and d",
+    "b and c"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a and c\n\nExplanation: India and the United States belong to both QUAD and I 2 U 2.\n\nOption (2), a,c, is the intersection; Australia is not I 2 U 2 and UAE not QUAD."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#70",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.5925"
+   ],
+   "question": "What does the National Critical Minerals Mission recently announced by the Government relate to?\na) Its aim is to achieve self-reliance in the supply of raw materials needed for the country's economic development.\nb) To promote all stages of the critical mineral chain in India, i.e. from exploration and mining to processing of raw materials and recycling of end products.\nc) To provide production-linked incentives for the recycling of critical minerals.\nd) Its aim is to achieve self-reliance in meeting the demand of industries in the critical mineral sector.\nChoose the correct answer from the options given.",
+   "options": [
+    "a, b and d are correct",
+    "a, b and c are correct",
+    "b, c and d are correct",
+    "a, b, c and d are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a, b and d are correct\n\nExplanation: The July 2024 budget announced self-reliance, domestic production, recycling, overseas assets and the value chain:a,b,d are supported. The specific production-linked recycling incentive c is not established by the dated 2024 documents; its 2025 approval cannot validate it retrospectively. Independently option 1; candidate 4 is qualified.\n\nOption (1) contains the supported 2024 objectives; choices including c rely on an unestablished date-specific incentive claim."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#71",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.0925",
+    "ent.ins.0702",
+    "ent.ins.0705"
+   ],
+   "question": "Consider the founding of the following institutions.\na) University of Mysore\nb) The Bank of Mysore Limited (State Bank of Mysore)\nc) Kannada Sahitya Parishat\nd) Mythic Society\nChoose the correct chronological order.",
+   "options": [
+    "a, b, c, d",
+    "d, b, a, c",
+    "d, b, c, a",
+    "b, d, c, a"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) d, b, c, a\n\nExplanation: Chronology: Mythic Society 1909; Mysore Bank 1913; Kannada Sahitya Parishat 1915; Mysore University 1916.\n\nOption (3) follows increasing foundation years; other orders violate this chronology."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#72",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Match the different types of land mentioned in Chola inscriptions.\nA:\na) Brahmadeya\nb) Devadana\nc) Pallichchhandam\nd) Shalabhoga\nB:\ni. Land donated to Jaina institutions\nii. Land given for the maintenance of schools\niii. Land donated to Brahmanas\niv. Land donated to temples",
+   "options": [
+    "a – i, b – ii, c – iii, d – iv",
+    "a – iv, b – iii, c – ii, d – i",
+    "a – ii, b – iv, c – i, d – iii",
+    "a – iii, b – iv, c – i, d – ii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) a – iii, b – iv, c – i, d – ii\n\nExplanation: Brahmadeya: Brahmins; Devadana: temples; Pallichchandam: Jain institutions; Shalabhoga: schools.\n\nOption (4) matches all four land-grant terms; other codes exchange beneficiaries."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#73",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.per.0205"
+   ],
+   "question": "Assertion (A): Mahmud of Ghazni invaded India 17 times.\nReason (R): He wanted to establish an Islamic empire in India.\nChoose the correct option regarding the above Assertion and Reason.",
+   "options": [
+    "Both statements are correct and 'R' explains 'A'.",
+    "Both statements are correct but 'R' does not explain 'A'.",
+    "Statement 'A' is correct but statement 'R' is wrong.",
+    "Statement 'A' is wrong but statement 'R' is correct."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Statement 'A' is correct but statement 'R' is wrong.\n\nExplanation: The conventional count is 17 raids by Mahmud of Ghazni; plunder rather than building an Indian empire explains the campaigns.\n\nOption (3) has the intended count/motive; the number is a historical convention, not a count of every minor expedition."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#74",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.per.0307"
+   ],
+   "question": "Which of the following pair/pairs is/are correct?\na) Ramnarayan – Deputy Diwan of Bengal\nb) Shah Alam – Nawab of Bengal\nc) Shuja-ud-Daula – Nawab of Arcot\nd) Mir Jafar – Nawab of Bengal",
+   "options": [
+    "a and b are correct",
+    "b and c are correct",
+    "a and d are correct",
+    "c and d are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a and d are correct\n\nExplanation: Mir Jafar was installed as Nawab of Bengal after Plassey (1757), so d is correct. Raja Ramnarayan served as the deputy (naib) governing Bihar within the Bengal subah under the Nawab, which the paper calls 'deputy diwan of Bengal'; on that reading a and d are correct. This is the exam key's answer.\n\nOption analysis: Shah Alam II was the Mughal emperor, not Nawab of Bengal, and Shuja-ud-Daula was Nawab of Awadh, not Arcot, so options with b or c are wrong."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#75",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.per.0423",
+    "ent.evt.0410",
+    "ent.per.0425"
+   ],
+   "question": "Which of the following are correctly matched?\nEvents — Persons involved:\na) Assassination of Curzon Wyllie — Madan Lal Dhingra\nb) Assassination of Stevens — Shanti and Suniti Chowdhury\nc) Throwing a bomb in the Central Legislative Assembly — Bhagat Singh\nd) Chittagong Armoury Raid — Rajguru",
+   "options": [
+    "a and b only",
+    "a and c only",
+    "a and d only",
+    "b and c only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a and c only\n\nExplanation: Dhingra–Curzon Wyllie and Bhagat Singh–Assembly bombing(a,c) fit option 2. The victim killed by Shanti Ghosh/Suniti Chowdhury was C.G.B.Stevens, not the printed Saint Stephen. Chittagong was associated with Surya Sen,not Rajguru. Candidate 1/2/4 remains unconfirmed; option 2 follows the literal print.\n\nOption (2) accepts a,c; b requires correcting the printed victim's name, while d misidentifies the participant. Candidate accepts 1,2,4 but series is unconfirmed."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#76",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.con.3903"
+   ],
+   "question": "Match the following.\na) System software\nb) Public domain software\nc) Application software\nd) Open source software (OSS)\ni. Software that can be downloaded, viewed, modified and whose modified version can be shared\nii. Software that controls the operation and processing capability of a computer\niii. Shareware/Freeware\niv. Software written to solve a specific problem",
+   "options": [
+    "a – ii, b – iv, c – iii, d – i",
+    "a – iv, b – iii, c – ii, d – i",
+    "a – iii, b – iv, c – i, d – ii",
+    "a – ii, b – iii, c – iv, d – i"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) a – ii, b – iii, c – iv, d – i\n\nExplanation: System software controls operations; applications perform tasks and open-source code is modifiable. Public domain is not a synonym for all freeware/shareware.\n\nOption (4), ii/iii/iv/i, is intended except for the imprecise public-domain definition; other mappings misassign the clear three terms."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#77",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.sit.0843"
+   ],
+   "question": "The Hon'ble President of India, Smt. Droupadi Murmu, renamed two halls of Rashtrapati Bhavan. Identify the correctly matched pairs.\nOld name — New name:\na) Durbar Hall — Ganatantra Mandap\nb) Ashok Hall — Ashok Mandap\nc) Banquet Hall — Annapurna Mandap\nd) Durbar Hall — Swatantrata Mandap",
+   "options": [
+    "a and c only",
+    "c and d only",
+    "b and d only",
+    "a and b only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) a and b only\n\nExplanation: Durbar Hall became Ganatantra Mandap; Ashok Hall became Ashok Mandap.\n\nOption (4) has both new names; the other pairs do not match the announcement."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#78",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Why is impartiality necessary for a civil servant?\na) To serve the interests of all fairly.\nb) To uphold professional ethics.\nc) To act in favour of the majority.\nd) To strengthen the interests of the weaker sections.\ne) To act according to the spirit of the Constitution.\nIdentify the incorrect one/ones among the above.",
+   "options": [
+    "a, b and e",
+    "d only",
+    "c only",
+    "All are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) c only\n\nExplanation: Majority bias conflicts with impartiality; statement c is false.\n\nOption (3) excludes c; combinations endorsing majority bias contradict impartiality."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#79",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Soumitra Kumar Haldar is the Chairman of the CWMA. Expand CWMA.",
+   "options": [
+    "Canal Water Management Authority",
+    "Cauvery Water Management Authority",
+    "Central Water Management Authority",
+    "Cauvery Water Maintenance Authority"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Cauvery Water Management Authority\n\nExplanation: CWMA stands for Cauvery Water Management Authority.\n\nOption (2) expands the authority correctly; the other expansions change its purpose/name."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#80",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "With reference to cyber security, the expanded form of OWASP is",
+   "options": [
+    "Open Work Advanced Security Project",
+    "Open Web Application Security Project",
+    "Open Work Alternate Security Project",
+    "Open Web Application Service Plan"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Open Web Application Security Project\n\nExplanation: OWASP stands for Open Web Application Security Project.\n\nOption (2) is the standard expansion; the other phrases are not OWASP's name."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#81",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Match the following (with reference to network security).\na) Denial of service\nb) Virus\nc) Ransomware\nd) Malware\ni. Clop attack\nii. Yo-Yo attack\niii. Brain\niv. Melissa",
+   "options": [
+    "a – ii, b – i, c – iii, d – iv",
+    "a – ii, b – iv, c – i, d – iii",
+    "a – ii, b – iii, c – i, d – iv",
+    "a – iii, b – ii, c – i, d – iv"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a – ii, b – iii, c – i, d – iv\n\nExplanation: YoYo–DoS,Brain–virus, Clop–ransomware, Melissa–malware gives option 3. Melissa is also a virus and Brain also malware, so option 2 is defensible under overlapping categories. Candidate 2/3 is not certified for the unlabelled uploaded series.\n\nOption (3) is the specific mapping; option (2) swaps Brain/Melissa within overlapping malware categories. (1)/(4) misplace DoS/ransomware."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#82",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.scm.4602",
+    "ent.scm.4902",
+    "ent.scm.0001"
+   ],
+   "question": "With reference to transport infrastructure and their intended goals, match the following initiatives.\na) Gati Shakti scheme\nb) Bharatmala Pariyojana\nc) Parvatmala Pariyojana\nd) Bhoomi Rashi\ni. Creating an efficient logistics network.\nii. Developing ropeways.\niii. Making the land-acquisition process for expanding highway infrastructure online.\niv. Connecting and improving road networks and highways in India and reducing congestion.",
+   "options": [
+    "a – ii, b – iv, c – iii, d – i",
+    "a – i, b – iv, c – ii, d – iii",
+    "a – iii, b – ii, c – i, d – iv",
+    "a – i, b – iii, c – ii, d – iv"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a – i, b – iv, c – ii, d – iii\n\nExplanation: Gati Shakti: efficient network; Bharatmala: roads; Parvatmala: ropeways; Bhoomi Rashi: online land acquisition.\n\nOption (2) matches the four initiatives; other codes swap distinct transport/administrative functions."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#83",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.4024",
+    "ent.plc.0023"
+   ],
+   "question": "With reference to the concept of the 'Hindu rate of growth', which of the following statements are correct?\na) The concept was introduced in 1978 by the Indian economist Prof. Raj Krishna.\nb) The concept describes the low economic growth rate in India during the 1950s to the 1980s.\nc) The average economic growth rate was 4%.\nChoose the correct answer using the codes given below.",
+   "options": [
+    "a and b only",
+    "a only",
+    "b and c only",
+    "a, b and c"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a and b only\n\nExplanation: Raj Krishna introduced the phrase in 1978 for slow growth in 1950–1980. Government Arthapedia states about 3.5%,not the printed 4%; independently a,b only (1), different from candidate 4. Rounding must be stated rather than assumed.\n\nOption (1) excludes the inaccurate c; candidate (4) includes it. Rounding 3.5% to 4% must be explicitly stated, not assumed."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#84",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Consider the following statements with reference to TISCO.\na) It was established in 1907.\nb) It started at Sakchi.\nc) It obtained raw materials from Odisha and Chhattisgarh.\nd) TISCO gets an adequate water supply from the Kharkai and Subarnarekha rivers.\nWhich of the above statement/statements is/are correct?",
+   "options": [
+    "a and b only",
+    "b only",
+    "a only",
+    "a, b, c and d"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) a, b, c and d\n\nExplanation: TISCO was established in 1907 at Sakchi, with regional raw materials and Kharkai/Subarnarekha water; all statements are intended to fit.\n\nOption (4) includes all intended statements; other choices omit supported features."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#85",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Consider the following statements regarding 'Raitha Sanjeevini'.\na) If a farmer dies during agricultural activities, KSAMB provides compensation of Rs. 50,000.\nb) Farmers do not pay any premium under this scheme.\nc) All APMCs must compulsorily contribute to this scheme.\nd) Under this scheme, farmers are given accident compensation in the range of Rs. 1,500 to Rs. 15,000.\nWhich of the above statement/statements is/are incorrect?",
+   "options": [
+    "a and b",
+    "a and d",
+    "c only",
+    "b only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a and d\n\nExplanation: Under Raitha Sanjeevini (Karnataka State Agricultural Marketing Board), compensation for a farmer's accidental death during farm work is ₹1 lakh, not ₹50,000, and disability compensation ranges up to ₹50,000, not ₹1,500–15,000. So statements a and d are incorrect.\n\nOption analysis: Farmers pay no premium (b is correct). Statement c (compulsory contribution by all APMCs) is also arguable, which is why the provisional answer key accepted options 2 and 3; a and d are the clearly wrong statements."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#86",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Consider the following statements regarding PM-PRANAM.\na) The scheme was announced in the Union Budget 2024–25.\nb) It aims to reduce dependence on chemical fertilisers and promote organic and bio-fertilisers.\nc) Rs. 50,000 crore has been earmarked for implementing the scheme.\nd) The scheme promotes sustainable agricultural practices.\nChoose the correct answer from the options below.",
+   "options": [
+    "a, b and d are correct",
+    "a, b and c are correct",
+    "b and d are correct",
+    "a, b, c and d are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) b and d are correct\n\nExplanation: PM-PRANAM was announced in 2023–24, rather than 2024–25, with no separate ₹50,000 crore budget; b and d fit.\n\nOption (3) accepts b,d; a,c give the wrong year/funding description."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#87",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.0041"
+   ],
+   "question": "The Justice Amitava Roy Committee has recently been in the news. Consider the following points in this regard.\na) The committee was constituted by the Ministry of Law and Justice, Government of India.\nb) The committee was constituted to look into prison reforms.\nc) It is a single-member committee.\nd) Introducing telemedicine facilities in prisons is one of the suggestions given by this committee.\nChoose the correct answer from the options below.",
+   "options": [
+    "a, b and d are correct",
+    "a, b and c are correct",
+    "b and d are correct",
+    "a, b, c and d are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) b and d are correct\n\nExplanation: The Supreme Court established a prison-reform committee; telemedicine was proposed; b and d fit.\n\nOption (3) accepts b,d; other choices include the incorrect appointing body or single-member claim."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#88",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "With reference to GI tags, consider the following pairs.\na) Kani shawl – Jammu and Kashmir\nb) Kotpad handloom fabric – Jharkhand\nc) Tangaliya shawl – Assam\nd) Bhavani Jamakkalam – Tamil Nadu\nWhich of the above pairs are correctly matched?",
+   "options": [
+    "a and c only",
+    "a and d only",
+    "b and d only",
+    "b and c only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a and d only\n\nExplanation: Kani: Kashmir; Bhavani: Tamil Nadu; Kotpad: Odisha; Tangaliya: Gujarat.\n\nOption (2) accepts a,d; b,c are state mismatches."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#89",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Consider the following statements.\nStatement I: A tax is levied on the carbon emissions produced while producing goods and services.\nStatement II: A carbon tax is levied to make hidden social costs visible.\nWhich of the following options is correct regarding the above statements?",
+   "options": [
+    "Statement I is correct, but Statement II is not correct.",
+    "Statement I is not correct, but Statement II is correct.",
+    "Both Statement I and Statement II are correct, and Statement II explains Statement I.",
+    "Statement I and Statement II are correct, but Statement II does not explain Statement I."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Both Statement I and Statement II are correct, and Statement II explains Statement I.\n\nExplanation: Carbon pricing internalises external costs; both statements and their causal connection are true.\n\nOption (3) makes both true with the causal link; other choices deny a statement or the explanation."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#90",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Against whom did Carlos Alcaraz, winner of the 2024 Wimbledon men's singles title, play the final, and which country is that player from?",
+   "options": [
+    "Novak Djokovic – Spain",
+    "Rafael Nadal – Spain",
+    "Roger Federer – Switzerland",
+    "Novak Djokovic – Serbia"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Novak Djokovic – Serbia\n\nExplanation: Djokovic is Serbian and Alcaraz Spanish. Option 4 assumes the country reference asks about the final opponent.\n\nOption (4) pairs Djokovic with Serbia; option (1) wrongly makes Djokovic Spanish. The sentence's country reference is qualified."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#91",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.scm.3304"
+   ],
+   "question": "Consider the following sectors with reference to the rules of the Government of India's 'Green Credit Programme' (GCP).\na) Afforestation\nb) Water conservation\nc) Initial water pollution\nd) Waste management\ne) Mangrove conservation\nWhich of the above sectors are eligible to earn 'green credit'?",
+   "options": [
+    "a, b, c and d",
+    "b, c and e",
+    "a, b, d and e",
+    "b, c, d and e"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a, b, d and e\n\nExplanation: Forests, water management, waste and mangroves qualify; water pollution is not an activity to reward.\n\nOption (3) excludes c; all other sets include water pollution."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#92",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Consider the following statements on reducing plastic.\na) The 'Global Plastics Treaty 2024' was organised with at least 175 UN member countries.\nb) Its aim is to finalise a legal framework by 2025.\nc) India brought into force the Plastic Waste Management Amendment Rules in 2022.\nd) These rules have banned 29 types of 'single-use' plastic.\nWhich of the above statements is/are correct?",
+   "options": [
+    "a and b only",
+    "a and c only",
+    "b and c only",
+    "b and d only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a and c only\n\nExplanation: UNEA's 2022 resolution launched treaty negotiations involving 175 countries; sessions occurred in 2024 but no treaty was concluded then. India's 2022 amendment(c) fits; the 2025 deadline(b) and 29-item claim(d) are inaccurate. Option 2 treats a as negotiations, with this explicit qualification.\n\nOption (2) accepts a,c with the negotiations qualification; it must not imply a concluded 2024 treaty."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#93",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Which of the following statements regarding an adjournment motion are correct?\na) Not fewer than one hundred members must support its introduction.\nb) It should raise a definite, urgent matter of public importance.\nc) It should not cover more than one matter.\nd) It should not deal with any matter that is sub judice (under adjudication by a court).",
+   "options": [
+    "a, b, c and d",
+    "a, b and c",
+    "a, c and d",
+    "b, c and d"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) b, c and d\n\nExplanation: An adjournment motion requires support from 50 members, rather than 100; the remaining conditions fit.\n\nOption (4) excludes a; other choices keep the wrong 100-member threshold."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#94",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.0036",
+    "ent.con.0038",
+    "ent.con.0039",
+    "ent.con.0040"
+   ],
+   "question": "Match List I with List II and select the correct answer using the codes given below.\nList I:\na) Republic\nb) Secular\nc) Democratic\nd) Sovereign\nList II:\ni. The head of the State is not a hereditary monarch.\nii. The State does not recognise any religion as the State religion.\niii. The government derives its authority from the will of the people.\niv. The State is supreme internally and independent externally.",
+   "options": [
+    "a – i, b – ii, c – iii, d – iv",
+    "a – i, b – iii, c – ii, d – iv",
+    "a – ii, b – iii, c – i, d – iv",
+    "a – iii, b – ii, c – i, d – iv"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a – i, b – ii, c – iii, d – iv\n\nExplanation: Republic: nonhereditary head; secular: no official religion; democratic: popular will; sovereign: internal and external independence.\n\nOption (1), i/ii/iii/iv, has all definitions; other codes exchange the principles."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#95",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which of the following are the duties of the Prime Minister under Article 78?\na) To communicate to the President all decisions of the Council of Ministers.\nb) To obtain the prior sanction of the President before introducing a bill relating to the reorganisation of States in Parliament.\nc) To furnish such information relating to proposals for legislation as the President may call for.\nd) If the President so requires, to submit for the consideration of the Council of Ministers any matter on which a decision has been taken by a Minister but which has not been considered by the Council.\nChoose the correct answer from the codes below.",
+   "options": [
+    "a and b",
+    "a, c and d",
+    "b and d",
+    "a and c"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a, c and d\n\nExplanation: Article 78 covers communication, information and reconsideration duties; a, c and d fit.\n\nOption (2) accepts a,c,d; b is not an Article 78 duty."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#96",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Who said, \"The Indian Union is a unitary state with subsidiary federal features rather than a federal state with subsidiary unitary features\"?",
+   "options": [
+    "Dr. B. R. Ambedkar",
+    "Morris-Jones",
+    "K. C. Wheare",
+    "Ivor Jennings"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) K. C. Wheare\n\nExplanation: K. C. Wheare used the quasi-federal formulation.\n\nOption (3) is Wheare; the other scholars have different formulations."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#97",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "The total number of ministers, including the Prime Minister, in the Council of Ministers shall not exceed 15 per cent of the total number of members of the House of the People.\nChoose the correct answer regarding the above statement.",
+   "options": [
+    "It was added to the Constitution of India by the 91st Constitutional Amendment Act.",
+    "It was added to the Constitution of India by the 42nd Constitutional Amendment Act.",
+    "It was added to the Constitution of India by the 44th Constitutional Amendment Act.",
+    "It was added to the Constitution of India by the 92nd Constitutional Amendment Act."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) It was added to the Constitution of India by the 91st Constitutional Amendment Act.\n\nExplanation: The 91 st Amendment introduced the 15% ministerial limit.\n\nOption (1) is 91 st; 42 nd,44 th,92 nd did not introduce this ceiling."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#98",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "In which of the following cases does the anti-defection law NOT apply to a Member of Parliament?",
+   "options": [
+    "If a nominated member joins a political party after six months",
+    "If he/she abstains from voting in the House contrary to the direction of his/her political party",
+    "If an independent member joins a political party after the election",
+    "If he/she goes out of the party as a result of the merger of his/her party with another party"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) If he/she goes out of the party as a result of the merger of his/her party with another party\n\nExplanation: The qualifying party-merger exception applies; the other acts incur disqualification.\n\nOption (4) is the qualified merger exception; independent joining, late nominated joining and unauthorised whip defiance can disqualify."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#99",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Consider the following statements regarding the Chief Minister of a State.\na) He/she is the ex-officio chairperson of the State Disaster Management Authority.\nb) He/she is the de jure executive.\nc) He/she is the ex-officio chairperson of the State Planning Board.\nd) He/she must be a member of the Legislative Council.\nWhich of these is/are incorrect?",
+   "options": [
+    "a, b and d",
+    "a, b and c",
+    "b and d only",
+    "d only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) b and d only\n\nExplanation: The governor is the constitutional head; a chief minister need not be an MLC. Statements b and d are incorrect.\n\nOption (3) rejects b,d; the offered ex-officio chair roles a,c are the intended correct statements."
+  },
+  {
+   "key": "psi/ksp-2024-10-03-civil-psi-402-posts-kea-paper-2.json#100",
+   "exam": "ksp.psi.p2",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Consider the following provisions.\na) Securing a living wage for all workers.\nb) Promoting the welfare of the people.\nc) Freedom to manage religious affairs.\nd) Upholding and protecting the sovereignty, unity and integrity of India.\nWhich of the above provisions are non-justiciable?",
+   "options": [
+    "a and b only",
+    "a, b and c only",
+    "a, b, c and d",
+    "a, b and d only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) a, b and d only\n\nExplanation: DPSP statements a/b and fundamental duty d are nonjusticiable; religious-management right c is a fundamental right.\n\nOption (4) selects a,b,d; choices including c wrongly classify a fundamental right as nonjusticiable."
+  }
+ ]
+}

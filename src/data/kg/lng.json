@@ -5,7 +5,7 @@
   "lng.eng.0001",
   "lng.kan.0001"
  ],
- "count": 50,
+ "count": 52,
  "nodes": {
   "lng.eng.0001": {
    "id": "lng.eng.0001",
@@ -868,7 +868,8 @@
    "children": [
     "lng.eng.0024",
     "lng.eng.0025",
-    "lng.eng.0026"
+    "lng.eng.0026",
+    "lng.eng.0027"
    ],
    "also_in": [],
    "linked_from": [
@@ -979,6 +980,46 @@
    "syllabus_text": "",
    "official_no": "",
    "description": "Structure and style of essays and paragraphs.",
+   "home": "lng.eng.0023",
+   "ancestors": [
+    "lng.eng.0001",
+    "lng.eng.0023"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.english"
+   ],
+   "status": "draft"
+  },
+  "lng.eng.0027": {
+   "id": "lng.eng.0027",
+   "level": 3,
+   "kind": "topic",
+   "label": "Figures of Speech",
+   "aliases": [
+    "Simile",
+    "Metaphor",
+    "Personification",
+    "Apostrophe"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Simile, metaphor, personification, apostrophe and other figures of speech.",
    "home": "lng.eng.0023",
    "ancestors": [
     "lng.eng.0001",
@@ -1439,7 +1480,8 @@
     "lng.kan.0013",
     "lng.kan.0014",
     "lng.kan.0015",
-    "lng.kan.0016"
+    "lng.kan.0016",
+    "lng.kan.0025"
    ],
    "also_in": [],
    "linked_from": [],
@@ -1944,6 +1986,45 @@
    "ancestors": [
     "lng.kan.0001",
     "lng.kan.0022"
+   ],
+   "children": [],
+   "also_in": [],
+   "linked_from": [],
+   "links": [],
+   "exam_tags": [
+    "kpsc.fda_sda",
+    "kpsc.group_c",
+    "kea.fda_sda",
+    "kea.group_c",
+    "kea.vao",
+    "kea.transport",
+    "kea.legislature",
+    "kartet.p1",
+    "kartet.p2",
+    "gpstr",
+    "hstr",
+    "ctet",
+    "kpsc.kas.mains.kannada"
+   ],
+   "status": "draft"
+  },
+  "lng.kan.0025": {
+   "id": "lng.kan.0025",
+   "level": 3,
+   "kind": "topic",
+   "label": "Dialects & Standard Forms",
+   "aliases": [
+    "ಉಪಭಾಷೆ",
+    "ಗ್ರಾಂಥಿಕ ರೂಪ",
+    "Colloquial Kannada"
+   ],
+   "syllabus_text": "",
+   "official_no": "",
+   "description": "Regional dialects of Kannada and converting colloquial (rustic) words and sentences into standard written form.",
+   "home": "lng.kan.0011",
+   "ancestors": [
+    "lng.kan.0001",
+    "lng.kan.0011"
    ],
    "children": [],
    "also_in": [],

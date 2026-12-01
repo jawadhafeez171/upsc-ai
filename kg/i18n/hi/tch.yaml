@@ -1,0 +1,617 @@
+# Hindi labels for tch nodes. Keyed by node ID; see kg/SCHEMA.md section 12a.
+# method: rule = pattern rule (rules.yaml); draft = drafted with glossary.yaml; manual = by hand.
+# status: machine = not yet checked by a person; reviewed = checked. Re-running the fill keeps reviewed/manual entries.
+lang: hi
+entries:
+  tch.cdp.0001:
+    label: बाल विकास एवं शैक्षिक मनोविज्ञान
+    status: machine
+    method: draft
+    source: Child Development & Educational Psychology
+  tch.cdp.0002:
+    label: बालक की वृद्धि एवं विकास
+    status: machine
+    method: draft
+    source: Growth & Development of the Child
+  tch.cdp.0003:
+    label: बाल विकास की अवस्थाएँ
+    status: machine
+    method: draft
+    source: Stages of Child Development
+  tch.cdp.0004:
+    label: विकास के सिद्धांत
+    status: machine
+    method: draft
+    source: Principles of Development
+  tch.cdp.0005:
+    label: आनुवंशिकता एवं पर्यावरण
+    status: machine
+    method: draft
+    source: Heredity & Environment
+  tch.cdp.0006:
+    label: समाजीकरण, आत्म-संप्रत्यय एवं लैंगिक पहचान
+    status: machine
+    method: draft
+    source: Socialisation, Self-Concept & Gender Identity
+  tch.cdp.0007:
+    label: विकास के सिद्धांत (मनोवैज्ञानिक)
+    status: machine
+    method: draft
+    source: Theories of Development
+  tch.cdp.0008:
+    label: पियाजे का संज्ञानात्मक विकास सिद्धांत
+    status: machine
+    method: draft
+    source: Piaget's Cognitive Development Theory
+  tch.cdp.0009:
+    label: वायगोत्स्की का सामाजिक-सांस्कृतिक सिद्धांत
+    status: machine
+    method: draft
+    source: Vygotsky's Socio-Cultural Theory
+  tch.cdp.0010:
+    label: कोलबर्ग का नैतिक विकास सिद्धांत
+    status: machine
+    method: draft
+    source: Kohlberg's Moral Development Theory
+  tch.cdp.0011:
+    label: एरिक्सन का मनोसामाजिक सिद्धांत
+    status: machine
+    method: draft
+    source: Erikson's Psychosocial Theory
+  tch.cdp.0012:
+    label: भाषा एवं चिंतन
+    status: machine
+    method: draft
+    source: Language & Thought
+  tch.cdp.0013:
+    label: विकास के अन्य सिद्धांत
+    status: machine
+    method: draft
+    source: Other Theories of Development
+  tch.cdp.0014:
+    label: बुद्धि, सृजनात्मकता एवं भावनात्मक बुद्धिमत्ता
+    status: machine
+    method: draft
+    source: Intelligence, Creativity & Emotional Intelligence
+  tch.cdp.0015:
+    label: बुद्धि के सिद्धांत
+    status: machine
+    method: draft
+    source: Theories of Intelligence
+  tch.cdp.0016:
+    label: बुद्धि का मापन
+    status: machine
+    method: draft
+    source: Measurement of Intelligence
+  tch.cdp.0017:
+    label: शिक्षा में भावनात्मक बुद्धिमत्ता
+    status: machine
+    method: draft
+    source: Emotional Intelligence in Education
+  tch.cdp.0018:
+    label: सृजनात्मकता
+    status: machine
+    method: draft
+    source: Creativity
+  tch.edp.0001:
+    label: शिक्षा नीतियाँ एवं प्रणालियाँ
+    status: machine
+    method: draft
+    source: Education Policies & Systems
+  tch.edp.0002:
+    label: शिक्षा नीतियाँ, अधिनियम एवं ढाँचे
+    status: machine
+    method: draft
+    source: Education Policies, Acts & Frameworks
+  tch.edp.0003:
+    label: विद्यालयों में राष्ट्रीय शिक्षा नीति 2020
+    status: machine
+    method: draft
+    source: NEP 2020 in Schools
+  tch.edp.0004:
+    label: शिक्षा का अधिकार अधिनियम के उपबंध
+    status: machine
+    method: draft
+    source: RTE Act Provisions
+  tch.edp.0005:
+    label: राष्ट्रीय पाठ्यचर्या रूपरेखाएँ
+    status: machine
+    method: draft
+    source: National Curriculum Frameworks
+  tch.edp.0006:
+    label: शिक्षा आयोग एवं पूर्ववर्ती नीतियाँ
+    status: machine
+    method: draft
+    source: Education Commissions & Earlier Policies
+  tch.edp.0008:
+    label: शैक्षिक विचारक एवं दर्शन
+    status: machine
+    method: draft
+    source: Educational Thinkers & Philosophies
+  tch.edp.0009:
+    label: पाश्चात्य शैक्षिक विचारक
+    status: machine
+    method: draft
+    source: Western Educational Thinkers
+  tch.edp.0010:
+    label: भारतीय शैक्षिक विचारक
+    status: machine
+    method: draft
+    source: Indian Educational Thinkers
+  tch.edp.0011:
+    label: उच्च शिक्षा प्रणाली
+    status: machine
+    method: draft
+    source: Higher Education System
+  tch.edp.0012:
+    label: नियामक एवं गुणवत्ता आश्वासन
+    status: machine
+    method: draft
+    source: Regulators & Quality Assurance
+  tch.edp.0013:
+    label: प्राचीन शिक्षा केंद्र
+    status: machine
+    method: draft
+    source: Ancient Centres of Learning
+  tch.edp.0014:
+    label: स्वतंत्रता के बाद उच्च शिक्षा का विकास
+    status: machine
+    method: draft
+    source: Evolution of Higher Education after Independence
+  tch.edp.0015:
+    label: पारंपरिक, मुक्त एवं दूरस्थ शिक्षा
+    status: machine
+    method: draft
+    source: Conventional, Open & Distance Learning
+  tch.edp.0016:
+    label: मूल्य, पर्यावरण एवं कौशल शिक्षा
+    status: machine
+    method: draft
+    source: Value, Environmental & Skill Education
+  tch.hed.0001:
+    label: शिक्षण एवं शोध अभिवृत्ति
+    status: machine
+    method: draft
+    source: Teaching & Research Aptitude
+  tch.hed.0002:
+    label: शिक्षण अभिवृत्ति
+    status: machine
+    method: draft
+    source: Teaching Aptitude
+  tch.hed.0003:
+    label: शिक्षण की अवधारणा, उद्देश्य एवं स्तर
+    status: machine
+    method: draft
+    source: Concept, Objectives & Levels of Teaching
+  tch.hed.0004:
+    label: शिक्षार्थी की विशेषताएँ
+    status: machine
+    method: draft
+    source: Learner Characteristics
+  tch.hed.0005:
+    label: शिक्षण को प्रभावित करने वाले कारक
+    status: machine
+    method: draft
+    source: Factors Affecting Teaching
+  tch.hed.0006:
+    label: उच्च शिक्षा में शिक्षण विधियाँ
+    status: machine
+    method: draft
+    source: Methods of Teaching in Higher Education
+  tch.hed.0007:
+    label: शिक्षण सहायता एवं मूल्यांकन प्रणालियाँ
+    status: machine
+    method: draft
+    source: Teaching Support & Evaluation Systems
+  tch.hed.0008:
+    label: शोध अभिवृत्ति
+    status: machine
+    method: draft
+    source: Research Aptitude
+  tch.hed.0009:
+    label: शोध के प्रकार
+    status: machine
+    method: draft
+    source: Types of Research
+  tch.hed.0010:
+    label: शोध प्रक्रिया एवं प्रतिचयन
+    status: machine
+    method: draft
+    source: Research Process & Sampling
+  tch.hed.0011:
+    label: आँकड़ा संग्रह के उपकरण
+    status: machine
+    method: draft
+    source: Tools of Data Collection
+  tch.hed.0012:
+    label: शोध नैतिकता एवं संदर्भ लेखन
+    status: machine
+    method: draft
+    source: Research Ethics & Referencing
+  tch.hed.0013:
+    label: शोध प्रबंध एवं लेख लेखन
+    status: machine
+    method: draft
+    source: Thesis & Article Writing
+  tch.hed.0014:
+    label: संप्रेषण
+    status: machine
+    method: draft
+    source: Communication
+  tch.hed.0015:
+    label: संप्रेषण का अर्थ एवं प्रकार
+    status: machine
+    method: draft
+    source: Meaning & Types of Communication
+  tch.hed.0016:
+    label: संप्रेषण के मॉडल
+    status: machine
+    method: draft
+    source: Models of Communication
+  tch.hed.0017:
+    label: प्रभावी एवं कक्षा संप्रेषण
+    status: machine
+    method: draft
+    source: Effective & Classroom Communication
+  tch.hed.0018:
+    label: जनसंचार माध्यम एवं समाज
+    status: machine
+    method: draft
+    source: Mass Media & Society
+  tch.hed.0019:
+    label: बोधगम्यता (प्रश्नपत्र 1)
+    status: machine
+    method: draft
+    source: Comprehension (Paper 1)
+  tch.hed.0020:
+    label: तार्किक विवेचन (प्रश्नपत्र 1)
+    status: machine
+    method: draft
+    source: Logical Reasoning (Paper 1)
+  tch.hed.0021:
+    label: 'भारतीय तर्कशास्त्र: प्रमाण एवं अनुमान'
+    status: machine
+    method: draft
+    source: 'Indian Logic: Pramanas & Anumana'
+  tch.hed.0022:
+    label: निगमनात्मक एवं आगमनात्मक तर्क
+    status: machine
+    method: draft
+    source: Deductive & Inductive Reasoning
+  tch.hed.0023:
+    label: गणितीय तर्क एवं आँकड़ा निर्वचन
+    status: machine
+    method: draft
+    source: Mathematical Reasoning & Data Interpretation
+  tch.hed.0024:
+    label: उच्च शिक्षा में आईसीटी
+    status: machine
+    method: draft
+    source: ICT in Higher Education
+  tch.hed.0025:
+    label: उच्च शिक्षा में आईसीटी एवं ई-शासन
+    status: machine
+    method: draft
+    source: ICT in Higher Education & E-Governance
+  tch.hed.0026:
+    label: लोग, विकास एवं पर्यावरण
+    status: machine
+    method: draft
+    source: People, Development & Environment
+  tch.hed.0027:
+    label: विकास एवं पर्यावरण
+    status: machine
+    method: draft
+    source: Development & Environment
+  tch.inc.0001:
+    label: समावेशी शिक्षा एवं विशेष आवश्यकताएँ
+    status: machine
+    method: draft
+    source: Inclusive Education & Special Needs
+  tch.inc.0002:
+    label: अधिगम अक्षमताएँ एवं तंत्रिका-विकासात्मक आवश्यकताएँ
+    status: machine
+    method: draft
+    source: Learning Disabilities & Neurodevelopmental Needs
+  tch.inc.0003:
+    label: विशिष्ट अधिगम अक्षमताएँ
+    status: machine
+    method: draft
+    source: Specific Learning Disabilities
+  tch.inc.0004:
+    label: एडीएचडी
+    aliases:
+    - अवधान-अभाव अतिसक्रियता विकार
+    status: machine
+    method: draft
+    source: ADHD
+  tch.inc.0005:
+    label: ऑटिज़्म स्पेक्ट्रम विकार
+    status: machine
+    method: draft
+    source: Autism Spectrum Disorder
+  tch.inc.0006:
+    label: प्रतिभाशाली एवं वंचित शिक्षार्थी
+    status: machine
+    method: draft
+    source: Gifted & Disadvantaged Learners
+  tch.inc.0007:
+    label: प्रतिभाशाली एवं मेधावी शिक्षार्थी
+    status: machine
+    method: draft
+    source: Gifted & Talented Learners
+  tch.inc.0008:
+    label: वंचित शिक्षार्थी एवं सामाजिक-आर्थिक रूप से वंचित समूह
+    status: machine
+    method: draft
+    source: Disadvantaged Learners & SEDGs
+  tch.inc.0009:
+    label: जेंडर एवं समावेशी कक्षाएँ
+    status: machine
+    method: draft
+    source: Gender & Inclusive Classrooms
+  tch.inc.0010:
+    label: कानून, योजनाएँ एवं सहायक प्रौद्योगिकी
+    status: machine
+    method: draft
+    source: Laws, Plans & Assistive Technology
+  tch.inc.0011:
+    label: शिक्षा से संबंधित दिव्यांगता कानून
+    status: machine
+    method: draft
+    source: Disability Laws for Education
+  tch.inc.0012:
+    label: व्यक्तिगत शिक्षा योजना एवं अधिगम का सार्वभौमिक प्रारूप
+    status: machine
+    method: draft
+    source: IEP & Universal Design for Learning
+  tch.inc.0013:
+    label: सहायक प्रौद्योगिकियाँ
+    status: machine
+    method: draft
+    source: Assistive Technologies
+  tch.lrn.0001:
+    label: अधिगम, संज्ञान एवं अभिप्रेरणा
+    status: machine
+    method: draft
+    source: Learning, Cognition & Motivation
+  tch.lrn.0002:
+    label: अधिगम के व्यवहारवादी सिद्धांत
+    status: machine
+    method: draft
+    source: Behaviourist Theories of Learning
+  tch.lrn.0003:
+    label: शास्त्रीय अनुबंधन (पावलोव)
+    status: machine
+    method: draft
+    source: Classical Conditioning (Pavlov)
+  tch.lrn.0004:
+    label: क्रियाप्रसूत अनुबंधन (स्किनर)
+    status: machine
+    method: draft
+    source: Operant Conditioning (Skinner)
+  tch.lrn.0005:
+    label: प्रयास एवं त्रुटि अधिगम (थॉर्नडाइक)
+    status: machine
+    method: draft
+    source: Trial and Error Learning (Thorndike)
+  tch.lrn.0006:
+    label: संज्ञानात्मक एवं सामाजिक अधिगम सिद्धांत
+    status: machine
+    method: draft
+    source: Cognitive & Social Learning Theories
+  tch.lrn.0007:
+    label: अंतर्दृष्टि अधिगम (गेस्टाल्ट)
+    status: machine
+    method: draft
+    source: Insight Learning (Gestalt)
+  tch.lrn.0008:
+    label: सामाजिक अधिगम सिद्धांत (बंडूरा)
+    status: machine
+    method: draft
+    source: Social Learning Theory (Bandura)
+  tch.lrn.0009:
+    label: खोज अधिगम (ब्रूनर)
+    status: machine
+    method: draft
+    source: Discovery Learning (Bruner)
+  tch.lrn.0010:
+    label: रचनावाद एवं 5ई मॉडल
+    status: machine
+    method: draft
+    source: Constructivism & the 5E Model
+  tch.lrn.0011:
+    label: सूचना प्रसंस्करण एवं स्मृति
+    status: machine
+    method: draft
+    source: Information Processing & Memory
+  tch.lrn.0012:
+    label: बच्चे कैसे सोचते एवं सीखते हैं
+    status: machine
+    method: draft
+    source: How Children Think & Learn
+  tch.lrn.0013:
+    label: अभिप्रेरणा, व्यक्तित्व एवं अधिगम के कारक
+    status: machine
+    method: draft
+    source: Motivation, Personality & Factors in Learning
+  tch.lrn.0014:
+    label: मास्लो का आवश्यकता पदानुक्रम
+    status: machine
+    method: draft
+    source: Maslow's Hierarchy of Needs
+  tch.lrn.0015:
+    label: आंतरिक एवं बाह्य अभिप्रेरणा
+    status: machine
+    method: draft
+    source: Intrinsic & Extrinsic Motivation
+  tch.lrn.0016:
+    label: अधिगम अंतरण
+    status: machine
+    method: draft
+    source: Transfer of Learning
+  tch.lrn.0017:
+    label: अधिगम को प्रभावित करने वाले कारक
+    status: machine
+    method: draft
+    source: Factors Influencing Learning
+  tch.lrn.0018:
+    label: व्यक्तित्व एवं समायोजन
+    status: machine
+    method: draft
+    source: Personality & Adjustment
+  tch.ped.0001:
+    label: शिक्षाशास्त्र, पाठ्यचर्या एवं आकलन
+    status: machine
+    method: draft
+    source: Pedagogy, Curriculum & Assessment
+  tch.ped.0002:
+    label: शिक्षण विधियाँ एवं अधिगम सामग्री
+    status: machine
+    method: draft
+    source: Teaching Methods & Learning Materials
+  tch.ped.0003:
+    label: बाल-केंद्रित बनाम शिक्षक-केंद्रित विधियाँ
+    status: machine
+    method: draft
+    source: Child-Centred vs Teacher-Centred Methods
+  tch.ped.0004:
+    label: सहकारी एवं सहयोगात्मक अधिगम
+    status: machine
+    method: draft
+    source: Cooperative & Collaborative Learning
+  tch.ped.0005:
+    label: विद्यालयी शिक्षा में आईसीटी
+    status: machine
+    method: draft
+    source: ICT in School Education
+  tch.ped.0006:
+    label: ब्लूम की वर्गिकी
+    status: machine
+    method: draft
+    source: Bloom's Taxonomy
+  tch.ped.0007:
+    label: आकलन एवं मूल्यांकन
+    status: machine
+    method: draft
+    source: Assessment & Evaluation
+  tch.ped.0008:
+    label: अधिगम के लिए, अधिगम का एवं अधिगम के रूप में आकलन
+    status: machine
+    method: draft
+    source: Assessment For, Of & As Learning
+  tch.ped.0009:
+    label: सतत एवं व्यापक मूल्यांकन
+    status: machine
+    method: draft
+    source: Continuous & Comprehensive Evaluation
+  tch.ped.0010:
+    label: मूल्यांकन के उपकरण
+    status: machine
+    method: draft
+    source: Evaluation Tools
+  tch.ped.0011:
+    label: अच्छे परीक्षण के गुण
+    status: machine
+    method: draft
+    source: Qualities of a Good Test
+  tch.ped.0012:
+    label: निदानात्मक परीक्षण एवं उपचारात्मक शिक्षण
+    status: machine
+    method: draft
+    source: Diagnostic Testing & Remedial Teaching
+  tch.ped.0013:
+    label: क्रियात्मक शोध एवं कक्षा प्रबंधन
+    status: machine
+    method: draft
+    source: Action Research & Classroom Management
+  tch.ped.0014:
+    label: क्रियात्मक शोध
+    status: machine
+    method: draft
+    source: Action Research
+  tch.ped.0015:
+    label: कक्षा प्रबंधन
+    status: machine
+    method: draft
+    source: Classroom Management
+  tch.ssp.0001:
+    label: विषय शिक्षाशास्त्र
+    status: machine
+    method: draft
+    source: Subject Pedagogies
+  tch.ssp.0002:
+    label: गणित का शिक्षाशास्त्र
+    status: machine
+    method: draft
+    source: Pedagogy of Mathematics
+  tch.ssp.0003:
+    label: गणित की प्रकृति एवं मूल्य
+    status: machine
+    method: draft
+    source: Nature & Values of Mathematics
+  tch.ssp.0004:
+    label: वैन हीले स्तर एवं संख्या बोध
+    status: machine
+    method: draft
+    source: Van Hiele Levels & Number Sense
+  tch.ssp.0005:
+    label: गणितीय भ्रांतियाँ एवं गणित भय
+    status: machine
+    method: draft
+    source: Mathematical Misconceptions & Math Anxiety
+  tch.ssp.0006:
+    label: विज्ञान एवं पर्यावरण अध्ययन का शिक्षाशास्त्र
+    status: machine
+    method: draft
+    source: Pedagogy of Science & EVS
+  tch.ssp.0007:
+    label: वैज्ञानिक अन्वेषण एवं प्रक्रिया कौशल
+    status: machine
+    method: draft
+    source: Scientific Inquiry & Process Skills
+  tch.ssp.0008:
+    label: पर्यावरण अध्ययन के विषय
+    status: machine
+    method: draft
+    source: EVS Themes
+  tch.ssp.0009:
+    label: प्रयोगशालाएँ, किट एवं प्रदर्शनियाँ
+    status: machine
+    method: draft
+    source: Laboratories, Kits & Exhibitions
+  tch.ssp.0010:
+    label: सामाजिक विज्ञान का शिक्षाशास्त्र
+    status: machine
+    method: draft
+    source: Pedagogy of Social Science
+  tch.ssp.0011:
+    label: सामाजिक विज्ञान शिक्षण की प्रकृति
+    status: machine
+    method: draft
+    source: Nature of Social Science Teaching
+  tch.ssp.0012:
+    label: स्रोत, मानचित्र एवं समयरेखाएँ
+    status: machine
+    method: draft
+    source: Sources, Maps & Timelines
+  tch.ssp.0013:
+    label: भाषा का शिक्षाशास्त्र
+    status: machine
+    method: draft
+    source: Pedagogy of Language
+  tch.ssp.0014:
+    label: सुनना, बोलना, पढ़ना, लिखना कौशल
+    status: machine
+    method: draft
+    source: LSRW Skills
+  tch.ssp.0015:
+    label: भाषा अर्जन के सिद्धांत
+    status: machine
+    method: draft
+    source: Language Acquisition Theories
+  tch.ssp.0016:
+    label: भाषा शिक्षण के उपागम
+    status: machine
+    method: draft
+    source: Language Teaching Approaches

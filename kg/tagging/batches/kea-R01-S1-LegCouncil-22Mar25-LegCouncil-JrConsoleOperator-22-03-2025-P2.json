@@ -1,0 +1,1697 @@
+{
+ "slug": "kea-R01-S1-LegCouncil-22Mar25-LegCouncil-JrConsoleOperator-22-03-2025-P2",
+ "file": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json",
+ "exam": "kea.legislature",
+ "items": [
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#1",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.4979"
+   ],
+   "question": "Which of the following is a connectionless protocol?",
+   "options": [
+    "TCP",
+    "UDP",
+    "FTP",
+    "SMTP"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) UDP\n\nExplanation: UDP (User Datagram Protocol) sends datagrams without establishing a connection, with no handshake, acknowledgement or guaranteed delivery.\n\nOptions 1, 3 and 4 are incorrect: TCP is connection-oriented, and FTP and SMTP run over TCP."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#2",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Which of the following is NOT a feature of MPLS [Multi Protocol Label Switching]?",
+   "options": [
+    "MPLS operates at layer 2.5 between layer 2 and layer 3",
+    "MPLS uses labels to forward packets based on predetermined routes",
+    "MPLS allows for traffic engineering by controlling the path of data flows",
+    "MPLS supports only IP traffic and does not work with non-IP protocols"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) MPLS supports only IP traffic and does not work with non-IP protocols\n\nExplanation: As its name says, MPLS is 'multi-protocol' – it can carry IP as well as non-IP traffic (ATM, Frame Relay, Ethernet pseudowires). So statement 4 is not a feature.\n\nOptions 1, 2 and 3 are genuine features: it works at 'layer 2.5', forwards on labels along label-switched paths, and supports traffic engineering."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#3",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.4980"
+   ],
+   "question": "What is the maximum number of devices that can be addressed using a class C IP address?",
+   "options": [
+    "254",
+    "256",
+    "512",
+    "1024"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 254\n\nExplanation: A class C network has 8 host bits: 2⁸ = 256 addresses, minus the network and broadcast addresses = 254 usable host addresses.\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#4",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.4977",
+    "ent.ins.1107"
+   ],
+   "question": "Which of the following statements are true about ethernet protocol?\na) Ethernet operates at the data link layer of the OSI model\nb) Ethernet uses MAC addresses to identify devices within local network\nc) Ethernet is a wireless communication protocol\nd) Ethernet uses a token based method for collision detection.",
+   "options": [
+    "a and b only",
+    "a, b and c only",
+    "a and d only",
+    "c and d only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a and b only\n\nExplanation: Statements a and b are true: Ethernet (IEEE 802.3) works at the physical and data-link layers and identifies stations by 48-bit MAC addresses.\n\nStatement c is false (Ethernet is wired; Wi-Fi is 802.11) and d is false (Ethernet uses CSMA/CD, not token passing, which belongs to Token Ring). Hence 'a and b only'."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#5",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Steps in which sequence occur when a packet is lost during TCP transmission?",
+   "options": [
+    "Timeout → Retransmission → Acknowledgement",
+    "Acknowledgement → Timeout → Retransmission",
+    "Retransmission → Timeout → Acknowledgement",
+    "Timeout → Acknowledgement → Retransmission"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Timeout → Retransmission → Acknowledgement\n\nExplanation: If a segment is lost, no ACK arrives, the sender's retransmission timer expires (timeout), the segment is retransmitted, and the receiver then acknowledges it.\n\nOptions 2, 3 and 4 are incorrect sequences."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#6",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Which of the following statements are true about the BGP (Border Gateway Protocol)?\na) BGP is a distance vector routing protocol\nb) BGP is used for routing between different autonomous systems\nc) BGP is a path vector protocol\nd) BGP uses hop count as its routing metric",
+   "options": [
+    "b and c",
+    "a and b",
+    "b and d",
+    "a, b and d"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) b and c\n\nExplanation: Statements b and c are true: BGP is the exterior gateway protocol that routes between autonomous systems, and it is a path-vector protocol (it carries the AS-path).\n\nStatement a is false (it is path vector, not distance vector) and d is false (BGP selects routes by path attributes/policies, not hop count – RIP uses hop count). Hence 'b and c'."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#7",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.4977"
+   ],
+   "question": "Match the following OSI layers with their respective functions.\nLayer\na. Application layer\nb. Transport layer\nc. Network layer\nd. Data link layer\nFunction\ni) Provides reliable data transfer between hosts\nii) Provides error detection and correction.\niii) Provides end-to-end communication and network services\niv) Defines how data is transferred over the Physical medium",
+   "options": [
+    "a – i, b – ii, c – iv, d – iii",
+    "a – iii, b – i, c – iv, d – ii",
+    "a – iii, b – i, c – ii, d – iv",
+    "a – iv, b – iii, c – i, d – ii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a – iii, b – i, c – iv, d – ii\n\nExplanation: As per the key: Application – network services to users (iii); Transport – reliable host-to-host data transfer (i); Network – how data moves across the network (iv); Data link – error detection and correction on a link (ii). So a–iii, b–i, c–iv, d–ii.\n\nOptions 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#8",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Match the routing protocols with their characteristics.\na) RIP\nb) OSPF\nc) BGP\nd) EIGRP\ni) Uses link state algorithm\nii) Uses distance vector algorithm\niii) Path - vector protocol used for inter-domain routing\niv) Hybrid of distance vector and link state protocols",
+   "options": [
+    "a – ii, b – i, c – iii, d – iv",
+    "a – i, b – ii, c – iv, d – iii",
+    "a – ii, b – i, c – iv, d – iii",
+    "a – i, b – iv, c – iii, d – ii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a – ii, b – i, c – iii, d – iv\n\nExplanation: RIP – distance vector (ii); OSPF – link state (i); BGP – path vector for inter-domain routing (iii); EIGRP – advanced/hybrid distance-vector (iv).\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#9",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Which is the correct sequence of operations in the IP datagram encapsulation process?",
+   "options": [
+    "Segment → Packet → Frame → Bit",
+    "Bit → Frame → Packet → Segment",
+    "Frame → Packet → Segment → Bit",
+    "Segment → Frame → Bit → Packet"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Segment → Packet → Frame → Bit\n\nExplanation: Going down the stack, transport-layer segments are encapsulated into network-layer packets, then into data-link frames, and finally transmitted as bits.\n\nOptions 2, 3 and 4 are incorrect (option 2 is de-encapsulation)."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#10",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which of the following statements are true about the Internet Protocol (IP)?\na. IP provides reliable end-to-end communication\nb. IP is connectionless protocol\nc. Internet Protocol uses IP addresses to deliver packets\nd. IP guarantees the order of packet delivery",
+   "options": [
+    "a, c and d",
+    "b and c",
+    "a, b and c",
+    "a, b and d"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) b and c\n\nExplanation: Statements b and c are true: IP is a connectionless, best-effort protocol that routes packets using IP addresses.\n\nStatements a and d are false: reliability and in-order delivery are provided by TCP, not IP. Hence 'b and c'."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#11",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.ins.1107"
+   ],
+   "question": "Considering the following statements, choose the correct option.\nAssertion (A): ARP (Address Resolution Protocol) is used to map IP addresses to MAC addresses\nReason (R): ARP is used only in IPV4 networks and is not necessary in IPV6",
+   "options": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+    "(A) is correct but (R) is incorrect",
+    "Both (A) and (R) are incorrect"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) (A) is correct but (R) is incorrect\n\nExplanation: As per the key, (A) is correct – ARP resolves IPv4 addresses to MAC addresses – and (R) is treated as incorrect.\n\nOptions 1, 2 and 4 are incorrect as per the key. (Note: IPv6 replaces ARP with the Neighbor Discovery Protocol, so (R) is arguably true but not an explanation of (A), which would make option 2 defensible; the answer follows the KEA final key.)"
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#12",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.4980"
+   ],
+   "question": "Match the following IP address classes with their default subnet mask\nIP address class\na. Class A\nb. Class B\nc. Class C\nd. Class D\nSubnet mask\ni. 255.255.0.0\nii. 255.255.255.0\niii. 255.0.0.0.\niv. N/A (Multicast Address)",
+   "options": [
+    "a – i, b – iii, c – iv, d – ii",
+    "a – ii, b – iv, c – i, d – iii",
+    "a – iii, b – i, c – ii, d – iv",
+    "a – iii, b – i, c – iv, d – ii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a – iii, b – i, c – ii, d – iv\n\nExplanation: Class A – 255.0.0.0 (iii); Class B – 255.255.0.0 (i); Class C – 255.255.255.0 (ii); Class D is reserved for multicast and has no default mask (iv).\n\nOptions 1, 2 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#13",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which is the correct sequence of steps for selecting an Access Point (AP)?\na. The node sends a probe frame\nb. The AP replies with an association response frame\nc. All APs within reach reply with a probe response frame\nd. The node selects one of the access points and sends an AP an Association Request Frame.",
+   "options": [
+    "a → b → d → c",
+    "a → c → d → b",
+    "a → c → b → d",
+    "a → b → c → d"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a → c → d → b\n\nExplanation: In active scanning (IEEE 802.11) the station sends a probe request (a), APs in range send probe responses (c), the station chooses one and sends an association request (d), and the chosen AP returns an association response (b).\n\nOptions 1, 3 and 4 are incorrect sequences."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#14",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "In TCP sliding window mechanism, which is the correct sequence of events when the receiver gets a segment?",
+   "options": [
+    "Sequence number check → Data Transfer → Buffering → Acknowledgement",
+    "Sequence number check → Buffering → Data Transfer → Acknowledgement",
+    "Data Transfer → Buffering → Acknowledgement → Sequence number check",
+    "Acknowledgement → Sequence number check → Data Transfer → Buffering"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Sequence number check → Buffering → Data Transfer → Acknowledgement\n\nExplanation: The receiver first checks the sequence number (in-window, in-order), buffers the data, delivers it to the application, and then sends an acknowledgement advertising the updated window.\n\nOptions 1, 3 and 4 are incorrect sequences."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#15",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.4976",
+    "ent.ins.1107"
+   ],
+   "question": "What is the maximum length of an MAC address?",
+   "options": [
+    "32 bits",
+    "48 bits",
+    "64 bits",
+    "128 bits"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 48 bits\n\nExplanation: A MAC (EUI-48) address is 48 bits (6 bytes), usually written as 12 hexadecimal digits.\n\nOptions 1, 3 and 4 are incorrect: 32 bits is IPv4 and 128 bits is IPv6."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#16",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.3911"
+   ],
+   "question": "Which of the following is NOT a high-level programming language?",
+   "options": [
+    "Python",
+    "Java",
+    "Assembly",
+    "C++"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Assembly\n\nExplanation: Assembly language is a low-level language with mnemonics mapping closely to machine instructions.\n\nOptions 1, 2 and 4 are high-level languages."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#17",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Which one of the following computer networks is built on top of another network?",
+   "options": [
+    "Prior Network",
+    "Chief Network",
+    "Prime Network",
+    "Overlay Network"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Overlay Network\n\nExplanation: An overlay network is a virtual network built on top of an existing network (e.g. P2P networks and VPNs over the Internet).\n\nOptions 1, 2 and 3 are not standard network types."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#18",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "The clock speed of a microprocessor is measured in",
+   "options": [
+    "Hertz",
+    "Bytes",
+    "Bits",
+    "Instructions per second"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Hertz\n\nExplanation: Clock speed is the frequency of the clock – cycles per second – measured in hertz (MHz/GHz).\n\nOptions 2, 3 and 4 are incorrect: bytes/bits measure data; instructions per second (MIPS) measures throughput."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#19",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "What is the key advantage of using a superscalar architecture in processor?",
+   "options": [
+    "Increased clock speed",
+    "Reduced power consumption",
+    "Ability to execute multiple instructions per clock cycle",
+    "Simplicity of design"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Ability to execute multiple instructions per clock cycle\n\nExplanation: A superscalar processor has multiple execution units and can issue and execute more than one instruction per clock cycle (IPC > 1).\n\nOptions 1, 2 and 4 are incorrect: superscalar designs are more complex and power-hungry, and do not by themselves raise the clock rate."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#20",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Considering the following statements, choose the correct option.\nAssertion (A): A system with multiple cores can provide better performance than a single core system for highly parallel tasks\nReason (R): Multiple cores allow simultaneous execution of multiple instructions, thereby speeding up tasks that can be divided into smaller parallel tasks.",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Both (A) and (R) are true and (R) is the correct explanation of (A)\n\nExplanation: Both are true, and the ability of multiple cores to run parallel threads simultaneously (R) is exactly why multicore systems outperform single-core ones on parallel workloads (A).\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#21",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.ins.1107"
+   ],
+   "question": "Which of the following types of processors, typically use specialized architecture?\n(a) GPUs (Graphics Processing Units)\n(b) DSPs (Digital Signal Processors)\n(c) FPGAs (Field Programmable Gate Arrays)\n(d) RISC Processors",
+   "options": [
+    "a and b only",
+    "a, b and c only",
+    "a, b and d only",
+    "a, b, c and d"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a, b and c only\n\nExplanation: GPUs (massively parallel SIMD cores), DSPs (MAC units, Harvard architecture) and FPGAs (reconfigurable logic) are specialised architectures for particular workloads. So a, b and c.\n\nRISC processors are general-purpose CPUs with a reduced instruction set, so options 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#22",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Match the following instruction types with their examples\nInstruction type\na. Data Transfer\nb. Arithmetic\nc. Branching\nd. Logic\nExamples\ni. ADD, SUB\nii. MOV, LDA, STA\niii. BEQ, JUMP\niv. AND, OR",
+   "options": [
+    "a – ii, b – i, c – iii, d – iv",
+    "a – ii, b – i, c – iv, d – iii",
+    "a – iii, b – i, c – ii, d – iv",
+    "a – iii, b – ii, c – i, d – iv"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a – ii, b – i, c – iii, d – iv\n\nExplanation: Data transfer – MOV, LDA, STA (ii); arithmetic – ADD, SUB (i); branching – BEQ, JUMP (iii); logic – AND, OR (iv).\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#23",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Given\nL1 Cache: Hit time = 2 cycles, Miss rate = 10%, Miss penalty = 50 cycles\nL2 Cache: Hit time = 10 cycles, Miss rate = 5%, Miss Penalty = 100 cycles\nWhat is the average memory access time for the system?",
+   "options": [
+    "3.5 cycles",
+    "2.5 cycles",
+    "4.5 cycles",
+    "1.5 cycles"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 3.5 cycles\n\nExplanation: For a two-level cache, AMAT = L1 hit time + L1 miss rate × (L2 hit time + L2 miss rate × L2 miss penalty) = 2 + 0.10 × (10 + 0.05 × 100) = 2 + 0.10 × 15 = 3.5 cycles.\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#24",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.3810"
+   ],
+   "question": "Considering the following statements, choose the correct option.\nAssertion (A): virtual memory allows the execution of processes that may not be entirely loaded into memory\nReason (R): virtual memory uses paging or segmentation to map logical addresses to physical addresses",
+   "options": [
+    "(A) is true but (R) is false",
+    "Both (A) and (R) are true but R is not the correct explanation of (A)",
+    "Both (A) and (R) are true and R is the correct explanation of (A)",
+    "(A) is false but (R) is true"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Both (A) and (R) are true and R is the correct explanation of (A)\n\nExplanation: Both are true, and mapping logical to physical addresses through paging/segmentation (with demand loading) is what allows a process to run with only part of it in memory.\n\nOptions 1, 2 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#25",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.3807"
+   ],
+   "question": "The function of heat sink in a computer is to",
+   "options": [
+    "Cool down the CPU",
+    "Store backup data",
+    "Increase the RAM capacity",
+    "Manage input/output devices"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Cool down the CPU\n\nExplanation: A heat sink is a metal (aluminium/copper) finned block that draws heat away from the CPU and dissipates it into the air.\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#26",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which of the following techniques are used to improve cache hit rates?\na) Increasing cache size\nb) Reducing associativity\nc) Implementing cache prefetching\nd) Using a victim cache\ne) Increasing the block size",
+   "options": [
+    "a, b, c and d",
+    "a, c, d and e",
+    "a, b and d",
+    "a, b, d and e"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a, c, d and e\n\nExplanation: A larger cache (fewer capacity misses), prefetching (fewer compulsory misses), a victim cache (fewer conflict misses) and larger blocks (exploiting spatial locality) all raise the hit rate. So a, c, d and e.\n\nReducing associativity increases conflict misses, so options 1, 3 and 4 (which include b) are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#27",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "A processor has a branch misprediction penalty of 12 cycles and the branch instructions make 20% of the instructions. What is the average increase in execution time due to branch mispredictions?",
+   "options": [
+    "2.4 cycles",
+    "3.6 cycles",
+    "5.0 cycles",
+    "6.0 cycles"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 2.4 cycles\n\nExplanation: Assuming every branch is mispredicted (as the question implies), the extra cycles per instruction = branch fraction × penalty = 0.20 × 12 = 2.4 cycles.\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#28",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.ins.1104"
+   ],
+   "question": "Which of the following can be used to mitigate the performance penalty caused by pipeline stalls in a processor?\na) Data forwarding\nb) Branch prediction\nc) Instruction level parallelism\nd) Out of order execution\ne) Register renaming",
+   "options": [
+    "a, b and d",
+    "a, b, d and e",
+    "b, d and e",
+    "a, b, c and d"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a, b, d and e\n\nExplanation: As per the key, data forwarding (removes RAW stalls), branch prediction (avoids control stalls), out-of-order execution (schedules independent instructions around stalls) and register renaming (removes WAR/WAW false dependencies) are the specific stall-mitigation techniques. So a, b, d and e.\n\nOptions 1, 3 and 4 are incorrect as per the key: instruction-level parallelism is a general property/goal exploited by these techniques rather than a technique itself."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#29",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Arrange the stages correctly during the pipeline execution of a CPU\ni) Instruction fetch\nii) Instruction decode\niii) Execute\niv) Write Back",
+   "options": [
+    "i → ii → iii → iv",
+    "ii → i → iv → iii",
+    "i → ii → iv → iii",
+    "i → iii → ii → iv"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) i → ii → iii → iv\n\nExplanation: Instructions flow through Fetch → Decode → Execute → Write-back.\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#30",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Which of the following is an example of a pipeline hazard?",
+   "options": [
+    "Branch Misprediction",
+    "Cache miss",
+    "Data dependency between instructions",
+    "Instruction fetch stall"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Data dependency between instructions\n\nExplanation: As per the key, a data dependency between instructions (e.g. read-after-write) is the classic data hazard in a pipeline.\n\nOptions 2 and 4 are incorrect: cache misses and fetch stalls are memory-latency effects rather than hazard types. (Note: branch misprediction relates to control hazards and could also be argued; the answer follows the KEA key.)"
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#31",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.3801"
+   ],
+   "question": "What is the primary function of a DMA controller in a computer system?",
+   "options": [
+    "To manage memory hierarchy",
+    "To provide direct access to I/O devices",
+    "To execute instructions directly",
+    "To manage the control unit"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) To provide direct access to I/O devices\n\nExplanation: A DMA (Direct Memory Access) controller lets I/O devices transfer data directly to/from main memory without CPU involvement in each transfer.\n\nOptions 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#32",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Which of the following is true for instruction execution multicore processor?",
+   "options": [
+    "It contains multiple ALUs",
+    "It only works on a single task at a time",
+    "It can execute more instructions in parallel",
+    "It is more power consuming"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) It can execute more instructions in parallel\n\nExplanation: A multicore processor has several independent cores and can execute multiple instruction streams in parallel.\n\nOptions 1, 2 and 4 are incorrect: multiple ALUs alone do not define multicore, it is not limited to one task, and multicore designs are generally more power-efficient per unit of work."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#33",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.ins.3003"
+   ],
+   "question": "Which Instruction Set Architecture (ISA) is used in the modern processors like ARM?",
+   "options": [
+    "RISC",
+    "CISC",
+    "VLIW",
+    "EPIC"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) RISC\n\nExplanation: ARM (Advanced RISC Machines) processors use a RISC instruction set.\n\nOptions 2, 3 and 4 are incorrect: x86 is CISC, VLIW is used in some DSPs, and EPIC in Intel Itanium."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#34",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Which of the following best defines a bus in a computer system?",
+   "options": [
+    "A path for transferring data and instructions between components",
+    "A memory unit",
+    "An input/output device",
+    "A register used for arithmetic operations"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) A path for transferring data and instructions between components\n\nExplanation: A bus is a shared communication pathway (address, data and control lines) that carries data and instructions between the CPU, memory and I/O.\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#35",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which of the following is a disadvantage of First Come First Served (FCFS) scheduling algorithm?",
+   "options": [
+    "It leads to starvation of processes",
+    "It may cause high waiting time for processes",
+    "It is a preemptive scheduling algorithm",
+    "It requires knowledge of burst times."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) It may cause high waiting time for processes\n\nExplanation: In FCFS, short jobs stuck behind a long job wait a long time (convoy effect), giving high average waiting time.\n\nOptions 1, 3 and 4 are incorrect: FCFS does not cause starvation, it is non-preemptive, and it needs no burst-time knowledge (SJF does)."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#36",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Consider the following processes and their burst times\nP1 – 5, P2 – 8, P3 – 3, P4 – 6, P5 – 7\nIf the CPU scheduling is performed using Shortest Job First (SJF) (non-preemptive), then what will be the correct sequence of processes executed?",
+   "options": [
+    "P3, P1, P4, P5, P2",
+    "P3, P1, P2, P5, P4",
+    "P1, P3, P4, P5, P2",
+    "P3, P4, P1, P5, P2"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) P3, P1, P4, P5, P2\n\nExplanation: SJF runs jobs in increasing burst time: P3 (3), P1 (5), P4 (6), P5 (7), P2 (8).\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#37",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.3810"
+   ],
+   "question": "In a virtual memory system, what is the purpose of the page table?",
+   "options": [
+    "To manage the execution of processes",
+    "To map virtual addresses to physical addresses",
+    "To store the Process Control Block (PCB)",
+    "To track file allocation and its usage"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) To map virtual addresses to physical addresses\n\nExplanation: The page table maps each virtual page number of a process to a physical frame number.\n\nOptions 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#38",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Which is the correct sequence of steps involved in resolving deadlock using the resource allocation graph method?",
+   "options": [
+    "Check for cycles → Identify deadlocked processes → Release Resources",
+    "Identify deadlocked processes → Check for cycles → Release Resources",
+    "Check for cycles → Release Resources → Identify deadlocked processes",
+    "Identify deadlocked processes → Release Resources → Check for cycles"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Check for cycles → Identify deadlocked processes → Release Resources\n\nExplanation: Detect a cycle in the resource-allocation (wait-for) graph, identify the processes involved in it, then recover by pre-empting/releasing resources or terminating processes.\n\nOptions 2, 3 and 4 are incorrect orders."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#39",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Match the following CPU Scheduling algorithms with their characteristics.\nList-1\na. FCFS\nb. Round Robin\nc. Shortest Job First\nd. Priority Scheduling\nList-2\ni. Preemptive and based on priority values\nii. Non-preemptive and leads to the \"convoy effect\"\niii. Preemptive and shortest burst time first.\niv. Non-preemptive and shortest burst time first.",
+   "options": [
+    "a – ii, b – iii, c – iv, d – i",
+    "a – i, b – iv, c – ii, d – iii",
+    "a – iv, b – iii, c – i, d – ii",
+    "a – ii, b – i, c – iv, d – iii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a – ii, b – iii, c – iv, d – i\n\nExplanation: As per the key: FCFS – non-preemptive, convoy effect (ii); Round Robin – the preemptive entry (iii); SJF – non-preemptive shortest burst first (iv); Priority – preemptive, priority based (i). So a–ii, b–iii, c–iv, d–i.\n\nOptions 2, 3 and 4 are incorrect. (Note: description iii actually fits SRTF; Round Robin is preemptive by time quantum. Option 1 is the only consistent choice.)"
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#40",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Order the following steps of process creation in an operating system.\na. Assigning a Process Control Block (PCB) to the process\nb. Loading the process in memory\nc. Assigning the process ID\nd. Creating a new entry in process table",
+   "options": [
+    "a → c → d → b",
+    "c → a → d → b",
+    "c → d → a → b",
+    "b → d → a → c"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) c → d → a → b\n\nExplanation: The OS first assigns a unique PID (c), creates a new entry in the process table (d), allocates and initialises the PCB (a), and then loads the program into memory (b).\n\nOptions 1, 2 and 4 are incorrect orders."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#41",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Considering the following statements, choose the correct option.\nAssertion (A): The Round Robin (RR) scheduling algorithm is considered a preemptive scheduling algorithm.\nReason (R): The Round Robin (RR) algorithm allocates a fixed time slice to each process in the ready queue before moving to the next process.",
+   "options": [
+    "Both (A) and (R) are true but reason is not the correct explanation of assertion.",
+    "Both (A) and (R) are true and reason is the correct explanation of assertion",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Both (A) and (R) are true and reason is the correct explanation of assertion\n\nExplanation: RR is preemptive precisely because each process gets only a fixed time quantum, after which it is preempted and moved to the back of the queue. Both are true and R explains A.\n\nOptions 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#42",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Match the following types of system calls with their description\nSystem calls\na. Process control\nb. File management\nc. Device management\nd. Information maintenance\nDescription\ni. Creates and deletes files\nii. Schedules and terminates processes\niii. Performs input and output operations.\niv. Retrieves system status information",
+   "options": [
+    "a – ii, b – i, c – iii, d – iv",
+    "a – iii, b – i, c – ii, d – iv",
+    "a – i, b – ii, c – iii, d – iv",
+    "a – ii, b – iii, c – i, d – iv"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a – ii, b – i, c – iii, d – iv\n\nExplanation: Process control – create/terminate processes (ii); file management – create/delete files (i); device management – I/O operations (iii); information maintenance – get system data/time/status (iv).\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#43",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Order the steps for handling a disk I/O request in a typical disk scheduling algorithm\na. The request is placed in the disk queue\nb. The scheduler selects the next request\nc. The request is serviced by reading/writing to disk\nd. The disk arm moves to the requested location",
+   "options": [
+    "a → b → c → d",
+    "b → c → a → d",
+    "a → b → d → c",
+    "b → c → d → a"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a → b → d → c\n\nExplanation: The request is queued (a), the scheduler (e.g. SSTF/SCAN) picks the next request (b), the arm seeks to the track (d), and the data is read/written (c).\n\nOptions 1, 2 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#44",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which of the following file allocation methods would be efficient when dealing with a large number of small sized files?\ni. Contiguous allocation\nii. Linked allocation\niii. Indexed allocation\niv. File Allocation Table (FAT)",
+   "options": [
+    "i and iii only",
+    "ii and iv only",
+    "i and ii only",
+    "iii and iv only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) ii and iv only\n\nExplanation: As per the key, linked allocation and FAT are efficient for many small files – they avoid external fragmentation and need no per-file index block, and FAT keeps the links in a table for faster access.\n\nOptions 1, 3 and 4 are incorrect as per the key: contiguous allocation suffers from external fragmentation, and indexed allocation wastes a whole index block per small file."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#45",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.3810"
+   ],
+   "question": "Which of the following memory management techniques can cause fragmentation?\na. Paging\nb. Segmentation\nc. Contiguous Allocation\nd. Virtual Memory",
+   "options": [
+    "a and b only",
+    "b and c only",
+    "b and d only",
+    "b, c and d only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) b and c only\n\nExplanation: As per the key, segmentation and contiguous allocation – both variable-size partitioning – cause external fragmentation.\n\nOptions 1, 3 and 4 are incorrect as per the key. (Note: paging avoids external fragmentation but can cause small internal fragmentation in the last page; the key counts only b and c.)"
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#46",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "In a priority scheduling algorithm, which of the following are true?\na. Higher priority processes are executed first\nb. Starvation can occur if low-priority processes are never executed\nc. Equal priority processes are executed in the order they arrive.\nd. Preemption is mandatory in priority scheduling",
+   "options": [
+    "a and b",
+    "a, b and c",
+    "a, b, c and d",
+    "a, c and d"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a, b and c\n\nExplanation: Statements a, b and c are true: the highest-priority process runs first, low-priority processes may starve (fixed by ageing), and ties are broken FCFS.\n\nStatement d is false: priority scheduling can be preemptive or non-preemptive. Hence 'a, b and c'."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#47",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Which of the following is an example of a synchronous I/O operation?",
+   "options": [
+    "Reading data from a disk with no interruption",
+    "Using an interrupt handler to signal completion of I/O",
+    "A process waiting for data to arrive before continuing execution",
+    "Writing data to a file while the process is executing"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) A process waiting for data to arrive before continuing execution\n\nExplanation: In synchronous (blocking) I/O the process waits until the I/O completes before continuing.\n\nOptions 1, 2 and 4 are incorrect: interrupt-signalled completion and writing while continuing to execute are asynchronous patterns."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#48",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which of the following is the primary goal of an operating system?",
+   "options": [
+    "To provide a platform for running applications",
+    "To manage hardware resources",
+    "To execute instructions",
+    "To manage application software"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) To manage hardware resources\n\nExplanation: As per the key, the primary goal of an OS is to manage hardware resources (CPU, memory, I/O, storage) efficiently and allocate them among programs.\n\nOptions 1, 3 and 4 are incorrect as per the key: providing a platform for applications follows from resource management; executing instructions is the CPU's job."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#49",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Which of the following is NOT a type of system call?",
+   "options": [
+    "Process control",
+    "File manipulation",
+    "Database operations",
+    "Device management"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Database operations\n\nExplanation: System calls are grouped into process control, file manipulation, device management, information maintenance, communication and protection. Database operations are application-level, not system calls.\n\nOptions 1, 2 and 4 are system call types."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#50",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Which scheduling algorithm is used in realtime systems to ensure that critical processes meet their deadlines?",
+   "options": [
+    "Round Robin (RR)",
+    "Shortest Job First (SJF)",
+    "Earliest Deadline First (EDF)",
+    "First Come, First Served (FCFS)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Earliest Deadline First (EDF)\n\nExplanation: Earliest Deadline First dynamically gives the CPU to the task with the nearest deadline and is optimal for uniprocessor real-time scheduling.\n\nOptions 1, 2 and 4 are incorrect: they ignore deadlines."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#51",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which of the following page replacement algorithms can lead to optimal performance?\na. Least Recently Used (LRU)\nb. Optimal Page Replacement\nc. FIFO\nd. Second Chance",
+   "options": [
+    "a, b and c",
+    "b and a",
+    "b, c and d",
+    "a, b, c and d"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) b and a\n\nExplanation: The Optimal (Belady's) algorithm gives the minimum page faults, and LRU closely approximates it in practice. So b and a.\n\nFIFO suffers from Belady's anomaly and Second Chance is only an FIFO improvement, so options 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#52",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.4979",
+    "ent.con.4980"
+   ],
+   "question": "What does the subnet mask in IP configuration do?",
+   "options": [
+    "It determines the default gateway for the network",
+    "It specifies the range of IP addresses in the network",
+    "It encrypts the data sent over the network",
+    "It translates domain names to IP addresses"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) It specifies the range of IP addresses in the network\n\nExplanation: The subnet mask separates the network and host portions of an IP address, thereby defining the range of addresses in that network/subnet.\n\nOptions 1, 3 and 4 are incorrect: the gateway is configured separately, encryption is not its role, and DNS translates names."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#53",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.4977",
+    "ent.con.4978"
+   ],
+   "question": "Match the following Network Models with their characteristics\nModel\na. OSI Model\nb. TCP/IP Model\nc. Hybrid Model\nd. Internet Model\nCharacteristics\ni. Used for reliable communication in the Internet\nii. Defines several layers for communication\niii. Represents structure of the Internet\niv. Combines both OSI & TCP/IP Models",
+   "options": [
+    "a – ii, b – i, c – iv, d – iii",
+    "a – ii, b – iv, c – i, d – iii",
+    "a – iv, b – ii, c – iii, d – i",
+    "a – iv, b – iii, c – ii, d – i"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a – ii, b – i, c – iv, d – iii\n\nExplanation: OSI – a seven-layer reference model (ii); TCP/IP – the suite used for reliable communication on the Internet (i); Hybrid model – combines OSI and TCP/IP (iv); Internet model – represents the Internet's structure (iii).\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#54",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.4979",
+    "ent.con.4983"
+   ],
+   "question": "Which of the following statements are true about DNS (Domain Name System)?\na. DNS maps domain names to IP addresses\nb. DNS servers always use a centralized database for resolution\nc. DNS provides scalability and redundancy in name resolution\nd. DNS works with IPV4 addresses.",
+   "options": [
+    "a and b only",
+    "a and c only",
+    "a and d only",
+    "b and c only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a and c only\n\nExplanation: Statements a and c are true: DNS translates names to IP addresses and, being a distributed hierarchical system with replicated servers, gives scalability and redundancy.\n\nStatement b is false: DNS is distributed, not centralised. (Note: the final key accepts both option 2 and option 3 – statement d is also true, since DNS resolves IPv4 (A records) as well as IPv6 (AAAA) addresses.)"
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#55",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.4979",
+    "ent.con.4983"
+   ],
+   "question": "Considering the following statements, choose the correct option.\nAssertion (A): DNS servers cache the IP addresses of domain names to speed up subsequent requests\nReason (R): Caching degrades DNS look up efficiency by storing previously resolved domain name entries.",
+   "options": [
+    "Both Assertion and Reason are true and Reason is the correct explanation of Assertion",
+    "Assertion is true but Reason is false",
+    "Assertion is false but Reason is true",
+    "Both Assertion and Reason are false"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Assertion is true but Reason is false\n\nExplanation: (A) is true – resolvers cache answers (for the TTL) so repeat queries are faster. (R) is false – caching improves, not degrades, lookup efficiency.\n\nOptions 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#56",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which of the following is the correct sequence of events when a packet is routed in an IP network?",
+   "options": [
+    "Packet creation → Routing → Fragmentation → Transmission → Delivery",
+    "Packet creation → Fragmentation → Routing → Transmission → Delivery",
+    "Packet creation → Routing → Transmission → Delivery → Fragmentation",
+    "Packet creation → Routing → Transmission → Fragmentation → Delivery"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Packet creation → Fragmentation → Routing → Transmission → Delivery\n\nExplanation: As per the key, the packet is created, fragmented to fit the MTU of the outgoing link, routed (next hop chosen), transmitted, and finally delivered (reassembled) at the destination.\n\nOptions 1, 3 and 4 are incorrect as per the key: fragmentation cannot occur after delivery."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#57",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.4974"
+   ],
+   "question": "Match the following types of internet connections with their characteristics\nConnection Type\na. DSL\nb. Fiber optic\nc. Ethernet cable\nd. Satellite\nCharacteristics\ni. Wireless internet via satellites\nii. Internet over cable TV lines\niii. Transmits digital data over telephone lines.\niv. Internet over coaxial cables",
+   "options": [
+    "a – i, b – ii, c – iii, d – iv",
+    "a – iii, b – ii, c – i, d – iv",
+    "a – iii, b – ii, c – iv, d – i",
+    "a – iii, b – iv, c – ii, d – i"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a – iii, b – ii, c – iv, d – i\n\nExplanation: DSL – digital data over telephone lines (iii); satellite – wireless via satellites (i); of the remaining descriptions the key pairs fibre with cable-TV-line broadband (ii) and Ethernet with coaxial cable (iv). So a–iii, b–ii, c–iv, d–i.\n\nOptions 1, 2 and 4 are incorrect. (Note: the matching of b and c is loosely framed – fibre uses glass fibre and modern Ethernet uses twisted pair; option 3 is the only one fitting a and d.)"
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#58",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.4979"
+   ],
+   "question": "Which of the following statements about IPV6 are true?\na. It uses 128 bit addresses\nb. IPV6 eliminates the need for DHCP\nc. IPV6 can coexist with IPV4 in dual stack environment\nd. IPV6 addresses are always written in decimal notation",
+   "options": [
+    "a and c only",
+    "a and b only",
+    "a, c and d only",
+    "c and b only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a and c only\n\nExplanation: Statements a and c are true: IPv6 addresses are 128 bits, and dual-stack devices run IPv4 and IPv6 together.\n\nStatement b is false (SLAAC exists, but DHCPv6 is still used) and d is false (IPv6 is written in hexadecimal). Hence 'a and c only'."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#59",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Which of the following are correct matches for the Transmission Control Protocol (TCP)?\na. Connection-oriented protocol\nb. Unreliable data delivery\nc. Error detection and correction\nd. No flow control",
+   "options": [
+    "a and c only",
+    "a and d only",
+    "a, b and c only",
+    "All of the above"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a and c only\n\nExplanation: TCP is connection-oriented (a) and provides error detection with recovery by retransmission (c).\n\nStatement b is false (TCP is reliable) and d is false (TCP has sliding-window flow control). Hence 'a and c only'."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#60",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Match the following types of Internet addresses with their purpose\na. IPV4\nb. IPV6\nc. Private address\nd. Public address\ni. Used for local N/W communication\nii. 32-bit address format\niii. 128-bit address format\niv. Used for communication over internet",
+   "options": [
+    "a – iv, b – iii, c – i, d – ii",
+    "a – ii, b – iii, c – i, d – iv",
+    "a – iii, b – ii, c – i, d – iv",
+    "a – ii, b – iii, c – iv, d – i"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a – ii, b – iii, c – i, d – iv\n\nExplanation: IPv4 – 32-bit (ii); IPv6 – 128-bit (iii); private addresses – local network use (i); public addresses – routable on the Internet (iv).\n\nOptions 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#61",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.4978"
+   ],
+   "question": "In the TCP/IP model, which layer is responsible for providing end-to-end communication?",
+   "options": [
+    "Link layer",
+    "Transport layer",
+    "Application layer",
+    "Network layer"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Transport layer\n\nExplanation: The transport layer (TCP/UDP) provides end-to-end (process-to-process) communication.\n\nOptions 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#62",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Considering the following statements, choose the correct option.\nAssertion (A): IPV4 addresses consist of 128 bits\nReason (R): Uses a 32 bit address format",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is false but (R) is true",
+    "Both (A) and (R) are false"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) (A) is false but (R) is true\n\nExplanation: (A) is false – IPv4 addresses are 32 bits (128 bits is IPv6). (R), that IPv4 uses a 32-bit format, is true.\n\nOptions 1, 2 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#63",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.con.4979",
+    "ent.con.4980",
+    "ent.con.4983"
+   ],
+   "question": "Match the following DNS record types with their purposes\nRecord Type\na. A\nb. MX\nc. CNAME\nd. PTR\nPurpose\ni. Maps IP address to domain name\nii. Alias for domain name\niii. Mail exchange server record\niv. Maps domain name to IP address.",
+   "options": [
+    "a – i, b – ii, c – iii, d – iv",
+    "a – i, b – iii, c – ii, d – iv",
+    "a – iv, b – ii, c – iii, d – i",
+    "a – iv, b – iii, c – ii, d – i"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) a – iv, b – iii, c – ii, d – i\n\nExplanation: A – name to IPv4 address (iv); MX – mail exchanger (iii); CNAME – alias (ii); PTR – reverse lookup, IP to name (i).\n\nOptions 1, 2 and 3 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#64",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which sequence accurately describes the process of sending data in IPV6?",
+   "options": [
+    "Host → Switch → Destination",
+    "Host → Router → Destination",
+    "Host → Network → Router → Destination",
+    "Host → Router → Switch → Destination"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Host → Router → Destination\n\nExplanation: As per the key, IPv6 data travels from the source host through router(s), which forward packets by IPv6 address, to the destination (Host → Router → Destination); switches act only at layer 2 within a LAN.\n\nOptions 1, 3 and 4 are incorrect as per the key."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#65",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.4980"
+   ],
+   "question": "Match the following IP address classes with their range\nClass\na. Class A\nb. Class B\nc. Class C\nd. Class D\nRange\ni) 0.0.0.0 to 127.255.255.255\nii) 192.0.0.0 to 223.225.255.255\niii) 128.0.0.0 to 191.255.255.255\niv) 224.0.0.0 to 239.255.255.255",
+   "options": [
+    "a – i, b – iii, c – ii, d – iv",
+    "a – i, b – ii, c – iii, d – iv",
+    "a – ii, b – iii, c – iv, d – i",
+    "a – iii, b – iv, c – ii, d – i"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a – i, b – iii, c – ii, d – iv\n\nExplanation: Class A – 0–127 (i); Class B – 128–191 (iii); Class C – 192–223 (ii); Class D (multicast) – 224–239 (iv).\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#66",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.4980"
+   ],
+   "question": "Which of the following is a disadvantage of NAT (Network address Translation)?",
+   "options": [
+    "It allows devices on the private network to access the public internet",
+    "It simplifies the IP address allocation scheme",
+    "It can cause issues with protocols that require end-to-end connectivity",
+    "It consumes a lot of network bandwidth."
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) It can cause issues with protocols that require end-to-end connectivity\n\nExplanation: NAT rewrites addresses/ports, breaking true end-to-end connectivity – problematic for IPsec, VoIP/SIP, P2P and inbound connections.\n\nOptions 1, 2 and 4 are incorrect: 1 and 2 are advantages, and NAT does not consume much bandwidth."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#67",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.3911"
+   ],
+   "question": "A compiler is used for",
+   "options": [
+    "Converting machine language to high level programming language",
+    "Converting high level programming language to machine language",
+    "Running software application",
+    "Managing hardware devices"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Converting high level programming language to machine language\n\nExplanation: A compiler translates a whole high-level program (source code) into machine/object code.\n\nOptions 1, 3 and 4 are incorrect: option 1 describes a decompiler."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#68",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.3814"
+   ],
+   "question": "Which of the following is NOT considered as an essential part of a computer system's hardware?",
+   "options": [
+    "CPU",
+    "Keyboard",
+    "Compiler",
+    "Monitor"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Compiler\n\nExplanation: A compiler is software, not hardware.\n\nOptions 1, 2 and 4 are hardware components."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#69",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.3802",
+    "ent.con.3811"
+   ],
+   "question": "Which of the following components is responsible for providing power to computer systems?",
+   "options": [
+    "Switched-Mode Power Supply (SMPS)",
+    "Central Processing Unit (CPU)",
+    "Hard Disk Drive (HDD)",
+    "Graphics Processing Unit (GPU)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Switched-Mode Power Supply (SMPS)\n\nExplanation: The SMPS converts mains AC into the regulated DC voltages (e.g. +12 V, +5 V, +3.3 V) needed by computer components.\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#70",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.3809"
+   ],
+   "question": "Which of the following describes a CPU's clock speed?",
+   "options": [
+    "The number of cores in the CPU",
+    "The rate at which the CPU can execute instructions",
+    "The size of the CPU cache memory",
+    "The thermal design power of the CPU"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) The rate at which the CPU can execute instructions\n\nExplanation: Clock speed (GHz) is the number of clock cycles per second, which sets the pace at which the CPU processes instructions.\n\nOptions 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#71",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.3802",
+    "ent.con.3807"
+   ],
+   "question": "In computer system, which component is responsible for converting binary data into human readable format?",
+   "options": [
+    "CPU",
+    "GPU",
+    "I/O devices (such as monitor)",
+    "RAM"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) I/O devices (such as monitor)\n\nExplanation: Output devices such as the monitor or printer present binary data in human-readable form (text, images).\n\nOptions 1, 2 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#72",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Considering the following statements, choose the correct option.\nAssertion (A): Software drivers enable the operating system to communicate with hardware system.\nReason (R): Without the appropriate drivers, an operating system cannot operate hardware devices.",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Both (A) and (R) are true and (R) is the correct explanation of (A)\n\nExplanation: Both are true and R explains A: drivers translate OS requests into device-specific commands, so without them the OS cannot operate the hardware.\n\nOptions 2, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#73",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "What is the purpose of a chipset on the motherboard?",
+   "options": [
+    "To execute the software program",
+    "To manage the data flow between the CPU and other components of computer",
+    "To store the operating system",
+    "To provide electrical power to computers"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) To manage the data flow between the CPU and other components of computer\n\nExplanation: The chipset (e.g. northbridge/southbridge or PCH) controls communication between the CPU, memory, storage, expansion slots and peripherals.\n\nOptions 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#74",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.3805"
+   ],
+   "question": "Which of the following softwares is considered as application software?",
+   "options": [
+    "Windows OS",
+    "Linux OS",
+    "Microsoft Excel",
+    "BIOS"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Microsoft Excel\n\nExplanation: MS Excel is a spreadsheet application used to perform a user task.\n\nOptions 1, 2 and 4 are system software (operating systems and firmware)."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#75",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Which of the following is an example of system software?",
+   "options": [
+    "Microsoft Word",
+    "Google Chrome",
+    "Windows 10",
+    "Adobe Photoshop"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Windows 10\n\nExplanation: Windows 10 is an operating system – system software.\n\nOptions 1, 2 and 4 are application software."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#76",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which software development model is known for its iterative approach where feedback is gathered after each cycle?",
+   "options": [
+    "Waterfall Model",
+    "Agile Model",
+    "V – Model",
+    "Spiral Model"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Agile Model\n\nExplanation: Agile develops software in short iterations (sprints), gathering customer feedback after each.\n\nOptions 1, 3 and 4 are incorrect: Waterfall and V-model are sequential; Spiral is iterative but risk-driven."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#77",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.3903"
+   ],
+   "question": "What type of software licence allows users to modify and redistribute the source code freely?",
+   "options": [
+    "Proprietary license",
+    "Freeware license",
+    "Open source licence",
+    "Shareware licence"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Open source licence\n\nExplanation: Open-source licences (GPL, MIT, Apache, etc.) grant rights to view, modify and redistribute source code.\n\nOptions 1, 2 and 4 are incorrect: freeware is free to use but usually closed-source."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#78",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.4983"
+   ],
+   "question": "Match the following application software.\nList – I\na. Word processor\nb. Spreadsheet\nc. DBMS\nd. Web browser\nList – II\ni. Used to organize, manipulate and analyse numerical data\nii. Software for creating, storing and managing data\niii. Used for viewing websites and accessing information online\niv. Used for creating, editing and formatting text document",
+   "options": [
+    "a – iv, b – ii, c – iii, d – i",
+    "a – iv, b – i, c – iii, d – ii",
+    "a – iv, b – i, c – ii, d – iii",
+    "a – i, b – ii, c – iii, d – iv"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a – iv, b – i, c – ii, d – iii\n\nExplanation: Word processor – text documents (iv); spreadsheet – numerical data (i); DBMS – storing/managing data (ii); web browser – viewing websites (iii).\n\nOptions 1, 2 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#79",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "What is the primary purpose of software testing?",
+   "options": [
+    "To enhance the features of the software",
+    "To find and fix bugs and errors",
+    "To improve the user interface",
+    "To make the software compatible with all devices"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) To find and fix bugs and errors\n\nExplanation: Testing aims to detect defects so they can be fixed and to verify that the software meets its requirements.\n\nOptions 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#80",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "What is the primary purpose of assertions in software development?",
+   "options": [
+    "To make the code more readable",
+    "To check for logical errors during run time",
+    "To enhance the performance by skipping checks",
+    "To validate user inputs"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) To check for logical errors during run time\n\nExplanation: Assertions state conditions the programmer assumes to be true; if one fails at run time, it signals a logic error (bug) in the program.\n\nOptions 1, 3 and 4 are incorrect: assertions are not meant for validating user input (they may be disabled in production)."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#81",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Which of the following is an example of open–source software?",
+   "options": [
+    "Microsoft Word",
+    "Adobe Photoshop",
+    "Mozilla Firefox",
+    "Google Chrome"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Mozilla Firefox\n\nExplanation: Mozilla Firefox is released under the open-source Mozilla Public License.\n\nOptions 1, 2 and 4 are proprietary (Chrome is proprietary, though based on open-source Chromium)."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#82",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.4983"
+   ],
+   "question": "Which of the following is an example of application software?",
+   "options": [
+    "Windows OS",
+    "Google Chrome",
+    "Linux Kernel",
+    "Device Drivers"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Google Chrome\n\nExplanation: Google Chrome is a web browser – application software.\n\nOptions 1, 3 and 4 are system software."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#83",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Which of the following tools is used for version control in software development?",
+   "options": [
+    "Git",
+    "Eclipse",
+    "Photoshop",
+    "Visual studio"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Git\n\nExplanation: Git is a distributed version control system.\n\nOptions 2, 3 and 4 are incorrect: Eclipse and Visual Studio are IDEs; Photoshop is image editing software."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#84",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which feature in Microsoft Word allows you to create a form where user can select from predefined options?",
+   "options": [
+    "SmartArt",
+    "Content Controls",
+    "Bookmark",
+    "Track Changes"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Content Controls\n\nExplanation: Content Controls (Developer tab) – drop-down lists, combo boxes, check boxes, date pickers – are used to build fillable forms with predefined choices.\n\nOptions 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#85",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.4951"
+   ],
+   "question": "Which of the following is NOT a feature of Microsoft Word?",
+   "options": [
+    "Data analysis",
+    "Spell check",
+    "Mail merge",
+    "Text formatting"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Data analysis\n\nExplanation: Data analysis is a spreadsheet (Excel) function, not a Word feature.\n\nOptions 2, 3 and 4 are Word features."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#86",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.con.4954"
+   ],
+   "question": "In Microsoft Excel, which feature can be used to combine data from multiple worksheets into a single summary worksheet?",
+   "options": [
+    "Power Query",
+    "VLOOKUP( )",
+    "Data Validation",
+    "Consolidate"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Consolidate\n\nExplanation: Data → Consolidate combines (sums, averages etc.) ranges from multiple worksheets into one summary sheet.\n\nOptions 1, 2 and 3 are incorrect as per the key."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#87",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "In PowerPoint, which feature allows you to apply animation effects to individual element of a slide rather than to the entire slide?",
+   "options": [
+    "Slide Transition",
+    "Custom Animation",
+    "Animation Painter",
+    "Motion Paths"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Custom Animation\n\nExplanation: Custom Animation (the Animations pane) applies effects to individual objects on a slide; transitions apply to whole slides.\n\nOptions 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#88",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Which of the following is the correct way to protect a Microsoft Word document with a password?",
+   "options": [
+    "Go to file → Info → Protect Document → Encrypt with password",
+    "Go to Review → Protect → Password",
+    "Go to file → Review → Encrypt with password",
+    "Go to Review → Options → Password protections"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Go to file → Info → Protect Document → Encrypt with password\n\nExplanation: File → Info → Protect Document → Encrypt with Password sets an opening password.\n\nOptions 2, 3 and 4 are incorrect paths."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#89",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "In Microsoft Outlook, which of the following features is used to automatically sort incoming emails into predefined folders based on set criteria?",
+   "options": [
+    "Categories",
+    "Rules",
+    "Search folders",
+    "Quick steps"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Rules\n\nExplanation: Outlook Rules automatically move, flag or otherwise act on incoming messages that meet specified conditions.\n\nOptions 1, 3 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#90",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "In Microsoft Excel, you have a table with customer names in column A, dates in column B, and sales amount in column C. You want to calculate the total sales for a specific customer within a given date range. Which formula would you use?",
+   "options": [
+    "=SUM (A2:A10, \"CustomerName\", C2:C10)",
+    "=SUMIFS (C2:C10, A2:A10, \"CustomerName\", B2:B10, \">01/01/2024\", B2:B10, \"<12/31/2024\")",
+    "=SUMPRODUCT (A2:A10, \"CustomerName\", B2:B10, \">01/01/2024\")",
+    "=AVERAGEIFS (C2:C10, A2:A10, \"CustomerName\", B2:B10, \">01/01/2024\", B2:B10, \"<12/31/2024\")"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) =SUMIFS (C2:C10, A2:A10, \"CustomerName\", B2:B10, \">01/01/2024\", B2:B10, \"<12/31/2024\")\n\nExplanation: SUMIFS sums a range (C2:C10) subject to multiple criteria – customer name in A2:A10 and dates in B2:B10 after and before the given dates.\n\nOptions 1, 3 and 4 are incorrect: SUM takes no criteria, the SUMPRODUCT syntax is wrong, and AVERAGEIFS gives an average, not a total."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#91",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "You need to insert a table of contents in Microsoft Word but you want it to automatically update when changes are made to the document. Which of the following steps should you follow?",
+   "options": [
+    "Go to the \"Insert\" tab, select \"Table\" and manually input your headings",
+    "Go to the \"Review\" tab, select \"Track changes\" and manually update the content",
+    "Go to the \"Home\" tab, select \"Styles\" and manually style to the headings",
+    "Go to the \"Reference\" tab, select \"Table of contents\" and choose automatic style"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Go to the \"Reference\" tab, select \"Table of contents\" and choose automatic style\n\nExplanation: References → Table of Contents → Automatic Table builds a TOC from heading styles that can be updated automatically.\n\nOptions 1, 2 and 3 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#92",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.4954"
+   ],
+   "question": "Which of the following statements about Microsoft Excel are true?\n(i) Conditional Formatting can be used to highlight cells based on specific criteria like values, text or dates.\n(ii) The IF function can only return numeric values.\n(iii) PivotTables can be used to summarize and analyse data dynamically by dragging and dropping fields.\n(iv) The VLOOKUP function is case-sensitive by default.",
+   "options": [
+    "i and iii are true",
+    "ii and iv are true",
+    "i, iii and iv are true",
+    "i, ii and iii are true"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) i and iii are true\n\nExplanation: Statements i and iii are true.\n\nStatement ii is false (IF can return text, numbers, logical values or formulas) and iv is false (VLOOKUP is not case-sensitive). Hence 'i and iii are true'."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#93",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Which of the following statements about Microsoft PowerPoint are true?\n(i) You can set a slideshow to advance automatically after a set period without user interaction.\n(ii) Slide master allows you to apply consistent formatting to all slides in a presentation.\n(iii) The SmartArt feature allows you to insert pre-designed graphic diagrams like flowcharts and hierarchies.\n(iv) PowerPoint does not support embedding videos directly, only links to videos are allowed",
+   "options": [
+    "i, ii and iii are true",
+    "ii and iv are true",
+    "i, iii and iv are true",
+    "iii and iv are true"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) i, ii and iii are true\n\nExplanation: Statements i, ii and iii are true.\n\nStatement iv is false: PowerPoint can embed video files directly as well as link to online videos. Hence 'i, ii and iii'."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#94",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Match the following:\nList – I\na. Excel\nb. PowerPoint\nc. Access\nd. Outlook\nList – II\ni. Used for creating presentations\nii. Used for managing emails\niii. Used for data analysis and visualization\niv. Used for managing databases",
+   "options": [
+    "a – iv, b – i, c – iii, d – ii",
+    "a – iii, b – iv, c – i, d – ii",
+    "a – iii, b – i, c – iv, d – ii",
+    "a – iv, b – ii, c – i, d – iii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a – iii, b – i, c – iv, d – ii\n\nExplanation: Excel – data analysis (iii); PowerPoint – presentations (i); Access – databases (iv); Outlook – email (ii).\n\nOptions 1, 2 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#95",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Match the following:\nList – I\na. OneNote\nb. Publisher\nc. OneDrive\nd. Word\nList – II\ni. Used for creating publications and marketing materials\nii. Used for note-taking and organization\niii. Used for creating and editing documents\niv. Cloud storage service",
+   "options": [
+    "a – iii, b – iv, c – i, d – ii",
+    "a – iii, b – ii, c – i, d – iv",
+    "a – ii, b – i, c – iv, d – iii",
+    "a – ii, b – i, c – iii, d – iv"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a – ii, b – i, c – iv, d – iii\n\nExplanation: OneNote – note-taking (ii); Publisher – publications (i); OneDrive – cloud storage (iv); Word – documents (iii).\n\nOptions 1, 2 and 4 are incorrect."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#96",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Which feature is used to make a selected sentence to all capital letters or all small letters?",
+   "options": [
+    "Change Letter",
+    "Change Sentence",
+    "Change Case",
+    "Change Word"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Change Case\n\nExplanation: Home → Change Case (Shift+F3) switches text between UPPERCASE, lowercase, Sentence case, etc.\n\nOptions 1, 2 and 4 are not Word features."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#97",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Which of the following statements about Microsoft Word are true?\n(i) Headers & Footers are identical in every page of a document by default.\n(ii) You can insert page numbers in Word documents using the Insert tab.\n(iii) Comments can be added to a document by clicking on the \"Review\" tab but they can't be edited once it's added\n(iv) Find and Replace allows you to search for specific text and replace it with something else in the document.",
+   "options": [
+    "i and ii are true",
+    "i and iv are true",
+    "ii and iii are true",
+    "ii and iv are true"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) ii and iv are true\n\nExplanation: Statements ii and iv are clearly true: page numbers are inserted from the Insert tab, and Find and Replace searches and substitutes text. Statement i is also true by default (the same header/footer repeats unless 'Different first page' or section breaks are used).\n\nStatement iii is false: comments can be edited. The final key accepts options 1, 2 and 4 (any pair from i, ii, iv); option 4 is given here."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#98",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "You are preparing a PowerPoint presentation and need to ensure that each slide advances automatically after 20 seconds without requiring manual interaction. Which of the following steps should you follow?",
+   "options": [
+    "Go to the slide show tab, click on Rehearse Timings and set each slide to advance after 20 seconds",
+    "Go to transitions tab and set the advance slide option to 20 seconds for each slide",
+    "Use the slide master to set the timing for all slides",
+    "Apply a slide transition effect to each slide and manually adjust the timing"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Go to transitions tab and set the advance slide option to 20 seconds for each slide\n\nExplanation: In the Transitions tab, tick 'Advance Slide – After' and set 00:20 (and 'Apply To All').\n\nOptions 1, 3 and 4 are incorrect: Rehearse Timings records timings while you rehearse; the slide master does not set timings."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#99",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.4977"
+   ],
+   "question": "What is the primary function of physical layer in the OSI model?",
+   "options": [
+    "Provides routing of packets across networks",
+    "Transmits raw bitstream over the physical medium",
+    "Handles error correction and retransmission",
+    "Manages data transfer between applications"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Transmits raw bitstream over the physical medium\n\nExplanation: The physical layer transmits raw bits as electrical/optical/radio signals over the medium.\n\nOptions 1, 3 and 4 are incorrect: those are network, data-link/transport and application layer functions."
+  },
+  {
+   "key": "kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#100",
+   "exam": "kea.legislature",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.3810"
+   ],
+   "question": "What is the primary role of a Translation Lookaside Buffer (TLB)?",
+   "options": [
+    "To map virtual memory addresses to physical addresses",
+    "To store recently accessed instructions",
+    "To cache the results of arithmetic operations",
+    "To store data for frequently accessed programs"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) To map virtual memory addresses to physical addresses\n\nExplanation: The TLB is a small cache of recent page-table entries that speeds up translation of virtual addresses to physical addresses.\n\nOptions 2, 3 and 4 are incorrect."
+  }
+ ]
+}

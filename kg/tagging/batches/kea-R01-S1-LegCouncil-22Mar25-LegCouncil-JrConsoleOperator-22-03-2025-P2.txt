@@ -1,0 +1,778 @@
+# batch kea-R01-S1-LegCouncil-22Mar25-LegCouncil-JrConsoleOperator-22-03-2025-P2 · kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json · exam kea.legislature · 100 questions
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#1
+Q: Which of the following is a connectionless protocol?
+   (a) TCP  (b) UDP  (c) FTP  (d) SMTP   Ans: 2
+   Expl: Correct Answer: (2) UDP Explanation: UDP (User Datagram Protocol) sends datagrams without establishing a connection, with no handshake, acknowledgement or guaranteed delivery. Options 1, 3 and 4 are incorrect: TCP is connection-oriented, and FTP and SMTP run over TCP.
+   Ent?: ent.con.4979 Common Protocols
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#2
+Q: Which of the following is NOT a feature of MPLS [Multi Protocol Label Switching]?
+   (a) MPLS operates at layer 2.5 between layer 2 and layer 3  (b) MPLS uses labels to forward packets based on predetermined routes  (c) MPLS allows for traffic engineering by controlling the path of data flows  (d) MPLS supports only IP traffic and does not work with non-IP protocols   Ans: 4
+   Expl: Correct Answer: (4) MPLS supports only IP traffic and does not work with non-IP protocols Explanation: As its name says, MPLS is 'multi-protocol' – it can carry IP as well as non-IP traffic (ATM, Frame Relay, Ethernet pseudowires). So statement 4 is not a feature. Options 1, 2 and 3 are genuine features: it works at 'layer 2.5', forwards on labels 
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#3
+Q: What is the maximum number of devices that can be addressed using a class C IP address?
+   (a) 254  (b) 256  (c) 512  (d) 1024   Ans: 1
+   Expl: Correct Answer: (1) 254 Explanation: A class C network has 8 host bits: 2⁸ = 256 addresses, minus the network and broadcast addresses = 254 usable host addresses. Options 2, 3 and 4 are incorrect.
+   Ent?: ent.con.4980 IP Addressing
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#4
+Q: Which of the following statements are true about ethernet protocol?
+a) Ethernet operates at the data link layer of the OSI model
+b) Ethernet uses MAC addresses to identify devices within local network
+c) Ethernet is a wireless communication protocol
+d) Ethernet uses a token based method for collision detection.
+   (a) a and b only  (b) a, b and c only  (c) a and d only  (d) c and d only   Ans: 1
+   Expl: Correct Answer: (1) a and b only Explanation: Statements a and b are true: Ethernet (IEEE 802.3) works at the physical and data-link layers and identifies stations by 48-bit MAC addresses. Statement c is false (Ethernet is wired; Wi-Fi is 802.11) and d is false (Ethernet uses CSMA/CD, not token passing, which belongs to Token Ring). Hence 'a and b 
+   Ent?: ent.con.4977 OSI Model; ent.ins.1107 Multi Agency Centre
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#5
+Q: Steps in which sequence occur when a packet is lost during TCP transmission?
+   (a) Timeout → Retransmission → Acknowledgement  (b) Acknowledgement → Timeout → Retransmission  (c) Retransmission → Timeout → Acknowledgement  (d) Timeout → Acknowledgement → Retransmission   Ans: 1
+   Expl: Correct Answer: (1) Timeout → Retransmission → Acknowledgement Explanation: If a segment is lost, no ACK arrives, the sender's retransmission timer expires (timeout), the segment is retransmitted, and the receiver then acknowledges it. Options 2, 3 and 4 are incorrect sequences.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#6
+Q: Which of the following statements are true about the BGP (Border Gateway Protocol)?
+a) BGP is a distance vector routing protocol
+b) BGP is used for routing between different autonomous systems
+c) BGP is a path vector protocol
+d) BGP uses hop count as its routing metric
+   (a) b and c  (b) a and b  (c) b and d  (d) a, b and d   Ans: 1
+   Expl: Correct Answer: (1) b and c Explanation: Statements b and c are true: BGP is the exterior gateway protocol that routes between autonomous systems, and it is a path-vector protocol (it carries the AS-path). Statement a is false (it is path vector, not distance vector) and d is false (BGP selects routes by path attributes/policies, not hop count – RI
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#7
+Q: Match the following OSI layers with their respective functions.
+Layer
+a. Application layer
+b. Transport layer
+c. Network layer
+d. Data link layer
+Function
+i) Provides reliable data transfer between hosts
+ii) Provides error detection and correction.
+iii) Provides end-to-end communication and network services
+iv) Defines how data is transferred over the Physical medium
+   (a) a – i, b – ii, c – iv, d – iii  (b) a – iii, b – i, c – iv, d – ii  (c) a – iii, b – i, c – ii, d – iv  (d) a – iv, b – iii, c – i, d – ii   Ans: 2
+   Expl: Correct Answer: (2) a – iii, b – i, c – iv, d – ii Explanation: As per the key: Application – network services to users (iii); Transport – reliable host-to-host data transfer (i); Network – how data moves across the network (iv); Data link – error detection and correction on a link (ii). So a–iii, b–i, c–iv, d–ii. Options 1, 3 and 4 are incorrect.
+   Ent?: ent.con.4977 OSI Model
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#8
+Q: Match the routing protocols with their characteristics.
+a) RIP
+b) OSPF
+c) BGP
+d) EIGRP
+i) Uses link state algorithm
+ii) Uses distance vector algorithm
+iii) Path - vector protocol used for inter-domain routing
+iv) Hybrid of distance vector and link state protocols
+   (a) a – ii, b – i, c – iii, d – iv  (b) a – i, b – ii, c – iv, d – iii  (c) a – ii, b – i, c – iv, d – iii  (d) a – i, b – iv, c – iii, d – ii   Ans: 1
+   Expl: Correct Answer: (1) a – ii, b – i, c – iii, d – iv Explanation: RIP – distance vector (ii); OSPF – link state (i); BGP – path vector for inter-domain routing (iii); EIGRP – advanced/hybrid distance-vector (iv). Options 2, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#9
+Q: Which is the correct sequence of operations in the IP datagram encapsulation process?
+   (a) Segment → Packet → Frame → Bit  (b) Bit → Frame → Packet → Segment  (c) Frame → Packet → Segment → Bit  (d) Segment → Frame → Bit → Packet   Ans: 1
+   Expl: Correct Answer: (1) Segment → Packet → Frame → Bit Explanation: Going down the stack, transport-layer segments are encapsulated into network-layer packets, then into data-link frames, and finally transmitted as bits. Options 2, 3 and 4 are incorrect (option 2 is de-encapsulation).
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#10
+Q: Which of the following statements are true about the Internet Protocol (IP)?
+a. IP provides reliable end-to-end communication
+b. IP is connectionless protocol
+c. Internet Protocol uses IP addresses to deliver packets
+d. IP guarantees the order of packet delivery
+   (a) a, c and d  (b) b and c  (c) a, b and c  (d) a, b and d   Ans: 2
+   Expl: Correct Answer: (2) b and c Explanation: Statements b and c are true: IP is a connectionless, best-effort protocol that routes packets using IP addresses. Statements a and d are false: reliability and in-order delivery are provided by TCP, not IP. Hence 'b and c'.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#11
+Q: Considering the following statements, choose the correct option.
+Assertion (A): ARP (Address Resolution Protocol) is used to map IP addresses to MAC addresses
+Reason (R): ARP is used only in IPV4 networks and is not necessary in IPV6
+   (a) Both (A) and (R) are correct and (R) is the correct explanation of (A)  (b) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  (c) (A) is correct but (R) is incorrect  (d) Both (A) and (R) are incorrect   Ans: 3
+   Expl: Correct Answer: (3) (A) is correct but (R) is incorrect Explanation: As per the key, (A) is correct – ARP resolves IPv4 addresses to MAC addresses – and (R) is treated as incorrect. Options 1, 2 and 4 are incorrect as per the key. (Note: IPv6 replaces ARP with the Neighbor Discovery Protocol, so (R) is arguably true but not an explanation of (A), w
+   Ent?: ent.ins.1107 Multi Agency Centre
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#12
+Q: Match the following IP address classes with their default subnet mask
+IP address class
+a. Class A
+b. Class B
+c. Class C
+d. Class D
+Subnet mask
+i. 255.255.0.0
+ii. 255.255.255.0
+iii. 255.0.0.0.
+iv. N/A (Multicast Address)
+   (a) a – i, b – iii, c – iv, d – ii  (b) a – ii, b – iv, c – i, d – iii  (c) a – iii, b – i, c – ii, d – iv  (d) a – iii, b – i, c – iv, d – ii   Ans: 3
+   Expl: Correct Answer: (3) a – iii, b – i, c – ii, d – iv Explanation: Class A – 255.0.0.0 (iii); Class B – 255.255.0.0 (i); Class C – 255.255.255.0 (ii); Class D is reserved for multicast and has no default mask (iv). Options 1, 2 and 4 are incorrect.
+   Ent?: ent.con.4980 IP Addressing
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#13
+Q: Which is the correct sequence of steps for selecting an Access Point (AP)?
+a. The node sends a probe frame
+b. The AP replies with an association response frame
+c. All APs within reach reply with a probe response frame
+d. The node selects one of the access points and sends an AP an Association Request Frame.
+   (a) a → b → d → c  (b) a → c → d → b  (c) a → c → b → d  (d) a → b → c → d   Ans: 2
+   Expl: Correct Answer: (2) a → c → d → b Explanation: In active scanning (IEEE 802.11) the station sends a probe request (a), APs in range send probe responses (c), the station chooses one and sends an association request (d), and the chosen AP returns an association response (b). Options 1, 3 and 4 are incorrect sequences.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#14
+Q: In TCP sliding window mechanism, which is the correct sequence of events when the receiver gets a segment?
+   (a) Sequence number check → Data Transfer → Buffering → Acknowledgement  (b) Sequence number check → Buffering → Data Transfer → Acknowledgement  (c) Data Transfer → Buffering → Acknowledgement → Sequence number check  (d) Acknowledgement → Sequence number check → Data Transfer → Buffering   Ans: 2
+   Expl: Correct Answer: (2) Sequence number check → Buffering → Data Transfer → Acknowledgement Explanation: The receiver first checks the sequence number (in-window, in-order), buffers the data, delivers it to the application, and then sends an acknowledgement advertising the updated window. Options 1, 3 and 4 are incorrect sequences.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#15
+Q: What is the maximum length of an MAC address?
+   (a) 32 bits  (b) 48 bits  (c) 64 bits  (d) 128 bits   Ans: 2
+   Expl: Correct Answer: (2) 48 bits Explanation: A MAC (EUI-48) address is 48 bits (6 bytes), usually written as 12 hexadecimal digits. Options 1, 3 and 4 are incorrect: 32 bits is IPv4 and 128 bits is IPv6.
+   Ent?: ent.con.4976 MAC Address; ent.ins.1107 Multi Agency Centre
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#16
+Q: Which of the following is NOT a high-level programming language?
+   (a) Python  (b) Java  (c) Assembly  (d) C++   Ans: 3
+   Expl: Correct Answer: (3) Assembly Explanation: Assembly language is a low-level language with mnemonics mapping closely to machine instructions. Options 1, 2 and 4 are high-level languages.
+   Ent?: ent.con.3911 Generations of Programming Languages
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#17
+Q: Which one of the following computer networks is built on top of another network?
+   (a) Prior Network  (b) Chief Network  (c) Prime Network  (d) Overlay Network   Ans: 4
+   Expl: Correct Answer: (4) Overlay Network Explanation: An overlay network is a virtual network built on top of an existing network (e.g. P2P networks and VPNs over the Internet). Options 1, 2 and 3 are not standard network types.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#18
+Q: The clock speed of a microprocessor is measured in
+   (a) Hertz  (b) Bytes  (c) Bits  (d) Instructions per second   Ans: 1
+   Expl: Correct Answer: (1) Hertz Explanation: Clock speed is the frequency of the clock – cycles per second – measured in hertz (MHz/GHz). Options 2, 3 and 4 are incorrect: bytes/bits measure data; instructions per second (MIPS) measures throughput.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#19
+Q: What is the key advantage of using a superscalar architecture in processor?
+   (a) Increased clock speed  (b) Reduced power consumption  (c) Ability to execute multiple instructions per clock cycle  (d) Simplicity of design   Ans: 3
+   Expl: Correct Answer: (3) Ability to execute multiple instructions per clock cycle Explanation: A superscalar processor has multiple execution units and can issue and execute more than one instruction per clock cycle (IPC > 1). Options 1, 2 and 4 are incorrect: superscalar designs are more complex and power-hungry, and do not by themselves raise the cloc
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#20
+Q: Considering the following statements, choose the correct option.
+Assertion (A): A system with multiple cores can provide better performance than a single core system for highly parallel tasks
+Reason (R): Multiple cores allow simultaneous execution of multiple instructions, thereby speeding up tasks that can be divided into smaller parallel tasks.
+   (a) Both (A) and (R) are true and (R) is the correct explanation of (A)  (b) Both (A) and (R) are true but (R) is not the correct explanation of (A)  (c) (A) is true but (R) is false  (d) (A) is false but (R) is true   Ans: 1
+   Expl: Correct Answer: (1) Both (A) and (R) are true and (R) is the correct explanation of (A) Explanation: Both are true, and the ability of multiple cores to run parallel threads simultaneously (R) is exactly why multicore systems outperform single-core ones on parallel workloads (A). Options 2, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#21
+Q: Which of the following types of processors, typically use specialized architecture?
+(a) GPUs (Graphics Processing Units)
+(b) DSPs (Digital Signal Processors)
+(c) FPGAs (Field Programmable Gate Arrays)
+(d) RISC Processors
+   (a) a and b only  (b) a, b and c only  (c) a, b and d only  (d) a, b, c and d   Ans: 2
+   Expl: Correct Answer: (2) a, b and c only Explanation: GPUs (massively parallel SIMD cores), DSPs (MAC units, Harvard architecture) and FPGAs (reconfigurable logic) are specialised architectures for particular workloads. So a, b and c. RISC processors are general-purpose CPUs with a reduced instruction set, so options 1, 3 and 4 are incorrect.
+   Ent?: ent.ins.1107 Multi Agency Centre
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#22
+Q: Match the following instruction types with their examples
+Instruction type
+a. Data Transfer
+b. Arithmetic
+c. Branching
+d. Logic
+Examples
+i. ADD, SUB
+ii. MOV, LDA, STA
+iii. BEQ, JUMP
+iv. AND, OR
+   (a) a – ii, b – i, c – iii, d – iv  (b) a – ii, b – i, c – iv, d – iii  (c) a – iii, b – i, c – ii, d – iv  (d) a – iii, b – ii, c – i, d – iv   Ans: 1
+   Expl: Correct Answer: (1) a – ii, b – i, c – iii, d – iv Explanation: Data transfer – MOV, LDA, STA (ii); arithmetic – ADD, SUB (i); branching – BEQ, JUMP (iii); logic – AND, OR (iv). Options 2, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#23
+Q: Given
+L1 Cache: Hit time = 2 cycles, Miss rate = 10%, Miss penalty = 50 cycles
+L2 Cache: Hit time = 10 cycles, Miss rate = 5%, Miss Penalty = 100 cycles
+What is the average memory access time for the system?
+   (a) 3.5 cycles  (b) 2.5 cycles  (c) 4.5 cycles  (d) 1.5 cycles   Ans: 1
+   Expl: Correct Answer: (1) 3.5 cycles Explanation: For a two-level cache, AMAT = L1 hit time + L1 miss rate × (L2 hit time + L2 miss rate × L2 miss penalty) = 2 + 0.10 × (10 + 0.05 × 100) = 2 + 0.10 × 15 = 3.5 cycles. Options 2, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#24
+Q: Considering the following statements, choose the correct option.
+Assertion (A): virtual memory allows the execution of processes that may not be entirely loaded into memory
+Reason (R): virtual memory uses paging or segmentation to map logical addresses to physical addresses
+   (a) (A) is true but (R) is false  (b) Both (A) and (R) are true but R is not the correct explanation of (A)  (c) Both (A) and (R) are true and R is the correct explanation of (A)  (d) (A) is false but (R) is true   Ans: 3
+   Expl: Correct Answer: (3) Both (A) and (R) are true and R is the correct explanation of (A) Explanation: Both are true, and mapping logical to physical addresses through paging/segmentation (with demand loading) is what allows a process to run with only part of it in memory. Options 1, 2 and 4 are incorrect.
+   Ent?: ent.con.3810 Virtual Memory
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#25
+Q: The function of heat sink in a computer is to
+   (a) Cool down the CPU  (b) Store backup data  (c) Increase the RAM capacity  (d) Manage input/output devices   Ans: 1
+   Expl: Correct Answer: (1) Cool down the CPU Explanation: A heat sink is a metal (aluminium/copper) finned block that draws heat away from the CPU and dissipates it into the air. Options 2, 3 and 4 are incorrect.
+   Ent?: ent.con.3807 Primary Memory
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#26
+Q: Which of the following techniques are used to improve cache hit rates?
+a) Increasing cache size
+b) Reducing associativity
+c) Implementing cache prefetching
+d) Using a victim cache
+e) Increasing the block size
+   (a) a, b, c and d  (b) a, c, d and e  (c) a, b and d  (d) a, b, d and e   Ans: 2
+   Expl: Correct Answer: (2) a, c, d and e Explanation: A larger cache (fewer capacity misses), prefetching (fewer compulsory misses), a victim cache (fewer conflict misses) and larger blocks (exploiting spatial locality) all raise the hit rate. So a, c, d and e. Reducing associativity increases conflict misses, so options 1, 3 and 4 (which include b) are i
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#27
+Q: A processor has a branch misprediction penalty of 12 cycles and the branch instructions make 20% of the instructions. What is the average increase in execution time due to branch mispredictions?
+   (a) 2.4 cycles  (b) 3.6 cycles  (c) 5.0 cycles  (d) 6.0 cycles   Ans: 1
+   Expl: Correct Answer: (1) 2.4 cycles Explanation: Assuming every branch is mispredicted (as the question implies), the extra cycles per instruction = branch fraction × penalty = 0.20 × 12 = 2.4 cycles. Options 2, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#28
+Q: Which of the following can be used to mitigate the performance penalty caused by pipeline stalls in a processor?
+a) Data forwarding
+b) Branch prediction
+c) Instruction level parallelism
+d) Out of order execution
+e) Register renaming
+   (a) a, b and d  (b) a, b, d and e  (c) b, d and e  (d) a, b, c and d   Ans: 2
+   Expl: Correct Answer: (2) a, b, d and e Explanation: As per the key, data forwarding (removes RAW stalls), branch prediction (avoids control stalls), out-of-order execution (schedules independent instructions around stalls) and register renaming (removes WAR/WAW false dependencies) are the specific stall-mitigation techniques. So a, b, d and e. Options 1
+   Ent?: ent.ins.1104 Research and Analysis Wing
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#29
+Q: Arrange the stages correctly during the pipeline execution of a CPU
+i) Instruction fetch
+ii) Instruction decode
+iii) Execute
+iv) Write Back
+   (a) i → ii → iii → iv  (b) ii → i → iv → iii  (c) i → ii → iv → iii  (d) i → iii → ii → iv   Ans: 1
+   Expl: Correct Answer: (1) i → ii → iii → iv Explanation: Instructions flow through Fetch → Decode → Execute → Write-back. Options 2, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#30
+Q: Which of the following is an example of a pipeline hazard?
+   (a) Branch Misprediction  (b) Cache miss  (c) Data dependency between instructions  (d) Instruction fetch stall   Ans: 3
+   Expl: Correct Answer: (3) Data dependency between instructions Explanation: As per the key, a data dependency between instructions (e.g. read-after-write) is the classic data hazard in a pipeline. Options 2 and 4 are incorrect: cache misses and fetch stalls are memory-latency effects rather than hazard types. (Note: branch misprediction relates to contro
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#31
+Q: What is the primary function of a DMA controller in a computer system?
+   (a) To manage memory hierarchy  (b) To provide direct access to I/O devices  (c) To execute instructions directly  (d) To manage the control unit   Ans: 2
+   Expl: Correct Answer: (2) To provide direct access to I/O devices Explanation: A DMA (Direct Memory Access) controller lets I/O devices transfer data directly to/from main memory without CPU involvement in each transfer. Options 1, 3 and 4 are incorrect.
+   Ent?: ent.con.3801 Parts of the CPU
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#32
+Q: Which of the following is true for instruction execution multicore processor?
+   (a) It contains multiple ALUs  (b) It only works on a single task at a time  (c) It can execute more instructions in parallel  (d) It is more power consuming   Ans: 3
+   Expl: Correct Answer: (3) It can execute more instructions in parallel Explanation: A multicore processor has several independent cores and can execute multiple instruction streams in parallel. Options 1, 2 and 4 are incorrect: multiple ALUs alone do not define multicore, it is not limited to one task, and multicore designs are generally more power-effic
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#33
+Q: Which Instruction Set Architecture (ISA) is used in the modern processors like ARM?
+   (a) RISC  (b) CISC  (c) VLIW  (d) EPIC   Ans: 1
+   Expl: Correct Answer: (1) RISC Explanation: ARM (Advanced RISC Machines) processors use a RISC instruction set. Options 2, 3 and 4 are incorrect: x86 is CISC, VLIW is used in some DSPs, and EPIC in Intel Itanium.
+   Ent?: ent.ins.3003 International Solar Alliance
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#34
+Q: Which of the following best defines a bus in a computer system?
+   (a) A path for transferring data and instructions between components  (b) A memory unit  (c) An input/output device  (d) A register used for arithmetic operations   Ans: 1
+   Expl: Correct Answer: (1) A path for transferring data and instructions between components Explanation: A bus is a shared communication pathway (address, data and control lines) that carries data and instructions between the CPU, memory and I/O. Options 2, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#35
+Q: Which of the following is a disadvantage of First Come First Served (FCFS) scheduling algorithm?
+   (a) It leads to starvation of processes  (b) It may cause high waiting time for processes  (c) It is a preemptive scheduling algorithm  (d) It requires knowledge of burst times.   Ans: 2
+   Expl: Correct Answer: (2) It may cause high waiting time for processes Explanation: In FCFS, short jobs stuck behind a long job wait a long time (convoy effect), giving high average waiting time. Options 1, 3 and 4 are incorrect: FCFS does not cause starvation, it is non-preemptive, and it needs no burst-time knowledge (SJF does).
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#36
+Q: Consider the following processes and their burst times
+P1 – 5, P2 – 8, P3 – 3, P4 – 6, P5 – 7
+If the CPU scheduling is performed using Shortest Job First (SJF) (non-preemptive), then what will be the correct sequence of processes executed?
+   (a) P3, P1, P4, P5, P2  (b) P3, P1, P2, P5, P4  (c) P1, P3, P4, P5, P2  (d) P3, P4, P1, P5, P2   Ans: 1
+   Expl: Correct Answer: (1) P3, P1, P4, P5, P2 Explanation: SJF runs jobs in increasing burst time: P3 (3), P1 (5), P4 (6), P5 (7), P2 (8). Options 2, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#37
+Q: In a virtual memory system, what is the purpose of the page table?
+   (a) To manage the execution of processes  (b) To map virtual addresses to physical addresses  (c) To store the Process Control Block (PCB)  (d) To track file allocation and its usage   Ans: 2
+   Expl: Correct Answer: (2) To map virtual addresses to physical addresses Explanation: The page table maps each virtual page number of a process to a physical frame number. Options 1, 3 and 4 are incorrect.
+   Ent?: ent.con.3810 Virtual Memory
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#38
+Q: Which is the correct sequence of steps involved in resolving deadlock using the resource allocation graph method?
+   (a) Check for cycles → Identify deadlocked processes → Release Resources  (b) Identify deadlocked processes → Check for cycles → Release Resources  (c) Check for cycles → Release Resources → Identify deadlocked processes  (d) Identify deadlocked processes → Release Resources → Check for cycles   Ans: 1
+   Expl: Correct Answer: (1) Check for cycles → Identify deadlocked processes → Release Resources Explanation: Detect a cycle in the resource-allocation (wait-for) graph, identify the processes involved in it, then recover by pre-empting/releasing resources or terminating processes. Options 2, 3 and 4 are incorrect orders.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#39
+Q: Match the following CPU Scheduling algorithms with their characteristics.
+List-1
+a. FCFS
+b. Round Robin
+c. Shortest Job First
+d. Priority Scheduling
+List-2
+i. Preemptive and based on priority values
+ii. Non-preemptive and leads to the "convoy effect"
+iii. Preemptive and shortest burst time first.
+iv. Non-preemptive and shortest burst time first.
+   (a) a – ii, b – iii, c – iv, d – i  (b) a – i, b – iv, c – ii, d – iii  (c) a – iv, b – iii, c – i, d – ii  (d) a – ii, b – i, c – iv, d – iii   Ans: 1
+   Expl: Correct Answer: (1) a – ii, b – iii, c – iv, d – i Explanation: As per the key: FCFS – non-preemptive, convoy effect (ii); Round Robin – the preemptive entry (iii); SJF – non-preemptive shortest burst first (iv); Priority – preemptive, priority based (i). So a–ii, b–iii, c–iv, d–i. Options 2, 3 and 4 are incorrect. (Note: description iii actually f
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#40
+Q: Order the following steps of process creation in an operating system.
+a. Assigning a Process Control Block (PCB) to the process
+b. Loading the process in memory
+c. Assigning the process ID
+d. Creating a new entry in process table
+   (a) a → c → d → b  (b) c → a → d → b  (c) c → d → a → b  (d) b → d → a → c   Ans: 3
+   Expl: Correct Answer: (3) c → d → a → b Explanation: The OS first assigns a unique PID (c), creates a new entry in the process table (d), allocates and initialises the PCB (a), and then loads the program into memory (b). Options 1, 2 and 4 are incorrect orders.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#41
+Q: Considering the following statements, choose the correct option.
+Assertion (A): The Round Robin (RR) scheduling algorithm is considered a preemptive scheduling algorithm.
+Reason (R): The Round Robin (RR) algorithm allocates a fixed time slice to each process in the ready queue before moving to the next process.
+   (a) Both (A) and (R) are true but reason is not the correct explanation of assertion.  (b) Both (A) and (R) are true and reason is the correct explanation of assertion  (c) (A) is true but (R) is false  (d) (A) is false but (R) is true   Ans: 2
+   Expl: Correct Answer: (2) Both (A) and (R) are true and reason is the correct explanation of assertion Explanation: RR is preemptive precisely because each process gets only a fixed time quantum, after which it is preempted and moved to the back of the queue. Both are true and R explains A. Options 1, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#42
+Q: Match the following types of system calls with their description
+System calls
+a. Process control
+b. File management
+c. Device management
+d. Information maintenance
+Description
+i. Creates and deletes files
+ii. Schedules and terminates processes
+iii. Performs input and output operations.
+iv. Retrieves system status information
+   (a) a – ii, b – i, c – iii, d – iv  (b) a – iii, b – i, c – ii, d – iv  (c) a – i, b – ii, c – iii, d – iv  (d) a – ii, b – iii, c – i, d – iv   Ans: 1
+   Expl: Correct Answer: (1) a – ii, b – i, c – iii, d – iv Explanation: Process control – create/terminate processes (ii); file management – create/delete files (i); device management – I/O operations (iii); information maintenance – get system data/time/status (iv). Options 2, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#43
+Q: Order the steps for handling a disk I/O request in a typical disk scheduling algorithm
+a. The request is placed in the disk queue
+b. The scheduler selects the next request
+c. The request is serviced by reading/writing to disk
+d. The disk arm moves to the requested location
+   (a) a → b → c → d  (b) b → c → a → d  (c) a → b → d → c  (d) b → c → d → a   Ans: 3
+   Expl: Correct Answer: (3) a → b → d → c Explanation: The request is queued (a), the scheduler (e.g. SSTF/SCAN) picks the next request (b), the arm seeks to the track (d), and the data is read/written (c). Options 1, 2 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#44
+Q: Which of the following file allocation methods would be efficient when dealing with a large number of small sized files?
+i. Contiguous allocation
+ii. Linked allocation
+iii. Indexed allocation
+iv. File Allocation Table (FAT)
+   (a) i and iii only  (b) ii and iv only  (c) i and ii only  (d) iii and iv only   Ans: 2
+   Expl: Correct Answer: (2) ii and iv only Explanation: As per the key, linked allocation and FAT are efficient for many small files – they avoid external fragmentation and need no per-file index block, and FAT keeps the links in a table for faster access. Options 1, 3 and 4 are incorrect as per the key: contiguous allocation suffers from external fragment
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#45
+Q: Which of the following memory management techniques can cause fragmentation?
+a. Paging
+b. Segmentation
+c. Contiguous Allocation
+d. Virtual Memory
+   (a) a and b only  (b) b and c only  (c) b and d only  (d) b, c and d only   Ans: 2
+   Expl: Correct Answer: (2) b and c only Explanation: As per the key, segmentation and contiguous allocation – both variable-size partitioning – cause external fragmentation. Options 1, 3 and 4 are incorrect as per the key. (Note: paging avoids external fragmentation but can cause small internal fragmentation in the last page; the key counts only b and c.)
+   Ent?: ent.con.3810 Virtual Memory
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#46
+Q: In a priority scheduling algorithm, which of the following are true?
+a. Higher priority processes are executed first
+b. Starvation can occur if low-priority processes are never executed
+c. Equal priority processes are executed in the order they arrive.
+d. Preemption is mandatory in priority scheduling
+   (a) a and b  (b) a, b and c  (c) a, b, c and d  (d) a, c and d   Ans: 2
+   Expl: Correct Answer: (2) a, b and c Explanation: Statements a, b and c are true: the highest-priority process runs first, low-priority processes may starve (fixed by ageing), and ties are broken FCFS. Statement d is false: priority scheduling can be preemptive or non-preemptive. Hence 'a, b and c'.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#47
+Q: Which of the following is an example of a synchronous I/O operation?
+   (a) Reading data from a disk with no interruption  (b) Using an interrupt handler to signal completion of I/O  (c) A process waiting for data to arrive before continuing execution  (d) Writing data to a file while the process is executing   Ans: 3
+   Expl: Correct Answer: (3) A process waiting for data to arrive before continuing execution Explanation: In synchronous (blocking) I/O the process waits until the I/O completes before continuing. Options 1, 2 and 4 are incorrect: interrupt-signalled completion and writing while continuing to execute are asynchronous patterns.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#48
+Q: Which of the following is the primary goal of an operating system?
+   (a) To provide a platform for running applications  (b) To manage hardware resources  (c) To execute instructions  (d) To manage application software   Ans: 2
+   Expl: Correct Answer: (2) To manage hardware resources Explanation: As per the key, the primary goal of an OS is to manage hardware resources (CPU, memory, I/O, storage) efficiently and allocate them among programs. Options 1, 3 and 4 are incorrect as per the key: providing a platform for applications follows from resource management; executing instructi
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#49
+Q: Which of the following is NOT a type of system call?
+   (a) Process control  (b) File manipulation  (c) Database operations  (d) Device management   Ans: 3
+   Expl: Correct Answer: (3) Database operations Explanation: System calls are grouped into process control, file manipulation, device management, information maintenance, communication and protection. Database operations are application-level, not system calls. Options 1, 2 and 4 are system call types.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#50
+Q: Which scheduling algorithm is used in realtime systems to ensure that critical processes meet their deadlines?
+   (a) Round Robin (RR)  (b) Shortest Job First (SJF)  (c) Earliest Deadline First (EDF)  (d) First Come, First Served (FCFS)   Ans: 3
+   Expl: Correct Answer: (3) Earliest Deadline First (EDF) Explanation: Earliest Deadline First dynamically gives the CPU to the task with the nearest deadline and is optimal for uniprocessor real-time scheduling. Options 1, 2 and 4 are incorrect: they ignore deadlines.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#51
+Q: Which of the following page replacement algorithms can lead to optimal performance?
+a. Least Recently Used (LRU)
+b. Optimal Page Replacement
+c. FIFO
+d. Second Chance
+   (a) a, b and c  (b) b and a  (c) b, c and d  (d) a, b, c and d   Ans: 2
+   Expl: Correct Answer: (2) b and a Explanation: The Optimal (Belady's) algorithm gives the minimum page faults, and LRU closely approximates it in practice. So b and a. FIFO suffers from Belady's anomaly and Second Chance is only an FIFO improvement, so options 1, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#52
+Q: What does the subnet mask in IP configuration do?
+   (a) It determines the default gateway for the network  (b) It specifies the range of IP addresses in the network  (c) It encrypts the data sent over the network  (d) It translates domain names to IP addresses   Ans: 2
+   Expl: Correct Answer: (2) It specifies the range of IP addresses in the network Explanation: The subnet mask separates the network and host portions of an IP address, thereby defining the range of addresses in that network/subnet. Options 1, 3 and 4 are incorrect: the gateway is configured separately, encryption is not its role, and DNS translates names.
+   Ent?: ent.con.4979 Common Protocols; ent.con.4980 IP Addressing
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#53
+Q: Match the following Network Models with their characteristics
+Model
+a. OSI Model
+b. TCP/IP Model
+c. Hybrid Model
+d. Internet Model
+Characteristics
+i. Used for reliable communication in the Internet
+ii. Defines several layers for communication
+iii. Represents structure of the Internet
+iv. Combines both OSI & TCP/IP Models
+   (a) a – ii, b – i, c – iv, d – iii  (b) a – ii, b – iv, c – i, d – iii  (c) a – iv, b – ii, c – iii, d – i  (d) a – iv, b – iii, c – ii, d – i   Ans: 1
+   Expl: Correct Answer: (1) a – ii, b – i, c – iv, d – iii Explanation: OSI – a seven-layer reference model (ii); TCP/IP – the suite used for reliable communication on the Internet (i); Hybrid model – combines OSI and TCP/IP (iv); Internet model – represents the Internet's structure (iii). Options 2, 3 and 4 are incorrect.
+   Ent?: ent.con.4977 OSI Model; ent.con.4978 TCP/IP Model
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#54
+Q: Which of the following statements are true about DNS (Domain Name System)?
+a. DNS maps domain names to IP addresses
+b. DNS servers always use a centralized database for resolution
+c. DNS provides scalability and redundancy in name resolution
+d. DNS works with IPV4 addresses.
+   (a) a and b only  (b) a and c only  (c) a and d only  (d) b and c only   Ans: 2
+   Expl: Correct Answer: (2) a and c only Explanation: Statements a and c are true: DNS translates names to IP addresses and, being a distributed hierarchical system with replicated servers, gives scalability and redundancy. Statement b is false: DNS is distributed, not centralised. (Note: the final key accepts both option 2 and option 3 – statement d is al
+   Ent?: ent.con.4979 Common Protocols; ent.con.4983 Web Browsers and URLs
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#55
+Q: Considering the following statements, choose the correct option.
+Assertion (A): DNS servers cache the IP addresses of domain names to speed up subsequent requests
+Reason (R): Caching degrades DNS look up efficiency by storing previously resolved domain name entries.
+   (a) Both Assertion and Reason are true and Reason is the correct explanation of Assertion  (b) Assertion is true but Reason is false  (c) Assertion is false but Reason is true  (d) Both Assertion and Reason are false   Ans: 2
+   Expl: Correct Answer: (2) Assertion is true but Reason is false Explanation: (A) is true – resolvers cache answers (for the TTL) so repeat queries are faster. (R) is false – caching improves, not degrades, lookup efficiency. Options 1, 3 and 4 are incorrect.
+   Ent?: ent.con.4979 Common Protocols; ent.con.4983 Web Browsers and URLs
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#56
+Q: Which of the following is the correct sequence of events when a packet is routed in an IP network?
+   (a) Packet creation → Routing → Fragmentation → Transmission → Delivery  (b) Packet creation → Fragmentation → Routing → Transmission → Delivery  (c) Packet creation → Routing → Transmission → Delivery → Fragmentation  (d) Packet creation → Routing → Transmission → Fragmentation → Delivery   Ans: 2
+   Expl: Correct Answer: (2) Packet creation → Fragmentation → Routing → Transmission → Delivery Explanation: As per the key, the packet is created, fragmented to fit the MTU of the outgoing link, routed (next hop chosen), transmitted, and finally delivered (reassembled) at the destination. Options 1, 3 and 4 are incorrect as per the key: fragmentation cann
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#57
+Q: Match the following types of internet connections with their characteristics
+Connection Type
+a. DSL
+b. Fiber optic
+c. Ethernet cable
+d. Satellite
+Characteristics
+i. Wireless internet via satellites
+ii. Internet over cable TV lines
+iii. Transmits digital data over telephone lines.
+iv. Internet over coaxial cables
+   (a) a – i, b – ii, c – iii, d – iv  (b) a – iii, b – ii, c – i, d – iv  (c) a – iii, b – ii, c – iv, d – i  (d) a – iii, b – iv, c – ii, d – i   Ans: 3
+   Expl: Correct Answer: (3) a – iii, b – ii, c – iv, d – i Explanation: DSL – digital data over telephone lines (iii); satellite – wireless via satellites (i); of the remaining descriptions the key pairs fibre with cable-TV-line broadband (ii) and Ethernet with coaxial cable (iv). So a–iii, b–ii, c–iv, d–i. Options 1, 2 and 4 are incorrect. (Note: the matc
+   Ent?: ent.con.4974 Transmission Media
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#58
+Q: Which of the following statements about IPV6 are true?
+a. It uses 128 bit addresses
+b. IPV6 eliminates the need for DHCP
+c. IPV6 can coexist with IPV4 in dual stack environment
+d. IPV6 addresses are always written in decimal notation
+   (a) a and c only  (b) a and b only  (c) a, c and d only  (d) c and b only   Ans: 1
+   Expl: Correct Answer: (1) a and c only Explanation: Statements a and c are true: IPv6 addresses are 128 bits, and dual-stack devices run IPv4 and IPv6 together. Statement b is false (SLAAC exists, but DHCPv6 is still used) and d is false (IPv6 is written in hexadecimal). Hence 'a and c only'.
+   Ent?: ent.con.4979 Common Protocols
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#59
+Q: Which of the following are correct matches for the Transmission Control Protocol (TCP)?
+a. Connection-oriented protocol
+b. Unreliable data delivery
+c. Error detection and correction
+d. No flow control
+   (a) a and c only  (b) a and d only  (c) a, b and c only  (d) All of the above   Ans: 1
+   Expl: Correct Answer: (1) a and c only Explanation: TCP is connection-oriented (a) and provides error detection with recovery by retransmission (c). Statement b is false (TCP is reliable) and d is false (TCP has sliding-window flow control). Hence 'a and c only'.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#60
+Q: Match the following types of Internet addresses with their purpose
+a. IPV4
+b. IPV6
+c. Private address
+d. Public address
+i. Used for local N/W communication
+ii. 32-bit address format
+iii. 128-bit address format
+iv. Used for communication over internet
+   (a) a – iv, b – iii, c – i, d – ii  (b) a – ii, b – iii, c – i, d – iv  (c) a – iii, b – ii, c – i, d – iv  (d) a – ii, b – iii, c – iv, d – i   Ans: 2
+   Expl: Correct Answer: (2) a – ii, b – iii, c – i, d – iv Explanation: IPv4 – 32-bit (ii); IPv6 – 128-bit (iii); private addresses – local network use (i); public addresses – routable on the Internet (iv). Options 1, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#61
+Q: In the TCP/IP model, which layer is responsible for providing end-to-end communication?
+   (a) Link layer  (b) Transport layer  (c) Application layer  (d) Network layer   Ans: 2
+   Expl: Correct Answer: (2) Transport layer Explanation: The transport layer (TCP/UDP) provides end-to-end (process-to-process) communication. Options 1, 3 and 4 are incorrect.
+   Ent?: ent.con.4978 TCP/IP Model
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#62
+Q: Considering the following statements, choose the correct option.
+Assertion (A): IPV4 addresses consist of 128 bits
+Reason (R): Uses a 32 bit address format
+   (a) Both (A) and (R) are true and (R) is the correct explanation of (A)  (b) Both (A) and (R) are true but (R) is not the correct explanation of (A)  (c) (A) is false but (R) is true  (d) Both (A) and (R) are false   Ans: 3
+   Expl: Correct Answer: (3) (A) is false but (R) is true Explanation: (A) is false – IPv4 addresses are 32 bits (128 bits is IPv6). (R), that IPv4 uses a 32-bit format, is true. Options 1, 2 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#63
+Q: Match the following DNS record types with their purposes
+Record Type
+a. A
+b. MX
+c. CNAME
+d. PTR
+Purpose
+i. Maps IP address to domain name
+ii. Alias for domain name
+iii. Mail exchange server record
+iv. Maps domain name to IP address.
+   (a) a – i, b – ii, c – iii, d – iv  (b) a – i, b – iii, c – ii, d – iv  (c) a – iv, b – ii, c – iii, d – i  (d) a – iv, b – iii, c – ii, d – i   Ans: 4
+   Expl: Correct Answer: (4) a – iv, b – iii, c – ii, d – i Explanation: A – name to IPv4 address (iv); MX – mail exchanger (iii); CNAME – alias (ii); PTR – reverse lookup, IP to name (i). Options 1, 2 and 3 are incorrect.
+   Ent?: ent.con.4979 Common Protocols; ent.con.4980 IP Addressing; ent.con.4983 Web Browsers and URLs
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#64
+Q: Which sequence accurately describes the process of sending data in IPV6?
+   (a) Host → Switch → Destination  (b) Host → Router → Destination  (c) Host → Network → Router → Destination  (d) Host → Router → Switch → Destination   Ans: 2
+   Expl: Correct Answer: (2) Host → Router → Destination Explanation: As per the key, IPv6 data travels from the source host through router(s), which forward packets by IPv6 address, to the destination (Host → Router → Destination); switches act only at layer 2 within a LAN. Options 1, 3 and 4 are incorrect as per the key.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#65
+Q: Match the following IP address classes with their range
+Class
+a. Class A
+b. Class B
+c. Class C
+d. Class D
+Range
+i) 0.0.0.0 to 127.255.255.255
+ii) 192.0.0.0 to 223.225.255.255
+iii) 128.0.0.0 to 191.255.255.255
+iv) 224.0.0.0 to 239.255.255.255
+   (a) a – i, b – iii, c – ii, d – iv  (b) a – i, b – ii, c – iii, d – iv  (c) a – ii, b – iii, c – iv, d – i  (d) a – iii, b – iv, c – ii, d – i   Ans: 1
+   Expl: Correct Answer: (1) a – i, b – iii, c – ii, d – iv Explanation: Class A – 0–127 (i); Class B – 128–191 (iii); Class C – 192–223 (ii); Class D (multicast) – 224–239 (iv). Options 2, 3 and 4 are incorrect.
+   Ent?: ent.con.4980 IP Addressing
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#66
+Q: Which of the following is a disadvantage of NAT (Network address Translation)?
+   (a) It allows devices on the private network to access the public internet  (b) It simplifies the IP address allocation scheme  (c) It can cause issues with protocols that require end-to-end connectivity  (d) It consumes a lot of network bandwidth.   Ans: 3
+   Expl: Correct Answer: (3) It can cause issues with protocols that require end-to-end connectivity Explanation: NAT rewrites addresses/ports, breaking true end-to-end connectivity – problematic for IPsec, VoIP/SIP, P2P and inbound connections. Options 1, 2 and 4 are incorrect: 1 and 2 are advantages, and NAT does not consume much bandwidth.
+   Ent?: ent.con.4980 IP Addressing
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#67
+Q: A compiler is used for
+   (a) Converting machine language to high level programming language  (b) Converting high level programming language to machine language  (c) Running software application  (d) Managing hardware devices   Ans: 2
+   Expl: Correct Answer: (2) Converting high level programming language to machine language Explanation: A compiler translates a whole high-level program (source code) into machine/object code. Options 1, 3 and 4 are incorrect: option 1 describes a decompiler.
+   Ent?: ent.con.3911 Generations of Programming Languages
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#68
+Q: Which of the following is NOT considered as an essential part of a computer system's hardware?
+   (a) CPU  (b) Keyboard  (c) Compiler  (d) Monitor   Ans: 3
+   Expl: Correct Answer: (3) Compiler Explanation: A compiler is software, not hardware. Options 1, 2 and 4 are hardware components.
+   Ent?: ent.con.3814 Keyboard
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#69
+Q: Which of the following components is responsible for providing power to computer systems?
+   (a) Switched-Mode Power Supply (SMPS)  (b) Central Processing Unit (CPU)  (c) Hard Disk Drive (HDD)  (d) Graphics Processing Unit (GPU)   Ans: 1
+   Expl: Correct Answer: (1) Switched-Mode Power Supply (SMPS) Explanation: The SMPS converts mains AC into the regulated DC voltages (e.g. +12 V, +5 V, +3.3 V) needed by computer components. Options 2, 3 and 4 are incorrect.
+   Ent?: ent.con.3802 Processor Speed and Cores; ent.con.3811 Secondary Storage Devices
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#70
+Q: Which of the following describes a CPU's clock speed?
+   (a) The number of cores in the CPU  (b) The rate at which the CPU can execute instructions  (c) The size of the CPU cache memory  (d) The thermal design power of the CPU   Ans: 2
+   Expl: Correct Answer: (2) The rate at which the CPU can execute instructions Explanation: Clock speed (GHz) is the number of clock cycles per second, which sets the pace at which the CPU processes instructions. Options 1, 3 and 4 are incorrect.
+   Ent?: ent.con.3809 Cache and Memory Hierarchy
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#71
+Q: In computer system, which component is responsible for converting binary data into human readable format?
+   (a) CPU  (b) GPU  (c) I/O devices (such as monitor)  (d) RAM   Ans: 3
+   Expl: Correct Answer: (3) I/O devices (such as monitor) Explanation: Output devices such as the monitor or printer present binary data in human-readable form (text, images). Options 1, 2 and 4 are incorrect.
+   Ent?: ent.con.3802 Processor Speed and Cores; ent.con.3807 Primary Memory
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#72
+Q: Considering the following statements, choose the correct option.
+Assertion (A): Software drivers enable the operating system to communicate with hardware system.
+Reason (R): Without the appropriate drivers, an operating system cannot operate hardware devices.
+   (a) Both (A) and (R) are true and (R) is the correct explanation of (A)  (b) Both (A) and (R) are true but (R) is not the correct explanation of (A)  (c) (A) is true but (R) is false  (d) (A) is false but (R) is true   Ans: 1
+   Expl: Correct Answer: (1) Both (A) and (R) are true and (R) is the correct explanation of (A) Explanation: Both are true and R explains A: drivers translate OS requests into device-specific commands, so without them the OS cannot operate the hardware. Options 2, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#73
+Q: What is the purpose of a chipset on the motherboard?
+   (a) To execute the software program  (b) To manage the data flow between the CPU and other components of computer  (c) To store the operating system  (d) To provide electrical power to computers   Ans: 2
+   Expl: Correct Answer: (2) To manage the data flow between the CPU and other components of computer Explanation: The chipset (e.g. northbridge/southbridge or PCH) controls communication between the CPU, memory, storage, expansion slots and peripherals. Options 1, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#74
+Q: Which of the following softwares is considered as application software?
+   (a) Windows OS  (b) Linux OS  (c) Microsoft Excel  (d) BIOS   Ans: 3
+   Expl: Correct Answer: (3) Microsoft Excel Explanation: MS Excel is a spreadsheet application used to perform a user task. Options 1, 2 and 4 are system software (operating systems and firmware).
+   Ent?: ent.con.3805 BIOS and Booting
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#75
+Q: Which of the following is an example of system software?
+   (a) Microsoft Word  (b) Google Chrome  (c) Windows 10  (d) Adobe Photoshop   Ans: 3
+   Expl: Correct Answer: (3) Windows 10 Explanation: Windows 10 is an operating system – system software. Options 1, 2 and 4 are application software.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#76
+Q: Which software development model is known for its iterative approach where feedback is gathered after each cycle?
+   (a) Waterfall Model  (b) Agile Model  (c) V – Model  (d) Spiral Model   Ans: 2
+   Expl: Correct Answer: (2) Agile Model Explanation: Agile develops software in short iterations (sprints), gathering customer feedback after each. Options 1, 3 and 4 are incorrect: Waterfall and V-model are sequential; Spiral is iterative but risk-driven.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#77
+Q: What type of software licence allows users to modify and redistribute the source code freely?
+   (a) Proprietary license  (b) Freeware license  (c) Open source licence  (d) Shareware licence   Ans: 3
+   Expl: Correct Answer: (3) Open source licence Explanation: Open-source licences (GPL, MIT, Apache, etc.) grant rights to view, modify and redistribute source code. Options 1, 2 and 4 are incorrect: freeware is free to use but usually closed-source.
+   Ent?: ent.con.3903 Software Licences
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#78
+Q: Match the following application software.
+List – I
+a. Word processor
+b. Spreadsheet
+c. DBMS
+d. Web browser
+List – II
+i. Used to organize, manipulate and analyse numerical data
+ii. Software for creating, storing and managing data
+iii. Used for viewing websites and accessing information online
+iv. Used for creating, editing and formatting text document
+   (a) a – iv, b – ii, c – iii, d – i  (b) a – iv, b – i, c – iii, d – ii  (c) a – iv, b – i, c – ii, d – iii  (d) a – i, b – ii, c – iii, d – iv   Ans: 3
+   Expl: Correct Answer: (3) a – iv, b – i, c – ii, d – iii Explanation: Word processor – text documents (iv); spreadsheet – numerical data (i); DBMS – storing/managing data (ii); web browser – viewing websites (iii). Options 1, 2 and 4 are incorrect.
+   Ent?: ent.con.4983 Web Browsers and URLs
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#79
+Q: What is the primary purpose of software testing?
+   (a) To enhance the features of the software  (b) To find and fix bugs and errors  (c) To improve the user interface  (d) To make the software compatible with all devices   Ans: 2
+   Expl: Correct Answer: (2) To find and fix bugs and errors Explanation: Testing aims to detect defects so they can be fixed and to verify that the software meets its requirements. Options 1, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#80
+Q: What is the primary purpose of assertions in software development?
+   (a) To make the code more readable  (b) To check for logical errors during run time  (c) To enhance the performance by skipping checks  (d) To validate user inputs   Ans: 2
+   Expl: Correct Answer: (2) To check for logical errors during run time Explanation: Assertions state conditions the programmer assumes to be true; if one fails at run time, it signals a logic error (bug) in the program. Options 1, 3 and 4 are incorrect: assertions are not meant for validating user input (they may be disabled in production).
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#81
+Q: Which of the following is an example of open–source software?
+   (a) Microsoft Word  (b) Adobe Photoshop  (c) Mozilla Firefox  (d) Google Chrome   Ans: 3
+   Expl: Correct Answer: (3) Mozilla Firefox Explanation: Mozilla Firefox is released under the open-source Mozilla Public License. Options 1, 2 and 4 are proprietary (Chrome is proprietary, though based on open-source Chromium).
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#82
+Q: Which of the following is an example of application software?
+   (a) Windows OS  (b) Google Chrome  (c) Linux Kernel  (d) Device Drivers   Ans: 2
+   Expl: Correct Answer: (2) Google Chrome Explanation: Google Chrome is a web browser – application software. Options 1, 3 and 4 are system software.
+   Ent?: ent.con.4983 Web Browsers and URLs
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#83
+Q: Which of the following tools is used for version control in software development?
+   (a) Git  (b) Eclipse  (c) Photoshop  (d) Visual studio   Ans: 1
+   Expl: Correct Answer: (1) Git Explanation: Git is a distributed version control system. Options 2, 3 and 4 are incorrect: Eclipse and Visual Studio are IDEs; Photoshop is image editing software.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#84
+Q: Which feature in Microsoft Word allows you to create a form where user can select from predefined options?
+   (a) SmartArt  (b) Content Controls  (c) Bookmark  (d) Track Changes   Ans: 2
+   Expl: Correct Answer: (2) Content Controls Explanation: Content Controls (Developer tab) – drop-down lists, combo boxes, check boxes, date pickers – are used to build fillable forms with predefined choices. Options 1, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#85
+Q: Which of the following is NOT a feature of Microsoft Word?
+   (a) Data analysis  (b) Spell check  (c) Mail merge  (d) Text formatting   Ans: 1
+   Expl: Correct Answer: (1) Data analysis Explanation: Data analysis is a spreadsheet (Excel) function, not a Word feature. Options 2, 3 and 4 are Word features.
+   Ent?: ent.con.4951 Features of Word Processors
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#86
+Q: In Microsoft Excel, which feature can be used to combine data from multiple worksheets into a single summary worksheet?
+   (a) Power Query  (b) VLOOKUP( )  (c) Data Validation  (d) Consolidate   Ans: 4
+   Expl: Correct Answer: (4) Consolidate Explanation: Data → Consolidate combines (sums, averages etc.) ranges from multiple worksheets into one summary sheet. Options 1, 2 and 3 are incorrect as per the key.
+   Ent?: ent.con.4954 Formulas and Functions
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#87
+Q: In PowerPoint, which feature allows you to apply animation effects to individual element of a slide rather than to the entire slide?
+   (a) Slide Transition  (b) Custom Animation  (c) Animation Painter  (d) Motion Paths   Ans: 2
+   Expl: Correct Answer: (2) Custom Animation Explanation: Custom Animation (the Animations pane) applies effects to individual objects on a slide; transitions apply to whole slides. Options 1, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#88
+Q: Which of the following is the correct way to protect a Microsoft Word document with a password?
+   (a) Go to file → Info → Protect Document → Encrypt with password  (b) Go to Review → Protect → Password  (c) Go to file → Review → Encrypt with password  (d) Go to Review → Options → Password protections   Ans: 1
+   Expl: Correct Answer: (1) Go to file → Info → Protect Document → Encrypt with password Explanation: File → Info → Protect Document → Encrypt with Password sets an opening password. Options 2, 3 and 4 are incorrect paths.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#89
+Q: In Microsoft Outlook, which of the following features is used to automatically sort incoming emails into predefined folders based on set criteria?
+   (a) Categories  (b) Rules  (c) Search folders  (d) Quick steps   Ans: 2
+   Expl: Correct Answer: (2) Rules Explanation: Outlook Rules automatically move, flag or otherwise act on incoming messages that meet specified conditions. Options 1, 3 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#90
+Q: In Microsoft Excel, you have a table with customer names in column A, dates in column B, and sales amount in column C. You want to calculate the total sales for a specific customer within a given date range. Which formula would you use?
+   (a) =SUM (A2:A10, "CustomerName", C2:C10)  (b) =SUMIFS (C2:C10, A2:A10, "CustomerName", B2:B10, ">01/01/2024", B2:B10, "<12/31/2024")  (c) =SUMPRODUCT (A2:A10, "CustomerName", B2:B10, ">01/01/2024")  (d) =AVERAGEIFS (C2:C10, A2:A10, "CustomerName", B2:B10, ">01/01/2024", B2:B10, "<12/31/2024")   Ans: 2
+   Expl: Correct Answer: (2) =SUMIFS (C2:C10, A2:A10, "CustomerName", B2:B10, ">01/01/2024", B2:B10, "<12/31/2024") Explanation: SUMIFS sums a range (C2:C10) subject to multiple criteria – customer name in A2:A10 and dates in B2:B10 after and before the given dates. Options 1, 3 and 4 are incorrect: SUM takes no criteria, the SUMPRODUCT syntax is wrong, and
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#91
+Q: You need to insert a table of contents in Microsoft Word but you want it to automatically update when changes are made to the document. Which of the following steps should you follow?
+   (a) Go to the "Insert" tab, select "Table" and manually input your headings  (b) Go to the "Review" tab, select "Track changes" and manually update the content  (c) Go to the "Home" tab, select "Styles" and manually style to the headings  (d) Go to the "Reference" tab, select "Table of contents" and choose automatic style   Ans: 4
+   Expl: Correct Answer: (4) Go to the "Reference" tab, select "Table of contents" and choose automatic style Explanation: References → Table of Contents → Automatic Table builds a TOC from heading styles that can be updated automatically. Options 1, 2 and 3 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#92
+Q: Which of the following statements about Microsoft Excel are true?
+(i) Conditional Formatting can be used to highlight cells based on specific criteria like values, text or dates.
+(ii) The IF function can only return numeric values.
+(iii) PivotTables can be used to summarize and analyse data dynamically by dragging and dropping fields.
+(iv) The VLOOKUP function is case-sensitive by default.
+   (a) i and iii are true  (b) ii and iv are true  (c) i, iii and iv are true  (d) i, ii and iii are true   Ans: 1
+   Expl: Correct Answer: (1) i and iii are true Explanation: Statements i and iii are true. Statement ii is false (IF can return text, numbers, logical values or formulas) and iv is false (VLOOKUP is not case-sensitive). Hence 'i and iii are true'.
+   Ent?: ent.con.4954 Formulas and Functions
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#93
+Q: Which of the following statements about Microsoft PowerPoint are true?
+(i) You can set a slideshow to advance automatically after a set period without user interaction.
+(ii) Slide master allows you to apply consistent formatting to all slides in a presentation.
+(iii) The SmartArt feature allows you to insert pre-designed graphic diagrams like flowcharts and hierarchies.
+(iv) PowerPoint does not support embedding videos directly, only links to videos are allowed
+   (a) i, ii and iii are true  (b) ii and iv are true  (c) i, iii and iv are true  (d) iii and iv are true   Ans: 1
+   Expl: Correct Answer: (1) i, ii and iii are true Explanation: Statements i, ii and iii are true. Statement iv is false: PowerPoint can embed video files directly as well as link to online videos. Hence 'i, ii and iii'.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#94
+Q: Match the following:
+List – I
+a. Excel
+b. PowerPoint
+c. Access
+d. Outlook
+List – II
+i. Used for creating presentations
+ii. Used for managing emails
+iii. Used for data analysis and visualization
+iv. Used for managing databases
+   (a) a – iv, b – i, c – iii, d – ii  (b) a – iii, b – iv, c – i, d – ii  (c) a – iii, b – i, c – iv, d – ii  (d) a – iv, b – ii, c – i, d – iii   Ans: 3
+   Expl: Correct Answer: (3) a – iii, b – i, c – iv, d – ii Explanation: Excel – data analysis (iii); PowerPoint – presentations (i); Access – databases (iv); Outlook – email (ii). Options 1, 2 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#95
+Q: Match the following:
+List – I
+a. OneNote
+b. Publisher
+c. OneDrive
+d. Word
+List – II
+i. Used for creating publications and marketing materials
+ii. Used for note-taking and organization
+iii. Used for creating and editing documents
+iv. Cloud storage service
+   (a) a – iii, b – iv, c – i, d – ii  (b) a – iii, b – ii, c – i, d – iv  (c) a – ii, b – i, c – iv, d – iii  (d) a – ii, b – i, c – iii, d – iv   Ans: 3
+   Expl: Correct Answer: (3) a – ii, b – i, c – iv, d – iii Explanation: OneNote – note-taking (ii); Publisher – publications (i); OneDrive – cloud storage (iv); Word – documents (iii). Options 1, 2 and 4 are incorrect.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#96
+Q: Which feature is used to make a selected sentence to all capital letters or all small letters?
+   (a) Change Letter  (b) Change Sentence  (c) Change Case  (d) Change Word   Ans: 3
+   Expl: Correct Answer: (3) Change Case Explanation: Home → Change Case (Shift+F3) switches text between UPPERCASE, lowercase, Sentence case, etc. Options 1, 2 and 4 are not Word features.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#97
+Q: Which of the following statements about Microsoft Word are true?
+(i) Headers & Footers are identical in every page of a document by default.
+(ii) You can insert page numbers in Word documents using the Insert tab.
+(iii) Comments can be added to a document by clicking on the "Review" tab but they can't be edited once it's added
+(iv) Find and Replace allows you to search for specific text and replace it with something else in the document.
+   (a) i and ii are true  (b) i and iv are true  (c) ii and iii are true  (d) ii and iv are true   Ans: 4
+   Expl: Correct Answer: (4) ii and iv are true Explanation: Statements ii and iv are clearly true: page numbers are inserted from the Insert tab, and Find and Replace searches and substitutes text. Statement i is also true by default (the same header/footer repeats unless 'Different first page' or section breaks are used). Statement iii is false: comments 
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#98
+Q: You are preparing a PowerPoint presentation and need to ensure that each slide advances automatically after 20 seconds without requiring manual interaction. Which of the following steps should you follow?
+   (a) Go to the slide show tab, click on Rehearse Timings and set each slide to advance after 20 seconds  (b) Go to transitions tab and set the advance slide option to 20 seconds for each slide  (c) Use the slide master to set the timing for all slides  (d) Apply a slide transition effect to each slide and manually adjust the timing   Ans: 2
+   Expl: Correct Answer: (2) Go to transitions tab and set the advance slide option to 20 seconds for each slide Explanation: In the Transitions tab, tick 'Advance Slide – After' and set 00:20 (and 'Apply To All'). Options 1, 3 and 4 are incorrect: Rehearse Timings records timings while you rehearse; the slide master does not set timings.
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#99
+Q: What is the primary function of physical layer in the OSI model?
+   (a) Provides routing of packets across networks  (b) Transmits raw bitstream over the physical medium  (c) Handles error correction and retransmission  (d) Manages data transfer between applications   Ans: 2
+   Expl: Correct Answer: (2) Transmits raw bitstream over the physical medium Explanation: The physical layer transmits raw bits as electrical/optical/radio signals over the medium. Options 1, 3 and 4 are incorrect: those are network, data-link/transport and application layer functions.
+   Ent?: ent.con.4977 OSI Model
+
+=== kea/R01-S1_LegCouncil-22Mar25__LegCouncil_JrConsoleOperator_22-03-2025_P2.json#100
+Q: What is the primary role of a Translation Lookaside Buffer (TLB)?
+   (a) To map virtual memory addresses to physical addresses  (b) To store recently accessed instructions  (c) To cache the results of arithmetic operations  (d) To store data for frequently accessed programs   Ans: 1
+   Expl: Correct Answer: (1) To map virtual memory addresses to physical addresses Explanation: The TLB is a small cache of recent page-table entries that speeds up translation of virtual addresses to physical addresses. Options 2, 3 and 4 are incorrect.
+   Ent?: ent.con.3810 Virtual Memory

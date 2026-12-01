@@ -1,0 +1,1804 @@
+{
+ "slug": "kea-R07-S1-NWKRTC-10Apr26-NWKRTC-GroupB-10-04-2026-GK",
+ "file": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json",
+ "exam": "kea.transport",
+ "items": [
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#1",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "How many ways are there to arrange the letters in the word MISSISSIPPI?",
+   "options": [
+    "34650",
+    "36450",
+    "32450",
+    "35460"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 34650\n\nExplanation: MISSISSIPPI has 11 letters: M (1), I (4), S (4), P (2). Number of distinct arrangements = 11! / (4! × 4! × 2!) = 39916800 / (24 × 24 × 2) = 39916800 / 1152 = 34650.\n\nOptions 2, 3 and 4 are incorrect: they do not equal 11!/(4!·4!·2!)."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#2",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "If a^(1/3) + b^(2/3) + c = 0, then the value of (a + b² + c³)³ is",
+   "options": [
+    "27 a³ b² c",
+    "27 a³ b² c³",
+    "27 a³ b³ c³",
+    "27 a b² c³"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) 27 a b² c³\n\nExplanation: Let x = a^(1/3), y = b^(2/3), z = c. Since x + y + z = 0, we have x³ + y³ + z³ = 3xyz.\nSo a + b² + c³ = 3 · a^(1/3) · b^(2/3) · c.\nCubing both sides: (a + b² + c³)³ = 27 · a · b² · c³.\n\nOptions 1, 2 and 3 are incorrect: they carry wrong powers of a, b or c."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#3",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "A person invested a specific amount as simple interest for 2 years at the rate of 10% per annum and gets a profit of ₹2,000/-. If the person invested the same amount with same interest rate for same duration as compound interest, then the profit he would get is",
+   "options": [
+    "₹1,900/-",
+    "₹2,000/-",
+    "₹2,100/-",
+    "₹4,000/-"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) ₹2,100/-\n\nExplanation: SI = P × 10 × 2 / 100 = 0.2P = 2000, so P = ₹10,000.\nCI for 2 years = 10000 × (1.1² − 1) = 10000 × 0.21 = ₹2,100.\n(Shortcut: CI − SI for 2 years = P(r/100)² = 10000 × 0.01 = ₹100; 2000 + 100 = 2100.)\n\nOptions 1, 2 and 4 are incorrect: compound interest for 2 years always exceeds simple interest by P(r/100)² = ₹100."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#4",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Find the missing number which comes in the place of question mark '?'. (Refer to the figure: numbers 4, 13, 41, ?, 382 are arranged around a circle with 3 at the centre.)",
+   "options": [
+    "106",
+    "126",
+    "156",
+    "216"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 126\n\nExplanation: The centre number 3 is the multiplier, and the added number increases by 1 each step:\n4 × 3 + 1 = 13\n13 × 3 + 2 = 41\n41 × 3 + 3 = 126\n126 × 3 + 4 = 382 ✓\nHence the missing number is 126.\n\nOptions 1, 3 and 4 are incorrect: none of them fits 41 × 3 + 3 and then gives 382 on the next step."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#5",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Consider the following information:\n(a) Maximum value of probability — 1\n(b) Minimum value of probability — −1\n(c) P(φ) = ? where φ is empty event — 0\nIn which of the above row/rows is the given information correctly matched?",
+   "options": [
+    "Only (a)",
+    "Only (c)",
+    "Only (a) and (c)",
+    "All (a), (b) and (c)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Only (a) and (c)\n\nExplanation: For any event E, 0 ≤ P(E) ≤ 1.\n\nRow (a) is correct: the maximum value of probability is 1 (sure event).\n\nRow (b) is incorrect: the minimum value of probability is 0, not −1; probability can never be negative.\n\nRow (c) is correct: the probability of the empty (impossible) event φ is 0."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#6",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "How many triangles and squares are there in the figure given below? (The figure is a rectangle divided into three equal squares, each with both diagonals drawn.)",
+   "options": [
+    "24 triangles, 5 squares",
+    "28 triangles, 4 squares",
+    "24 triangles, 4 squares",
+    "28 triangles, 5 squares"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) 28 triangles, 5 squares\n\nExplanation: Triangles: each square with both diagonals contains 8 triangles (4 small + 4 half-square), so 3 × 8 = 24. In addition, for every pair of adjacent squares, the diagonals meeting at the common top/bottom corner form a large triangle with the combined base: 2 pairs × 2 (top and bottom) = 4. Total = 24 + 4 = 28 triangles.\n\nSquares: 3 unit squares, plus 2 tilted squares (diamonds) formed at each internal boundary by the diagonals of adjacent squares (vertices at the two centres and the top and bottom of the common side). Total = 3 + 2 = 5 squares.\n\nOptions 1, 2 and 3 are incorrect: they miss the 4 large triangles and/or the 2 tilted squares."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#7",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "A shopkeeper sells an article at a loss of 10%. If the selling price been ₹40 more, then he would have gained 10%. What is the cost price?",
+   "options": [
+    "₹250",
+    "₹150",
+    "₹200",
+    "₹300"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) ₹200\n\nExplanation: The difference between 110% and 90% of the cost price is 20% of CP = ₹40. So CP = 40 × 100 / 20 = ₹200.\nCheck: SP at 10% loss = 180; 180 + 40 = 220 = 110% of 200 ✓.\n\nOptions 1, 2 and 4 are incorrect: 20% of these values is not ₹40."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#8",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "X and Y are two typists. One afternoon, they were given 60 pages for typing. They divided the work equally but Y finished 30 mins before X who took 2 hours for the same. The next afternoon, they were given 84 pages to type. However, this time they decided to divide the work such that they finish typing simultaneously. Then how many pages X has to type?",
+   "options": [
+    "48",
+    "42",
+    "36",
+    "38"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 36\n\nExplanation: Each typed 30 pages. X took 2 hours → X's rate = 15 pages/hour. Y took 1.5 hours → Y's rate = 20 pages/hour.\nTo finish simultaneously, the pages must be divided in the ratio of their rates, 15 : 20 = 3 : 4.\nX's share = 84 × 3/7 = 36 pages (Y types 48; both finish in 2.4 hours).\n\nOptions 1, 2 and 4 are incorrect: 48 is Y's share, 42 is an equal split, and 38 does not follow the 3 : 4 ratio."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#9",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "There are 4 red, 3 white and 5 blue coloured balls in a bag. 3 balls are drawn at random. What is the probability of getting all 3 balls of same colour?",
+   "options": [
+    "3/55",
+    "3/44",
+    "3/110",
+    "3/22"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 3/44\n\nExplanation: Total balls = 12; total ways = 12C3 = 220.\nFavourable: all red 4C3 = 4, all white 3C3 = 1, all blue 5C3 = 10 → 15.\nProbability = 15/220 = 3/44.\n\nOptions 1, 3 and 4 are incorrect: they do not equal 15/220."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#10",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.plc.0023"
+   ],
+   "question": "Bhuvan and Sangeetha are husband and wife. Rahul and Bhuvan are brothers. Sagar is the father of Rahul. Sangeetha's son is Krishna. How is Krishna related to Sagar?",
+   "options": [
+    "Grandson",
+    "Father",
+    "Uncle",
+    "Son"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Grandson\n\nExplanation: Sagar is the father of Rahul, and Rahul and Bhuvan are brothers, so Sagar is also Bhuvan's father. Krishna is the son of Sangeetha and her husband Bhuvan. Hence Krishna is the son of Sagar's son, i.e., Sagar's grandson.\n\nOptions 2, 3 and 4 are incorrect: Krishna is two generations below Sagar."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#11",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.3805",
+    "ent.con.3807",
+    "ent.con.3902"
+   ],
+   "question": "Match the following:\nList-I\n(a) Application Software\n(b) System Software\n(c) Firmware\n(d) Utility Software\nList-II\n(i) BIOS\n(ii) Antivirus\n(iii) Microsoft Word\n(iv) Operating System",
+   "options": [
+    "a – ii, b – iii, c – iv, d – i",
+    "a – iii, b – iv, c – i, d – ii",
+    "a – ii, b – i, c – iv, d – iii",
+    "a – iv, b – iii, c – i, d – ii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a – iii, b – iv, c – i, d – ii\n\nExplanation:\n(a) Application software → (iii) Microsoft Word: performs a specific task for the user.\n(b) System software → (iv) Operating System: manages hardware and provides a platform for other programs.\n(c) Firmware → (i) BIOS: permanent software stored in ROM/flash that initialises hardware at boot.\n(d) Utility software → (ii) Antivirus: helps maintain, protect and optimise the computer.\nSo the match is a-iii, b-iv, c-i, d-ii.\n\nOptions 1, 3 and 4 are incorrect: they mis-pair at least two items."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#12",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.4957"
+   ],
+   "question": "Match the MS-PowerPoint views with their description in List-I and List-II:\nList – I\n(a) Normal View\n(b) Slide Sorter View\n(c) Outline View\n(d) Note Page View\nList – II\n(i) Shows title and text of your slides\n(ii) Default view for creating and editing\n(iii) Slides associated with speaker notes\n(iv) Displays miniature preview of all slides",
+   "options": [
+    "a – i, b – iii, c – iv, d – ii",
+    "a – iii, b – ii, c – iv, d – i",
+    "a – ii, b – iv, c – i, d – iii",
+    "a – iv, b – i, c – ii, d – iii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a – ii, b – iv, c – i, d – iii\n\nExplanation:\n(a) Normal View → (ii): the default view used for creating and editing slides.\n(b) Slide Sorter View → (iv): shows thumbnails (miniatures) of all slides for rearranging.\n(c) Outline View → (i): shows only the titles and main text of the slides.\n(d) Notes Page View → (iii): shows each slide with its speaker notes.\nSo a-ii, b-iv, c-i, d-iii.\n\nOptions 1, 2 and 4 are incorrect: they mismatch the views with their functions."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#13",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.plc.0180"
+   ],
+   "question": "Match the following.\nList – I (AI Platform)\n(a) Claude\n(b) Copilot\n(c) Gemini\n(d) SageMaker\n(e) Watson\nList – II (Company/Organisation)\n(i) Google\n(ii) Anthropic\n(iii) IBM\n(iv) Microsoft\n(v) Amazon",
+   "options": [
+    "a – ii, b – iv, c – i, d – v, e – iii",
+    "a – iv, b – v, c – i, d – iii, e – ii",
+    "a – v, b – iii, c – ii, d – i, e – iv",
+    "a – iii, b – i, c – v, d – ii, e – iv"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a – ii, b – iv, c – i, d – v, e – iii\n\nExplanation:\n(a) Claude → (ii) Anthropic\n(b) Copilot → (iv) Microsoft\n(c) Gemini → (i) Google\n(d) SageMaker → (v) Amazon (AWS machine-learning platform)\n(e) Watson → (iii) IBM\nSo a-ii, b-iv, c-i, d-v, e-iii.\n\nOptions 2, 3 and 4 are incorrect: they pair the platforms with the wrong companies."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#14",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.con.3805"
+   ],
+   "question": "\"UEFI\" stands for",
+   "options": [
+    "Uniform Extensible Files Interface",
+    "Unified Extensible Files Interchange",
+    "Uniform Extensible Firmware Interface",
+    "Unified Extensible Firmware Interface"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Unified Extensible Firmware Interface\n\nExplanation: UEFI stands for Unified Extensible Firmware Interface. It is the modern firmware interface that replaces the legacy BIOS; it initialises hardware and boots the operating system, supporting features such as Secure Boot, GPT disks larger than 2 TB and faster start-up. Windows 11 requires UEFI with Secure Boot capability.\n\nOptions 1, 2 and 3 are incorrect: 'U' stands for 'Unified' (not 'Uniform') and 'F' for 'Firmware' (not 'Files')."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#15",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "State whether the following statements are true or false with respect to Windows 11 OS.\n(a) Task Manager – Used to remove installed softwares\n(b) Device Manager – Used to troubleshoot the hardware problems",
+   "options": [
+    "(a) – True, (b) – True",
+    "(a) – False, (b) – True",
+    "(a) – False, (b) – False",
+    "(a) – True, (b) – False"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) (a) – False, (b) – True\n\nExplanation:\n\nStatement (a) is false: Task Manager is used to view and end running processes/applications, monitor performance and manage start-up apps. Installed software is removed through Settings → Apps → Installed apps (or Control Panel → Programs and Features).\n\nStatement (b) is true: Device Manager lists hardware devices and is used to update, roll back, disable or uninstall drivers and to troubleshoot hardware problems."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#16",
+   "exam": "kea.transport",
+   "passage_id": "P6844e8",
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "If 400 people liked western music, then how many young people were surveyed?",
+   "options": [
+    "8000",
+    "2000",
+    "4000",
+    "1600"
+   ],
+   "passage": "Direction: Based on the pie chart given below, answer questions 16 and 17.\n\nA survey was made to find the type of music that a certain group of young people liked in a city. The given pie chart shows the findings of this survey: Western Music 25%, Light Music 30%, Folk Music 35%, Classical Music 10%.",
+   "explanation": "Correct Answer: (4) 1600\n\nExplanation: Western music = 25% of those surveyed = 400. Total = 400 × 100 / 25 = 1600.\n\nOptions 1, 2 and 3 are incorrect: 25% of 8000, 2000 or 4000 is not 400."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#17",
+   "exam": "kea.transport",
+   "passage_id": "P6844e8",
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "The maximum number of people who like folk music is ______.",
+   "options": [
+    "360",
+    "560",
+    "460",
+    "660"
+   ],
+   "passage": "Direction: Based on the pie chart given below, answer questions 16 and 17.\n\nA survey was made to find the type of music that a certain group of young people liked in a city. The given pie chart shows the findings of this survey: Western Music 25%, Light Music 30%, Folk Music 35%, Classical Music 10%.",
+   "explanation": "Correct Answer: (2) 560\n\nExplanation: From the previous question, total surveyed = 1600. Folk music = 35% of 1600 = 560.\n\nOptions 1, 3 and 4 are incorrect: they are not 35% of 1600."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#18",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "The total expenditure of a company for a particular month is Rs. 6000. The various heads of expenditure are indicated in the following pie diagram (I Raw Materials 90°, II Conveyance 90°, III Electricity 72°, IV Overhead Expenses 108°).\nMatch the following:\nItems — Expenditure in %\nI — 30%\nII — 25%\nIII — 20%\nIV — 25%",
+   "options": [
+    "I → 25%, II → 25%, III → 30%, IV → 20%",
+    "I → 25%, II → 25%, III → 20%, IV → 30%",
+    "I → 30%, II → 25%, III → 25%, IV → 20%",
+    "I → 25%, II → 25%, III → 25%, IV → 20%"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) I → 25%, II → 25%, III → 20%, IV → 30%\n\nExplanation: Percentage = (angle / 360°) × 100.\nI Raw materials: 90/360 = 25%\nII Conveyance: 90/360 = 25%\nIII Electricity: 72/360 = 20%\nIV Overhead expenses: 108/360 = 30%\n\nOptions 1, 3 and 4 are incorrect: they do not match the angle-to-percentage conversion."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#19",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "The histogram below shows the distribution of final scores in a certain class (D: 20–40, frequency 1; C: 40–60, frequency 2; B: 60–80, frequency 4; A: 80–100, frequency 3).\nWhich block represents the students scored between 60 and 80 and what percentage of student scored above 60?",
+   "options": [
+    "B, 60%",
+    "A, 70%",
+    "B, 70%",
+    "A, 65%"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) B, 70%\n\nExplanation: Block B spans the interval 60–80. Frequencies: D = 1, C = 2, B = 4, A = 3; total = 10 students. Students above 60 = B + A = 4 + 3 = 7 → 7/10 = 70%.\n\nOptions 1, 2 and 4 are incorrect: block A is 80–100, and the percentage above 60 is 70%, not 60% or 65%."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#20",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.0925"
+   ],
+   "question": "The following bar chart and table show the time taken (in hours) and the distance covered (in km) by 6 vehicles A, B, C, D, E and F on two different days. Based on this information identify which of the vehicle has travelled at the same distance on both days? [i.e., at the same speed]\nDistance covered (in km) — Day 1 / Day 2: A 832 / 864; B 516 / 774; C 693 / 810; D 552 / 765; E 935 / 546; F 703 / 636",
+   "options": [
+    "F",
+    "C",
+    "B",
+    "A"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) B\n\nExplanation: (The English question says 'same distance', but the Kannada version and the data make clear it means 'same speed'.) Reading the times from the bar chart: B took 12 h on Day 1 and 18 h on Day 2.\nSpeed of B: 516/12 = 43 km/h and 774/18 = 43 km/h → same on both days.\nOthers differ, e.g. A: 832/16 = 52 vs 864/16 = 54; C: 693/11 = 63 vs 810/18 = 45; F: 703/19 = 37 vs 636/12 = 53.\n\nOptions 1, 2 and 4 are incorrect: vehicles F, C and A have different speeds on the two days."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#21",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.law.0001"
+   ],
+   "question": "As per Section 20 of the Representation of the People Act, 1950, who among the following are \"Ordinarily resident\" in India?\n(a) A member of the armed forces of the Union\n(b) A person holding Indian Passport\n(c) A person who is employed under the Government of India in a post outside India\n(d) A member of a force to which the provisions of the Army Act, 1950 have been made applicable\n(e) A person who resides in India for more than 180 days in a calendar year\nHow many of the above statement/s is/are correct?",
+   "options": [
+    "All of them are correct",
+    "Only three statements are correct",
+    "Only two statements are correct",
+    "None of them is correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Only three statements are correct\n\nExplanation: Section 20(3) and 20(8) of the RP Act, 1950 deem persons with a 'service qualification' to be ordinarily resident in the constituency where they would otherwise reside. Service qualification covers members of the armed forces of the Union, members of forces to which the Army Act, 1950 applies, persons employed under the Government of India in a post outside India, and members of State armed police serving outside the State.\n\nStatement (a) is correct: members of the armed forces of the Union.\n\nStatement (b) is incorrect: merely holding an Indian passport does not make a person ordinarily resident.\n\nStatement (c) is correct: Government of India employees posted outside India.\n\nStatement (d) is correct: members of a force to which the Army Act, 1950 applies.\n\nStatement (e) is incorrect: the 180-day test is from income-tax law, not Section 20.\n\nHence three statements are correct."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#22",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.scm.4811"
+   ],
+   "question": "Consider the following statements related to \"Swachh Survekshan\".\n(a) It is the world's largest urban cleanliness survey\n(b) It is conducted by Ministry of Health and Family Welfare, Government of India\n(c) This survey is conducted once in two years\n(d) It is a powerful management tool with an aim to build Garbage Free Cities\nHow many of the above statement/s is/are correct?",
+   "options": [
+    "All of them are correct",
+    "Only 3 of them are correct",
+    "Only 2 of them are correct",
+    "Only 1 of them is correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Only 2 of them are correct\n\nExplanation: Swachh Survekshan, launched in 2016 under the Swachh Bharat Mission (Urban), ranks cities on sanitation and cleanliness.\n\nStatement (a) is correct: it is the world's largest urban cleanliness survey.\n\nStatement (b) is incorrect: it is conducted by the Ministry of Housing and Urban Affairs (MoHUA), not the Health Ministry.\n\nStatement (c) is incorrect: it is conducted annually.\n\nStatement (d) is correct: it serves as a management and monitoring tool to drive cities towards the goal of Garbage Free Cities under SBM-U 2.0.\n\nHence only two statements are correct."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#23",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.ins.4702",
+    "ent.ins.4704",
+    "ent.ins.4705",
+    "ent.ins.4706",
+    "ent.ins.7503",
+    "ent.plc.0007"
+   ],
+   "question": "Match the following.\nList – I (Multilateral Sources)\n(a) International Bank for Reconstruction and Development (IBRD)\n(b) Asian Development Bank (ADB)\n(c) European Investment Bank (EIB)\n(d) New Development Bank (NDB)\n(e) Asian Infrastructure Investment Bank (AIIB)\nList – II (Project assisted by the source)\n(i) Pune Metro Rail Project\n(ii) Assam Bridge Project\n(iii) Andhra Pradesh Rural Roads Project\n(iv) Karnataka State Highways Improvement III Project\n(v) National Ganga River Project\nChoose the correct matches from the options given below.",
+   "options": [
+    "a – v, b – iv, c – i, d – ii, e – iii",
+    "a – ii, b – iii, c – iv, d – v, e – i",
+    "a – iii, b – iv, c – v, d – i, e – ii",
+    "a – iv, b – v, c – ii, d – iii, e – i"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a – v, b – iv, c – i, d – ii, e – iii\n\nExplanation:\n(a) IBRD (World Bank) → (v) National Ganga River Basin Project.\n(b) ADB → (iv) Karnataka State Highways Improvement Project III (KSHIP-III).\n(c) EIB → (i) Pune Metro Rail Project.\n(d) NDB (BRICS bank) → (ii) Assam Bridge Project.\n(e) AIIB → (iii) Andhra Pradesh Rural Roads Project.\nSo a-v, b-iv, c-i, d-ii, e-iii.\n\nOptions 2, 3 and 4 are incorrect: they pair the lenders with the wrong projects."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#24",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.3807",
+    "ent.con.4118",
+    "ent.law.4802"
+   ],
+   "question": "Which of the following statements are incorrect regarding Viksit Bharat – G Ram G Act.\n(i) Ensures 125 days of wage employment per rural household\n(ii) Focused on four priority areas covering water security, rural infrastructure, livelihood infrastructure and climate resilience\n(iii) Demand-based funding\n(iv) State cost-sharing for wages, Centre and State 60:40 ratio for most states\n(v) Multiple and scattered categories of work with limited strategic focus",
+   "options": [
+    "(i) and (iv)",
+    "(i) and (ii)",
+    "(iii) and (v)",
+    "(iv) and (v)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) (iii) and (v)\n\nExplanation: The Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) [VB-G RAM G] Act, 2025 replaced MGNREGA.\n\nStatement (i) is correct: it guarantees 125 days of wage employment per rural household (up from 100).\n\nStatement (ii) is correct: works are focused on four priority areas—water security, core rural infrastructure, livelihood-related infrastructure and climate resilience.\n\nStatement (iii) is incorrect: funding moves from MGNREGA's demand-driven model to normative (budget-capped) allocation by the Centre.\n\nStatement (iv) is correct: wage costs are shared 60:40 between Centre and most States (90:10 for NE/Himalayan States).\n\nStatement (v) is incorrect: 'multiple and scattered categories with limited strategic focus' describes the old MGNREGA, which the new Act replaces with focused priority areas.\n\nHence (iii) and (v) are incorrect."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#25",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.4801",
+    "ent.law.0014"
+   ],
+   "question": "Every Zilla Panchayat shall consist of:\n(a) The elected members as determined under Section 160\n(b) The members of the House of the People and the members of the State Legislative Assembly representing a part or whole of the district whose constituencies lie within the district\n(c) The members of the Council of State and the members of the State Legislative Council who are registered as electors within the district\n(d) The Adhyakshas of Taluk Panchayats in the district\nChoose the correct answer from the following options.",
+   "options": [
+    "Statements (a), (b), (c) and (d) are correct",
+    "Statements (a), (b) and (c) are correct",
+    "Statements (a), (b) and (d) are correct",
+    "Statement (a) is correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Statements (a), (b), (c) and (d) are correct\n\nExplanation: Under the Karnataka Gram Swaraj and Panchayat Raj Act, 1993 (composition of Zilla Panchayat), every Zilla Panchayat consists of: (a) the members elected from the territorial constituencies determined under Section 160; (b) the Members of the Lok Sabha and the State Legislative Assembly whose constituencies lie wholly or partly within the district; (c) the Members of the Rajya Sabha and the State Legislative Council who are registered as electors within the district; and (d) the Adhyakshas of the Taluk Panchayats in the district. All four statements are therefore correct.\n\nOptions 2, 3 and 4 are incorrect: each omits one or more categories of members listed in the Act."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#26",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.plc.0157"
+   ],
+   "question": "How many of the following countries share their land border with Iran?\n(a) Turkey\n(b) Armenia\n(c) Azerbaijan\n(d) Kuwait\n(e) Saudi Arabia",
+   "options": [
+    "All of them",
+    "4 of them",
+    "Only 3 of them",
+    "Only 2 of them"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Only 3 of them\n\nExplanation: Iran shares land borders with seven countries: Iraq, Turkey, Armenia, Azerbaijan (including Nakhchivan), Turkmenistan, Afghanistan and Pakistan.\n\nTurkey, Armenia and Azerbaijan (a, b, c) share land borders with Iran.\n\nKuwait and Saudi Arabia (d, e) are across the Persian Gulf and have only maritime boundaries with Iran.\n\nHence only 3 of them."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#27",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.con.7134",
+    "ent.plc.0158"
+   ],
+   "question": "Recently the joint naval exercise 'Maritime Security Belt 2025' was in the news. Choose the countries involved in this exercise along with the location of the exercise.",
+   "options": [
+    "China, Vietnam and Philippines in South China Sea",
+    "India and Japan in Bay of Bengal",
+    "U.S.A, U.K. and France in Greenland Sea",
+    "Iran, Russia and China in Gulf of Oman"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Iran, Russia and China in Gulf of Oman\n\nExplanation: 'Maritime Security Belt 2025' was a trilateral naval exercise held in March 2025 by Iran, Russia and China near Chabahar port in the Gulf of Oman (north-western Indian Ocean). It was the fifth edition of this series, which began in 2019.\n\nOptions 1, 2 and 3 are incorrect: the exercise did not involve those countries or locations."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#28",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.con.7313",
+    "ent.con.5733",
+    "ent.ins.1102"
+   ],
+   "question": "Consider the following statements related to Colombo Security Conclave (CSC).\n(a) It was formed as a trilateral organisation for maritime security cooperation between India, Sri Lanka and Bangladesh.\n(b) It was renamed as CSC in 2020\n(c) The Secretariat of CSC is located in New Delhi\n(d) Seychelles has become the new full-time member country of CSC\nHow many of the above statements is/are correct?",
+   "options": [
+    "All of them are correct",
+    "None of them is correct",
+    "Only 3 of them are correct",
+    "Only 2 of them are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Only 2 of them are correct\n\nExplanation: The Colombo Security Conclave began in 2011 as a trilateral NSA-level maritime security grouping.\n\nStatement (a) is incorrect: the original trilateral was India, Sri Lanka and Maldives (not Bangladesh; Bangladesh joined later as a member in 2024).\n\nStatement (b) is correct: the grouping was revived and renamed the Colombo Security Conclave in 2020.\n\nStatement (c) is incorrect: the CSC Secretariat is in Colombo, Sri Lanka.\n\nStatement (d) is correct: Seychelles, earlier an observer, was admitted as a full member (at the NSA-level meeting in New Delhi, 2025), taking membership to six (India, Sri Lanka, Maldives, Mauritius, Bangladesh, Seychelles).\n\nHence only two statements are correct."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#29",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.spc.3005"
+   ],
+   "question": "Consider the following statements related to Khelo India Winter Games (KIWG).\n(a) First edition of Khelo India Winter Games 2026 was conducted at Leh & Gulmarg.\n(b) Ice sports competitions were held in Ladakh while snow sports competitions were held in Gulmarg in 2026.\n(c) Sheen-E-She (Shan) is the mascot of Khelo India Winter game.\n(d) Himachal Pradesh topped the team standings in KIWG 2026.\nHow many of the above statements are correct?",
+   "options": [
+    "All of them are correct",
+    "Only three statements are correct",
+    "Only two statements are correct",
+    "None of the statement is correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Only two statements are correct\n\nExplanation:\n\nStatement (a) is incorrect: the Khelo India Winter Games began in 2020 (Gulmarg); the 2026 Games were the sixth edition, not the first.\n\nStatement (b) is correct: in 2026 the ice events were held in Leh, Ladakh (January) and the snow events in Gulmarg, Jammu & Kashmir (February).\n\nStatement (c) is correct: the mascot of KIWG 2026 was 'Sheen-e-She' (Shan), a snow leopard.\n\nStatement (d) is incorrect: Himachal Pradesh did not top the overall team standings of KIWG 2026.\n\nHence only two statements are correct. (Note: this is a current-affairs item; the answer follows the KEA key.)"
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#30",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.7133"
+   ],
+   "question": "Consider the following projects.\n(a) Punatsangchhu-II\n(b) Arun-3\n(c) Sampur Solar Project\n(d) Salma Dam Project\nWhich of the above project/projects has/have been set up with Indian assistance in foreign countries?",
+   "options": [
+    "(a), (b), (c) and (d)",
+    "(c) only",
+    "(c) and (d) only",
+    "(d) only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) (a), (b), (c) and (d)\n\nExplanation: All four are Indian-assisted projects abroad:\n(a) Punatsangchhu-II (1020 MW) — hydroelectric project in Bhutan built with Government of India grant and loan.\n(b) Arun-3 (900 MW) — hydroelectric project in Nepal being developed by India's SJVN Ltd.\n(c) Sampur Solar Project — solar power plant in Trincomalee, Sri Lanka, developed with NTPC (India) and Ceylon Electricity Board.\n(d) Salma Dam — the Afghan-India Friendship Dam in Herat province, Afghanistan, built with Indian assistance (inaugurated 2016).\n\nOptions 2, 3 and 4 are incorrect: they leave out projects that were also set up with Indian assistance."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#31",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Recently the \"Biopharma SHAKTI\" scheme was announced in the Union Budget 2026-27. Consider the following statements related to this.\n(a) It aims for a shift in India's approach to pharmaceuticals by placing biopharma and biologic medicines at the centre of its healthcare and manufacturing strategy.\n(b) Setting up new organisation named National Institute of Pharmaceutical Education and Research (NIPERs).\n(c) Enhancing the capacity of the Central Drugs Standard Control Organisation (CDSCO).\n(d) Strengthening the medical education by opening of new medical colleges at every district.\nHow many of the above statement/s is/are correct?",
+   "options": [
+    "All of them are correct",
+    "Only three statements are correct",
+    "Only two statements are correct",
+    "Only one statement is correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Only three statements are correct\n\nExplanation: Biopharma SHAKTI (Strategy for Healthcare Advancement through Knowledge, Technology and Innovation), announced in the Union Budget 2026-27 with an outlay of about ₹10,000 crore over five years, aims to build India's ecosystem for domestic production of biologics and biosimilars.\n\nStatement (a) is correct: it places biopharma and biologic medicines at the centre of India's healthcare and manufacturing strategy.\n\nStatement (b) is treated as correct: the scheme provides for setting up new NIPERs (three new National Institutes of Pharmaceutical Education and Research) and upgrading existing ones.\n\nStatement (c) is correct: it strengthens CDSCO with a dedicated scientific review cadre to bring approval timelines to global standards.\n\nStatement (d) is incorrect: opening new medical colleges in every district is not part of Biopharma SHAKTI.\n\nHence three statements are correct. (Note: KEA's provisional key gave option 4; the revised key dated 13.04.2026 changed it to option 2.)"
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#32",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Recently the Urban Challenge Fund (UCF) was in the news. Consider the following statements related to this.\n(a) All cities with a population of 1 crore or more as per 2025 estimates are covered under this.\n(b) Central assistance in this scheme will be 50 percent\n(c) Positioning Urban Local Bodies (ULB) as Bankable Asset Class is an important feature of the scheme\n(d) Credit Repayment Guarantee is also a component of this scheme/fund\nHow many of the above statement/s is/are correct?",
+   "options": [
+    "All of them are correct",
+    "Only three statements are correct",
+    "Only two statements are correct",
+    "Only one statement is correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Only two statements are correct\n\nExplanation: The Urban Challenge Fund (₹1 lakh crore, announced in the Union Budget 2025-26 and approved by the Union Cabinet) finances 'Cities as Growth Hubs', creative redevelopment and water/sanitation projects through a market-linked, reform-driven model.\n\nStatement (a) is incorrect: it covers cities with a population of 10 lakh (1 million) or more, all State/UT capitals and major industrial cities — not only cities of 1 crore or more.\n\nStatement (b) is incorrect: central assistance is 25% of the project cost; at least 50% must be raised from the market (bonds, bank loans, PPP).\n\nStatement (c) is correct: a key feature is to position ULBs as a bankable asset class by improving their creditworthiness.\n\nStatement (d) is correct: a Credit Repayment Guarantee sub-scheme supports smaller ULBs in accessing their first market loans.\n\nHence only two statements are correct."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#33",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.0005"
+   ],
+   "question": "As per the Karnataka Social Boycott (Prevention, Prohibition and Redressal) Bill, 2025, which of the following statements are social boycott activities?\n(a) Prevention or obstruction of any children of his/her community from playing together with the children of specific family or families in the community.\n(b) Expelling any member of his/her community from the said community\n(c) Discriminating amongst the members of the community on the basis of morality, social acceptance, political inclination, sexuality or any other basis.\n(d) Refusing or denying any member of his/her community the right to perform marriage, funeral or other religious ceremonies and rites which the members of his/her own community usually and ordinarily perform.\nWhich of the above statements are correct?",
+   "options": [
+    "(a), (b) and (c) are correct",
+    "(b), (c) and (d) are correct",
+    "(a), (b), (c) and (d) are correct",
+    "(a), (c) and (d) are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) (a), (b), (c) and (d) are correct\n\nExplanation: The Karnataka Social Boycott (Prevention, Prohibition and Redressal) Bill, 2025 (passed in August 2025, modelled on Maharashtra's 2016 law) lists a range of acts that amount to social boycott, including: obstructing children of the community from playing with children of a particular family; expelling a member from the community; discriminating among community members on the basis of morality, social acceptance, political inclination, sexuality or any other ground; and denying a member the right to perform marriage, funeral or other religious ceremonies ordinarily performed in the community. All four activities are therefore social boycott under the Bill.\n\nOptions 1, 2 and 4 are incorrect: each leaves out one of the listed social boycott activities."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#34",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Consider the following statements related to Karnataka Domestic Workers (Social Security and Welfare) Act, 2025.\n(a) Mandatory oral/written agreement between employer and employee\n(b) Forty eight (48) working hours in a week\n(c) Mandatory minimum and overtime wages\n(d) Right of the domestic worker for any up-skilling and other training programmes\nHow many of the above statement/s is/are correct?",
+   "options": [
+    "All of them are correct",
+    "Only three statements are correct",
+    "Only two statements are correct",
+    "Only one statement is correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Only three statements are correct\n\nExplanation: The Karnataka Domestic Workers (Social Security and Welfare) law provides for registration of domestic workers, employers and service providers, a Welfare Board and Fund, and a set of employment rights.\n\nStatement (a) is incorrect as framed: the law requires a written agreement (stating wages, hours, notice period, etc.); an oral agreement does not satisfy the requirement.\n\nStatement (b) is correct: working hours are capped at 48 hours per week, with daily rest and a weekly off.\n\nStatement (c) is correct: domestic workers are entitled to minimum wages and overtime pay.\n\nStatement (d) is correct: the law recognises the domestic worker's access to skill-upgradation and training programmes.\n\nHence three statements are correct. (Note: the answer follows the KEA key; statement (a) is treated as incorrect because of the word 'oral'.)"
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#35",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.0922",
+    "ent.con.0988",
+    "ent.con.1904"
+   ],
+   "question": "Which of the following statement/statements is/are incorrect with respect to Tamil writer Vairamuthu Ramasamy, the recipient of 60th Jnanapith Award for the year 2025?\n(a) He is the recipient of Padma Shri and Padma Bhushan Awards.\n(b) He holds the unique distinction of being the only person in India to have won the National Film award for best lyrics 10 times.\n(c) He is the second writer from Tamil literature to receive Jnanapith Award.",
+   "options": [
+    "(b) only",
+    "(b) and (c)",
+    "(a) and (b)",
+    "(a) only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) (b) and (c)\n\nExplanation: Lyricist-poet Vairamuthu was chosen for the 60th Jnanpith Award (2025).\n\nStatement (a) is correct: he received the Padma Shri (2003) and Padma Bhushan (2014).\n\nStatement (b) is incorrect: he has won the National Film Award for Best Lyrics seven times (a record), not ten times.\n\nStatement (c) is incorrect: he is the third Tamil writer to receive the Jnanpith, after Akilan (1975) and Jayakanthan (2002).\n\nHence (b) and (c) are incorrect."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#36",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Identify the wrongly matched pair/pairs with respect to 98th Academy Awards.\n(a) Best Picture – Sinners\n(b) Best International Feature Film – Sentimental Value\n(c) Best Animated Short Film – The Girl Who Cried Pearls\n(d) Best Documentary Feature Film – Mr. Nobody Against Putin",
+   "options": [
+    "(a), (b) and (c)",
+    "(a), (b), (c) and (d)",
+    "(a) and (b)",
+    "(a) only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) (a) only\n\nExplanation: At the 98th Academy Awards (March 2026):\n\nPair (a) is wrongly matched: Best Picture went to 'One Battle After Another' (Paul Thomas Anderson); 'Sinners' was a nominee.\n\nPair (b) is correctly matched: Norway's 'Sentimental Value' (Joachim Trier) won Best International Feature Film.\n\nPair (c) is correctly matched: 'The Girl Who Cried Pearls' won Best Animated Short Film.\n\nPair (d) is correctly matched: 'Mr. Nobody Against Putin' won Best Documentary Feature Film.\n\nHence only (a) is wrongly matched."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#37",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.sit.0869",
+    "ent.con.1904",
+    "ent.con.2706",
+    "ent.per.0501"
+   ],
+   "question": "Name the Indian sculptor who designed the Statue of Unity which is world's tallest statue with a height of 182 metres.",
+   "options": [
+    "Arun Yogiraj",
+    "Ramkinkar Baij",
+    "Ram Vanji Sutar",
+    "Anish Kapoor"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Ram Vanji Sutar\n\nExplanation: The Statue of Unity (182 m), depicting Sardar Vallabhbhai Patel at Kevadia (Ekta Nagar), Gujarat, was designed by sculptor Ram Vanji Sutar (Padma Bhushan). It was inaugurated on 31 October 2018. Ram Sutar passed away in December 2025.\n\nOptions 1, 2 and 4 are incorrect: Arun Yogiraj (Mysuru) sculpted the Ram Lalla idol at Ayodhya; Ramkinkar Baij was a modernist sculptor of Santiniketan; Anish Kapoor is a British-Indian sculptor known for 'Cloud Gate'."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#38",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.ins.6101",
+    "ent.per.6101"
+   ],
+   "question": "The ANRT-Venture Centre Outreach Initiative is a specialized program launched on the eve of National Science Day 2026 by the ANRF. Expand ANRF.",
+   "options": [
+    "Anusandhan National Research Foundation",
+    "Anusandhan Nuclear Research Foundation",
+    "Anusandhan National Research Funding",
+    "Anusandhan Nano-Technology Research Funding"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Anusandhan National Research Foundation\n\nExplanation: ANRF is the Anusandhan National Research Foundation, established under the ANRF Act, 2023 (subsuming SERB) to provide strategic direction to research, innovation and entrepreneurship in science, engineering and allied fields. It is chaired by the Prime Minister.\n\nOptions 2, 3 and 4 are incorrect: the 'N' stands for 'National' and the 'F' for 'Foundation'."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#39",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.4411",
+    "ent.scm.4405",
+    "ent.ins.6002"
+   ],
+   "question": "Name the AI-powered integrated digital system that provides farmers with information on schemes, weather forecasts, market prices, crop advice, etc. in their own language through mobile or simple phone calls. It was launched on February 17, 2026.",
+   "options": [
+    "Kisan e-Mitra",
+    "Bharat-VISTAAR",
+    "AI for Agriculture Innovation",
+    "Namo Drone Didi"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Bharat-VISTAAR\n\nExplanation: Bharat-VISTAAR (Virtually Integrated System to Access Agricultural Resources), announced in the Union Budget 2026-27 and launched on 17 February 2026, is a multilingual AI-powered advisory platform that integrates AgriStack and ICAR knowledge to give farmers information on schemes, weather, market prices and crop advice through a mobile app or a simple phone call.\n\nOptions 1, 3 and 4 are incorrect: Kisan e-Mitra is an AI chatbot mainly for PM-KISAN queries; 'AI for Agriculture Innovation' is a generic term; Namo Drone Didi provides drones to women SHGs for agricultural services."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#40",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "In which of the following women's events at the Asian Shooting Championship held in February 2026, Meghana Sajjanar, an Indian rifle shooter has secured bronze medal while she was in the advanced stages of pregnancy (8 months)?",
+   "options": [
+    "10 m Air Pistol",
+    "25 m Standard Pistol",
+    "50 m Rifle Prone",
+    "10 m Air Rifle"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) 10 m Air Rifle\n\nExplanation: Karnataka's rifle shooter Meghana Sajjanar won the bronze medal in the women's 10 m Air Rifle event at the Asian Shooting Championship (New Delhi, February 2026) while about eight months pregnant, drawing wide praise.\n\nOptions 1, 2 and 3 are incorrect: she is a rifle shooter, so the pistol events do not apply, and her medal was in the 10 m air rifle event, not 50 m rifle prone."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#41",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.ins.5401",
+    "ent.per.5402",
+    "ent.con.5412"
+   ],
+   "question": "Which of the following statement/s is/are correct with respect to 100th launch from the Satish Dhawan Space Centre in Sriharikota on 29th January, 2025?\n(a) The name of the historic mission is GSLV – F15 / NVS – 02.\n(b) It is the 17th flight of India's GSLV\n(c) It was the first mission undertaken by newly appointed ISRO Chairman K. Sivan",
+   "options": [
+    "(a), (b) and (c)",
+    "(b) and (c)",
+    "(a) and (b)",
+    "(b) only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) (a) and (b)\n\nExplanation: On 29 January 2025, ISRO conducted the 100th launch from Sriharikota.\n\nStatement (a) is correct: the mission was GSLV-F15, which placed the NVS-02 navigation satellite (NavIC series) in orbit.\n\nStatement (b) is correct: it was the 17th flight of the GSLV (and the 11th with the indigenous cryogenic stage).\n\nStatement (c) is incorrect: it was the first mission under Dr. V. Narayanan, who took charge as ISRO Chairman on 14 January 2025; K. Sivan was Chairman during 2018–2022."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#42",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.scm.4913",
+    "ent.sit.0714"
+   ],
+   "question": "In the Karnataka Budget 2026-27, it was announced that 06 Vidyarthi Indira Canteens will be established to provide affordable, hygienic meals to students pursuing higher studies and competitive exam preparation. With regard to number of canteens and their location, identify the correct answer from the options given below.",
+   "options": [
+    "04 in Dharwad, 01 in Mysoru and 01 in Bengaluru",
+    "02 in Kalaburagi, 02 in Dharwad and 02 in Bengaluru",
+    "04 in Dharwad and 02 in Bengaluru",
+    "02 in Vijayapura and 04 in Bengaluru"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 04 in Dharwad and 02 in Bengaluru\n\nExplanation: The Karnataka Budget 2026-27 announced six 'Vidyarthi Indira Canteens' to provide affordable, hygienic meals to students in higher education and those preparing for competitive examinations: four in Dharwad (a major hub for competitive-exam aspirants) and two in Bengaluru.\n\nOptions 1, 2 and 4 are incorrect: they give the wrong distribution of the six canteens. (Note: this is a current-affairs item; the answer follows the KEA key.)"
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#43",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Shri Gyanesh Kumar is the Chief Election Commissioner of India. Identify the two Election Commissioners of India as on 15th March, 2026.\n(a) Dr. Sukhbir Singh Sandhu\n(b) Shri Arun Goel\n(c) Shri Anup Chandra Pandey\n(d) Dr. Vivek Joshi",
+   "options": [
+    "(a) and (d)",
+    "(a) and (b)",
+    "(b) and (d)",
+    "(c) and (d)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) (a) and (d)\n\nExplanation: Gyanesh Kumar became the 26th Chief Election Commissioner in February 2025. The two Election Commissioners are Dr. Sukhbir Singh Sandhu (appointed March 2024) and Dr. Vivek Joshi (appointed February 2025).\n\nOptions 2, 3 and 4 are incorrect: Arun Goel resigned as Election Commissioner in March 2024, and Anup Chandra Pandey retired in February 2024."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#44",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.1904"
+   ],
+   "question": "Sri Ankegowda, a book collector from Karnataka has contributed a lot for promoting literacy and learning. Identify the incorrect statement/statements pertaining to Sri Ankegowda.\n(a) He is the founder of 'Pustaka Mane' library\n(b) The library has been established at Mandya\n(c) In 2026, the Government of India honoured him with Padma Vibhushan award",
+   "options": [
+    "(a) and (b)",
+    "(b) and (c)",
+    "(a) and (c)",
+    "(c) only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) (b) and (c)\n\nExplanation: Anke Gowda, a former bus conductor and sugar-factory employee, built one of India's largest free public libraries by collecting lakhs of books over decades.\n\nStatement (a) is correct: he founded the 'Pustaka Mane' (House of Books) library.\n\nStatement (b) is treated as incorrect: the library is at Haralahalli village in Pandavapura taluk of Mandya district, not in Mandya town.\n\nStatement (c) is incorrect: in 2026 he was conferred the Padma Shri, not the Padma Vibhushan.\n\nHence (b) and (c) are the incorrect statements. (Note: the answer follows the KEA key; statement (b) is debatable since Haralahalli lies in Mandya district.)"
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#45",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.2607",
+    "ent.ins.7417"
+   ],
+   "question": "On June 5, 2026 partnering with the United Nations Environment Programme (UNEP), which country will host 'World Environment Day 2026' to focus on urgent climate change action?",
+   "options": [
+    "India",
+    "Azerbaijan",
+    "Sweden",
+    "Saudi Arabia"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Azerbaijan\n\nExplanation: Azerbaijan (host of COP29) was announced as the host of World Environment Day 2026 in partnership with UNEP, with a focus on climate change action.\n\nOptions 1, 3 and 4 are incorrect: India hosted WED in 2018 (beat plastic pollution), Sweden hosted the first WED-related Stockholm Conference legacy events in 2022 ('Only One Earth'), and Saudi Arabia hosted in 2024 (land restoration)."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#46",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Consider the following statements with reference to Earth's Northern Hemisphere.\n(a) It is called as 'Land Hemisphere'\n(b) It is completely covered by landmass\n(c) Southern Hemisphere is covered by 57% landmass\n(d) Northern Hemisphere has more landmass compared to Southern Hemisphere\nHow many of the above statement/s is/are correct?",
+   "options": [
+    "All the four statements are correct",
+    "Only three statements are correct",
+    "Only two statements are correct",
+    "Only one statement is correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Only two statements are correct\n\nExplanation:\n\nStatement (a) is correct: the Northern Hemisphere is called the 'Land Hemisphere' because it contains most of the Earth's land (about two-thirds).\n\nStatement (b) is incorrect: it is not completely covered by land; roughly 60% of the Northern Hemisphere is still water.\n\nStatement (c) is incorrect: the Southern Hemisphere ('Water Hemisphere') is only about 19% land and about 81% water.\n\nStatement (d) is correct: the Northern Hemisphere has much more landmass than the Southern Hemisphere.\n\nHence only two statements are correct."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#47",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.plc.0025"
+   ],
+   "question": "Find the correct sequence of waterfalls from source to mouth in Kaveri River.",
+   "options": [
+    "Hogenakkal, Shivanasamudra, Chunchanakatte",
+    "Chunchanakatte, Shivanasamudra, Hogenakkal",
+    "Shivanasamudra, Chunchanakatte, Hogenakkal",
+    "Chunchanakatte, Hogenakkal, Shivanasamudra"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Chunchanakatte, Shivanasamudra, Hogenakkal\n\nExplanation: The Kaveri rises at Talakaveri (Kodagu) and flows east. Its falls in order are: Chunchanakatte (near K.R. Nagar, Mysuru district) → Shivanasamudra (Gaganachukki and Bharachukki, Chamarajanagar/Mandya border) → Hogenakkal (on the Karnataka–Tamil Nadu border, Dharmapuri). It then enters Tamil Nadu and reaches the Bay of Bengal.\n\nOptions 1, 3 and 4 are incorrect: they disturb the upstream-to-downstream order."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#48",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.plc.0017",
+    "ent.plc.0028"
+   ],
+   "question": "Match the following.\nList-I (River Valley Project)\n(a) Tilaiya\n(b) Panchet Hill\n(c) Omkareshwara\n(d) Jobat\nList-II (River)\n(i) Hatni\n(ii) Narmada\n(iii) Barakar\n(iv) Damodara",
+   "options": [
+    "a – i, b – ii, c – iii, d – iv",
+    "a – iv, b – iii, c – ii, d – i",
+    "a – iii, b – iv, c – ii, d – i",
+    "a – iii, b – iv, c – i, d – ii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a – iii, b – iv, c – ii, d – i\n\nExplanation:\n(a) Tilaiya Dam (Jharkhand, Damodar Valley Corporation) → (iii) Barakar river.\n(b) Panchet Hill Dam (DVC) → (iv) Damodar river.\n(c) Omkareshwar project (Madhya Pradesh) → (ii) Narmada river.\n(d) Jobat project (Alirajpur, MP) → (i) Hatni river (a tributary of the Narmada).\nSo a-iii, b-iv, c-ii, d-i.\n\nOptions 1, 2 and 4 are incorrect: they swap Tilaiya/Panchet or Omkareshwar/Jobat."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#49",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Consider the following statements.\n(a) From East to West, Russia spans 11 time zones, but groups them into six standard time zones\n(b) China covers five time zones but runs on two national times\nWhich of the above statement/s is/are correct?",
+   "options": [
+    "(a) only",
+    "(b) only",
+    "Both (a) and (b)",
+    "Neither (a) nor (b)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Neither (a) nor (b)\n\nExplanation:\n\nStatement (a) is incorrect: Russia spans 11 time zones and actually observes all 11 (UTC+2 Kaliningrad to UTC+12 Kamchatka); it does not group them into six standard time zones.\n\nStatement (b) is incorrect: China spans about five geographic time zones but uses a single national time—Beijing Time (UTC+8)—not two.\n\nHence neither statement is correct."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#50",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Which of the following statements are correct with reference to northern plains in India?\n(a) Bhabar is a narrow belt of 8-10 km width where heavy materials of rocks and boulders are deposited.\n(b) Terai (Tarai) region is with a width of 10-20 km where rivers and streams re-emerge creating marshy and swampy condition.\n(c) The old and new alluvial deposits are known as Khadar and Bhagar respectively\n(d) These plains are mature stage of fluvial, erosional and depositional landforms such as sand bars, meanders, oxbow lakes and braided channels.",
+   "options": [
+    "Only (a) and (b) are correct",
+    "(a), (b) and (c) are correct",
+    "(a), (b) and (d) are correct",
+    "(a), (b), (c) and (d) are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) (a), (b) and (d) are correct\n\nExplanation: (NCERT Class 11, India: Physical Environment)\n\nStatement (a) is correct: Bhabar is a narrow belt about 8–16 km wide (often quoted as 8–10 km) along the Shiwalik foothills where rivers deposit heavy rocks and boulders and disappear underground.\n\nStatement (b) is correct: south of Bhabar lies the Terai belt (10–20 km wide) where the streams re-emerge, creating marshy, swampy conditions.\n\nStatement (c) is incorrect: it is reversed — old alluvium is called Bhangar and new alluvium is called Khadar.\n\nStatement (d) is correct: the northern plains show mature-stage fluvial erosional and depositional landforms such as sand bars, meanders, oxbow lakes and braided channels."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#51",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.4801",
+    "ent.law.0014"
+   ],
+   "question": "According to the Karnataka Gram Swaraj and Panchayat Raj Act, 1993, if the Adhyaksha of the Gram Panchayat fails to convene the meeting when due or necessary, who shall convene such meeting?",
+   "options": [
+    "Upadhyaksha of the Gram Panchayat",
+    "Panchayat Development Officer",
+    "Executive Officer of Taluk Panchayat",
+    "Nodal Officer of Gram Panchayat"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Executive Officer of Taluk Panchayat\n\nExplanation: Under the Karnataka Gram Swaraj and Panchayat Raj Act, 1993 (provisions on meetings of the Gram Panchayat), the Adhyaksha must convene the monthly meetings. If the Adhyaksha fails to convene a meeting when it is due or necessary, the Executive Officer of the Taluk Panchayat shall convene that meeting.\n\nOptions 1, 2 and 4 are incorrect: the Act does not vest this power in the Upadhyaksha, the Panchayat Development Officer (who is the secretary-level officer of the GP) or a nodal officer."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#52",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.arl.0066",
+    "ent.arl.0067",
+    "ent.cmt.0005",
+    "ent.con.2317",
+    "ent.law.0501",
+    "ent.ins.0015",
+    "ent.ins.0016"
+   ],
+   "question": "Consider the following statements:\n(a) Article 262 of the Constitution provides for the adjudication of inter-state water disputes\n(b) Article 263 refers to the establishment of an Inter-State Council\n(c) Zonal councils are the constitutional bodies\nWhich of the above statement/statements is/are correct?",
+   "options": [
+    "(a) only",
+    "(b) only",
+    "(c) only",
+    "(a) and (b) only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) (a) and (b) only\n\nExplanation:\n\nStatement (a) is correct: Article 262 empowers Parliament to provide for adjudication of disputes relating to waters of inter-state rivers (Inter-State River Water Disputes Act, 1956).\n\nStatement (b) is correct: Article 263 empowers the President to establish an Inter-State Council (set up in 1990 on the Sarkaria Commission's recommendation).\n\nStatement (c) is incorrect: Zonal Councils are statutory bodies created by the States Reorganisation Act, 1956, not constitutional bodies."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#53",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.amd.0005",
+    "ent.arl.0085",
+    "ent.evt.0514"
+   ],
+   "question": "Consider the following statements:\n(a) The imposition of President's Rule under Article 356 in any state is subjected to judicial review\n(b) Imposition of President's Rule has no effect on the Fundamental Rights of the citizens\nWhich of the statement/s given above is/are correct?",
+   "options": [
+    "(a) only",
+    "(b) only",
+    "Both (a) and (b)",
+    "Neither (a) nor (b)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Both (a) and (b)\n\nExplanation:\n\nStatement (a) is correct: after the 44th Amendment and the S.R. Bommai case (1994), a proclamation under Article 356 is subject to judicial review on grounds such as mala fides or irrelevant material.\n\nStatement (b) is correct: unlike a National Emergency (Articles 358–359), President's Rule under Article 356 does not suspend or otherwise affect the Fundamental Rights of citizens."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#54",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.arl.0048"
+   ],
+   "question": "Consider the following statements with regard to the original jurisdiction of the Supreme Court.\nStatement I: The Supreme Court decides constitutional disputes between the Centre and States and inter-state disputes too.\nStatement II: High Courts are also empowered to decide inter-state disputes.\nWhich one of the following is correct with respect to the above statements?",
+   "options": [
+    "Both Statement I and Statement II are correct and Statement II explains Statement I",
+    "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Statement I is correct but Statement II is incorrect\n\nExplanation:\n\nStatement I is correct: under Article 131, the Supreme Court has exclusive original jurisdiction over disputes between the Centre and one or more States, and between States.\n\nStatement II is incorrect: this jurisdiction is exclusive to the Supreme Court; High Courts cannot decide Centre–State or inter-state disputes."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#55",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.sch.0007"
+   ],
+   "question": "Read the following statements regarding Union Territories.\n(a) Union Territories are governed by the Centre\n(b) Union Territories are autonomous administrative units\n(c) The Constitution divides the power between Union Territories and the Centre\n(d) The administrative head of a Union Territory is called the Lieutenant Governor\nIdentify the correct statements.",
+   "options": [
+    "(a) and (b)",
+    "(a) and (c)",
+    "(a) and (d)",
+    "(b) and (d)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) (a) and (d)\n\nExplanation: Under Part VIII (Articles 239–241), every Union Territory is administered by the President through an administrator appointed by him.\n\nStatement (a) is correct: UTs are directly governed by the Centre.\n\nStatement (b) is incorrect: UTs are not autonomous units; they have no independent share of power like States.\n\nStatement (c) is incorrect: the Constitution divides power between the Centre and the States (Seventh Schedule), not between the Centre and UTs.\n\nStatement (d) is correct (as intended by the question): the administrator of a UT is designated Lieutenant Governor in several UTs such as Delhi, J&K, Ladakh, Puducherry and Andaman & Nicobar Islands (others have an 'Administrator')."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#56",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.amd.0017",
+    "ent.arl.0035",
+    "ent.arl.0051",
+    "ent.arl.0078",
+    "ent.arl.0082"
+   ],
+   "question": "Match the following.\nList – I (Constitutional bodies)\n(a) Comptroller and Auditor General of India\n(b) Attorney General of India\n(c) National Commission for Backward Classes\n(d) Election Commission of India\nList – II (Corresponding articles)\n(i) Article 324\n(ii) Article 340\n(iii) Article 76\n(iv) Article 148",
+   "options": [
+    "a – i, b – ii, c – iii, d – iv",
+    "a – iv, b – iii, c – ii, d – i",
+    "a – iv, b – ii, c – i, d – iii",
+    "a – i, b – iii, c – ii, d – iv"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a – iv, b – iii, c – ii, d – i\n\nExplanation:\n(a) CAG → (iv) Article 148.\n(b) Attorney General → (iii) Article 76.\n(c) Backward Classes → (ii) Article 340 (appointment of a Commission to investigate the conditions of backward classes; the NCBC itself now has constitutional status under Article 338B, 102nd Amendment 2018).\n(d) Election Commission → (i) Article 324.\nSo a-iv, b-iii, c-ii, d-i.\n\nOptions 1, 3 and 4 are incorrect: they mismatch the bodies and articles."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#57",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.4010",
+    "ent.con.4023"
+   ],
+   "question": "Green accounting is associated with\n(a) Environmental adjusted national income accounting\n(b) Measurement of environmental cost caused by economic agents\n(c) Sustainable development\n(d) Polluter Pay Principle",
+   "options": [
+    "(a), (b) and (c)",
+    "(a) and (b)",
+    "(a), (b), (c) and (d)",
+    "(a), (b) and (d)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) (a), (b), (c) and (d)\n\nExplanation: Green accounting adjusts conventional national accounts (GDP/NNP) for the depletion of natural resources and environmental degradation, giving 'green GDP' or environmentally adjusted national income (a). It measures the environmental costs caused by the activities of economic agents (b), supports policy for sustainable development (c), and by valuing environmental damage it provides the basis for internalising costs through the Polluter Pays Principle (d). Hence all four are associated with green accounting.\n\nOptions 1, 2 and 4 are incorrect: each leaves out one or more associated concepts."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#58",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.amd.0004",
+    "ent.amd.0011",
+    "ent.arl.0029",
+    "ent.cmt.0007"
+   ],
+   "question": "Identify the correct statements from the statements given below regarding the Fundamental Duties.\n(a) The Constitution of India, which came into force on 26 January, 1950 did not have any mention of Fundamental Duties\n(b) The 11 Fundamental Duties can be found under Article 51A in Part 4-A of the Constitution of India.\n(c) Fundamental Duties are extended to foreigners\n(d) The 11th Fundamental Duty was added through the 96th Amendment Act of 2012",
+   "options": [
+    "(a) and (b)",
+    "(c) and (d)",
+    "(b) and (c)",
+    "(a) and (c)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) (a) and (b)\n\nExplanation:\n\nStatement (a) is correct: the original Constitution had no Fundamental Duties; they were added by the 42nd Amendment Act, 1976 on the Swaran Singh Committee's recommendation.\n\nStatement (b) is correct: the 11 Fundamental Duties are in Article 51A, Part IV-A.\n\nStatement (c) is incorrect: Fundamental Duties apply only to citizens, not to foreigners.\n\nStatement (d) is incorrect: the 11th duty (parents/guardians to provide opportunities for education to children aged 6–14) was added by the 86th Amendment Act, 2002."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#59",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "Match the following.\nList-I (Author)\n(a) Amartya Sen\n(b) Abhijit Banerjee\n(c) Gunnar Myrdal\n(d) P. Sainath\nList-II (Book)\n(i) Asian Drama\n(ii) Development as Freedom\n(iii) Poor Economics\n(iv) Everybody Loves a Good Drought",
+   "options": [
+    "a – iv, b – i, c – iii, d – ii",
+    "a – i, b – ii, c – iv, d – iii",
+    "a – ii, b – iii, c – i, d – iv",
+    "a – i, b – iii, c – ii, d – iv"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) a – ii, b – iii, c – i, d – iv\n\nExplanation:\n(a) Amartya Sen → (ii) Development as Freedom (1999).\n(b) Abhijit Banerjee → (iii) Poor Economics (2011, with Esther Duflo).\n(c) Gunnar Myrdal → (i) Asian Drama: An Inquiry into the Poverty of Nations (1968).\n(d) P. Sainath → (iv) Everybody Loves a Good Drought (1996).\nSo a-ii, b-iii, c-i, d-iv.\n\nOptions 1, 2 and 4 are incorrect: they mismatch authors and books."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#60",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.ins.4201",
+    "ent.ins.4202",
+    "ent.ins.4103"
+   ],
+   "question": "Which of the following statement/s is/are correct regarding the Monetary Policy Committee (MPC)?\n(a) MPC consists of six members\n(b) MPC decides the benchmark interest rates of Reserve Bank of India\n(c) Union Finance Minister is the Chairman of MPC\nSelect the correct answer using the codes given below.",
+   "options": [
+    "(a) only",
+    "(a) and (b)",
+    "(b) and (c)",
+    "(a) and (c)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) (a) and (b)\n\nExplanation: The MPC was constituted under Section 45ZB of the RBI Act, 1934 (amended 2016).\n\nStatement (a) is correct: it has six members — three from the RBI (including the Governor) and three external members appointed by the Central Government.\n\nStatement (b) is correct: it fixes the policy repo rate (benchmark rate) to achieve the inflation target of 4% ± 2%.\n\nStatement (c) is incorrect: the RBI Governor is the ex-officio Chairperson (with a casting vote); the Finance Minister is not a member."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#61",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.scm.4610",
+    "ent.plc.0127",
+    "ent.plc.0131",
+    "ent.plc.0134"
+   ],
+   "question": "On September 6, 2025, India's first Port-based Green Hydrogen Pilot Project was inaugurated at which of the following ports?",
+   "options": [
+    "Deendayal Port, Gujarat",
+    "V.O. Chidambaranar Port, Tamil Nadu",
+    "Vizhinjam International Seaport, Kerala",
+    "New Mangalore Port, Karnataka"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) V.O. Chidambaranar Port, Tamil Nadu\n\nExplanation: On 6 September 2025, Union Ports, Shipping and Waterways Minister Sarbananda Sonowal inaugurated India's first port-based Green Hydrogen Pilot Project (about 10 Nm³/hour capacity) at the V.O. Chidambaranar Port Authority, Thoothukudi (Tamil Nadu). The hydrogen is used for street lighting and the port colony, as part of the National Green Hydrogen Mission and green-port initiatives.\n\nOptions 1, 3 and 4 are incorrect: Deendayal Port (Kandla) is developing larger green hydrogen facilities but was not the site of this first pilot inaugurated on 6 September 2025; Vizhinjam and New Mangalore were not involved."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#62",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.con.0041",
+    "ent.scm.9002"
+   ],
+   "question": "PM-AJAY is a comprehensive initiative by the Government of India launched in FY 2021–22, aimed at the socio-economic upliftment of",
+   "options": [
+    "Other Backward Classes",
+    "Minorities",
+    "Scheduled Tribes",
+    "Scheduled Castes"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Scheduled Castes\n\nExplanation: Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY), launched in 2021-22 by the Ministry of Social Justice and Empowerment, merges three schemes — PM Adarsh Gram Yojana, Special Central Assistance to Scheduled Castes Sub-Plan, and Babu Jagjivan Ram Chhatrawas Yojana. It aims at the socio-economic development of Scheduled Castes through Adarsh Grams, district/state projects and hostels.\n\nOptions 1, 2 and 3 are incorrect: 'Anusuchit Jaati' means Scheduled Castes; OBCs, minorities and STs have separate schemes."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#63",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Identify the wrongly matched pairs with respect to Key Regional Political Parties of India and their Founders.\n(a) Dravida Munnetra Kazhagam – M. Karunanidhi\n(b) Shiv Sena – Bala Thackeray\n(c) Samajwadi Party – Akhilesh Yadav\n(d) Rashtriya Lok Dal – Lalu Prasad Yadav",
+   "options": [
+    "(a), (b) and (c)",
+    "(b), (c) and (d)",
+    "(a) and (d)",
+    "(a), (c) and (d)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) (a), (c) and (d)\n\nExplanation:\n\nPair (a) is wrongly matched: the DMK was founded in 1949 by C.N. Annadurai; M. Karunanidhi later led it.\n\nPair (b) is correctly matched: the Shiv Sena was founded by Bal Thackeray in 1966.\n\nPair (c) is wrongly matched: the Samajwadi Party was founded in 1992 by Mulayam Singh Yadav; Akhilesh Yadav is his son and the current president.\n\nPair (d) is wrongly matched: the Rashtriya Lok Dal was founded by Ajit Singh (1996); Lalu Prasad Yadav founded the Rashtriya Janata Dal (1997).\n\nHence (a), (c) and (d) are wrongly matched."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#64",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.8701"
+   ],
+   "question": "For the Union Territory of Ladakh and the non-synchronous snow-bound areas of the Union Territory of Jammu and Kashmir and the states of Himachal Pradesh and Uttarakhand, the reference date for Population Census 2027 will be",
+   "options": [
+    "00:00 hours of the 1st day of October, 2027",
+    "00:00 hours of the 1st day of March, 2027",
+    "00:00 hours of the 1st day of April, 2027",
+    "00:00 hours of the 1st day of July, 2027"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 00:00 hours of the 1st day of October, 2027\n\nExplanation: As per the Census notification of June 2025, the reference date for Census 2027 is 00:00 hours of 1 March 2027 for most of the country, while for Ladakh and the non-synchronous snow-bound areas of Jammu & Kashmir, Himachal Pradesh and Uttarakhand it is 00:00 hours of 1 October (an earlier reference date, because these areas are inaccessible in winter). Option 1 corresponds to this 1 October reference date.\n\nOptions 2, 3 and 4 are incorrect: 1 March 2027 is the reference date for the rest of India; 1 April and 1 July are not reference dates. (Note: the official notification gives 1 October 2026 for the snow-bound areas; the option's year '2027' appears to be an error in the question, and the answer follows the KEA key.)"
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#65",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.scm.3303",
+    "ent.scm.8801"
+   ],
+   "question": "Which of the following are the key themes and actions of Mission LiFE which was announced by Honourable PM of India at the UN Climate Change Conference?\n(a) Save Energy\n(b) Save Girl Child\n(c) Say No to Single-Use Plastic\n(d) Say No to Tobacco\n(e) Reduce Waste & E-waste",
+   "options": [
+    "(a), (b), (c), (d) and (e)",
+    "(c), (d) and (e)",
+    "(a), (c) and (e)",
+    "(a), (b), (c) and (e)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) (a), (c) and (e)\n\nExplanation: Mission LiFE (Lifestyle for Environment) was announced by PM Narendra Modi at COP26, Glasgow (2021) and launched in October 2022. Its seven themes are: Save Energy, Save Water, Say No to Single-Use Plastic, Adopt Sustainable Food Systems, Reduce Waste, Adopt Healthy Lifestyles, and Reduce E-waste. Thus (a), (c) and (e) are LiFE themes.\n\nOptions 1, 2 and 4 are incorrect: 'Save Girl Child' (Beti Bachao Beti Padhao) and 'Say No to Tobacco' are not Mission LiFE themes."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#66",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.con.0702",
+    "ent.per.0724"
+   ],
+   "question": "Arrange the following Mysore Commissioners in chronological order:\n(a) J. D. Gordon\n(b) C. B. Saunders\n(c) Richard Meade\n(d) L. B. Bowring",
+   "options": [
+    "(a), (b), (c), (d)",
+    "(b), (c), (a), (d)",
+    "(c), (b), (d), (a)",
+    "(d), (c), (b), (a)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) (d), (c), (b), (a)\n\nExplanation: During the Commissioners' rule in Mysore (1831–1881), after Mark Cubbon (1834–1861) the Commissioners were: L.B. Bowring (1862–1870) → Richard Meade (1870–1875) → C.B. Saunders (1875–1878) → J.D. Gordon (1878–1881, who oversaw the Rendition of 1881). Hence the order is (d), (c), (b), (a).\n\nOptions 1, 2 and 3 are incorrect: they do not follow this chronology."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#67",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.0405",
+    "ent.per.0430",
+    "ent.per.0333"
+   ],
+   "question": "Consider the following statements about Annie Besant.\n(I) She was the President of the Indian National Congress in 1919\n(II) She opposed the Satyagraha and Non-Cooperation Movements started by Gandhiji\nIdentify the correct answers from the given options.",
+   "options": [
+    "Only (I) is correct",
+    "Only (II) is correct",
+    "Both (I) and (II) are correct",
+    "Neither (I) nor (II) is correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Only (II) is correct\n\nExplanation:\n\nStatement (I) is incorrect: Annie Besant was the first woman President of the INC at the Calcutta session of 1917; the 1919 (Amritsar) session was presided over by Motilal Nehru.\n\nStatement (II) is correct: a moderate constitutionalist, she opposed Gandhiji's Satyagraha and the Non-Cooperation Movement, which led to her drifting away from the Congress."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#68",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.con.0923",
+    "ent.con.0925",
+    "ent.per.0157",
+    "ent.per.0720"
+   ],
+   "question": "With reference to \"Mitravinda Govinda\" consider the following statements:\n(a) It is the first play composed in Kannada\n(b) The play was written by Singararya\n(c) Singararya was the brother of Tirumalarya\n(d) The play is an adaptation of Harshavardhana's \"Priyadarshini\"\nHow many of the above statement/s is/are correct?",
+   "options": [
+    "Only one statement is correct",
+    "Only two statements are correct",
+    "Only three statements are correct",
+    "All the statements are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Only three statements are correct\n\nExplanation: 'Mitravinda Govinda' (c. 1680), composed during the reign of Chikkadevaraja Wodeyar of Mysore, is regarded as the first play (nataka) in Kannada.\n\nStatement (a) is correct: it is considered the first drama written in Kannada.\n\nStatement (b) is correct: it was written by Singararya.\n\nStatement (c) is correct: Singararya was the brother of Tirumalarya (Tirumalarya II), minister-poet at Chikkadevaraja's court.\n\nStatement (d) is incorrect: it is an adaptation of Harsha's Sanskrit play 'Ratnavali', not 'Priyadarshika'.\n\nHence three statements are correct."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#69",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.sit.0915",
+    "ent.per.0170",
+    "ent.per.0704",
+    "ent.sit.0706",
+    "ent.sit.0707",
+    "ent.plc.0007"
+   ],
+   "question": "Which of the following statement/s about Marasimha II is/are correct?\n(a) He was one of the powerful kings of the Gangas\n(b) He held the title \"Tribhuvana Malla\"\n(c) Chavundaraya was his minister\n(d) He was a staunch follower of Buddhism\nHow many of the statement/s given above is/are correct?",
+   "options": [
+    "Only one statement is correct",
+    "Only two statements are correct",
+    "Only three statements are correct",
+    "All four statements are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Only two statements are correct\n\nExplanation: Marasimha II (c. 963–975 CE) was a Western Ganga king of Talakad.\n\nStatement (a) is correct: he was one of the most powerful Ganga rulers, who fought for the Rashtrakutas against the Cholas, Paramaras and Nolambas.\n\nStatement (b) is incorrect: his titles included 'Gangachudamani', 'Nolambakulantaka' and 'Guttiya Ganga'; 'Tribhuvanamalla' was a title of the Kalyani Chalukya king Vikramaditya VI.\n\nStatement (c) is correct: Chavundaraya (who later built the Gommateshwara statue at Shravanabelagola) served as his minister and general, and continued under Rachamalla IV.\n\nStatement (d) is incorrect: he was a devout Jain and ended his life by sallekhana at Bankapura in 975 CE.\n\nHence only two statements are correct."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#70",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.per.0253"
+   ],
+   "question": "Which of the following statements about Sher Shah Suri is incorrect?",
+   "options": [
+    "The father of Sher Shah Suri was Hasan Suri",
+    "The original name of Sher Shah Suri was Farid",
+    "Sher Shah Suri died during the campaign of Kalinjar",
+    "Sher Shah Suri was succeeded by Firuz Shah"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Sher Shah Suri was succeeded by Firuz Shah\n\nExplanation: Sher Shah Suri (r. 1540–1545) was born Farid Khan, son of Hasan Khan Sur, a jagirdar of Sasaram. He died in May 1545 in a gunpowder explosion during the siege of the Kalinjar fort. He was succeeded by his son Jalal Khan, who ruled as Islam Shah Suri (1545–1553).\n\nStatements 1, 2 and 3 are correct.\n\nStatement 4 is incorrect: his successor was Islam Shah Suri, not Firuz Shah (Firuz Shah Suri, Islam Shah's minor son, ruled only briefly in 1553 before being murdered)."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#71",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.txt.0401",
+    "ent.law.0402",
+    "ent.con.0304",
+    "ent.per.0314"
+   ],
+   "question": "Consider the following statements regarding the results of 1857 Revolt.\n(a) Due to 1857 Revolt, the rule of East India Company was ended\n(b) Due to the result of 1857 Revolt, the policy of Doctrine of Lapse was abolished\n(c) The rule of East India Company Viceroys was ended\n(d) The rule of Mughal Empire was ended",
+   "options": [
+    "(a), (b), (c) and (d) are correct",
+    "(b), (c) and (d) are correct",
+    "(a), (b) and (c) are correct",
+    "(a), (b) and (d) are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) (a), (b) and (d) are correct\n\nExplanation:\n\nStatement (a) is correct: the Government of India Act, 1858 transferred power from the East India Company to the British Crown.\n\nStatement (b) is correct: the Queen's Proclamation (1858) gave up the policy of annexation, and the Doctrine of Lapse was abandoned; the right of adoption was recognised.\n\nStatement (c) is incorrect: the Company was ruled through Governors-General; the title 'Viceroy' was created only after 1858, when the Governor-General became the Crown's representative (Lord Canning was the first Viceroy). Viceroys' rule therefore began, rather than ended, after the Revolt.\n\nStatement (d) is correct: Bahadur Shah Zafar was deposed and exiled to Rangoon (1858), ending the Mughal dynasty."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#72",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.evt.0416",
+    "ent.evt.0421"
+   ],
+   "question": "Consider the following statements regarding Gandhiji.\n(a) With Gandhiji's entry the Congress opened its membership to all and made it mass organisation\n(b) Under Gandhiji leadership, 'Tilak Swarajya Fund' collection capital of one crore established for the Congress activities\n(c) Gandhiji refused to preside over the All India Khilafat Conference held in Delhi\n(d) Gandhiji participated in the First Round Table Conference\nWhich of the above statements are correct?",
+   "options": [
+    "(a), (b), (c) and (d) are correct",
+    "(a), (b) and (d) are correct",
+    "(a), (b) and (c) are correct",
+    "(a) and (b) are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) (a) and (b) are correct\n\nExplanation:\n\nStatement (a) is correct: under Gandhiji (Nagpur session, 1920) the Congress opened membership to all adults for a nominal four-anna fee and became a mass organisation.\n\nStatement (b) is correct: the Tilak Swaraj Fund was launched in 1921 to raise ₹1 crore for the Non-Cooperation Movement; the target was exceeded.\n\nStatement (c) is incorrect: Gandhiji actually presided over the All India Khilafat Conference held in Delhi in November 1919.\n\nStatement (d) is incorrect: the Congress boycotted the First Round Table Conference (1930–31); Gandhiji attended only the Second Round Table Conference (1931).\n\nHence only (a) and (b) are correct."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#73",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.txt.0843",
+    "ent.evt.0105",
+    "ent.per.0128",
+    "ent.per.0129",
+    "ent.per.0139",
+    "ent.per.0141"
+   ],
+   "question": "Identify the scholars in the court of Kanishka.\n(a) Asvaghosha\n(b) Nagarjuna\n(c) Patanjali\n(d) Charaka",
+   "options": [
+    "(a), (b) and (d) only",
+    "(a) and (b) only",
+    "(a), (c) and (d) only",
+    "(b) and (d) only"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) (a), (b) and (d) only\n\nExplanation: The Kushana emperor Kanishka (1st–2nd century CE) patronised Asvaghosha (author of Buddhacharita), Nagarjuna (Madhyamika philosopher), Charaka (royal physician, Charaka Samhita), Vasumitra (who presided over the Fourth Buddhist Council) and Parsva.\n\nPatanjali (c) is not correct: the grammarian Patanjali (Mahabhashya) belonged to the Shunga period (2nd century BCE), contemporary of Pushyamitra Shunga.\n\nHence (a), (b) and (d) only."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#74",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.plc.0203",
+    "ent.plc.0206"
+   ],
+   "question": "Match the following.\nList-I (Temple)\n(a) Kashi Vishweshwara Temple\n(b) Navalinga Temple\n(c) Mahadeva Temple\n(d) Mallikarjuna Temple\nList-II (Place)\n(i) Itagi\n(ii) Kuravatti\n(iii) Lakkundi\n(iv) Kukanuru",
+   "options": [
+    "a – iii, b – iv, c – i, d – ii",
+    "a – iii, b – iv, c – ii, d – i",
+    "a – iii, b – i, c – iv, d – ii",
+    "a – ii, b – i, c – iv, d – iii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a – iii, b – iv, c – i, d – ii\n\nExplanation: These are Kalyani Chalukya-period temples of north Karnataka:\n(a) Kashi Vishweshwara Temple → (iii) Lakkundi (Gadag district).\n(b) Navalinga Temple → (iv) Kukanur (Koppal district), a group of nine shrines.\n(c) Mahadeva Temple → (i) Itagi (Koppal district), praised as 'Devalaya Chakravarti'.\n(d) Mallikarjuna Temple → (ii) Kuruvatti (Vijayanagara district), on the Tungabhadra.\nSo a-iii, b-iv, c-i, d-ii.\n\nOptions 2, 3 and 4 are incorrect: they misplace the temples."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#75",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [
+    "ent.sit.0837",
+    "ent.ins.0423",
+    "ent.per.0504"
+   ],
+   "question": "Who among the following was not a part of the INA Red Fort trial?",
+   "options": [
+    "Shah Nawaz",
+    "Lakshmi Sehgal",
+    "Giani Pritam Singh",
+    "Gurbaksh Singh Dhillon"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) Giani Pritam Singh\n\nExplanation: The first and most famous INA trial at the Red Fort (November–December 1945) was of Shah Nawaz Khan, Prem Kumar Sahgal and Gurbaksh Singh Dhillon, defended by Bhulabhai Desai, Tej Bahadur Sapru, Jawaharlal Nehru and others. Giani Pritam Singh, a founder of the Indian Independence League in South-East Asia, had died in a 1942 air crash and was never part of the trial.\n\nOptions 1 and 4 are incorrect: Shah Nawaz Khan and G.S. Dhillon were among the accused. (Note: the answer follows the KEA key; option 2 'Sehgal' is evidently meant to refer to the accused Sahgal — strictly, Captain Lakshmi Sahgal herself was not tried, her husband Prem Kumar Sahgal was.)"
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#76",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.2119"
+   ],
+   "question": "Match the following instruments used in geographical studies.\nList-I (Weather Instruments)\n(a) Atmometer\n(b) Lysimeter\n(c) Psychrometer\n(d) Pyrometer\n(e) Solarimeter\nList-II (Uses)\n(i) Measures intensity of solar radiation\n(ii) Measures very high temperature\n(iii) Measures rate of evaporation\n(iv) Measures relative humidity\n(v) Measures evapotranspiration\nChoose the correct matches from the options given below",
+   "options": [
+    "a – i, b – v, c – iv, d – ii, e – iii",
+    "a – iii, b – v, c – iv, d – ii, e – i",
+    "a – ii, b – v, c – iv, d – i, e – iii",
+    "a – ii, b – iv, c – v, d – i, e – iii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) a – iii, b – v, c – iv, d – ii, e – i\n\nExplanation:\n(a) Atmometer (evaporimeter) → (iii) rate of evaporation.\n(b) Lysimeter → (v) evapotranspiration (water lost from soil and plants).\n(c) Psychrometer (wet- and dry-bulb) → (iv) relative humidity.\n(d) Pyrometer → (ii) very high temperatures (e.g., furnaces).\n(e) Solarimeter (pyranometer) → (i) intensity of solar radiation.\nSo a-iii, b-v, c-iv, d-ii, e-i.\n\nOptions 1, 3 and 4 are incorrect: they mismatch the instruments."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#77",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.con.2220"
+   ],
+   "question": "Which of the following statements are correct with reference to shifting cultivation?\n(a) There is no use of draught animals\n(b) No use of manures and fertilizers\n(c) Primitive form of soil utilization\n(d) Mostly land belongs to community\nChoose the correct answer from the options given below.",
+   "options": [
+    "(a) and (c) only",
+    "(c) and (d) only",
+    "(a), (c) and (d)",
+    "None of the above"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) None of the above\n\nExplanation: Shifting (slash-and-burn, 'jhum') cultivation is the most primitive form of farming: a patch of forest is cleared and burnt, cultivated for a few years with simple tools (hoe, digging stick) and abandoned when fertility falls.\n\nStatement (a) is correct: draught animals are not used.\n\nStatement (b) is correct: no manures or fertilisers are applied; the ash from burning provides nutrients.\n\nStatement (c) is correct: it is a primitive form of land/soil utilisation.\n\nStatement (d) is correct: the land usually belongs to the community or clan, not to individuals.\n\nSince all four statements are correct and no option lists all four (option 3 leaves out (b)), the answer is 'None of the above'."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#78",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "Match the following with reference to List-I (Gold mine) and List-II (Countries) in which it is located.\nList-I (Gold mine)\n(a) Muruntau\n(b) Grasberg\n(c) Olimpiada\n(d) Cadia\nList-II (Country)\n(i) Russia\n(ii) Australia\n(iii) Indonesia\n(iv) Uzbekistan",
+   "options": [
+    "a – iv, b – iii, c – i, d – ii",
+    "a – i, b – iii, c – iv, d – ii",
+    "a – iii, b – iv, c – i, d – ii",
+    "a – ii, b – i, c – iv, d – iii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a – iv, b – iii, c – i, d – ii\n\nExplanation:\n(a) Muruntau → (iv) Uzbekistan (Kyzylkum desert; among the world's largest open-pit gold mines).\n(b) Grasberg → (iii) Indonesia (Papua; gold-copper mine).\n(c) Olimpiada → (i) Russia (Krasnoyarsk region, Polyus).\n(d) Cadia → (ii) Australia (New South Wales).\nSo a-iv, b-iii, c-i, d-ii.\n\nOptions 2, 3 and 4 are incorrect: they place the mines in the wrong countries."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#79",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.plc.0154",
+    "ent.plc.0156",
+    "ent.plc.0164",
+    "ent.plc.0167",
+    "ent.plc.0172",
+    "ent.plc.0174"
+   ],
+   "question": "Match the following.\nList-I (Name of the Strait)\n(a) Magellan Strait\n(b) Bosporus Strait\n(c) Sunda Strait\n(d) Bering Strait\n(e) Bab-el-Mandeb\nList-II (Connecting between)\n(i) Red sea and Gulf of Aden\n(ii) Pacific and Atlantic Oceans\n(iii) Black Sea and Sea of Marmara\n(iv) Java Sea and Pacific Ocean\n(v) Arctic Ocean and Pacific Ocean\nChoose the correct matches from the options given below",
+   "options": [
+    "a – ii, b – iii, c – iv, d – v, e – i",
+    "a – iii, b – iv, c – v, d – ii, e – i",
+    "a – iv, b – v, c – i, d – ii, e – iii",
+    "a – ii, b – iv, c – i, d – v, e – iii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) a – ii, b – iii, c – iv, d – v, e – i\n\nExplanation:\n(a) Strait of Magellan (southern Chile) → (ii) links the Atlantic and Pacific Oceans.\n(b) Bosporus (Istanbul) → (iii) links the Black Sea and the Sea of Marmara.\n(c) Sunda Strait (between Java and Sumatra) → (iv) links the Java Sea with the open ocean (strictly, the Indian Ocean; the list gives 'Pacific').\n(d) Bering Strait → (v) links the Arctic and Pacific Oceans.\n(e) Bab-el-Mandeb → (i) links the Red Sea and the Gulf of Aden.\nSo a-ii, b-iii, c-iv, d-v, e-i.\n\nOptions 2, 3 and 4 are incorrect: they mismatch the straits; only option 1 matches Magellan, Bosporus, Bering and Bab-el-Mandeb correctly."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#80",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [
+    "ent.con.2406"
+   ],
+   "question": "Which of the following local wind is called as 'Climatic Oasis'?",
+   "options": [
+    "Fohn",
+    "Tornado",
+    "Mistral",
+    "Harmattan"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) Fohn\n\nExplanation: The Fohn (Foehn) is a warm, dry wind that descends the leeward (northern) slopes of the Alps. Adiabatic warming raises temperatures sharply, melts snow ('snow eater'), and gives the sheltered Alpine valleys an unusually mild climate that favours vineyards and early crop growth; such Fohn-affected valleys are described as 'climatic oases'.\n\nOptions 2, 3 and 4 are incorrect: a tornado is a violent vortex storm, not a local seasonal wind; the Mistral is a cold, dry wind blowing down the Rhône valley; the Harmattan is a dry, dusty trade wind from the Sahara to West Africa (popularly called 'the Doctor'). (Note: the answer follows the KEA key.)"
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#81",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.3115"
+   ],
+   "question": "Which one of the following are the ex-situ methods of conservation of flora?\n(a) Seed bank\n(b) Botanical garden\n(c) Cryopreservation\n(d) Wildlife sanctuary\n(e) Zoological garden\nChoose the correct answer from the options given below.",
+   "options": [
+    "(a), (b), (c) and (e) are correct",
+    "(a), (b) and (c) are correct",
+    "(a), (b), (d) and (e) are correct",
+    "(a) and (b) are correct"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) (a), (b) and (c) are correct\n\nExplanation: Ex-situ ('off-site') conservation protects species outside their natural habitat. For plants (flora), the methods include seed banks (a), botanical gardens (b) and cryopreservation of seeds, pollen and tissues at −196 °C in liquid nitrogen (c).\n\n(d) Wildlife sanctuaries are in-situ (on-site) conservation.\n\n(e) Zoological gardens are ex-situ conservation of fauna (animals), not flora.\n\nHence (a), (b) and (c) are correct."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#82",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [
+    "ent.con.5207",
+    "ent.con.5801",
+    "ent.con.5802"
+   ],
+   "question": "Match the following.\nList-I\n(a) Restriction enzymes\n(b) Electrophoresis\n(c) Polymerase Chain Reaction (PCR)\n(d) Biolistics\nList-II\n(i) Separation of DNA fragments\n(ii) Gene transfer method\n(iii) Cut DNA at specific sites\n(iv) Amplification of DNA",
+   "options": [
+    "a – i, b – ii, c – iii, d – iv",
+    "a – iv, b – iii, c – ii, d – i",
+    "a – iii, b – ii, c – iv, d – i",
+    "a – iii, b – i, c – iv, d – ii"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) a – iii, b – i, c – iv, d – ii\n\nExplanation: (NCERT Class 12, Biotechnology: Principles and Processes)\n(a) Restriction enzymes ('molecular scissors') → (iii) cut DNA at specific recognition sites.\n(b) Gel electrophoresis → (i) separates DNA fragments by size.\n(c) PCR → (iv) amplifies a specific DNA segment into millions of copies.\n(d) Biolistics (gene gun) → (ii) a gene transfer method that shoots DNA-coated gold/tungsten particles into plant cells.\nSo a-iii, b-i, c-iv, d-ii.\n\nOptions 1, 2 and 3 are incorrect: they mismatch the tools and functions."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#83",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which among the following is an example for 'Endemic diseases'?",
+   "options": [
+    "Malaria",
+    "Simple goitre",
+    "Pneumonia",
+    "Typhoid"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Simple goitre\n\nExplanation: An endemic disease is one that is constantly present in a particular geographical area or population. Simple goitre is the classic textbook example — it is endemic in iodine-deficient regions such as the sub-Himalayan belt ('goitre belt'). Malaria is also endemic in many tropical regions of India.\n\nOptions 3 and 4 are incorrect: pneumonia and typhoid are not typically cited as examples of endemic disease. (Note: the KEA provisional key gave option 2; the revised key dated 13.04.2026 accepts either option 1 or option 2.)"
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#84",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "Which type of mirrors are used to avoid accidents at hairpin curves and black spot?",
+   "options": [
+    "Concave mirrors",
+    "Convex mirrors",
+    "Plane mirrors",
+    "Cylindrical mirrors"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Convex mirrors\n\nExplanation: Convex mirrors always form a virtual, erect and diminished image and provide a much wider field of view. Hence they are installed at hairpin bends, blind turns and accident black spots (and used as rear-view mirrors in vehicles) so that drivers can see approaching traffic.\n\nOptions 1, 3 and 4 are incorrect: concave mirrors magnify/converge (used in torches, shaving mirrors); plane mirrors give a narrow field of view; cylindrical mirrors are not used for this purpose."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#85",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "A cracking sound is produced when a tube light breaks, because",
+   "options": [
+    "tube light is filled with mercury gas",
+    "tube light is filled with explosive gas",
+    "pressure inside the tube light is more than the atmospheric pressure",
+    "pressure inside the tube light is less than the atmospheric pressure"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) pressure inside the tube light is less than the atmospheric pressure\n\nExplanation: A fluorescent tube contains a little mercury vapour and an inert gas (argon) at very low pressure, far below atmospheric pressure. When the glass breaks, outside air rushes in violently to fill the low-pressure space (implosion), producing the cracking/popping sound.\n\nOptions 1, 2 and 3 are incorrect: the gases are not explosive, the tube is not 'filled with mercury gas' at high pressure, and the internal pressure is lower, not higher, than atmospheric pressure."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#86",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "The tips advised by PCRA to save petrol/diesel is/are\n(a) Drive at a constant and moderate speed as far as possible\n(b) Switch on the engine at traffic signals\n(c) Ensure correct tyre pressure\n(d) Ensure regular maintenance of the vehicle",
+   "options": [
+    "(a), (b) and (c)",
+    "(a), (b), (c) and (d)",
+    "(b), (c) and (d)",
+    "(a), (c) and (d)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) (a), (c) and (d)\n\nExplanation: The Petroleum Conservation Research Association (PCRA) advises motorists to drive at a steady, moderate speed (a), maintain correct tyre pressure (c) and service the vehicle regularly (d), among other tips.\n\n(b) is incorrect: PCRA advises switching OFF the engine at traffic signals and during long idling ('Red light on, engine off'), not keeping it on.\n\nHence (a), (c) and (d)."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#87",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Medicine that is not produced from bacteria and fungi is",
+   "options": [
+    "Streptomycin",
+    "Tetracycline",
+    "Erythromycin",
+    "Chloramphenicol"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Chloramphenicol\n\nExplanation: Streptomycin (Streptomyces griseus), tetracycline (Streptomyces aureofaciens) and erythromycin (Saccharopolyspora erythraea) are commercially produced by fermentation using microorganisms. Chloramphenicol, though first isolated from Streptomyces venezuelae, is manufactured commercially by chemical synthesis, since its simple structure made it the first antibiotic to be produced entirely synthetically.\n\nOptions 1, 2 and 3 are incorrect: these antibiotics are still produced from microbes. (Note: the answer follows the KEA key; it rests on chloramphenicol's commercial synthetic production.)"
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#88",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "At ordinary temperature, the surfaces of some metals forms a protective thin layer of their oxides that prevents the metal from further oxidation. The metals that do not form protective layer are\n(i) Aluminium\n(ii) Copper\n(iii) Zinc\n(iv) Iron\n(v) Lead",
+   "options": [
+    "(i) and (ii)",
+    "(ii) and (iv)",
+    "(ii) and (iii)",
+    "(i) and (v)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) (ii) and (iv)\n\nExplanation: According to NCERT Class 10 (Metals and Non-metals), at ordinary temperature the surfaces of metals such as magnesium, aluminium, zinc and lead are covered with a thin protective oxide layer that prevents further oxidation. Iron does not form such a layer—its rust is porous and flaky, so corrosion continues—and copper does not burn but only slowly forms a coating of copper oxide/carbonate on prolonged exposure rather than a passivating film at ordinary temperature.\n\nOptions 1, 3 and 4 are incorrect: aluminium, zinc and lead are the metals that do form protective oxide layers."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#89",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [
+    "ent.con.3002",
+    "ent.con.3005",
+    "ent.con.5818",
+    "ent.con.5315"
+   ],
+   "question": "Breeding crops with higher levels of vitamins and minerals or higher protein and healthier fats are called",
+   "options": [
+    "Biomagnification",
+    "Biofortification",
+    "Bioprospecting",
+    "Bioremidiation"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) Biofortification\n\nExplanation: Biofortification is breeding crops with higher levels of vitamins and minerals, or higher protein and healthier fats, to improve public health (NCERT Class 12). Examples: Atlas 66 wheat (high protein), iron-fortified rice, vitamin-A-rich carrots and spinach.\n\nOptions 1, 3 and 4 are incorrect: biomagnification is the increase of toxic substances at successive trophic levels; bioprospecting is exploring biodiversity for commercially useful products; bioremediation uses organisms to clean up pollutants."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#90",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "The least distance of distinct vision for a young adult with normal vision is about ______",
+   "options": [
+    "25 m",
+    "2.5 cm",
+    "25 cm",
+    "2 cm"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 25 cm\n\nExplanation: The near point of a normal human eye — the least distance at which an object can be seen clearly without strain — is about 25 cm for a young adult (NCERT Class 10, Human Eye). The far point is at infinity.\n\nOptions 1, 2 and 4 are incorrect: 25 m, 2.5 cm and 2 cm are not the near point of a normal eye."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#91",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "In an election of two candidates, the candidate who gets 32% is rejected by a majority of 42525 votes. Find the total number of votes polled.",
+   "options": [
+    "118125",
+    "118000",
+    "118130",
+    "118120"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 118125\n\nExplanation: The winner gets 68% and the loser 32%, so the majority = 68% − 32% = 36% of total votes = 42525.\nTotal = 42525 × 100 / 36 = 118125.\n\nOptions 2, 3 and 4 are incorrect: 36% of these numbers is not 42525."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#92",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "A train is running at a speed of 72 km/hr and takes 12 seconds to pass a certain point. Then what is the length of the train?",
+   "options": [
+    "100 mts",
+    "240 mts",
+    "300 mts",
+    "400 mts"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 240 mts\n\nExplanation: Speed = 72 × 5/18 = 20 m/s. To pass a point, the train covers its own length: length = 20 × 12 = 240 m.\n\nOptions 1, 3 and 4 are incorrect: they do not equal 20 m/s × 12 s."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#93",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "If the given figure is folded to form a cube, then which number will be opposite to the number 17? (Net: top row 1, 3, 7; below 3 a vertical column 11, 13, 17.)",
+   "options": [
+    "1",
+    "3",
+    "13",
+    "11"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) 11\n\nExplanation: In the net, 3, 11, 13 and 17 form a vertical strip of four faces. In such a strip, alternate faces are opposite: 3 is opposite 13, and 11 is opposite 17. The two side faces 1 and 7 (attached to either side of 3) are opposite each other.\nHence 11 is opposite 17.\n\nOptions 1, 2 and 3 are incorrect: 1 is opposite 7, 3 is opposite 13, and 13 is adjacent to 17."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#94",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "2",
+   "entity_candidates": [],
+   "question": "In a coding language, BLOOD is coded as 12. How would you code MAP in the same coding language?",
+   "options": [
+    "10",
+    "15",
+    "30",
+    "12"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (2) 15\n\nExplanation: Sum of letter positions ÷ (number of letters − 1).\nBLOOD: B(2) + L(12) + O(15) + O(15) + D(4) = 48; 48 ÷ (5 − 1) = 12 ✓.\nMAP: M(13) + A(1) + P(16) = 30; 30 ÷ (3 − 1) = 15.\n\nOptions 1, 3 and 4 are incorrect: 30 is only the letter sum; 10 and 12 do not follow the rule."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#95",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "Which of the following diagrams indicates the best relation between questions, chapter and book?",
+   "options": [
+    "Two concentric circles with a separate third circle outside",
+    "Three separate circles",
+    "Two separate small circles inside one large circle",
+    "Three concentric circles (one inside another)"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) Three concentric circles (one inside another)\n\nExplanation: Questions are part of a chapter, and a chapter is part of a book. Thus questions ⊂ chapter ⊂ book, which is represented by three concentric circles, one inside another.\n\nOptions 1, 2 and 3 are incorrect: they show at least one of the three as separate from the others, which does not reflect complete containment."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#96",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "3",
+   "entity_candidates": [],
+   "question": "The average age of three persons P, Q and R is 25 years. S joins the group, the average age becomes 30 years. If another person T, who is 5 years older than S joins the group, then the average age of five persons is ______",
+   "options": [
+    "36",
+    "38",
+    "34",
+    "35"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (3) 34\n\nExplanation: Sum of P, Q, R = 3 × 25 = 75. With S, sum = 4 × 30 = 120, so S = 45. T = 45 + 5 = 50. Sum of five = 120 + 50 = 170. Average = 170 / 5 = 34.\n\nOptions 1, 2 and 4 are incorrect: they do not equal 170/5."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#97",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "The least number which should be added to 2497 so that the sum is exactly divisible by 5, 6, 4 and 3 is",
+   "options": [
+    "23",
+    "24",
+    "25",
+    "26"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 23\n\nExplanation: LCM of 5, 6, 4 and 3 = 60. 2497 ÷ 60 = 41 remainder 37. Next multiple of 60 is 60 × 42 = 2520. Number to be added = 2520 − 2497 = 23.\n\nOptions 2, 3 and 4 are incorrect: 2497 + 24/25/26 is not divisible by 60."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#98",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "The speed of a boat in still water is 10.5 km/hr, while that of current is 3.5 km/hr. If the boat takes 270 minutes in rowing from A to B and coming back to A, then what is the distance between A and B?",
+   "options": [
+    "21",
+    "14",
+    "24",
+    "90"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 21\n\nExplanation: Downstream speed = 10.5 + 3.5 = 14 km/h; upstream speed = 10.5 − 3.5 = 7 km/h. Total time = 270 min = 4.5 h.\nd/14 + d/7 = 4.5 → 3d/14 = 4.5 → d = 21 km.\n\nOptions 2, 3 and 4 are incorrect: they do not satisfy the time equation."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#99",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "4",
+   "entity_candidates": [],
+   "question": "If x * y = x² + y and x # y = y² + x, then find the value of (4 * 2) # 3.",
+   "options": [
+    "15",
+    "18",
+    "24",
+    "27"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (4) 27\n\nExplanation: 4 * 2 = 4² + 2 = 18. Then 18 # 3 = 3² + 18 = 9 + 18 = 27.\n\nOptions 1, 2 and 3 are incorrect: 18 is only the intermediate value; 15 and 24 result from misapplying the operations."
+  },
+  {
+   "key": "kea/R07-S1_NWKRTC-10Apr26__NWKRTC_GroupB_10-04-2026_GK.json#100",
+   "exam": "kea.transport",
+   "passage_id": null,
+   "answer": "1",
+   "entity_candidates": [],
+   "question": "If √(1 + 27/169) = 1 + x/13, then x =",
+   "options": [
+    "1",
+    "27",
+    "13",
+    "29"
+   ],
+   "passage": "",
+   "explanation": "Correct Answer: (1) 1\n\nExplanation: 1 + 27/169 = 196/169. √(196/169) = 14/13 = 1 + 1/13. Hence x = 1.\n\nOptions 2, 3 and 4 are incorrect: they do not satisfy the equation."
+  }
+ ]
+}

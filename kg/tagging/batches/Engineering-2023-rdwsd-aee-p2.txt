@@ -1,0 +1,586 @@
+# batch Engineering-2023-rdwsd-aee-p2 · Engineering/2023_rdwsd_aee_p2.json · exam kpsc.aee_civil · 100 questions
+
+=== Engineering/2023_rdwsd_aee_p2.json#1
+Q: The angle of intersection of a contour and a ridge line is:
+   (a) 30°  (b) 45°  (c) 60°  (d) 90°   Ans: 4
+   Expl: Correct Answer: (4) 90° Explanation: A contour line represents points of equal elevation on a map. A ridge line represents the highest points along a mountain or hill. When a contour line intersects a ridge line, it forms a 'V' shape pointing uphill, and the line of the ridge intersects the contour at right angles. Therefore, the angle of intersect
+
+=== Engineering/2023_rdwsd_aee_p2.json#2
+Q: The whole circle bearing of a line is 150°, the reduced bearing is:
+   (a) S 20° E  (b) S 60° E  (c) S 30° E  (d) S 45° E   Ans: 3
+   Expl: Correct Answer: (3) S 30° E Explanation: The whole circle bearing (WCB) is measured clockwise from North (0° to 360°). A bearing of 150° lies in the South-East (SE) quadrant. The reduced bearing (RB) in the SE quadrant is calculated as 180° - WCB. Therefore, RB = 180° - 150° = 30°. Since it is in the SE quadrant, the direction is S 30° E.
+
+=== Engineering/2023_rdwsd_aee_p2.json#3
+Q: The magnetic bearing of a line is 42° and magnetic declination is 10°20'. The true bearing is:
+   (a) 30° 45'  (b) 52° 20'  (c) 20° 30'  (d) 42° 20'   Ans: 2
+   Expl: Correct Answer: (2) 52° 20' Explanation: True Bearing = Magnetic Bearing + Magnetic Declination. Assuming the declination is towards the East (as is standard in India), TB = 42° + 10°20' = 52°20'. If the declination were towards the West, it would be subtracted. Since the options only allow for an addition (52°20'), we assume Eastern declination.
+
+=== Engineering/2023_rdwsd_aee_p2.json#4
+Q: A sewer is laid from a manhole A to manhole B, 600 m away along a gradient of 1 in 200. If the reduced level of the invert at A is 305.75 m and the height to the boning rod is 3.0 m, the reduced level of the sight rail at B, is:
+   (a) 300.65 m  (b) 305.25 m  (c) 301.75 m  (d) 305.75 m   Ans: 4
+   Expl: Correct Answer: (4) 305.75 m Explanation: 1. Gradient = 1 in 200. Total fall over 600 m = 600 / 200 = 3.0 m. 2. Reduced Level (RL) of invert at B = RL of invert at A - Fall = 305.75 - 3.0 = 302.75 m. 3. The boning rod height is 3.0 m. The sight rail is placed on top of the boning rod. 4. RL of sight rail at B = RL of invert at B + Height of boning 
+
+=== Engineering/2023_rdwsd_aee_p2.json#5
+Q: For a design speed of 80 kmph, the normal radius (m) for 4% super elevation is:
+   (a) 300 m  (b) 400 m  (c) 500 m  (d) 600 m   Ans: 2
+   Expl: Correct Answer: (2) 400 m Explanation: For a design speed of 80 kmph, the normal radius for 4% superelevation is typically calculated using empirical formulas specified in Indian Roads Congress (IRC) guidelines. Based on standard design tables and empirical formulas (such as e = V² / (225R) for plain terrain), the corresponding normal radius is app
+
+=== Engineering/2023_rdwsd_aee_p2.json#6
+Q: The value of obliquity of the ecliptic is:
+   (a) 23° 27'  (b) 28° 35'  (c) 30° 00'  (d) 32° 34'   Ans: 1
+   Expl: Correct Answer: (1) 23° 27' Explanation: The obliquity of the ecliptic is the angle between the plane of Earth's equator and the plane of its orbit around the Sun (the ecliptic). This astronomical constant is approximately 23° 27' (or 23.5 degrees). This tilt is responsible for the Earth's seasons.
+
+=== Engineering/2023_rdwsd_aee_p2.json#7
+Q: The scale of a vertical photograph of focal length 1.0 m taken from a height of 400 m above MSL at a point of reduced level 100 m is:
+   (a) 1 : 100  (b) 1 : 200  (c) 1 : 50  (d) 1 : 300   Ans: 4
+   Expl: Correct Answer: (4) 1 : 300 Explanation: The scale of a vertical photograph is given by the formula: Scale = f / (H - h), where f is the focal length, H is the flying height above mean sea level (MSL), and h is the reduced level of the terrain. Here, f = 1.0 m, H = 400 m, h = 100 m. Scale = 1.0 / (400 - 100) = 1.0 / 300 = 1:300.
+
+=== Engineering/2023_rdwsd_aee_p2.json#8
+Q: The maximum deflection of a simply supported beam of length 2.0 m with a central load W = 300 N will be:
+   (a) 40 / EI  (b) 50 / EI  (c) 60 / EI  (d) 80 / EI   Ans: 2
+   Expl: Correct Answer: (2) 50 / EI Explanation: The maximum deflection (δ) of a simply supported beam with a central point load is given by the formula: δ = WL³ / 48EI. Given W = 300 N and L = 2.0 m. δ = 300 × (2.0)³ / (48 × EI) = 300 × 8 / 48EI = 2400 / 48EI = 50 / EI.
+
+=== Engineering/2023_rdwsd_aee_p2.json#9
+Q: A short column with external diameter D and internal diameter d, loaded by weight W on its cross-section will have a maximum eccentricity as:
+   (a) (D² - d²) / 8d  (b) (D² + d²) / 8D  (c) (D² - d²) / 6D  (d) (D + 2d) / 6D   Ans: 2
+   Expl: Correct Answer: (2) (D² + d²) / 8D Explanation: For a hollow circular section column (external diameter D, internal diameter d), the maximum eccentricity to avoid tensile stress (no-tension condition) is given by the ratio of the section modulus (Z) to the area (A). The limiting eccentricity is e = Z / A = [(π/32)(D⁴ - d⁴)/D] / [(π/4)(D² - d²)] = (
+
+=== Engineering/2023_rdwsd_aee_p2.json#10
+Q: The reaction at support A of the beam as shown in figure is:
+   (a) 1 T  (b) 10 T  (c) 4 T  (d) 6 T   Ans: 3
+   Expl: Correct Answer: (3) 4 T Explanation: The beam is continuous over supports A, C, and B with a uniformly distributed load (UDL) of 1 t/m. The total length is 10 m (5m + 5m). The total load is 1 t/m × 10 m = 10 T. For a two-span continuous beam with equal spans and UDL, the reaction at the central support (C) is 1.25 times the load of one span, and th
+
+=== Engineering/2023_rdwsd_aee_p2.json#11
+Q: If shear stress at a section of an I-joist with web depth 0.10 m and moment of inertia I about its neutral axis, the difference between the maximum and mean shear stress in the web is:
+   (a) 1/10 I  (b) 1/20 I  (c) 1/30 I  (d) 1/40 I   Ans: 3
+   Expl: Correct Answer: (3) 1/30 I Explanation: In an I-section, the shear stress distribution in the web is parabolic. The maximum shear stress occurs at the neutral axis, and the minimum (or mean) shear stress is distributed over the web area. The difference between the maximum and mean shear stress in the web is typically given by a standard formula der
+
+=== Engineering/2023_rdwsd_aee_p2.json#12
+Q: Match the following List I with List II:
+List I (Euler's formula) | List II (Conditions of long columns)
+A. P = π²EI / l² | I. One end fixed
+B. P = π²EI / 4l² | II. Both ends fixed
+C. P = 4π²EI / l² | III. Both ends hinged
+D. P = 2π²EI / l² | IV. One end hinged
+Select the correct answer using the codes given below:
+A B C D
+   (a) I IV III II  (b) III II IV I  (c) III I II IV  (d) IV III I II   Ans: 3
+   Expl: Correct Answer: (3) III I II IV Explanation: - A: P = π²EI / l² corresponds to III (Both ends hinged). - B: P = π²EI / 4l² corresponds to I (One end fixed, other free). - C: P = 4π²EI / l² corresponds to II (Both ends fixed). - D: P = 2π²EI / l² corresponds to IV (One end hinged, other fixed). Therefore, the correct matching is A-III, B-I, C-II, D-
+
+=== Engineering/2023_rdwsd_aee_p2.json#13
+Q: Network of activities are shown in Figure 1 and Figure 2. Network shown in:
+   (a) Figure 1 is economical  (b) Figure 2 is economical  (c) Figure 2 is economical because it saves 9 units of time  (d) Figure 1 is economical because it depicts continuity of activities   Ans: 3
+   Expl: Correct Answer: (3) Figure 2 is economical because it saves 9 units of time Explanation: Figure 1 shows a sequential network where the total project duration is the sum of all activity durations (5+4+6+3+5 = 23 units). Figure 2 shows a parallel network where activities B and D are performed simultaneously, reducing the critical path duration to 14 
+
+=== Engineering/2023_rdwsd_aee_p2.json#14
+Q: Following figure indicates:
+   (a) A merge  (b) An event  (c) A burst  (d) An activity   Ans: 3
+   Expl: Correct Answer: (3) A burst Explanation: In network analysis, a 'burst' event is a node from which more than one activity originates (one input, multiple outputs). The given figure shows a single incoming activity (A) and three outgoing activities (B, C, D) from the same node, which represents a burst event.
+
+=== Engineering/2023_rdwsd_aee_p2.json#15
+Q: The following distribution system is called:
+   (a) Dead End System  (b) Grid Iron System  (c) Ring System  (d) Radial System   Ans: 2
+   Expl: Correct Answer: (2) Grid Iron System Explanation: The diagram shows a network of pipes laid in a grid pattern with cross-connections and valves, allowing water to flow in multiple directions. This is known as a Grid Iron System (or interlaced system). It is highly efficient for firefighting and avoids stagnation of water.
+
+=== Engineering/2023_rdwsd_aee_p2.json#16
+Q: Which of the following would contain water with maximum amount of turbidity?
+   (a) Ponds  (b) Rivers  (c) Lakes  (d) Overhead tanks   Ans: 2
+   Expl: Correct Answer: (2) Rivers Explanation: Turbidity is caused by suspended particles like silt, clay, and organic matter. Rivers have flowing water that continuously erodes and carries soil and sediments, resulting in the highest turbidity compared to stagnant water bodies like ponds and lakes, or treated water in overhead tanks.
+
+=== Engineering/2023_rdwsd_aee_p2.json#17
+Q: In case of water supply, pick up the correct statement:
+A. Pipes are classified according to their size and quality.
+B. Cutting through walls and floors are included with the items.
+C. Pipes laid in trenches and pipes fixed to walls are measured separately.
+D. In laying pipes the method of joining and fixing is specifically specified.
+   (a) A only  (b) B only  (c) C only  (d) A, B, C and D   Ans: 4
+   Expl: Correct Answer: (4) A, B, C and D Explanation: All the given statements are correct regarding water supply engineering practices: - A: Pipes are indeed classified based on size (diameter) and quality (material). - B: Cutting through walls and floors is a necessary part of the installation and is included in the item specifications. - C: Pipes laid 
+
+=== Engineering/2023_rdwsd_aee_p2.json#18
+Q: The correct graphical representation of BOD and time is given by:
+   (a) Graph 1 (Increasing curve)  (b) Graph 2 (First-order curve plateauing)  (c) Graph 3 (Decreasing curve)  (d) Graph 4 (U-shaped curve)   Ans: 2
+   Expl: Correct Answer: (2) Graph 2 Explanation: The Biochemical Oxygen Demand (BOD) is the amount of dissolved oxygen needed by aerobic biological organisms to break down organic material in a water sample. The BOD exertion curve follows first-order kinetics. Initially, the rate of oxygen consumption is high, and as the organic matter is consumed, the rat
+   Ent?: ent.con.3206 Biochemical Oxygen Demand
+
+=== Engineering/2023_rdwsd_aee_p2.json#19
+Q: The settling tank of surface overflow ratio of 4.5 x 10⁻⁴ m³/m²/s is used for design discharge of 3.0 m³/s. What is the surface area (m²) of the settling tank?
+   (a) 5000 m²  (b) 6000 m²  (c) 7000 m²  (d) 8000 m²   Ans: 3
+   Expl: Correct Answer: (3) 7000 m² Explanation: The surface overflow rate (SOR) is defined as the design discharge divided by the surface area of the settling tank. Formula: SOR = Q / A Given: SOR = 4.5 × 10⁻⁴ m³/m²/s, Q = 3.0 m³/s. A = Q / SOR = 3.0 / (4.5 × 10⁻⁴) = 6666.67 m². The calculated area is approximately 6666.67 m². The closest option is 7000 m
+
+=== Engineering/2023_rdwsd_aee_p2.json#20
+Q: Septic conditions are responsible for:
+   (a) increasing the discharge in concrete sewers  (b) causing erosion in concrete sewers  (c) choking the sewers  (d) None of the above   Ans: 3
+   Expl: Correct Answer: (3) choking the sewers Explanation: Septic conditions in sewers occur when the flow velocity is too low to transport solids, leading to anaerobic decomposition. This produces gases like hydrogen sulphide (H₂S), which can cause corrosion, and also leads to the deposition of sludge and grease, ultimately resulting in the choking or cl
+
+=== Engineering/2023_rdwsd_aee_p2.json#21
+Q: Plume is:
+   (a) Path taken by continuous discharge of gaseous effluent emitted from a chimney  (b) Movement of silt water in rivers and canals  (c) Process to check smoke from chimney  (d) Movement of sand by air in deserts   Ans: 1
+   Expl: Correct Answer: (1) Path taken by continuous discharge of gaseous effluent emitted from a chimney Explanation: A plume refers to the visible or measurable stream of pollutants (gaseous effluent, smoke, etc.) emitted from a source like a chimney or smokestack, and the path it takes as it disperses into the atmosphere. The shape and trajectory of the
+
+=== Engineering/2023_rdwsd_aee_p2.json#22
+Q: The most efficient cross-section of sewers in a separate sewerage system is:
+   (a) parabolic  (b) circular  (c) rectangular  (d) new egged   Ans: 2
+   Expl: Correct Answer: (2) circular Explanation: A circular cross-section is the most hydraulically efficient shape for gravity sewers because it provides the maximum area for a given perimeter, minimizing friction and allowing for the highest flow velocity. It also possesses structural strength and is easy to construct. While egg-shaped sewers are someti
+
+=== Engineering/2023_rdwsd_aee_p2.json#23
+Q: Consider the following statements regarding the working of coagulation sedimentation plant:
+A. Mixing the chemical coagulant
+B. Agitating the mixture of chemical coagulant and raw water
+C. Coagulation of floc in flocculation
+D. Allowing the flocculated water to enter into sedimentation tank
+The correct sequence of operations is:
+   (a) D, B, C, A  (b) A, B, D, C  (c) A, B, C, D  (d) C, B, D, A   Ans: 3
+   Expl: Correct Answer: (3) A, B, C, D Explanation: The correct sequence of operations in a coagulation-sedimentation plant is: 1. A: Mixing the chemical coagulant (e.g., alum) into the water. 2. B: Agitating the mixture (rapid mixing) to disperse the coagulant uniformly. 3. C: Flocculation (slow mixing) to allow the particles to collide and form larger fl
+
+=== Engineering/2023_rdwsd_aee_p2.json#24
+Q: The maximum permissible hardness for public supplies is:
+   (a) 95 mg/L  (b) 105 mg/L  (c) 115 mg/L  (d) 125 mg/L   Ans: 4
+   Expl: Correct Answer: (4) 125 mg/L Explanation: As per standard public health engineering guidelines (often referenced from older Indian standards or WHO guidelines for specific contexts), the maximum permissible hardness for public water supplies is generally taken as 125 mg/L (expressed as CaCO₃). While higher hardness is not necessarily a health hazar
+   Ent?: ent.ins.7407 World Health Organization
+
+=== Engineering/2023_rdwsd_aee_p2.json#25
+Q: A simply supported beam 'AB' is loaded as shown in the figure. Find the reaction at support 'B'.
+   (a) 79.50 kN  (b) 69.50 kN  (c) 80.40 kN  (d) 89.49 kN   Ans: 1
+   Expl: Correct Answer: (1) 79.50 kN Explanation: The beam AB is simply supported at A and B. The loading is as follows: - A point load of 20 kN at 2 m from A. - A clockwise moment of 20 kNm at 3 m from A. - A uniformly distributed load (UDL) of 30 kN/m over the entire span (which extends 3 m to the right of the point where the moment is applied). Wait, th
+
+=== Engineering/2023_rdwsd_aee_p2.json#26
+Q: In a beam subjected to loading at the point of contraflexure:
+   (a) Shear force is zero  (b) Bending moment is zero  (c) Shear force is maximum  (d) Bending moment is maximum   Ans: 2
+   Expl: Correct Answer: (2) Bending moment is zero Explanation: The point of contraflexure (or inflection point) is the location on a beam where the bending moment changes sign (from positive to negative or vice versa). At this exact point, the bending moment is zero. It is a critical point in structural analysis for determining the stability and reinforce
+
+=== Engineering/2023_rdwsd_aee_p2.json#27
+Q: For a beam subjected to couple at its centre 'C':
+   (a) B.M. changes at 'C'  (b) S.F. is unaltered at 'C'  (c) Both (1) and (2) hold  (d) None of the above   Ans: 3
+   Expl: Correct Answer: (3) Both (1) and (2) hold Explanation: When a concentrated couple (moment) is applied at a point on a beam, the bending moment diagram experiences a sudden jump or change in value at that point. However, since the couple does not add any vertical force, the shear force diagram remains unchanged (unaltered) at that point. Therefore, 
+
+=== Engineering/2023_rdwsd_aee_p2.json#28
+Q: For a beam subjected to uniformly distributed load for the whole span, the shape of Bending Moment Diagram will be:
+   (a) Hyperbola  (b) Triangular  (c) Parabola  (d) Uniformly varying   Ans: 3
+   Expl: Correct Answer: (3) Parabola Explanation: For a simply supported beam subjected to a uniformly distributed load (UDL) over its entire span, the bending moment at any distance x from the support is given by M = (wLx/2) - (wx²/2). This is a quadratic equation, which represents a parabolic curve. Therefore, the shape of the Bending Moment Diagram (BMD
+   Ent?: ent.con.5509 Ballistic Missile Defence
+
+=== Engineering/2023_rdwsd_aee_p2.json#29
+Q: Functions of Management are:
+   (a) Administrative, financial and Technical control and co-ordination  (b) Planning, recruitment, training, procurement  (c) Both (1) and (2)  (d) Contingency planning and scheduling   Ans: 3
+   Expl: Correct Answer: (3) Both (1) and (2) Explanation: The functions of management broadly encompass various activities required to run an organization efficiently. These include administrative, financial, and technical control and coordination (Option 1) as well as human resource and material management functions like planning, recruitment, training, a
+
+=== Engineering/2023_rdwsd_aee_p2.json#30
+Q: Basic types of inventory control systems are:
+   (a) Perpetual and visual inventory system  (b) Periodic and partial control system  (c) Both (1) and (2)  (d) CPM Network control system   Ans: 1
+   Expl: Correct Answer: (1) Perpetual and visual inventory system Explanation: The two basic types of inventory control systems are the Perpetual Inventory System (which continuously tracks inventory levels through records) and the Visual Inventory System (which relies on physical observation of stock levels, such as the two-bin system). Option 2 is incorr
+
+=== Engineering/2023_rdwsd_aee_p2.json#31
+Q: Types of Project Plans are:
+   (a) Pre-tender planning - Contact planning - Strategic planning  (b) Pre planning - Detailed planning - Monitoring planning  (c) Standard planning - Single use planning - Strategic planning  (d) Primary planning - Secondary planning - Control planning   Ans: 1
+   Expl: Correct Answer: (1) Pre-tender planning - Contact planning - Strategic planning Explanation: Project plans in construction management are typically categorized based on their stage and purpose. The standard classifications include Pre-tender planning (during bidding), Contract planning (during execution), and Strategic planning (long-term organizat
+
+=== Engineering/2023_rdwsd_aee_p2.json#32
+Q: The use(s) of construction scheduling is/are:
+   (a) Systematic implementation of project  (b) Checking of actual progress of the work  (c) To get quantity of work involved, labour, material and equipotent  (d) All of the above   Ans: 4
+   Expl: Correct Answer: (4) All of the above Explanation: Construction scheduling is a vital tool in project management. Its primary uses include: - Systematic implementation of the project by sequencing activities. - Checking the actual progress of work against the planned schedule to identify delays. - Estimating the quantity of work involved, and the re
+
+=== Engineering/2023_rdwsd_aee_p2.json#33
+Q: The cast iron water mains:
+   (a) are very durable  (b) can resist very high pressure  (c) are liable to corrosion  (d) are unaffected in their discharging capacities over time   Ans: 1
+   Expl: Correct Answer: (1) are very durable Explanation: Cast iron (CI) pipes are known for their high durability and long service life, often exceeding 100 years. While they can resist high pressure and are liable to corrosion (which can affect discharge capacity over time), their primary characteristic and advantage in water supply engineering is their 
+
+=== Engineering/2023_rdwsd_aee_p2.json#34
+Q: The appropriate diameter of a water main for supplying 9 MLD of water with a velocity of 1.5 m/s is:
+   (a) 0.3 m  (b) 0.9 m  (c) 1.0 m  (d) 0.6 m   Ans: 1
+   Expl: Correct Answer: (1) 0.3 m Explanation: 1. Convert discharge from MLD to m³/s: Q = 9 MLD = 9 × 10⁶ liters/day = 9 × 10⁶ / (1000 × 86400) m³/s = 0.10416 m³/s. 2. Use the continuity equation: Q = A × V, where A = πD²/4. 3. A = Q / V = 0.10416 / 1.5 = 0.06944 m². 4. Diameter D = √(4A / π) = √(4 × 0.06944 / π) = √(0.0884) ≈ 0.297 m. The calculated diame
+
+=== Engineering/2023_rdwsd_aee_p2.json#35
+Q: In a water treatment plant, dissolved iron and manganese can be removed from water by:
+   (a) Aeration and coagulation  (b) Aeration and sedimentation  (c) Aeration and flocculation  (d) Aeration and filtration   Ans: 4
+   Expl: Correct Answer: (4) Aeration and filtration Explanation: Dissolved iron and manganese in water are typically in their soluble ferrous (Fe²⁺) and manganous (Mn²⁺) forms. The standard treatment method involves aeration, which oxidizes these soluble forms into insoluble ferric (Fe³⁺) and manganic (Mn⁴⁺) oxides/hydroxides. These precipitates are then r
+
+=== Engineering/2023_rdwsd_aee_p2.json#36
+Q: The various treatment processes in a treatment plant are given below:
+A. Filtration
+B. Chlorination
+C. Sedimentation
+D. Coagulation
+E. Flocculation
+The correct sequence of this processes is:
+   (a) A, B, E, C, D  (b) A, B, C, D, E  (c) B, C, A, E, D  (d) D, E, C, A, B   Ans: 4
+   Expl: Correct Answer: (4) D, E, C, A, B Explanation: The correct sequence of operations in a typical water treatment plant is: 1. D: Coagulation - Adding chemicals to neutralize charges. 2. E: Flocculation - Gentle mixing to form larger flocs. 3. C: Sedimentation - Settling of flocs. 4. A: Filtration - Removing remaining suspended particles. 5. B: Chlori
+
+=== Engineering/2023_rdwsd_aee_p2.json#37
+Q: Pressure relief valve installed along water mains may be provided for relieving:
+   (a) Water hammer pressure  (b) Air pressure  (c) Ice pressure  (d) None of the above   Ans: 1
+   Expl: Correct Answer: (1) Water hammer pressure Explanation: Water hammer is a pressure surge or wave caused when a fluid in motion is forced to stop or change direction suddenly. This can cause extreme pressure spikes that can damage pipes. Pressure relief valves are installed along water mains to release this excess pressure and protect the pipeline fr
+
+=== Engineering/2023_rdwsd_aee_p2.json#38
+Q: Low lift pumps are generally required to feed the water into:
+   (a) The distribution system  (b) The treatment plant  (c) Both of the above  (d) Neither of the above   Ans: 2
+   Expl: Correct Answer: (2) The treatment plant Explanation: In a water supply system, low lift pumps are used to lift raw water from the source (like a river or reservoir) and feed it into the treatment plant. After treatment, high lift pumps are used to pump the treated water into the distribution system to overcome the required head and friction losses.
+
+=== Engineering/2023_rdwsd_aee_p2.json#39
+Q: Safe water is the one which does not contain:
+   (a) Any colour  (b) Any taste  (c) Turbidity  (d) Pathogenic bacteria   Ans: 4
+   Expl: Correct Answer: (4) Pathogenic bacteria Explanation: The primary criterion for 'safe' drinking water is that it must be free from pathogenic (disease-causing) bacteria, viruses, and other microorganisms. While color, taste, and turbidity are aesthetic parameters that affect acceptability, the presence of pathogenic bacteria poses an immediate and s
+
+=== Engineering/2023_rdwsd_aee_p2.json#40
+Q: pH value of water indicates its:
+   (a) Alkalinity  (b) Acidity  (c) Both (1) and (2) above  (d) None of the above   Ans: 3
+   Expl: Correct Answer: (3) Both (1) and (2) above Explanation: The pH value of water is a measure of its hydrogen ion concentration. A pH of 7 is neutral. A pH below 7 indicates acidity, and a pH above 7 indicates alkalinity. Therefore, the pH value indicates both the acidic and alkaline nature of water.
+
+=== Engineering/2023_rdwsd_aee_p2.json#41
+Q: The suitable method of disinfection of swimming pool water is:
+   (a) Chlorination  (b) Ultra-violet rays treatment  (c) Lime treatment  (d) Use of potassium permanganate   Ans: 1
+   Expl: Correct Answer: (1) Chlorination Explanation: Chlorination is the most widely used and suitable method for disinfecting swimming pool water. It provides a residual disinfecting effect, meaning it continues to kill bacteria and other pathogens introduced into the pool by swimmers even after the initial treatment, ensuring continuous protection.
+
+=== Engineering/2023_rdwsd_aee_p2.json#42
+Q: If only ammonia was present in water, the only change in the below diagram would have been that the curve would:
+   (a) become parallel to x-axis after D  (b) be passing through the origin  (c) be a straight line  (d) become parallel to x-axis   Ans: 2
+   Expl: Correct Answer: (2) be passing through the origin Explanation: The given diagram shows a typical breakpoint chlorination curve. The initial curve (A to B) represents the chlorine demand exerted by reducing agents, metals, and ammonia. If only ammonia were present and no other immediate chlorine demand existed, the curve would start at the origin (0
+
+=== Engineering/2023_rdwsd_aee_p2.json#43
+Q: Rapid gravity filters remove bacteria to as much as:
+   (a) 90 - 95%  (b) 80 - 90%  (c) 98 - 99%  (d) None of the above   Ans: 3
+   Expl: Correct Answer: (3) 98 - 99% Explanation: Rapid gravity filters are highly efficient in removing bacteria from water. Through a combination of mechanical straining, adsorption, and biological activity in the filter media, they can remove approximately 98 to 99% of the bacteria present in the influent water. However, they do not remove 100% of bacte
+
+=== Engineering/2023_rdwsd_aee_p2.json#44
+Q: The velocity of flow through a ground soil sample can be measured by:
+   (a) Dupuit's formula  (b) Varcy's formula  (c) Manning's formula  (d) None of these   Ans: 2
+   Expl: Correct Answer: (2) Varcy's formula Explanation: The velocity of flow through a ground soil sample (groundwater flow) is governed by Darcy's Law. The formula is V = K × i, where V is the velocity, K is the coefficient of permeability, and i is the hydraulic gradient. In the question, 'Varcy's formula' is a typographical error for 'Darcy's formula',
+
+=== Engineering/2023_rdwsd_aee_p2.json#45
+Q: Which of the following treatment methods are necessary for removing suspended solids from water?
+A. Coagulation
+B. Flocculation
+C. Sedimentation
+D. Disinfection
+Select the correct answer using the codes given below:
+   (a) A and D only  (b) A and C only  (c) A, C and D  (d) A, B and C   Ans: 4
+   Expl: Correct Answer: (4) A, B and C Explanation: To remove suspended solids from water, the necessary treatment steps are: 1. A: Coagulation - Adding chemicals to neutralize the negative charges on suspended particles. 2. B: Flocculation - Gentle stirring to allow the neutralized particles to clump together into larger flocs. 3. C: Sedimentation - Allow
+
+=== Engineering/2023_rdwsd_aee_p2.json#46
+Q: A bar of 30 mm diameter is subjected to a pull of 60 kN. The measured extension on gauge length of 200 mm is 0.1 mm and the change in diameter is 0.004 mm. Calculate the Bulk modulus.
+   (a) 1.209 x 10⁵ MPa  (b) 2.209 x 10⁵ MPa  (c) 3.259 x 10⁵ MPa  (d) 5.447 x 10⁵ MPa   Ans: 1
+   Expl: Correct Answer: (1) 1.209 x 10⁵ MPa Explanation: 1. Calculate Longitudinal Strain (ε_l): ε_l = ΔL / L = 0.1 / 200 = 5 × 10⁻⁴. 2. Calculate Lateral Strain (ε_d): ε_d = Δd / d = 0.004 / 30 = 1.333 × 10⁻⁴. 3. Calculate Poisson's Ratio (μ): μ = -ε_d / ε_l = -1.333 × 10⁻⁴ / 5 × 10⁻⁴ = -0.2667 (magnitude 0.2667). 4. Calculate Young's Modulus (E): Stress 
+
+=== Engineering/2023_rdwsd_aee_p2.json#47
+Q: Find the diameter of a circular bar which is subjected to an axial pull of 160 kN, if the maximum allowable shear stress on any section is 65 N/mm².
+   (a) 10.42 mm  (b) 39.58 mm  (c) 15.23 mm  (d) 20.52 mm   Ans: 2
+   Expl: Correct Answer: (2) 39.58 mm Explanation: 1. The maximum shear stress (τ_max) on any section of a circular bar under axial load is half of the normal stress (σ). Therefore, τ_max = σ / 2. 2. Given τ_max = 65 N/mm², so σ = 2 × 65 = 130 N/mm². 3. Using the stress formula: σ = P / A, where A = πd²/4. 4. 130 = 160,000 / (πd²/4). 5. d² = (160,000 × 4) /
+
+=== Engineering/2023_rdwsd_aee_p2.json#48
+Q: At a point within a body subjected to two mutually perpendicular directions, the stresses are 80 N/mm² (tensile) and 40 N/mm² (tensile). Each of the above stresses is accompanied by a shear stress of 60 N/mm². Determine the resultant stress on an oblique plane inclined at an angle of 45° with the axis of minor tensile stress.
+   (a) 500.344 N/mm²  (b) 400.125 N/mm²  (c) 200.555 N/mm²  (d) 121.655 N/mm²   Ans: 4
+   Expl: Correct Answer: (4) 121.655 N/mm² Explanation: 1. Major tensile stress (σ₁) = 80 N/mm², Minor tensile stress (σ₂) = 40 N/mm², Shear stress (τ) = 60 N/mm². The angle θ = 45° with the axis of minor tensile stress. 2. Normal stress on the oblique plane (σ_n) = (σ₁ + σ₂)/2 + (σ₁ - σ₂)/2 × cos(2θ) + τ × sin(2θ). 3. Since θ = 45°, 2θ = 90°. cos(90°) = 0,
+
+=== Engineering/2023_rdwsd_aee_p2.json#49
+Q: A cantilever of length 6 m carries two point loads of 2 kN and 3 kN at a distance of 1 m and 6 m from the fixed end respectively. In addition to this, the beam also carries a UDL of 1 kN/m over a length of 2 m at a distance of 3 m from the fixed end. Find the bending moment at the fixed end.
+   (a) 28 kNm  (b) 50 kNm  (c) 10 kNm  (d) 45 kNm   Ans: 1
+   Expl: Correct Answer: (1) 28 kNm Explanation: The bending moment at the fixed end of a cantilever is the sum of the moments caused by all the loads about the fixed end. 1. Moment due to 2 kN load at 1 m: M₁ = 2 × 1 = 2 kNm. 2. Moment due to 3 kN load at 6 m: M₂ = 3 × 6 = 18 kNm. 3. Moment due to UDL of 1 kN/m over 2 m starting at 3 m from fixed end: Tota
+
+=== Engineering/2023_rdwsd_aee_p2.json#50
+Q: A beam 10 m long is simply supported at each end, has a uniformly distributed load of 1000 N/m extending from the left end up to the centre of the beam. There is also an anti-clockwise couple of 15 kNm at 2.5 m from the right end support. Find the bending moment at the centre of the beam.
+   (a) 15000 Nm  (b) 13750 Nm  (c) 12000 Nm  (d) 11450 Nm   Ans: 2
+   Expl: Correct Answer: (2) 13750 Nm Explanation: 1. The beam has a UDL of 1000 N/m from left end (A) to the centre (C, at 5m). Total UDL = 1000 × 5 = 5000 N acting at 2.5m from A. 2. An anti-clockwise couple of 15 kNm = 15000 Nm is applied at 2.5m from the right support (B), which is at 7.5m from A. 3. Calculate reactions. Let R_A and R_B be the reactions
+
+=== Engineering/2023_rdwsd_aee_p2.json#51
+Q: Match the following List I with List II:
+List I (Parameter) | List II (Analysis)
+A. Energy content | I. Bomb calorimetry
+B. Proximity analysis | II. Moisture content, ash content, fixed carbon
+C. Ultimate analysis | III. C, H, O, N, S
+D. Fixed carbon | IV. Moisture content retained
+Select the correct answer using the codes given below:
+A B C D
+   (a) IV I V III  (b) V III I IV  (c) I II III IV  (d) IV III V I   Ans: 3
+   Expl: Correct Answer: (3) I II III IV Explanation: - A. Energy content is determined by I. Bomb calorimetry. - B. Proximity analysis determines II. Moisture content, ash content, and fixed carbon. - C. Ultimate analysis determines III. C, H, O, N, S (elemental composition). - D. Fixed carbon is related to IV. Moisture content retained (though this is a l
+
+=== Engineering/2023_rdwsd_aee_p2.json#52
+Q: Which among the following unit operations are considered for the analysis of solid waste collection systems?
+   (a) Pick up, haul, at site, off route  (b) At site, economic, hydrogeological, distance to airport  (c) Groundwater table level, haul, pick up  (d) At site, moisture analysis, density   Ans: 1
+   Expl: Correct Answer: (1) Pick up, haul, at site, off route Explanation: The analysis of solid waste collection systems involves specific unit operations. These include 'pick up' (collecting the waste), 'haul' (transporting the waste), 'at site' (activities at the disposal site), and 'off route' (activities not on the main collection route, such as trans
+
+=== Engineering/2023_rdwsd_aee_p2.json#53
+Q: Engineering facility for the disposal of solid waste is:
+   (a) Secured landfill  (b) Sanitary landfill  (c) Cell method  (d) Moderate slope embankment   Ans: 2
+   Expl: Correct Answer: (2) Sanitary landfill Explanation: A sanitary landfill is a properly engineered facility designed for the safe disposal of solid waste. It involves the controlled placement of waste, compaction, and covering with soil to minimize environmental and health hazards. While secure landfills exist for hazardous waste, sanitary landfill is
+
+=== Engineering/2023_rdwsd_aee_p2.json#54
+Q: Incineration of solid waste is the best option only if:
+   (a) Calorific value > 1500 kcal/kg, Total inert < 25%  (b) Temperature of solid-waste < 28°C, moisture < 45%  (c) Calorific value > 1500 kcal/kg, Total inert < 35%, moisture < 45%  (d) Calorific value > 1300 kcal/kg, Total inert < 35%, moisture < 55%   Ans: 3
+   Expl: Correct Answer: (3) Calorific value > 1500 kcal/kg, Total inert < 35%, moisture < 45% Explanation: Incineration is a waste treatment process that involves the combustion of organic substances. For incineration to be self-sustaining and effective without auxiliary fuel, the waste must have a sufficient calorific value (typically > 1500 kcal/kg), low
+
+=== Engineering/2023_rdwsd_aee_p2.json#55
+Q: Which of the following is more suitable for composting: Final compost
+   (a) Stable and free of pathogens  (b) Contains metals  (c) Contains seeds and metals, high moisture content  (d) Completely dry and colourless   Ans: 1
+   Expl: Correct Answer: (1) Stable and free of pathogens Explanation: The final compost product should be stable (meaning the organic matter has fully decomposed and will not further decompose rapidly) and free of pathogens to be safe for use as a soil conditioner. The presence of metals, seeds, or high moisture content are undesirable characteristics.
+
+=== Engineering/2023_rdwsd_aee_p2.json#56
+Q: Pick any two characteristics of Hazardous waste:
+   (a) Corrositivity and ignitability  (b) Ash content, fixed carbon  (c) Toxicity, acidity  (d) Reactivity, density   Ans: 1
+   Expl: Correct Answer: (1) Corrositivity and ignitability Explanation: Hazardous waste is characterized by specific properties that make it dangerous to human health or the environment. The four primary characteristics of hazardous waste are ignitability, corrosivity, reactivity, and toxicity. Option 1 lists corrosivity and ignitability, which are two sta
+
+=== Engineering/2023_rdwsd_aee_p2.json#57
+Q: The landfill gas emissions model, LandGEM Model, is developed by:
+   (a) Bureau of Indian Standards  (b) Central Pollution Control Board  (c) Environmental Protection Agency  (d) None of the above   Ans: 3
+   Expl: Correct Answer: (3) Environmental Protection Agency Explanation: The Landfill Gas Emissions Model (LandGEM) is a software tool developed by the United States Environmental Protection Agency (EPA) to estimate the emission rates of landfill gas (methane, carbon dioxide, and other pollutants) from municipal solid waste landfills.
+   Ent?: ent.ins.3101 Central Pollution Control Board
+
+=== Engineering/2023_rdwsd_aee_p2.json#58
+Q: Stabilization of sludge is beneficial for:
+   (a) inhibiting microbial growth  (b) increasing moisture content  (c) increasing density of sludge  (d) enhancing aeration rate   Ans: 1
+   Expl: Correct Answer: (1) inhibiting microbial growth Explanation: Sludge stabilization is a process used to reduce the volatile solids content and pathogen levels in sewage sludge. By inhibiting microbial growth and decomposition, it prevents further odor production and makes the sludge safe for disposal or reuse. It also reduces the total mass of the s
+
+=== Engineering/2023_rdwsd_aee_p2.json#59
+Q: Sludge conditioning is required for which of the following reasons?
+   (a) To improve field capacity of sludge  (b) To improve dewatering characteristics  (c) To increase moisture content  (d) To alter physical characteristics of sludge   Ans: 2
+   Expl: Correct Answer: (2) To improve dewatering characteristics Explanation: Sludge conditioning involves the addition of chemicals (like lime, alum, or polymers) or physical processes (like heating) to the sludge before dewatering. The primary purpose is to improve its dewatering characteristics by neutralizing charges, coagulating particles, and releas
+
+=== Engineering/2023_rdwsd_aee_p2.json#60
+Q: The number of Trophic levels is always restricted to:
+   (a) 5 or 8  (b) 2 or 3  (c) 4 or 5  (d) 8 or 9   Ans: 3
+   Expl: Correct Answer: (3) 4 or 5 Explanation: In an ecosystem, the number of trophic levels is generally restricted to 4 or 5. This is due to the loss of energy at each transfer between trophic levels (approximately 90% energy loss according to the 10% law). There is not enough energy left to support additional higher trophic levels beyond this.
+   Ent?: ent.con.3002 Trophic Levels
+
+=== Engineering/2023_rdwsd_aee_p2.json#61
+Q: Match the following List I with List II:
+List I (Concept) | List II (Description)
+A. Pyramid of energy | I. The energy flow in an ecosystem
+B. Functional attributes of ecosystem | II. Chemical cycling and energy flow
+C. Dynamics of ecosystem | III. Ecosystem regulation and development
+D. Energy flow | IV. Second trophic level
+V. Multidirectional
+VI. Unidirectional
+Select the correct answer using the codes given below:
+A B C D
+   (a) II VI V III  (b) I III VI V  (c) IV II V I  (d) I III II VI   Ans: 4
+   Expl: Correct Answer: (4) I III II VI Explanation: - A. Pyramid of energy corresponds to I. The energy flow in an ecosystem. - B. Functional attributes of ecosystem corresponds to III. Ecosystem regulation and development. - C. Dynamics of ecosystem corresponds to II. Chemical cycling and energy flow. - D. Energy flow corresponds to VI. Unidirectional (e
+
+=== Engineering/2023_rdwsd_aee_p2.json#62
+Q: With reference to biodiversity, consider the following statements:
+A. Wide diversity of species in an ecosystem sustains all living things.
+B. All species provide at least one function in the ecosystem.
+C. Fuel, carbon sequestration, recreation are examples of benefits of biodiversity.
+D. Alpha richness refers to the rate of change across large landscape.
+Which of the above statements are correct?
+   (a) A and C only  (b) B, C and D only  (c) C and D only  (d) A, B and C only   Ans: 4
+   Expl: Correct Answer: (4) A, B and C only Explanation: - A is correct: Wide species diversity ensures ecosystem stability and sustains life. - B is correct: Every species plays at least one functional role in its ecosystem (e.g., pollination, decomposition). - C is correct: These are direct and indirect benefits (ecosystem services) provided by biodivers
+
+=== Engineering/2023_rdwsd_aee_p2.json#63
+Q: "Option Value" in Biodiversity refers to:
+   (a) Service provided by ecosystem such as prevention of soil erosion and floods  (b) Number of species found in a small homogeneous area  (c) Potentials of biodiversity that are presently unknown and need to be explored  (d) Biogeographic region with a significant reservoir of biodiversity   Ans: 3
+   Expl: Correct Answer: (3) Potentials of biodiversity that are presently unknown and need to be explored Explanation: Option value is the value of keeping options open for future use. In the context of biodiversity, it refers to the potential benefits (e.g., new medicines, industrial products, genetic resources) that currently unknown or undiscovered spec
+   Ent?: ent.con.3212 Soil Erosion
+
+=== Engineering/2023_rdwsd_aee_p2.json#64
+Q: Environmental Impact Assessment is required for the following reason(s):
+   (a) To adopt sustainable environmental management  (b) To increase emission of greenhouse gases  (c) To study about climate change  (d) To maintain global relationship   Ans: 1
+   Expl: Correct Answer: (1) To adopt sustainable environmental management Explanation: The primary objective of Environmental Impact Assessment (EIA) is to ensure that developmental projects are environmentally sound and sustainable. It evaluates the potential environmental consequences of a proposed project and ensures that measures are taken to mitigate 
+   Ent?: ent.con.3301 Greenhouse Gases
+
+=== Engineering/2023_rdwsd_aee_p2.json#65
+Q: People involved in Environmental Impact Assessment are:
+   (a) Decision makers, Proponent  (b) Chairman, Head of the Institute  (c) Local public, pilots  (d) Proponent, reviewers, collectors   Ans: 1
+   Expl: Correct Answer: (1) Decision makers, Proponent Explanation: The EIA process involves multiple stakeholders. The key people involved include the 'Proponent' (the entity proposing the project), 'Decision makers' (regulatory authorities who approve or reject the project based on the EIA report), 'Reviewers' (experts who evaluate the report), and the '
+
+=== Engineering/2023_rdwsd_aee_p2.json#66
+Q: Match the following List I with List II:
+List I (EIA Step) | List II (Description)
+A. Scoping | I. Mapping the environment consequences
+B. Impact | II. Determines the prediction requirements of EIA
+C. Baseline | III. Identifies the key data issues and impacts
+D. Screening | IV. Describes the existing environment state of the identified study area
+Select the correct answer using the codes given below:
+A B C D
+   (a) IV III II I  (b) II IV I III  (c) III I IV II  (d) I II III IV   Ans: 3
+   Expl: Correct Answer: (3) III I IV II Explanation: - A. Scoping corresponds to III. Identifies the key data issues and impacts. - B. Impact corresponds to I. Mapping the environment consequences. - C. Baseline corresponds to IV. Describes the existing environment state of the identified study area. - D. Screening corresponds to II. Determines the predict
+
+=== Engineering/2023_rdwsd_aee_p2.json#67
+Q: The waste stabilization ponds can be:
+   (a) Only anaerobic  (b) Only aerobic  (c) Facultative  (d) Any of the above   Ans: 4
+   Expl: Correct Answer: (4) Any of the above Explanation: Waste stabilization ponds are large, shallow basins used for treating wastewater. Depending on the design and the biological processes occurring, they can be classified as aerobic ponds (shallow, oxygen present throughout), anaerobic ponds (deep, no oxygen), or facultative ponds (a combination where
+
+=== Engineering/2023_rdwsd_aee_p2.json#68
+Q: Disposal of sewage by land treatment will be most favorable where:
+   (a) Area is hilly  (b) Rivers are not perennial  (c) Subsoil water table is high  (d) Climate is wet and rate of evaporation is low   Ans: 2
+   Expl: Correct Answer: (2) Rivers are not perennial Explanation: Land treatment (like sewage farming or irrigation) is most favorable where rivers are not perennial (i.e., they dry up during certain seasons) and there is a need for water and nutrients for agriculture. In such areas, sewage can be effectively used for irrigation and land disposal, reducing
+
+=== Engineering/2023_rdwsd_aee_p2.json#69
+Q: A trickling filter (TF) is designed with a unit organic loading of 0.15 kg/m³/day. The BOD of a sewage entering is 150 mg/L and the effluent BOD is 30 mg/L. Determine the efficiency of the TF.
+   (a) 56%  (b) 68%  (c) 75%  (d) 80%   Ans: 4
+   Expl: Correct Answer: (4) 80% Explanation: The efficiency of a trickling filter is calculated based on the BOD removal. Formula: Efficiency = [(Influent BOD - Effluent BOD) / Influent BOD] × 100. Given: Influent BOD = 150 mg/L, Effluent BOD = 30 mg/L. Efficiency = [(150 - 30) / 150] × 100 = (120 / 150) × 100 = 0.8 × 100 = 80%.
+   Ent?: ent.con.3206 Biochemical Oxygen Demand
+
+=== Engineering/2023_rdwsd_aee_p2.json#70
+Q: The relative stability of a sewage sample whose dissolved oxygen equals the total oxygen required to satisfy its BOD, is:
+   (a) 100%  (b) Infinity  (c) 1%  (d) Cannot be determined   Ans: 1
+   Expl: Correct Answer: (1) 100% Explanation: Relative stability is a measure of the degree of stabilization of sewage. It is defined as the ratio of the oxygen available in the sample (dissolved oxygen) to the oxygen required to satisfy the remaining BOD. If the dissolved oxygen equals the total oxygen required to satisfy its BOD, it means the sewage is f
+   Ent?: ent.con.3206 Biochemical Oxygen Demand
+
+=== Engineering/2023_rdwsd_aee_p2.json#71
+Q: The BOD of sewage incubated for one day at 30°C has been found to be 100 mg/L. What will 5-day 20°C BOD be? Assume K₂₀ = 0.2/d (base 10).
+   (a) 194.5 mg/L  (b) 158.3 mg/L  (c) 175.26 mg/L  (d) K₂₀ is 0.2/d hence, BOD cannot be determined here   Ans: 3
+   Expl: Correct Answer: (3) 175.26 mg/L Explanation: 1. Calculate K₃₀: K_T = K₂₀ × 1.047^(T-20). K₃₀ = 0.2 × 1.047^(30-20) = 0.2 × 1.58 = 0.316/day. 2. Calculate Ultimate BOD (L₀): BOD_t = L₀ × (1 - 10^(-K_T × t)). For 1 day at 30°C: 100 = L₀ × (1 - 10^(-0.316 × 1)) = L₀ × (1 - 0.483) = L₀ × 0.517. L₀ = 100 / 0.517 ≈ 193.4 mg/L. 3. Calculate 5-day 20°C BOD
+   Ent?: ent.con.3206 Biochemical Oxygen Demand
+
+=== Engineering/2023_rdwsd_aee_p2.json#72
+Q: Choose the correct statement(s):
+   (a) The specific gravity of sewage is slightly less than 1.  (b) The specific gravity of sewage is slightly greater than 1.  (c) The specific gravity of sewage is zero.  (d) The specific gravity of sewage is equal to one.   Ans: 2
+   Expl: Correct Answer: (2) The specific gravity of sewage is slightly greater than 1. Explanation: Sewage contains various suspended and dissolved solids, organic matter, and microorganisms. Due to the presence of these heavier-than-water constituents, the specific gravity of sewage is slightly greater than that of pure water (which is 1.0). It typically 
+
+=== Engineering/2023_rdwsd_aee_p2.json#73
+Q: Determine the detention time available for a settling tank with diameter of 22 m and a 1.5 m side water depth for a flow rate of 11000 m³/day. Effluent weir is located on the periphery of the tank.
+   (a) 1.41 h  (b) 2.98 h  (c) 1.244 h  (d) 3.5 h   Ans: 3
+   Expl: Correct Answer: (3) 1.244 h Explanation: 1. Calculate the volume of the tank: V = (π/4) × D² × H = (π/4) × 22² × 1.5 = 570.2 m³. 2. Convert flow rate to m³/h: Q = 11000 m³/day = 11000 / 24 = 458.33 m³/h. 3. Calculate detention time: t = V / Q = 570.2 / 458.33 = 1.244 hours.
+
+=== Engineering/2023_rdwsd_aee_p2.json#74
+Q: Pick the correct statement.
+Alum when mixed with water as a coagulant:
+   (a) Increases pH value of water  (b) Decreases pH value of water  (c) Does not affect pH value of water  (d) None of the above   Ans: 2
+   Expl: Correct Answer: (2) Decreases pH value of water Explanation: When alum (aluminium sulphate) is added to water, it reacts with the natural alkalinity (bicarbonates) present in the water to form a gelatinous precipitate of aluminium hydroxide. This reaction consumes alkalinity and releases hydrogen ions (H⁺), resulting in a decrease in the pH value o
+
+=== Engineering/2023_rdwsd_aee_p2.json#75
+Q: If 30 mL of an odorous water sample is needed in 200 mL of odour-free distilled water to produce 230 mL of mixture, then the threshold odour number (TON) is:
+   (a) 10.31  (b) 9.00  (c) 7.66  (d) 12.9   Ans: 3
+   Expl: Correct Answer: (3) 7.66 Explanation: The Threshold Odour Number (TON) is a measure of the odor intensity of water. It is calculated as the ratio of the total volume of the mixture to the volume of the odorous sample. Formula: TON = (Volume of sample + Volume of odour-free water) / Volume of sample. Given: Volume of sample = 30 mL, Volume of odour-
+
+=== Engineering/2023_rdwsd_aee_p2.json#76
+Q: Design a rapid mixing unit to treat a flow of 10 MLD with detention time 1 min. Find its diameter if the depth of the tank is 1 m. Also find velocity gradient if mixing unit imparts a power of 1000 Watts. Assume μ = 10⁻³ kg/m-s.
+   (a) D = 2.97 and G = 379.3/s  (b) D = 3.28 and G = 412.4/s  (c) D = 1.54 and G = 216.7/s  (d) D = 4.54 and G = 186.9/s   Ans: 1
+   Expl: Correct Answer: (1) D = 2.97 and G = 379.3/s Explanation: 1. Convert Flow (Q) to m³/s: Q = 10 MLD = 10 × 10⁶ / (24 × 3600) = 0.1157 m³/s. 2. Calculate Volume (V): V = Q × t = 0.1157 × 60 = 6.94 m³. 3. Calculate Area (A): A = V / depth = 6.94 / 1 = 6.94 m². 4. Calculate Diameter (D): D = √(4A / π) = √(4 × 6.94 / π) = √(8.84) ≈ 2.97 m. 5. Calculate V
+
+=== Engineering/2023_rdwsd_aee_p2.json#77
+Q: A rod, which tapers uniformly from 40 mm diameter to 20 mm diameter in a length of 400 mm is subjected to an axial load of 5000 N. If E = 2.1 × 10⁵ N/mm², the extension of the rod is:
+   (a) 0.01515 mm  (b) 0.001515 mm  (c) 0.1515 mm  (d) 1.1515 mm   Ans: 1
+   Expl: Correct Answer: (1) 0.01515 mm Explanation: The extension (δ) of a uniformly tapering circular rod under an axial load (P) is given by the formula: δ = 4PL / (π E d₁ d₂). Given: P = 5000 N, L = 400 mm, d₁ = 40 mm, d₂ = 20 mm, E = 2.1 × 10⁵ N/mm². δ = (4 × 5000 × 400) / (π × 2.1 × 10⁵ × 40 × 20) δ = 8,000,000 / (527,787,568) ≈ 0.01515 mm.
+
+=== Engineering/2023_rdwsd_aee_p2.json#78
+Q: Bulk Modulus (K) is defined as:
+   (a) Longitudinal stress / Lateral stress  (b) Shear stress / Volumetric strain  (c) Change in volume / Original volume  (d) Direct stress / Volumetric strain   Ans: 4
+   Expl: Correct Answer: (4) Direct stress / Volumetric strain Explanation: Bulk Modulus (K) is a measure of a material's resistance to uniform compression. It is defined as the ratio of direct (normal) stress to the volumetric strain. Mathematically, K = Direct Stress / Volumetric Strain.
+
+=== Engineering/2023_rdwsd_aee_p2.json#79
+Q: Find the modulus of elasticity of a rod, which tapers uniformly from 40 mm to 30 mm diameter in a length of 400 mm. The rod is subjected to an axial load of 5000 N and extension of rod is 0.072 mm.
+   (a) 2.825 × 10⁵ N/mm²  (b) 2.1965 × 10⁵ N/mm²  (c) 2.5165 × 10⁵ N/mm²  (d) 2.965 × 10⁵ N/mm²   Ans: 4
+   Expl: Correct Answer: (4) 2.965 × 10⁵ N/mm² Explanation: Using the formula for extension of a tapering rod: δ = 4PL / (π E d₁ d₂). Rearranging for E: E = 4PL / (π δ d₁ d₂). Given: P = 5000 N, L = 400 mm, δ = 0.072 mm, d₁ = 40 mm, d₂ = 30 mm. E = (4 × 5000 × 400) / (π × 0.072 × 40 × 30) = 8,000,000 / (271.43) ≈ 2.947 × 10⁵ N/mm². Note: The provided load i
+
+=== Engineering/2023_rdwsd_aee_p2.json#80
+Q: The bulk modulus of a material for which Young's modulus is 1.4 × 10⁵ N/mm² and Poisson's ratio is 0.29, will be:
+   (a) 2.1 × 10⁵ N/mm²  (b) 1.6 × 10⁵ N/mm²  (c) 1.06 × 10⁵ N/mm²  (d) 2.06 × 10⁵ N/mm²   Ans: 3
+   Expl: Correct Answer: (3) 1.06 × 10⁵ N/mm² Explanation: The relationship between Young's Modulus (E), Bulk Modulus (K), and Poisson's ratio (μ) is given by: E = 3K(1 - 2μ). Rearranging for K: K = E / [3(1 - 2μ)]. Given: E = 1.4 × 10⁵ N/mm², μ = 0.29. K = 1.4 × 10⁵ / [3(1 - 2 × 0.29)] = 1.4 × 10⁵ / [3(0.42)] = 1.4 × 10⁵ / 1.26 = 1.111 × 10⁵ N/mm². The cal
+
+=== Engineering/2023_rdwsd_aee_p2.json#81
+Q: An undisturbed rock sample has an oven dry weight of 0.655 kg. After saturation with kerosene its weight is 0.732 kg. It is then immersed in kerosene and found to displace 0.301 kg. What is the porosity of the sample?
+   (a) 20.5%  (b) 25.5%  (c) 30.5%  (d) 33.5%   Ans: 1
+   Expl: Correct Answer: (1) 20.5% Explanation: 1. Volume of voids (Vv) is proportional to the weight of kerosene absorbed = W_sat - W_dry = 0.732 - 0.655 = 0.077 kg. 2. Total volume (Vt) is proportional to the weight of kerosene displaced = W_sat - W_sub = 0.732 - 0.301 = 0.431 kg. 3. Porosity (n) = Vv / Vt = (0.077 / 0.431) × 100 = 17.86%. Note: The calcu
+
+=== Engineering/2023_rdwsd_aee_p2.json#82
+Q: Which of the following formations does not contain any groundwater?
+   (a) Aquifer  (b) Aquitard  (c) Aquifuge  (d) Aquiclude   Ans: 3
+   Expl: Correct Answer: (3) Aquifuge Explanation: - Aquifer: Contains and transmits water. - Aquitard: Contains water but transmits it very slowly. - Aquiclude: Contains water but does not transmit it. - Aquifuge: Neither contains nor transmits water (e.g., solid granite). Therefore, an aquifuge is the formation that does not contain any groundwater.
+
+=== Engineering/2023_rdwsd_aee_p2.json#83
+Q: The drawdown is 3 m in an observation well 10 m away from the pumping well (drilled in an artesian aquifer) after 10 min of pumping. What is the time since pumping started, for the same drawdown in another observation well 20 m away from the pumping well?
+   (a) 20 min  (b) 30 min  (c) 40 min  (d) 50 min   Ans: 3
+   Expl: Correct Answer: (3) 40 min Explanation: According to the Theis equation for unsteady flow in an artesian aquifer, for a given drawdown, the relationship between distance (r) and time (t) is given by r₁² / t₁ = r₂² / t₂. Given: r₁ = 10 m, t₁ = 10 min, r₂ = 20 m. (10)² / 10 = (20)² / t₂ 100 / 10 = 400 / t₂ 10 = 400 / t₂ t₂ = 40 minutes.
+
+=== Engineering/2023_rdwsd_aee_p2.json#84
+Q: In the case of a water table well, the piezometric surface:
+   (a) is below the water level in the well.  (b) is above the ground level.  (c) coincides with the water level in the well.  (d) is between the water level in the well and ground level.   Ans: 3
+   Expl: Correct Answer: (3) coincides with the water level in the well. Explanation: In an unconfined aquifer (water table aquifer), the water table itself is the piezometric surface. Therefore, in a well drilled into this aquifer, the water level stands at the piezometric surface, meaning it coincides with the water table (the level of water in the well).
+
+=== Engineering/2023_rdwsd_aee_p2.json#85
+Q: The moisture content of a sludge is reduced from 85% to 80% in a sludge digestion tank. What is the percentage decrease in the volume of sludge?
+   (a) 75%  (b) 70%  (c) 30%  (d) 50%   Ans: 1
+   Expl: Correct Answer: (1) 75% Explanation: The volume of sludge is inversely proportional to the percentage of solids. Let V₁ and V₂ be the initial and final volumes, and P₁ and P₂ be the initial and final percentages of solids. V₁ / V₂ = P₂ / P₁ Initial solids = 100 - 85 = 15%. Final solids = 100 - 80 = 20%. V₂ = V₁ × (P₁ / P₂) = V₁ × (15 / 20) = 0.75 V
+
+=== Engineering/2023_rdwsd_aee_p2.json#86
+Q: Data from an unseeded domestic wastewater BOD test are: 5 mL of waste in a 300 mL bottle, initial DO of 7.8 mg/L and 5-day DO equal to 4.3 mg/L. What is the BOD of wastewater?
+   (a) 150 mg/L  (b) 160 mg/L  (c) 190 mg/L  (d) 210 mg/L   Ans: 4
+   Expl: Correct Answer: (4) 210 mg/L Explanation: The BOD of the wastewater is calculated using the formula: BOD = (Initial DO - Final DO) × Dilution Factor Dilution Factor = Volume of bottle / Volume of sample = 300 / 5 = 60. Initial DO = 7.8 mg/L, Final DO = 4.3 mg/L. BOD = (7.8 - 4.3) × 60 = 3.5 × 60 = 210 mg/L.
+   Ent?: ent.con.3206 Biochemical Oxygen Demand
+
+=== Engineering/2023_rdwsd_aee_p2.json#87
+Q: High lift pumps are generally required to feed water into the:
+   (a) Distribution system  (b) Treatment plant  (c) Both of the above  (d) Neither of the above   Ans: 1
+   Expl: Correct Answer: (1) Distribution system Explanation: In a water supply system, high lift pumps are used to pump treated water from the treatment plant or service reservoir into the distribution system. They are required to overcome the head loss due to friction and the elevation difference to supply water to consumers.
+
+=== Engineering/2023_rdwsd_aee_p2.json#88
+Q: Some amount of chlorides are allowed in drinking water because:
+A. They help in killing bacteria.
+B. Small quantity of chloride adds to the taste.
+C. They are not injurious to human health.
+D. It is not economical to remove them completely.
+Which of the above statements are correct?
+   (a) A, B and D  (b) A, B and C  (c) B, C and D  (d) A, C and D   Ans: 3
+   Expl: Correct Answer: (3) B, C and D Explanation: - A is incorrect: Chlorides do not kill bacteria. Chlorine (a different substance) is used for disinfection. - B is correct: Small amounts of chloride can improve the taste of water. - C is correct: Chlorides are not injurious to human health in moderate concentrations (though high levels can cause hypert
+
+=== Engineering/2023_rdwsd_aee_p2.json#89
+Q: Match the following List I with List II:
+List I (Law/Equation) | List II (Application)
+A. Chick's Law | I. Discrete particle settling
+B. Stokes Equation | II. Rate of bacterial kill
+C. Kozeny-Carman Equation | III. Head loss in filters
+Select the correct answer using the codes given below:
+A B C
+   (a) III II I  (b) III I II  (c) II I III  (d) II III I   Ans: 3
+   Expl: Correct Answer: (3) II I III Explanation: - A. Chick's Law corresponds to II. Rate of bacterial kill (disinfection kinetics). - B. Stokes Equation corresponds to I. Discrete particle settling (terminal velocity of particles). - C. Kozeny-Carman Equation corresponds to III. Head loss in filters (flow through porous media). Therefore, the correct mat
+
+=== Engineering/2023_rdwsd_aee_p2.json#90
+Q: The water yielding capacity of a ground formation is represented by its:
+   (a) Specific yield  (b) Field capacity  (c) Specific capacity  (d) None of the above   Ans: 1
+   Expl: Correct Answer: (1) Specific yield Explanation: Specific yield (or drainable porosity) is the ratio of the volume of water that a saturated rock or soil will yield by gravity to the total volume of the rock or soil. It represents the actual water yielding capacity of a ground formation.
+
+=== Engineering/2023_rdwsd_aee_p2.json#91
+Q: Which of the following treatments reduce salinity of water?
+A. Filtration
+B. Flocculation and Sedimentation
+C. Reverse osmosis
+D. Electrodialysis
+Select the correct answer using the codes given below:
+   (a) A and C only  (b) B and C only  (c) C and D only  (d) A and D only   Ans: 3
+   Expl: Correct Answer: (3) C and D only Explanation: Salinity refers to the dissolved salt content in water. - A (Filtration) and B (Flocculation and Sedimentation) are used to remove suspended particles and some pathogens, but they do not remove dissolved salts. - C (Reverse Osmosis) and D (Electrodialysis) are membrane-based processes specifically desig
+
+=== Engineering/2023_rdwsd_aee_p2.json#92
+Q: Which one of the following filters will produce water of higher bacteriological quality?
+   (a) Slow sand filter  (b) Rapid sand filter  (c) Pressure filter  (d) Dual media filter   Ans: 1
+   Expl: Correct Answer: (1) Slow sand filter Explanation: Slow sand filters are highly effective at removing bacteria and other microorganisms. They rely on a biological layer (schmutzdecke) that forms on the surface of the sand, which consumes bacteria and organic matter. They can achieve a bacteriological removal efficiency of 98-99.99%, which is general
+
+=== Engineering/2023_rdwsd_aee_p2.json#93
+Q: The maximum sound level, beyond which it is certainly regarded as a pollutant, is:
+   (a) 40 dB  (b) 60 dB  (c) 80 dB  (d) 100 dB   Ans: 3
+   Expl: Correct Answer: (3) 80 dB Explanation: While noise pollution standards vary by country and context, 80 dB is commonly considered the threshold beyond which sound is certainly regarded as a pollutant and poses a significant risk to human health (particularly hearing damage). Prolonged exposure to levels above 80 dB can cause hearing impairment.
+
+=== Engineering/2023_rdwsd_aee_p2.json#94
+Q: Acceptable noise level for residential and business urban areas as per IS: 4954 - 1968 is:
+   (a) 20 - 30 dB  (b) 40 - 50 dB  (c) 50 - 60 dB  (d) 60 - 80 dB   Ans: 3
+   Expl: Correct Answer: (3) 50 - 60 dB Explanation: As per the Indian Standard IS: 4954 - 1968 (Code of practice for noise abatement), the acceptable noise level range for residential and business urban areas is typically specified as 50 - 60 dB during daytime. This standard provides guidelines for controlling noise pollution in different zones.
+
+=== Engineering/2023_rdwsd_aee_p2.json#95
+Q: What are the health hazards which can be caused by E-waste?
+   (a) Lung cancer  (b) Brain damage  (c) DNA damage  (d) All of the above   Ans: 4
+   Expl: Correct Answer: (4) All of the above Explanation: E-waste contains hazardous substances like lead, mercury, cadmium, and brominated flame retardants. Improper recycling and disposal can release these toxins into the environment. Exposure to these substances can cause various health issues including lung cancer, brain damage (neurological disorders)
+   Ent?: ent.con.5207 DNA and RNA
+
+=== Engineering/2023_rdwsd_aee_p2.json#96
+Q: What is the hazardous pollutant released from batteries?
+   (a) Barium  (b) Arsenic  (c) Cadmium  (d) Cobalt   Ans: 3
+   Expl: Correct Answer: (3) Cadmium Explanation: Cadmium is a highly toxic heavy metal commonly used in nickel-cadmium (Ni-Cd) batteries. When these batteries are improperly disposed of or incinerated, cadmium can leach into soil and water or be released into the air, posing severe health and environmental hazards.
+
+=== Engineering/2023_rdwsd_aee_p2.json#97
+Q: The suitable method of forecasting population for a young and rapidly developing city is:
+   (a) Comparative graphical method  (b) Arithmetic mean method  (c) Geometric mean method  (d) None of the above   Ans: 3
+   Expl: Correct Answer: (3) Geometric mean method Explanation: For a young and rapidly developing city, the population growth rate is typically high and follows a geometric progression. The geometric mean method (or geometric increase method) assumes that the percentage increase in population is constant, making it the most suitable method for forecasting 
+
+=== Engineering/2023_rdwsd_aee_p2.json#98
+Q: The Earth's water circulatory system is known as:
+   (a) Precipitation cycle  (b) Hydrological cycle  (c) Water cycle  (d) None of the above   Ans: 2
+   Expl: Correct Answer: (2) Hydrological cycle Explanation: The Earth's water circulatory system is known as the hydrological cycle (or water cycle). It describes the continuous movement of water on, above, and below the surface of the Earth, involving processes like evaporation, condensation, precipitation, and runoff.
+   Ent?: ent.con.5302 Circulatory System
+
+=== Engineering/2023_rdwsd_aee_p2.json#99
+Q: Strainer type tubewells are unsuitable for:
+   (a) Coarse gravel  (b) Hard strata  (c) Fine sandy strata  (d) Clayey strata   Ans: 3
+   Expl: Correct answer: (3) Fine sandy strata Explanation: Strainer type tubewells are used in unconsolidated formations. They consist of a pipe with a strainer (screen) at the bottom. They are suitable for coarse gravel and hard strata. However, they are unsuitable for fine sandy strata because the fine sand particles can easily enter and clog the straine
+
+=== Engineering/2023_rdwsd_aee_p2.json#100
+Q: Pick up the incorrect statement:
+   (a) The water that seeps into the ground reservoir is called infiltration.  (b) Surface runoff equals runoff minus base flow.  (c) The coarser sand and silt gets deposited near the face of the dam and the finer one away from it.  (d) The yield of a drainage basin in depth, when multiplied by the basin area, gives the yearly available water.   Ans: 3
+   Expl: Correct Answer: (3) The coarser sand and silt gets deposited near the face of the dam and the finer one away from it. Explanation: - Statement (1) is correct: Infiltration is the process by which water on the ground surface enters the soil. - Statement (2) is correct: Surface runoff is the portion of runoff that flows over the land surface, which e

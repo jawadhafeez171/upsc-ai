@@ -1,0 +1,430 @@
+# hi labels for epf nodes. Keyed by node ID; see kg/SCHEMA.md section 12a.
+# method: rule = pattern rule (rules.yaml); original/wikidata = native or Wikidata name; draft = drafted with glossary.yaml; manual = by hand.
+# status: machine = not yet checked by a person; reviewed = checked. Re-running the fill keeps reviewed/manual entries.
+lang: hi
+entries:
+  epf.acc.0001:
+    label: सामान्य लेखांकन सिद्धांत
+    status: machine
+    method: draft
+    source: General Accounting Principles
+  epf.acc.0002:
+    label: लेखांकन ढाँचा
+    status: machine
+    method: draft
+    source: Accounting Framework
+  epf.acc.0003:
+    label: लेखांकन की प्रकृति एवं उद्देश्य
+    status: machine
+    method: draft
+    source: Nature & Objectives of Accounting
+  epf.acc.0004:
+    label: लेखांकन अवधारणाएँ एवं परिपाटियाँ
+    status: machine
+    method: draft
+    source: Accounting Concepts & Conventions
+  epf.acc.0005:
+    label: लेखांकन मानक एवं इंड एएस
+    status: machine
+    method: draft
+    source: Accounting Standards & Ind AS
+  epf.acc.0006:
+    label: लेखांकन प्रक्रिया
+    status: machine
+    method: draft
+    source: Accounting Process
+  epf.acc.0007:
+    label: दोहरा लेखा प्रणाली
+    status: machine
+    method: draft
+    source: Double Entry System
+  epf.acc.0008:
+    label: जर्नल, खाता बही एवं सहायक पुस्तकें
+    status: machine
+    method: draft
+    source: Journal, Ledger & Subsidiary Books
+  epf.acc.0009:
+    label: बैंक समाधान विवरण
+    status: machine
+    method: draft
+    source: Bank Reconciliation Statement
+  epf.acc.0010:
+    label: तलपट एवं त्रुटि सुधार
+    status: machine
+    method: draft
+    source: Trial Balance & Rectification of Errors
+  epf.acc.0011:
+    label: अंतिम खाते एवं समायोजन
+    status: machine
+    method: draft
+    source: Final Accounts & Adjustments
+  epf.acc.0012:
+    label: पूँजीगत एवं राजस्व मदें
+    status: machine
+    method: draft
+    source: Capital & Revenue Items
+  epf.acc.0013:
+    label: मूल्यह्रास, प्रावधान एवं संचय
+    status: machine
+    method: draft
+    source: Depreciation, Provisions & Reserves
+  epf.acc.0014:
+    label: स्टॉक का मूल्यांकन
+    status: machine
+    method: draft
+    source: Valuation of Inventories
+  epf.acc.0015:
+    label: अंतिम खाते
+    status: machine
+    method: draft
+    source: Final Accounts
+  epf.acc.0016:
+    label: गैर-लाभकारी संगठनों के खाते
+    status: machine
+    method: draft
+    source: Accounts of Non-Profit Organisations
+  epf.acc.0017:
+    label: विशेष खाते
+    status: machine
+    method: draft
+    source: Special Accounts
+  epf.acc.0018:
+    label: विनिमय विपत्र एवं प्रतिज्ञा पत्र
+    status: machine
+    method: draft
+    source: Bills of Exchange & Promissory Notes
+  epf.acc.0019:
+    label: प्रेषण एवं संयुक्त उद्यम
+    status: machine
+    method: draft
+    source: Consignment & Joint Ventures
+  epf.acc.0020:
+    label: साझेदारी खाते
+    status: machine
+    method: draft
+    source: Partnership Accounts
+  epf.acc.0021:
+    label: कंपनी खाते एवं अंश पूँजी
+    status: machine
+    method: draft
+    source: Company Accounts & Share Capital
+  epf.acc.0022:
+    label: लागत लेखांकन
+    status: machine
+    method: draft
+    source: Cost Accounting
+  epf.acc.0023:
+    label: 'उपरिव्यय: आवंटन, प्रभाजन और अवशोषण'
+    status: machine
+    method: draft
+    source: 'Overheads: Allocation, Apportionment & Absorption'
+  epf.aud.0001:
+    label: लेखा परीक्षा
+    status: machine
+    method: draft
+    source: Auditing
+  epf.aud.0002:
+    label: लेखा परीक्षा के मूल तत्त्व
+    status: machine
+    method: draft
+    source: Basics of Auditing
+  epf.aud.0003:
+    label: लेखा परीक्षा की प्रकृति एवं उद्देश्य
+    status: machine
+    method: draft
+    source: Nature & Objectives of Audit
+  epf.aud.0004:
+    label: लेखा परीक्षा के प्रकार
+    status: machine
+    method: draft
+    source: Types of Audit
+  epf.aud.0005:
+    label: लेखा परीक्षा प्रक्रिया
+    status: machine
+    method: draft
+    source: Audit Process
+  epf.aud.0006:
+    label: आंतरिक नियंत्रण एवं आंतरिक जाँच
+    status: machine
+    method: draft
+    source: Internal Control & Internal Check
+  epf.aud.0007:
+    label: प्रमाणन एवं सत्यापन
+    status: machine
+    method: draft
+    source: Vouching & Verification
+  epf.aud.0008:
+    label: लेखा परीक्षा साक्ष्य, प्रतिचयन एवं रिपोर्ट
+    status: machine
+    method: draft
+    source: Audit Evidence, Sampling & Reports
+  epf.aud.0009:
+    label: कंपनी एवं सरकारी लेखा परीक्षा
+    status: machine
+    method: draft
+    source: Company & Government Audit
+  epf.aud.0010:
+    label: कंपनी लेखा परीक्षा
+    status: machine
+    method: draft
+    source: Company Audit
+  epf.aud.0011:
+    label: लेखा परीक्षा मानक
+    status: machine
+    method: draft
+    source: Standards on Auditing
+  epf.aud.0012:
+    label: सरकारी लेखा परीक्षा
+    status: machine
+    method: draft
+    source: Government Audit
+  epf.isr.0001:
+    label: बीमा
+    status: machine
+    method: draft
+    source: Insurance
+  epf.isr.0002:
+    label: बीमा के सिद्धांत
+    status: machine
+    method: draft
+    source: Principles of Insurance
+  epf.isr.0003:
+    label: बीमा की अवधारणा एवं इतिहास
+    status: machine
+    method: draft
+    source: Concept & History of Insurance
+  epf.isr.0004:
+    label: बीमा के विधिक सिद्धांत
+    status: machine
+    method: draft
+    source: Legal Principles of Insurance
+  epf.isr.0005:
+    label: बीमा उत्पाद
+    status: machine
+    method: draft
+    source: Insurance Products
+  epf.isr.0006:
+    label: जीवन बीमा उत्पाद
+    status: machine
+    method: draft
+    source: Life Insurance Products
+  epf.isr.0007:
+    label: सामान्य एवं स्वास्थ्य बीमा
+    status: machine
+    method: draft
+    source: General & Health Insurance
+  epf.isr.0008:
+    label: बीमा विनियमन एवं योजनाएँ
+    status: machine
+    method: draft
+    source: Insurance Regulation & Schemes
+  epf.isr.0009:
+    label: आईआरडीएआई एवं बीमा कानून
+    status: machine
+    method: draft
+    source: IRDAI & Insurance Laws
+  epf.isr.0010:
+    label: सामाजिक एवं सूक्ष्म बीमा योजनाएँ
+    status: machine
+    method: draft
+    source: Social & Micro-Insurance Schemes
+  epf.lab.0001:
+    label: औद्योगिक संबंध एवं श्रम कानून
+    status: machine
+    method: draft
+    source: Industrial Relations & Labour Laws
+  epf.lab.0002:
+    label: औद्योगिक संबंध
+    status: machine
+    method: draft
+    source: Industrial Relations
+  epf.lab.0003:
+    label: औद्योगिक संबंधों के दृष्टिकोण
+    status: machine
+    method: draft
+    source: Approaches to Industrial Relations
+  epf.lab.0004:
+    label: श्रमिक संघ एवं सामूहिक सौदेबाज़ी
+    status: machine
+    method: draft
+    source: Trade Unions & Collective Bargaining
+  epf.lab.0005:
+    label: औद्योगिक विवाद एवं निपटान
+    status: machine
+    method: draft
+    source: Industrial Disputes & Settlement
+  epf.lab.0006:
+    label: प्रबंधन में श्रमिकों की भागीदारी
+    status: machine
+    method: draft
+    source: Workers' Participation in Management
+  epf.lab.0007:
+    label: त्रिपक्षीयता एवं आईएलओ मानक
+    status: machine
+    method: draft
+    source: Tripartism & ILO Standards
+  epf.lab.0008:
+    label: चार श्रम संहिताएँ
+    status: machine
+    method: draft
+    source: The Four Labour Codes
+  epf.lab.0009:
+    label: मज़दूरी संहिता, 2019
+    status: machine
+    method: draft
+    source: Code on Wages, 2019
+  epf.lab.0010:
+    label: औद्योगिक संबंध संहिता, 2020
+    status: machine
+    method: draft
+    source: Industrial Relations Code, 2020
+  epf.lab.0011:
+    label: सामाजिक सुरक्षा संहिता, 2020
+    status: machine
+    method: draft
+    source: Code on Social Security, 2020
+  epf.lab.0012:
+    label: व्यावसायिक सुरक्षा एवं कार्य दशा संहिता, 2020
+    status: machine
+    method: draft
+    source: OSH & Working Conditions Code, 2020
+  epf.lab.0013:
+    label: संहिताओं में समाहित कानून
+    status: machine
+    method: draft
+    source: Laws Subsumed by the Codes
+  epf.lab.0014:
+    label: औद्योगिक संबंध अधिनियम
+    status: machine
+    method: draft
+    source: Industrial Relations Acts
+  epf.lab.0015:
+    label: मज़दूरी अधिनियम
+    status: machine
+    method: draft
+    source: Wage Acts
+  epf.lab.0016:
+    label: सुरक्षा एवं कार्य दशा अधिनियम
+    status: machine
+    method: draft
+    source: Safety & Working Conditions Acts
+  epf.lab.0017:
+    label: सामाजिक सुरक्षा अधिनियम
+    status: machine
+    method: draft
+    source: Social Security Acts
+  epf.lab.0018:
+    label: बाल श्रम एवं विशेष क्षेत्र अधिनियम
+    status: machine
+    method: draft
+    source: Child Labour & Special Sector Acts
+  epf.sse.0001:
+    label: भारत में सामाजिक सुरक्षा
+    status: machine
+    method: draft
+    source: Social Security in India
+  epf.sse.0002:
+    label: सामाजिक सुरक्षा की अवधारणा एवं ढाँचा
+    status: machine
+    method: draft
+    source: Concept & Framework of Social Security
+  epf.sse.0003:
+    label: सामाजिक सुरक्षा की अवधारणा एवं विकास
+    status: machine
+    method: draft
+    source: Concept & Evolution of Social Security
+  epf.sse.0004:
+    label: सामाजिक सुरक्षा का संवैधानिक आधार
+    status: machine
+    method: draft
+    source: Constitutional Basis of Social Security
+  epf.sse.0005:
+    label: ईपीएफओ एवं ईएसआईसी योजनाएँ
+    status: machine
+    method: draft
+    source: EPFO & ESIC Schemes
+  epf.sse.0006:
+    label: ईपीएफओ एवं उसकी योजनाएँ
+    status: machine
+    method: draft
+    source: EPFO & Its Schemes
+  epf.sse.0007:
+    label: ईएसआईसी एवं उसके लाभ
+    status: machine
+    method: draft
+    source: ESIC & Its Benefits
+  epf.sse.0008:
+    label: असंगठित क्षेत्र एवं पेंशन
+    status: machine
+    method: draft
+    source: Unorganised Sector & Pensions
+  epf.sse.0009:
+    label: असंगठित श्रमिकों के लिए सामाजिक सुरक्षा
+    status: machine
+    method: draft
+    source: Social Security for Unorganised Workers
+  epf.sse.0010:
+    label: राष्ट्रीय पेंशन योजनाएँ
+    status: machine
+    method: draft
+    source: National Pension Schemes
+  epf.sse.0011:
+    label: अंतरराष्ट्रीय सामाजिक सुरक्षा समझौते
+    status: machine
+    method: draft
+    source: International Social Security Agreements
+  epf.sse.0012:
+    label: सामाजिक सुरक्षा समझौते
+    status: machine
+    method: draft
+    source: Social Security Agreements
+  epf.sta.0001:
+    label: अनुप्रयुक्त सांख्यिकी
+    status: machine
+    method: draft
+    source: Applied Statistics
+  epf.sta.0002:
+    label: आँकड़े एवं केंद्रीय प्रवृत्ति
+    status: machine
+    method: draft
+    source: Data & Central Tendency
+  epf.sta.0003:
+    label: संग्रहण, वर्गीकरण एवं सारणीयन
+    status: machine
+    method: draft
+    source: Collection, Classification & Tabulation
+  epf.sta.0004:
+    label: केंद्रीय प्रवृत्ति के माप
+    status: machine
+    method: draft
+    source: Measures of Central Tendency
+  epf.sta.0005:
+    label: अपकिरण, सहसंबंध एवं सूचकांक
+    status: machine
+    method: draft
+    source: Dispersion, Correlation & Index Numbers
+  epf.sta.0006:
+    label: अपकिरण एवं विषमता
+    status: machine
+    method: draft
+    source: Dispersion & Skewness
+  epf.sta.0007:
+    label: सहसंबंध एवं समाश्रयण
+    status: machine
+    method: draft
+    source: Correlation & Regression
+  epf.sta.0008:
+    label: सूचकांक
+    status: machine
+    method: draft
+    source: Index Numbers
+  epf.sta.0009:
+    label: काल श्रेणी
+    status: machine
+    method: draft
+    source: Time Series
+  epf.sta.0010:
+    label: प्रायिकता एवं बंटन
+    status: machine
+    method: draft
+    source: Probability & Distributions

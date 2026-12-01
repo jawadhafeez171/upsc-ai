@@ -1,0 +1,5305 @@
+# kn labels for gsp nodes. Keyed by node ID; see kg/SCHEMA.md section 12a.
+# method: rule = pattern rule (rules.yaml); original/wikidata = native or Wikidata name; draft = drafted with glossary.yaml; manual = by hand.
+# status: machine = not yet checked by a person; reviewed = checked. Re-running the fill keeps reviewed/manual entries.
+lang: kn
+entries:
+  gsp.art.0001:
+    label: ಕಲೆ ಮತ್ತು ಸಂಸ್ಕೃತಿ
+    status: machine
+    method: draft
+    source: Art & Culture
+  gsp.art.0002:
+    label: ವಾಸ್ತುಶಿಲ್ಪ ಮತ್ತು ಶಿಲ್ಪಕಲೆ
+    status: machine
+    method: draft
+    source: Architecture & Sculpture
+  gsp.art.0003:
+    label: ಹರಪ್ಪ ಕಲೆ
+    status: machine
+    method: draft
+    source: Harappan Art
+  gsp.art.0004:
+    label: ಮೌರ್ಯ ಕಲೆ
+    status: machine
+    method: draft
+    source: Mauryan Art
+  gsp.art.0005:
+    label: ಸ್ತೂಪಗಳು
+    status: machine
+    method: draft
+    source: Stupas
+  gsp.art.0006:
+    label: ಶಿಲಾ ಗುಹೆಗಳು
+    status: machine
+    method: draft
+    source: Rock-Cut Caves
+  gsp.art.0007:
+    label: ಶಿಲ್ಪಕಲೆಯ ಶೈಲಿಗಳು ಮತ್ತು ಕಂಚಿನ ವಿಗ್ರಹಗಳು
+    status: machine
+    method: draft
+    source: Schools of Sculpture & Bronzes
+  gsp.art.0008:
+    label: ದೇವಾಲಯ ವಾಸ್ತುಶಿಲ್ಪ
+    status: machine
+    method: draft
+    source: Temple Architecture
+  gsp.art.0009:
+    label: ನಾಗರ ಶೈಲಿ
+    status: machine
+    method: draft
+    source: Nagara Style
+  gsp.art.0010:
+    label: ದ್ರಾವಿಡ ಶೈಲಿ
+    status: machine
+    method: draft
+    source: Dravida Style
+  gsp.art.0011:
+    label: ವೇಸರ ಮತ್ತು ದಖನ್ ಶೈಲಿಗಳು
+    status: machine
+    method: draft
+    source: Vesara & Deccan Styles
+  gsp.art.0012:
+    label: ಗುಪ್ತರ ಮತ್ತು ಆರಂಭಿಕ ದೇವಾಲಯಗಳು
+    status: machine
+    method: draft
+    source: Gupta & Early Temples
+  gsp.art.0013:
+    label: ಇಂಡೋ-ಇಸ್ಲಾಮಿಕ್ ವಾಸ್ತುಶಿಲ್ಪ
+    status: machine
+    method: draft
+    source: Indo-Islamic Architecture
+  gsp.art.0014:
+    label: ಸುಲ್ತಾನರ ವಾಸ್ತುಶಿಲ್ಪ
+    status: machine
+    method: draft
+    source: Sultanate Architecture
+  gsp.art.0015:
+    label: ಪ್ರಾಂತೀಯ ಶೈಲಿಗಳು
+    status: machine
+    method: draft
+    source: Provincial Styles
+  gsp.art.0016:
+    label: ಮೊಘಲ್ ವಾಸ್ತುಶಿಲ್ಪ
+    status: machine
+    method: draft
+    source: Mughal Architecture
+  gsp.art.0017:
+    label: ವಸಾಹತುಶಾಹಿ ಮತ್ತು ಆಧುನಿಕ ವಾಸ್ತುಶಿಲ್ಪ
+    status: machine
+    method: draft
+    source: Colonial & Modern Architecture
+  gsp.art.0018:
+    label: ಚಿತ್ರಕಲೆ
+    status: machine
+    method: draft
+    source: Painting
+  gsp.art.0019:
+    label: ಭಿತ್ತಿಚಿತ್ರ ಕಲೆ
+    status: machine
+    method: draft
+    source: Mural Painting
+  gsp.art.0020:
+    label: ಕಿರುಚಿತ್ರ ಕಲೆ
+    status: machine
+    method: draft
+    source: Miniature Painting
+  gsp.art.0021:
+    label: ಮೊಘಲ್ ಚಿತ್ರಕಲೆ
+    status: machine
+    method: draft
+    source: Mughal Painting
+  gsp.art.0022:
+    label: ರಾಜಸ್ಥಾನಿ ಚಿತ್ರಕಲೆ
+    status: machine
+    method: draft
+    source: Rajasthani Painting
+  gsp.art.0023:
+    label: ಪಹಾಡಿ ಚಿತ್ರಕಲೆ
+    status: machine
+    method: draft
+    source: Pahari Painting
+  gsp.art.0024:
+    label: ಪಾಲ ಮತ್ತು ದಖನಿ ಚಿತ್ರಕಲೆ
+    status: machine
+    method: draft
+    source: Pala & Deccani Painting
+  gsp.art.0025:
+    label: ಜಾನಪದ ಮತ್ತು ಬುಡಕಟ್ಟು ಚಿತ್ರಕಲೆ
+    status: machine
+    method: draft
+    source: Folk & Tribal Painting
+  gsp.art.0026:
+    label: ಆಧುನಿಕ ಭಾರತೀಯ ಕಲೆ
+    status: machine
+    method: draft
+    source: Modern Indian Art
+  gsp.art.0027:
+    label: ಪ್ರದರ್ಶನ ಕಲೆಗಳು
+    status: machine
+    method: draft
+    source: Performing Arts
+  gsp.art.0028:
+    label: ಶಾಸ್ತ್ರೀಯ ನೃತ್ಯಗಳು
+    status: machine
+    method: draft
+    source: Classical Dances
+  gsp.art.0029:
+    label: ಜಾನಪದ ನೃತ್ಯಗಳು
+    status: machine
+    method: draft
+    source: Folk Dances
+  gsp.art.0030:
+    label: ಶಾಸ್ತ್ರೀಯ ಸಂಗೀತ
+    status: machine
+    method: draft
+    source: Classical Music
+  gsp.art.0031:
+    label: ಹಿಂದೂಸ್ತಾನಿ ಸಂಗೀತ
+    status: machine
+    method: draft
+    source: Hindustani Music
+  gsp.art.0032:
+    label: ಕರ್ನಾಟಕ ಸಂಗೀತ
+    status: machine
+    method: draft
+    source: Carnatic Music
+  gsp.art.0033:
+    label: ಸಂಗೀತ ವಾದ್ಯಗಳು
+    status: machine
+    method: draft
+    source: Musical Instruments
+  gsp.art.0034:
+    label: ರಂಗಭೂಮಿ ಮತ್ತು ಗೊಂಬೆಯಾಟ
+    status: machine
+    method: draft
+    source: Theatre & Puppetry
+  gsp.art.0035:
+    label: ಸಾಹಿತ್ಯ ಮತ್ತು ಭಾಷೆಗಳು
+    status: machine
+    method: draft
+    source: Literature & Languages
+  gsp.art.0036:
+    label: ಸಂಸ್ಕೃತ ಸಾಹಿತ್ಯ
+    status: machine
+    method: draft
+    source: Sanskrit Literature
+  gsp.art.0037:
+    label: ಪ್ರಾದೇಶಿಕ ಸಾಹಿತ್ಯ
+    status: machine
+    method: draft
+    source: Regional Literature
+  gsp.art.0038:
+    label: ಶಾಸ್ತ್ರೀಯ ಭಾಷೆಗಳು ಮತ್ತು ಲಿಪಿಗಳು
+    status: machine
+    method: draft
+    source: Classical Languages & Scripts
+  gsp.art.0039:
+    label: ಧರ್ಮ ಮತ್ತು ತತ್ವಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Religion & Philosophy
+  gsp.art.0040:
+    label: ಭಾರತೀಯ ತತ್ವಶಾಸ್ತ್ರದ ಶಾಖೆಗಳು
+    status: machine
+    method: draft
+    source: Schools of Indian Philosophy
+  gsp.art.0041:
+    label: ಧಾರ್ಮಿಕ ಪರಂಪರೆಗಳು
+    status: machine
+    method: draft
+    source: Religious Traditions
+  gsp.art.0042:
+    label: ಹಬ್ಬಗಳು, ಕರಕುಶಲ ಮತ್ತು ಪರಂಪರೆ
+    status: machine
+    method: draft
+    source: Festivals, Crafts & Heritage
+  gsp.art.0043:
+    label: ಜಾತ್ರೆಗಳು ಮತ್ತು ಹಬ್ಬಗಳು
+    status: machine
+    method: draft
+    source: Fairs & Festivals
+  gsp.art.0044:
+    label: ಕರಕುಶಲ, ಜವಳಿ ಮತ್ತು ಭೌಗೋಳಿಕ ಸೂಚಕಗಳು
+    aliases:
+    - GI ಟ್ಯಾಗ್
+    status: machine
+    method: draft
+    source: Handicrafts, Textiles & GI Tags
+  gsp.art.0045:
+    label: ಭಾರತದ ಯುನೆಸ್ಕೊ ವಿಶ್ವ ಪರಂಪರೆಯ ತಾಣಗಳು
+    status: machine
+    method: draft
+    source: UNESCO World Heritage Sites in India
+  gsp.art.0046:
+    label: ಅಮೂರ್ತ ಸಾಂಸ್ಕೃತಿಕ ಪರಂಪರೆ
+    status: machine
+    method: draft
+    source: Intangible Cultural Heritage
+  gsp.art.0047:
+    label: ಸಮರ ಕಲೆಗಳು ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಕ್ರೀಡೆಗಳು
+    status: machine
+    method: draft
+    source: Martial Arts & Traditional Sports
+  gsp.art.0048:
+    label: ಭಾರತೀಯ ಜ್ಞಾನ ಪರಂಪರೆಗಳು
+    status: machine
+    method: draft
+    source: Indian Knowledge Traditions
+  gsp.art.0049:
+    label: ಗಣಿತ ಮತ್ತು ಖಗೋಳಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Mathematics & Astronomy
+  gsp.art.0050:
+    label: ವೈದ್ಯಕೀಯ ಮತ್ತು ಆರೋಗ್ಯ ಪದ್ಧತಿಗಳು
+    status: machine
+    method: draft
+    source: Medicine & Health Systems
+  gsp.art.0051:
+    label: ಲೋಹಶಾಸ್ತ್ರ ಮತ್ತು ಎಂಜಿನಿಯರಿಂಗ್
+    status: machine
+    method: draft
+    source: Metallurgy & Engineering
+  gsp.art.0052:
+    label: ಪಂಚಾಂಗಗಳು, ಚಿಹ್ನೆಗಳು ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Calendars, Symbols & Cultural Institutions
+  gsp.art.0053:
+    label: ಪಂಚಾಂಗಗಳು ಮತ್ತು ಶಕೆಗಳು
+    status: machine
+    method: draft
+    source: Calendars & Eras
+  gsp.art.0054:
+    label: ರಾಷ್ಟ್ರೀಯ ಚಿಹ್ನೆಗಳು
+    status: machine
+    method: draft
+    source: National Symbols
+  gsp.art.0055:
+    label: ಸಾಂಸ್ಕೃತಿಕ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Cultural Institutions
+  gsp.art.0056:
+    label: ಪರಂಪರೆ ಸಂರಕ್ಷಣೆ ಮತ್ತು ಯೋಜನೆಗಳು
+    status: machine
+    method: draft
+    source: Heritage Conservation & Schemes
+  gsp.art.0057:
+    label: ಸಾಂಸ್ಕೃತಿಕ ಮತ್ತು ಸಾಹಿತ್ಯಿಕ ಪ್ರಶಸ್ತಿಗಳು
+    status: machine
+    method: draft
+    source: Cultural & Literary Awards
+  gsp.art.0058:
+    label: ಕರ್ನಾಟಕದ ಕಲೆ ಮತ್ತು ಸಂಸ್ಕೃತಿ
+    status: machine
+    method: draft
+    source: Art & Culture of Karnataka
+  gsp.art.0059:
+    label: ಕರ್ನಾಟಕದ ದೇವಾಲಯ ಮತ್ತು ಸ್ಮಾರಕ ವಾಸ್ತುಶಿಲ್ಪ
+    status: machine
+    method: draft
+    source: Temple & Monument Architecture of Karnataka
+  gsp.art.0060:
+    label: ಚಾಲುಕ್ಯ ವಾಸ್ತುಶಿಲ್ಪ
+    status: machine
+    method: draft
+    source: Chalukya Architecture
+  gsp.art.0061:
+    label: ಹೊಯ್ಸಳ ವಾಸ್ತುಶಿಲ್ಪ
+    status: machine
+    method: draft
+    source: Hoysala Architecture
+  gsp.art.0062:
+    label: ವಿಜಯನಗರ ವಾಸ್ತುಶಿಲ್ಪ
+    status: machine
+    method: draft
+    source: Vijayanagara Architecture
+  gsp.art.0063:
+    label: ಕರ್ನಾಟಕದ ಇತರ ಸ್ಮಾರಕಗಳು
+    status: machine
+    method: draft
+    source: Other Monuments of Karnataka
+  gsp.art.0064:
+    label: ಕರ್ನಾಟಕದ ಯಕ್ಷಗಾನ, ರಂಗಭೂಮಿ ಮತ್ತು ಗೊಂಬೆಯಾಟ
+    status: machine
+    method: draft
+    source: Yakshagana, Theatre & Puppetry of Karnataka
+  gsp.art.0065:
+    label: ಕರ್ನಾಟಕದ ಜಾನಪದ ಕಲೆಗಳು ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಕ್ರೀಡೆಗಳು
+    status: machine
+    method: draft
+    source: Folk Arts & Traditional Sports of Karnataka
+  gsp.art.0066:
+    label: ಕರ್ನಾಟಕದ ಚಿತ್ರಕಲೆ, ಕರಕುಶಲ ಮತ್ತು GI ಉತ್ಪನ್ನಗಳು
+    status: machine
+    method: draft
+    source: Painting, Crafts & GI Products of Karnataka
+  gsp.art.0067:
+    label: ಕನ್ನಡ ಸಾಹಿತ್ಯ
+    status: machine
+    method: draft
+    source: Kannada Literature
+  gsp.art.0068:
+    label: ಕರ್ನಾಟಕದ ಹಬ್ಬಗಳು
+    status: machine
+    method: draft
+    source: Festivals of Karnataka
+  gsp.art.0069:
+    label: ಕರ್ನಾಟಕದ ಸಂಗೀತ
+    status: machine
+    method: draft
+    source: Music of Karnataka
+  gsp.art.0070:
+    label: ಕೃಷಿ ಮತ್ತು ನೀರಾವರಿ ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Agricultural & Irrigation Technology
+  gsp.cmp.0001:
+    label: ಗಣಕಯಂತ್ರ ಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Computer Knowledge
+  gsp.cmp.0002:
+    label: ಗಣಕಯಂತ್ರದ ಮೂಲತತ್ವಗಳು
+    status: machine
+    method: draft
+    source: Computer Fundamentals
+  gsp.cmp.0003:
+    label: ಗಣಕಯಂತ್ರದ ಇತಿಹಾಸ ಮತ್ತು ಪೀಳಿಗೆಗಳು
+    status: machine
+    method: draft
+    source: History & Generations of Computers
+  gsp.cmp.0004:
+    label: ಗಣಕಯಂತ್ರಗಳ ವಿಧಗಳು
+    status: machine
+    method: draft
+    source: Types of Computers
+  gsp.cmp.0005:
+    label: ಸಂಖ್ಯಾ ಪದ್ಧತಿಗಳು ಮತ್ತು ದತ್ತಾಂಶ ನಿರೂಪಣೆ
+    status: machine
+    method: draft
+    source: Number Systems & Data Representation
+  gsp.cmp.0006:
+    label: ಗಣಕಯಂತ್ರ ಯಂತ್ರಾಂಶ
+    status: machine
+    method: draft
+    source: Computer Hardware
+  gsp.cmp.0007:
+    label: ಸಿಪಿಯು ಮತ್ತು ಮದರ್‌ಬೋರ್ಡ್
+    status: machine
+    method: draft
+    source: CPU & Motherboard
+  gsp.cmp.0008:
+    label: ಸ್ಮರಣಶಕ್ತಿ ಮತ್ತು ಸಂಗ್ರಹಣೆ
+    status: machine
+    method: draft
+    source: Memory & Storage
+  gsp.cmp.0009:
+    label: ಇನ್‌ಪುಟ್ ಮತ್ತು ಔಟ್‌ಪುಟ್ ಸಾಧನಗಳು
+    status: machine
+    method: draft
+    source: Input & Output Devices
+  gsp.cmp.0010:
+    label: ತಂತ್ರಾಂಶ ಮತ್ತು ಕಾರ್ಯಾಚರಣಾ ವ್ಯವಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Software & Operating Systems
+  gsp.cmp.0011:
+    label: ತಂತ್ರಾಂಶದ ವಿಧಗಳು
+    status: machine
+    method: draft
+    source: Types of Software
+  gsp.cmp.0012:
+    label: ಕಾರ್ಯಾಚರಣಾ ವ್ಯವಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Operating Systems
+  gsp.cmp.0013:
+    label: ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಗಳು ಮತ್ತು ಅನುವಾದಕಗಳು
+    status: machine
+    method: draft
+    source: Programming Languages & Translators
+  gsp.cmp.0014:
+    label: ಕಚೇರಿ ತಂತ್ರಾಂಶ
+    status: machine
+    method: draft
+    source: Office Software
+  gsp.cmp.0015:
+    label: ಪದ ಸಂಸ್ಕರಣೆ
+    aliases:
+    - ವರ್ಡ್ ಪ್ರೋಸೆಸಿಂಗ್
+    status: machine
+    method: draft
+    source: Word Processing
+  gsp.cmp.0016:
+    label: ಸ್ಪ್ರೆಡ್‌ಶೀಟ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Spreadsheets
+  gsp.cmp.0017:
+    label: ಪ್ರಸ್ತುತಿ ಮತ್ತು ಇತರ ಕಚೇರಿ ಉಪಕರಣಗಳು
+    status: machine
+    method: draft
+    source: Presentations & Other Office Tools
+  gsp.cmp.0018:
+    label: ಕೀಬೋರ್ಡ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Keyboard Shortcuts
+  gsp.cmp.0019:
+    label: ಜಾಲಗಳು ಮತ್ತು ಅಂತರ್ಜಾಲ
+    status: machine
+    method: draft
+    source: Networks & Internet
+  gsp.cmp.0020:
+    label: ಜಾಲಗಳ ವಿಧಗಳು ಮತ್ತು ಟೋಪಾಲಜಿಗಳು
+    status: machine
+    method: draft
+    source: Types & Topologies of Networks
+  gsp.cmp.0021:
+    label: ಜಾಲ ಮಾದರಿಗಳು ಮತ್ತು ಶಿಷ್ಟಾಚಾರಗಳು
+    status: machine
+    method: draft
+    source: Network Models & Protocols
+  gsp.cmp.0022:
+    label: ಅಂತರ್ಜಾಲ, ವೆಬ್ ಮತ್ತು ಇಮೇಲ್
+    status: machine
+    method: draft
+    source: Internet, Web & Email
+  gsp.cmp.0023:
+    label: ದತ್ತಸಂಚಯಗಳು ಮತ್ತು ಗಣಕ ಭದ್ರತೆ
+    status: machine
+    method: draft
+    source: Databases & Computer Security
+  gsp.cmp.0024:
+    label: ದತ್ತಸಂಚಯ ಮತ್ತು ಡಿಬಿಎಂಎಸ್
+    status: machine
+    method: draft
+    source: Databases & DBMS
+  gsp.cmp.0025:
+    label: ಮಾಲ್‌ವೇರ್ ಮತ್ತು ಗಣಕ ರಕ್ಷಣೆ
+    status: machine
+    method: draft
+    source: Malware & Computer Protection
+  gsp.cmp.0026:
+    label: ಗಣಕಯಂತ್ರ ಸಂಕ್ಷಿಪ್ತ ರೂಪಗಳು
+    status: machine
+    method: draft
+    source: Computer Abbreviations
+  gsp.cmp.0027:
+    label: ಕನ್ನಡ ಗಣಕೀಕರಣ
+    status: machine
+    method: draft
+    source: Kannada Computing
+  gsp.cmp.0028:
+    label: ಕನ್ನಡ ತಂತ್ರಾಂಶ ಮತ್ತು ಅಕ್ಷರಶೈಲಿಗಳು
+    aliases:
+    - ಕನ್ನಡ ಫಾಂಟ್‌ಗಳು
+    - ನುಡಿ
+    status: machine
+    method: draft
+    source: Kannada Software & Fonts
+  gsp.cmp.0029:
+    label: ಕಂಪ್ಯೂಟರ್ ವಿಜ್ಞಾನದ ಮೂಲತತ್ವಗಳು
+    status: machine
+    method: draft
+    source: Computer Science Fundamentals
+  gsp.cmp.0030:
+    label: ಕಂಪ್ಯೂಟರ್ ರಚನೆ ಮತ್ತು ಡಿಜಿಟಲ್ ತರ್ಕ
+    status: machine
+    method: draft
+    source: Computer Architecture & Digital Logic
+  gsp.cmp.0031:
+    label: ಕಾರ್ಯಾಚರಣಾ ವ್ಯವಸ್ಥೆಯ ಪರಿಕಲ್ಪನೆಗಳು
+    status: machine
+    method: draft
+    source: Operating System Concepts
+  gsp.cmp.0032:
+    label: ನೆಟ್‌ವರ್ಕಿಂಗ್ ಪ್ರೋಟೋಕಾಲ್‌ಗಳು ಮತ್ತು ಐಪಿ ವಿಳಾಸ
+    status: machine
+    method: draft
+    source: Networking Protocols & IP Addressing
+  gsp.cmp.0033:
+    label: ದತ್ತಾಂಶ ರಚನೆಗಳು ಮತ್ತು ಕ್ರಮಾವಳಿಗಳು
+    status: machine
+    method: draft
+    source: Data Structures & Algorithms
+  gsp.cmp.0034:
+    label: ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಮತ್ತು ವೆಬ್ ತಂತ್ರಜ್ಞಾನಗಳು
+    status: machine
+    method: draft
+    source: Programming & Web Technologies
+  gsp.cmp.0035:
+    label: ದತ್ತಸಂಚಯ ವಿನ್ಯಾಸ ಮತ್ತು ವಹಿವಾಟುಗಳು
+    status: machine
+    method: draft
+    source: Database Design & Transactions
+  gsp.cmp.0036:
+    label: ತಂತ್ರಾಂಶ ಎಂಜಿನಿಯರಿಂಗ್
+    status: machine
+    method: draft
+    source: Software Engineering
+  gsp.eco.0001:
+    label: ಆರ್ಥಿಕತೆ
+    aliases:
+    - ಭಾರತದ ಆರ್ಥಿಕತೆ
+    - ಅರ್ಥಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Economy
+  gsp.eco.0002:
+    label: ಮೂಲ ಪರಿಕಲ್ಪನೆಗಳು ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ಆದಾಯ
+    status: machine
+    method: draft
+    source: Basic Concepts & National Income
+  gsp.eco.0003:
+    label: ಅರ್ಥಶಾಸ್ತ್ರದ ಮೂಲ ಪರಿಕಲ್ಪನೆಗಳು
+    status: machine
+    method: draft
+    source: Basic Economic Concepts
+  gsp.eco.0004:
+    label: ರಾಷ್ಟ್ರೀಯ ಆದಾಯ
+    aliases:
+    - ಒಟ್ಟು ದೇಶೀಯ ಉತ್ಪನ್ನ
+    - GDP
+    status: machine
+    method: draft
+    source: National Income
+  gsp.eco.0005:
+    label: ಬೆಳವಣಿಗೆ ಮತ್ತು ಅಭಿವೃದ್ಧಿ
+    status: machine
+    method: draft
+    source: Growth & Development
+  gsp.eco.0006:
+    label: ಹಣದುಬ್ಬರ
+    status: machine
+    method: draft
+    source: Inflation
+  gsp.eco.0007:
+    label: ಬಡತನ ಮತ್ತು ಅಸಮಾನತೆ
+    status: machine
+    method: draft
+    source: Poverty & Inequality
+  gsp.eco.0008:
+    label: ನಿರುದ್ಯೋಗ ಮತ್ತು ಕಾರ್ಮಿಕ
+    status: machine
+    method: draft
+    source: Unemployment & Labour
+  gsp.eco.0009:
+    label: ಯೋಜನಾ ವ್ಯವಸ್ಥೆ ಮತ್ತು ಅಭಿವೃದ್ಧಿ ತಂತ್ರ
+    status: machine
+    method: draft
+    source: Planning & Development Strategy
+  gsp.eco.0010:
+    label: ಪಂಚವಾರ್ಷಿಕ ಯೋಜನೆಗಳು
+    status: machine
+    method: draft
+    source: Five-Year Plans
+  gsp.eco.0011:
+    label: ಒಂದರಿಂದ ಏಳನೇ ಯೋಜನೆ (1951–1990)
+    status: machine
+    method: draft
+    source: First to Seventh Plans (1951–1990)
+  gsp.eco.0012:
+    label: ಎಂಟರಿಂದ ಹನ್ನೆರಡನೇ ಯೋಜನೆ (1992–2017)
+    status: machine
+    method: draft
+    source: Eighth to Twelfth Plans (1992–2017)
+  gsp.eco.0013:
+    label: ನೀತಿ ಆಯೋಗ ಮತ್ತು ಯೋಜನೋತ್ತರ ಕಾಲ
+    status: machine
+    method: draft
+    source: NITI Aayog & Post-Plan Era
+  gsp.eco.0014:
+    label: 1991ರ ಆರ್ಥಿಕ ಸುಧಾರಣೆಗಳು (LPG)
+    aliases:
+    - ಉದಾರೀಕರಣ, ಖಾಸಗೀಕರಣ, ಜಾಗತೀಕರಣ
+    status: machine
+    method: draft
+    source: 1991 Economic Reforms (LPG)
+  gsp.eco.0015:
+    label: ಒಳಗೊಳ್ಳುವ ಬೆಳವಣಿಗೆ ಮತ್ತು ಸಂಪನ್ಮೂಲ ಕ್ರೋಢೀಕರಣ
+    status: machine
+    method: draft
+    source: Inclusive Growth & Mobilisation of Resources
+  gsp.eco.0016:
+    label: ಪ್ರಾದೇಶಿಕ ಅಸಮತೋಲನ ಮತ್ತು ವಿಶೇಷ ಆರ್ಥಿಕ ವಲಯಗಳು
+    status: machine
+    method: draft
+    source: Regional Disparities & SEZs
+  gsp.eco.0017:
+    label: ವಿಕೇಂದ್ರೀಕೃತ ಯೋಜನೆ
+    status: machine
+    method: draft
+    source: Decentralised Planning
+  gsp.eco.0018:
+    label: ಹಣ, ಬ್ಯಾಂಕಿಂಗ್ ಮತ್ತು ಹಣಕಾಸು ಮಾರುಕಟ್ಟೆಗಳು
+    status: machine
+    method: draft
+    source: Money, Banking & Financial Markets
+  gsp.eco.0019:
+    label: ಹಣ ಮತ್ತು ಹಣದ ಪೂರೈಕೆ
+    status: machine
+    method: draft
+    source: Money & Money Supply
+  gsp.eco.0020:
+    label: ಆರ್‌ಬಿಐ ಮತ್ತು ಹಣಕಾಸು ನೀತಿ
+    aliases:
+    - ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್
+    status: machine
+    method: draft
+    source: RBI & Monetary Policy
+  gsp.eco.0021:
+    label: ಬ್ಯಾಂಕಿಂಗ್ ವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Banking System
+  gsp.eco.0022:
+    label: ಅನುತ್ಪಾದಕ ಆಸ್ತಿಗಳು ಮತ್ತು ದಿವಾಳಿತನ
+    aliases:
+    - NPA
+    status: machine
+    method: draft
+    source: NPAs & Insolvency
+  gsp.eco.0023:
+    label: ಹಣಕಾಸು ಸೇರ್ಪಡೆ
+    status: machine
+    method: draft
+    source: Financial Inclusion
+  gsp.eco.0024:
+    label: ಬಂಡವಾಳ ಮಾರುಕಟ್ಟೆಗಳು ಮತ್ತು ಎನ್‌ಬಿಎಫ್‌ಸಿಗಳು
+    status: machine
+    method: draft
+    source: Capital Markets & NBFCs
+  gsp.eco.0025:
+    label: ವಿಮೆ ಮತ್ತು ಪಿಂಚಣಿ
+    status: machine
+    method: draft
+    source: Insurance & Pensions
+  gsp.eco.0026:
+    label: ಡಿಜಿಟಲ್ ಪಾವತಿಗಳು ಮತ್ತು ಫಿನ್‌ಟೆಕ್
+    status: machine
+    method: draft
+    source: Digital Payments & Fintech
+  gsp.eco.0027:
+    label: ಸಾರ್ವಜನಿಕ ಹಣಕಾಸು ಮತ್ತು ವಿತ್ತೀಯ ನೀತಿ
+    status: machine
+    method: draft
+    source: Public Finance & Fiscal Policy
+  gsp.eco.0028:
+    label: 'ಕೇಂದ್ರ ಆಯವ್ಯಯ: ಸ್ವೀಕೃತಿಗಳು ಮತ್ತು ವೆಚ್ಚ'
+    status: machine
+    method: draft
+    source: 'Union Budget: Receipts & Expenditure'
+  gsp.eco.0029:
+    label: ಕೊರತೆಗಳು ಮತ್ತು FRBM
+    status: machine
+    method: draft
+    source: Deficits & FRBM
+  gsp.eco.0030:
+    label: ತೆರಿಗೆ ವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Taxation
+  gsp.eco.0031:
+    label: ನೇರ ತೆರಿಗೆಗಳು
+    status: machine
+    method: draft
+    source: Direct Taxes
+  gsp.eco.0032:
+    label: ಜಿಎಸ್‌ಟಿ ಮತ್ತು ಪರೋಕ್ಷ ತೆರಿಗೆಗಳು
+    aliases:
+    - ಸರಕು ಮತ್ತು ಸೇವಾ ತೆರಿಗೆ
+    status: machine
+    method: draft
+    source: GST & Indirect Taxes
+  gsp.eco.0033:
+    label: ಸಾರ್ವಜನಿಕ ಸಾಲ ಮತ್ತು ವಿತ್ತೀಯ ಒಕ್ಕೂಟ ವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Public Debt & Fiscal Federalism
+  gsp.eco.0034:
+    label: ಸಹಾಯಧನಗಳು
+    status: machine
+    method: draft
+    source: Subsidies
+  gsp.eco.0035:
+    label: ಕೃಷಿ ಮತ್ತು ಆಹಾರ ನಿರ್ವಹಣೆ
+    status: machine
+    method: draft
+    source: Agriculture & Food Management
+  gsp.eco.0036:
+    label: ಭಾರತದ ಆರ್ಥಿಕತೆಯಲ್ಲಿ ಕೃಷಿ
+    status: machine
+    method: draft
+    source: Agriculture in the Indian Economy
+  gsp.eco.0037:
+    label: ಭೂ ಸುಧಾರಣೆ ಮತ್ತು ಕೃಷಿ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Land Reforms & Agrarian Relations
+  gsp.eco.0038:
+    label: ಹಸಿರು ಕ್ರಾಂತಿ ಮತ್ತು ಕೃಷಿ ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Green Revolution & Farm Technology
+  gsp.eco.0039:
+    label: ನೀರಾವರಿ ಮತ್ತು ಒಣಭೂಮಿ ಕೃಷಿ
+    status: machine
+    method: draft
+    source: Irrigation & Dryland Farming
+  gsp.eco.0040:
+    label: ಕೃಷಿ ಒಳಸುರಿಗಳು, ಸಾಲ ಮತ್ತು ವಿಮೆ
+    status: machine
+    method: draft
+    source: Farm Inputs, Credit & Insurance
+  gsp.eco.0041:
+    label: ಕೃಷಿ ಬೆಲೆ ನಿಗದಿ ಮತ್ತು ಮಾರುಕಟ್ಟೆ
+    aliases:
+    - ಕನಿಷ್ಠ ಬೆಂಬಲ ಬೆಲೆ
+    status: machine
+    method: draft
+    source: Agricultural Pricing & Marketing
+  gsp.eco.0042:
+    label: ಆಹಾರ ಭದ್ರತೆ ಮತ್ತು ಪಡಿತರ ವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Food Security & PDS
+  gsp.eco.0043:
+    label: 'ಸಂಬಂಧಿತ ವಲಯಗಳು: ಜಾನುವಾರು, ಹೈನುಗಾರಿಕೆ ಮತ್ತು ಮೀನುಗಾರಿಕೆ'
+    status: machine
+    method: draft
+    source: 'Allied Sectors: Livestock, Dairy & Fisheries'
+  gsp.eco.0044:
+    label: ಆಹಾರ ಸಂಸ್ಕರಣೆ ಮತ್ತು ಪೂರೈಕೆ ಸರಪಳಿ
+    status: machine
+    method: draft
+    source: Food Processing & Supply Chain
+  gsp.eco.0045:
+    label: ಕೈಗಾರಿಕೆ ಮತ್ತು ಸೇವೆಗಳು
+    status: machine
+    method: draft
+    source: Industry & Services
+  gsp.eco.0046:
+    label: ಕೈಗಾರಿಕಾ ನೀತಿ
+    status: machine
+    method: draft
+    source: Industrial Policy
+  gsp.eco.0047:
+    label: ಉತ್ಪಾದನೆ ಮತ್ತು ಮೇಕ್ ಇನ್ ಇಂಡಿಯಾ
+    status: machine
+    method: draft
+    source: Manufacturing & Make in India
+  gsp.eco.0048:
+    label: ಸೂಕ್ಷ್ಮ, ಸಣ್ಣ ಮತ್ತು ಮಧ್ಯಮ ಉದ್ಯಮಗಳು
+    aliases:
+    - MSME
+    status: machine
+    method: draft
+    source: MSMEs
+  gsp.eco.0049:
+    label: ಸಾರ್ವಜನಿಕ ವಲಯ ಮತ್ತು ಬಂಡವಾಳ ಹಿಂತೆಗೆತ
+    status: machine
+    method: draft
+    source: Public Sector & Disinvestment
+  gsp.eco.0050:
+    label: ಸೇವಾ ವಲಯ
+    status: machine
+    method: draft
+    source: Services Sector
+  gsp.eco.0051:
+    label: ವ್ಯಾಪಾರ ಪರಿಸರ ಮತ್ತು ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Business Environment & Startups
+  gsp.eco.0052:
+    label: ಮೂಲಸೌಕರ್ಯ ಮತ್ತು ಹೂಡಿಕೆ ಮಾದರಿಗಳು
+    status: machine
+    method: draft
+    source: Infrastructure & Investment Models
+  gsp.eco.0053:
+    label: ಸಾರಿಗೆ ಮತ್ತು ಸರಕು ಸಾಗಣೆ
+    status: machine
+    method: draft
+    source: Transport & Logistics
+  gsp.eco.0054:
+    label: ಇಂಧನ ಮತ್ತು ವಿದ್ಯುತ್ ವಲಯ
+    status: machine
+    method: draft
+    source: Energy & Power Sector
+  gsp.eco.0055:
+    label: ನಗರ ಮತ್ತು ಡಿಜಿಟಲ್ ಮೂಲಸೌಕರ್ಯ
+    status: machine
+    method: draft
+    source: Urban & Digital Infrastructure
+  gsp.eco.0056:
+    label: ಹೂಡಿಕೆ ಮಾದರಿಗಳು ಮತ್ತು ಮೂಲಸೌಕರ್ಯ ಹಣಕಾಸು
+    status: machine
+    method: draft
+    source: Investment Models & Infrastructure Finance
+  gsp.eco.0057:
+    label: ಬಾಹ್ಯ ವಲಯ
+    status: machine
+    method: draft
+    source: External Sector
+  gsp.eco.0058:
+    label: ಪಾವತಿ ಶಿಲ್ಕು
+    status: machine
+    method: draft
+    source: Balance of Payments
+  gsp.eco.0059:
+    label: ವಿನಿಮಯ ದರ ಮತ್ತು ವಿದೇಶಿ ವಿನಿಮಯ ಸಂಗ್ರಹ
+    status: machine
+    method: draft
+    source: Exchange Rate & Forex Reserves
+  gsp.eco.0060:
+    label: ವಿದೇಶಿ ವ್ಯಾಪಾರ ಮತ್ತು ವ್ಯಾಪಾರ ನೀತಿ
+    status: machine
+    method: draft
+    source: Foreign Trade & Trade Policy
+  gsp.eco.0061:
+    label: ವಿದೇಶಿ ಹೂಡಿಕೆ
+    status: machine
+    method: draft
+    source: Foreign Investment
+  gsp.eco.0062:
+    label: ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು
+    status: machine
+    method: draft
+    source: Trade Agreements
+  gsp.eco.0063:
+    label: ಅಂತರರಾಷ್ಟ್ರೀಯ ಆರ್ಥಿಕ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: International Economic Organisations
+  gsp.eco.0064:
+    label: ಐಎಂಎಫ್ ಮತ್ತು ವಿಶ್ವ ಬ್ಯಾಂಕ್ ಸಮೂಹ
+    status: machine
+    method: draft
+    source: IMF & World Bank Group
+  gsp.eco.0065:
+    label: ವಿಶ್ವ ವ್ಯಾಪಾರ ಸಂಸ್ಥೆ ಮತ್ತು ವ್ಯಾಪಾರ ಮಾತುಕತೆಗಳು
+    aliases:
+    - WTO
+    status: machine
+    method: draft
+    source: WTO & Trade Negotiations
+  gsp.eco.0066:
+    label: ಅಭಿವೃದ್ಧಿ ಬ್ಯಾಂಕುಗಳು ಮತ್ತು ಆರ್ಥಿಕ ಗುಂಪುಗಳು
+    status: machine
+    method: draft
+    source: Development Banks & Economic Groupings
+  gsp.eco.0067:
+    label: ಆರ್ಥಿಕ ವರದಿಗಳು ಮತ್ತು ಸೂಚ್ಯಂಕಗಳು
+    status: machine
+    method: draft
+    source: Economic Reports & Indices
+  gsp.eco.0068:
+    label: ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ
+    status: machine
+    method: draft
+    source: Rural Development
+  gsp.eco.0069:
+    label: ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿಯ ಮಾರ್ಗಗಳು
+    status: machine
+    method: draft
+    source: Approaches to Rural Development
+  gsp.eco.0070:
+    label: ಬಡತನ ನಿರ್ಮೂಲನೆ ಮತ್ತು ಉದ್ಯೋಗ ಕಾರ್ಯಕ್ರಮಗಳು
+    status: machine
+    method: draft
+    source: Poverty Alleviation & Employment Programmes
+  gsp.eco.0071:
+    label: ಗ್ರಾಮೀಣ ಮೂಲಸೌಕರ್ಯ
+    status: machine
+    method: draft
+    source: Rural Infrastructure
+  gsp.eco.0072:
+    label: ಗ್ರಾಮೀಣ ಹಣಕಾಸು, ಸ್ವಸಹಾಯ ಗುಂಪುಗಳು ಮತ್ತು ಕಿರುಹಣಕಾಸು
+    status: machine
+    method: draft
+    source: Rural Finance, SHGs & Microfinance
+  gsp.eco.0073:
+    label: ಸಾಮುದಾಯಿಕ ಆಸ್ತಿ ಸಂಪನ್ಮೂಲಗಳು
+    status: machine
+    method: draft
+    source: Common Property Resources
+  gsp.eco.0074:
+    label: ಕರ್ನಾಟಕದ ಆರ್ಥಿಕತೆ
+    status: machine
+    method: draft
+    source: Economy of Karnataka
+  gsp.eco.0075:
+    label: ಕರ್ನಾಟಕದ ಆರ್ಥಿಕತೆಯ ಬೆಳವಣಿಗೆ ಮತ್ತು ರಚನೆ
+    status: machine
+    method: draft
+    source: Growth & Structure of Karnataka's Economy
+  gsp.eco.0076:
+    label: ಕರ್ನಾಟಕದ ರಾಜ್ಯ ಹಣಕಾಸು
+    status: machine
+    method: draft
+    source: State Finances of Karnataka
+  gsp.eco.0077:
+    label: ಕರ್ನಾಟಕದ ಕೃಷಿ ಮತ್ತು ಗ್ರಾಮೀಣ ಮಾರುಕಟ್ಟೆಗಳು
+    status: machine
+    method: draft
+    source: Agriculture & Rural Markets of Karnataka
+  gsp.eco.0078:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಕೈಗಾರಿಕೆ, ಐಟಿ ಮತ್ತು ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Industry, IT & Startups in Karnataka
+  gsp.eco.0079:
+    label: ಕರ್ನಾಟಕದ ರಫ್ತು ಮತ್ತು ಹೂಡಿಕೆ
+    status: machine
+    method: draft
+    source: Karnataka's Exports & Investment
+  gsp.eco.0080:
+    label: ಕರ್ನಾಟಕದ ಮೂಲಸೌಕರ್ಯ
+    status: machine
+    method: draft
+    source: Infrastructure of Karnataka
+  gsp.eco.0081:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಪ್ರಾದೇಶಿಕ ಅಸಮತೋಲನ
+    status: machine
+    method: draft
+    source: Regional Disparities in Karnataka
+  gsp.eco.0082:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಯೋಜನೆ ಮತ್ತು ವಿಕೇಂದ್ರೀಕೃತ ಯೋಜನೆ
+    status: machine
+    method: draft
+    source: Planning & Decentralised Planning in Karnataka
+  gsp.eco.0083:
+    label: ಕರ್ನಾಟಕದ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳು
+    status: machine
+    method: draft
+    source: Welfare Schemes of Karnataka
+  gsp.eco.0084:
+    label: ಪಂಚ ಗ್ಯಾರಂಟಿಗಳು
+    aliases:
+    - ಐದು ಗ್ಯಾರಂಟಿಗಳು
+    - ಗ್ಯಾರಂಟಿ ಯೋಜನೆಗಳು
+    status: machine
+    method: draft
+    source: Five Guarantees
+  gsp.eco.0085:
+    label: ಕರ್ನಾಟಕದ ಇತರ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳು
+    status: machine
+    method: draft
+    source: Other Welfare Schemes of Karnataka
+  gsp.eco.0086:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ
+    status: machine
+    method: draft
+    source: Rural Development in Karnataka
+  gsp.eco.0087:
+    label: ಗಣಿಗಾರಿಕೆ ಮತ್ತು ಖನಿಜ ನೀತಿ
+    status: machine
+    method: draft
+    source: Mining & Mineral Policy
+  gsp.eco.0088:
+    label: ಗ್ರಾಹಕ ಸಂರಕ್ಷಣೆ
+    status: machine
+    method: draft
+    source: Consumer Protection
+  gsp.eco.0089:
+    label: 'ವಿತ್ತೀಯ ನೀತಿ: ಉದ್ದೇಶಗಳು ಮತ್ತು ಸಾಧನಗಳು'
+    status: machine
+    method: draft
+    source: 'Fiscal Policy: Objectives & Instruments'
+  gsp.eco.0090:
+    label: ನಿರ್ವಹಣೆಯ ತತ್ವಗಳು ಮತ್ತು ವ್ಯವಹಾರ ತಂತ್ರ
+    status: machine
+    method: draft
+    source: Principles of Management & Business Strategy
+  gsp.env.0001:
+    label: ಪರಿಸರ ಮತ್ತು ಪರಿಸರ ವಿಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Environment & Ecology
+  gsp.env.0002:
+    label: ಪರಿಸರ ವಿಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Ecology
+  gsp.env.0003:
+    label: ಪರಿಸರ ವ್ಯವಸ್ಥೆಯ ರಚನೆ ಮತ್ತು ಶಕ್ತಿ ಹರಿವು
+    status: machine
+    method: draft
+    source: Ecosystem Structure & Energy Flow
+  gsp.env.0004:
+    label: ಜೈವಿಕ-ಭೂ-ರಾಸಾಯನಿಕ ಚಕ್ರಗಳು
+    status: machine
+    method: draft
+    source: Biogeochemical Cycles
+  gsp.env.0005:
+    label: ಪರಿಸರ ಅನುಕ್ರಮ ಮತ್ತು ಪರಸ್ಪರ ಕ್ರಿಯೆಗಳು
+    status: machine
+    method: draft
+    source: Ecological Succession & Interactions
+  gsp.env.0006:
+    label: ಪರಿಸರ ವ್ಯವಸ್ಥೆಯ ವಿಧಗಳು
+    status: machine
+    method: draft
+    source: Ecosystem Types
+  gsp.env.0007:
+    label: ಜೀವವೈವಿಧ್ಯ ಮತ್ತು ಸಂರಕ್ಷಣೆ
+    status: machine
+    method: draft
+    source: Biodiversity & Conservation
+  gsp.env.0008:
+    label: ಜೀವವೈವಿಧ್ಯದ ಪರಿಕಲ್ಪನೆಗಳು
+    status: machine
+    method: draft
+    source: Biodiversity Concepts
+  gsp.env.0009:
+    label: ಸ್ವಸ್ಥಾನ ಸಂರಕ್ಷಣೆ
+    aliases:
+    - ಇನ್-ಸಿಟು ಸಂರಕ್ಷಣೆ
+    status: machine
+    method: draft
+    source: In-Situ Conservation
+  gsp.env.0010:
+    label: ಪರಸ್ಥಾನ ಸಂರಕ್ಷಣೆ
+    aliases:
+    - ಎಕ್ಸ್-ಸಿಟು ಸಂರಕ್ಷಣೆ
+    status: machine
+    method: draft
+    source: Ex-Situ Conservation
+  gsp.env.0011:
+    label: ಅಳಿವಿನಂಚಿನ ಪ್ರಭೇದಗಳು ಮತ್ತು ಐಯುಸಿಎನ್ ಕೆಂಪು ಪಟ್ಟಿ
+    status: machine
+    method: draft
+    source: Threatened Species & IUCN Red List
+  gsp.env.0012:
+    label: ವನ್ಯಜೀವಿ ಸಂರಕ್ಷಣಾ ಯೋಜನೆಗಳು
+    status: machine
+    method: draft
+    source: Wildlife Conservation Projects
+  gsp.env.0013:
+    label: ಆಕ್ರಮಣಕಾರಿ ಪ್ರಭೇದಗಳು
+    status: machine
+    method: draft
+    source: Invasive Species
+  gsp.env.0014:
+    label: ಮಾಲಿನ್ಯ ಮತ್ತು ತ್ಯಾಜ್ಯ
+    status: machine
+    method: draft
+    source: Pollution & Waste
+  gsp.env.0015:
+    label: ವಾಯು ಮಾಲಿನ್ಯ
+    status: machine
+    method: draft
+    source: Air Pollution
+  gsp.env.0016:
+    label: ಜಲ ಮಾಲಿನ್ಯ
+    status: machine
+    method: draft
+    source: Water Pollution
+  gsp.env.0017:
+    label: ಭೂ ಅವನತಿ ಮತ್ತು ಮರುಭೂಮೀಕರಣ
+    status: machine
+    method: draft
+    source: Land Degradation & Desertification
+  gsp.env.0018:
+    label: ತ್ಯಾಜ್ಯ ನಿರ್ವಹಣೆ
+    status: machine
+    method: draft
+    source: Waste Management
+  gsp.env.0019:
+    label: ಪರಿಹಾರ ಮತ್ತು ಸ್ವಚ್ಛ ತಂತ್ರಜ್ಞಾನಗಳು
+    status: machine
+    method: draft
+    source: Remediation & Clean Technologies
+  gsp.env.0020:
+    label: ಹವಾಮಾನ ಬದಲಾವಣೆ
+    status: machine
+    method: draft
+    source: Climate Change
+  gsp.env.0021:
+    label: ಹವಾಮಾನ ಬದಲಾವಣೆಯ ವಿಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Climate Change Science
+  gsp.env.0022:
+    label: ಓಝೋನ್ ಕ್ಷಯ
+    status: machine
+    method: draft
+    source: Ozone Depletion
+  gsp.env.0023:
+    label: UNFCCC, ಕ್ಯೋಟೋ ಮತ್ತು ಪ್ಯಾರಿಸ್
+    status: machine
+    method: draft
+    source: UNFCCC, Kyoto & Paris
+  gsp.env.0024:
+    label: ಇಂಗಾಲ ಮಾರುಕಟ್ಟೆಗಳು ಮತ್ತು ಹವಾಮಾನ ಹಣಕಾಸು
+    status: machine
+    method: draft
+    source: Carbon Markets & Climate Finance
+  gsp.env.0025:
+    label: ಭಾರತದ ಹವಾಮಾನ ಕ್ರಮಗಳು
+    status: machine
+    method: draft
+    source: India's Climate Action
+  gsp.env.0026:
+    label: ಪರಿಸರ ಕಾನೂನುಗಳು, ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಒಡಂಬಡಿಕೆಗಳು
+    status: machine
+    method: draft
+    source: Environmental Laws, Institutions & Conventions
+  gsp.env.0027:
+    label: ಪರಿಸರ ಅಧಿನಿಯಮಗಳು
+    status: machine
+    method: draft
+    source: Environmental Acts
+  gsp.env.0028:
+    label: ಪರಿಸರ ಪರಿಣಾಮ ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ಅನುಮತಿಗಳು
+    status: machine
+    method: draft
+    source: EIA & Clearances
+  gsp.env.0029:
+    label: ಪರಿಸರ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Environmental Bodies
+  gsp.env.0030:
+    label: ಅಂತರರಾಷ್ಟ್ರೀಯ ಪರಿಸರ ಒಡಂಬಡಿಕೆಗಳು
+    status: machine
+    method: draft
+    source: International Environmental Conventions
+  gsp.env.0031:
+    label: ವಿಪತ್ತು ನಿರ್ವಹಣೆ
+    status: machine
+    method: draft
+    source: Disaster Management
+  gsp.env.0032:
+    label: ಭಾರತದ ಅಪಾಯಗಳು ಮತ್ತು ದುರ್ಬಲತೆ
+    status: machine
+    method: draft
+    source: Hazards & Vulnerability of India
+  gsp.env.0033:
+    label: ಭಾರತದ ವಿಪತ್ತು ನಿರ್ವಹಣಾ ಚೌಕಟ್ಟು
+    status: machine
+    method: draft
+    source: Disaster Management Framework of India
+  gsp.env.0034:
+    label: ಜಾಗತಿಕ ವಿಪತ್ತು ಅಪಾಯ ಕಡಿತ ಚೌಕಟ್ಟುಗಳು
+    status: machine
+    method: draft
+    source: Global DRR Frameworks
+  gsp.env.0035:
+    label: ಮುನ್ನೆಚ್ಚರಿಕೆ ಮತ್ತು ವಿಪತ್ತು ನಿಧಿಗಳು
+    status: machine
+    method: draft
+    source: Early Warning & Disaster Funds
+  gsp.env.0036:
+    label: ಕೈಗಾರಿಕಾ ಮತ್ತು ಮಾನವ ನಿರ್ಮಿತ ವಿಪತ್ತುಗಳು
+    status: machine
+    method: draft
+    source: Industrial & Man-Made Disasters
+  gsp.env.0037:
+    label: ಕರ್ನಾಟಕದ ಪರಿಸರ
+    status: machine
+    method: draft
+    source: Environment of Karnataka
+  gsp.env.0038:
+    label: ಪಶ್ಚಿಮ ಘಟ್ಟಗಳು ಮತ್ತು ಕರ್ನಾಟಕದ ಜೀವವೈವಿಧ್ಯ
+    status: machine
+    method: draft
+    source: Western Ghats & Biodiversity of Karnataka
+  gsp.env.0039:
+    label: ಕರ್ನಾಟಕದ ವನ್ಯಜೀವಿಗಳು
+    status: machine
+    method: draft
+    source: Wildlife of Karnataka
+  gsp.env.0040:
+    label: ಕರ್ನಾಟಕದ ಪರಿಸರ ಸಮಸ್ಯೆಗಳು ಮತ್ತು ಚಳವಳಿಗಳು
+    status: machine
+    method: draft
+    source: Environmental Issues & Movements in Karnataka
+  gsp.env.0041:
+    label: ಕರ್ನಾಟಕದ ವಿಪತ್ತುಗಳು
+    status: machine
+    method: draft
+    source: Disasters in Karnataka
+  gsp.env.0042:
+    label: ವೃತ್ತಾಕಾರ ಆರ್ಥಿಕತೆ ಮತ್ತು ಸಂಪನ್ಮೂಲ ದಕ್ಷತೆ
+    status: machine
+    method: draft
+    source: Circular Economy & Resource Efficiency
+  gsp.env.0043:
+    label: ವಿಷಕಾರಿ ರಾಸಾಯನಿಕಗಳು ಮತ್ತು ನಿರಂತರ ಮಾಲಿನ್ಯಕಾರಕಗಳು
+    status: machine
+    method: draft
+    source: Toxic Chemicals & Persistent Pollutants
+  gsp.env.0044:
+    label: ಭೂ-ಎಂಜಿನಿಯರಿಂಗ್ ಮತ್ತು ಇಂಗಾಲ ನಿವಾರಣೆ
+    status: machine
+    method: draft
+    source: Geoengineering & Carbon Removal
+  gsp.env.0045:
+    label: ವಿದೇಶಗಳ ಹವಾಮಾನ ಮತ್ತು ಪರಿಸರ ನೀತಿಗಳು
+    status: machine
+    method: draft
+    source: Climate & Environment Policies Abroad
+  gsp.env.0046:
+    label: ಅರಣ್ಯೀಕರಣ ಮತ್ತು ಅರಣ್ಯ ಪುನಶ್ಚೇತನ
+    status: machine
+    method: draft
+    source: Afforestation & Forest Restoration
+  gsp.env.0047:
+    label: ಕಾರ್ಪೊರೇಟ್ ಪರಿಸರ ಹೊಣೆಗಾರಿಕೆ ಮತ್ತು ESG
+    status: machine
+    method: draft
+    source: Corporate Environmental Responsibility & ESG
+  gsp.geo.0001:
+    label: ಭೂಗೋಳಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Geography
+  gsp.geo.0002:
+    label: ಭೂಮಿ ಮತ್ತು ಭೂರೂಪಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Earth & Geomorphology
+  gsp.geo.0003:
+    label: ಸೌರವ್ಯೂಹದಲ್ಲಿ ಭೂಮಿ
+    status: machine
+    method: draft
+    source: Earth in the Solar System
+  gsp.geo.0004:
+    label: ಅಕ್ಷಾಂಶ, ರೇಖಾಂಶ ಮತ್ತು ಕಾಲ
+    status: machine
+    method: draft
+    source: Latitudes, Longitudes & Time
+  gsp.geo.0005:
+    label: ಭೂಮಿಯ ಒಳರಚನೆ
+    status: machine
+    method: draft
+    source: Interior of the Earth
+  gsp.geo.0006:
+    label: ಖಂಡಾಂತರ ಚಲನೆ ಮತ್ತು ಫಲಕ ಭೂಚಲನೆ
+    status: machine
+    method: draft
+    source: Continental Drift & Plate Tectonics
+  gsp.geo.0007:
+    label: ಶಿಲೆಗಳು ಮತ್ತು ಖನಿಜಗಳು
+    status: machine
+    method: draft
+    source: Rocks & Minerals
+  gsp.geo.0008:
+    label: ಭೂಕಂಪ ಮತ್ತು ಸುನಾಮಿ
+    status: machine
+    method: draft
+    source: Earthquakes & Tsunamis
+  gsp.geo.0009:
+    label: ಜ್ವಾಲಾಮುಖಿಗಳು
+    status: machine
+    method: draft
+    source: Volcanoes
+  gsp.geo.0010:
+    label: ಭೂರೂಪಗಳು ಮತ್ತು ಭೂರೂಪ ಪ್ರಕ್ರಿಯೆಗಳು
+    status: machine
+    method: draft
+    source: Landforms & Geomorphic Processes
+  gsp.geo.0011:
+    label: ನದಿ ನಿರ್ಮಿತ ಭೂರೂಪಗಳು
+    status: machine
+    method: draft
+    source: Fluvial Landforms
+  gsp.geo.0012:
+    label: ಹಿಮನದಿ ನಿರ್ಮಿತ ಭೂರೂಪಗಳು
+    status: machine
+    method: draft
+    source: Glacial Landforms
+  gsp.geo.0013:
+    label: ಮರುಭೂಮಿ (ಗಾಳಿ ನಿರ್ಮಿತ) ಭೂರೂಪಗಳು
+    status: machine
+    method: draft
+    source: Desert (Aeolian) Landforms
+  gsp.geo.0014:
+    label: ಕರಾವಳಿ ಭೂರೂಪಗಳು
+    status: machine
+    method: draft
+    source: Coastal Landforms
+  gsp.geo.0015:
+    label: ಕಾರ್ಸ್ಟ್ ಭೂರೂಪಗಳು
+    status: machine
+    method: draft
+    source: Karst Landforms
+  gsp.geo.0016:
+    label: ವಾಯುಗುಣಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Climatology
+  gsp.geo.0017:
+    label: ವಾಯುಮಂಡಲದ ರಚನೆ ಮತ್ತು ಸಂಯೋಜನೆ
+    status: machine
+    method: draft
+    source: Structure & Composition of the Atmosphere
+  gsp.geo.0018:
+    label: ಸೂರ್ಯಾತಪ ಮತ್ತು ಉಷ್ಣ ಆಯವ್ಯಯ
+    status: machine
+    method: draft
+    source: Insolation & Heat Budget
+  gsp.geo.0019:
+    label: ಒತ್ತಡ ಪಟ್ಟಿಗಳು ಮತ್ತು ಮಾರುತಗಳು
+    status: machine
+    method: draft
+    source: Pressure Belts & Winds
+  gsp.geo.0020:
+    label: ವಾಯುರಾಶಿಗಳು, ವಾತಾಗ್ರಗಳು ಮತ್ತು ಚಂಡಮಾರುತಗಳು
+    status: machine
+    method: draft
+    source: Air Masses, Fronts & Cyclones
+  gsp.geo.0021:
+    label: ಆರ್ದ್ರತೆ, ಮೋಡಗಳು ಮತ್ತು ಅವಕ್ಷೇಪನ
+    status: machine
+    method: draft
+    source: Humidity, Clouds & Precipitation
+  gsp.geo.0022:
+    label: ವಿಶ್ವದ ವಾಯುಗುಣ ಪ್ರದೇಶಗಳು
+    status: machine
+    method: draft
+    source: Climatic Regions of the World
+  gsp.geo.0023:
+    label: ಎಲ್ ನಿನೋ, ಲಾ ನಿನಾ ಮತ್ತು ಸಾಗರ-ವಾಯುಮಂಡಲ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: El Niño, La Niña & Ocean-Atmosphere Links
+  gsp.geo.0024:
+    label: ಸಾಗರಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Oceanography
+  gsp.geo.0025:
+    label: ಸಾಗರ ತಳದ ಉಬ್ಬುತಗ್ಗು
+    status: machine
+    method: draft
+    source: Ocean Floor Relief
+  gsp.geo.0026:
+    label: ಸಾಗರದ ಉಷ್ಣತೆ ಮತ್ತು ಲವಣಾಂಶ
+    status: machine
+    method: draft
+    source: Ocean Temperature & Salinity
+  gsp.geo.0027:
+    label: ಸಾಗರ ಪ್ರವಾಹಗಳು
+    status: machine
+    method: draft
+    source: Ocean Currents
+  gsp.geo.0028:
+    label: ಉಬ್ಬರವಿಳಿತ ಮತ್ತು ಅಲೆಗಳು
+    status: machine
+    method: draft
+    source: Tides & Waves
+  gsp.geo.0029:
+    label: ಹವಳದ ದಿಬ್ಬಗಳು ಮತ್ತು ಸಾಗರ ಸಂಪನ್ಮೂಲಗಳು
+    status: machine
+    method: draft
+    source: Coral Reefs & Marine Resources
+  gsp.geo.0030:
+    label: ಮಣ್ಣು ಮತ್ತು ಜೀವಭೂಗೋಳ
+    status: machine
+    method: draft
+    source: Soils & Biogeography
+  gsp.geo.0031:
+    label: ಮಣ್ಣಿನ ರಚನೆ ಮತ್ತು ವಿಶ್ವದ ಮಣ್ಣುಗಳು
+    status: machine
+    method: draft
+    source: Soil Formation & World Soils
+  gsp.geo.0032:
+    label: ವಿಶ್ವದ ಜೀವಮಂಡಲಗಳು ಮತ್ತು ನೈಸರ್ಗಿಕ ಸಸ್ಯವರ್ಗ
+    status: machine
+    method: draft
+    source: Biomes & Natural Vegetation of the World
+  gsp.geo.0033:
+    label: ಮಾನವ ಭೂಗೋಳ
+    status: machine
+    method: draft
+    source: Human Geography
+  gsp.geo.0034:
+    label: ಜನಸಂಖ್ಯೆ ಮತ್ತು ಜನಸಂಖ್ಯಾಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Population & Demography
+  gsp.geo.0035:
+    label: ವಲಸೆ
+    status: machine
+    method: draft
+    source: Migration
+  gsp.geo.0036:
+    label: ವಸತಿಗಳು ಮತ್ತು ನಗರೀಕರಣ
+    status: machine
+    method: draft
+    source: Settlements & Urbanisation
+  gsp.geo.0037:
+    label: ವಿಶ್ವದ ಬುಡಕಟ್ಟುಗಳು ಮತ್ತು ಜನರು
+    status: machine
+    method: draft
+    source: Tribes & Peoples of the World
+  gsp.geo.0038:
+    label: ಆರ್ಥಿಕ ಭೂಗೋಳ
+    status: machine
+    method: draft
+    source: Economic Geography
+  gsp.geo.0039:
+    label: ಕೃಷಿಯ ವಿಧಗಳು
+    status: machine
+    method: draft
+    source: Types of Agriculture
+  gsp.geo.0040:
+    label: ವಿಶ್ವದ ಖನಿಜ ಮತ್ತು ಇಂಧನ ಸಂಪನ್ಮೂಲಗಳು
+    status: machine
+    method: draft
+    source: World Mineral & Energy Resources
+  gsp.geo.0041:
+    label: ಕೈಗಾರಿಕೆಗಳ ಸ್ಥಾನೀಕರಣ
+    status: machine
+    method: draft
+    source: Location of Industries
+  gsp.geo.0042:
+    label: ಸಾರಿಗೆ ಮತ್ತು ವ್ಯಾಪಾರ
+    status: machine
+    method: draft
+    source: Transport & Trade
+  gsp.geo.0043:
+    label: ಭಾರತದ ಭೂಗೋಳ
+    status: machine
+    method: draft
+    source: Geography of India
+  gsp.geo.0044:
+    label: ಭಾರತದ ಸ್ಥಾನ ಮತ್ತು ವಿಸ್ತಾರ
+    status: machine
+    method: draft
+    source: Location & Extent of India
+  gsp.geo.0045:
+    label: ಭಾರತದ ಭೌತಿಕ ಲಕ್ಷಣಗಳು
+    status: machine
+    method: draft
+    source: Physiography of India
+  gsp.geo.0046:
+    label: ಹಿಮಾಲಯ
+    status: machine
+    method: draft
+    source: The Himalayas
+  gsp.geo.0047:
+    label: ಉತ್ತರದ ಮೈದಾನಗಳು
+    status: machine
+    method: draft
+    source: Northern Plains
+  gsp.geo.0048:
+    label: ಪರ್ಯಾಯ ದ್ವೀಪ ಪ್ರಸ್ಥಭೂಮಿ
+    status: machine
+    method: draft
+    source: Peninsular Plateau
+  gsp.geo.0049:
+    label: ಥಾರ್ ಮರುಭೂಮಿ
+    status: machine
+    method: draft
+    source: Thar Desert
+  gsp.geo.0050:
+    label: ಕರಾವಳಿ ಮೈದಾನಗಳು ಮತ್ತು ದ್ವೀಪಗಳು
+    status: machine
+    method: draft
+    source: Coastal Plains & Islands
+  gsp.geo.0051:
+    label: ಭಾರತದ ನದಿ ವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Drainage System of India
+  gsp.geo.0052:
+    label: ಹಿಮಾಲಯದ ನದಿ ವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Himalayan Drainage
+  gsp.geo.0053:
+    label: ಪರ್ಯಾಯ ದ್ವೀಪದ ನದಿ ವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Peninsular Drainage
+  gsp.geo.0054:
+    label: ನದಿ ಜೋಡಣೆ ಮತ್ತು ಜಲ ವಿವಾದಗಳು
+    status: machine
+    method: draft
+    source: River Interlinking & Water Disputes
+  gsp.geo.0055:
+    label: ಭಾರತದ ವಾಯುಗುಣ ಮತ್ತು ಮಾನ್ಸೂನ್
+    status: machine
+    method: draft
+    source: Indian Climate & Monsoon
+  gsp.geo.0056:
+    label: ಭಾರತದ ಮಣ್ಣುಗಳು
+    status: machine
+    method: draft
+    source: Soils of India
+  gsp.geo.0057:
+    label: ಭಾರತದ ನೈಸರ್ಗಿಕ ಸಸ್ಯವರ್ಗ
+    status: machine
+    method: draft
+    source: Natural Vegetation of India
+  gsp.geo.0058:
+    label: ಭಾರತದಲ್ಲಿ ಕೃಷಿ
+    status: machine
+    method: draft
+    source: Agriculture in India
+  gsp.geo.0059:
+    label: ಬೆಳೆಗಳು ಮತ್ತು ಬೆಳೆ ಋತುಗಳು
+    status: machine
+    method: draft
+    source: Crops & Cropping Seasons
+  gsp.geo.0060:
+    label: ಭಾರತದಲ್ಲಿ ನೀರಾವರಿ
+    status: machine
+    method: draft
+    source: Irrigation in India
+  gsp.geo.0061:
+    label: ಭಾರತದ ಖನಿಜ ಸಂಪನ್ಮೂಲಗಳು
+    status: machine
+    method: draft
+    source: Mineral Resources of India
+  gsp.geo.0062:
+    label: ಭಾರತದ ಇಂಧನ ಸಂಪನ್ಮೂಲಗಳು
+    status: machine
+    method: draft
+    source: Energy Resources of India
+  gsp.geo.0063:
+    label: ಭಾರತದ ಕೈಗಾರಿಕೆಗಳು
+    status: machine
+    method: draft
+    source: Industries of India
+  gsp.geo.0064:
+    label: ಭಾರತದಲ್ಲಿ ಸಾರಿಗೆ
+    status: machine
+    method: draft
+    source: Transport in India
+  gsp.geo.0065:
+    label: ಭಾರತದ ಜನಸಂಖ್ಯೆ ಮತ್ತು ನಗರೀಕರಣ
+    status: machine
+    method: draft
+    source: Population & Urbanisation of India
+  gsp.geo.0066:
+    label: ಭಾರತದಲ್ಲಿ ಪ್ರಾದೇಶಿಕ ಯೋಜನೆ
+    status: machine
+    method: draft
+    source: Regional Planning in India
+  gsp.geo.0067:
+    label: ವಿಶ್ವದ ಪ್ರಾದೇಶಿಕ ಭೂಗೋಳ
+    status: machine
+    method: draft
+    source: World Regional Geography
+  gsp.geo.0068:
+    label: ಏಷ್ಯಾ
+    status: machine
+    method: draft
+    source: Asia
+  gsp.geo.0069:
+    label: ಆಫ್ರಿಕಾ
+    status: machine
+    method: draft
+    source: Africa
+  gsp.geo.0070:
+    label: ಯುರೋಪ್
+    status: machine
+    method: draft
+    source: Europe
+  gsp.geo.0071:
+    label: ಉತ್ತರ ಅಮೆರಿಕ
+    status: machine
+    method: draft
+    source: North America
+  gsp.geo.0072:
+    label: ದಕ್ಷಿಣ ಅಮೆರಿಕ
+    status: machine
+    method: draft
+    source: South America
+  gsp.geo.0073:
+    label: ಆಸ್ಟ್ರೇಲಿಯಾ ಮತ್ತು ಓಷಿಯಾನಿಯಾ
+    status: machine
+    method: draft
+    source: Australia & Oceania
+  gsp.geo.0074:
+    label: ಧ್ರುವ ಪ್ರದೇಶಗಳು
+    status: machine
+    method: draft
+    source: Polar Regions
+  gsp.geo.0075:
+    label: ಕರ್ನಾಟಕದ ಭೂಗೋಳ
+    status: machine
+    method: draft
+    source: Geography of Karnataka
+  gsp.geo.0076:
+    label: ಕರ್ನಾಟಕದ ಭೌತಿಕ ಲಕ್ಷಣಗಳು
+    status: machine
+    method: draft
+    source: Physiography of Karnataka
+  gsp.geo.0077:
+    label: ಕರ್ನಾಟಕದ ನದಿಗಳು
+    status: machine
+    method: draft
+    source: Rivers of Karnataka
+  gsp.geo.0078:
+    label: ಕರ್ನಾಟಕದ ವಾಯುಗುಣ ಮತ್ತು ಕೃಷಿ-ವಾಯುಗುಣ ವಲಯಗಳು
+    status: machine
+    method: draft
+    source: Climate & Agro-Climatic Zones of Karnataka
+  gsp.geo.0079:
+    label: ಕರ್ನಾಟಕದ ಮಣ್ಣು ಮತ್ತು ಅರಣ್ಯಗಳು
+    status: machine
+    method: draft
+    source: Soils & Forests of Karnataka
+  gsp.geo.0080:
+    label: ಕರ್ನಾಟಕದ ಕೃಷಿ ಮತ್ತು ಬೆಳೆಗಳು
+    status: machine
+    method: draft
+    source: Agriculture & Crops of Karnataka
+  gsp.geo.0081:
+    label: ಕರ್ನಾಟಕದ ಖನಿಜಗಳು ಮತ್ತು ವಿದ್ಯುತ್
+    status: machine
+    method: draft
+    source: Minerals & Power in Karnataka
+  gsp.geo.0082:
+    label: ಕರ್ನಾಟಕದ ಕೈಗಾರಿಕೆಗಳು ಮತ್ತು ಸಾರಿಗೆ
+    status: machine
+    method: draft
+    source: Industries & Transport of Karnataka
+  gsp.geo.0083:
+    label: ಕರ್ನಾಟಕದ ಜನಸಂಖ್ಯೆ ಮತ್ತು ನಗರೀಕರಣ
+    status: machine
+    method: draft
+    source: Population & Urbanisation of Karnataka
+  gsp.geo.0084:
+    label: ಜಲಚಕ್ರ ಮತ್ತು ವಿಶ್ವದ ಜಲ
+    status: machine
+    method: draft
+    source: Hydrological Cycle & World Water
+  gsp.geo.0085:
+    label: ಅಂತರ್ಜಲ ಮತ್ತು ಭಾರತದ ಜಲ ಸಂಪನ್ಮೂಲಗಳು
+    status: machine
+    method: draft
+    source: Groundwater & Water Resources of India
+  gsp.geo.0086:
+    label: ನಕ್ಷೆಗಳು, ಅಳತೆಪ್ರಮಾಣ ಮತ್ತು ಸಮೋನ್ನತ ರೇಖೆಗಳು
+    status: machine
+    method: draft
+    source: Maps, Scales & Contours
+  gsp.gkn.0001:
+    label: ಸಾಮಾನ್ಯ ಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: General Knowledge
+  gsp.gkn.0002:
+    label: ಕ್ರೀಡೆ
+    status: machine
+    method: draft
+    source: Sports
+  gsp.gkn.0003:
+    label: ಒಲಿಂಪಿಕ್ ಮತ್ತು ಪ್ಯಾರಾಲಿಂಪಿಕ್ ಕ್ರೀಡಾಕೂಟಗಳು
+    status: machine
+    method: draft
+    source: Olympic & Paralympic Games
+  gsp.gkn.0004:
+    label: ಏಷ್ಯನ್, ಕಾಮನ್‌ವೆಲ್ತ್ ಮತ್ತು ಇತರ ಕ್ರೀಡಾಕೂಟಗಳು
+    status: machine
+    method: draft
+    source: Asian, Commonwealth & Other Games
+  gsp.gkn.0005:
+    label: ಕ್ರಿಕೆಟ್
+    status: machine
+    method: draft
+    source: Cricket
+  gsp.gkn.0006:
+    label: ಹಾಕಿ, ಫುಟ್‌ಬಾಲ್ ಮತ್ತು ತಂಡ ಕ್ರೀಡೆಗಳು
+    status: machine
+    method: draft
+    source: Hockey, Football & Team Sports
+  gsp.gkn.0007:
+    label: ಚೆಸ್, ಟೆನಿಸ್, ಬ್ಯಾಡ್ಮಿಂಟನ್ ಮತ್ತು ವೈಯಕ್ತಿಕ ಕ್ರೀಡೆಗಳು
+    status: machine
+    method: draft
+    source: Chess, Tennis, Badminton & Individual Sports
+  gsp.gkn.0008:
+    label: ಟ್ರೋಫಿಗಳು, ಪದಗಳು ಮತ್ತು ಕ್ರೀಡಾಂಗಣಗಳು
+    status: machine
+    method: draft
+    source: Trophies, Terms & Venues
+  gsp.gkn.0009:
+    label: ಭಾರತದಲ್ಲಿ ಕ್ರೀಡಾ ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: Sports Administration in India
+  gsp.gkn.0010:
+    label: ಪ್ರಶಸ್ತಿಗಳು ಮತ್ತು ಗೌರವಗಳು
+    status: machine
+    method: draft
+    source: Awards & Honours
+  gsp.gkn.0011:
+    label: ರಾಷ್ಟ್ರೀಯ ನಾಗರಿಕ ಪ್ರಶಸ್ತಿಗಳು
+    status: machine
+    method: draft
+    source: National Civilian Awards
+  gsp.gkn.0012:
+    label: ಶೌರ್ಯ ಪ್ರಶಸ್ತಿಗಳು
+    status: machine
+    method: draft
+    source: Gallantry Awards
+  gsp.gkn.0013:
+    label: ಕ್ರೀಡಾ ಪ್ರಶಸ್ತಿಗಳು
+    status: machine
+    method: draft
+    source: Sports Awards
+  gsp.gkn.0014:
+    label: ಚಲನಚಿತ್ರ, ಮಾಧ್ಯಮ ಮತ್ತು ಇತರ ರಾಷ್ಟ್ರೀಯ ಪ್ರಶಸ್ತಿಗಳು
+    status: machine
+    method: draft
+    source: Film, Media & Other National Awards
+  gsp.gkn.0015:
+    label: ಅಂತರರಾಷ್ಟ್ರೀಯ ಪ್ರಶಸ್ತಿಗಳು
+    status: machine
+    method: draft
+    source: International Awards
+  gsp.gkn.0016:
+    label: ಪುಸ್ತಕಗಳು ಮತ್ತು ಲೇಖಕರು
+    status: machine
+    method: draft
+    source: Books & Authors
+  gsp.gkn.0017:
+    label: ಭಾರತೀಯ ಪುಸ್ತಕಗಳು ಮತ್ತು ಲೇಖಕರು
+    status: machine
+    method: draft
+    source: Indian Books & Authors
+  gsp.gkn.0018:
+    label: ವಿಶ್ವದ ಪುಸ್ತಕಗಳು ಮತ್ತು ಲೇಖಕರು
+    status: machine
+    method: draft
+    source: World Books & Authors
+  gsp.gkn.0019:
+    label: ಆತ್ಮಕಥೆಗಳು ಮತ್ತು ಜೀವನಚರಿತ್ರೆಗಳು
+    status: machine
+    method: draft
+    source: Autobiographies & Biographies
+  gsp.gkn.0020:
+    label: ಪ್ರಮುಖ ದಿನಗಳು
+    status: machine
+    method: draft
+    source: Important Days
+  gsp.gkn.0021:
+    label: ಭಾರತದ ರಾಷ್ಟ್ರೀಯ ದಿನಗಳು
+    status: machine
+    method: draft
+    source: National Days of India
+  gsp.gkn.0022:
+    label: ಅಂತರರಾಷ್ಟ್ರೀಯ ದಿನಗಳು
+    status: machine
+    method: draft
+    source: International Days
+  gsp.gkn.0023:
+    label: ಪ್ರಥಮಗಳು, ಅತ್ಯುನ್ನತಗಳು ಮತ್ತು ಅಡ್ಡಹೆಸರುಗಳು
+    status: machine
+    method: draft
+    source: Firsts, Superlatives & Nicknames
+  gsp.gkn.0024:
+    label: ಭಾರತದಲ್ಲಿ ಪ್ರಥಮಗಳು
+    status: machine
+    method: draft
+    source: Firsts in India
+  gsp.gkn.0025:
+    label: ಅತಿದೊಡ್ಡ, ಅತಿ ಉದ್ದದ ಮತ್ತು ಅತಿ ಎತ್ತರದ
+    status: machine
+    method: draft
+    source: Largest, Longest & Highest
+  gsp.gkn.0026:
+    label: ಸ್ಥಳಗಳು ಮತ್ತು ವ್ಯಕ್ತಿಗಳ ಅಡ್ಡಹೆಸರುಗಳು
+    status: machine
+    method: draft
+    source: Nicknames of Places & People
+  gsp.gkn.0027:
+    label: ಸಂಸ್ಥೆಗಳು, ಕೇಂದ್ರ ಕಚೇರಿಗಳು ಮತ್ತು ಧ್ಯೇಯವಾಕ್ಯಗಳು
+    status: machine
+    method: draft
+    source: Organisations, Headquarters & Mottos
+  gsp.gkn.0028:
+    label: ಅಂತರರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆಗಳ ಕೇಂದ್ರ ಕಚೇರಿಗಳು
+    status: machine
+    method: draft
+    source: Headquarters of International Organisations
+  gsp.gkn.0029:
+    label: ಭಾರತೀಯ ಸಂಸ್ಥೆಗಳ ಧ್ಯೇಯವಾಕ್ಯಗಳು
+    status: machine
+    method: draft
+    source: Mottos of Indian Institutions
+  gsp.gkn.0030:
+    label: ದೇಶಗಳು, ರಾಜಧಾನಿಗಳು ಮತ್ತು ಕರೆನ್ಸಿಗಳು
+    status: machine
+    method: draft
+    source: Countries, Capitals & Currencies
+  gsp.gkn.0031:
+    label: ಕರ್ನಾಟಕ ಸಾಮಾನ್ಯ ಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Karnataka GK
+  gsp.gkn.0032:
+    label: ಕರ್ನಾಟಕದ ಕ್ರೀಡೆ ಮತ್ತು ಕ್ರೀಡಾಪಟುಗಳು
+    status: machine
+    method: draft
+    source: Sports & Sportspersons of Karnataka
+  gsp.gkn.0033:
+    label: ಕರ್ನಾಟಕದ ಪ್ರಶಸ್ತಿಗಳು
+    status: machine
+    method: draft
+    source: Awards of Karnataka
+  gsp.gkn.0034:
+    label: ಕರ್ನಾಟಕದ ಚಿಹ್ನೆಗಳು, ಪ್ರಥಮಗಳು ಮತ್ತು ದಿನಗಳು
+    status: machine
+    method: draft
+    source: Symbols, Firsts & Days of Karnataka
+  gsp.his.0001:
+    label: ಇತಿಹಾಸ
+    status: machine
+    method: draft
+    source: History
+  gsp.his.0002:
+    label: ಪ್ರಾಚೀನ ಭಾರತ
+    status: machine
+    method: draft
+    source: Ancient India
+  gsp.his.0003:
+    label: ಪ್ರಾಚೀನ ಇತಿಹಾಸದ ಆಕರಗಳು
+    status: machine
+    method: draft
+    source: Sources of Ancient History
+  gsp.his.0004:
+    label: ಪುರಾತತ್ವ ಆಕರಗಳು
+    status: machine
+    method: draft
+    source: Archaeological Sources
+  gsp.his.0005:
+    label: ಸಾಹಿತ್ಯಿಕ ಆಕರಗಳು
+    status: machine
+    method: draft
+    source: Literary Sources
+  gsp.his.0006:
+    label: ವಿದೇಶಿ ವೃತ್ತಾಂತಗಳು
+    status: machine
+    method: draft
+    source: Foreign Accounts
+  gsp.his.0007:
+    label: ಪ್ರಾಗೈತಿಹಾಸಿಕ ಭಾರತ
+    status: machine
+    method: draft
+    source: Prehistoric India
+  gsp.his.0008:
+    label: ಹಳೆಶಿಲಾಯುಗ
+    status: machine
+    method: draft
+    source: Palaeolithic Age
+  gsp.his.0009:
+    label: ಮಧ್ಯಶಿಲಾಯುಗ
+    status: machine
+    method: draft
+    source: Mesolithic Age
+  gsp.his.0010:
+    label: ನವಶಿಲಾಯುಗ
+    status: machine
+    method: draft
+    source: Neolithic Age
+  gsp.his.0011:
+    label: ತಾಮ್ರಶಿಲಾಯುಗದ ಸಂಸ್ಕೃತಿಗಳು
+    status: machine
+    method: draft
+    source: Chalcolithic Cultures
+  gsp.his.0012:
+    label: ಸಿಂಧೂ ಕಣಿವೆ ನಾಗರಿಕತೆ
+    aliases:
+    - ಹರಪ್ಪ ನಾಗರಿಕತೆ
+    status: machine
+    method: draft
+    source: Indus Valley Civilisation
+  gsp.his.0013:
+    label: ವ್ಯಾಪ್ತಿ ಮತ್ತು ಕಾಲಾನುಕ್ರಮ
+    status: machine
+    method: draft
+    source: Extent & Chronology
+  gsp.his.0014:
+    label: ಪ್ರಮುಖ ಹರಪ್ಪ ನೆಲೆಗಳು ಮತ್ತು ಶೋಧನೆಗಳು
+    status: machine
+    method: draft
+    source: Major Harappan Sites & Findings
+  gsp.his.0015:
+    label: ನಗರ ಯೋಜನೆ
+    status: machine
+    method: draft
+    source: Town Planning
+  gsp.his.0016:
+    label: ಹರಪ್ಪ ಆರ್ಥಿಕತೆ, ವ್ಯಾಪಾರ ಮತ್ತು ಕರಕುಶಲತೆ
+    status: machine
+    method: draft
+    source: Harappan Economy, Trade & Crafts
+  gsp.his.0017:
+    label: ಹರಪ್ಪ ಸಮಾಜ, ಧರ್ಮ ಮತ್ತು ಲಿಪಿ
+    status: machine
+    method: draft
+    source: Harappan Society, Religion & Script
+  gsp.his.0018:
+    label: ಹರಪ್ಪ ನಾಗರಿಕತೆಯ ಅವನತಿ
+    status: machine
+    method: draft
+    source: Decline of the Harappan Civilisation
+  gsp.his.0019:
+    label: ಬೃಹತ್ ಶಿಲಾಯುಗದ ಸಂಸ್ಕೃತಿಗಳು
+    status: machine
+    method: draft
+    source: Megalithic Cultures
+  gsp.his.0020:
+    label: ವೈದಿಕ ಯುಗ
+    status: machine
+    method: draft
+    source: Vedic Age
+  gsp.his.0021:
+    label: ಪೂರ್ವ ವೈದಿಕ (ಋಗ್ವೇದ) ಕಾಲ
+    status: machine
+    method: draft
+    source: Early Vedic (Rigvedic) Period
+  gsp.his.0022:
+    label: ಉತ್ತರ ವೈದಿಕ ಕಾಲ
+    status: machine
+    method: draft
+    source: Later Vedic Period
+  gsp.his.0023:
+    label: ವೈದಿಕ ಸಾಹಿತ್ಯ
+    status: machine
+    method: draft
+    source: Vedic Literature
+  gsp.his.0024:
+    label: ಮಹಾಜನಪದಗಳು ಮತ್ತು ಮಗಧದ ಉದಯ
+    status: machine
+    method: draft
+    source: Mahajanapadas & Rise of Magadha
+  gsp.his.0025:
+    label: ಹದಿನಾರು ಮಹಾಜನಪದಗಳು ಮತ್ತು ಗಣರಾಜ್ಯಗಳು
+    status: machine
+    method: draft
+    source: Sixteen Mahajanapadas & Republics
+  gsp.his.0026:
+    label: ಹರ್ಯಂಕ, ಶಿಶುನಾಗ ಮತ್ತು ನಂದ ರಾಜವಂಶಗಳು
+    status: machine
+    method: draft
+    source: Haryanka, Shishunaga & Nanda Dynasties
+  gsp.his.0027:
+    label: ಬೌದ್ಧ ಧರ್ಮ
+    status: machine
+    method: draft
+    source: Buddhism
+  gsp.his.0028:
+    label: ಬುದ್ಧನ ಜೀವನ
+    status: machine
+    method: draft
+    source: Life of the Buddha
+  gsp.his.0029:
+    label: ಬುದ್ಧನ ಬೋಧನೆಗಳು
+    status: machine
+    method: draft
+    source: Teachings of the Buddha
+  gsp.his.0030:
+    label: ಬೌದ್ಧ ಸಮ್ಮೇಳನಗಳು
+    status: machine
+    method: draft
+    source: Buddhist Councils
+  gsp.his.0031:
+    label: ಬೌದ್ಧ ಪಂಥಗಳು
+    status: machine
+    method: draft
+    source: Buddhist Sects
+  gsp.his.0032:
+    label: ಜೈನ ಧರ್ಮ
+    status: machine
+    method: draft
+    source: Jainism
+  gsp.his.0033:
+    label: ಮಹಾವೀರ ಮತ್ತು ತೀರ್ಥಂಕರರು
+    status: machine
+    method: draft
+    source: Mahavira & the Tirthankaras
+  gsp.his.0034:
+    label: ಜೈನ ಸಿದ್ಧಾಂತಗಳು
+    status: machine
+    method: draft
+    source: Jain Doctrines
+  gsp.his.0035:
+    label: ಜೈನ ಸಮ್ಮೇಳನಗಳು ಮತ್ತು ಪಂಥಗಳು
+    status: machine
+    method: draft
+    source: Jain Councils & Sects
+  gsp.his.0036:
+    label: ಇತರ ಅವೈದಿಕ ಪಂಥಗಳು
+    status: machine
+    method: draft
+    source: Other Heterodox Sects
+  gsp.his.0037:
+    label: ಪರ್ಷಿಯನ್ ಮತ್ತು ಮೆಸಿಡೋನಿಯನ್ ಆಕ್ರಮಣಗಳು
+    status: machine
+    method: draft
+    source: Persian & Macedonian Invasions
+  gsp.his.0038:
+    label: ಮೌರ್ಯ ಸಾಮ್ರಾಜ್ಯ
+    status: machine
+    method: draft
+    source: Mauryan Empire
+  gsp.his.0039:
+    label: ಚಂದ್ರಗುಪ್ತ ಮೌರ್ಯ ಮತ್ತು ಬಿಂದುಸಾರ
+    status: machine
+    method: draft
+    source: Chandragupta Maurya & Bindusara
+  gsp.his.0040:
+    label: ಅಶೋಕ ಮತ್ತು ಆತನ ಧಮ್ಮ
+    status: machine
+    method: draft
+    source: Ashoka & his Dhamma
+  gsp.his.0041:
+    label: ಅಶೋಕನ ಶಾಸನಗಳು
+    status: machine
+    method: draft
+    source: Ashokan Edicts & Inscriptions
+  gsp.his.0042:
+    label: ಮೌರ್ಯರ ಆಡಳಿತ ಮತ್ತು ಆರ್ಥಿಕತೆ
+    status: machine
+    method: draft
+    source: Mauryan Administration & Economy
+  gsp.his.0043:
+    label: ಮೌರ್ಯರ ಅವನತಿ
+    status: machine
+    method: draft
+    source: Decline of the Mauryas
+  gsp.his.0044:
+    label: ಮೌರ್ಯೋತ್ತರ ಕಾಲ
+    status: machine
+    method: draft
+    source: Post-Mauryan Period
+  gsp.his.0045:
+    label: ಶುಂಗರು, ಕಣ್ವರು ಮತ್ತು ಖಾರವೇಲ
+    status: machine
+    method: draft
+    source: Shungas, Kanvas & Kharavela
+  gsp.his.0046:
+    label: ಶಾತವಾಹನರು
+    status: machine
+    method: draft
+    source: Satavahanas
+  gsp.his.0047:
+    label: ಇಂಡೋ-ಗ್ರೀಕರು, ಶಕರು ಮತ್ತು ಪಾರ್ಥಿಯನ್ನರು
+    status: machine
+    method: draft
+    source: Indo-Greeks, Shakas & Parthians
+  gsp.his.0048:
+    label: ಕುಶಾನರು
+    status: machine
+    method: draft
+    source: Kushanas
+  gsp.his.0049:
+    label: ಸಂಗಮ ಯುಗ
+    status: machine
+    method: draft
+    source: Sangam Age
+  gsp.his.0050:
+    label: ಸಂಗಮ ಯುಗದ ಚೇರ, ಚೋಳ ಮತ್ತು ಪಾಂಡ್ಯರು
+    status: machine
+    method: draft
+    source: Cheras, Cholas & Pandyas of the Sangam Age
+  gsp.his.0051:
+    label: ಸಂಗಮ ಸಾಹಿತ್ಯ ಮತ್ತು ಸಮಾಜ
+    status: machine
+    method: draft
+    source: Sangam Literature & Society
+  gsp.his.0052:
+    label: ಗುಪ್ತ ಸಾಮ್ರಾಜ್ಯ
+    status: machine
+    method: draft
+    source: Gupta Empire
+  gsp.his.0053:
+    label: ಗುಪ್ತ ದೊರೆಗಳು
+    status: machine
+    method: draft
+    source: Gupta Rulers
+  gsp.his.0054:
+    label: ಗುಪ್ತರ ಆಡಳಿತ, ಸಮಾಜ ಮತ್ತು ಆರ್ಥಿಕತೆ
+    status: machine
+    method: draft
+    source: Gupta Administration, Society & Economy
+  gsp.his.0055:
+    label: ಗುಪ್ತ ಯುಗದ ಸಾಹಿತ್ಯ ಮತ್ತು ವಿಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Literature & Science in the Gupta Age
+  gsp.his.0056:
+    label: ಗುಪ್ತೋತ್ತರ ಕಾಲ ಮತ್ತು ಹರ್ಷ
+    status: machine
+    method: draft
+    source: Post-Gupta Period & Harsha
+  gsp.his.0057:
+    label: ದಕ್ಷಿಣ ಭಾರತದ ರಾಜ್ಯಗಳು (ಸು. 550–1200)
+    status: machine
+    method: draft
+    source: South Indian Kingdoms (c. 550–1200)
+  gsp.his.0058:
+    label: ಪಲ್ಲವರು
+    status: machine
+    method: draft
+    source: Pallavas
+  gsp.his.0059:
+    label: ಬಾದಾಮಿ ಚಾಲುಕ್ಯರು
+    status: machine
+    method: draft
+    source: Chalukyas of Badami
+  gsp.his.0060:
+    label: ರಾಷ್ಟ್ರಕೂಟರು
+    status: machine
+    method: draft
+    source: Rashtrakutas
+  gsp.his.0061:
+    label: ಕಲ್ಯಾಣಿ ಚಾಲುಕ್ಯರು
+    status: machine
+    method: draft
+    source: Chalukyas of Kalyana
+  gsp.his.0062:
+    label: ಸಾಮ್ರಾಜ್ಯಶಾಹಿ ಚೋಳರು
+    status: machine
+    method: draft
+    source: Imperial Cholas
+  gsp.his.0063:
+    label: ಆಗ್ನೇಯ ಏಷ್ಯಾದಲ್ಲಿ ಭಾರತೀಯ ಪ್ರಭಾವ
+    status: machine
+    method: draft
+    source: Indian Influence in South-East Asia
+  gsp.his.0064:
+    label: ಮಧ್ಯಕಾಲೀನ ಭಾರತ
+    status: machine
+    method: draft
+    source: Medieval India
+  gsp.his.0065:
+    label: ಆದ್ಯ ಮಧ್ಯಕಾಲೀನ ಭಾರತ (ಸು. 750–1200)
+    status: machine
+    method: draft
+    source: Early Medieval India (c. 750–1200)
+  gsp.his.0066:
+    label: ತ್ರಿಪಕ್ಷೀಯ ಸಂಘರ್ಷ
+    status: machine
+    method: draft
+    source: Tripartite Struggle
+  gsp.his.0067:
+    label: ರಜಪೂತ ರಾಜ್ಯಗಳು
+    status: machine
+    method: draft
+    source: Rajput Kingdoms
+  gsp.his.0068:
+    label: ಅರಬ್ ಮತ್ತು ತುರ್ಕರ ಆಕ್ರಮಣಗಳು
+    status: machine
+    method: draft
+    source: Arab & Turkish Invasions
+  gsp.his.0069:
+    label: ದೆಹಲಿ ಸುಲ್ತಾನರು
+    status: machine
+    method: draft
+    source: Delhi Sultanate
+  gsp.his.0070:
+    label: ಗುಲಾಮ (ಮಾಮ್ಲುಕ್) ರಾಜವಂಶ
+    status: machine
+    method: draft
+    source: Mamluk (Slave) Dynasty
+  gsp.his.0071:
+    label: ಖಿಲ್ಜಿ ರಾಜವಂಶ
+    status: machine
+    method: draft
+    source: Khalji Dynasty
+  gsp.his.0072:
+    label: ತುಘಲಕ್ ರಾಜವಂಶ
+    status: machine
+    method: draft
+    source: Tughlaq Dynasty
+  gsp.his.0073:
+    label: ಸಯ್ಯದ್ ಮತ್ತು ಲೋದಿ ಸಂತತಿಗಳು
+    status: machine
+    method: draft
+    source: Sayyid & Lodi Dynasties
+  gsp.his.0074:
+    label: ಸುಲ್ತಾನರ ಆಡಳಿತ ಮತ್ತು ಆರ್ಥಿಕತೆ
+    status: machine
+    method: draft
+    source: Sultanate Administration & Economy
+  gsp.his.0075:
+    label: ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯ
+    status: machine
+    method: draft
+    source: Vijayanagara Empire
+  gsp.his.0076:
+    label: ವಿಜಯನಗರದ ರಾಜವಂಶಗಳು
+    status: machine
+    method: draft
+    source: Vijayanagara Dynasties
+  gsp.his.0077:
+    label: ಕೃಷ್ಣದೇವರಾಯ
+    status: machine
+    method: draft
+    source: Krishnadevaraya
+  gsp.his.0078:
+    label: ವಿಜಯನಗರದ ಆಡಳಿತ ಮತ್ತು ಸಮಾಜ
+    status: machine
+    method: draft
+    source: Vijayanagara Administration & Society
+  gsp.his.0079:
+    label: ತಾಳೀಕೋಟೆ ಕದನ ಮತ್ತು ಅವನತಿ
+    status: machine
+    method: draft
+    source: Battle of Talikota & Decline
+  gsp.his.0080:
+    label: ಬಹಮನಿ ಮತ್ತು ದಖನ್ ಸುಲ್ತಾನರು
+    status: machine
+    method: draft
+    source: Bahmani & Deccan Sultanates
+  gsp.his.0081:
+    label: ಭಕ್ತಿ ಮತ್ತು ಸೂಫಿ ಚಳವಳಿಗಳು
+    status: machine
+    method: draft
+    source: Bhakti & Sufi Movements
+  gsp.his.0082:
+    label: ದಕ್ಷಿಣ ಭಾರತದಲ್ಲಿ ಭಕ್ತಿ
+    status: machine
+    method: draft
+    source: Bhakti in South India
+  gsp.his.0083:
+    label: ಉತ್ತರ ಮತ್ತು ಪಶ್ಚಿಮ ಭಾರತದಲ್ಲಿ ಭಕ್ತಿ
+    status: machine
+    method: draft
+    source: Bhakti in North & West India
+  gsp.his.0084:
+    label: ಸೂಫಿ ಪಂಥ ಮತ್ತು ಸಿಲ್‌ಸಿಲಾಗಳು
+    status: machine
+    method: draft
+    source: Sufism & Silsilas
+  gsp.his.0085:
+    label: ಮೊಘಲ್ ಸಾಮ್ರಾಜ್ಯ
+    status: machine
+    method: draft
+    source: Mughal Empire
+  gsp.his.0086:
+    label: ಬಾಬರ್ ಮತ್ತು ಹುಮಾಯೂನ್
+    status: machine
+    method: draft
+    source: Babur & Humayun
+  gsp.his.0087:
+    label: ಶೇರ್ ಷಾ ಮತ್ತು ಸೂರ್ ಸಾಮ್ರಾಜ್ಯ
+    status: machine
+    method: draft
+    source: Sher Shah & the Sur Empire
+  gsp.his.0088:
+    label: ಅಕ್ಬರ್
+    status: machine
+    method: draft
+    source: Akbar
+  gsp.his.0089:
+    label: ಜಹಾಂಗೀರ್ ಮತ್ತು ಷಹಜಹಾನ್
+    status: machine
+    method: draft
+    source: Jahangir & Shah Jahan
+  gsp.his.0090:
+    label: ಔರಂಗಜೇಬ್ ಮತ್ತು ಮೊಘಲರ ಅವನತಿ
+    status: machine
+    method: draft
+    source: Aurangzeb & Mughal Decline
+  gsp.his.0091:
+    label: ಮೊಘಲರ ಆಡಳಿತ ಮತ್ತು ಆರ್ಥಿಕತೆ
+    status: machine
+    method: draft
+    source: Mughal Administration & Economy
+  gsp.his.0092:
+    label: ಮರಾಠರು
+    status: machine
+    method: draft
+    source: Marathas
+  gsp.his.0093:
+    label: ಶಿವಾಜಿ ಮತ್ತು ಮರಾಠಾ ರಾಜ್ಯ
+    status: machine
+    method: draft
+    source: Shivaji & the Maratha State
+  gsp.his.0094:
+    label: ಪೇಶ್ವೆಗಳು ಮತ್ತು ಮರಾಠಾ ವಿಸ್ತರಣೆ
+    status: machine
+    method: draft
+    source: Peshwas & Maratha Expansion
+  gsp.his.0095:
+    label: 18ನೇ ಶತಮಾನದ ಪ್ರಾದೇಶಿಕ ರಾಜ್ಯಗಳು
+    status: machine
+    method: draft
+    source: Regional States of the 18th Century
+  gsp.his.0096:
+    label: ಆಧುನಿಕ ಭಾರತ (1857ರವರೆಗೆ)
+    status: machine
+    method: draft
+    source: Modern India (to 1857)
+  gsp.his.0097:
+    label: ಯುರೋಪಿಯನ್ನರ ಆಗಮನ
+    status: machine
+    method: draft
+    source: Advent of the Europeans
+  gsp.his.0098:
+    label: ಯುರೋಪಿಯನ್ ವ್ಯಾಪಾರಿ ಕಂಪನಿಗಳು
+    status: machine
+    method: draft
+    source: European Trading Companies
+  gsp.his.0099:
+    label: ಕರ್ನಾಟಿಕ್ ಯುದ್ಧಗಳು
+    status: machine
+    method: draft
+    source: Carnatic Wars
+  gsp.his.0100:
+    label: ಭಾರತದ ಬ್ರಿಟಿಷ್ ವಿಜಯ
+    status: machine
+    method: draft
+    source: British Conquest of India
+  gsp.his.0101:
+    label: ಬಂಗಾಳದ ವಿಜಯ
+    status: machine
+    method: draft
+    source: Conquest of Bengal
+  gsp.his.0102:
+    label: ಆಂಗ್ಲೋ-ಮೈಸೂರು ಯುದ್ಧಗಳು
+    status: machine
+    method: draft
+    source: Anglo-Mysore Wars
+  gsp.his.0103:
+    label: ಆಂಗ್ಲೋ-ಮರಾಠಾ ಯುದ್ಧಗಳು
+    status: machine
+    method: draft
+    source: Anglo-Maratha Wars
+  gsp.his.0104:
+    label: ಸಿಂಧ್ ಮತ್ತು ಪಂಜಾಬ್‌ನ ವಿಲೀನ
+    status: machine
+    method: draft
+    source: Annexation of Sindh & Punjab
+  gsp.his.0105:
+    label: ವಿಸ್ತರಣಾವಾದಿ ನೀತಿಗಳು
+    status: machine
+    method: draft
+    source: Expansionist Policies
+  gsp.his.0106:
+    label: ಬ್ರಿಟಿಷ್ ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: British Administration
+  gsp.his.0107:
+    label: ಗವರ್ನರ್-ಜನರಲ್‌ಗಳು ಮತ್ತು ವೈಸರಾಯ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Governors-General & Viceroys
+  gsp.his.0108:
+    label: ನಾಗರಿಕ ಸೇವೆ, ನ್ಯಾಯಾಂಗ ಮತ್ತು ಪೊಲೀಸ್
+    status: machine
+    method: draft
+    source: Civil Services, Judiciary & Police
+  gsp.his.0109:
+    label: ಬ್ರಿಟಿಷ್ ಆಳ್ವಿಕೆಯ ಆರ್ಥಿಕ ಪರಿಣಾಮ
+    status: machine
+    method: draft
+    source: Economic Impact of British Rule
+  gsp.his.0110:
+    label: ಭೂಕಂದಾಯ ವ್ಯವಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Land Revenue Systems
+  gsp.his.0111:
+    label: ಕೈಗಾರಿಕಾ ಅವನತಿ ಮತ್ತು ಕೃಷಿಯ ವಾಣಿಜ್ಯೀಕರಣ
+    status: machine
+    method: draft
+    source: Deindustrialisation & Commercialisation of Agriculture
+  gsp.his.0112:
+    label: ಸಂಪತ್ತಿನ ಸೋರಿಕೆ ಮತ್ತು ಕ್ಷಾಮಗಳು
+    status: machine
+    method: draft
+    source: Drain of Wealth & Famines
+  gsp.his.0113:
+    label: ಬ್ರಿಟಿಷ್ ಆಳ್ವಿಕೆಯಲ್ಲಿ ಶಿಕ್ಷಣ ಮತ್ತು ಪತ್ರಿಕೋದ್ಯಮ
+    status: machine
+    method: draft
+    source: Education & Press under British Rule
+  gsp.his.0114:
+    label: ಸಾಮಾಜಿಕ-ಧಾರ್ಮಿಕ ಸುಧಾರಣಾ ಚಳವಳಿಗಳು
+    status: machine
+    method: draft
+    source: Socio-Religious Reform Movements
+  gsp.his.0115:
+    label: ಬಂಗಾಳದಲ್ಲಿ ಸುಧಾರಣೆ
+    status: machine
+    method: draft
+    source: Reform in Bengal
+  gsp.his.0116:
+    label: ಪಶ್ಚಿಮ ಮತ್ತು ಉತ್ತರ ಭಾರತದಲ್ಲಿ ಸುಧಾರಣೆ
+    status: machine
+    method: draft
+    source: Reform in Western & Northern India
+  gsp.his.0117:
+    label: ದಕ್ಷಿಣ ಭಾರತದಲ್ಲಿ ಸುಧಾರಣೆ
+    status: machine
+    method: draft
+    source: Reform in South India
+  gsp.his.0118:
+    label: ಮುಸ್ಲಿಂ, ಸಿಖ್ ಮತ್ತು ಪಾರ್ಸಿ ಸುಧಾರಣಾ ಚಳವಳಿಗಳು
+    status: machine
+    method: draft
+    source: Muslim, Sikh & Parsi Reform Movements
+  gsp.his.0119:
+    label: ಬ್ರಿಟಿಷ್ ಆಳ್ವಿಕೆಯ ವಿರುದ್ಧದ ಆರಂಭಿಕ ದಂಗೆಗಳು
+    status: machine
+    method: draft
+    source: Early Uprisings against British Rule
+  gsp.his.0120:
+    label: ನಾಗರಿಕ ದಂಗೆಗಳು
+    status: machine
+    method: draft
+    source: Civil Rebellions
+  gsp.his.0121:
+    label: ಬುಡಕಟ್ಟು ದಂಗೆಗಳು
+    status: machine
+    method: draft
+    source: Tribal Revolts
+  gsp.his.0122:
+    label: ರೈತ ಚಳವಳಿಗಳು
+    status: machine
+    method: draft
+    source: Peasant Movements
+  gsp.his.0123:
+    label: ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟ (1857–1947)
+    status: machine
+    method: draft
+    source: Freedom Struggle (1857–1947)
+  gsp.his.0124:
+    label: 1857ರ ದಂಗೆ
+    status: machine
+    method: draft
+    source: Revolt of 1857
+  gsp.his.0125:
+    label: ದಂಗೆಯ ಕಾರಣಗಳು
+    status: machine
+    method: draft
+    source: Causes of the Revolt
+  gsp.his.0126:
+    label: ದಂಗೆಯ ಕೇಂದ್ರಗಳು ಮತ್ತು ನಾಯಕರು
+    status: machine
+    method: draft
+    source: Centres & Leaders of the Revolt
+  gsp.his.0127:
+    label: ಸ್ವರೂಪ, ವೈಫಲ್ಯ ಮತ್ತು ಪರಿಣಾಮಗಳು
+    status: machine
+    method: draft
+    source: Nature, Failure & Consequences
+  gsp.his.0128:
+    label: ರಾಷ್ಟ್ರೀಯತೆಯ ಉದಯ ಮತ್ತು ಆರಂಭಿಕ ಸಂಘಟನೆಗಳು
+    status: machine
+    method: draft
+    source: Rise of Nationalism & Early Associations
+  gsp.his.0129:
+    label: 'ಭಾರತೀಯ ರಾಷ್ಟ್ರೀಯ ಕಾಂಗ್ರೆಸ್: ಮಂದಗಾಮಿ ಹಂತ'
+    status: machine
+    method: draft
+    source: 'Indian National Congress: Moderate Phase'
+  gsp.his.0130:
+    label: ಬಂಗಾಳ ವಿಭಜನೆ ಮತ್ತು ಸ್ವದೇಶಿ ಚಳವಳಿ
+    status: machine
+    method: draft
+    source: Partition of Bengal & Swadeshi Movement
+  gsp.his.0131:
+    label: ತೀವ್ರಗಾಮಿಗಳು ಮತ್ತು ಸೂರತ್ ಒಡಕು
+    status: machine
+    method: draft
+    source: Extremists & the Surat Split
+  gsp.his.0132:
+    label: ಕ್ರಾಂತಿಕಾರಿ ರಾಷ್ಟ್ರೀಯತೆ
+    status: machine
+    method: draft
+    source: Revolutionary Nationalism
+  gsp.his.0133:
+    label: 'ಕ್ರಾಂತಿಕಾರಿಗಳು: ಮೊದಲ ಹಂತ'
+    status: machine
+    method: draft
+    source: 'Revolutionaries: First Phase'
+  gsp.his.0134:
+    label: 'ಕ್ರಾಂತಿಕಾರಿಗಳು: ಎರಡನೇ ಹಂತ'
+    status: machine
+    method: draft
+    source: 'Revolutionaries: Second Phase'
+  gsp.his.0135:
+    label: ಹೋಂ ರೂಲ್ ಚಳವಳಿ ಮತ್ತು ಲಖನೌ ಒಪ್ಪಂದ
+    status: machine
+    method: draft
+    source: Home Rule Movement & Lucknow Pact
+  gsp.his.0136:
+    label: ಗಾಂಧೀಜಿಯವರ ಆರಂಭಿಕ ಸತ್ಯಾಗ್ರಹಗಳು
+    status: machine
+    method: draft
+    source: Gandhi's Early Satyagrahas
+  gsp.his.0137:
+    label: ರೌಲಟ್ ಕಾಯ್ದೆ ಮತ್ತು ಜಲಿಯನ್‌ವಾಲಾ ಬಾಗ್
+    status: machine
+    method: draft
+    source: Rowlatt Act & Jallianwala Bagh
+  gsp.his.0138:
+    label: ಖಿಲಾಫತ್ ಮತ್ತು ಅಸಹಕಾರ ಚಳವಳಿ
+    status: machine
+    method: draft
+    source: Khilafat & Non-Cooperation Movement
+  gsp.his.0139:
+    label: ಸ್ವರಾಜ್ಯವಾದಿಗಳು ಮತ್ತು ಬದಲಾವಣೆ ವಿರೋಧಿಗಳು
+    status: machine
+    method: draft
+    source: Swarajists & No-Changers
+  gsp.his.0140:
+    label: ಸೈಮನ್ ಆಯೋಗ ಮತ್ತು ನೆಹರೂ ವರದಿ
+    status: machine
+    method: draft
+    source: Simon Commission & Nehru Report
+  gsp.his.0141:
+    label: ಕಾನೂನು ಭಂಗ ಚಳವಳಿ
+    status: machine
+    method: draft
+    source: Civil Disobedience Movement
+  gsp.his.0142:
+    label: ಪೂರ್ಣ ಸ್ವರಾಜ್ ಮತ್ತು ದಂಡಿ ಯಾತ್ರೆ
+    status: machine
+    method: draft
+    source: Purna Swaraj & Dandi March
+  gsp.his.0143:
+    label: ದುಂಡುಮೇಜಿನ ಸಮ್ಮೇಳನಗಳು ಮತ್ತು ಗಾಂಧಿ–ಇರ್ವಿನ್ ಒಪ್ಪಂದ
+    status: machine
+    method: draft
+    source: Round Table Conferences & Gandhi–Irwin Pact
+  gsp.his.0144:
+    label: ಕೋಮು ತೀರ್ಪು ಮತ್ತು ಪುಣೆ ಒಪ್ಪಂದ
+    status: machine
+    method: draft
+    source: Communal Award & Poona Pact
+  gsp.his.0145:
+    label: 1937ರ ಚುನಾವಣೆಗಳು ಮತ್ತು ಕಾಂಗ್ರೆಸ್ ಸಚಿವ ಸಂಪುಟಗಳು
+    status: machine
+    method: draft
+    source: 1937 Elections & Congress Ministries
+  gsp.his.0146:
+    label: ಎಡಪಂಥೀಯ ಚಳವಳಿಗಳು, ರೈತರು ಮತ್ತು ಕಾರ್ಮಿಕರು
+    status: machine
+    method: draft
+    source: Left Movements, Peasants & Workers
+  gsp.his.0147:
+    label: ದಲಿತ ವರ್ಗಗಳ ಚಳವಳಿ
+    status: machine
+    method: draft
+    source: Depressed Classes Movement
+  gsp.his.0148:
+    label: ಕ್ರಿಪ್ಸ್ ನಿಯೋಗ ಮತ್ತು ಭಾರತ ಬಿಟ್ಟು ತೊಲಗಿ ಚಳವಳಿ
+    status: machine
+    method: draft
+    source: Cripps Mission & Quit India Movement
+  gsp.his.0149:
+    label: ಸುಭಾಷ್ ಚಂದ್ರ ಬೋಸ್ ಮತ್ತು ಐಎನ್‌ಎ
+    status: machine
+    method: draft
+    source: Subhas Chandra Bose & the INA
+  gsp.his.0150:
+    label: ಮುಸ್ಲಿಂ ಲೀಗ್ ಮತ್ತು ಕೋಮು ರಾಜಕೀಯ
+    status: machine
+    method: draft
+    source: Muslim League & Communal Politics
+  gsp.his.0151:
+    label: ಕ್ಯಾಬಿನೆಟ್ ನಿಯೋಗದಿಂದ ಸ್ವಾತಂತ್ರ್ಯದವರೆಗೆ
+    status: machine
+    method: draft
+    source: Cabinet Mission to Independence
+  gsp.his.0152:
+    label: ಸ್ವಾತಂತ್ರ್ಯೋತ್ತರ ಭಾರತ (1947–1991)
+    status: machine
+    method: draft
+    source: Post-Independence India (1947–1991)
+  gsp.his.0153:
+    label: ವಿಭಜನೆ ಮತ್ತು ದೇಶೀಯ ಸಂಸ್ಥಾನಗಳ ವಿಲೀನ
+    status: machine
+    method: draft
+    source: Partition & Integration of Princely States
+  gsp.his.0154:
+    label: ರಾಜ್ಯಗಳ ಭಾಷಾವಾರು ಪುನರ್ವಿಂಗಡಣೆ
+    status: machine
+    method: draft
+    source: Linguistic Reorganisation of States
+  gsp.his.0155:
+    label: 'ನೆಹರೂ ಯುಗ: ಯೋಜನೆ ಮತ್ತು ಅಲಿಪ್ತ ನೀತಿ'
+    status: machine
+    method: draft
+    source: 'Nehruvian Era: Planning & Non-Alignment'
+  gsp.his.0156:
+    label: 1962, 1965 ಮತ್ತು 1971ರ ಯುದ್ಧಗಳು
+    status: machine
+    method: draft
+    source: Wars of 1962, 1965 & 1971
+  gsp.his.0157:
+    label: ತುರ್ತು ಪರಿಸ್ಥಿತಿ ಮತ್ತು ಜನತಾ ಸರ್ಕಾರ
+    status: machine
+    method: draft
+    source: Emergency & the Janata Government
+  gsp.his.0158:
+    label: ಭೂ ಸುಧಾರಣೆ ಮತ್ತು ಹಸಿರು ಕ್ರಾಂತಿ
+    status: machine
+    method: draft
+    source: Land Reforms & Green Revolution
+  gsp.his.0159:
+    label: ಪ್ರಾದೇಶಿಕ ಚಳವಳಿಗಳು ಮತ್ತು ದಂಗೆಗಳು
+    status: machine
+    method: draft
+    source: Regional Movements & Insurgencies
+  gsp.his.0160:
+    label: ಸ್ವಾತಂತ್ರ್ಯಾನಂತರದ ಸಾಮಾಜಿಕ ಚಳವಳಿಗಳು
+    status: machine
+    method: draft
+    source: Social Movements after Independence
+  gsp.his.0161:
+    label: 1991ರ ಬಿಕ್ಕಟ್ಟು ಮತ್ತು ಆರ್ಥಿಕ ಸುಧಾರಣೆಗಳು
+    status: machine
+    method: draft
+    source: 1991 Crisis & Economic Reforms
+  gsp.his.0162:
+    label: ವಿಶ್ವ ಇತಿಹಾಸ
+    status: machine
+    method: draft
+    source: World History
+  gsp.his.0163:
+    label: ಪುನರುಜ್ಜೀವನ, ಧರ್ಮಸುಧಾರಣೆ ಮತ್ತು ಜ್ಞಾನೋದಯ
+    status: machine
+    method: draft
+    source: Renaissance, Reformation & Enlightenment
+  gsp.his.0164:
+    label: ಭೌಗೋಳಿಕ ಅನ್ವೇಷಣೆಗಳು
+    status: machine
+    method: draft
+    source: Geographical Discoveries
+  gsp.his.0165:
+    label: ಅಮೆರಿಕನ್ ಕ್ರಾಂತಿ
+    status: machine
+    method: draft
+    source: American Revolution
+  gsp.his.0166:
+    label: ಫ್ರೆಂಚ್ ಕ್ರಾಂತಿ ಮತ್ತು ನೆಪೋಲಿಯನ್
+    status: machine
+    method: draft
+    source: French Revolution & Napoleon
+  gsp.his.0167:
+    label: ಕೈಗಾರಿಕಾ ಕ್ರಾಂತಿ
+    status: machine
+    method: draft
+    source: Industrial Revolution
+  gsp.his.0168:
+    label: ರಾಜಕೀಯ ಸಿದ್ಧಾಂತಗಳು
+    status: machine
+    method: draft
+    source: Political Ideologies
+  gsp.his.0169:
+    label: ಇಟಲಿ ಮತ್ತು ಜರ್ಮನಿಯ ಏಕೀಕರಣ
+    status: machine
+    method: draft
+    source: Unification of Italy & Germany
+  gsp.his.0170:
+    label: ಸಾಮ್ರಾಜ್ಯಶಾಹಿ ಮತ್ತು ವಸಾಹತುಶಾಹಿ
+    status: machine
+    method: draft
+    source: Imperialism & Colonialism
+  gsp.his.0171:
+    label: ಮೊದಲನೇ ಮಹಾಯುದ್ಧ
+    status: machine
+    method: draft
+    source: World War I
+  gsp.his.0172:
+    label: ರಷ್ಯಾ ಕ್ರಾಂತಿ
+    status: machine
+    method: draft
+    source: Russian Revolution
+  gsp.his.0173:
+    label: ಮಹಾಯುದ್ಧಗಳ ನಡುವಿನ ಕಾಲ
+    status: machine
+    method: draft
+    source: Inter-War Period
+  gsp.his.0174:
+    label: ಎರಡನೇ ಮಹಾಯುದ್ಧ
+    status: machine
+    method: draft
+    source: World War II
+  gsp.his.0175:
+    label: ಶೀತಲ ಸಮರ
+    status: machine
+    method: draft
+    source: Cold War
+  gsp.his.0176:
+    label: ಏಷ್ಯಾ ಮತ್ತು ಆಫ್ರಿಕಾದಲ್ಲಿ ವಸಾಹತು ವಿಮೋಚನೆ
+    status: machine
+    method: draft
+    source: Decolonisation in Asia & Africa
+  gsp.his.0177:
+    label: ಚೀನಾ ಕ್ರಾಂತಿ
+    status: machine
+    method: draft
+    source: Chinese Revolution
+  gsp.his.0178:
+    label: ಸೋವಿಯತ್ ಒಕ್ಕೂಟದ ಪತನ
+    status: machine
+    method: draft
+    source: Collapse of the Soviet Union
+  gsp.his.0179:
+    label: ಅಮೆರಿಕನ್ ಅಂತರ್ಯುದ್ಧ ಮತ್ತು ನಾಗರಿಕ ಹಕ್ಕುಗಳು
+    status: machine
+    method: draft
+    source: American Civil War & Civil Rights
+  gsp.his.0180:
+    label: ಕರ್ನಾಟಕದ ಇತಿಹಾಸ
+    status: machine
+    method: draft
+    source: History of Karnataka
+  gsp.his.0181:
+    label: ಪ್ರಾಗೈತಿಹಾಸಿಕ ಮತ್ತು ಆದ್ಯ ಕರ್ನಾಟಕ
+    status: machine
+    method: draft
+    source: Prehistoric & Early Karnataka
+  gsp.his.0182:
+    label: ಕರ್ನಾಟಕದ ರಾಜವಂಶಗಳು
+    status: machine
+    method: draft
+    source: Dynasties of Karnataka
+  gsp.his.0183:
+    label: ಬನವಾಸಿಯ ಕದಂಬರು
+    status: machine
+    method: draft
+    source: Kadambas of Banavasi
+  gsp.his.0184:
+    label: ತಲಕಾಡಿನ ಪಶ್ಚಿಮ ಗಂಗರು
+    status: machine
+    method: draft
+    source: Western Gangas of Talakad
+  gsp.his.0185:
+    label: ಹೊಯ್ಸಳರು
+    status: machine
+    method: draft
+    source: Hoysalas
+  gsp.his.0186:
+    label: ಕಲ್ಯಾಣದ ಕಲಚೂರಿಗಳು ಮತ್ತು ಸೇವುಣರು
+    status: machine
+    method: draft
+    source: Kalachuris of Kalyana & Sevunas
+  gsp.his.0187:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ವಿಜಯನಗರ, ಬಹಮನಿ ಮತ್ತು ನಾಯಕರು
+    status: machine
+    method: draft
+    source: Vijayanagara, Bahmanis & Nayakas in Karnataka
+  gsp.his.0188:
+    label: ಕೆಳದಿ ಮತ್ತು ಚಿತ್ರದುರ್ಗದ ನಾಯಕರು
+    status: machine
+    method: draft
+    source: Nayakas of Keladi & Chitradurga
+  gsp.his.0189:
+    label: ಬಿಜಾಪುರದ ಆದಿಲ್‌ಶಾಹಿಗಳು
+    status: machine
+    method: draft
+    source: Adil Shahis of Bijapur
+  gsp.his.0190:
+    label: 'ಮೈಸೂರು: ಒಡೆಯರು, ಹೈದರ್ ಅಲಿ ಮತ್ತು ಟಿಪ್ಪು'
+    status: machine
+    method: draft
+    source: 'Mysore: Wodeyars, Hyder Ali & Tipu'
+  gsp.his.0191:
+    label: ಆರಂಭಿಕ ಒಡೆಯರು
+    status: machine
+    method: draft
+    source: Early Wodeyars
+  gsp.his.0192:
+    label: ಹೈದರ್ ಅಲಿ ಮತ್ತು ಟಿಪ್ಪು ಸುಲ್ತಾನ್
+    status: machine
+    method: draft
+    source: Hyder Ali & Tipu Sultan
+  gsp.his.0193:
+    label: ಬ್ರಿಟಿಷ್ ಪರಮಾಧಿಕಾರದಡಿ ಮೈಸೂರು
+    status: machine
+    method: draft
+    source: Mysore under British Paramountcy
+  gsp.his.0194:
+    label: ನಾಲ್ವಡಿ ಕೃಷ್ಣರಾಜ ಒಡೆಯರು ಮತ್ತು ಮಾದರಿ ಮೈಸೂರು
+    status: machine
+    method: draft
+    source: Krishnaraja Wodeyar IV & Model Mysore
+  gsp.his.0195:
+    label: ವಚನ ಮತ್ತು ಹರಿದಾಸ ಚಳವಳಿಗಳು
+    status: machine
+    method: draft
+    source: Vachana & Haridasa Movements
+  gsp.his.0196:
+    label: ವಚನ ಚಳವಳಿ
+    status: machine
+    method: draft
+    source: Vachana Movement
+  gsp.his.0197:
+    label: ಹರಿದಾಸ ಚಳವಳಿ
+    status: machine
+    method: draft
+    source: Haridasa Movement
+  gsp.his.0198:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಸ್ವಾತಂತ್ರ್ಯ ಚಳವಳಿ
+    status: machine
+    method: draft
+    source: Freedom Movement in Karnataka
+  gsp.his.0199:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಆರಂಭಿಕ ಪ್ರತಿರೋಧ
+    status: machine
+    method: draft
+    source: Early Resistance in Karnataka
+  gsp.his.0200:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ರಾಷ್ಟ್ರೀಯ ಚಳವಳಿ
+    status: machine
+    method: draft
+    source: National Movement in Karnataka
+  gsp.his.0201:
+    label: ಹೈದರಾಬಾದ್-ಕರ್ನಾಟಕದಲ್ಲಿ ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟ
+    status: machine
+    method: draft
+    source: Freedom Struggle in Hyderabad-Karnataka
+  gsp.his.0202:
+    label: ಕರ್ನಾಟಕ ಏಕೀಕರಣ
+    status: machine
+    method: draft
+    source: Unification of Karnataka
+  gsp.his.0203:
+    label: ಏಕೀಕರಣದ ನಂತರದ ಕರ್ನಾಟಕ
+    status: machine
+    method: draft
+    source: Karnataka after Unification
+  gsp.his.0204:
+    label: ಕಾಕತೀಯರು ಮತ್ತು ದಖನ್ ರಾಜ್ಯಗಳು (ಸು. 1100–1350)
+    status: machine
+    method: draft
+    source: Kakatiyas & Deccan Kingdoms (c. 1100–1350)
+  gsp.his.0205:
+    label: ಹುಂಚದ ಸಾಂತರರು
+    aliases:
+    - ಸಾಂತರ ರಾಜವಂಶ
+    - ಹೊಂಬುಜ
+    status: machine
+    method: draft
+    source: Santaras of Humcha
+  gsp.irl.0001:
+    label: ಅಂತರರಾಷ್ಟ್ರೀಯ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: International Relations
+  gsp.irl.0002:
+    label: ಭಾರತದ ವಿದೇಶಾಂಗ ನೀತಿ
+    status: machine
+    method: draft
+    source: India's Foreign Policy
+  gsp.irl.0003:
+    label: ವಿದೇಶಾಂಗ ನೀತಿಯ ತತ್ವಗಳು ಮತ್ತು ವಿಕಾಸ
+    status: machine
+    method: draft
+    source: Principles & Evolution of Foreign Policy
+  gsp.irl.0004:
+    label: ವಿದೇಶಾಂಗ ನೀತಿಯ ಸಿದ್ಧಾಂತಗಳು ಮತ್ತು ಉಪಕ್ರಮಗಳು
+    status: machine
+    method: draft
+    source: Foreign Policy Doctrines & Initiatives
+  gsp.irl.0005:
+    label: ರಾಜತಾಂತ್ರಿಕತೆ, ಮೃದು ಶಕ್ತಿ ಮತ್ತು ಅಭಿವೃದ್ಧಿ ಸಹಭಾಗಿತ್ವ
+    status: machine
+    method: draft
+    source: Diplomacy, Soft Power & Development Partnership
+  gsp.irl.0006:
+    label: ಭಾರತ ಮತ್ತು ನೆರೆಹೊರೆಯ ರಾಷ್ಟ್ರಗಳು
+    status: machine
+    method: draft
+    source: India & its Neighbours
+  gsp.irl.0007:
+    label: ಭಾರತ–ಪಾಕಿಸ್ತಾನ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: India–Pakistan Relations
+  gsp.irl.0008:
+    label: ಭಾರತ–ಚೀನಾ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: India–China Relations
+  gsp.irl.0009:
+    label: ಭಾರತ–ನೇಪಾಳ ಮತ್ತು ಭಾರತ–ಭೂತಾನ್ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: India–Nepal & India–Bhutan Relations
+  gsp.irl.0010:
+    label: ಭಾರತ–ಬಾಂಗ್ಲಾದೇಶ ಮತ್ತು ಭಾರತ–ಮ್ಯಾನ್ಮಾರ್ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: India–Bangladesh & India–Myanmar Relations
+  gsp.irl.0011:
+    label: ಭಾರತ–ಶ್ರೀಲಂಕಾ ಮತ್ತು ಭಾರತ–ಮಾಲ್ಡೀವ್ಸ್ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: India–Sri Lanka & India–Maldives Relations
+  gsp.irl.0012:
+    label: ಅಫ್ಘಾನಿಸ್ತಾನ ಮತ್ತು ಮಧ್ಯ ಏಷ್ಯಾ
+    status: machine
+    method: draft
+    source: Afghanistan & Central Asia
+  gsp.irl.0013:
+    label: ಭಾರತ ಮತ್ತು ಪ್ರಮುಖ ಶಕ್ತಿಗಳು
+    status: machine
+    method: draft
+    source: India & Major Powers
+  gsp.irl.0014:
+    label: ಭಾರತ–ಅಮೆರಿಕ ಮತ್ತು ಕೆನಡಾ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: India–USA & Canada Relations
+  gsp.irl.0015:
+    label: ಭಾರತ–ರಷ್ಯಾ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: India–Russia Relations
+  gsp.irl.0016:
+    label: ಭಾರತ–ಯುರೋಪ್ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: India–Europe Relations
+  gsp.irl.0017:
+    label: ಭಾರತ–ಜಪಾನ್, ಆಸ್ಟ್ರೇಲಿಯಾ ಮತ್ತು ಪೂರ್ವ ಏಷ್ಯಾ
+    status: machine
+    method: draft
+    source: India–Japan, Australia & East Asia
+  gsp.irl.0018:
+    label: ಭಾರತ ಮತ್ತು ವಿಶ್ವದ ಪ್ರದೇಶಗಳು
+    status: machine
+    method: draft
+    source: India & World Regions
+  gsp.irl.0019:
+    label: ಪಶ್ಚಿಮ ಏಷ್ಯಾ ಮತ್ತು ಕೊಲ್ಲಿ
+    status: machine
+    method: draft
+    source: West Asia & the Gulf
+  gsp.irl.0020:
+    label: ಭಾರತ–ಆಫ್ರಿಕಾ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: India–Africa Relations
+  gsp.irl.0021:
+    label: ಆಗ್ನೇಯ ಏಷ್ಯಾ ಮತ್ತು ಆಸಿಯಾನ್ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Southeast Asia & ASEAN Relations
+  gsp.irl.0022:
+    label: ಲ್ಯಾಟಿನ್ ಅಮೆರಿಕ ಮತ್ತು ಕೆರಿಬಿಯನ್
+    status: machine
+    method: draft
+    source: Latin America & the Caribbean
+  gsp.irl.0023:
+    label: ಹಿಂದೂ ಮಹಾಸಾಗರ ಪ್ರದೇಶ
+    status: machine
+    method: draft
+    source: Indian Ocean Region
+  gsp.irl.0024:
+    label: ವಿಶ್ವಸಂಸ್ಥೆ
+    status: machine
+    method: draft
+    source: United Nations
+  gsp.irl.0025:
+    label: ವಿಶ್ವಸಂಸ್ಥೆಯ ಉಗಮ ಮತ್ತು ಅಂಗಗಳು
+    status: machine
+    method: draft
+    source: Origin & Organs of the UN
+  gsp.irl.0026:
+    label: ಭದ್ರತಾ ಮಂಡಳಿ ಸುಧಾರಣೆ ಮತ್ತು ಭಾರತ
+    status: machine
+    method: draft
+    source: UNSC Reform & India
+  gsp.irl.0027:
+    label: ವಿಶ್ವಸಂಸ್ಥೆಯ ವಿಶೇಷ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: UN Specialised Agencies
+  gsp.irl.0028:
+    label: ವಿಶ್ವಸಂಸ್ಥೆಯ ನಿಧಿಗಳು, ಕಾರ್ಯಕ್ರಮಗಳು ಮತ್ತು ಇತರ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: UN Funds, Programmes & Other Bodies
+  gsp.irl.0029:
+    label: ವಿಶ್ವಸಂಸ್ಥೆ ಶಾಂತಿಪಾಲನೆ ಮತ್ತು ನಿಶ್ಶಸ್ತ್ರೀಕರಣ
+    status: machine
+    method: draft
+    source: UN Peacekeeping & Disarmament
+  gsp.irl.0030:
+    label: ಅಂತರರಾಷ್ಟ್ರೀಯ ಗುಂಪುಗಳು ಮತ್ತು ಸಂಘಟನೆಗಳು
+    status: machine
+    method: draft
+    source: International Groupings & Organisations
+  gsp.irl.0031:
+    label: ಜಾಗತಿಕ ಗುಂಪುಗಳು
+    status: machine
+    method: draft
+    source: Global Groupings
+  gsp.irl.0032:
+    label: ಪ್ರಾದೇಶಿಕ ಸಂಘಟನೆಗಳು
+    status: machine
+    method: draft
+    source: Regional Organisations
+  gsp.irl.0033:
+    label: ಭದ್ರತೆ ಮತ್ತು ಆಯಕಟ್ಟಿನ ಸಹಭಾಗಿತ್ವಗಳು
+    status: machine
+    method: draft
+    source: Security & Strategic Partnerships
+  gsp.irl.0034:
+    label: ಇತರ ಅಂತರರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Other International Bodies
+  gsp.irl.0035:
+    label: ಜಾಗತಿಕ ಸಮಸ್ಯೆಗಳು
+    status: machine
+    method: draft
+    source: Global Issues
+  gsp.irl.0036:
+    label: ಜಾಗತಿಕ ಸಂಘರ್ಷಗಳು ಮತ್ತು ಸೂಕ್ಷ್ಮ ಪ್ರದೇಶಗಳು
+    status: machine
+    method: draft
+    source: Global Conflicts & Hotspots
+  gsp.irl.0037:
+    label: ಕಡಲ ಕಾನೂನು ಮತ್ತು ಜಾಗತಿಕ ಸಾಮಾನ್ಯ ಸಂಪತ್ತು
+    status: machine
+    method: draft
+    source: Law of the Sea & Global Commons
+  gsp.irl.0038:
+    label: ಜಾಗತಿಕ ಭಯೋತ್ಪಾದನಾ ನಿಗ್ರಹ ಸಹಕಾರ
+    status: machine
+    method: draft
+    source: Global Counter-Terrorism Cooperation
+  gsp.irl.0039:
+    label: ನಿರಾಶ್ರಿತರು, ವಲಸೆ ಮತ್ತು ಜಾಗತಿಕ ಆರೋಗ್ಯ
+    status: machine
+    method: draft
+    source: Refugees, Migration & Global Health
+  gsp.irl.0040:
+    label: ಅಭಿವೃದ್ಧಿಶೀಲ ರಾಷ್ಟ್ರಗಳು ಮತ್ತು ಜಾಗತಿಕ ದಕ್ಷಿಣ
+    status: machine
+    method: draft
+    source: Developing Countries & the Global South
+  gsp.irl.0041:
+    label: ಅಂತರರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ಮತ್ತು ವಿವಾದಗಳು
+    status: machine
+    method: draft
+    source: International Law & Disputes
+  gsp.irl.0042:
+    label: ಅನಿವಾಸಿ ಭಾರತೀಯರು
+    status: machine
+    method: draft
+    source: Indian Diaspora
+  gsp.irl.0043:
+    label: ಅನಿವಾಸಿ ನೀತಿ ಮತ್ತು ವಿದೇಶದಲ್ಲಿರುವ ಭಾರತೀಯರು
+    status: machine
+    method: draft
+    source: Diaspora Policy & Overseas Indians
+  gsp.irl.0044:
+    label: ತೆರವು ಕಾರ್ಯಾಚರಣೆಗಳು
+    status: machine
+    method: draft
+    source: Evacuation Operations
+  gsp.irl.0045:
+    label: ಸೇನಾ ಸಮರಾಭ್ಯಾಸಗಳು
+    status: machine
+    method: draft
+    source: Military Exercises
+  gsp.irl.0046:
+    label: ಮಾನವ ಹಕ್ಕುಗಳ ಒಡಂಬಡಿಕೆಗಳು
+    aliases:
+    - ಮಾನವ ಹಕ್ಕುಗಳ ಸಾರ್ವತ್ರಿಕ ಘೋಷಣೆ
+    status: machine
+    method: draft
+    source: Human Rights Instruments
+  gsp.map.0001:
+    label: ನಕ್ಷಾ ಅಧ್ಯಯನ
+    status: machine
+    method: draft
+    source: Mapping
+  gsp.map.0002:
+    label: ಭಾರತದ ನಕ್ಷೆ
+    status: machine
+    method: draft
+    source: India Mapping
+  gsp.map.0003:
+    label: ಭಾರತದ ನದಿಗಳು
+    status: machine
+    method: draft
+    source: Rivers of India
+  gsp.map.0004:
+    label: ಹಿಮಾಲಯದ ನದಿಗಳು
+    status: machine
+    method: draft
+    source: Himalayan Rivers
+  gsp.map.0005:
+    label: ಪರ್ಯಾಯ ದ್ವೀಪದ ನದಿಗಳು
+    status: machine
+    method: draft
+    source: Peninsular Rivers
+  gsp.map.0006:
+    label: ಅಣೆಕಟ್ಟುಗಳು, ಜಲಾಶಯಗಳು ಮತ್ತು ಸರೋವರಗಳು
+    status: machine
+    method: draft
+    source: Dams, Reservoirs & Lakes
+  gsp.map.0007:
+    label: ಪರ್ವತಗಳು, ಶಿಖರಗಳು ಮತ್ತು ಕಣಿವೆ ಮಾರ್ಗಗಳು
+    status: machine
+    method: draft
+    source: Mountains, Peaks & Passes
+  gsp.map.0008:
+    label: ಹಿಮಾಲಯದ ಶ್ರೇಣಿಗಳು, ಶಿಖರಗಳು ಮತ್ತು ಹಿಮನದಿಗಳು
+    status: machine
+    method: draft
+    source: Himalayan Ranges, Peaks & Glaciers
+  gsp.map.0009:
+    label: ಹಿಮಾಲಯದ ಕಣಿವೆ ಮಾರ್ಗಗಳು
+    status: machine
+    method: draft
+    source: Himalayan Passes
+  gsp.map.0010:
+    label: ಪರ್ಯಾಯ ದ್ವೀಪದ ಬೆಟ್ಟಗಳು, ಶಿಖರಗಳು ಮತ್ತು ಕಣಿವೆ ಮಾರ್ಗಗಳು
+    status: machine
+    method: draft
+    source: Peninsular Hills, Peaks & Passes
+  gsp.map.0011:
+    label: ಸಂರಕ್ಷಿತ ಪ್ರದೇಶಗಳು
+    status: machine
+    method: draft
+    source: Protected Areas
+  gsp.map.0012:
+    label: ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನಗಳು ಮತ್ತು ಹುಲಿ ಸಂರಕ್ಷಿತ ಪ್ರದೇಶಗಳು
+    status: machine
+    method: draft
+    source: National Parks & Tiger Reserves
+  gsp.map.0013:
+    label: ರಾಮ್ಸರ್ ತಾಣಗಳು
+    status: machine
+    method: draft
+    source: Ramsar Sites
+  gsp.map.0014:
+    label: ಜೀವಗೋಳ ಮೀಸಲು ಪ್ರದೇಶಗಳು
+    status: machine
+    method: draft
+    source: Biosphere Reserves
+  gsp.map.0015:
+    label: ಕರಾವಳಿಗಳು, ದ್ವೀಪಗಳು ಮತ್ತು ಕಾಲುವೆಗಳು
+    status: machine
+    method: draft
+    source: Coasts, Islands & Channels
+  gsp.map.0016:
+    label: ಬಂದರುಗಳು, ಜಲಮಾರ್ಗಗಳು ಮತ್ತು ಕಾರಿಡಾರ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Ports, Waterways & Corridors
+  gsp.map.0017:
+    label: ಗಡಿಗಳು, ರೇಖೆಗಳು ಮತ್ತು ಆಯಕಟ್ಟಿನ ಸ್ಥಳಗಳು
+    status: machine
+    method: draft
+    source: Borders, Lines & Strategic Locations
+  gsp.map.0018:
+    label: ವಿಶ್ವದ ನಕ್ಷೆ
+    status: machine
+    method: draft
+    source: World Mapping
+  gsp.map.0019:
+    label: ಸಾಗರಗಳು, ಸಮುದ್ರಗಳು ಮತ್ತು ಕೊಲ್ಲಿಗಳು
+    status: machine
+    method: draft
+    source: Oceans, Seas & Gulfs
+  gsp.map.0020:
+    label: ಜಲಸಂಧಿಗಳು, ಕಾಲುವೆಗಳು ಮತ್ತು ಆಯಕಟ್ಟಿನ ಮಾರ್ಗಗಳು
+    status: machine
+    method: draft
+    source: Straits, Canals & Chokepoints
+  gsp.map.0021:
+    label: ಅಂತರರಾಷ್ಟ್ರೀಯ ಗಡಿಗಳು
+    status: machine
+    method: draft
+    source: International Boundaries
+  gsp.map.0022:
+    label: ವಿಶ್ವದ ನದಿಗಳು, ಸರೋವರಗಳು, ಪರ್ವತಗಳು ಮತ್ತು ಮರುಭೂಮಿಗಳು
+    status: machine
+    method: draft
+    source: World Rivers, Lakes, Mountains & Deserts
+  gsp.map.0023:
+    label: ಸುದ್ದಿಯಲ್ಲಿರುವ ಸ್ಥಳಗಳು
+    status: machine
+    method: draft
+    source: Places in News
+  gsp.map.0024:
+    label: ಕರ್ನಾಟಕದ ನಕ್ಷೆ
+    status: machine
+    method: draft
+    source: Karnataka Mapping
+  gsp.map.0025:
+    label: ಕರ್ನಾಟಕದ ಜಿಲ್ಲೆಗಳು ಮತ್ತು ವಿಭಾಗಗಳು
+    status: machine
+    method: draft
+    source: Districts & Divisions of Karnataka
+  gsp.map.0026:
+    label: ಕರ್ನಾಟಕದ ನದಿಗಳು, ಅಣೆಕಟ್ಟುಗಳು ಮತ್ತು ಜಲಪಾತಗಳು
+    status: machine
+    method: draft
+    source: Rivers, Dams & Waterfalls of Karnataka
+  gsp.map.0027:
+    label: ಕರ್ನಾಟಕದ ಶಿಖರಗಳು, ಬೆಟ್ಟಗಳು ಮತ್ತು ಘಟ್ಟಗಳು
+    status: machine
+    method: draft
+    source: Peaks, Hills & Ghats of Karnataka
+  gsp.map.0028:
+    label: ಕರ್ನಾಟಕದ ಸಂರಕ್ಷಿತ ಪ್ರದೇಶಗಳು
+    status: machine
+    method: draft
+    source: Protected Areas of Karnataka
+  gsp.map.0029:
+    label: ಕರ್ನಾಟಕದ ಕರಾವಳಿ, ಬಂದರುಗಳು ಮತ್ತು ದ್ವೀಪಗಳು
+    status: machine
+    method: draft
+    source: Coast, Ports & Islands of Karnataka
+  gsp.map.0030:
+    label: ಭಾರತದ ಜಲಪಾತಗಳು
+    status: machine
+    method: draft
+    source: Waterfalls of India
+  gsp.pol.0001:
+    label: ರಾಜ್ಯಶಾಸ್ತ್ರ ಮತ್ತು ಆಡಳಿತ
+    aliases:
+    - ಭಾರತದ ರಾಜ್ಯವ್ಯವಸ್ಥೆ
+    - ರಾಜ್ಯವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Polity & Governance
+  gsp.pol.0002:
+    label: ಸಂವಿಧಾನ ರಚನೆ
+    status: machine
+    method: draft
+    source: Making of the Constitution
+  gsp.pol.0003:
+    label: ರೆಗ್ಯುಲೇಟಿಂಗ್ ಮತ್ತು ಚಾರ್ಟರ್ ಅಧಿನಿಯಮಗಳು (1773–1853)
+    status: machine
+    method: draft
+    source: Regulating & Charter Acts (1773–1853)
+  gsp.pol.0004:
+    label: ಭಾರತ ಸರ್ಕಾರ ಅಧಿನಿಯಮಗಳು (1858–1947)
+    status: machine
+    method: draft
+    source: Government of India Acts (1858–1947)
+  gsp.pol.0005:
+    label: ಭಾರತೀಯ ಪರಿಷತ್ತುಗಳ ಅಧಿನಿಯಮಗಳು (1861, 1892, 1909)
+    status: machine
+    method: draft
+    source: Indian Councils Acts (1861, 1892, 1909)
+  gsp.pol.0006:
+    label: ಭಾರತ ಸರ್ಕಾರ ಅಧಿನಿಯಮ 1919
+    status: machine
+    method: draft
+    source: Government of India Act 1919
+  gsp.pol.0007:
+    label: ಭಾರತ ಸರ್ಕಾರ ಅಧಿನಿಯಮ 1935
+    status: machine
+    method: draft
+    source: Government of India Act 1935
+  gsp.pol.0008:
+    label: ಭಾರತೀಯ ಸ್ವಾತಂತ್ರ್ಯ ಅಧಿನಿಯಮ 1947
+    status: machine
+    method: draft
+    source: Indian Independence Act 1947
+  gsp.pol.0009:
+    label: ಸಂವಿಧಾನ ರಚನಾ ಸಭೆ
+    status: machine
+    method: draft
+    source: Constituent Assembly
+  gsp.pol.0010:
+    label: ಸಂಯೋಜನೆ ಮತ್ತು ಸಮಿತಿಗಳು
+    status: machine
+    method: draft
+    source: Composition & Committees
+  gsp.pol.0011:
+    label: ಉದ್ದೇಶಗಳ ನಿರ್ಣಯ ಮತ್ತು ಅಂಗೀಕಾರ
+    status: machine
+    method: draft
+    source: Objectives Resolution & Adoption
+  gsp.pol.0012:
+    label: ಪ್ರಮುಖ ಲಕ್ಷಣಗಳು ಮತ್ತು ಪ್ರಸ್ತಾವನೆ
+    status: machine
+    method: draft
+    source: Salient Features & Preamble
+  gsp.pol.0013:
+    label: ಸಂವಿಧಾನದ ಪ್ರಮುಖ ಲಕ್ಷಣಗಳು
+    status: machine
+    method: draft
+    source: Salient Features of the Constitution
+  gsp.pol.0014:
+    label: ಸಂವಿಧಾನದ ಮೂಲಗಳು
+    status: machine
+    method: draft
+    source: Sources of the Constitution
+  gsp.pol.0015:
+    label: ಒಕ್ಕೂಟ ಮತ್ತು ಏಕಾತ್ಮಕ ಲಕ್ಷಣಗಳು
+    status: machine
+    method: draft
+    source: Federal & Unitary Features
+  gsp.pol.0016:
+    label: ಸಂಸದೀಯ ವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Parliamentary System
+  gsp.pol.0017:
+    label: ಪ್ರಸ್ತಾವನೆ
+    status: machine
+    method: draft
+    source: Preamble
+  gsp.pol.0018:
+    label: ಪ್ರಸ್ತಾವನೆಯ ಪ್ರಮುಖ ಪದಗಳು
+    status: machine
+    method: draft
+    source: Key Words of the Preamble
+  gsp.pol.0019:
+    label: 'ಪ್ರಸ್ತಾವನೆ: ತಿದ್ದುಪಡಿ ಮತ್ತು ನ್ಯಾಯಾಲಯದ ತೀರ್ಪುಗಳು'
+    status: machine
+    method: draft
+    source: 'Preamble: Amendment & Case Law'
+  gsp.pol.0020:
+    label: ಸಂವಿಧಾನದ ಭಾಗಗಳು ಮತ್ತು ಅನುಸೂಚಿಗಳು
+    status: machine
+    method: draft
+    source: Parts & Schedules of the Constitution
+  gsp.pol.0021:
+    label: ಒಕ್ಕೂಟ, ರಾಜ್ಯಕ್ಷೇತ್ರ ಮತ್ತು ಪೌರತ್ವ
+    status: machine
+    method: draft
+    source: Union, Territory & Citizenship
+  gsp.pol.0022:
+    label: ಒಕ್ಕೂಟ ಮತ್ತು ಅದರ ರಾಜ್ಯಕ್ಷೇತ್ರ (ವಿಧಿ 1–4)
+    status: machine
+    method: draft
+    source: Union & its Territory (Arts 1–4)
+  gsp.pol.0023:
+    label: ಪೌರತ್ವ (ವಿಧಿ 5–11)
+    status: machine
+    method: draft
+    source: Citizenship (Arts 5–11)
+  gsp.pol.0024:
+    label: ಮೂಲಭೂತ ಹಕ್ಕುಗಳು
+    status: machine
+    method: draft
+    source: Fundamental Rights
+  gsp.pol.0025:
+    label: ರಾಜ್ಯದ ವ್ಯಾಖ್ಯೆ ಮತ್ತು ವಿಧಿ 13
+    status: machine
+    method: draft
+    source: Definition of State & Article 13
+  gsp.pol.0026:
+    label: ಸಮಾನತೆಯ ಹಕ್ಕು (ವಿಧಿ 14–18)
+    status: machine
+    method: draft
+    source: Right to Equality (Arts 14–18)
+  gsp.pol.0027:
+    label: ಸ್ವಾತಂತ್ರ್ಯದ ಹಕ್ಕು (ವಿಧಿ 19–22)
+    status: machine
+    method: draft
+    source: Right to Freedom (Arts 19–22)
+  gsp.pol.0028:
+    label: 'ವಿಧಿ 19: ಆರು ಸ್ವಾತಂತ್ರ್ಯಗಳು'
+    status: machine
+    method: draft
+    source: 'Article 19: Six Freedoms'
+  gsp.pol.0029:
+    label: 'ವಿಧಿ 20–21: ಜೀವ ಮತ್ತು ವೈಯಕ್ತಿಕ ಸ್ವಾತಂತ್ರ್ಯ'
+    status: machine
+    method: draft
+    source: 'Articles 20–21: Life & Personal Liberty'
+  gsp.pol.0030:
+    label: 'ವಿಧಿ 21A: ಶಿಕ್ಷಣದ ಹಕ್ಕು'
+    status: machine
+    method: draft
+    source: 'Article 21A: Right to Education'
+  gsp.pol.0031:
+    label: 'ವಿಧಿ 22: ಬಂಧನ ಮತ್ತು ಪ್ರತಿಬಂಧಕ ಬಂಧನ'
+    status: machine
+    method: draft
+    source: 'Article 22: Arrest & Preventive Detention'
+  gsp.pol.0032:
+    label: ಶೋಷಣೆಯ ವಿರುದ್ಧದ ಹಕ್ಕು (ವಿಧಿ 23–24)
+    status: machine
+    method: draft
+    source: Right against Exploitation (Arts 23–24)
+  gsp.pol.0033:
+    label: ಧಾರ್ಮಿಕ ಸ್ವಾತಂತ್ರ್ಯದ ಹಕ್ಕು (ವಿಧಿ 25–28)
+    status: machine
+    method: draft
+    source: Freedom of Religion (Arts 25–28)
+  gsp.pol.0034:
+    label: ಸಾಂಸ್ಕೃತಿಕ ಮತ್ತು ಶೈಕ್ಷಣಿಕ ಹಕ್ಕುಗಳು (ವಿಧಿ 29–30)
+    status: machine
+    method: draft
+    source: Cultural & Educational Rights (Arts 29–30)
+  gsp.pol.0035:
+    label: ಸಾಂವಿಧಾನಿಕ ಪರಿಹಾರಗಳು ಮತ್ತು ರಿಟ್‌ಗಳು (ವಿಧಿ 32)
+    status: machine
+    method: draft
+    source: Constitutional Remedies & Writs (Art 32)
+  gsp.pol.0036:
+    label: ಪರಿಶಿಷ್ಟ ಜಾತಿ, ಪಂಗಡ ಮತ್ತು ಅಲ್ಪಸಂಖ್ಯಾತರ ರಕ್ಷಣೆಗಳು
+    status: machine
+    method: draft
+    source: Safeguards for SCs, STs & Minorities
+  gsp.pol.0037:
+    label: ಉಳಿತಾಯ ಖಂಡಗಳು ಮತ್ತು ಮೂಲಭೂತ ಹಕ್ಕುಗಳ ಮಿತಿಗಳು
+    status: machine
+    method: draft
+    source: Saving Clauses & Limits on FRs (Arts 31A–31C, 33–35)
+  gsp.pol.0038:
+    label: ಆಸ್ತಿಯ ಹಕ್ಕು (ವಿಧಿ 300A)
+    status: machine
+    method: draft
+    source: Right to Property (Art 300A)
+  gsp.pol.0039:
+    label: ನಿರ್ದೇಶಕ ತತ್ವಗಳು ಮತ್ತು ಮೂಲಭೂತ ಕರ್ತವ್ಯಗಳು
+    status: machine
+    method: draft
+    source: DPSP & Fundamental Duties
+  gsp.pol.0040:
+    label: ರಾಜ್ಯ ನೀತಿಯ ನಿರ್ದೇಶಕ ತತ್ವಗಳು (ಭಾಗ IV)
+    status: machine
+    method: draft
+    source: Directive Principles (Part IV)
+  gsp.pol.0041:
+    label: ನಿರ್ದೇಶಕ ತತ್ವಗಳ ವರ್ಗೀಕರಣ
+    status: machine
+    method: draft
+    source: Classification of DPSPs
+  gsp.pol.0042:
+    label: ಮೂಲಭೂತ ಹಕ್ಕುಗಳು ಮತ್ತು ನಿರ್ದೇಶಕ ತತ್ವಗಳ ಸಂಘರ್ಷ
+    status: machine
+    method: draft
+    source: 'FR vs DPSP: Conflict & Case Law'
+  gsp.pol.0043:
+    label: ಮೂಲಭೂತ ಕರ್ತವ್ಯಗಳು (ಭಾಗ IV-A)
+    status: machine
+    method: draft
+    source: Fundamental Duties (Part IV-A)
+  gsp.pol.0044:
+    label: ಸಂವಿಧಾನ ತಿದ್ದುಪಡಿ ಮತ್ತು ಮೂಲ ರಚನೆ
+    status: machine
+    method: draft
+    source: Amendment & Basic Structure
+  gsp.pol.0045:
+    label: ತಿದ್ದುಪಡಿ ವಿಧಾನ (ವಿಧಿ 368)
+    status: machine
+    method: draft
+    source: Amendment Procedure (Art 368)
+  gsp.pol.0046:
+    label: ಪ್ರಮುಖ ತಿದ್ದುಪಡಿಗಳು
+    status: machine
+    method: draft
+    source: Important Amendments
+  gsp.pol.0047:
+    label: 42 ಮತ್ತು 44ನೇ ತಿದ್ದುಪಡಿಗಳು
+    status: machine
+    method: draft
+    source: 42nd & 44th Amendments
+  gsp.pol.0048:
+    label: ಇತ್ತೀಚಿನ ತಿದ್ದುಪಡಿಗಳು (101ನೇಯಿಂದ)
+    status: machine
+    method: draft
+    source: Recent Amendments (101st onwards)
+  gsp.pol.0049:
+    label: ಮೂಲ ರಚನೆಯ ಸಿದ್ಧಾಂತ
+    status: machine
+    method: draft
+    source: Basic Structure Doctrine
+  gsp.pol.0050:
+    label: ಕೇಂದ್ರ ಕಾರ್ಯಾಂಗ
+    status: machine
+    method: draft
+    source: Union Executive
+  gsp.pol.0051:
+    label: ರಾಷ್ಟ್ರಪತಿ
+    status: machine
+    method: draft
+    source: President
+  gsp.pol.0052:
+    label: ರಾಷ್ಟ್ರಪತಿಯ ಚುನಾವಣೆ ಮತ್ತು ವಾಗ್ದಂಡನೆ
+    status: machine
+    method: draft
+    source: Election & Impeachment of the President
+  gsp.pol.0053:
+    label: ರಾಷ್ಟ್ರಪತಿಯ ಅಧಿಕಾರಗಳು
+    status: machine
+    method: draft
+    source: Powers of the President
+  gsp.pol.0054:
+    label: ಉಪರಾಷ್ಟ್ರಪತಿ
+    status: machine
+    method: draft
+    source: Vice-President
+  gsp.pol.0055:
+    label: ಪ್ರಧಾನ ಮಂತ್ರಿ ಮತ್ತು ಮಂತ್ರಿಮಂಡಲ
+    status: machine
+    method: draft
+    source: Prime Minister & Council of Ministers
+  gsp.pol.0056:
+    label: ಮಹಾನ್ಯಾಯವಾದಿ ಮತ್ತು ಸಾಲಿಸಿಟರ್ ಜನರಲ್
+    status: machine
+    method: draft
+    source: Attorney General & Solicitor General
+  gsp.pol.0057:
+    label: ಸಂಸತ್ತು
+    status: machine
+    method: draft
+    source: Parliament
+  gsp.pol.0058:
+    label: 'ಲೋಕಸಭೆ ಮತ್ತು ರಾಜ್ಯಸಭೆ: ಸಂಯೋಜನೆ'
+    status: machine
+    method: draft
+    source: 'Lok Sabha & Rajya Sabha: Composition'
+  gsp.pol.0059:
+    label: 'ಸದಸ್ಯತ್ವ: ಅರ್ಹತೆಗಳು ಮತ್ತು ಅನರ್ಹತೆಗಳು'
+    status: machine
+    method: draft
+    source: 'Membership: Qualifications & Disqualifications'
+  gsp.pol.0060:
+    label: ಪೀಠಾಸೀನ ಅಧಿಕಾರಿಗಳು
+    status: machine
+    method: draft
+    source: Presiding Officers
+  gsp.pol.0061:
+    label: ಅಧಿವೇಶನಗಳು ಮತ್ತು ಸಂಸದೀಯ ಸಾಧನಗಳು
+    status: machine
+    method: draft
+    source: Sessions & Parliamentary Devices
+  gsp.pol.0062:
+    label: ಮಸೂದೆಗಳು ಮತ್ತು ಶಾಸನ ಪ್ರಕ್ರಿಯೆ
+    status: machine
+    method: draft
+    source: Bills & Legislative Procedure
+  gsp.pol.0063:
+    label: ಹಣಕಾಸು ಮಸೂದೆ ಮತ್ತು ವಿತ್ತ ಮಸೂದೆಗಳು
+    status: machine
+    method: draft
+    source: Money Bill & Financial Bills
+  gsp.pol.0064:
+    label: ಜಂಟಿ ಅಧಿವೇಶನ
+    status: machine
+    method: draft
+    source: Joint Sitting
+  gsp.pol.0065:
+    label: ಸಂಸತ್ತಿನಲ್ಲಿ ಆಯವ್ಯಯ
+    status: machine
+    method: draft
+    source: Budget in Parliament
+  gsp.pol.0066:
+    label: ಸಂಸದೀಯ ಸಮಿತಿಗಳು
+    status: machine
+    method: draft
+    source: Parliamentary Committees
+  gsp.pol.0067:
+    label: ಸಂಸದೀಯ ವಿಶೇಷಾಧಿಕಾರಗಳು
+    status: machine
+    method: draft
+    source: Parliamentary Privileges
+  gsp.pol.0068:
+    label: ಪ್ರತ್ಯಾಯೋಜಿತ ಶಾಸನ ಮತ್ತು ಸಂಸದೀಯ ನಿಯಂತ್ರಣ
+    status: machine
+    method: draft
+    source: Delegated Legislation & Parliamentary Control
+  gsp.pol.0069:
+    label: ನ್ಯಾಯಾಂಗ
+    status: machine
+    method: draft
+    source: Judiciary
+  gsp.pol.0070:
+    label: ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯ
+    status: machine
+    method: draft
+    source: Supreme Court
+  gsp.pol.0071:
+    label: 'ನ್ಯಾಯಾಧೀಶರ ನೇಮಕಾತಿ: ಕೊಲಿಜಿಯಂ ಮತ್ತು NJAC'
+    status: machine
+    method: draft
+    source: 'Appointment of Judges: Collegium & NJAC'
+  gsp.pol.0072:
+    label: ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯದ ವ್ಯಾಪ್ತಿ
+    status: machine
+    method: draft
+    source: Jurisdiction of the Supreme Court
+  gsp.pol.0073:
+    label: ಉಚ್ಚ ನ್ಯಾಯಾಲಯಗಳು
+    status: machine
+    method: draft
+    source: High Courts
+  gsp.pol.0074:
+    label: ಅಧೀನ ನ್ಯಾಯಾಲಯಗಳು
+    status: machine
+    method: draft
+    source: Subordinate Courts
+  gsp.pol.0075:
+    label: ನ್ಯಾಯಾಂಗ ಪುನರ್ವಿಮರ್ಶೆ, ಕ್ರಿಯಾಶೀಲತೆ ಮತ್ತು PIL
+    aliases:
+    - ಸಾರ್ವಜನಿಕ ಹಿತಾಸಕ್ತಿ ದಾವೆ
+    status: machine
+    method: draft
+    source: Judicial Review, Activism & PIL
+  gsp.pol.0076:
+    label: ನ್ಯಾಯಮಂಡಳಿಗಳು (ವಿಧಿ 323A–323B)
+    status: machine
+    method: draft
+    source: Tribunals (Arts 323A–323B)
+  gsp.pol.0077:
+    label: ನ್ಯಾಯಾಂಗ ಸುಧಾರಣೆಗಳು ಮತ್ತು ಪರ್ಯಾಯ ವಿವಾದ ಪರಿಹಾರ
+    status: machine
+    method: draft
+    source: Judicial Reforms & ADR
+  gsp.pol.0078:
+    label: ರಾಜ್ಯ ಸರ್ಕಾರ
+    status: machine
+    method: draft
+    source: State Government
+  gsp.pol.0079:
+    label: ರಾಜ್ಯಪಾಲ
+    status: machine
+    method: draft
+    source: Governor
+  gsp.pol.0080:
+    label: ಮುಖ್ಯಮಂತ್ರಿ ಮತ್ತು ರಾಜ್ಯ ಮಂತ್ರಿಮಂಡಲ
+    status: machine
+    method: draft
+    source: Chief Minister & State Council of Ministers
+  gsp.pol.0081:
+    label: ರಾಜ್ಯ ಶಾಸಕಾಂಗ
+    status: machine
+    method: draft
+    source: State Legislature
+  gsp.pol.0082:
+    label: ಅಡ್ವೊಕೇಟ್ ಜನರಲ್
+    status: machine
+    method: draft
+    source: Advocate General
+  gsp.pol.0083:
+    label: ಒಕ್ಕೂಟ ವ್ಯವಸ್ಥೆ ಮತ್ತು ಕೇಂದ್ರ–ರಾಜ್ಯ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Federalism & Centre–State Relations
+  gsp.pol.0084:
+    label: ಶಾಸನಾತ್ಮಕ ಸಂಬಂಧಗಳು (ಏಳನೇ ಅನುಸೂಚಿ)
+    status: machine
+    method: draft
+    source: Legislative Relations (Seventh Schedule)
+  gsp.pol.0085:
+    label: ಆಡಳಿತಾತ್ಮಕ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Administrative Relations
+  gsp.pol.0086:
+    label: ಹಣಕಾಸು ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Financial Relations
+  gsp.pol.0087:
+    label: ಅಂತರರಾಜ್ಯ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Inter-State Relations
+  gsp.pol.0088:
+    label: ಒಕ್ಕೂಟ ವ್ಯವಸ್ಥೆಯ ಚರ್ಚೆಗಳು ಮತ್ತು ಆಯೋಗಗಳು
+    status: machine
+    method: draft
+    source: Federalism Debates & Commissions
+  gsp.pol.0089:
+    label: ತುರ್ತು ಪರಿಸ್ಥಿತಿ ಉಪಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Emergency Provisions
+  gsp.pol.0090:
+    label: ರಾಷ್ಟ್ರೀಯ ತುರ್ತು ಪರಿಸ್ಥಿತಿ (ವಿಧಿ 352)
+    status: machine
+    method: draft
+    source: National Emergency (Art 352)
+  gsp.pol.0091:
+    label: ರಾಷ್ಟ್ರಪತಿ ಆಳ್ವಿಕೆ (ವಿಧಿ 356)
+    status: machine
+    method: draft
+    source: President's Rule (Art 356)
+  gsp.pol.0092:
+    label: ಹಣಕಾಸು ತುರ್ತು ಪರಿಸ್ಥಿತಿ (ವಿಧಿ 360)
+    status: machine
+    method: draft
+    source: Financial Emergency (Art 360)
+  gsp.pol.0093:
+    label: ವಿಶೇಷ ಉಪಬಂಧಗಳು ಮತ್ತು ಪ್ರದೇಶಗಳು
+    status: machine
+    method: draft
+    source: Special Provisions & Territories
+  gsp.pol.0094:
+    label: ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳು ಮತ್ತು ದೆಹಲಿ
+    status: machine
+    method: draft
+    source: Union Territories & Delhi
+  gsp.pol.0095:
+    label: ಪರಿಶಿಷ್ಟ ಮತ್ತು ಬುಡಕಟ್ಟು ಪ್ರದೇಶಗಳು (ಐದು ಮತ್ತು ಆರನೇ ಅನುಸೂಚಿ)
+    status: machine
+    method: draft
+    source: Scheduled & Tribal Areas (Fifth & Sixth Schedules)
+  gsp.pol.0096:
+    label: ರಾಜ್ಯಗಳಿಗೆ ವಿಶೇಷ ಉಪಬಂಧಗಳು (ವಿಧಿ 371 ಸರಣಿ)
+    status: machine
+    method: draft
+    source: Special Provisions for States (Art 371 series)
+  gsp.pol.0097:
+    label: 'ಜಮ್ಮು ಮತ್ತು ಕಾಶ್ಮೀರ: ವಿಧಿ 370 ಮತ್ತು ಪುನರ್ವಿಂಗಡಣೆ'
+    status: machine
+    method: draft
+    source: 'Jammu & Kashmir: Article 370 & Reorganisation'
+  gsp.pol.0098:
+    label: ಸ್ಥಳೀಯ ಸ್ವಯಂ ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: Local Self-Government
+  gsp.pol.0099:
+    label: ಪಂಚಾಯತ್ ರಾಜ್ (73ನೇ ತಿದ್ದುಪಡಿ)
+    status: machine
+    method: draft
+    source: Panchayati Raj (73rd Amendment)
+  gsp.pol.0100:
+    label: ವಿಕಾಸ ಮತ್ತು ಸಮಿತಿಗಳು
+    status: machine
+    method: draft
+    source: Evolution & Committees
+  gsp.pol.0101:
+    label: ನಗರಸಭೆಗಳು (74ನೇ ತಿದ್ದುಪಡಿ)
+    status: machine
+    method: draft
+    source: Municipalities (74th Amendment)
+  gsp.pol.0102:
+    label: ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಗಳಿಗೆ ಅಧಿಕಾರ ವಿಕೇಂದ್ರೀಕರಣ ಮತ್ತು ಪೆಸಾ
+    status: machine
+    method: draft
+    source: Devolution to Local Bodies & PESA
+  gsp.pol.0103:
+    label: ಸಹಕಾರ ಸಂಘಗಳು (ಭಾಗ IX-B)
+    status: machine
+    method: draft
+    source: Co-operative Societies (Part IX-B)
+  gsp.pol.0104:
+    label: ಚುನಾವಣೆಗಳು ಮತ್ತು ರಾಜಕೀಯ ಪಕ್ಷಗಳು
+    status: machine
+    method: draft
+    source: Elections & Political Parties
+  gsp.pol.0105:
+    label: ಚುನಾವಣಾ ವ್ಯವಸ್ಥೆ ಮತ್ತು ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ
+    status: machine
+    method: draft
+    source: Electoral System & Delimitation
+  gsp.pol.0106:
+    label: ಜನಪ್ರತಿನಿಧಿ ಅಧಿನಿಯಮಗಳು
+    aliases:
+    - ಜನಪ್ರತಿನಿಧಿ ಕಾಯ್ದೆಗಳು
+    status: machine
+    method: draft
+    source: Representation of the People Acts
+  gsp.pol.0107:
+    label: ಪಕ್ಷಾಂತರ ನಿಷೇಧ ಕಾನೂನು (ಹತ್ತನೇ ಅನುಸೂಚಿ)
+    status: machine
+    method: draft
+    source: Anti-Defection Law (Tenth Schedule)
+  gsp.pol.0108:
+    label: ರಾಜಕೀಯ ಪಕ್ಷಗಳು ಮತ್ತು ಒತ್ತಡ ಗುಂಪುಗಳು
+    status: machine
+    method: draft
+    source: Political Parties & Pressure Groups
+  gsp.pol.0109:
+    label: ಚುನಾವಣಾ ಸುಧಾರಣೆಗಳು
+    status: machine
+    method: draft
+    source: Electoral Reforms
+  gsp.pol.0110:
+    label: ಸಾಂವಿಧಾನಿಕ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Constitutional Bodies
+  gsp.pol.0111:
+    label: ಚುನಾವಣಾ ಆಯೋಗ
+    status: machine
+    method: draft
+    source: Election Commission
+  gsp.pol.0112:
+    label: ಯುಪಿಎಸ್‌ಸಿ ಮತ್ತು ರಾಜ್ಯ ಲೋಕಸೇವಾ ಆಯೋಗಗಳು
+    status: machine
+    method: draft
+    source: UPSC & State PSCs
+  gsp.pol.0113:
+    label: ಹಣಕಾಸು ಆಯೋಗ
+    status: machine
+    method: draft
+    source: Finance Commission
+  gsp.pol.0114:
+    label: ಮಹಾಲೇಖಪಾಲರು (CAG)
+    status: machine
+    method: draft
+    source: Comptroller & Auditor General (CAG)
+  gsp.pol.0115:
+    label: ಪರಿಶಿಷ್ಟ ಜಾತಿ, ಪಂಗಡ ಮತ್ತು ಹಿಂದುಳಿದ ವರ್ಗಗಳ ರಾಷ್ಟ್ರೀಯ ಆಯೋಗಗಳು
+    status: machine
+    method: draft
+    source: National Commissions for SCs, STs & BCs
+  gsp.pol.0116:
+    label: ಜಿಎಸ್‌ಟಿ ಮಂಡಳಿ (ವಿಧಿ 279A)
+    status: machine
+    method: draft
+    source: GST Council (Art 279A)
+  gsp.pol.0117:
+    label: ಸಂವಿಧಾನೇತರ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Non-Constitutional Bodies
+  gsp.pol.0118:
+    label: ಶಾಸನಬದ್ಧ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Statutory Bodies
+  gsp.pol.0119:
+    label: ಕಾರ್ಯಾಂಗೀಯ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Executive Bodies
+  gsp.pol.0120:
+    label: ನಿಯಂತ್ರಕ ಮತ್ತು ಅರೆ-ನ್ಯಾಯಿಕ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Regulatory & Quasi-Judicial Bodies
+  gsp.pol.0121:
+    label: ಇತರ ಸಾಂವಿಧಾನಿಕ ಉಪಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Other Constitutional Provisions
+  gsp.pol.0122:
+    label: ಒಕ್ಕೂಟ ಮತ್ತು ರಾಜ್ಯಗಳ ಸೇವೆಗಳು (ಭಾಗ XIV)
+    status: machine
+    method: draft
+    source: Services under the Union & States (Part XIV)
+  gsp.pol.0123:
+    label: ಅಧಿಕೃತ ಭಾಷೆ (ಭಾಗ XVII)
+    status: machine
+    method: draft
+    source: Official Language (Part XVII)
+  gsp.pol.0124:
+    label: ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: Governance
+  gsp.pol.0125:
+    label: ಉತ್ತಮ ಆಡಳಿತ ಮತ್ತು ಆಡಳಿತ ಸುಧಾರಣೆಗಳು
+    status: machine
+    method: draft
+    source: Good Governance & Administrative Reforms
+  gsp.pol.0126:
+    label: ಪಾರದರ್ಶಕತೆ ಮತ್ತು ಉತ್ತರದಾಯಿತ್ವ
+    status: machine
+    method: draft
+    source: Transparency & Accountability
+  gsp.pol.0127:
+    label: ಮಾಹಿತಿ ಹಕ್ಕು ಅಧಿನಿಯಮ 2005
+    status: machine
+    method: draft
+    source: RTI Act 2005
+  gsp.pol.0128:
+    label: ನಾಗರಿಕ ಸನ್ನದು ಮತ್ತು ಸಾಮಾಜಿಕ ಲೆಕ್ಕಪರಿಶೋಧನೆ
+    status: machine
+    method: draft
+    source: Citizen's Charter & Social Audit
+  gsp.pol.0129:
+    label: ಇ-ಆಡಳಿತ ಮತ್ತು ಡಿಜಿಟಲ್ ಇಂಡಿಯಾ
+    status: machine
+    method: draft
+    source: E-Governance & Digital India
+  gsp.pol.0130:
+    label: 'ನಾಗರಿಕ ಸೇವೆಗಳು: ಪಾತ್ರ ಮತ್ತು ಸುಧಾರಣೆಗಳು'
+    status: machine
+    method: draft
+    source: 'Civil Services: Role & Reforms'
+  gsp.pol.0131:
+    label: ಸಾರ್ವಜನಿಕ ನೀತಿ ಮತ್ತು ಕಲ್ಯಾಣ ವಿತರಣೆ
+    status: machine
+    method: draft
+    source: Public Policy & Welfare Delivery
+  gsp.pol.0132:
+    label: ಕರ್ನಾಟಕದ ರಾಜ್ಯವ್ಯವಸ್ಥೆ ಮತ್ತು ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: Karnataka Polity & Governance
+  gsp.pol.0133:
+    label: ಕರ್ನಾಟಕದ ಕಾರ್ಯಾಂಗ ಮತ್ತು ಜಿಲ್ಲಾ ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: Karnataka Executive & District Administration
+  gsp.pol.0134:
+    label: ಕರ್ನಾಟಕದ ಶಾಸಕಾಂಗ ಮತ್ತು ವಿಧಿ 371J
+    status: machine
+    method: draft
+    source: Karnataka Legislature & Article 371J
+  gsp.pol.0135:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಪಂಚಾಯತ್ ರಾಜ್
+    status: machine
+    method: draft
+    source: Panchayati Raj in Karnataka
+  gsp.pol.0136:
+    label: ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಬೆಂಗಳೂರು ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: Urban Local Bodies & Bengaluru Governance
+  gsp.pol.0137:
+    label: ಕರ್ನಾಟಕ ಲೋಕಸೇವಾ ಆಯೋಗ
+    aliases:
+    - ಕೆಪಿಎಸ್‌ಸಿ
+    - KPSC
+    status: machine
+    method: draft
+    source: KPSC
+  gsp.pol.0138:
+    label: ಕರ್ನಾಟಕ ಲೋಕಾಯುಕ್ತ
+    status: machine
+    method: draft
+    source: Karnataka Lokayukta
+  gsp.pol.0139:
+    label: ಕರ್ನಾಟಕದ ರಾಜ್ಯ ಆಯೋಗಗಳು
+    status: machine
+    method: draft
+    source: Karnataka State Commissions
+  gsp.pol.0140:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಉತ್ತಮ ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: Good Governance in Karnataka
+  gsp.pol.0141:
+    label: ಕರ್ನಾಟಕ ಆಡಳಿತ ಸುಧಾರಣಾ ಆಯೋಗಗಳು
+    status: machine
+    method: draft
+    source: Karnataka Administrative Reforms Commissions
+  gsp.pol.0142:
+    label: ಸಕಾಲ ಮತ್ತು ನಾಗರಿಕ ಸೇವೆಗಳು
+    status: machine
+    method: draft
+    source: Sakala & Citizen Services
+  gsp.pol.0143:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಇ-ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: E-Governance in Karnataka
+  gsp.pol.0144:
+    label: ಭೂಮಿ, ಖಜಾನೆ ಮತ್ತು ಇ-ಸ್ವತ್ತು
+    status: machine
+    method: draft
+    source: Bhoomi, Khajane & e-Swathu
+  gsp.pol.0145:
+    label: ಸೇವಾ ಸಿಂಧು, ಫ್ರೂಟ್ಸ್ ಮತ್ತು ಕುಟುಂಬ
+    status: machine
+    method: draft
+    source: Seva Sindhu, FRUITS & Kutumba
+  gsp.pol.0146:
+    label: ಆಧಾರ್ ಮತ್ತು ಡಿಜಿಟಲ್ ಗುರುತು
+    status: machine
+    method: draft
+    source: Aadhaar & Digital Identity
+  gsp.pol.0147:
+    label: ಕ್ರಿಮಿನಲ್ ಪ್ರಕ್ರಿಯೆ, ಜಾಮೀನು ಮತ್ತು ಕಾರಾಗೃಹಗಳು
+    status: machine
+    method: draft
+    source: Criminal Procedure, Bail & Prisons
+  gsp.pol.0148:
+    label: ವಕೀಲ ವೃತ್ತಿ ಮತ್ತು ವಕೀಲರ ಪರಿಷತ್ತುಗಳು
+    status: machine
+    method: draft
+    source: Legal Profession & Bar Councils
+  gsp.pol.0149:
+    label: ರಾಜ್ಯ ಸಚಿವಾಲಯ ಮತ್ತು ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿ
+    status: machine
+    method: draft
+    source: State Secretariat & Chief Secretary
+  gsp.pol.0150:
+    label: ಸಚಿವಾಲಯಗಳ ಮಂಡಳಿಗಳು ಮತ್ತು ಸಂಲಗ್ನ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Boards & Attached Bodies of Ministries
+  gsp.pol.0151:
+    label: ರಾಜಕೀಯ ಸಿದ್ಧಾಂತ
+    status: machine
+    method: draft
+    source: Political Theory
+  gsp.pol.0152:
+    label: ರಾಜ್ಯ, ಸಾರ್ವಭೌಮತ್ವ ಮತ್ತು ನ್ಯಾಯಸಮ್ಮತತೆ
+    status: machine
+    method: draft
+    source: State, Sovereignty & Legitimacy
+  gsp.pol.0153:
+    label: ಪ್ರಜಾಪ್ರಭುತ್ವ ಮತ್ತು ಸರ್ಕಾರದ ಸ್ವರೂಪಗಳು
+    status: machine
+    method: draft
+    source: Democracy & Forms of Government
+  gsp.pol.0154:
+    label: ಸ್ವಾತಂತ್ರ್ಯ, ಸಮಾನತೆ, ಹಕ್ಕುಗಳು ಮತ್ತು ನ್ಯಾಯ
+    status: machine
+    method: draft
+    source: Liberty, Equality, Rights & Justice
+  gsp.pol.0155:
+    label: ರಾಜಕೀಯ ಸಂಸ್ಕೃತಿ ಮತ್ತು ನಾಗರಿಕ ಸಮಾಜ
+    status: machine
+    method: draft
+    source: Political Culture & Civil Society
+  gsp.pol.0156:
+    label: ರಾಜಕೀಯ ಚಿಂತಕರು
+    status: machine
+    method: draft
+    source: Political Thinkers
+  gsp.pol.0157:
+    label: ಕರ್ನಾಟಕ ನಾಗರಿಕ ಸೇವೆಗಳ ನಿಯಮಗಳು
+    status: machine
+    method: draft
+    source: Karnataka Civil Services Rules (KCSR)
+  gsp.pol.0158:
+    label: ಕರ್ನಾಟಕ ಆರ್ಥಿಕ ಸಂಹಿತೆ ಮತ್ತು ಖಜಾನೆ ನಿಯಮಗಳು
+    status: machine
+    method: draft
+    source: Karnataka Financial Code & Treasury Rules
+  gsp.pol.0159:
+    label: ಕರ್ನಾಟಕ ಸಾರ್ವಜನಿಕ ಸಂಗ್ರಹಣೆಯಲ್ಲಿ ಪಾರದರ್ಶಕತೆ ಅಧಿನಿಯಮ
+    status: machine
+    method: draft
+    source: Karnataka Transparency in Public Procurements Act
+  gsp.qnt.0001:
+    label: ಸಂಖ್ಯಾತ್ಮಕ ಅಭಿಕ್ಷಮತೆ ಮತ್ತು ದತ್ತಾಂಶ ವಿಶ್ಲೇಷಣೆ
+    status: machine
+    method: draft
+    source: Quantitative Aptitude & Data Interpretation
+  gsp.qnt.0002:
+    label: ಸಂಖ್ಯಾ ಪದ್ಧತಿ ಮತ್ತು ಸರಳೀಕರಣ
+    status: machine
+    method: draft
+    source: Number System & Simplification
+  gsp.qnt.0003:
+    label: ಸಂಖ್ಯಾ ಪದ್ಧತಿ
+    status: machine
+    method: draft
+    source: Number System
+  gsp.qnt.0004:
+    label: ಮ.ಸಾ.ಅ. ಮತ್ತು ಲ.ಸಾ.ಅ.
+    aliases:
+    - HCF
+    - LCM
+    status: machine
+    method: draft
+    source: HCF & LCM
+  gsp.qnt.0005:
+    label: ಭಿನ್ನರಾಶಿ, ದಶಮಾಂಶ ಮತ್ತು ಸರಳೀಕರಣ
+    status: machine
+    method: draft
+    source: Fractions, Decimals & Simplification
+  gsp.qnt.0006:
+    label: ಘಾತ, ಮೂಲ ಮತ್ತು ಕರಣಿ
+    status: machine
+    method: draft
+    source: Powers, Roots & Surds
+  gsp.qnt.0007:
+    label: ಅಂಕಗಣಿತ
+    status: machine
+    method: draft
+    source: Arithmetic
+  gsp.qnt.0008:
+    label: ಶೇಕಡಾವಾರು
+    status: machine
+    method: draft
+    source: Percentages
+  gsp.qnt.0009:
+    label: ಅನುಪಾತ, ಸಮಾನುಪಾತ ಮತ್ತು ಪಾಲುದಾರಿಕೆ
+    status: machine
+    method: draft
+    source: Ratio, Proportion & Partnership
+  gsp.qnt.0010:
+    label: ಸರಾಸರಿ ಮತ್ತು ವಯಸ್ಸು
+    status: machine
+    method: draft
+    source: Averages & Ages
+  gsp.qnt.0011:
+    label: ಲಾಭ, ನಷ್ಟ ಮತ್ತು ರಿಯಾಯಿತಿ
+    status: machine
+    method: draft
+    source: Profit, Loss & Discount
+  gsp.qnt.0012:
+    label: ಸರಳ ಬಡ್ಡಿ ಮತ್ತು ಚಕ್ರಬಡ್ಡಿ
+    status: machine
+    method: draft
+    source: Simple & Compound Interest
+  gsp.qnt.0013:
+    label: ಕಾಲ ಮತ್ತು ಕೆಲಸ
+    status: machine
+    method: draft
+    source: Time & Work
+  gsp.qnt.0014:
+    label: ಕಾಲ, ವೇಗ ಮತ್ತು ದೂರ
+    status: machine
+    method: draft
+    source: Time, Speed & Distance
+  gsp.qnt.0015:
+    label: ಮಿಶ್ರಣ ಮತ್ತು ಅಲಿಗೇಶನ್
+    status: machine
+    method: draft
+    source: Mixtures & Alligation
+  gsp.qnt.0016:
+    label: ಬೀಜಗಣಿತ
+    status: machine
+    method: draft
+    source: Algebra
+  gsp.qnt.0017:
+    label: ರೇಖೀಯ ಮತ್ತು ವರ್ಗ ಸಮೀಕರಣಗಳು
+    status: machine
+    method: draft
+    source: Linear & Quadratic Equations
+  gsp.qnt.0018:
+    label: ಬೀಜಗಣಿತೀಯ ಸರ್ವಸಮತೆಗಳು ಮತ್ತು ಅಸಮತೆಗಳು
+    status: machine
+    method: draft
+    source: Algebraic Identities & Inequalities
+  gsp.qnt.0019:
+    label: ಶ್ರೇಢಿಗಳು
+    status: machine
+    method: draft
+    source: Progressions
+  gsp.qnt.0020:
+    label: ಲಘುಗಣಕಗಳು
+    status: machine
+    method: draft
+    source: Logarithms
+  gsp.qnt.0021:
+    label: ರೇಖಾಗಣಿತ ಮತ್ತು ಕ್ಷೇತ್ರಗಣಿತ
+    status: machine
+    method: draft
+    source: Geometry & Mensuration
+  gsp.qnt.0022:
+    label: ರೇಖೆಗಳು, ಕೋನಗಳು ಮತ್ತು ತ್ರಿಭುಜಗಳು
+    status: machine
+    method: draft
+    source: Lines, Angles & Triangles
+  gsp.qnt.0023:
+    label: ವೃತ್ತಗಳು, ಚತುರ್ಭುಜಗಳು ಮತ್ತು ಬಹುಭುಜಗಳು
+    status: machine
+    method: draft
+    source: Circles, Quadrilaterals & Polygons
+  gsp.qnt.0024:
+    label: ನಿರ್ದೇಶಾಂಕ ರೇಖಾಗಣಿತ
+    status: machine
+    method: draft
+    source: Coordinate Geometry
+  gsp.qnt.0025:
+    label: ದ್ವಿಮಿತೀಯ ಕ್ಷೇತ್ರಗಣಿತ
+    status: machine
+    method: draft
+    source: Mensuration 2D
+  gsp.qnt.0026:
+    label: ತ್ರಿಮಿತೀಯ ಕ್ಷೇತ್ರಗಣಿತ
+    status: machine
+    method: draft
+    source: Mensuration 3D
+  gsp.qnt.0027:
+    label: ತ್ರಿಕೋನಮಿತಿ
+    status: machine
+    method: draft
+    source: Trigonometry
+  gsp.qnt.0028:
+    label: ತ್ರಿಕೋನಮಿತೀಯ ಅನುಪಾತಗಳು ಮತ್ತು ಸರ್ವಸಮತೆಗಳು
+    status: machine
+    method: draft
+    source: Trigonometric Ratios & Identities
+  gsp.qnt.0029:
+    label: ಎತ್ತರ ಮತ್ತು ದೂರ
+    status: machine
+    method: draft
+    source: Heights & Distances
+  gsp.qnt.0030:
+    label: ಎಣಿಕೆ, ಸಂಭವನೀಯತೆ ಮತ್ತು ಸಂಖ್ಯಾಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Counting, Probability & Statistics
+  gsp.qnt.0031:
+    label: ಕ್ರಮಯೋಜನೆ ಮತ್ತು ವಿಕಲ್ಪ
+    status: machine
+    method: draft
+    source: Permutations & Combinations
+  gsp.qnt.0032:
+    label: ಸಂಭವನೀಯತೆ
+    status: machine
+    method: draft
+    source: Probability
+  gsp.qnt.0033:
+    label: ಗಣಗಳು ಮತ್ತು ವೆನ್ ಚಿತ್ರಗಳು (ಸಂಖ್ಯಾತ್ಮಕ)
+    status: machine
+    method: draft
+    source: Sets & Venn Diagrams (Quantitative)
+  gsp.qnt.0034:
+    label: ಮೂಲ ಸಂಖ್ಯಾಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Basic Statistics
+  gsp.qnt.0035:
+    label: ಸಂಖ್ಯಾ ಸರಣಿ
+    status: machine
+    method: draft
+    source: Number Series
+  gsp.qnt.0036:
+    label: ಸಂಖ್ಯಾ ಸರಣಿಯ ಮಾದರಿಗಳು
+    status: machine
+    method: draft
+    source: Number Series Patterns
+  gsp.qnt.0037:
+    label: ದತ್ತಾಂಶ ವಿಶ್ಲೇಷಣೆ
+    status: machine
+    method: draft
+    source: Data Interpretation
+  gsp.qnt.0038:
+    label: ಕೋಷ್ಟಕಗಳು ಮತ್ತು ಕೇಸ್‌ಲೆಟ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Tables & Caselets
+  gsp.qnt.0039:
+    label: ಸ್ತಂಭ ಮತ್ತು ರೇಖಾ ನಕ್ಷೆಗಳು
+    status: machine
+    method: draft
+    source: Bar & Line Graphs
+  gsp.qnt.0040:
+    label: ವೃತ್ತ ನಕ್ಷೆಗಳು ಮತ್ತು ಮಿಶ್ರ ನಕ್ಷೆಗಳು
+    status: machine
+    method: draft
+    source: Pie Charts & Mixed Graphs
+  gsp.qnt.0041:
+    label: ದತ್ತಾಂಶ ಸಾಕಷ್ಟು (ಸಂಖ್ಯಾತ್ಮಕ)
+    status: machine
+    method: draft
+    source: Data Sufficiency (Quantitative)
+  gsp.rsn.0001:
+    label: ತಾರ್ಕಿಕ ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಮಾನಸಿಕ ಸಾಮರ್ಥ್ಯ
+    status: machine
+    method: draft
+    source: Reasoning & Mental Ability
+  gsp.rsn.0002:
+    label: ಮೌಖಿಕ ತಾರ್ಕಿಕತೆ
+    status: machine
+    method: draft
+    source: Verbal Reasoning
+  gsp.rsn.0003:
+    label: ಸಾದೃಶ್ಯ ಮತ್ತು ವರ್ಗೀಕರಣ
+    status: machine
+    method: draft
+    source: Analogy & Classification
+  gsp.rsn.0004:
+    label: ಸಂಕೇತೀಕರಣ–ವಿಸಂಕೇತೀಕರಣ
+    status: machine
+    method: draft
+    source: Coding–Decoding
+  gsp.rsn.0005:
+    label: ರಕ್ತ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Blood Relations
+  gsp.rsn.0006:
+    label: ದಿಕ್ಕು ಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Direction Sense
+  gsp.rsn.0007:
+    label: ಕ್ರಮ, ಶ್ರೇಣೀಕರಣ ಮತ್ತು ವರ್ಣಮಾಲೆ ಪರೀಕ್ಷೆಗಳು
+    status: machine
+    method: draft
+    source: Order, Ranking & Alphabet Tests
+  gsp.rsn.0008:
+    label: ಗಡಿಯಾರಗಳು ಮತ್ತು ಕ್ಯಾಲೆಂಡರ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Clocks & Calendars
+  gsp.rsn.0009:
+    label: ಸಂಕೇತಿತ ಅಸಮತೆಗಳು ಮತ್ತು ಗಣಿತೀಯ ಕ್ರಿಯೆಗಳು
+    status: machine
+    method: draft
+    source: Coded Inequalities & Mathematical Operations
+  gsp.rsn.0010:
+    label: ಇನ್‌ಪುಟ್–ಔಟ್‌ಪುಟ್ ಮತ್ತು ತಾರ್ಕಿಕ ಅನುಕ್ರಮ
+    status: machine
+    method: draft
+    source: Input–Output & Logical Sequence
+  gsp.rsn.0011:
+    label: ವಿಶ್ಲೇಷಣಾತ್ಮಕ ತಾರ್ಕಿಕತೆ ಮತ್ತು ಒಗಟುಗಳು
+    status: machine
+    method: draft
+    source: Analytical Reasoning & Puzzles
+  gsp.rsn.0012:
+    label: ಆಸನ ವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Seating Arrangement
+  gsp.rsn.0013:
+    label: ಒಗಟುಗಳು
+    status: machine
+    method: draft
+    source: Puzzles
+  gsp.rsn.0014:
+    label: ತರ್ಕವಾಕ್ಯ
+    status: machine
+    method: draft
+    source: Syllogism
+  gsp.rsn.0015:
+    label: ತಾರ್ಕಿಕ ವೆನ್ ಚಿತ್ರಗಳು
+    status: machine
+    method: draft
+    source: Logical Venn Diagrams
+  gsp.rsn.0016:
+    label: ದತ್ತಾಂಶ ಸಾಕಷ್ಟು (ತಾರ್ಕಿಕ)
+    status: machine
+    method: draft
+    source: Data Sufficiency (Logical)
+  gsp.rsn.0017:
+    label: ವಿಮರ್ಶಾತ್ಮಕ ತಾರ್ಕಿಕತೆ
+    status: machine
+    method: draft
+    source: Critical Reasoning
+  gsp.rsn.0018:
+    label: ಹೇಳಿಕೆ ಮತ್ತು ಊಹೆ
+    status: machine
+    method: draft
+    source: Statement & Assumption
+  gsp.rsn.0019:
+    label: ಹೇಳಿಕೆ ಮತ್ತು ವಾದ
+    status: machine
+    method: draft
+    source: Statement & Argument
+  gsp.rsn.0020:
+    label: ತೀರ್ಮಾನಗಳು ಮತ್ತು ಅನುಮಾನಗಳು
+    status: machine
+    method: draft
+    source: Conclusions & Inferences
+  gsp.rsn.0021:
+    label: ಕ್ರಮ ಮತ್ತು ಕಾರಣ–ಪರಿಣಾಮ
+    status: machine
+    method: draft
+    source: Course of Action & Cause–Effect
+  gsp.rsn.0022:
+    label: ವಾದದ ಮೌಲ್ಯಮಾಪನ
+    status: machine
+    method: draft
+    source: Argument Evaluation
+  gsp.rsn.0023:
+    label: ಅಮೌಖಿಕ ತಾರ್ಕಿಕತೆ
+    status: machine
+    method: draft
+    source: Non-Verbal Reasoning
+  gsp.rsn.0024:
+    label: ಚಿತ್ರ ಸರಣಿ, ಸಾದೃಶ್ಯ ಮತ್ತು ವರ್ಗೀಕರಣ
+    status: machine
+    method: draft
+    source: Figure Series, Analogy & Classification
+  gsp.rsn.0025:
+    label: ಕನ್ನಡಿ ಬಿಂಬ, ಕಾಗದ ಮಡಿಸುವಿಕೆ ಮತ್ತು ಅಡಗಿದ ಚಿತ್ರಗಳು
+    status: machine
+    method: draft
+    source: Mirror Images, Paper Folding & Embedded Figures
+  gsp.rsn.0026:
+    label: ಘನಗಳು ಮತ್ತು ದಾಳಗಳು
+    status: machine
+    method: draft
+    source: Cubes & Dice
+  gsp.rsn.0027:
+    label: ಆಕೃತಿಗಳ ಎಣಿಕೆ
+    status: machine
+    method: draft
+    source: Counting Figures
+  gsp.rsn.0028:
+    label: ಗ್ರಹಿಕೆ ಮತ್ತು ನಿರ್ಧಾರ ಕೈಗೊಳ್ಳುವಿಕೆ
+    status: machine
+    method: draft
+    source: Comprehension & Decision Making
+  gsp.rsn.0029:
+    label: ಓದು ಗ್ರಹಿಕೆ
+    aliases:
+    - ಅನುಚ್ಛೇದ ಗ್ರಹಿಕೆ
+    status: machine
+    method: draft
+    source: Reading Comprehension
+  gsp.rsn.0030:
+    label: ನಿರ್ಧಾರ ಕೈಗೊಳ್ಳುವಿಕೆ ಮತ್ತು ಸಮಸ್ಯೆ ಪರಿಹಾರ
+    status: machine
+    method: draft
+    source: Decision Making & Problem Solving
+  gsp.rsn.0031:
+    label: ಅಂತರ್ವೈಯಕ್ತಿಕ ಮತ್ತು ಸಂವಹನ ಕೌಶಲಗಳು
+    status: machine
+    method: draft
+    source: Interpersonal & Communication Skills
+  gsp.rsn.0032:
+    label: ತಾರ್ಕಿಕ ಹೇಳಿಕೆಗಳು (ಆದರೆ-ಆಗ, ಅಥವಾ-ಅಥವಾ)
+    status: machine
+    method: draft
+    source: Logical Statements (If-Then, Either-Or)
+  gsp.sci.0001:
+    label: ವಿಜ್ಞಾನ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Science & Technology
+  gsp.sci.0002:
+    label: ಭೌತಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Physics
+  gsp.sci.0003:
+    label: ಏಕಮಾನಗಳು ಮತ್ತು ಮಾಪನ
+    status: machine
+    method: draft
+    source: Units & Measurement
+  gsp.sci.0004:
+    label: ಚಲನೆ, ಬಲ ಮತ್ತು ಗುರುತ್ವಾಕರ್ಷಣೆ
+    status: machine
+    method: draft
+    source: Motion, Force & Gravitation
+  gsp.sci.0005:
+    label: ಉಷ್ಣ ಮತ್ತು ಉಷ್ಣಗತಿಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Heat & Thermodynamics
+  gsp.sci.0006:
+    label: ಅಲೆಗಳು ಮತ್ತು ಧ್ವನಿ
+    status: machine
+    method: draft
+    source: Waves & Sound
+  gsp.sci.0007:
+    label: ಬೆಳಕು ಮತ್ತು ದೃಗ್ವಿಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Light & Optics
+  gsp.sci.0008:
+    label: ವಿದ್ಯುತ್ ಮತ್ತು ಕಾಂತತೆ
+    status: machine
+    method: draft
+    source: Electricity & Magnetism
+  gsp.sci.0009:
+    label: ಆಧುನಿಕ ಭೌತಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Modern Physics
+  gsp.sci.0010:
+    label: ರಸಾಯನಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Chemistry
+  gsp.sci.0011:
+    label: ದ್ರವ್ಯ ಮತ್ತು ಪರಮಾಣು ರಚನೆ
+    status: machine
+    method: draft
+    source: Matter & Atomic Structure
+  gsp.sci.0012:
+    label: ಆವರ್ತ ಕೋಷ್ಟಕ ಮತ್ತು ಧಾತುಗಳು
+    status: machine
+    method: draft
+    source: Periodic Table & Elements
+  gsp.sci.0013:
+    label: ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಗಳು, ಆಮ್ಲ, ಪ್ರತ್ಯಾಮ್ಲ ಮತ್ತು ಲವಣಗಳು
+    status: machine
+    method: draft
+    source: Chemical Reactions, Acids, Bases & Salts
+  gsp.sci.0014:
+    label: ಲೋಹಗಳು, ಅಲೋಹಗಳು ಮತ್ತು ಮಿಶ್ರಲೋಹಗಳು
+    status: machine
+    method: draft
+    source: Metals, Non-Metals & Alloys
+  gsp.sci.0015:
+    label: ಇಂಗಾಲ ಮತ್ತು ಸಾವಯವ ರಸಾಯನಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Carbon & Organic Chemistry
+  gsp.sci.0016:
+    label: ದೈನಂದಿನ ಜೀವನದಲ್ಲಿ ರಸಾಯನಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Chemistry in Everyday Life
+  gsp.sci.0017:
+    label: ಜೀವಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Biology
+  gsp.sci.0018:
+    label: ಜೀವಕೋಶ ಜೀವಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Cell Biology
+  gsp.sci.0019:
+    label: ಅನುವಂಶೀಯತೆ ಮತ್ತು ವಿಕಾಸ
+    status: machine
+    method: draft
+    source: Genetics & Evolution
+  gsp.sci.0020:
+    label: ಸಸ್ಯ ಜೀವಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Plant Biology
+  gsp.sci.0021:
+    label: ಪ್ರಾಣಿ ಸಾಮ್ರಾಜ್ಯ
+    status: machine
+    method: draft
+    source: Animal Kingdom
+  gsp.sci.0022:
+    label: ಸೂಕ್ಷ್ಮಜೀವಿಗಳು
+    status: machine
+    method: draft
+    source: Microorganisms
+  gsp.sci.0023:
+    label: ಮಾನವ ದೇಹ ಮತ್ತು ಆರೋಗ್ಯ
+    status: machine
+    method: draft
+    source: Human Body & Health
+  gsp.sci.0024:
+    label: ಮಾನವ ದೇಹದ ವ್ಯವಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Human Body Systems
+  gsp.sci.0025:
+    label: ಪೋಷಣೆ ಮತ್ತು ಕೊರತೆ ರೋಗಗಳು
+    status: machine
+    method: draft
+    source: Nutrition & Deficiency Diseases
+  gsp.sci.0026:
+    label: ರೋಗಗಳು ಮತ್ತು ರೋಗಕಾರಕಗಳು
+    status: machine
+    method: draft
+    source: Diseases & Pathogens
+  gsp.sci.0027:
+    label: ರೋಗನಿರೋಧಕ ಶಕ್ತಿ ಮತ್ತು ಲಸಿಕೆಗಳು
+    status: machine
+    method: draft
+    source: Immunity & Vaccines
+  gsp.sci.0028:
+    label: ವೈದ್ಯ ಪದ್ಧತಿಗಳು ಮತ್ತು ಆಯುಷ್
+    status: machine
+    method: draft
+    source: Systems of Medicine & AYUSH
+  gsp.sci.0029:
+    label: ಸಾರ್ವಜನಿಕ ಆರೋಗ್ಯ ಕಾರ್ಯಕ್ರಮಗಳು
+    status: machine
+    method: draft
+    source: Public Health Programmes
+  gsp.sci.0030:
+    label: ಬಾಹ್ಯಾಕಾಶ ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Space Technology
+  gsp.sci.0031:
+    label: ಭಾರತದ ಬಾಹ್ಯಾಕಾಶ ಕಾರ್ಯಕ್ರಮ ಮತ್ತು ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Indian Space Programme & Institutions
+  gsp.sci.0032:
+    label: ಉಡಾವಣಾ ವಾಹನಗಳು
+    status: machine
+    method: draft
+    source: Launch Vehicles
+  gsp.sci.0033:
+    label: ಉಪಗ್ರಹಗಳು ಮತ್ತು ಅನ್ವಯಗಳು
+    status: machine
+    method: draft
+    source: Satellites & Applications
+  gsp.sci.0034:
+    label: ಭಾರತದ ಬಾಹ್ಯಾಕಾಶ ಯೋಜನೆಗಳು
+    status: machine
+    method: draft
+    source: Indian Space Missions
+  gsp.sci.0035:
+    label: ಜಾಗತಿಕ ಬಾಹ್ಯಾಕಾಶ ಕಾರ್ಯಕ್ರಮಗಳು
+    status: machine
+    method: draft
+    source: Global Space Programmes
+  gsp.sci.0036:
+    label: ಖಗೋಳಶಾಸ್ತ್ರ ಮತ್ತು ವಿಶ್ವವಿಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Astronomy & Cosmology
+  gsp.sci.0037:
+    label: ಬಾಹ್ಯಾಕಾಶ ನೀತಿ, ವಾಣಿಜ್ಯ ಮತ್ತು ಅವಶೇಷಗಳು
+    status: machine
+    method: draft
+    source: Space Policy, Commerce & Debris
+  gsp.sci.0038:
+    label: ರಕ್ಷಣಾ ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Defence Technology
+  gsp.sci.0039:
+    label: ಕ್ಷಿಪಣಿಗಳು
+    status: machine
+    method: draft
+    source: Missiles
+  gsp.sci.0040:
+    label: ವಿಮಾನಗಳು ಮತ್ತು ಡ್ರೋನ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Aircraft & Drones
+  gsp.sci.0041:
+    label: ನೌಕಾ ವೇದಿಕೆಗಳು
+    status: machine
+    method: draft
+    source: Naval Platforms
+  gsp.sci.0042:
+    label: ಭೂಸೇನಾ ವ್ಯವಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Land Systems
+  gsp.sci.0043:
+    label: ರಕ್ಷಣಾ ಸಂಶೋಧನೆ ಮತ್ತು ಸ್ವದೇಶೀಕರಣ
+    status: machine
+    method: draft
+    source: Defence R&D & Indigenisation
+  gsp.sci.0044:
+    label: ಪರಮಾಣು ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Nuclear Technology
+  gsp.sci.0045:
+    label: ಭಾರತದ ಪರಮಾಣು ಕಾರ್ಯಕ್ರಮ
+    status: machine
+    method: draft
+    source: India's Nuclear Programme
+  gsp.sci.0046:
+    label: ಪರಮಾಣು ರಿಯಾಕ್ಟರ್‌ಗಳು ಮತ್ತು ಇಂಧನ
+    status: machine
+    method: draft
+    source: Nuclear Reactors & Fuel
+  gsp.sci.0047:
+    label: ಪರಮಾಣು ಒಪ್ಪಂದಗಳು ಮತ್ತು ವ್ಯವಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Nuclear Treaties & Regimes
+  gsp.sci.0048:
+    label: ಬೃಹತ್ ವಿಜ್ಞಾನ ಸೌಲಭ್ಯಗಳು
+    status: machine
+    method: draft
+    source: Big-Science Facilities
+  gsp.sci.0049:
+    label: ಮಾಹಿತಿ-ಸಂವಹನ ಮತ್ತು ಉದಯೋನ್ಮುಖ ತಂತ್ರಜ್ಞಾನಗಳು
+    status: machine
+    method: draft
+    source: ICT & Emerging Technologies
+  gsp.sci.0050:
+    label: ದೂರಸಂಪರ್ಕ ಮತ್ತು ಅಂತರ್ಜಾಲ
+    status: machine
+    method: draft
+    source: Telecom & Internet
+  gsp.sci.0051:
+    label: ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಮತ್ತು ರೋಬೋಟಿಕ್ಸ್
+    status: machine
+    method: draft
+    source: Artificial Intelligence & Robotics
+  gsp.sci.0052:
+    label: ಕ್ವಾಂಟಮ್ ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Quantum Technology
+  gsp.sci.0053:
+    label: ಅರೆವಾಹಕಗಳು ಮತ್ತು ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್
+    status: machine
+    method: draft
+    source: Semiconductors & Electronics
+  gsp.sci.0054:
+    label: ಬ್ಲಾಕ್‌ಚೈನ್, ಐಒಟಿ ಮತ್ತು ಇತರ ತಂತ್ರಜ್ಞಾನಗಳು
+    status: machine
+    method: draft
+    source: Blockchain, IoT & Other Technologies
+  gsp.sci.0055:
+    label: ಸಾರ್ವಜನಿಕ ವಲಯದಲ್ಲಿ ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: IT in the Public Domain
+  gsp.sci.0056:
+    label: ಜೈವಿಕ ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Biotechnology
+  gsp.sci.0057:
+    label: ತಳಿ ಎಂಜಿನಿಯರಿಂಗ್ ಮತ್ತು ಜೀನೋಮ್ ಸಂಪಾದನೆ
+    status: machine
+    method: draft
+    source: Genetic Engineering & Genome Editing
+  gsp.sci.0058:
+    label: ಜೀನೋಮಿಕ್ಸ್, ಕಾಂಡಕೋಶಗಳು ಮತ್ತು ತದ್ರೂಪೀಕರಣ
+    status: machine
+    method: draft
+    source: Genomics, Stem Cells & Cloning
+  gsp.sci.0059:
+    label: ಕೃಷಿ ಜೈವಿಕ ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Agricultural Biotechnology
+  gsp.sci.0060:
+    label: ವೈದ್ಯಕೀಯ ಜೈವಿಕ ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Medical Biotechnology
+  gsp.sci.0061:
+    label: ಆಹಾರ ಜೈವಿಕ ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಆಹಾರ ಸುರಕ್ಷತೆ
+    status: machine
+    method: draft
+    source: Food Biotechnology & Food Safety
+  gsp.sci.0062:
+    label: ಜೈವಿಕ ತಂತ್ರಜ್ಞಾನ ನೀತಿ ಮತ್ತು ಜೈವಿಕ ಸುರಕ್ಷತೆ
+    status: machine
+    method: draft
+    source: Biotech Policy & Biosafety
+  gsp.sci.0063:
+    label: ಇಂಧನ ಮತ್ತು ವಸ್ತು ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Energy & Materials Technology
+  gsp.sci.0064:
+    label: ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ ತಂತ್ರಜ್ಞಾನಗಳು
+    status: machine
+    method: draft
+    source: Renewable Energy Technologies
+  gsp.sci.0065:
+    label: ಹೈಡ್ರೋಜನ್, ಇಂಧನ ಕೋಶಗಳು ಮತ್ತು ಬ್ಯಾಟರಿಗಳು
+    status: machine
+    method: draft
+    source: Hydrogen, Fuel Cells & Batteries
+  gsp.sci.0066:
+    label: ಜೈವಿಕ ಇಂಧನಗಳು
+    status: machine
+    method: draft
+    source: Biofuels
+  gsp.sci.0067:
+    label: ನ್ಯಾನೊ ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಸುಧಾರಿತ ವಸ್ತುಗಳು
+    status: machine
+    method: draft
+    source: Nanotechnology & Advanced Materials
+  gsp.sci.0068:
+    label: ಕೃಷಿ ವಿಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Agricultural Science
+  gsp.sci.0069:
+    label: ಬೆಳೆ ವಿಜ್ಞಾನ ಮತ್ತು ಬೆಳೆ ಸಂರಕ್ಷಣೆ
+    status: machine
+    method: draft
+    source: Crop Science & Protection
+  gsp.sci.0070:
+    label: ಮಣ್ಣು ಮತ್ತು ಜಲ ನಿರ್ವಹಣೆ
+    status: machine
+    method: draft
+    source: Soil & Water Management
+  gsp.sci.0071:
+    label: ತೋಟಗಾರಿಕೆ ಮತ್ತು ರೇಷ್ಮೆ ಕೃಷಿ
+    status: machine
+    method: draft
+    source: Horticulture & Sericulture
+  gsp.sci.0072:
+    label: ಪಶುಸಂಗೋಪನೆ ಮತ್ತು ಮೀನುಗಾರಿಕಾ ವಿಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Animal Husbandry & Fisheries Science
+  gsp.sci.0073:
+    label: ಕೃಷಿ ಯಾಂತ್ರೀಕರಣ ಮತ್ತು ಕೊಯ್ಲೋತ್ತರ ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Farm Mechanisation & Post-Harvest Technology
+  gsp.sci.0074:
+    label: ಕೃಷಿ ಸಂಶೋಧನಾ ವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Agricultural Research System
+  gsp.sci.0075:
+    label: ವಿಜ್ಞಾನ-ತಂತ್ರಜ್ಞಾನ ನೀತಿ, ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಸಾಧನೆಗಳು
+    status: machine
+    method: draft
+    source: S&T Policy, Institutions & Achievements
+  gsp.sci.0076:
+    label: ವಿಜ್ಞಾನ-ತಂತ್ರಜ್ಞಾನ ನೀತಿಗಳು ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಅಭಿಯಾನಗಳು
+    status: machine
+    method: draft
+    source: S&T Policies & Technology Missions
+  gsp.sci.0077:
+    label: ಸಂಶೋಧನಾ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Research Bodies & Institutes
+  gsp.sci.0078:
+    label: ಭಾರತೀಯ ವಿಜ್ಞಾನಿಗಳು ಮತ್ತು ಸಾಧನೆಗಳು
+    status: machine
+    method: draft
+    source: Indian Scientists & Achievements
+  gsp.sci.0079:
+    label: ಅಭಿವೃದ್ಧಿಗಾಗಿ ವಿಜ್ಞಾನ-ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: S&T for Development
+  gsp.sci.0080:
+    label: ವಿಜ್ಞಾನ-ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ ಬೌದ್ಧಿಕ ಆಸ್ತಿ
+    status: machine
+    method: draft
+    source: Intellectual Property in S&T
+  gsp.sci.0081:
+    label: ವೈಜ್ಞಾನಿಕ ಆವಿಷ್ಕಾರಗಳು ಮತ್ತು ಸಂಶೋಧನೆಗಳು
+    status: machine
+    method: draft
+    source: Scientific Discoveries & Inventions
+  gsp.sci.0082:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ವಿಜ್ಞಾನ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Science & Technology in Karnataka
+  gsp.sci.0083:
+    label: ಕರ್ನಾಟಕದ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Research Institutions in Karnataka
+  gsp.sci.0084:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ವೈಮಾಂತರಿಕ್ಷ, ಬಾಹ್ಯಾಕಾಶ ಮತ್ತು ರಕ್ಷಣೆ
+    status: machine
+    method: draft
+    source: Aerospace, Space & Defence in Karnataka
+  gsp.sci.0085:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಜೈವಿಕ ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ನಾವೀನ್ಯತೆ
+    status: machine
+    method: draft
+    source: Biotech & Innovation in Karnataka
+  gsp.sci.0086:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಹೈನು, ರೇಷ್ಮೆ ಮತ್ತು ಕೃಷಿ ವಿಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Dairy, Silk & Farm Science in Karnataka
+  gsp.sci.0087:
+    label: ಜೈವಿಕ-ಆಧಾರಿತ ವಸ್ತುಗಳು
+    status: machine
+    method: draft
+    source: Bio-based Materials
+  gsp.sci.0088:
+    label: ಸಂವೇದಕಗಳು ಮತ್ತು MEMS
+    aliases:
+    - ಸೆನ್ಸರ್‌ಗಳು
+    status: machine
+    method: draft
+    source: Sensors & MEMS
+  gsp.sci.0089:
+    label: ರೇಡಾರ್ ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Radar Technology
+  gsp.sci.0090:
+    label: ಸ್ವಚ್ಛ ಕಲ್ಲಿದ್ದಲು ತಂತ್ರಜ್ಞಾನಗಳು
+    status: machine
+    method: draft
+    source: Clean Coal Technologies
+  gsp.sci.0091:
+    label: ಸ್ಫೋಟಕಗಳು ಮತ್ತು ಶಕ್ತಿಶಾಲಿ ವಸ್ತುಗಳು
+    status: machine
+    method: draft
+    source: Explosives & Energetic Materials
+  gsp.sec.0001:
+    label: ಆಂತರಿಕ ಭದ್ರತೆ
+    status: machine
+    method: draft
+    source: Internal Security
+  gsp.sec.0002:
+    label: ಭದ್ರತಾ ಚೌಕಟ್ಟು ಮತ್ತು ಪಡೆಗಳು
+    status: machine
+    method: draft
+    source: Security Framework & Forces
+  gsp.sec.0003:
+    label: 'ಆಂತರಿಕ ಭದ್ರತೆ: ಪರಿಕಲ್ಪನೆಗಳು ಮತ್ತು ಸವಾಲುಗಳು'
+    status: machine
+    method: draft
+    source: 'Internal Security: Concepts & Challenges'
+  gsp.sec.0004:
+    label: ಭದ್ರತೆ ಮತ್ತು ಗುಪ್ತಚರ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Security & Intelligence Agencies
+  gsp.sec.0005:
+    label: ಸಶಸ್ತ್ರ ಪಡೆಗಳು ಮತ್ತು ಕೇಂದ್ರ ಸಶಸ್ತ್ರ ಪೊಲೀಸ್ ಪಡೆಗಳು
+    status: machine
+    method: draft
+    source: Armed Forces & Central Armed Police Forces
+  gsp.sec.0006:
+    label: ಭದ್ರತಾ ಕಾನೂನುಗಳು
+    status: machine
+    method: draft
+    source: Security Laws
+  gsp.sec.0007:
+    label: ಭಯೋತ್ಪಾದನೆ ಮತ್ತು ಉಗ್ರವಾದ
+    status: machine
+    method: draft
+    source: Terrorism & Extremism
+  gsp.sec.0008:
+    label: ಭಾರತದಲ್ಲಿ ಭಯೋತ್ಪಾದನೆ
+    status: machine
+    method: draft
+    source: Terrorism in India
+  gsp.sec.0009:
+    label: ಎಡಪಂಥೀಯ ಉಗ್ರವಾದ
+    aliases:
+    - ನಕ್ಸಲ್‌ವಾದ
+    status: machine
+    method: draft
+    source: Left Wing Extremism
+  gsp.sec.0010:
+    label: ಈಶಾನ್ಯ ದಂಗೆ ಮತ್ತು ಜನಾಂಗೀಯ ಸಂಘರ್ಷ
+    status: machine
+    method: draft
+    source: North-East Insurgency & Ethnic Conflict
+  gsp.sec.0011:
+    label: ಮೂಲಭೂತವಾದೀಕರಣ ಮತ್ತು ಧಾರ್ಮಿಕ ಉಗ್ರವಾದ
+    status: machine
+    method: draft
+    source: Radicalisation & Religious Extremism
+  gsp.sec.0012:
+    label: ಭಯೋತ್ಪಾದನಾ ನಿಗ್ರಹ ಮತ್ತು ದಂಗೆ ನಿಗ್ರಹ
+    status: machine
+    method: draft
+    source: Counter-Terrorism & Counter-Insurgency
+  gsp.sec.0013:
+    label: ಗಡಿ ನಿರ್ವಹಣೆ
+    status: machine
+    method: draft
+    source: Border Management
+  gsp.sec.0014:
+    label: ಗಡಿ ಕಾವಲು ಮತ್ತು ಗಡಿ ಅಭಿವೃದ್ಧಿ
+    status: machine
+    method: draft
+    source: Border Guarding & Development
+  gsp.sec.0015:
+    label: ಪಶ್ಚಿಮ ಮತ್ತು ಉತ್ತರ ಗಡಿಗಳು
+    status: machine
+    method: draft
+    source: Western & Northern Borders
+  gsp.sec.0016:
+    label: ಪೂರ್ವ ಗಡಿಗಳು
+    status: machine
+    method: draft
+    source: Eastern Borders
+  gsp.sec.0017:
+    label: ಕರಾವಳಿ ಮತ್ತು ಕಡಲ ಭದ್ರತೆ
+    status: machine
+    method: draft
+    source: Coastal & Maritime Security
+  gsp.sec.0018:
+    label: ಸೈಬರ್ ಭದ್ರತೆ ಮತ್ತು ಸಂವಹನ ಜಾಲಗಳು
+    status: machine
+    method: draft
+    source: Cyber Security & Communication Networks
+  gsp.sec.0019:
+    label: ಸೈಬರ್ ಬೆದರಿಕೆಗಳು ಮತ್ತು ಸೈಬರ್ ಅಪರಾಧ
+    status: machine
+    method: draft
+    source: Cyber Threats & Cyber Crime
+  gsp.sec.0020:
+    label: ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ, ಸುಳ್ಳು ಸುದ್ದಿ ಮತ್ತು ಮಾಹಿತಿ ಯುದ್ಧ
+    status: machine
+    method: draft
+    source: Social Media, Fake News & Information Warfare
+  gsp.sec.0021:
+    label: ನಿರ್ಣಾಯಕ ಮೂಲಸೌಕರ್ಯ ಮತ್ತು ದತ್ತಾಂಶ ಭದ್ರತೆ
+    status: machine
+    method: draft
+    source: Critical Infrastructure & Data Security
+  gsp.sec.0022:
+    label: ಸಂಘಟಿತ ಅಪರಾಧ ಮತ್ತು ಆರ್ಥಿಕ ಭದ್ರತೆ
+    status: machine
+    method: draft
+    source: Organised Crime & Economic Security
+  gsp.sec.0023:
+    label: ಅಕ್ರಮ ಹಣ ವರ್ಗಾವಣೆ ಮತ್ತು ಭಯೋತ್ಪಾದನೆಗೆ ಹಣಕಾಸು
+    status: machine
+    method: draft
+    source: Money Laundering & Terror Financing
+  gsp.sec.0024:
+    label: ಮಾದಕವಸ್ತು ಕಳ್ಳಸಾಗಣೆ ಮತ್ತು ನಾರ್ಕೋ-ಭಯೋತ್ಪಾದನೆ
+    status: machine
+    method: draft
+    source: Drug Trafficking & Narco-Terrorism
+  gsp.sec.0025:
+    label: ಕಳ್ಳಸಾಗಣೆ, ನಕಲಿ ತಯಾರಿಕೆ ಮತ್ತು ಸಂಘಟಿತ ಅಪರಾಧ ಜಾಲಗಳು
+    status: machine
+    method: draft
+    source: Smuggling, Counterfeiting & Organised Crime Networks
+  gsp.sec.0026:
+    label: ಕಪ್ಪುಹಣ ಮತ್ತು ಆರ್ಥಿಕ ಅಪರಾಧಗಳು
+    status: machine
+    method: draft
+    source: Black Money & Economic Offences
+  gsp.sec.0027:
+    label: ಪೊಲೀಸ್ ವ್ಯವಸ್ಥೆ ಮತ್ತು ಆಂತರಿಕ ಸುವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Policing & Internal Order
+  gsp.sec.0028:
+    label: ಪೊಲೀಸ್ ಸುಧಾರಣೆ ಮತ್ತು ಆಧುನೀಕರಣ
+    status: machine
+    method: draft
+    source: Police Reforms & Modernisation
+  gsp.sec.0029:
+    label: ಕೋಮು ಮತ್ತು ಗುಂಪು ಹಿಂಸಾಚಾರ
+    status: machine
+    method: draft
+    source: Communal & Mob Violence
+  gsp.sec.0030:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಆಂತರಿಕ ಭದ್ರತೆ
+    status: machine
+    method: draft
+    source: Internal Security in Karnataka
+  gsp.sec.0031:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ನಕ್ಸಲ್‌ವಾದ ಮತ್ತು ಕರಾವಳಿ ಭದ್ರತೆ
+    status: machine
+    method: draft
+    source: Naxalism & Coastal Security in Karnataka
+  gsp.sec.0032:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಪೊಲೀಸ್ ವ್ಯವಸ್ಥೆ ಮತ್ತು ಸೈಬರ್ ಅಪರಾಧ
+    status: machine
+    method: draft
+    source: Policing & Cyber Crime in Karnataka
+  gsp.soc.0001:
+    label: ಸಮಾಜ ಮತ್ತು ಸಾಮಾಜಿಕ ನ್ಯಾಯ
+    status: machine
+    method: draft
+    source: Society & Social Justice
+  gsp.soc.0002:
+    label: ಭಾರತೀಯ ಸಮಾಜ
+    status: machine
+    method: draft
+    source: Indian Society
+  gsp.soc.0003:
+    label: ಭಾರತದ ವೈವಿಧ್ಯತೆ ಮತ್ತು ಏಕತೆ
+    status: machine
+    method: draft
+    source: Diversity & Unity of India
+  gsp.soc.0004:
+    label: ಕುಟುಂಬ, ವಿವಾಹ ಮತ್ತು ಬಂಧುತ್ವ
+    status: machine
+    method: draft
+    source: Family, Marriage & Kinship
+  gsp.soc.0005:
+    label: ಜಾತಿ ವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Caste System
+  gsp.soc.0006:
+    label: ಧರ್ಮ ಮತ್ತು ಜಾತ್ಯತೀತತೆ
+    status: machine
+    method: draft
+    source: Religion & Secularism
+  gsp.soc.0007:
+    label: ಭಾರತದ ಬುಡಕಟ್ಟುಗಳು
+    status: machine
+    method: draft
+    source: Tribes in India
+  gsp.soc.0008:
+    label: ಗ್ರಾಮ ಸಮುದಾಯ ಮತ್ತು ಕೃಷಿ ಸಮಾಜ
+    status: machine
+    method: draft
+    source: Village Community & Agrarian Society
+  gsp.soc.0009:
+    label: ಸಾಮಾಜಿಕ ಬದಲಾವಣೆ ಮತ್ತು ಸಮಾಜಶಾಸ್ತ್ರೀಯ ಪರಿಕಲ್ಪನೆಗಳು
+    status: machine
+    method: draft
+    source: Social Change & Sociological Concepts
+  gsp.soc.0010:
+    label: ಸಾಮಾಜಿಕ ಸಮಸ್ಯೆಗಳು ಮತ್ತು ಚಳವಳಿಗಳು
+    status: machine
+    method: draft
+    source: Social Issues & Movements
+  gsp.soc.0011:
+    label: ಕೋಮುವಾದ, ಪ್ರಾದೇಶಿಕತೆ ಮತ್ತು ಭಾಷಾವಾದ
+    status: machine
+    method: draft
+    source: Communalism, Regionalism & Linguism
+  gsp.soc.0012:
+    label: ಸಾಮಾಜಿಕ ಅನಿಷ್ಟಗಳು
+    status: machine
+    method: draft
+    source: Social Evils
+  gsp.soc.0013:
+    label: ಜಾಗತೀಕರಣ ಮತ್ತು ಭಾರತೀಯ ಸಮಾಜ
+    status: machine
+    method: draft
+    source: Globalisation & Indian Society
+  gsp.soc.0014:
+    label: ನಗರೀಕರಣ ಮತ್ತು ನಗರ ಸಾಮಾಜಿಕ ಸಮಸ್ಯೆಗಳು
+    status: machine
+    method: draft
+    source: Urbanisation & Urban Social Problems
+  gsp.soc.0015:
+    label: ಸಾಮಾಜಿಕ ಚಳವಳಿಗಳು
+    status: machine
+    method: draft
+    source: Social Movements
+  gsp.soc.0016:
+    label: ಯುವಜನರು ಮತ್ತು ಬದಲಾಗುತ್ತಿರುವ ಮೌಲ್ಯಗಳು
+    status: machine
+    method: draft
+    source: Youth & Changing Values
+  gsp.soc.0017:
+    label: ಜನಸಂಖ್ಯಾ ಸಮಸ್ಯೆಗಳು
+    status: machine
+    method: draft
+    source: Population Issues
+  gsp.soc.0018:
+    label: ಜನಸಂಖ್ಯಾ ಪ್ರವೃತ್ತಿಗಳು ಮತ್ತು ನೀತಿ
+    status: machine
+    method: draft
+    source: Population Trends & Policy
+  gsp.soc.0019:
+    label: ಜನಸಂಖ್ಯಾ ಲಾಭಾಂಶ ಮತ್ತು ವೃದ್ಧಾಪ್ಯ
+    status: machine
+    method: draft
+    source: Demographic Dividend & Ageing
+  gsp.soc.0020:
+    label: ವಲಸೆ ಮತ್ತು ಸಮಾಜ
+    status: machine
+    method: draft
+    source: Migration & Society
+  gsp.soc.0021:
+    label: ಮಹಿಳೆ ಮತ್ತು ಲಿಂಗತ್ವ
+    status: machine
+    method: draft
+    source: Women & Gender
+  gsp.soc.0022:
+    label: ಮಹಿಳೆಯರ ಸ್ಥಿತಿಗತಿ ಮತ್ತು ಲಿಂಗ ಅಂತರ
+    status: machine
+    method: draft
+    source: Status of Women & Gender Gaps
+  gsp.soc.0023:
+    label: ಮಹಿಳೆಯರಿಗಾಗಿ ಕಾನೂನುಗಳು
+    status: machine
+    method: draft
+    source: Laws for Women
+  gsp.soc.0024:
+    label: ಮಹಿಳೆಯರಿಗಾಗಿ ಯೋಜನೆಗಳು ಮತ್ತು ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Schemes & Institutions for Women
+  gsp.soc.0025:
+    label: ಮಹಿಳಾ ಸಂಘಟನೆಗಳು ಮತ್ತು ಚಳವಳಿಗಳು
+    status: machine
+    method: draft
+    source: Women's Organisations & Movements
+  gsp.soc.0026:
+    label: ಮಕ್ಕಳು
+    status: machine
+    method: draft
+    source: Children
+  gsp.soc.0027:
+    label: ಮಕ್ಕಳ ಹಕ್ಕುಗಳು ಮತ್ತು ರಕ್ಷಣಾ ಕಾನೂನುಗಳು
+    status: machine
+    method: draft
+    source: Child Rights & Protection Laws
+  gsp.soc.0028:
+    label: ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಮತ್ತು ಪೋಷಣಾ ಯೋಜನೆಗಳು
+    status: machine
+    method: draft
+    source: Child Development & Nutrition Schemes
+  gsp.soc.0029:
+    label: ದುರ್ಬಲ ವರ್ಗಗಳು ಮತ್ತು ಸಾಮಾಜಿಕ ನ್ಯಾಯ
+    status: machine
+    method: draft
+    source: Vulnerable Sections & Social Justice
+  gsp.soc.0030:
+    label: ಪರಿಶಿಷ್ಟ ಜಾತಿಗಳು ಮತ್ತು ಅಸ್ಪೃಶ್ಯತೆ
+    status: machine
+    method: draft
+    source: Scheduled Castes & Untouchability
+  gsp.soc.0031:
+    label: ಪರಿಶಿಷ್ಟ ಪಂಗಡಗಳು ಮತ್ತು ಬುಡಕಟ್ಟು ಕಲ್ಯಾಣ
+    status: machine
+    method: draft
+    source: Scheduled Tribes & Tribal Welfare
+  gsp.soc.0032:
+    label: ಹಿಂದುಳಿದ ವರ್ಗಗಳು ಮತ್ತು ಮೀಸಲಾತಿ
+    status: machine
+    method: draft
+    source: Backward Classes & Reservation
+  gsp.soc.0033:
+    label: ಅಲ್ಪಸಂಖ್ಯಾತರು
+    status: machine
+    method: draft
+    source: Minorities
+  gsp.soc.0034:
+    label: ವಿಕಲಚೇತನರು
+    status: machine
+    method: draft
+    source: Persons with Disabilities
+  gsp.soc.0035:
+    label: ತೃತೀಯ ಲಿಂಗಿಗಳು ಮತ್ತು LGBTQ+ ಹಕ್ಕುಗಳು
+    status: machine
+    method: draft
+    source: Transgender Persons & LGBTQ+ Rights
+  gsp.soc.0036:
+    label: ಹಿರಿಯ ನಾಗರಿಕರು
+    status: machine
+    method: draft
+    source: Senior Citizens
+  gsp.soc.0037:
+    label: ಜೀತ ಕಾರ್ಮಿಕತೆ, ಮಾನವ ಕಳ್ಳಸಾಗಣೆ ಮತ್ತು ಅಸಂಘಟಿತ ಕಾರ್ಮಿಕರು
+    status: machine
+    method: draft
+    source: Bonded Labour, Trafficking & Informal Workers
+  gsp.soc.0038:
+    label: 'ಸಾಮಾಜಿಕ ವಲಯ: ಶಿಕ್ಷಣ, ಆರೋಗ್ಯ ಮತ್ತು ಹಸಿವು'
+    status: machine
+    method: draft
+    source: 'Social Sector: Education, Health & Hunger'
+  gsp.soc.0039:
+    label: ಶಿಕ್ಷಣ
+    status: machine
+    method: draft
+    source: Education
+  gsp.soc.0040:
+    label: ಆರೋಗ್ಯ ನೀತಿ ಮತ್ತು ಸೂಚಕಗಳು
+    status: machine
+    method: draft
+    source: Health Policy & Indicators
+  gsp.soc.0041:
+    label: ಹಸಿವು ಮತ್ತು ಅಪೌಷ್ಟಿಕತೆ
+    status: machine
+    method: draft
+    source: Hunger & Malnutrition
+  gsp.soc.0042:
+    label: ಸಾಮಾಜಿಕ ಭದ್ರತೆ ಮತ್ತು ಕಲ್ಯಾಣ ವಿತರಣೆ
+    status: machine
+    method: draft
+    source: Social Security & Welfare Delivery
+  gsp.soc.0043:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಸಮಾಜ ಮತ್ತು ಸಾಮಾಜಿಕ ನ್ಯಾಯ
+    status: machine
+    method: draft
+    source: Society & Social Justice in Karnataka
+  gsp.soc.0044:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಹಿಂದುಳಿದ ವರ್ಗಗಳು ಮತ್ತು ಮೀಸಲಾತಿ
+    status: machine
+    method: draft
+    source: Backward Classes & Reservation in Karnataka
+  gsp.soc.0045:
+    label: ಕರ್ನಾಟಕದ ಸಾಮಾಜಿಕ ಚಳವಳಿಗಳು
+    status: machine
+    method: draft
+    source: Social Movements in Karnataka
+  gsp.soc.0046:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಜಾತಿ, ಸಮುದಾಯ ಮತ್ತು ರಾಜಕೀಯ
+    status: machine
+    method: draft
+    source: Caste, Community & Politics in Karnataka
+  gsp.soc.0047:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಸಾಮಾಜಿಕ ಕಲ್ಯಾಣ
+    status: machine
+    method: draft
+    source: Social Welfare in Karnataka
+  gsp.soc.0048:
+    label: ನಗರ ಹಕ್ಕುಗಳು ಮತ್ತು ಒಳಗೊಳ್ಳುವ ನಗರಗಳು
+    status: machine
+    method: draft
+    source: Urban Rights & Inclusive Cities
+  gsp.eco.0091:
+    label: "ರಸ್ತೆ ಸುರಕ್ಷತೆ ಮತ್ತು ಮೋಟಾರು ವಾಹನ ನಿಯಂತ್ರಣ"
+    status: machine
+    method: draft
+    source: "Road Safety & Motor Vehicle Regulation"

@@ -1,0 +1,1392 @@
+# kn labels for gsm nodes. Keyed by node ID; see kg/SCHEMA.md section 12a.
+# method: rule = pattern rule (rules.yaml); original/wikidata = native or Wikidata name; draft = drafted with glossary.yaml; manual = by hand.
+# status: machine = not yet checked by a person; reviewed = checked. Re-running the fill keeps reviewed/manual entries.
+lang: kn
+entries:
+  gsm.ess.0001:
+    label: ಪ್ರಬಂಧ
+    status: machine
+    method: draft
+    source: Essay
+  gsm.ess.0002:
+    label: 'ಪ್ರಬಂಧ: ನಿರ್ದಿಷ್ಟ ವಿಷಯದ ಮೇಲೆ ಬರವಣಿಗೆ'
+    status: machine
+    method: draft
+    source: 'Essay: Write on a Specific Topic'
+  gsm.ess.0003:
+    label: ತಾತ್ವಿಕ ಮತ್ತು ಅಮೂರ್ತ ಪ್ರಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Philosophical & Abstract Essays
+  gsm.ess.0004:
+    label: ಸಮಾಜ, ಮಹಿಳೆ ಮತ್ತು ಶಿಕ್ಷಣ ಕುರಿತ ಪ್ರಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Society, Women & Education Essays
+  gsm.ess.0005:
+    label: ರಾಜ್ಯವ್ಯವಸ್ಥೆ, ಆಡಳಿತ ಮತ್ತು ಪ್ರಜಾಪ್ರಭುತ್ವ ಕುರಿತ ಪ್ರಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Polity, Governance & Democracy Essays
+  gsm.ess.0006:
+    label: ಆರ್ಥಿಕತೆ ಮತ್ತು ಅಭಿವೃದ್ಧಿ ಕುರಿತ ಪ್ರಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Economy & Development Essays
+  gsm.ess.0007:
+    label: ವಿಜ್ಞಾನ, ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಭವಿಷ್ಯ ಕುರಿತ ಪ್ರಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Science, Technology & Future Essays
+  gsm.ess.0008:
+    label: ಪರಿಸರ ಮತ್ತು ಸುಸ್ಥಿರತೆ ಕುರಿತ ಪ್ರಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Environment & Sustainability Essays
+  gsm.ess.0009:
+    label: ಭಾರತ ಮತ್ತು ವಿಶ್ವ ಕುರಿತ ಪ್ರಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: India & the World Essays
+  gsm.ess.0010:
+    label: ಪ್ರಬಂಧ ಬರವಣಿಗೆ ಕೌಶಲಗಳು
+    status: machine
+    method: draft
+    source: Essay Writing Skills
+  gsm.fou.0001:
+    label: 'ಸಾ.ಅ. ಪತ್ರಿಕೆ IV: ನೀತಿಶಾಸ್ತ್ರ, ಸಮಗ್ರತೆ ಮತ್ತು ಅಭಿಕ್ಷಮತೆ'
+    aliases:
+    - ಸಾಮಾನ್ಯ ಅಧ್ಯಯನ ಪತ್ರಿಕೆ IV
+    status: machine
+    method: draft
+    source: 'GS Paper IV: Ethics, Integrity & Aptitude'
+  gsm.fou.0002:
+    label: ನೀತಿಶಾಸ್ತ್ರ ಮತ್ತು ಮಾನವ ಸಂಪರ್ಕ
+    status: machine
+    method: draft
+    source: Ethics and Human Interface
+  gsm.fou.0003:
+    label: ನೀತಿಶಾಸ್ತ್ರದ ಸಾರ, ನಿರ್ಧಾರಕಗಳು ಮತ್ತು ಪರಿಣಾಮಗಳು
+    status: machine
+    method: draft
+    source: Essence, Determinants & Consequences of Ethics
+  gsm.fou.0004:
+    label: ನೀತಿಶಾಸ್ತ್ರ, ನೈತಿಕತೆ ಮತ್ತು ಕಾನೂನು
+    status: machine
+    method: draft
+    source: Ethics, Morality and Law
+  gsm.fou.0005:
+    label: 'ನಿರ್ಧಾರಕಗಳು: ವ್ಯಕ್ತಿ, ಸಮಾಜ, ಧರ್ಮ ಮತ್ತು ಕಾನೂನು'
+    status: machine
+    method: draft
+    source: 'Determinants: Individual, Society, Religion and Law'
+  gsm.fou.0006:
+    label: ನೈತಿಕ ಮತ್ತು ಅನೈತಿಕ ನಡವಳಿಕೆಯ ಪರಿಣಾಮಗಳು
+    status: machine
+    method: draft
+    source: Consequences of Ethical and Unethical Conduct
+  gsm.fou.0007:
+    label: ನೀತಿಶಾಸ್ತ್ರದ ಆಯಾಮಗಳು
+    status: machine
+    method: draft
+    source: Dimensions of Ethics
+  gsm.fou.0008:
+    label: ಮಾನಕ ನೀತಿಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Normative Ethics
+  gsm.fou.0009:
+    label: ಅನ್ವಯಿಕ ನೀತಿಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Applied Ethics
+  gsm.fou.0010:
+    label: ಅಧಿ-ನೀತಿಶಾಸ್ತ್ರ ಮತ್ತು ವಿವರಣಾತ್ಮಕ ನೀತಿಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Meta-Ethics and Descriptive Ethics
+  gsm.fou.0011:
+    label: ಖಾಸಗಿ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಸಂಬಂಧಗಳಲ್ಲಿ ನೀತಿಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Ethics in Private & Public Relationships
+  gsm.fou.0012:
+    label: ಖಾಸಗಿ ಮತ್ತು ಸಾರ್ವಜನಿಕ ನೈತಿಕತೆ
+    status: machine
+    method: draft
+    source: Private versus Public Morality
+  gsm.fou.0013:
+    label: ಹಿತಾಸಕ್ತಿಗಳ ಸಂಘರ್ಷ
+    status: machine
+    method: draft
+    source: Conflict of Interest
+  gsm.fou.0014:
+    label: ಮಾನವೀಯ ಮೌಲ್ಯಗಳು ಮತ್ತು ಮಹಾನ್ ವ್ಯಕ್ತಿಗಳ ಜೀವನ ಪಾಠಗಳು
+    status: machine
+    method: draft
+    source: Human Values & Lessons from Great Lives
+  gsm.fou.0015:
+    label: ನಾಯಕರು ಮತ್ತು ಸುಧಾರಕರಿಂದ ಪಾಠಗಳು
+    status: machine
+    method: draft
+    source: Lessons from Leaders and Reformers
+  gsm.fou.0016:
+    label: ಆಡಳಿತಗಾರರಿಂದ ಪಾಠಗಳು
+    status: machine
+    method: draft
+    source: Lessons from Administrators
+  gsm.fou.0017:
+    label: ಕುಟುಂಬ, ಸಮಾಜ ಮತ್ತು ಶಿಕ್ಷಣದ ಪಾತ್ರ
+    status: machine
+    method: draft
+    source: Role of Family, Society and Education
+  gsm.fou.0018:
+    label: ಮನೋಭಾವ
+    status: machine
+    method: draft
+    source: Attitude
+  gsm.fou.0019:
+    label: ಮನೋಭಾವದ ವಿಷಯ, ರಚನೆ ಮತ್ತು ಕಾರ್ಯ
+    status: machine
+    method: draft
+    source: Content, Structure & Function of Attitude
+  gsm.fou.0020:
+    label: ಮನೋಭಾವದ ಎಬಿಸಿ ಮಾದರಿ
+    status: machine
+    method: draft
+    source: ABC Model of Attitude
+  gsm.fou.0021:
+    label: ಮನೋಭಾವದ ಕಾರ್ಯಗಳು
+    status: machine
+    method: draft
+    source: Functions of Attitude
+  gsm.fou.0022:
+    label: ಮನೋಭಾವ, ಚಿಂತನೆ ಮತ್ತು ವರ್ತನೆ
+    status: machine
+    method: draft
+    source: Attitude, Thought & Behaviour
+  gsm.fou.0023:
+    label: ಜ್ಞಾನಾತ್ಮಕ ಅಸಂಗತಿ
+    status: machine
+    method: draft
+    source: Cognitive Dissonance
+  gsm.fou.0024:
+    label: ಮನೋಭಾವ–ವರ್ತನೆ ಅಂತರ
+    status: machine
+    method: draft
+    source: Attitude–Behaviour Gap
+  gsm.fou.0025:
+    label: ನೈತಿಕ ಮತ್ತು ರಾಜಕೀಯ ಮನೋಭಾವಗಳು
+    status: machine
+    method: draft
+    source: Moral & Political Attitudes
+  gsm.fou.0026:
+    label: ಸಾಮಾಜಿಕ ಪ್ರಭಾವ ಮತ್ತು ಮನವೊಲಿಕೆ
+    status: machine
+    method: draft
+    source: Social Influence & Persuasion
+  gsm.fou.0027:
+    label: ಅನುರೂಪತೆ, ಅನುಸರಣೆ ಮತ್ತು ವಿಧೇಯತೆ
+    status: machine
+    method: draft
+    source: Conformity, Compliance and Obedience
+  gsm.fou.0028:
+    label: ಮನವೊಲಿಕೆ ಮತ್ತು ಅದರ ಮಾದರಿಗಳು
+    status: machine
+    method: draft
+    source: Persuasion and Its Models
+  gsm.fou.0029:
+    label: ನಾಗರಿಕ ಸೇವೆಗೆ ಅಭಿಕ್ಷಮತೆ ಮತ್ತು ಮೂಲಭೂತ ಮೌಲ್ಯಗಳು
+    status: machine
+    method: draft
+    source: Aptitude & Foundational Values for Civil Service
+  gsm.fou.0030:
+    label: ನಾಗರಿಕ ಸೇವೆಗೆ ಅಭಿಕ್ಷಮತೆ
+    status: machine
+    method: draft
+    source: Aptitude for Civil Service
+  gsm.fou.0031:
+    label: ಮೂಲಭೂತ ಮೌಲ್ಯಗಳು
+    status: machine
+    method: draft
+    source: Foundational Values
+  gsm.fou.0032:
+    label: ಸಮಗ್ರತೆ
+    status: machine
+    method: draft
+    source: Integrity
+  gsm.fou.0033:
+    label: ನಿಷ್ಪಕ್ಷಪಾತ ಮತ್ತು ಪಕ್ಷಾತೀತತೆ
+    status: machine
+    method: draft
+    source: Impartiality and Non-Partisanship
+  gsm.fou.0034:
+    label: ವಸ್ತುನಿಷ್ಠತೆ
+    status: machine
+    method: draft
+    source: Objectivity
+  gsm.fou.0035:
+    label: ಸಾರ್ವಜನಿಕ ಸೇವೆಗೆ ಸಮರ್ಪಣೆ
+    status: machine
+    method: draft
+    source: Dedication to Public Service
+  gsm.fou.0036:
+    label: ಅನುಭೂತಿ, ಸಹಿಷ್ಣುತೆ ಮತ್ತು ಕರುಣೆ
+    status: machine
+    method: draft
+    source: Empathy, Tolerance and Compassion
+  gsm.fou.0037:
+    label: ಭಾವನಾತ್ಮಕ ಬುದ್ಧಿಮತ್ತೆ
+    status: machine
+    method: draft
+    source: Emotional Intelligence
+  gsm.fou.0038:
+    label: ಭಾವನಾತ್ಮಕ ಬುದ್ಧಿಮತ್ತೆಯ ಪರಿಕಲ್ಪನೆಗಳು
+    status: machine
+    method: draft
+    source: Concepts of Emotional Intelligence
+  gsm.fou.0039:
+    label: ಭಾವನಾತ್ಮಕ ಬುದ್ಧಿಮತ್ತೆಯ ಗೋಲ್‌ಮನ್ ಮಾದರಿ
+    status: machine
+    method: draft
+    source: Goleman's Model of Emotional Intelligence
+  gsm.fou.0040:
+    label: ಭಾವನಾತ್ಮಕ ಬುದ್ಧಿಮತ್ತೆಯ ಸಾಮರ್ಥ್ಯ ಮಾದರಿ
+    status: machine
+    method: draft
+    source: Ability Model of Emotional Intelligence
+  gsm.fou.0041:
+    label: ಆಡಳಿತದಲ್ಲಿ ಭಾವನಾತ್ಮಕ ಬುದ್ಧಿಮತ್ತೆ
+    status: machine
+    method: draft
+    source: Emotional Intelligence in Administration
+  gsm.fou.0042:
+    label: ಭಾರತ ಮತ್ತು ವಿಶ್ವದ ನೈತಿಕ ಚಿಂತಕರು ಮತ್ತು ತತ್ವಜ್ಞಾನಿಗಳು
+    status: machine
+    method: draft
+    source: Moral Thinkers & Philosophers of India and the World
+  gsm.fou.0043:
+    label: ಭಾರತೀಯ ನೈತಿಕ ಚಿಂತಕರು
+    status: machine
+    method: draft
+    source: Indian Moral Thinkers
+  gsm.fou.0044:
+    label: ಬುದ್ಧ ಮತ್ತು ಮಹಾವೀರ
+    status: machine
+    method: draft
+    source: Buddha and Mahavira
+  gsm.fou.0045:
+    label: ಕೌಟಿಲ್ಯ ಮತ್ತು ತಿರುವಳ್ಳುವರ್
+    status: machine
+    method: draft
+    source: Kautilya and Thiruvalluvar
+  gsm.fou.0046:
+    label: ಬಸವಣ್ಣ ಮತ್ತು ವಚನ ಪರಂಪರೆ
+    status: machine
+    method: draft
+    source: Basavanna and the Vachana Tradition
+  gsm.fou.0047:
+    label: ವಿವೇಕಾನಂದ ಮತ್ತು ಟ್ಯಾಗೋರ್
+    status: machine
+    method: draft
+    source: Vivekananda and Tagore
+  gsm.fou.0048:
+    label: ಗಾಂಧಿ
+    status: machine
+    method: draft
+    source: Gandhi
+  gsm.fou.0049:
+    label: ಅಂಬೇಡ್ಕರ್
+    status: machine
+    method: draft
+    source: Ambedkar
+  gsm.fou.0050:
+    label: ಪಾಶ್ಚಾತ್ಯ ನೈತಿಕ ಚಿಂತಕರು
+    status: machine
+    method: draft
+    source: Western Moral Thinkers
+  gsm.fou.0051:
+    label: ಸಾಕ್ರಟೀಸ್, ಪ್ಲೇಟೋ ಮತ್ತು ಅರಿಸ್ಟಾಟಲ್
+    status: machine
+    method: draft
+    source: Socrates, Plato and Aristotle
+  gsm.fou.0052:
+    label: ಕಾಂಟ್
+    status: machine
+    method: draft
+    source: Kant
+  gsm.fou.0053:
+    label: ಬೆಂಥಮ್ ಮತ್ತು ಮಿಲ್
+    status: machine
+    method: draft
+    source: Bentham and Mill
+  gsm.fou.0054:
+    label: ರಾಲ್ಸ್
+    status: machine
+    method: draft
+    source: Rawls
+  gsm.fou.0055:
+    label: ನೈತಿಕ ಸಿದ್ಧಾಂತಗಳು
+    status: machine
+    method: draft
+    source: Ethical Theories
+  gsm.fou.0056:
+    label: ಸದ್ಗುಣ ನೀತಿಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Virtue Ethics
+  gsm.fou.0057:
+    label: ಕರ್ತವ್ಯವಾದ
+    status: machine
+    method: draft
+    source: Deontology
+  gsm.fou.0058:
+    label: ಉಪಯುಕ್ತತಾವಾದ ಮತ್ತು ಪರಿಣಾಮವಾದ
+    status: machine
+    method: draft
+    source: Utilitarianism and Consequentialism
+  gsm.fou.0059:
+    label: ನ್ಯಾಯದ ಸಿದ್ಧಾಂತಗಳು
+    status: machine
+    method: draft
+    source: Theories of Justice
+  gsm.fou.0060:
+    label: ಸಾರ್ವಜನಿಕ ಸೇವಾ ಮೌಲ್ಯಗಳು ಮತ್ತು ಆಡಳಿತದಲ್ಲಿ ನೀತಿಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Public Service Values & Ethics in Public Administration
+  gsm.fou.0061:
+    label: ಸಾರ್ವಜನಿಕ ಆಡಳಿತದಲ್ಲಿ ನೀತಿಶಾಸ್ತ್ರದ ಸ್ಥಿತಿ ಮತ್ತು ಸಮಸ್ಯೆಗಳು
+    status: machine
+    method: draft
+    source: Status & Problems of Ethics in Public Administration
+  gsm.fou.0062:
+    label: ನೈತಿಕ ಕಳಕಳಿಗಳು ಮತ್ತು ಸಂದಿಗ್ಧತೆಗಳು
+    status: machine
+    method: draft
+    source: Ethical Concerns & Dilemmas
+  gsm.fou.0063:
+    label: ನೈತಿಕ ಸಂದಿಗ್ಧತೆಗಳ ವಿಧಗಳು
+    status: machine
+    method: draft
+    source: Types of Ethical Dilemmas
+  gsm.fou.0064:
+    label: ಸಂದಿಗ್ಧತೆ ಪರಿಹಾರದ ಚೌಕಟ್ಟುಗಳು
+    status: machine
+    method: draft
+    source: Frameworks for Resolving Dilemmas
+  gsm.fou.0065:
+    label: ನೈತಿಕ ಮಾರ್ಗದರ್ಶನದ ಮೂಲಗಳು
+    status: machine
+    method: draft
+    source: Sources of Ethical Guidance
+  gsm.fou.0066:
+    label: ಕಾನೂನುಗಳು, ನಿಯಮಗಳು ಮತ್ತು ನಿಬಂಧನೆಗಳು
+    status: machine
+    method: draft
+    source: Laws, Rules and Regulations
+  gsm.fou.0067:
+    label: ಆತ್ಮಸಾಕ್ಷಿ
+    status: machine
+    method: draft
+    source: Conscience
+  gsm.fou.0068:
+    label: ಉತ್ತರದಾಯಿತ್ವ ಮತ್ತು ನೈತಿಕ ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: Accountability & Ethical Governance
+  gsm.fou.0069:
+    label: ಸಾರ್ವಜನಿಕ ಜೀವನದ ನೋಲನ್ ತತ್ವಗಳು
+    status: machine
+    method: draft
+    source: Nolan Principles of Public Life
+  gsm.fou.0070:
+    label: ಆಡಳಿತದಲ್ಲಿ ನೀತಿಶಾಸ್ತ್ರ ಕುರಿತ 2ನೇ ಎಆರ್‌ಸಿ ವರದಿ
+    status: machine
+    method: draft
+    source: 2nd ARC Report on Ethics in Governance
+  gsm.fou.0071:
+    label: ಅಂತರರಾಷ್ಟ್ರೀಯ ಸಂಬಂಧಗಳು ಮತ್ತು ಧನಸಹಾಯದಲ್ಲಿ ನೀತಿಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Ethics in International Relations & Funding
+  gsm.fou.0072:
+    label: ಕಾರ್ಪೊರೇಟ್ ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: Corporate Governance
+  gsm.fou.0073:
+    label: ಆಡಳಿತದಲ್ಲಿ ಪ್ರಾಮಾಣಿಕತೆ
+    status: machine
+    method: draft
+    source: Probity in Governance
+  gsm.fou.0074:
+    label: ಸಾರ್ವಜನಿಕ ಸೇವೆ ಮತ್ತು ಪ್ರಾಮಾಣಿಕತೆಯ ಪರಿಕಲ್ಪನೆ
+    status: machine
+    method: draft
+    source: Concept of Public Service & Probity
+  gsm.fou.0075:
+    label: ಪಾರದರ್ಶಕತೆ ಮತ್ತು ಮಾಹಿತಿ ಹಕ್ಕು
+    status: machine
+    method: draft
+    source: Transparency & Right to Information
+  gsm.fou.0076:
+    label: ನೀತಿ ಸಂಹಿತೆ, ನಡವಳಿಕೆ ಸಂಹಿತೆ ಮತ್ತು ನಾಗರಿಕ ಸನ್ನದುಗಳು
+    status: machine
+    method: draft
+    source: Codes of Ethics, Codes of Conduct & Citizen's Charters
+  gsm.fou.0077:
+    label: ನೀತಿ ಸಂಹಿತೆ ಮತ್ತು ನಡವಳಿಕೆ ಸಂಹಿತೆ
+    status: machine
+    method: draft
+    source: Codes of Ethics versus Codes of Conduct
+  gsm.fou.0078:
+    label: ನಾಗರಿಕ ಸೇವಾ ನಡವಳಿಕೆ ನಿಯಮಗಳು
+    status: machine
+    method: draft
+    source: Civil Service Conduct Rules
+  gsm.fou.0079:
+    label: ಕಾರ್ಯ ಸಂಸ್ಕೃತಿ, ಸೇವಾ ವಿತರಣೆ ಮತ್ತು ಸಾರ್ವಜನಿಕ ನಿಧಿ
+    status: machine
+    method: draft
+    source: Work Culture, Service Delivery & Public Funds
+  gsm.fou.0080:
+    label: ಭ್ರಷ್ಟಾಚಾರದ ಸವಾಲುಗಳು
+    status: machine
+    method: draft
+    source: Challenges of Corruption
+  gsm.fou.0081:
+    label: ಭ್ರಷ್ಟಾಚಾರದ ಕಾರಣಗಳು ಮತ್ತು ಪರಿಣಾಮಗಳು
+    status: machine
+    method: draft
+    source: Causes and Effects of Corruption
+  gsm.fou.0082:
+    label: ಭ್ರಷ್ಟಾಚಾರ ನಿಗ್ರಹ ಕಾನೂನುಗಳು ಮತ್ತು ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Anti-Corruption Laws and Institutions
+  gsm.fou.0083:
+    label: ಪ್ರಕರಣ ಅಧ್ಯಯನಗಳು
+    status: machine
+    method: draft
+    source: Case Studies
+  gsm.fou.0084:
+    label: ಪ್ರಕರಣ ಅಧ್ಯಯನದ ವಿಧಾನ
+    status: machine
+    method: draft
+    source: Case Study Approach
+  gsm.fou.0085:
+    label: ಪಾಲುದಾರರು ಮತ್ತು ಸಮಸ್ಯೆಗಳ ಗುರುತಿಸುವಿಕೆ
+    status: machine
+    method: draft
+    source: Identifying Stakeholders and Issues
+  gsm.fou.0086:
+    label: ಆಯ್ಕೆಗಳು ಮತ್ತು ಪರಿಣಾಮಗಳ ಮೌಲ್ಯಮಾಪನ
+    status: machine
+    method: draft
+    source: Weighing Options and Consequences
+  gsm.one.0002:
+    label: 'ಭಾರತೀಯ ಸಂಸ್ಕೃತಿ: ಕಲಾ ಪ್ರಕಾರಗಳು, ಸಾಹಿತ್ಯ ಮತ್ತು ವಾಸ್ತುಶಿಲ್ಪ'
+    status: machine
+    method: draft
+    source: 'Indian Culture: Art Forms, Literature & Architecture'
+  gsm.one.0003:
+    label: ಪ್ರಾಚೀನದಿಂದ ಆಧುನಿಕ ಕಾಲದವರೆಗಿನ ವಾಸ್ತುಶಿಲ್ಪ
+    status: machine
+    method: draft
+    source: Architecture from Ancient to Modern Times
+  gsm.one.0004:
+    label: ಚಿತ್ರಕಲೆ, ಪ್ರದರ್ಶನ ಕಲೆಗಳು ಮತ್ತು ಸಾಹಿತ್ಯ
+    status: machine
+    method: draft
+    source: Painting, Performing Arts & Literature
+  gsm.one.0005:
+    label: ಧರ್ಮ, ತತ್ವಶಾಸ್ತ್ರ ಮತ್ತು ಜ್ಞಾನ ಪರಂಪರೆಗಳು
+    status: machine
+    method: draft
+    source: Religion, Philosophy & Knowledge Traditions
+  gsm.one.0006:
+    label: ಪರಂಪರೆ ಸಂರಕ್ಷಣೆ ಮತ್ತು ಜೀವಂತ ಪರಂಪರೆಗಳು
+    status: machine
+    method: draft
+    source: Heritage Conservation & Living Traditions
+  gsm.one.0007:
+    label: ಕರ್ನಾಟಕದ ಕಲೆ ಮತ್ತು ಸಂಸ್ಕೃತಿ
+    status: machine
+    method: draft
+    source: Art & Culture of Karnataka
+  gsm.one.0008:
+    label: ಪ್ರಾಚೀನ ನಾಗರಿಕತೆ ಮತ್ತು ಸಂಸ್ಕೃತ ಸಾಹಿತ್ಯ
+    status: machine
+    method: draft
+    source: Ancient Civilisation & Sanskrit Literature
+  gsm.one.0009:
+    label: ಭಾರತದ ಧರ್ಮಗಳು
+    status: machine
+    method: draft
+    source: Religions of India
+  gsm.one.0010:
+    label: ವಿದೇಶಗಳಿಗೆ ಭಾರತದ ಸಾಂಸ್ಕೃತಿಕ ಕೊಡುಗೆಗಳು
+    status: machine
+    method: draft
+    source: India's Cultural Contributions Abroad
+  gsm.one.0011:
+    label: 'ಕರ್ನಾಟಕದ ರಾಜವಂಶಗಳು: ಕದಂಬರಿಂದ ಹೊಯ್ಸಳರವರೆಗೆ'
+    status: machine
+    method: draft
+    source: 'Karnataka Dynasties: Kadambas to Hoysalas'
+  gsm.one.0012:
+    label: ವಿಜಯನಗರ, ಬಹಮನಿ ಮತ್ತು ಕರ್ನಾಟಕದ ಧಾರ್ಮಿಕ ಪಂಥಗಳು
+    status: machine
+    method: draft
+    source: Vijayanagara, Bahmanis & Religious Sects of Karnataka
+  gsm.one.0013:
+    label: ಆಧುನಿಕ ಭಾರತದ ಇತಿಹಾಸ (18ನೇ ಶತಮಾನದ ಮಧ್ಯಭಾಗದಿಂದ)
+    status: machine
+    method: draft
+    source: Modern Indian History (Mid-18th Century Onwards)
+  gsm.one.0014:
+    label: ಬ್ರಿಟಿಷ್ ವಿಜಯ ಮತ್ತು ವಸಾಹತುಶಾಹಿ ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: British Conquest & Colonial Administration
+  gsm.one.0015:
+    label: ವಸಾಹತುಶಾಹಿ ಆಳ್ವಿಕೆಯ ಆರ್ಥಿಕ ಪರಿಣಾಮ
+    status: machine
+    method: draft
+    source: Economic Impact of Colonial Rule
+  gsm.one.0016:
+    label: ಸಾಮಾಜಿಕ ಮತ್ತು ಧಾರ್ಮಿಕ ಸುಧಾರಣೆ
+    status: machine
+    method: draft
+    source: Social & Religious Reform
+  gsm.one.0017:
+    label: 'ಆಧುನಿಕ ಕರ್ನಾಟಕ: ಮೈಸೂರು ಮತ್ತು ವಸಾಹತುಶಾಹಿ ಆಳ್ವಿಕೆ'
+    status: machine
+    method: draft
+    source: 'Modern Karnataka: Mysore and Colonial Rule'
+  gsm.one.0018:
+    label: ಭಾರತೀಯ ಸಮಾಜವನ್ನು ಪರಿವರ್ತಿಸಿದ ಚಿಂತನಾ ಧಾರೆಗಳು
+    status: machine
+    method: draft
+    source: Schools of Thought Transforming Indian Society
+  gsm.one.0019:
+    label: 'ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟ: ಹಂತಗಳು ಮತ್ತು ಕೊಡುಗೆದಾರರು'
+    status: machine
+    method: draft
+    source: 'Freedom Struggle: Stages & Contributors'
+  gsm.one.0020:
+    label: 'ಆರಂಭಿಕ ಹಂತ: 1857ರಿಂದ ಮಂದಗಾಮಿಗಳವರೆಗೆ'
+    status: machine
+    method: draft
+    source: 'Early Phase: 1857 to the Moderates'
+  gsm.one.0021:
+    label: ತೀವ್ರಗಾಮಿಗಳು, ಕ್ರಾಂತಿಕಾರಿಗಳು ಮತ್ತು ಗಾಂಧಿ ಜನಾಂದೋಲನಗಳು
+    status: machine
+    method: draft
+    source: Extremists, Revolutionaries & Gandhian Mass Movements
+  gsm.one.0022:
+    label: ವಿವಿಧ ಪ್ರದೇಶಗಳು ಮತ್ತು ಗುಂಪುಗಳ ಕೊಡುಗೆದಾರರು
+    status: machine
+    method: draft
+    source: Contributors from Different Regions & Groups
+  gsm.one.0023:
+    label: ಸ್ವಾತಂತ್ರ್ಯ ಮತ್ತು ವಿಭಜನೆಯತ್ತ
+    status: machine
+    method: draft
+    source: Towards Independence & Partition
+  gsm.one.0024:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಸ್ವಾತಂತ್ರ್ಯ ಚಳವಳಿ
+    status: machine
+    method: draft
+    source: Freedom Movement in Karnataka
+  gsm.one.0025:
+    label: ಸ್ವಾತಂತ್ರ್ಯೋತ್ತರ ಬಲವರ್ಧನೆ ಮತ್ತು ಪುನರ್ವಿಂಗಡಣೆ
+    status: machine
+    method: draft
+    source: Post-Independence Consolidation & Reorganisation
+  gsm.one.0026:
+    label: ದೇಶೀಯ ಸಂಸ್ಥಾನಗಳ ವಿಲೀನ ಮತ್ತು ವಿಭಜನೆ
+    status: machine
+    method: draft
+    source: Integration of Princely States & Partition
+  gsm.one.0027:
+    label: ರಾಜ್ಯಗಳ ಭಾಷಾವಾರು ಪುನರ್ವಿಂಗಡಣೆ
+    status: machine
+    method: draft
+    source: Linguistic Reorganisation of States
+  gsm.one.0028:
+    label: 1947ರ ನಂತರದ ರಾಷ್ಟ್ರ ನಿರ್ಮಾಣ
+    status: machine
+    method: draft
+    source: Nation-Building after 1947
+  gsm.one.0029:
+    label: ಏಕೀಕರಣ ಮತ್ತು ಏಕೀಕರಣೋತ್ತರ ಕರ್ನಾಟಕ
+    status: machine
+    method: draft
+    source: Unification and Post-Unification Karnataka
+  gsm.one.0035:
+    label: ಭಾರತೀಯ ಸಮಾಜದ ಪ್ರಮುಖ ಲಕ್ಷಣಗಳು ಮತ್ತು ವೈವಿಧ್ಯತೆ
+    status: machine
+    method: draft
+    source: Salient Features of Indian Society & Diversity
+  gsm.one.0036:
+    label: ಭಾರತೀಯ ಸಮಾಜದ ಪ್ರಮುಖ ಲಕ್ಷಣಗಳು
+    status: machine
+    method: draft
+    source: Salient Features of Indian Society
+  gsm.one.0037:
+    label: ಭಾರತದ ವೈವಿಧ್ಯತೆ
+    status: machine
+    method: draft
+    source: Diversity of India
+  gsm.one.0038:
+    label: ಸಾಮಾಜಿಕ ಬದಲಾವಣೆ ಮತ್ತು ಆಧುನೀಕರಣ
+    status: machine
+    method: draft
+    source: Social Change & Modernisation
+  gsm.one.0039:
+    label: ಮಹಿಳೆ, ಜನಸಂಖ್ಯೆ, ಬಡತನ ಮತ್ತು ನಗರೀಕರಣ
+    status: machine
+    method: draft
+    source: Women, Population, Poverty & Urbanisation
+  gsm.one.0040:
+    label: ಮಹಿಳೆಯರ ಮತ್ತು ಮಹಿಳಾ ಸಂಘಟನೆಗಳ ಪಾತ್ರ
+    status: machine
+    method: draft
+    source: Role of Women & Women's Organisations
+  gsm.one.0041:
+    label: ಜನಸಂಖ್ಯೆ ಮತ್ತು ಸಂಬಂಧಿತ ಸಮಸ್ಯೆಗಳು
+    status: machine
+    method: draft
+    source: Population & Associated Issues
+  gsm.one.0042:
+    label: ಬಡತನ ಮತ್ತು ಅಭಿವೃದ್ಧಿ ಸಮಸ್ಯೆಗಳು
+    status: machine
+    method: draft
+    source: Poverty & Developmental Issues
+  gsm.one.0043:
+    label: 'ನಗರೀಕರಣ: ಸಮಸ್ಯೆಗಳು ಮತ್ತು ಪರಿಹಾರಗಳು'
+    status: machine
+    method: draft
+    source: 'Urbanisation: Problems & Remedies'
+  gsm.one.0044:
+    label: ಭಾರತೀಯ ಸಮಾಜದ ಮೇಲೆ ಜಾಗತೀಕರಣದ ಪರಿಣಾಮಗಳು
+    status: machine
+    method: draft
+    source: Effects of Globalisation on Indian Society
+  gsm.one.0045:
+    label: ಜಾಗತೀಕರಣ ಮತ್ತು ಸಂಸ್ಕೃತಿ, ಕುಟುಂಬ ಹಾಗೂ ಕೆಲಸ
+    status: machine
+    method: draft
+    source: Globalisation & Culture, Family and Work
+  gsm.one.0046:
+    label: ಸಾಮಾಜಿಕ ಸಬಲೀಕರಣ, ಕೋಮುವಾದ, ಪ್ರಾದೇಶಿಕತೆ, ಜಾತ್ಯತೀತತೆ
+    status: machine
+    method: draft
+    source: Social Empowerment, Communalism, Regionalism & Secularism
+  gsm.one.0047:
+    label: ಸಾಮಾಜಿಕ ಸಬಲೀಕರಣ
+    status: machine
+    method: draft
+    source: Social Empowerment
+  gsm.one.0048:
+    label: ಕೋಮುವಾದ ಮತ್ತು ಪ್ರಾದೇಶಿಕತೆ
+    status: machine
+    method: draft
+    source: Communalism & Regionalism
+  gsm.one.0049:
+    label: ಜಾತ್ಯತೀತತೆ
+    status: machine
+    method: draft
+    source: Secularism
+  gsm.one.0050:
+    label: ವಿಶ್ವದ ಭೌತಿಕ ಭೂಗೋಳದ ಪ್ರಮುಖ ಲಕ್ಷಣಗಳು
+    status: machine
+    method: draft
+    source: Salient Features of World's Physical Geography
+  gsm.one.0051:
+    label: ಭೂರೂಪಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Geomorphology
+  gsm.one.0052:
+    label: ವಾಯುಗುಣಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Climatology
+  gsm.one.0053:
+    label: ಸಾಗರಶಾಸ್ತ್ರ
+    status: machine
+    method: draft
+    source: Oceanography
+  gsm.one.0054:
+    label: ಭಾರತ ಮತ್ತು ಕರ್ನಾಟಕದ ಭೌತಿಕ ಭೂಗೋಳ
+    status: machine
+    method: draft
+    source: Physical Geography of India and Karnataka
+  gsm.one.0055:
+    label: ಸಂಪನ್ಮೂಲಗಳ ಹಂಚಿಕೆ ಮತ್ತು ಕೈಗಾರಿಕೆಗಳ ಸ್ಥಾನೀಕರಣ
+    status: machine
+    method: draft
+    source: Distribution of Resources & Location of Industries
+  gsm.one.0056:
+    label: ನೈಸರ್ಗಿಕ ಸಂಪನ್ಮೂಲಗಳ ಹಂಚಿಕೆ
+    status: machine
+    method: draft
+    source: Distribution of Natural Resources
+  gsm.one.0057:
+    label: ಕೈಗಾರಿಕೆಗಳ ಸ್ಥಾನೀಕರಣ
+    status: machine
+    method: draft
+    source: Location of Industries
+  gsm.one.0058:
+    label: ಭಾರತ ಮತ್ತು ಕರ್ನಾಟಕದ ಮಾನವ ಹಾಗೂ ಆರ್ಥಿಕ ಭೂಗೋಳ
+    status: machine
+    method: draft
+    source: Human & Economic Geography of India and Karnataka
+  gsm.one.0059:
+    label: ಭೂಭೌತಿಕ ವಿದ್ಯಮಾನಗಳು ಮತ್ತು ಭೌಗೋಳಿಕ ಲಕ್ಷಣಗಳಲ್ಲಿ ಬದಲಾವಣೆ
+    status: machine
+    method: draft
+    source: Geophysical Phenomena & Changes in Geographical Features
+  gsm.one.0060:
+    label: ಭೂಕಂಪ, ಸುನಾಮಿ, ಜ್ವಾಲಾಮುಖಿ ಮತ್ತು ಚಂಡಮಾರುತ
+    status: machine
+    method: draft
+    source: Earthquakes, Tsunamis, Volcanoes & Cyclones
+  gsm.one.0061:
+    label: ಭೌಗೋಳಿಕ ಲಕ್ಷಣಗಳು ಮತ್ತು ಅವುಗಳ ಸ್ಥಾನ
+    status: machine
+    method: draft
+    source: Geographical Features & Their Location
+  gsm.one.0062:
+    label: ಜಲಮೂಲ, ಹಿಮಟೋಪಿ, ಸಸ್ಯ ಮತ್ತು ಪ್ರಾಣಿ ಸಂಕುಲದಲ್ಲಿ ಬದಲಾವಣೆ
+    status: machine
+    method: draft
+    source: Changes in Water Bodies, Ice-Caps, Flora & Fauna
+  gsm.thr.0002:
+    label: ಯೋಜನೆ, ಸಂಪನ್ಮೂಲಗಳು, ಬೆಳವಣಿಗೆ, ಅಭಿವೃದ್ಧಿ ಮತ್ತು ಉದ್ಯೋಗ
+    status: machine
+    method: draft
+    source: Planning, Resources, Growth, Development & Employment
+  gsm.thr.0003:
+    label: ಭಾರತದಲ್ಲಿ ಯೋಜನಾ ವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Planning in India
+  gsm.thr.0004:
+    label: ಬೆಳವಣಿಗೆ, ಅಭಿವೃದ್ಧಿ ಮತ್ತು ಉದ್ಯೋಗ
+    status: machine
+    method: draft
+    source: Growth, Development & Employment
+  gsm.thr.0005:
+    label: ಸಂಪನ್ಮೂಲ ಕ್ರೋಢೀಕರಣ
+    status: machine
+    method: draft
+    source: Mobilisation of Resources
+  gsm.thr.0006:
+    label: ಕರ್ನಾಟಕದ ಆರ್ಥಿಕತೆ ಮತ್ತು ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ
+    status: machine
+    method: draft
+    source: Economy of Karnataka & Rural Development
+  gsm.thr.0007:
+    label: ಒಳಗೊಳ್ಳುವ ಬೆಳವಣಿಗೆ
+    status: machine
+    method: draft
+    source: Inclusive Growth
+  gsm.thr.0008:
+    label: ಒಳಗೊಳ್ಳುವ ಬೆಳವಣಿಗೆ ಮತ್ತು ಅಸಮಾನತೆ
+    status: machine
+    method: draft
+    source: Inclusive Growth & Inequality
+  gsm.thr.0009:
+    label: ಸರ್ಕಾರಿ ಆಯವ್ಯಯ
+    status: machine
+    method: draft
+    source: Government Budgeting
+  gsm.thr.0010:
+    label: ಕೇಂದ್ರ ಆಯವ್ಯಯ, ಕೊರತೆಗಳು ಮತ್ತು ವಿತ್ತೀಯ ನೀತಿ
+    status: machine
+    method: draft
+    source: Union Budget, Deficits & Fiscal Policy
+  gsm.thr.0011:
+    label: ಬೆಳೆಗಳು, ನೀರಾವರಿ ಮತ್ತು ಕೃಷಿ ಮಾರುಕಟ್ಟೆ
+    status: machine
+    method: draft
+    source: Crops, Irrigation & Agricultural Marketing
+  gsm.thr.0012:
+    label: ಬೆಳೆ ಮಾದರಿಗಳು
+    status: machine
+    method: draft
+    source: Cropping Patterns
+  gsm.thr.0013:
+    label: ನೀರಾವರಿ ವ್ಯವಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Irrigation Systems
+  gsm.thr.0014:
+    label: ಸಂಗ್ರಹಣೆ, ಸಾಗಣೆ ಮತ್ತು ಮಾರುಕಟ್ಟೆ
+    status: machine
+    method: draft
+    source: Storage, Transport & Marketing
+  gsm.thr.0015:
+    label: ರೈತರಿಗೆ ಇ-ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: E-Technology for Farmers
+  gsm.thr.0016:
+    label: ಕೃಷಿ ವಿಜ್ಞಾನ ಮತ್ತು ತೋಟಗಾರಿಕೆ
+    status: machine
+    method: draft
+    source: Agricultural Science & Horticulture
+  gsm.thr.0017:
+    label: ಕೃಷಿ ಸಹಾಯಧನ, ಕನಿಷ್ಠ ಬೆಂಬಲ ಬೆಲೆ, ಪಡಿತರ, ಆಹಾರ ಭದ್ರತೆ
+    status: machine
+    method: draft
+    source: Farm Subsidies, MSP, PDS & Food Security
+  gsm.thr.0018:
+    label: ಕೃಷಿ ಸಹಾಯಧನ ಮತ್ತು ಕನಿಷ್ಠ ಬೆಂಬಲ ಬೆಲೆ
+    status: machine
+    method: draft
+    source: Farm Subsidies & MSP
+  gsm.thr.0019:
+    label: ಪಡಿತರ ವ್ಯವಸ್ಥೆ, ಮೀಸಲು ದಾಸ್ತಾನು ಮತ್ತು ಆಹಾರ ಭದ್ರತೆ
+    status: machine
+    method: draft
+    source: PDS, Buffer Stocks & Food Security
+  gsm.thr.0020:
+    label: ತಂತ್ರಜ್ಞಾನ ಅಭಿಯಾನಗಳು ಮತ್ತು ಪಶುಸಂಗೋಪನೆ
+    status: machine
+    method: draft
+    source: Technology Missions & Animal Rearing
+  gsm.thr.0021:
+    label: ಆಹಾರ ಸಂಸ್ಕರಣಾ ಕೈಗಾರಿಕೆಗಳು
+    status: machine
+    method: draft
+    source: Food Processing Industries
+  gsm.thr.0022:
+    label: ಆಹಾರ ಸಂಸ್ಕರಣೆ ಮತ್ತು ಪೂರೈಕೆ ಸರಪಳಿಗಳು
+    status: machine
+    method: draft
+    source: Food Processing & Supply Chains
+  gsm.thr.0023:
+    label: ಭಾರತದಲ್ಲಿ ಭೂ ಸುಧಾರಣೆ
+    status: machine
+    method: draft
+    source: Land Reforms in India
+  gsm.thr.0024:
+    label: ಭೂ ಸುಧಾರಣೆ
+    status: machine
+    method: draft
+    source: Land Reforms
+  gsm.thr.0025:
+    label: ಉದಾರೀಕರಣ ಮತ್ತು ಕೈಗಾರಿಕಾ ನೀತಿ
+    status: machine
+    method: draft
+    source: Liberalisation & Industrial Policy
+  gsm.thr.0026:
+    label: ಉದಾರೀಕರಣ ಮತ್ತು ಅದರ ಪರಿಣಾಮಗಳು
+    status: machine
+    method: draft
+    source: Liberalisation and Its Effects
+  gsm.thr.0027:
+    label: ಕೈಗಾರಿಕಾ ನೀತಿ ಮತ್ತು ಕೈಗಾರಿಕಾ ಬೆಳವಣಿಗೆ
+    status: machine
+    method: draft
+    source: Industrial Policy & Industrial Growth
+  gsm.thr.0028:
+    label: 'ಮೂಲಸೌಕರ್ಯ: ಇಂಧನ, ಬಂದರು, ರಸ್ತೆ, ವಿಮಾನ ನಿಲ್ದಾಣ, ರೈಲ್ವೆ'
+    status: machine
+    method: draft
+    source: 'Infrastructure: Energy, Ports, Roads, Airports, Railways'
+  gsm.thr.0029:
+    label: ಸಾರಿಗೆ ಮೂಲಸೌಕರ್ಯ
+    status: machine
+    method: draft
+    source: Transport Infrastructure
+  gsm.thr.0030:
+    label: ಇಂಧನ ಮೂಲಸೌಕರ್ಯ
+    status: machine
+    method: draft
+    source: Energy Infrastructure
+  gsm.thr.0031:
+    label: ಇಂಧನ ಸಂಪನ್ಮೂಲಗಳು ಮತ್ತು ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ
+    status: machine
+    method: draft
+    source: Energy Resources & Renewables
+  gsm.thr.0032:
+    label: ಹೂಡಿಕೆ ಮಾದರಿಗಳು
+    status: machine
+    method: draft
+    source: Investment Models
+  gsm.thr.0033:
+    label: ಪಿಪಿಪಿ ಮತ್ತು ಮೂಲಸೌಕರ್ಯ ಹಣಕಾಸು
+    status: machine
+    method: draft
+    source: PPP & Infrastructure Finance
+  gsm.thr.0034:
+    label: ದೈನಂದಿನ ಜೀವನದಲ್ಲಿ ವಿಜ್ಞಾನ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Science & Technology in Everyday Life
+  gsm.thr.0035:
+    label: ವಿಜ್ಞಾನ-ತಂತ್ರಜ್ಞಾನದ ಬೆಳವಣಿಗೆಗಳು ಮತ್ತು ಅನ್ವಯಗಳು
+    status: machine
+    method: draft
+    source: S&T Developments & Their Applications
+  gsm.thr.0036:
+    label: ನೈಸರ್ಗಿಕ ವಿಜ್ಞಾನಗಳು ಮತ್ತು ಆರೋಗ್ಯ (ಕೆಎಎಸ್)
+    status: machine
+    method: draft
+    source: Natural Sciences & Health (KAS)
+  gsm.thr.0037:
+    label: ವಿಜ್ಞಾನ-ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ ಭಾರತೀಯರ ಸಾಧನೆ; ಸ್ವದೇಶೀಕರಣ
+    status: machine
+    method: draft
+    source: Achievements of Indians in S&T; Indigenisation
+  gsm.thr.0038:
+    label: ವಿಜ್ಞಾನ-ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ ಭಾರತೀಯರ ಸಾಧನೆಗಳು
+    status: machine
+    method: draft
+    source: Achievements of Indians in S&T
+  gsm.thr.0039:
+    label: ತಂತ್ರಜ್ಞಾನದ ಸ್ವದೇಶೀಕರಣ
+    status: machine
+    method: draft
+    source: Indigenisation of Technology
+  gsm.thr.0040:
+    label: ಐಟಿ, ಬಾಹ್ಯಾಕಾಶ, ಗಣಕ, ರೋಬೋಟಿಕ್ಸ್, ನ್ಯಾನೊ, ಜೈವಿಕ, IPR
+    status: machine
+    method: draft
+    source: IT, Space, Computers, Robotics, Nano, Bio & IPR
+  gsm.thr.0041:
+    label: ಐಟಿ, ಗಣಕಯಂತ್ರ ಮತ್ತು ರೋಬೋಟಿಕ್ಸ್
+    status: machine
+    method: draft
+    source: IT, Computers & Robotics
+  gsm.thr.0042:
+    label: ಬಾಹ್ಯಾಕಾಶ ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Space Technology
+  gsm.thr.0043:
+    label: ನ್ಯಾನೊ ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಜೈವಿಕ ತಂತ್ರಜ್ಞಾನ
+    status: machine
+    method: draft
+    source: Nanotechnology & Biotechnology
+  gsm.thr.0044:
+    label: ಬೌದ್ಧಿಕ ಆಸ್ತಿ ಹಕ್ಕುಗಳು
+    status: machine
+    method: draft
+    source: Intellectual Property Rights
+  gsm.thr.0045:
+    label: ಸಂರಕ್ಷಣೆ, ಮಾಲಿನ್ಯ ಮತ್ತು ಪರಿಸರ ಪರಿಣಾಮ ಮೌಲ್ಯಮಾಪನ
+    status: machine
+    method: draft
+    source: Conservation, Pollution & EIA
+  gsm.thr.0046:
+    label: ಜೀವವೈವಿಧ್ಯ ಸಂರಕ್ಷಣೆ
+    status: machine
+    method: draft
+    source: Conservation of Biodiversity
+  gsm.thr.0047:
+    label: ಪರಿಸರ ಮಾಲಿನ್ಯ ಮತ್ತು ಅವನತಿ
+    status: machine
+    method: draft
+    source: Environmental Pollution & Degradation
+  gsm.thr.0048:
+    label: ಪರಿಸರ ಪರಿಣಾಮ ಮೌಲ್ಯಮಾಪನ
+    status: machine
+    method: draft
+    source: Environmental Impact Assessment
+  gsm.thr.0049:
+    label: ಹವಾಮಾನ ಬದಲಾವಣೆ
+    status: machine
+    method: draft
+    source: Climate Change
+  gsm.thr.0050:
+    label: ಕರ್ನಾಟಕದ ಪರಿಸರ
+    status: machine
+    method: draft
+    source: Environment of Karnataka
+  gsm.thr.0051:
+    label: ವಿಪತ್ತು ಮತ್ತು ವಿಪತ್ತು ನಿರ್ವಹಣೆ
+    status: machine
+    method: draft
+    source: Disaster & Disaster Management
+  gsm.thr.0052:
+    label: ಭಾರತದಲ್ಲಿ ವಿಪತ್ತು ನಿರ್ವಹಣೆ
+    status: machine
+    method: draft
+    source: Disaster Management in India
+  gsm.thr.0053:
+    label: ಉಗ್ರವಾದದ ಬೆಳವಣಿಗೆ ಮತ್ತು ಹರಡುವಿಕೆ
+    status: machine
+    method: draft
+    source: Development and Spread of Extremism
+  gsm.thr.0054:
+    label: ಅಭಿವೃದ್ಧಿ–ಉಗ್ರವಾದ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Development–Extremism Linkages
+  gsm.two.0002:
+    label: 'ಸಂವಿಧಾನ: ವಿಕಾಸ, ಲಕ್ಷಣಗಳು ಮತ್ತು ಮೂಲ ರಚನೆ'
+    status: machine
+    method: draft
+    source: 'Constitution: Evolution, Features & Basic Structure'
+  gsm.two.0003:
+    label: ಐತಿಹಾಸಿಕ ಹಿನ್ನೆಲೆ ಮತ್ತು ಸಂವಿಧಾನ ರಚನೆ
+    status: machine
+    method: draft
+    source: Historical Underpinnings & Making of the Constitution
+  gsm.two.0004:
+    label: ಲಕ್ಷಣಗಳು ಮತ್ತು ಮಹತ್ವದ ಉಪಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Features & Significant Provisions
+  gsm.two.0005:
+    label: ತಿದ್ದುಪಡಿಗಳು ಮತ್ತು ಮೂಲ ರಚನೆ
+    status: machine
+    method: draft
+    source: Amendments & Basic Structure
+  gsm.two.0006:
+    label: ಒಕ್ಕೂಟ ವ್ಯವಸ್ಥೆ, ಅಧಿಕಾರ ಹಸ್ತಾಂತರ ಮತ್ತು ಸ್ಥಳೀಯ ಸರ್ಕಾರ
+    status: machine
+    method: draft
+    source: Federalism, Devolution & Local Government
+  gsm.two.0007:
+    label: ಕೇಂದ್ರ–ರಾಜ್ಯ ಸಂಬಂಧಗಳು ಮತ್ತು ಒಕ್ಕೂಟದ ಸವಾಲುಗಳು
+    status: machine
+    method: draft
+    source: Union–State Relations & Federal Challenges
+  gsm.two.0008:
+    label: ವಿತ್ತೀಯ ಒಕ್ಕೂಟ ವ್ಯವಸ್ಥೆ
+    status: machine
+    method: draft
+    source: Fiscal Federalism
+  gsm.two.0009:
+    label: ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಗಳಿಗೆ ಅಧಿಕಾರ ಹಸ್ತಾಂತರ
+    status: machine
+    method: draft
+    source: Devolution to Local Bodies
+  gsm.two.0010:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಪಂಚಾಯತ್ ರಾಜ್ ಮತ್ತು ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Panchayat Raj & Local Bodies in Karnataka
+  gsm.two.0011:
+    label: ಅಧಿಕಾರ ಪ್ರತ್ಯೇಕತೆ ಮತ್ತು ವಿವಾದ ಪರಿಹಾರ
+    status: machine
+    method: draft
+    source: Separation of Powers & Dispute Redressal
+  gsm.two.0012:
+    label: ಅಧಿಕಾರ ಪ್ರತ್ಯೇಕತೆ ಮತ್ತು ನಿಯಂತ್ರಣ-ಸಮತೋಲನ
+    status: machine
+    method: draft
+    source: Separation of Powers & Checks and Balances
+  gsm.two.0013:
+    label: ವಿವಾದ ಪರಿಹಾರ ವ್ಯವಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Dispute Redressal Mechanisms
+  gsm.two.0014:
+    label: ಇತರ ಸಂವಿಧಾನಗಳೊಂದಿಗೆ ಹೋಲಿಕೆ
+    status: machine
+    method: draft
+    source: Comparison with Other Constitutions
+  gsm.two.0015:
+    label: ಎರವಲು ಪಡೆದ ಲಕ್ಷಣಗಳು ಮತ್ತು ತುಲನಾತ್ಮಕ ಸಂವಿಧಾನಗಳು
+    status: machine
+    method: draft
+    source: Borrowed Features & Comparative Constitutions
+  gsm.two.0016:
+    label: ಸಂಸತ್ತು ಮತ್ತು ರಾಜ್ಯ ಶಾಸಕಾಂಗಗಳು
+    status: machine
+    method: draft
+    source: Parliament & State Legislatures
+  gsm.two.0017:
+    label: ಸಂಸತ್ತಿನ ರಚನೆ ಮತ್ತು ಕಾರ್ಯನಿರ್ವಹಣೆ
+    status: machine
+    method: draft
+    source: Structure & Functioning of Parliament
+  gsm.two.0018:
+    label: ರಾಜ್ಯ ಶಾಸಕಾಂಗಗಳು
+    status: machine
+    method: draft
+    source: State Legislatures
+  gsm.two.0019:
+    label: ಶಾಸಕಾಂಗಗಳ ವಿಶೇಷಾಧಿಕಾರಗಳು ಮತ್ತು ಸಮಸ್ಯೆಗಳು
+    status: machine
+    method: draft
+    source: Privileges & Issues of Legislatures
+  gsm.two.0020:
+    label: ಕಾರ್ಯಾಂಗ, ನ್ಯಾಯಾಂಗ ಮತ್ತು ಒತ್ತಡ ಗುಂಪುಗಳು
+    status: machine
+    method: draft
+    source: Executive, Judiciary & Pressure Groups
+  gsm.two.0021:
+    label: ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯ ಕಾರ್ಯಾಂಗ
+    status: machine
+    method: draft
+    source: Union and State Executive
+  gsm.two.0022:
+    label: ನ್ಯಾಯಾಂಗ
+    status: machine
+    method: draft
+    source: Judiciary
+  gsm.two.0023:
+    label: ಒತ್ತಡ ಗುಂಪುಗಳು ಮತ್ತು ಸಂಘಗಳು
+    status: machine
+    method: draft
+    source: Pressure Groups & Associations
+  gsm.two.0024:
+    label: ಜನಪ್ರತಿನಿಧಿ ಅಧಿನಿಯಮ
+    status: machine
+    method: draft
+    source: Representation of People's Act
+  gsm.two.0025:
+    label: ಜನಪ್ರತಿನಿಧಿ ಅಧಿನಿಯಮಗಳು ಮತ್ತು ಚುನಾವಣಾ ಸುಧಾರಣೆಗಳು
+    status: machine
+    method: draft
+    source: Representation of the People Acts & Electoral Reforms
+  gsm.two.0026:
+    label: ಸಾಂವಿಧಾನಿಕ ಹುದ್ದೆಗಳು ಮತ್ತು ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Constitutional Posts & Bodies
+  gsm.two.0027:
+    label: ಸಾಂವಿಧಾನಿಕ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Constitutional Bodies
+  gsm.two.0028:
+    label: ಶಾಸನಬದ್ಧ, ನಿಯಂತ್ರಕ ಮತ್ತು ಅರೆ-ನ್ಯಾಯಿಕ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Statutory, Regulatory & Quasi-Judicial Bodies
+  gsm.two.0029:
+    label: ಸಂಸ್ಥೆಗಳ ಪಾತ್ರ, ಸ್ವಾಯತ್ತತೆ ಮತ್ತು ಸುಧಾರಣೆ
+    status: machine
+    method: draft
+    source: Roles, Autonomy & Reform of Bodies
+  gsm.two.0030:
+    label: ಕರ್ನಾಟಕದ ರಾಜ್ಯ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Karnataka State Bodies
+  gsm.two.0031:
+    label: ಸರ್ಕಾರಿ ನೀತಿಗಳು ಮತ್ತು ಮಧ್ಯಸ್ಥಿಕೆಗಳು
+    status: machine
+    method: draft
+    source: Government Policies & Interventions
+  gsm.two.0032:
+    label: ನೀತಿ ರೂಪಣೆ ಮತ್ತು ಅನುಷ್ಠಾನದ ಸಮಸ್ಯೆಗಳು
+    status: machine
+    method: draft
+    source: Policy Design & Implementation Issues
+  gsm.two.0033:
+    label: 'ಅಭಿವೃದ್ಧಿ ಪ್ರಕ್ರಿಯೆಗಳು: ಎನ್‌ಜಿಒ, ಸ್ವಸಹಾಯ ಗುಂಪುಗಳು'
+    status: machine
+    method: draft
+    source: 'Development Processes: NGOs, SHGs & Stakeholders'
+  gsm.two.0034:
+    label: ಸ್ವಯಂಸೇವಾ ಸಂಸ್ಥೆಗಳು, ಸ್ವಸಹಾಯ ಗುಂಪುಗಳು ಮತ್ತು ನಾಗರಿಕ ಸಮಾಜ
+    status: machine
+    method: draft
+    source: NGOs, SHGs & Civil Society
+  gsm.two.0035:
+    label: ದುರ್ಬಲ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳು
+    status: machine
+    method: draft
+    source: Welfare Schemes for Vulnerable Sections
+  gsm.two.0036:
+    label: ಕಲ್ಯಾಣ ಯೋಜನೆಗಳು ಮತ್ತು ಅವುಗಳ ಸಾಧನೆ
+    status: machine
+    method: draft
+    source: Welfare Schemes & Their Performance
+  gsm.two.0037:
+    label: ದುರ್ಬಲ ವರ್ಗಗಳಿಗಾಗಿ ಕಾನೂನುಗಳು, ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಮಂಡಳಿಗಳು
+    status: machine
+    method: draft
+    source: Laws, Institutions & Bodies for Vulnerable Sections
+  gsm.two.0038:
+    label: ಕರ್ನಾಟಕದ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳು
+    status: machine
+    method: draft
+    source: Welfare Schemes of Karnataka
+  gsm.two.0039:
+    label: 'ಸಾಮಾಜಿಕ ವಲಯ: ಆರೋಗ್ಯ, ಶಿಕ್ಷಣ ಮತ್ತು ಮಾನವ ಸಂಪನ್ಮೂಲ'
+    status: machine
+    method: draft
+    source: 'Social Sector: Health, Education & Human Resources'
+  gsm.two.0040:
+    label: ಆರೋಗ್ಯ
+    status: machine
+    method: draft
+    source: Health
+  gsm.two.0041:
+    label: ಶಿಕ್ಷಣ
+    status: machine
+    method: draft
+    source: Education
+  gsm.two.0042:
+    label: ಮಾನವ ಸಂಪನ್ಮೂಲ ಅಭಿವೃದ್ಧಿ
+    status: machine
+    method: draft
+    source: Human Resource Development
+  gsm.two.0043:
+    label: ಬಡತನ ಮತ್ತು ಹಸಿವು
+    status: machine
+    method: draft
+    source: Poverty & Hunger
+  gsm.two.0044:
+    label: ಬಡತನ
+    status: machine
+    method: draft
+    source: Poverty
+  gsm.two.0045:
+    label: ಹಸಿವು ಮತ್ತು ಅಪೌಷ್ಟಿಕತೆ
+    status: machine
+    method: draft
+    source: Hunger & Malnutrition
+  gsm.two.0046:
+    label: ಆಡಳಿತ, ಪಾರದರ್ಶಕತೆ ಮತ್ತು ಇ-ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: Governance, Transparency & E-Governance
+  gsm.two.0047:
+    label: ಉತ್ತಮ ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: Good Governance
+  gsm.two.0048:
+    label: ಪಾರದರ್ಶಕತೆ ಮತ್ತು ಉತ್ತರದಾಯಿತ್ವ
+    status: machine
+    method: draft
+    source: Transparency & Accountability
+  gsm.two.0049:
+    label: 'ಇ-ಆಡಳಿತ: ಮಾದರಿಗಳು, ಯಶಸ್ಸು ಮತ್ತು ಮಿತಿಗಳು'
+    status: machine
+    method: draft
+    source: 'E-Governance: Models, Successes & Limits'
+  gsm.two.0050:
+    label: ಕರ್ನಾಟಕದಲ್ಲಿ ಆಡಳಿತ ಮತ್ತು ಇ-ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: Governance & E-Governance in Karnataka
+  gsm.two.0051:
+    label: ಪ್ರಜಾಪ್ರಭುತ್ವದಲ್ಲಿ ನಾಗರಿಕ ಸೇವೆಗಳ ಪಾತ್ರ
+    status: machine
+    method: draft
+    source: Role of Civil Services in a Democracy
+  gsm.two.0052:
+    label: 'ನಾಗರಿಕ ಸೇವೆಗಳು: ಪಾತ್ರ ಮತ್ತು ಸುಧಾರಣೆಗಳು'
+    status: machine
+    method: draft
+    source: 'Civil Services: Role & Reforms'
+  gsm.two.0053:
+    label: ಸಾರ್ವಜನಿಕ ಆಡಳಿತದ ಪರಿಕಲ್ಪನೆಗಳು
+    status: machine
+    method: draft
+    source: Public Administration Concepts
+  gsm.two.0054:
+    label: ನವ ಸಾರ್ವಜನಿಕ ಆಡಳಿತ ಮತ್ತು ನವ ಸಾರ್ವಜನಿಕ ನಿರ್ವಹಣೆ
+    status: machine
+    method: draft
+    source: New Public Administration and New Public Management
+  gsm.two.0055:
+    label: ಅಭಿವೃದ್ಧಿ ಆಡಳಿತ
+    status: machine
+    method: draft
+    source: Development Administration
+  gsm.two.0056:
+    label: ಔಪಚಾರಿಕ ಮತ್ತು ಅನೌಪಚಾರಿಕ ಸಂಘಟನೆ
+    status: machine
+    method: draft
+    source: Formal and Informal Organisation
+  gsm.two.0057:
+    label: ನಿರ್ವಹಣಾ ಪರಿಕಲ್ಪನೆಗಳು ಮತ್ತು ಸಾಧನಗಳು
+    status: machine
+    method: draft
+    source: Management Concepts & Tools
+  gsm.two.0058:
+    label: ನಾಯಕತ್ವ ಮತ್ತು ಅಭಿಪ್ರೇರಣೆ
+    status: machine
+    method: draft
+    source: Leadership and Motivation
+  gsm.two.0059:
+    label: PERT ಮತ್ತು CPM
+    status: machine
+    method: draft
+    source: PERT and CPM
+  gsm.two.0060:
+    label: SWOT ವಿಶ್ಲೇಷಣೆ ಮತ್ತು PDCA ಚಕ್ರ
+    status: machine
+    method: draft
+    source: SWOT Analysis and PDCA Cycle
+  gsm.two.0061:
+    label: ಅಧಿಕಾರ ನಿಯೋಜನೆ, ಕೇಂದ್ರೀಕರಣ ಮತ್ತು ವಿಕೇಂದ್ರೀಕರಣ
+    status: machine
+    method: draft
+    source: Delegation, Centralisation and Decentralisation
+  gsm.two.0062:
+    label: ಭಾರತ ಮತ್ತು ಅದರ ನೆರೆಹೊರೆ
+    status: machine
+    method: draft
+    source: India and its Neighbourhood
+  gsm.two.0063:
+    label: ಭಾರತ ಮತ್ತು ನೆರೆಹೊರೆಯ ರಾಷ್ಟ್ರಗಳು
+    status: machine
+    method: draft
+    source: India and its Neighbours
+  gsm.two.0064:
+    label: ದ್ವಿಪಕ್ಷೀಯ, ಪ್ರಾದೇಶಿಕ ಮತ್ತು ಜಾಗತಿಕ ಗುಂಪುಗಳು
+    status: machine
+    method: draft
+    source: Bilateral, Regional & Global Groupings
+  gsm.two.0065:
+    label: ಪ್ರಮುಖ ಶಕ್ತಿಗಳು ಮತ್ತು ಪ್ರದೇಶಗಳೊಂದಿಗೆ ದ್ವಿಪಕ್ಷೀಯ ಸಂಬಂಧಗಳು
+    status: machine
+    method: draft
+    source: Bilateral Relations with Major Powers & Regions
+  gsm.two.0066:
+    label: ಪ್ರಾದೇಶಿಕ ಮತ್ತು ಜಾಗತಿಕ ಗುಂಪುಗಳು
+    status: machine
+    method: draft
+    source: Regional & Global Groupings
+  gsm.two.0067:
+    label: ವ್ಯಾಪಾರ ಮತ್ತು ಆಯಕಟ್ಟಿನ ಒಪ್ಪಂದಗಳು
+    status: machine
+    method: draft
+    source: Trade & Strategic Agreements
+  gsm.two.0068:
+    label: ಮುಂದುವರಿದ ಮತ್ತು ಅಭಿವೃದ್ಧಿಶೀಲ ರಾಷ್ಟ್ರಗಳ ನೀತಿಗಳು; ಅನಿವಾಸಿಗಳು
+    status: machine
+    method: draft
+    source: Policies of Developed & Developing Countries; Diaspora
+  gsm.two.0069:
+    label: ವಿದೇಶಿ ನೀತಿಗಳ ಪರಿಣಾಮ ಭಾರತದ ಮೇಲೆ
+    status: machine
+    method: draft
+    source: Effects of Foreign Policies on India
+  gsm.two.0070:
+    label: ಅನಿವಾಸಿ ಭಾರತೀಯರು
+    status: machine
+    method: draft
+    source: Indian Diaspora
+  gsm.two.0071:
+    label: ಅಂತರರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆಗಳು, ಸಂಘಟನೆಗಳು ಮತ್ತು ವೇದಿಕೆಗಳು
+    status: machine
+    method: draft
+    source: International Institutions, Agencies & Fora
+  gsm.two.0072:
+    label: ವಿಶ್ವಸಂಸ್ಥೆ ಮತ್ತು ಅದರ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: United Nations & Its Agencies
+  gsm.two.0073:
+    label: ಜಾಗತಿಕ ಆರ್ಥಿಕ ಸಂಸ್ಥೆಗಳು
+    status: machine
+    method: draft
+    source: Global Economic Institutions

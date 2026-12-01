@@ -1,0 +1,22 @@
+# Civil Engineering map: Steel Structures (code stl).
+map: civ
+subject: stl
+nodes:
+
+- id: civ.stl.0001
+  level: 1
+  label: "Steel Structures"
+  aliases: ["Steel Design", "IS 800"]
+  description: "Design of steel connections, tension and compression members, beams and plate girders."
+  exam_tags: {set: [civil_engineering_exams]}
+  sources: ["KPSC AE/AEE (Civil) technical-paper syllabus", "GATE Civil Engineering syllabus"]
+
+- {id: civ.stl.0002, level: 2, home: civ.stl.0001, label: "Connections", aliases: ["Bolted Connection", "Welded Connection", "Riveted Joint", "Eccentric Connection", "Beam-Column Connection"], description: "Design of bolted, riveted and welded joints."}
+
+- {id: civ.stl.0003, level: 2, home: civ.stl.0001, label: "Tension & Compression Members", aliases: ["Tension Member", "Strut", "Built-up Column", "Beam-Column"], description: "Design of tension members, struts, columns, lacing and battening."}
+
+- {id: civ.stl.0004, level: 2, home: civ.stl.0001, label: "Beams & Plate Girders", aliases: ["Laterally Supported Beam", "Plate Girder", "Gantry Girder"], description: "Design of beams, plate girders and gantry girders."}
+
+- {id: civ.stl.0005, level: 2, home: civ.stl.0001, label: "Column Bases & Roof Trusses", aliases: ["Slab Base", "Gusseted Base", "Roof Truss"], description: "Column bases and design of industrial roof trusses."}
+
+- {id: civ.stl.0006, level: 2, home: civ.stl.0001, label: "Plastic Design of Steel", aliases: ["Plastic Moment", "Collapse Load", "Portal Frame"], description: "Plastic analysis and design of steel structures."}

@@ -22,6 +22,7 @@ nodes:
 - {id: gsp.geo.0007, level: 3, home: gsp.geo.0002, label: "Rocks & Minerals", description: "Igneous, sedimentary and metamorphic rocks and the rock cycle."}
 - {id: gsp.geo.0008, level: 3, home: gsp.geo.0002, label: "Earthquakes & Tsunamis", description: "Seismic waves, measurement and tsunamis."}
 - {id: gsp.geo.0009, level: 3, home: gsp.geo.0002, label: "Volcanoes", aliases: [Volcanism], description: "Types of volcanoes, eruptions and volcanic landforms."}
+- {id: gsp.geo.0086, level: 3, home: gsp.geo.0002, label: "Maps, Scales & Contours", aliases: [Map Scale, Contour Lines, Topographic Maps, Isopleths, Cartography], description: "Map scales and types, contours, hachures, spot heights and isopleth maps."}
 - {id: gsp.geo.0010, level: 3, home: gsp.geo.0002, label: "Landforms & Geomorphic Processes", aliases: [Weathering, Erosion], description: "Weathering, mass movement and landforms made by rivers, glaciers, wind, waves and solution."}
 - {id: gsp.geo.0011, level: 4, home: gsp.geo.0010, label: "Fluvial Landforms", aliases: [River Landforms], description: "Landforms made by running water."}
 - {id: gsp.geo.0012, level: 4, home: gsp.geo.0010, label: "Glacial Landforms", description: "Landforms made by glaciers."}
@@ -46,6 +47,7 @@ nodes:
 - {id: gsp.geo.0027, level: 3, home: gsp.geo.0024, label: "Ocean Currents", description: "Warm and cold currents and their effects."}
 - {id: gsp.geo.0028, level: 3, home: gsp.geo.0024, label: "Tides & Waves", description: "Causes and types of tides and waves."}
 - {id: gsp.geo.0029, level: 3, home: gsp.geo.0024, label: "Coral Reefs & Marine Resources", description: "Coral reefs and biotic, mineral and energy resources of the oceans."}
+- {id: gsp.geo.0084, level: 3, home: gsp.geo.0024, label: "Hydrological Cycle & World Water", aliases: ["Water Cycle", "Water Budget", "Distribution of Water"], description: "The water cycle, the global water budget and how the Earth's water is distributed."}
 
 # ═════════════ SOILS & BIOGEOGRAPHY ═════════════
 - {id: gsp.geo.0030, level: 2, home: gsp.geo.0001, label: "Soils & Biogeography", description: "World soils, biomes and natural vegetation."}
@@ -91,6 +93,7 @@ nodes:
 - {id: gsp.geo.0064, level: 3, home: gsp.geo.0043, label: "Transport in India", description: "Railways, roads, waterways, ports and airways."}
 - {id: gsp.geo.0065, level: 3, home: gsp.geo.0043, label: "Population & Urbanisation of India", description: "Census, population distribution, density, sex ratio and urbanisation."}
 - {id: gsp.geo.0066, level: 3, home: gsp.geo.0043, label: "Regional Planning in India", description: "Planning for drought-prone, hill, tribal and command areas."}
+- {id: gsp.geo.0085, level: 3, home: gsp.geo.0043, label: "Groundwater & Water Resources of India", aliases: ["Groundwater", "Aquifers", "Groundwater Depletion"], description: "Surface and groundwater resources of India, aquifers, groundwater depletion and its management.", also_in: [gsp.env.0016]}
 
 # ═════════════ WORLD REGIONAL GEOGRAPHY ═════════════
 - {id: gsp.geo.0067, level: 2, home: gsp.geo.0001, label: "World Regional Geography", aliases: [Geography of the World, Continents], description: "Physiography, climate and resources of the continents."}
