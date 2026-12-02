@@ -4,8 +4,8 @@
   --xd-accent: var(--brand-blue);
   --xd-accent-strong: var(--brand-blue-dim);
   --xd-accent-tint: color-mix(in srgb, var(--brand-blue) 9%, transparent);
-  --xd-cta: #C2410C;          /* saffron, darkened for 4.5:1 with white text */
-  --xd-cta-hover: #9A3412;
+  --xd-cta: #2563EB;          /* primary: 5.2:1 with white text */
+  --xd-cta-hover: #1D4ED8;
   --xd-ease: cubic-bezier(0.16, 1, 0.3, 1);
 
   background: var(--bg-primary);

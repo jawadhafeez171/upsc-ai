@@ -205,8 +205,8 @@ export function FullPaperModal({
                                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '8px' }}>
                                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                                         <span style={{
-                                            background: '#1E1B4B', color: '#FFFFFF',
-                                            border: '1px solid #312E81',
+                                            background: '#0F172A', color: '#FFFFFF',
+                                            border: '1px solid #1E293B',
                                             padding: '2px 8px', borderRadius: '4px',
                                             fontWeight: 800, fontSize: '12px',
                                             fontFamily: 'var(--cbt-font-mono)'

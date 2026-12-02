@@ -1,5 +1,5 @@
-import type { Metadata } from 'next';
-import { Plus_Jakarta_Sans, Outfit, JetBrains_Mono, Noto_Sans_Kannada } from 'next/font/google';
+import type { Metadata, Viewport } from 'next';
+import { Plus_Jakarta_Sans, Inter, JetBrains_Mono, Noto_Sans_Kannada } from 'next/font/google';
 import './globals.css';
 import 'katex/dist/katex.min.css';
 import Navbar from '@/components/layout/Navbar';
@@ -7,18 +7,18 @@ import ThemeProvider from '@/components/layout/ThemeProvider';
 import AuthProvider from '@/components/layout/AuthProvider';
 import { Analytics } from '@vercel/analytics/react';
 import RotatingTagline from '@/components/layout/RotatingTagline';
-import BrandMark, { BrandWordmark } from '@/components/layout/BrandMark';
+import { BrandLogo } from '@/components/layout/BrandMark';
 
-const sansFont = Plus_Jakarta_Sans({
+const sansFont = Inter({
   subsets: ['latin'],
   weight: ['300', '400', '500', '600', '700', '800'],
   variable: '--font-sans',
   display: 'swap',
 });
 
-const displayFont = Outfit({
+const displayFont = Plus_Jakarta_Sans({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800', '900'],
+  weight: ['400', '500', '600', '700', '800'],
   variable: '--font-display',
   display: 'swap',
 });
@@ -37,7 +37,12 @@ const kannadaFont = Noto_Sans_Kannada({
   display: 'swap',
 });
 
+export const viewport: Viewport = {
+  themeColor: '#0F172A', // Navy
+};
+
 export const metadata: Metadata = {
+  metadataBase: new URL('https://examnation.in'),
   title: {
     default: 'ExamNation · 30-Year PYQ Archive & CBT Mock Engine',
     template: '%s | ExamNation'
@@ -45,12 +50,11 @@ export const metadata: Metadata = {
   description: 'Official 30-year previous year question archive and authentic computer-based test simulation for UPSC Civil Services Prelims, CSAT, and State PSC examinations.',
   icons: {
     icon: [
-      { url: '/logo-mark.svg', type: 'image/svg+xml' },
-      { url: '/favicon.ico' },
-      { url: '/favicon.png', type: 'image/png' }
+      { url: '/favicon.ico', sizes: '16x16 32x32 48x48' },
+      { url: '/favicon.png', type: 'image/png', sizes: '192x192' }
     ],
     shortcut: '/favicon.ico',
-    apple: '/favicon.png'
+    apple: '/apple-touch-icon.png'
   },
   keywords: ['UPSC', 'KPSC', 'KAS', 'PSI', 'PC', 'Mock Test', 'Kannada', 'Hindi', 'Civil Services', 'Exam Prep', 'ExamNation', 'PYQ Archive'],
   authors: [{ name: 'ExamNation Team' }],
@@ -70,10 +74,10 @@ export const metadata: Metadata = {
     description: 'Official 30-year previous year question archive and authentic computer-based test simulation for UPSC Civil Services Prelims, CSAT, and State PSC examinations.',
     images: [
       {
-        url: 'https://examnation.in/og-image.png',
+        url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'ExamNation',
+        alt: 'ExamNation.in: Prepare. Practice. Prevail.',
       },
     ],
   },
@@ -81,7 +85,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'ExamNation · 30-Year PYQ Archive & CBT Mock Engine',
     description: 'Official 30-year previous year question archive and authentic computer-based test simulation for UPSC Civil Services Prelims, CSAT, and State PSC examinations.',
-    images: ['https://examnation.in/og-image.png'],
+    images: ['/og-image.png'],
   },
   robots: {
     index: true,
@@ -120,14 +124,9 @@ export default function RootLayout({
               background: 'var(--bg-secondary)',
             }}>
               <div style={{ maxWidth: '1080px', margin: '0 auto', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '16px' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                  <span style={{ lineHeight: 0, borderRadius: '8px', boxShadow: '0 2px 6px rgba(30, 27, 75, 0.25)' }}>
-                    <BrandMark size={34} />
-                  </span>
-                  <div style={{ display: 'flex', flexDirection: 'column', textAlign: 'left', lineHeight: 1.15 }}>
-                    <BrandWordmark fontSize={18} />
-                    <RotatingTagline />
-                  </div>
+                <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '6px', lineHeight: 1.15 }}>
+                  <BrandLogo height={32} />
+                  <RotatingTagline />
                 </div>
                 <div style={{ fontSize: '13px', color: 'var(--text-muted)', textAlign: 'center' }}>
                   © 2026 ExamNation · Previous-year papers for UPSC, KPSC, KEA and KSP exams.

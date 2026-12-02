@@ -2,9 +2,9 @@
    Type scale (px): 12 · 13 · 14 · 15 · 16 · 18 · 22 · 28 · display clamp(34–56) */
 
 .hp {
-  --hp-cta: #1E1B4B;           /* sovereign indigo */
-  --hp-cta-border: #312E81;    /* indigo border (documented in DESIGN.md) */
-  --hp-cta-hover: #0F172A;
+  --hp-cta: #0F172A;           /* navy */
+  --hp-cta-border: #1E293B;    /* navy border */
+  --hp-cta-hover: #1E293B;
   --hp-answered: #10B981;
   --hp-answered-text: var(--success-text);
   --hp-unanswered: #EF4444;
@@ -16,9 +16,9 @@
   overflow-x: clip;
 }
 [data-theme="dark"] .hp {
-  --hp-cta: #4F46E5;
-  --hp-cta-border: #6366F1;
-  --hp-cta-hover: #4338CA;
+  --hp-cta: #2563EB;
+  --hp-cta-border: #3B82F6;
+  --hp-cta-hover: #1D4ED8;
 }
 .hp ::selection { background: color-mix(in srgb, var(--brand-blue) 22%, transparent); }
 .hp :is(a, button):focus-visible { outline: 2px solid var(--brand-blue); outline-offset: 2px; }

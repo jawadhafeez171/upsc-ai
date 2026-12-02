@@ -1,59 +1,60 @@
 ---
-name: UPSC AI Modern Design System
+name: ExamNation Design System
 description: Clean, high-precision contemporary exam platform and 30-year PYQ archive for serious civil services aspirants
 colors:
-  primary: "#1E1B4B"
-  primary-deep: "#0F172A"
-  primary-tint: "#EEF2FF"
-  primary-border: "#312E81"
-  primary-dark-mode: "#4F46E5"
-  primary-dark-mode-border: "#6366F1"
-  accent-saffron: "#EA580C"
-  accent-saffron-light: "#F97316"
-  accent-saffron-tint: "#FFF7ED"
-  accent-blue: "#2563EB"
-  accent-blue-tint: "#EFF6FF"
+  primary: "#2563EB"
+  primary-hover: "#1D4ED8"
+  primary-tint: "#EFF6FF"
+  primary-dark-mode: "#3B82F6"
+  primary-text-dark-mode: "#60A5FA"
+  navy: "#0F172A"
+  navy-border: "#1E293B"
+  success: "#10B981"
+  success-text: "#047857"
+  rewards: "#F59E0B"
+  rewards-text: "#B45309"
+  rewards-tint: "#FFFBEB"
   secondary: "#0D9488"
   secondary-dim: "#0F766E"
-  neutral-bg: "#FAFAFA"
+  canvas: "#F8FAFC"
   neutral-surface: "#FFFFFF"
   neutral-subtle: "#F1F5F9"
-  neutral-dark-bg: "#0B0D17"
-  neutral-dark-surface: "#151829"
-  neutral-dark-subtle: "#1E2238"
+  neutral-dark-bg: "#0B1120"
+  neutral-dark-surface: "#0F172A"
+  neutral-dark-subtle: "#1E293B"
   text-primary: "#0F172A"
   text-secondary: "#475569"
-  text-muted: "#64748B"
+  text-muted: "#5B677A"
   text-dark-primary: "#F8FAFC"
-  text-dark-secondary: "#94A3B8"
+  text-dark-secondary: "#A3B0C2"
   border: "#E2E8F0"
   border-subtle: "#F1F5F9"
-  border-dark: "#262B47"
+  border-dark: "#1E293B"
   status-answered: "#10B981"
   status-unanswered: "#EF4444"
   status-review: "#7C3AED"
-  status-highlight: "#EA580C"
+  status-highlight: "#2563EB"
 typography:
   display:
-    fontFamily: "DM Sans, system-ui, sans-serif"
+    fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
     fontSize: "2.5rem"
     fontWeight: 800
     lineHeight: 1.15
     letterSpacing: "-0.03em"
   headline:
-    fontFamily: "DM Sans, system-ui, sans-serif"
+    fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"
     fontSize: "1.5rem"
     fontWeight: 700
     lineHeight: 1.3
     letterSpacing: "-0.02em"
   body:
-    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+    fontFamily: "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif"
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.65
     letterSpacing: "0em"
   devanagari:
-    fontFamily: "'Noto Sans Devanagari', 'DM Sans', sans-serif"
+    fontFamily: "'Noto Sans Devanagari', Inter, sans-serif"
     fontSize: "1.0625rem"
     fontWeight: 400
     lineHeight: 1.75
@@ -63,7 +64,7 @@ typography:
     fontWeight: 400
     lineHeight: 1.75
   mono:
-    fontFamily: "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    fontFamily: "'JetBrains Mono', ui-monospace, Consolas, monospace"
     fontSize: "0.875rem"
     fontWeight: 500
 rounded:
@@ -84,7 +85,11 @@ components:
     rounded: "{rounded.md}"
     padding: "10px 20px"
   button-primary-hover:
-    backgroundColor: "{colors.primary-deep}"
+    backgroundColor: "{colors.primary-hover}"
+  button-navy:
+    backgroundColor: "{colors.navy}"
+    textColor: "#FFFFFF"
+    rounded: "{rounded.md}"
   card-modern:
     backgroundColor: "{colors.neutral-surface}"
     textColor: "{colors.text-primary}"
@@ -92,7 +97,7 @@ components:
     padding: "24px"
   badge-pill:
     backgroundColor: "{colors.primary-tint}"
-    textColor: "{colors.primary}"
+    textColor: "{colors.primary-hover}"
     rounded: "{rounded.sm}"
     padding: "4px 10px"
 ---
@@ -103,45 +108,53 @@ components:
 
 ## Overview
 
-UPSC AI employs a **Modern Technical Precision** aesthetic articulated through the **Midnight Indigo & Saffron Spark** palette. Rejecting both retro harsh borders and generic tech templates, the design combines the constitutional authority and intellectual rigor of India's civil services with the high-productivity precision of modern software (Linear, Raycast).
+ExamNation (examnation.in) is **clean, premium and minimal**: rounded cards, subtle borders, and gamification used only where it rewards real progress (XP, streaks, badges). Tagline: **Prepare. Practice. Prevail.**
 
-The system pairs sovereign Midnight Indigo (`#1E1B4B`) and Lapis Blue (`#2563EB`) with the motivational energy of Tri-Color Saffron (`#EA580C` / `#F97316`). The canvas rests on an ultra-clean neutral (`#FAFAFA`) in light mode and deep midnight obsidian (`#0B0D17`) in dark mode, framed by whisper-soft borders (`#E2E8F0`), smooth multi-stop ambient drop shadows, and refined rounded geometry (`8px`, `12px`, `16px`).
+The palette has five roles: **Primary** blue `#2563EB` for action and brand, **Navy** `#0F172A` for authority and selected states, **Success** `#10B981`, **Rewards** amber `#F59E0B` for gamification, on a **Canvas** of `#F8FAFC`. Dark mode is built from the same navy family (`#0B1120` / `#0F172A` / `#1E293B`), so the brand reads as one system in both themes.
 
-## Colors: Midnight Indigo & Saffron Spark
+## Logo
+
+- Master file: `brand/logo-master.png` (book icon + "ExamNation.in" wordmark, 2172×724, kept out of `public/` so it isn't served). Every other asset is generated from it.
+- `public/logo.webp`: full logo for light surfaces. `public/logo-dark.webp`: same, with "Exam" in light text and "Nation" lifted to `#3B82F6`, for dark surfaces. Use the `BrandLogo` component, which swaps them on `[data-theme]`.
+- `public/logo-icon.webp`: book icon alone (`BrandMark` component), for tight spaces such as the test-screen header. Favicons and the apple-touch icon come from it.
+- `public/og-image.png`: 1200×630 social preview.
+- Don't recolour, outline or put the logo on a tile; leave clear space at least the height of the "x" in "Exam".
+
+## Colors
+
+### Brand
+- **Primary** `#2563EB` (hover `#1D4ED8`, deeper `#1E40AF`, tint `#EFF6FF`): main actions, links, accent buttons, active navigation, focus rings, selected options. White text on it is 5.2:1. For primary-coloured *text* use `#1D4ED8` (light) / `#60A5FA` (dark). Dark-mode fills use `#3B82F6`.
+- **Navy** `#0F172A` (border `#1E293B`): selected pills and filters, dark CTA panels, leaderboard "you" row, headings. On dark surfaces navy disappears, so dark mode swaps navy CTAs for Primary.
+- **Rewards** `#F59E0B` (text `#B45309` light / `#FBBF24` dark, tint `#FFFBEB`, border `#FDE68A`): XP, streak flames, badges, "medium" difficulty. Only for gamification and highlights, never for main actions.
+- **Success** `#10B981` (text `#047857`): answered, correct, completion.
+- **Secondary Teal** `#0D9488`: performance metrics and syllabus domain tags.
+
+Code note: the CSS variables `--brand-orange*` and `--brand-saffron*` are legacy names. `--brand-orange` now holds Primary blue, `--brand-saffron` holds Rewards amber, and `--brand-indigo` / `--brand-navy` hold Navy. Prefer `--brand-blue` and `--rewards*` in new code.
 
 ### Canvas & Surfaces
-- **Light Primary Canvas**: `#FAFAFA` — Ultra-clean, distraction-free neutral backdrop.
-- **Card & Workspace Surface**: `#FFFFFF` — Pure white surface offering crisp contrast (> 13:1).
-- **Secondary / Sub-surface**: `#F1F5F9` — Subtle boundary layer for side panels, question palettes, and toolbars.
-- **Dark Canvas**: `#0B0D17` — Deep midnight obsidian tone for nocturnal study marathons.
-- **Dark Surface**: `#151829` — Elevated midnight indigo card surface.
-- **Dark Sub-surface**: `#1E2238` — Container and palette boundaries.
+- **Canvas**: `#F8FAFC`, the page background.
+- **Card Surface**: `#FFFFFF`.
+- **Sub-surface**: `#F1F5F9`, for side panels, question palettes and toolbars.
+- **Dark Canvas** `#0B1120`, **Dark Surface** `#0F172A`, **Dark Sub-surface / Border** `#1E293B`.
 
-### Typography & Content
-- **Text Primary**: `#0F172A` (slate-900) — Deep charcoal ensuring maximum legibility.
-- **Text Secondary**: `#475569` (slate-600) — Metadata, question categories, and timestamps.
-- **Text Muted**: `#64748B` (slate-500) — Non-critical hints, shortcuts, and counters.
-
-### Brand & Interactive Accents
-- **Sovereign Indigo**: `#1E1B4B` — Primary brand tone representing constitutional dignity and executive authority.
-- **Indigo Border**: `#312E81` — 1px edge on indigo primary buttons and the logo tile, so the fill reads as a raised control.
-- **Dark-mode Primary**: `#4F46E5` fill with `#6366F1` border — replaces Sovereign Indigo on dark surfaces, where `#1E1B4B` disappears against `#151829`.
-- **Saffron Spark (Accent)**: `#EA580C` (hover `#C2410C`, tint `#FFF7ED`) — High-energy courage, streak flame, active state highlight, and brand emblem spark.
-- **Lapis Blue (Interactive Action)**: `#2563EB` (hover `#1D4ED8`, tint `#EFF6FF`) — Interactive controls, active question navigation, and focus rings.
-- **Secondary Teal**: `#0D9488` — Performance metrics and syllabus domain tags.
+### Text
+- **Primary**: `#0F172A`. **Secondary**: `#475569`. **Muted**: `#5B677A` (4.9:1 on sub-surfaces).
 
 ### Exam CBT Semantic Status
-- **Answered / Success**: `#10B981` (Emerald) — Candidate response recorded.
-- **Unanswered / Error**: `#EF4444` (Rose Crimson) — Visited but unattempted, or incorrect answer in review.
-- **Review / Bookmark**: `#7C3AED` (Royal Violet) — Marked for review.
-- **Highlight / Active / Streak**: `#EA580C` / `#F59E0B` (Saffron Gold) — Active question focus ring and persistence streaks.
+- **Answered / Success**: `#10B981`.
+- **Unanswered / Error**: `#EF4444`.
+- **Review / Bookmark**: `#7C3AED`.
+- **Current / Active**: `#2563EB`.
+- **Streak**: `#F59E0B`.
 
 ## Typography
 
-- **Headlines & Display**: `DM Sans`, geometric and contemporary with clear numerals and `-0.025em` tracking.
-- **Question Body & Statements**: Clean, highly readable system font stack with generous `lineHeight: 1.65` to make multi-line assertions easy to scan.
-- **Hindi / Devanagari Script**: `Noto Sans Devanagari` scaled to `106%` font size with `lineHeight: 1.75` to balance visual weight with Latin text.
-- **Equations & Formal Logic**: KaTeX math rendering, integrated inline or centered for CSAT reasoning and statistics.
+- **Headlines & Display**: `Plus Jakarta Sans` (`--font-display`), weights 600–800, `-0.02em` to `-0.03em` tracking.
+- **Body, UI & Question Statements**: `Inter` (`--font-sans`) with `lineHeight: 1.65` so multi-line assertions are easy to scan.
+- **Hindi / Devanagari**: `Noto Sans Devanagari` at `106%` size with `lineHeight: 1.75` to balance visual weight with Latin text.
+- **Kannada**: `Noto Sans Kannada`.
+- **Numbers & Timers**: `JetBrains Mono` (`--font-mono`).
+- **Equations**: KaTeX, inline or centred, for CSAT reasoning and statistics.
 
 ## Layout
 

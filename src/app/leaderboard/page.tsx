@@ -45,8 +45,8 @@ export default function LeaderboardPage() {
                         width: '44px',
                         height: '44px',
                         borderRadius: '12px',
-                        background: '#1E1B4B',
-                        border: '1px solid #312E81',
+                        background: '#0F172A',
+                        border: '1px solid #1E293B',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
@@ -118,11 +118,11 @@ export default function LeaderboardPage() {
                                 </div>
                                 <div style={{
                                     width: 34, height: 34, borderRadius: '8px',
-                                    background: isYou ? '#1E1B4B' : 'var(--bg-tertiary)',
+                                    background: isYou ? '#0F172A' : 'var(--bg-tertiary)',
                                     display: 'flex', alignItems: 'center', justifyContent: 'center',
                                     fontWeight: 800, fontSize: '13px', flexShrink: 0,
                                     color: isYou ? '#FFFFFF' : 'var(--text-primary)',
-                                    border: isYou ? '1px solid #312E81' : '1px solid var(--border)',
+                                    border: isYou ? '1px solid #1E293B' : '1px solid var(--border)',
                                 }}>
                                     {entry.name[0]}
                                 </div>

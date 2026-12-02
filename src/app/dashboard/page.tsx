@@ -32,7 +32,7 @@ function getBadgeIcon(id: string) {
             return <Award size={20} color="#D97706" />;
         case 'streak-7':
         case 'streak-30':
-            return <Flame size={20} color="#EA580C" />;
+            return <Flame size={20} color="#F59E0B" />;
         case 'speed-demon':
             return <Zap size={20} color="#2563EB" />;
         case 'history-master':
@@ -72,7 +72,7 @@ export default function DashboardPage() {
                 data.forEach((e) => {
                     m[e.id] = {
                         name: e.title,
-                        color: e.id.includes('upsc-cse') ? '#1E1B4B' : e.id.includes('epfo') ? '#1E3A8A' : e.id.includes('capf') ? '#0D5D56' : '#2563EB',
+                        color: e.id.includes('upsc-cse') ? '#0F172A' : e.id.includes('epfo') ? '#1E3A8A' : e.id.includes('capf') ? '#0D5D56' : '#2563EB',
                     };
                 });
                 setExamsObj(m);
@@ -157,9 +157,9 @@ export default function DashboardPage() {
                             padding: '10px 18px',
                             fontWeight: 700,
                             fontSize: '13px',
-                            background: '#1E1B4B',
+                            background: '#0F172A',
                             color: '#FFFFFF',
-                            border: '1px solid #312E81',
+                            border: '1px solid #1E293B',
                             display: 'inline-flex',
                             alignItems: 'center',
                             gap: '8px'
@@ -173,10 +173,10 @@ export default function DashboardPage() {
                 {/* Primary Action Banner: Resume Active Test if in progress */}
                 {activeSession && activeSession.status === 'active' && (
                     <div style={{
-                        background: '#1E1B4B',
+                        background: '#0F172A',
                         color: '#FFFFFF',
                         borderRadius: '12px',
-                        border: '1px solid #312E81',
+                        border: '1px solid #1E293B',
                         padding: '20px 24px',
                         marginBottom: '24px',
                         display: 'flex',

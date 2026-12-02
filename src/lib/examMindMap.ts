@@ -68,7 +68,7 @@ export function getExamMindMap(examId: string): MindMapNode | null {
                 label: 'KPSC KAS (Gazetted Probationers) Examination',
                 label_kn: 'ಕೆಪಿಎಸ್‌ಸಿ ಕರ್ನಾಟಕ ಆಡಳಿತ ಸೇವೆ (ಗೆಜೆಟೆಡ್ ಪ್ರೊಬೇಷನರ್ಸ್)',
                 category: 'exam',
-                color: '#EA580C',
+                color: '#2563EB',
                 children: [
                     {
                         id: 'kas-prelims',
@@ -213,7 +213,7 @@ export function getExamMindMap(examId: string): MindMapNode | null {
                                 category: 'paper',
                                 badge: 'History, Society & Karnataka Economy',
                                 weightage: 'Very High',
-                                color: '#F97316',
+                                color: '#3B82F6',
                                 children: [
                                     {
                                         id: 'kas-gs1-sec1',
@@ -893,7 +893,7 @@ export function getExamMindMap(examId: string): MindMapNode | null {
                         category: 'paper',
                         badge: 'Qualifying Standard',
                         weightage: 'High',
-                        color: '#EA580C',
+                        color: '#2563EB',
                         children: [
                             {
                                 id: 'pc-pst-standards',

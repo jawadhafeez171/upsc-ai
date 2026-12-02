@@ -7,7 +7,7 @@ import { useAppStore } from '@/lib/store';
  */
 export default function RotatingTagline({ fontSize = '11px' }: { fontSize?: string }) {
     const { language } = useAppStore();
-    const tagline = language === 'kn' ? 'ಸಿದ್ಧತೆ. ಅಭ್ಯಾಸ. ವಿಜಯ.' : 'Prepare. Practise. Prevail.';
+    const tagline = language === 'kn' ? 'ಸಿದ್ಧತೆ. ಅಭ್ಯಾಸ. ವಿಜಯ.' : 'Prepare. Practice. Prevail.';
 
     return (
         <div

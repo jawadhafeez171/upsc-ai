@@ -3,12 +3,12 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { useAppStore } from '@/lib/store';
-import { BookOpen, Newspaper, Trophy, LogIn, LogOut, Menu, X, Sun, Moon, LayoutDashboard, Flame } from 'lucide-react';
+import { BookOpen, Newspaper, Trophy, LogIn, LogOut, Menu, X, Sun, Moon, Flame } from 'lucide-react';
 import { Language } from '@/types';
 import { t } from '@/lib/i18n';
 import { useTheme } from '@/components/layout/ThemeProvider';
 import RotatingTagline from './RotatingTagline';
-import BrandMark, { BrandWordmark } from './BrandMark';
+import { BrandLogo } from './BrandMark';
 
 const NAV_LINKS = [
     { href: '/', labelKey: 'home', icon: BookOpen },
@@ -49,11 +49,8 @@ export default function Navbar() {
             >
                 {/* Logo */}
                 <Link href="/" className="navbar-logo-link">
-                    <span style={{ lineHeight: 0, borderRadius: '8px', boxShadow: '0 2px 6px rgba(30, 27, 75, 0.25)' }}>
-                        <BrandMark size={34} />
-                    </span>
                     <div className="navbar-logo-text">
-                        <BrandWordmark fontSize={18} />
+                        <BrandLogo height={30} priority />
                         <div className="navbar-tagline-wrapper">
                             <RotatingTagline />
                         </div>
@@ -209,7 +206,7 @@ export default function Navbar() {
                                 </div>
                                 <div>
                                     <div style={{ fontSize: '13px', fontWeight: 600, color: 'var(--text-primary)', lineHeight: 1 }}>{user.name}</div>
-                                    <div style={{ fontSize: '11px', color: 'var(--brand-orange)', lineHeight: 1, marginTop: '2px' }}>{user.xp} XP</div>
+                                    <div style={{ fontSize: '11px', color: 'var(--rewards-text)', lineHeight: 1, marginTop: '2px' }}>{user.xp} XP</div>
                                 </div>
                             </div>
                             <button onClick={() => { handleLogout(); setMenuOpen(false); }} className="btn btn-danger" style={{ padding: '6px 10px', fontSize: '12px' }}>

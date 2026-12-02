@@ -22,7 +22,7 @@ const DIFFICULTIES = ['mixed', 'easy', 'medium', 'hard'] as const;
 
 function getExamIcon(id: string) {
     if (id.includes('upsc')) return <Landmark size={28} color="#2563EB" />;
-    if (id.includes('kpsc') || id.includes('kea') || id.includes('kas')) return <MapPin size={28} color="#EA580C" />;
+    if (id.includes('kpsc') || id.includes('kea') || id.includes('kas')) return <MapPin size={28} color="#2563EB" />;
     return <BookOpen size={28} color="#2563EB" />;
 }
 
@@ -118,10 +118,10 @@ export default function ExamDetailClient({ examId, initialExam }: { examId: stri
                                         style={{
                                             padding: '14px',
                                             borderRadius: '8px',
-                                            border: mode === m ? '1.5px solid #1E1B4B' : '1px solid var(--border)',
+                                            border: mode === m ? '1.5px solid #0F172A' : '1px solid var(--border)',
                                             cursor: 'pointer',
                                             textAlign: 'left',
-                                            background: mode === m ? '#1E1B4B' : 'var(--bg-secondary)',
+                                            background: mode === m ? '#0F172A' : 'var(--bg-secondary)',
                                             color: mode === m ? '#FFFFFF' : 'var(--text-primary)',
                                             boxShadow: mode === m ? '0 1px 3px rgba(30,27,75,0.2)' : 'var(--shadow-sm)',
                                             transition: 'all 0.15s ease',
@@ -154,11 +154,11 @@ export default function ExamDetailClient({ examId, initialExam }: { examId: stri
                                             style={{
                                                 padding: '6px 12px',
                                                 borderRadius: '6px',
-                                                border: subject === s ? '1px solid #1E1B4B' : '1px solid var(--border)',
+                                                border: subject === s ? '1px solid #0F172A' : '1px solid var(--border)',
                                                 cursor: 'pointer',
                                                 fontWeight: 700,
                                                 fontSize: '12px',
-                                                background: subject === s ? '#1E1B4B' : 'var(--bg-secondary)',
+                                                background: subject === s ? '#0F172A' : 'var(--bg-secondary)',
                                                 color: subject === s ? '#FFFFFF' : 'var(--text-secondary)',
                                                 boxShadow: subject === s ? '0 1px 3px rgba(30,27,75,0.2)' : 'var(--shadow-sm)',
                                                 transition: 'all 0.15s ease',
@@ -188,8 +188,8 @@ export default function ExamDetailClient({ examId, initialExam }: { examId: stri
                                             cursor: 'pointer',
                                             fontWeight: 700,
                                             fontSize: '12px',
-                                            border: difficulty === d ? '1px solid #1E1B4B' : '1px solid var(--border)',
-                                            background: difficulty === d ? '#1E1B4B' : 'var(--bg-secondary)',
+                                            border: difficulty === d ? '1px solid #0F172A' : '1px solid var(--border)',
+                                            background: difficulty === d ? '#0F172A' : 'var(--bg-secondary)',
                                             color: difficulty === d ? '#FFFFFF' : 'var(--text-secondary)',
                                             boxShadow: difficulty === d ? '0 1px 3px rgba(30,27,75,0.2)' : 'var(--shadow-sm)',
                                             textTransform: 'capitalize',
@@ -219,8 +219,8 @@ export default function ExamDetailClient({ examId, initialExam }: { examId: stri
                                             cursor: 'pointer',
                                             fontWeight: 700,
                                             fontSize: '12.5px',
-                                            border: count === c && !customCount ? '1px solid #1E1B4B' : '1px solid var(--border)',
-                                            background: count === c && !customCount ? '#1E1B4B' : 'var(--bg-secondary)',
+                                            border: count === c && !customCount ? '1px solid #0F172A' : '1px solid var(--border)',
+                                            background: count === c && !customCount ? '#0F172A' : 'var(--bg-secondary)',
                                             color: count === c && !customCount ? '#FFFFFF' : 'var(--text-secondary)',
                                             boxShadow: count === c && !customCount ? '0 1px 3px rgba(30,27,75,0.2)' : 'var(--shadow-sm)',
                                             transition: 'all 0.15s ease',
@@ -266,8 +266,8 @@ export default function ExamDetailClient({ examId, initialExam }: { examId: stri
                                                 cursor: 'pointer',
                                                 fontWeight: 700,
                                                 fontSize: '12.5px',
-                                                border: testLang === l.code ? '1px solid #1E1B4B' : '1px solid var(--border)',
-                                                background: testLang === l.code ? '#1E1B4B' : 'var(--bg-secondary)',
+                                                border: testLang === l.code ? '1px solid #0F172A' : '1px solid var(--border)',
+                                                background: testLang === l.code ? '#0F172A' : 'var(--bg-secondary)',
                                                 color: testLang === l.code ? '#FFFFFF' : 'var(--text-secondary)',
                                                 boxShadow: testLang === l.code ? '0 1px 3px rgba(30,27,75,0.2)' : 'var(--shadow-sm)',
                                                 transition: 'all 0.15s ease',
@@ -312,9 +312,9 @@ export default function ExamDetailClient({ examId, initialExam }: { examId: stri
                                 padding: '12px',
                                 fontSize: '14px',
                                 fontWeight: 800,
-                                background: '#1E1B4B',
+                                background: '#0F172A',
                                 color: '#FFFFFF',
-                                border: '1px solid #312E81',
+                                border: '1px solid #1E293B',
                                 borderRadius: '8px',
                                 display: 'inline-flex',
                                 alignItems: 'center',

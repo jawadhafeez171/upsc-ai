@@ -1,15 +1,16 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..900;1,9..40,300..900&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 /* ═══════════════════════════════════════════════
-   MOCKIQ TECHNICAL CBT PALETTE (DEFAULT)
+   EXAMNATION PALETTE (DEFAULT)
+   Primary #2563EB · Navy #0F172A · Success #10B981 · Rewards #F59E0B · Canvas #F8FAFC
 ═══════════════════════════════════════════════ */
 :root {
-  /* Modern Technical Precision Canvas (Midnight Indigo & Saffron Spark) */
-  --bg-primary: #FAFAFA;
+  /* Canvas */
+  --bg-primary: #F8FAFC;
   --bg-secondary: #FFFFFF;
   --bg-tertiary: #F1F5F9;
   --bg-card: #FFFFFF;
@@ -27,20 +28,24 @@
   --border-subtle: #F1F5F9;
   --border-active: #2563EB;
 
-  /* Brand Colors: Midnight Indigo & Saffron Spark */
-  --brand-indigo: #1E1B4B;       /* Sovereign Midnight Indigo */
-  --brand-indigo-dim: #0F172A;
-  --brand-blue: #2563EB;         /* Lapis Blue / Active */
+  /* Brand: Primary blue, Navy, Rewards amber */
+  --brand-indigo: #0F172A;       /* Navy (legacy name) */
+  --brand-indigo-dim: #020617;
+  --brand-blue: #2563EB;         /* Primary */
   --brand-blue-dim: #1D4ED8;
   --brand-blue-tint: #EFF6FF;
-  --brand-saffron: #EA580C;      /* Saffron Spark / Courage */
-  --brand-saffron-light: #F97316;
-  --brand-saffron-tint: #FFF7ED;
-  --brand-saffron-glow: rgba(234, 88, 12, 0.2);
-  --brand-orange: #EA580C;       /* Main Brand Accent Token */
-  --brand-orange-dim: #C2410C;
-  --brand-orange-glow: rgba(234, 88, 12, 0.2);
-  --brand-orange-text: #C2410C;   /* saffron for text: 5.2:1 on white */
+  --brand-saffron: #F59E0B;      /* Rewards (legacy name) */
+  --brand-saffron-light: #FBBF24;
+  --brand-saffron-tint: #FFFBEB;
+  --brand-saffron-glow: rgba(245, 158, 11, 0.2);
+  /* Main brand accent. Legacy "orange" name kept; it now carries Primary blue. */
+  --brand-orange: #2563EB;
+  --brand-orange-dim: #1D4ED8;
+  --brand-orange-glow: rgba(37, 99, 235, 0.2);
+  --brand-orange-text: #1D4ED8;   /* primary for text: 6.7:1 on white */
+  --rewards: #F59E0B;             /* XP, streaks, badges */
+  --rewards-text: #B45309;        /* amber for text: 5:1 on white */
+  --rewards-tint: #FFFBEB;
   --link-text: #2563EB;
   --teal-text: #0F766E;
   --success-text: #047857;
@@ -48,13 +53,13 @@
   --warning-text: #B45309;
   --brand-teal: #0D9488;
   --brand-teal-dim: #0F766E;
-  --brand-navy: #1E1B4B;
+  --brand-navy: #0F172A;
   --brand-gold: #F59E0B;
 
   /* Semantic Status */
   --accent-emerald: #10B981; /* Answered / Success */
   --accent-rose: #EF4444;    /* Unanswered / Error */
-  --accent-amber: #EA580C;   /* Accent Saffron Warning / Highlight */
+  --accent-amber: #F59E0B;   /* Rewards / Highlight */
   --accent-purple: #7C3AED;  /* Review / Bookmark */
 
   /* Soft Background Tints for Chips */
@@ -62,7 +67,7 @@
   --accent-sage: #F0FDF4;
   --accent-lavender: #FAF5FF;
   --accent-sky: #EFF6FF;
-  --accent-saffron: #FFF7ED;
+  --accent-saffron: #FFFBEB;
 
   /* Modern Radius Scale */
   --radius-sm: 6px;
@@ -74,7 +79,7 @@
   --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   --shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.06), 0 1px 2px -1px rgba(0, 0, 0, 0.04);
   --shadow-card-hover: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
-  --shadow-glow-saffron: 0 4px 16px 0 rgba(234, 88, 12, 0.25);
+  --shadow-glow-saffron: 0 4px 16px 0 rgba(245, 158, 11, 0.25);
   --shadow-glow-blue: 0 4px 16px 0 rgba(37, 99, 235, 0.25);
 }
 
@@ -82,7 +87,7 @@
    EXPLICIT LIGHT MODE
 ═══════════════════════════════════════════════ */
 [data-theme="light"] {
-  --bg-primary: #FAFAFA;
+  --bg-primary: #F8FAFC;
   --bg-secondary: #FFFFFF;
   --bg-tertiary: #F1F5F9;
   --bg-card: #FFFFFF;
@@ -104,29 +109,31 @@
 }
 
 /* ═══════════════════════════════════════════════
-   DARK MODE (MIDNIGHT INDIGO SPACE)
+   DARK MODE (NAVY)
 ═══════════════════════════════════════════════ */
 [data-theme="dark"] {
-  --bg-primary: #0B0D17;
-  --bg-secondary: #151829;
-  --bg-tertiary: #1E2238;
-  --bg-card: #151829;
-  --bg-card-solid: #151829;
-  --bg-card-hover: #1E2238;
-  --nav-bg: rgba(21, 24, 41, 0.88);
+  --bg-primary: #0B1120;
+  --bg-secondary: #0F172A;
+  --bg-tertiary: #1E293B;
+  --bg-card: #0F172A;
+  --bg-card-solid: #0F172A;
+  --bg-card-hover: #1E293B;
+  --nav-bg: rgba(15, 23, 42, 0.88);
 
   --text-primary: #F8FAFC;
   --text-secondary: #A3B0C2;
   --text-muted: #8A94A8;
-  --brand-orange-text: #FB923C;
+  --brand-orange: #3B82F6;
+  --brand-orange-text: #60A5FA;
+  --rewards-text: #FBBF24;
   --link-text: #60A5FA;
   --teal-text: #2DD4BF;
   --success-text: #34D399;
   --danger-text: #FB7185;
   --warning-text: #FBBF24;
 
-  --border: #262B47;
-  --border-subtle: #1B1F33;
+  --border: #1E293B;
+  --border-subtle: #172033;
   --border-active: #3B82F6;
 
   --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
@@ -153,7 +160,7 @@ html {
 }
 
 body {
-  font-family: var(--font-sans), 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-sans), 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   background: var(--bg-primary);
   color: var(--text-primary);
   min-height: 100vh;
@@ -398,14 +405,14 @@ p {
 }
 
 .btn-accent {
-  background: #EA580C;
+  background: #2563EB;
   color: #FFFFFF;
-  border-color: #EA580C;
+  border-color: #2563EB;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
 }
 .btn-accent:hover {
-  background: #C2410C;
-  border-color: #9A3412;
+  background: #1D4ED8;
+  border-color: #1E40AF;
 }
 
 .btn-ghost {
@@ -501,21 +508,21 @@ p {
   border-color: #BFDBFE;
 }
 .chip-amber {
-  background: #FFF7ED;
-  color: #C2410C;
-  border-color: #FFEDD5;
+  background: #FFFBEB;
+  color: #B45309;
+  border-color: #FDE68A;
 }
 .chip-saffron {
-  background: #FFF7ED;
-  color: #C2410C;
-  border-color: #FFEDD5;
+  background: #FFFBEB;
+  color: #B45309;
+  border-color: #FDE68A;
 }
 [data-theme="light"] .chip-peach { color: #991B1B; }
 [data-theme="light"] .chip-sage { color: #166534; }
 [data-theme="light"] .chip-lavender { color: #7E22CE; }
 [data-theme="light"] .chip-sky { color: #1D4ED8; }
-[data-theme="light"] .chip-amber { color: #C2410C; }
-[data-theme="light"] .chip-saffron { color: #C2410C; }
+[data-theme="light"] .chip-amber { color: #B45309; }
+[data-theme="light"] .chip-saffron { color: #B45309; }
 
 /* ═══════════════════════════════════════════════
    DIFFICULTY BADGES
@@ -528,9 +535,9 @@ p {
   border-radius: var(--radius-sm);
 }
 .badge-medium {
-  background: #FFF7ED;
-  color: #C2410C;
-  border: 1px solid #FFEDD5;
+  background: #FFFBEB;
+  color: #B45309;
+  border: 1px solid #FDE68A;
   font-weight: 700;
   border-radius: var(--radius-sm);
 }
@@ -775,6 +782,11 @@ body:has(.cbt-terminal-wrapper) footer {
 .navbar-tagline-wrapper {
   display: block;
 }
+
+/* Brand logo: light/dark variants */
+.brand-logo .brand-logo-dark { display: none; }
+[data-theme="dark"] .brand-logo .brand-logo-light { display: none; }
+[data-theme="dark"] .brand-logo .brand-logo-dark { display: block; }
 
 .navbar-actions {
   display: flex;

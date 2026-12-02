@@ -22,7 +22,7 @@
   --es-marked: #6D28D9;
   --es-notvisited-bg: #F1F5F9;
   --es-notvisited-text: #334155;
-  --es-indigo: #1E1B4B;
+  --es-indigo: #0F172A;
   --es-ease: cubic-bezier(0.16, 1, 0.3, 1);
   min-height: 100vh;
   background: var(--es-bg);
@@ -65,7 +65,7 @@
   height: 30px;
   border-radius: 7px;
   background: var(--es-indigo);
-  border: 1px solid #312E81;
+  border: 1px solid #1E293B;
   color: #FFFFFF;
 }
 .es-title { min-width: 0; padding-left: 16px; border-left: 1px solid var(--es-line); }

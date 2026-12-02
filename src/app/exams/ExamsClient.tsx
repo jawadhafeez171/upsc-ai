@@ -188,9 +188,9 @@ export default function ExamsClient({ initialExams }: { initialExams: Exam[] }) 
                         style={{
                             display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '6px',
                             padding: '9px 12px', minHeight: '40px', borderRadius: '8px',
-                            background: '#1E1B4B', color: '#FFFFFF',
+                            background: '#0F172A', color: '#FFFFFF',
                             fontSize: '13px', fontWeight: 700, textDecoration: 'none',
-                            border: '1px solid #312E81',
+                            border: '1px solid #1E293B',
                             boxShadow: '0 1px 3px rgba(30, 27, 75, 0.25)',
                             transition: 'all 0.15s'
                         }}
@@ -236,9 +236,9 @@ export default function ExamsClient({ initialExams }: { initialExams: Exam[] }) 
                                     style={{
                                         padding: '7px 14px', borderRadius: '8px', cursor: 'pointer',
                                         fontWeight: 700, fontSize: '12.5px', fontFamily: 'inherit',
-                                        background: isActive ? '#1E1B4B' : 'var(--bg-secondary)',
+                                        background: isActive ? '#0F172A' : 'var(--bg-secondary)',
                                         color: isActive ? '#FFFFFF' : 'var(--text-secondary)',
-                                        border: isActive ? '1px solid #312E81' : '1px solid var(--border)',
+                                        border: isActive ? '1px solid #1E293B' : '1px solid var(--border)',
                                         boxShadow: isActive ? '0 1px 3px rgba(30, 27, 75, 0.25)' : 'var(--shadow-sm)',
                                         transition: 'all 0.15s ease',
                                         display: 'inline-flex',
@@ -325,10 +325,10 @@ export default function ExamsClient({ initialExams }: { initialExams: Exam[] }) 
                                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '18px' }}>
                                     <div style={{ 
                                         width: '34px', height: '34px', borderRadius: '8px', 
-                                        background: 'rgba(234, 88, 12, 0.08)', border: '1px solid rgba(234, 88, 12, 0.2)',
+                                        background: 'rgba(37, 99, 235, 0.08)', border: '1px solid rgba(37, 99, 235, 0.2)',
                                         display: 'flex', alignItems: 'center', justifyContent: 'center' 
                                     }}>
-                                        <MapPin size={17} color="var(--brand-orange, #EA580C)" />
+                                        <MapPin size={17} color="var(--brand-orange, #2563EB)" />
                                     </div>
                                     <div>
                                         <h2 style={{ fontSize: '19px', fontWeight: 800, color: 'var(--text-primary)', margin: 0 }}>
