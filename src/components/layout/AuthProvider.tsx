@@ -5,7 +5,9 @@ import { useAppStore } from '@/lib/store';
 import { User } from '@/types';
 import { profileService } from '@/lib/profileService';
 
-function supabaseUserToAppUser(sbUser: NonNullable<Awaited<ReturnType<typeof supabase.auth.getUser>>['data']['user']>): User {
+type SupabaseUser = NonNullable<Awaited<ReturnType<typeof supabase.auth.getUser>>['data']['user']>;
+
+function supabaseUserToAppUser(sbUser: SupabaseUser): User {
     return {
         id: sbUser.id,
         name: sbUser.user_metadata?.name ?? sbUser.email?.split('@')[0] ?? 'Aspirant',
@@ -20,10 +22,10 @@ function supabaseUserToAppUser(sbUser: NonNullable<Awaited<ReturnType<typeof sup
 }
 
 export default function AuthProvider({ children }: { children: React.ReactNode }) {
-    const { setUser, user } = useAppStore();
+    const { setUser } = useAppStore();
 
     useEffect(() => {
-        const syncUserWithProfile = async (sessionUser: any) => {
+        const syncUserWithProfile = async (sessionUser: SupabaseUser) => {
             const stored = useAppStore.getState().user;
             const userName = sessionUser.user_metadata?.name ?? sessionUser.email?.split('@')[0] ?? 'Aspirant';
             const profile = await profileService.fetchProfile(sessionUser.id, userName);
