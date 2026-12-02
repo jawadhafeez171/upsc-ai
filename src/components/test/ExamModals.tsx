@@ -98,7 +98,7 @@ export function InstructionsModal({
                             <span><strong>Purple:</strong> Marked for review</span>
                         </div>
                         <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                            <div style={{ width: '16px', height: '16px', borderRadius: '3px', background: '#E2E8F0', border: '1px solid #CBD5E1' }} />
+                            <div style={{ width: '16px', height: '16px', borderRadius: '3px', background: '#E6DCCA', border: '1px solid #CBD5E1' }} />
                             <span><strong>Grey:</strong> Not yet visited</span>
                         </div>
                     </div>
@@ -108,13 +108,13 @@ export function InstructionsModal({
                     </h4>
                     <div style={{ background: '#F8FAF6', border: '1px solid #D1D5DB', borderRadius: '6px', padding: '10px 14px' }}>
                         <div style={{ display: 'grid', gridTemplateColumns: '120px 1fr', gap: '6px', fontSize: '12px' }}>
-                            <div><kbd style={{ background: '#E2E8F0', padding: '2px 6px', borderRadius: '3px' }}>A</kbd>, <kbd style={{ background: '#E2E8F0', padding: '2px 6px', borderRadius: '3px' }}>B</kbd>, <kbd style={{ background: '#E2E8F0', padding: '2px 6px', borderRadius: '3px' }}>C</kbd>, <kbd style={{ background: '#E2E8F0', padding: '2px 6px', borderRadius: '3px' }}>D</kbd></div>
+                            <div><kbd style={{ background: '#E6DCCA', padding: '2px 6px', borderRadius: '3px' }}>A</kbd>, <kbd style={{ background: '#E6DCCA', padding: '2px 6px', borderRadius: '3px' }}>B</kbd>, <kbd style={{ background: '#E6DCCA', padding: '2px 6px', borderRadius: '3px' }}>C</kbd>, <kbd style={{ background: '#E6DCCA', padding: '2px 6px', borderRadius: '3px' }}>D</kbd></div>
                             <div>Select respective option</div>
-                            <div><kbd style={{ background: '#E2E8F0', padding: '2px 6px', borderRadius: '3px' }}>Enter</kbd> or <kbd style={{ background: '#E2E8F0', padding: '2px 6px', borderRadius: '3px' }}>N</kbd></div>
+                            <div><kbd style={{ background: '#E6DCCA', padding: '2px 6px', borderRadius: '3px' }}>Enter</kbd> or <kbd style={{ background: '#E6DCCA', padding: '2px 6px', borderRadius: '3px' }}>N</kbd></div>
                             <div>Save & Next question</div>
-                            <div><kbd style={{ background: '#E2E8F0', padding: '2px 6px', borderRadius: '3px' }}>P</kbd></div>
+                            <div><kbd style={{ background: '#E6DCCA', padding: '2px 6px', borderRadius: '3px' }}>P</kbd></div>
                             <div>Previous question</div>
-                            <div><kbd style={{ background: '#E2E8F0', padding: '2px 6px', borderRadius: '3px' }}>R</kbd></div>
+                            <div><kbd style={{ background: '#E6DCCA', padding: '2px 6px', borderRadius: '3px' }}>R</kbd></div>
                             <div>Toggle Mark for Review</div>
                         </div>
                     </div>
