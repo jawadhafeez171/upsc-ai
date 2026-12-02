@@ -75,7 +75,7 @@ export function ExamTopBar({ examTitle, paperTitle, timeLeft, lang, langs, onLan
         <header className="es-header">
             <button type="button" className="es-logo" onClick={onLeave} aria-label="ExamNation — leave this test">
                 <span className="es-logo-mark" style={{ background: "none", border: "none" }}><BrandMark size={30} /></span>
-                <span className="es-logo-text">ExamNation</span>
+                <span className="es-logo-text">ExamNation<span className="brand-wordmark-tld">.in</span></span>
             </button>
             <div className="es-title">
                 <strong>{examTitle}</strong>

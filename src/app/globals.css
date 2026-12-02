@@ -946,6 +946,8 @@ body:has(.cbt-terminal-wrapper) footer {
 .brand-wordmark-exam { color: var(--text-primary); }
 .brand-wordmark-nation { color: var(--brand-blue); }
 [data-theme="dark"] .brand-wordmark-nation { color: #60A5FA; }
+/* ".in" at half the wordmark's height, sitting on the same baseline. */
+.brand-wordmark-tld { font-size: 0.5em; letter-spacing: 0; margin-left: 0.08em; color: var(--text-primary); }
 
 /* ═══════════════════════════════════════════════
    HERO SECTION (TECHNICAL RETRO-MODERN IN LIGHT, TERMINAL IN DARK)

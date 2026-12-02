@@ -22,12 +22,13 @@ export default function BrandMark({ size = 34, priority = false }: { size?: numb
     );
 }
 
-/** "ExamNation" wordmark: Exam in the text colour, Nation in primary blue. */
+/** "ExamNation.in" wordmark: Exam in the text colour, Nation in primary blue, ".in" at half height. */
 export function BrandWordmark({ fontSize = 20 }: { fontSize?: number }) {
     return (
         <span className="brand-wordmark" style={{ fontSize }}>
             <span className="brand-wordmark-exam">Exam</span>
             <span className="brand-wordmark-nation">Nation</span>
+            <span className="brand-wordmark-tld">.in</span>
         </span>
     );
 }
