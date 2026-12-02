@@ -72,6 +72,12 @@ export const translations: Translations = {
     readyStart: { en: 'Ready to start your journey?', hi: 'अपनी यात्रा शुरू करने के लिए तैयार हैं?', kn: 'ನಿಮ್ಮ ಪ್ರಯಾಣವನ್ನು ಪ್ರಾರಂಭಿಸಲು ಸಿದ್ಧರಿದ್ದೀರಾ?' },
     readyDesc: { en: 'Join thousands of aspirants preparing smarter with MockIQ.', hi: 'MockIQ के साथ अधिक स्मार्ट तैयारी करने वाले हजारों उम्मीदवारों में शामिल हों।', kn: 'MockIQ ನೊಂದಿಗೆ ಚುರುಕಾಗಿ ತಯಾರಿ ನಡೆಸುತ್ತಿರುವ ಸಾವಿರಾರು ಆಕಾಂಕ್ಷಿಗಳನ್ನು ಸೇರಿ.' },
     createFreeAccount: { en: 'Create Account', hi: 'खाता बनाएँ', kn: 'ಖಾತೆಯನ್ನು ರಚಿಸಿ' },
+
+    // Phone menu
+    practiceUpsc: { en: 'Practise UPSC CSE', hi: 'UPSC CSE अभ्यास', kn: 'UPSC CSE ಅಭ್ಯಾಸ' },
+    solveByYear: { en: 'Solve papers by year', hi: 'वर्षवार प्रश्नपत्र हल करें', kn: 'ವರ್ಷವಾರು ಪ್ರಶ್ನೆಪತ್ರಿಕೆ ಬಿಡಿಸಿ' },
+    solveBySubject: { en: 'Solve by subject', hi: 'विषयवार प्रश्न हल करें', kn: 'ವಿಷಯವಾರು ಪ್ರಶ್ನೆ ಬಿಡಿಸಿ' },
+    loginToSave: { en: 'Log in to save your progress', hi: 'अपनी प्रगति सहेजने के लिए लॉगिन करें', kn: 'ನಿಮ್ಮ ಪ್ರಗತಿ ಉಳಿಸಲು ಲಾಗಿನ್ ಆಗಿ' },
 };
 
 export function t(key: string, lang: Language): string {

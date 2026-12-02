@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { useAppStore } from '@/lib/store';
-import { BookOpen, Newspaper, Trophy, LogIn, LogOut, Menu, X, Sun, Moon, Flame, Home } from 'lucide-react';
+import { BookOpen, Newspaper, Trophy, LogIn, LogOut, Menu, X, Sun, Moon, Flame, Home, CalendarDays, Layers } from 'lucide-react';
 import { Language } from '@/types';
 import { t } from '@/lib/i18n';
 import { useTheme } from '@/components/layout/ThemeProvider';
@@ -14,6 +14,12 @@ const NAV_LINKS = [
     { href: '/exams', labelKey: 'exams', icon: BookOpen },
     { href: '/current-affairs', labelKey: 'currentAffairs', icon: Newspaper },
     { href: '/leaderboard', labelKey: 'leaderboard', icon: Trophy },
+];
+
+// Phone menu shortcuts into UPSC CSE practice (the same exam the homepage CTA opens).
+const PRACTICE_LINKS = [
+    { href: '/exams/upsc-cse?mode=yearwise', labelKey: 'solveByYear', icon: CalendarDays },
+    { href: '/exams/upsc-cse?mode=subject', labelKey: 'solveBySubject', icon: Layers },
 ];
 
 const LANGS: { code: Language; label: string; name: string }[] = [
@@ -150,6 +156,27 @@ export default function Navbar() {
                             );
                         })}
                     </nav>
+
+                    <div className="site-mobile-section">
+                        <span className="site-mobile-label">{t('practiceUpsc', lang)}</span>
+                        {PRACTICE_LINKS.map((link) => {
+                            const Icon = link.icon;
+                            return (
+                                <Link key={link.href} href={link.href} onClick={closeMenu} className="site-mobile-link">
+                                    <Icon size={17} aria-hidden="true" /> {t(link.labelKey, lang)}
+                                </Link>
+                            );
+                        })}
+                    </div>
+
+                    {!user && (
+                        <div className="site-mobile-row">
+                            <span className="site-mobile-hint">{t('loginToSave', lang)}</span>
+                            <Link href="/login" onClick={closeMenu} className="btn btn-primary site-login">
+                                <LogIn size={14} aria-hidden="true" /> {t('login', lang)}
+                            </Link>
+                        </div>
+                    )}
 
                     <div className="site-mobile-row">
                         <span className="site-mobile-label">Language / भाषा / ಭಾಷೆ</span>

@@ -105,6 +105,15 @@ export default function ExamDetailPage({ params }: { params: Promise<{ examId: s
     const defaultMode: TestMode = examId === 'kea' || examId.startsWith('kea-') ? 'yearwise' : 'full';
     const [mode, setMode] = useState<TestMode>(presetMode === 'subject' || presetMode === 'yearwise' || presetMode === 'full' ? presetMode : defaultMode);
     const [subject, setSubject] = useState(presetMode === 'subject' ? (searchParams.get('subject') ?? '') : '');
+    // A ?mode= link followed while already on this page (e.g. from the phone menu) switches mode too.
+    const [seenPresetMode, setSeenPresetMode] = useState(presetMode);
+    if (presetMode !== seenPresetMode) {
+        setSeenPresetMode(presetMode);
+        if (presetMode === 'subject' || presetMode === 'yearwise' || presetMode === 'full') {
+            setMode(presetMode);
+            setActiveTab('practice');
+        }
+    }
     const [difficulty, setDifficulty] = useState<'mixed' | 'easy' | 'medium' | 'hard'>('mixed');
     const [year, setYear] = useState<number | 'all'>('all');
     // Presets from links such as /exams/upsc-cse?paper=1&count=100 (homepage CTAs)
