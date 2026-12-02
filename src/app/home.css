@@ -32,33 +32,53 @@
   overflow: hidden;
   background: var(--bg-secondary);
   border-bottom: 1px solid var(--border);
-  padding: 72px 0 88px;
+  padding: 72px 0 40px;
 }
-/* Centred copy; the photo rises faintly from the bottom edge behind it. */
+/* Centred copy over a faint photo. On desktop the photo is enlarged and nudged right so the
+   dome and flag sit clear of the headline; it is strongest at the top (the flag), faintest
+   behind the paragraph and buttons. */
 .hp-hero-copy { max-width: 820px; margin: 0 auto; text-align: center; }
 .hp-hero-copy .hp-lead, .hp-hero-copy .hp-reassure { margin-left: auto; margin-right: auto; }
 .hp-hero-copy .hp-actions { justify-content: center; }
-.hp-hero-media { position: absolute; inset: 0; z-index: -1; }
+.hp-hero-media { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
 .hp-hero-media img {
-  display: block;
-  width: 100%;
+  --hero-mask: linear-gradient(180deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.22) 45%, rgba(0, 0, 0, 0.4) 100%);
+  --hero-edge: linear-gradient(90deg, transparent 0%, #000 22%);
+  position: absolute;
+  top: 0;
+  /* Capped so wide screens keep the whole dome; pushed further off the right edge as the
+     screen narrows, which keeps the flag (77% across the photo) past the end of the headline. */
+  right: min(0px, calc(11.6% - 273px));
+  width: min(120%, 1300px);
+  max-width: none;
   height: 100%;
   object-fit: cover;
-  object-position: center 35%;
-  opacity: 0.35;
-  -webkit-mask-image: linear-gradient(180deg, transparent 15%, #000 85%);
-  mask-image: linear-gradient(180deg, transparent 15%, #000 85%);
+  object-position: center top;
+  -webkit-mask-image: var(--hero-mask), var(--hero-edge);
+  -webkit-mask-composite: source-in;
+  mask-image: var(--hero-mask), var(--hero-edge);
+  mask-composite: intersect;
+}
+[data-theme="dark"] .hp-hero-media img {
+  --hero-mask: linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.16) 45%, rgba(0, 0, 0, 0.3) 100%);
 }
 /* The reassurance rule reads as part of the copy column, not a full-width divider. */
 .hp-hero-copy .hp-reassure { max-width: 34em; }
 
 @media (max-width: 900px) {
   .hp-hero-copy { max-width: 640px; }
-  /* Text covers more of the photo on narrow screens, so it sits further back. */
-  .hp-hero-media img { object-position: 72% 35%; opacity: 0.24; }
+  /* Phones: the flag would land behind the headline, so the photo only rises from the bottom. */
+  .hp-hero-media img,
+  [data-theme="dark"] .hp-hero-media img {
+    --hero-mask: linear-gradient(180deg, transparent 15%, #000 85%);
+    --hero-edge: linear-gradient(#000, #000);
+    position: static;
+    width: 100%;
+    object-position: 72% 35%;
+    opacity: 0.24;
+  }
+  [data-theme="dark"] .hp-hero-media img { opacity: 0.2; }
 }
-[data-theme="dark"] .hp-hero-media img { opacity: 0.28; }
-@media (max-width: 900px) { [data-theme="dark"] .hp-hero-media img { opacity: 0.2; } }
 .hp-title {
   font-size: clamp(34px, 4vw, 52px);
   line-height: 1.06;
@@ -69,6 +89,17 @@
   text-wrap: balance;
 }
 .hp-title em { font-style: normal; color: var(--brand-orange-text); }
+/* The headline again in Hindi and Kannada, one line each. */
+.hp-langs {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: -6px 0 20px;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
 .hp-lead {
   font-size: 18px;
   line-height: 1.6;
@@ -118,12 +149,6 @@
   color: var(--text-primary);
 }
 .hp-btn-secondary:hover { border-color: var(--text-muted); }
-.hp-cta-meta {
-  margin: 12px 0 0;
-  font-size: 14px;
-  color: var(--text-secondary);
-  font-variant-numeric: tabular-nums;
-}
 .hp-reassure {
   margin: 20px 0 0;
   padding-top: 20px;
@@ -251,7 +276,7 @@
 }
 @media (max-width: 640px) {
   .hp-wrap { padding: 0 16px; }
-  .hp-hero { padding: 32px 0 56px; }
+  .hp-hero { padding: 32px 0 32px; }
   .hp-lead { font-size: 16px; margin-bottom: 24px; }
   .hp-actions .hp-btn { flex: 1 1 100%; }
   .hp-section { padding-top: 56px; }

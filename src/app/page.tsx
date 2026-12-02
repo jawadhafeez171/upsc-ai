@@ -75,6 +75,10 @@ export default function HomePage() {
         <div className="hp-wrap">
           <div className="hp-hero-copy">
             <h1 className="hp-title">Previous‑year papers, practised under <em>exam conditions</em>.</h1>
+            <p className="hp-langs">
+              <span lang="hi">पिछले वर्षों के प्रश्नपत्र, असली परीक्षा जैसे माहौल में।</span>
+              <span lang="kn">ಹಿಂದಿನ ವರ್ಷಗಳ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು, ನಿಜವಾದ ಪರೀಕ್ಷೆಯ ವಾತಾವರಣದಲ್ಲಿ.</span>
+            </p>
             <p className="hp-lead">
               {loaded ? <strong>{total.toLocaleString('en-IN')}</strong> : <span className="hp-skel" aria-label="Loading question count" />}{' '}
               previous-year questions from UPSC, KPSC, KEA and KSP — timed, negatively marked and explained, in English, Hindi and Kannada.
@@ -83,9 +87,6 @@ export default function HomePage() {
               {primaryCta}
               {secondaryCta}
             </div>
-            <p className="hp-cta-meta">
-              100 questions · 120 minutes · +{formatMarks(gs.positive)} for a right answer, −{formatMarks(gs.negative)} for a wrong one
-            </p>
             <p className="hp-reassure">Free to use. You sign in when you start a test, so your results and progress are saved.</p>
           </div>
         </div>
