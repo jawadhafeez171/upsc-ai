@@ -115,7 +115,7 @@ export default function RootLayout({
         <ThemeProvider>
           <AuthProvider>
             <Navbar />
-            <main style={{ minHeight: '100vh', paddingTop: '64px' }}>
+            <main style={{ minHeight: '100vh', paddingTop: 'var(--header-h)' }}>
               {children}
             </main>
             <footer style={{

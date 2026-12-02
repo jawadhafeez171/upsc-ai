@@ -3,219 +3,175 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { useAppStore } from '@/lib/store';
-import { BookOpen, Newspaper, Trophy, LogIn, LogOut, Menu, X, Sun, Moon, Flame } from 'lucide-react';
+import { BookOpen, Newspaper, Trophy, LogIn, LogOut, Menu, X, Sun, Moon, Flame, Home } from 'lucide-react';
 import { Language } from '@/types';
 import { t } from '@/lib/i18n';
 import { useTheme } from '@/components/layout/ThemeProvider';
-import RotatingTagline from './RotatingTagline';
 import { BrandLogo } from './BrandMark';
 
 const NAV_LINKS = [
-    { href: '/', labelKey: 'home', icon: BookOpen },
+    { href: '/', labelKey: 'home', icon: Home },
     { href: '/exams', labelKey: 'exams', icon: BookOpen },
     { href: '/current-affairs', labelKey: 'currentAffairs', icon: Newspaper },
     { href: '/leaderboard', labelKey: 'leaderboard', icon: Trophy },
 ];
 
-const LANGS: { code: Language; label: string }[] = [
-    { code: 'en', label: 'EN' },
-    { code: 'hi', label: 'हि' },
-    { code: 'kn', label: 'ಕ' },
+const LANGS: { code: Language; label: string; name: string }[] = [
+    { code: 'en', label: 'EN', name: 'English' },
+    { code: 'hi', label: 'हि', name: 'हिन्दी' },
+    { code: 'kn', label: 'ಕ', name: 'ಕನ್ನಡ' },
 ];
 
 export default function Navbar() {
     const pathname = usePathname();
     const router = useRouter();
     const { user, logout, language, setLanguage } = useAppStore();
+    const { theme, toggleTheme } = useTheme();
     const [menuOpen, setMenuOpen] = useState(false);
+    const lang = language as Language;
+
     // Screen readers pronounce the page in the language it's shown in (Kannada / Hindi / English).
     useEffect(() => { document.documentElement.lang = language || 'en'; }, [language]);
-    const { theme, toggleTheme } = useTheme();
+
+    // Escape closes the phone menu.
+    useEffect(() => {
+        if (!menuOpen) return;
+        const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setMenuOpen(false); };
+        window.addEventListener('keydown', onKey);
+        return () => window.removeEventListener('keydown', onKey);
+    }, [menuOpen]);
 
     // Hide general navbar on CBT testing screens
     if (pathname?.startsWith('/test/')) return null;
 
-    const handleLogout = () => { logout(); router.push('/'); };
+    const isActive = (href: string) => pathname === href || (href !== '/' && !!pathname?.startsWith(href));
+    const handleLogout = () => { setMenuOpen(false); logout(); router.push('/'); };
+    const closeMenu = () => setMenuOpen(false);
+
+    const langSwitch = (onPick?: () => void) => (
+        <div className="site-lang" role="group" aria-label="Language">
+            {LANGS.map((l) => (
+                <button
+                    key={l.code}
+                    type="button"
+                    lang={l.code}
+                    title={l.name}
+                    aria-pressed={language === l.code}
+                    onClick={() => { setLanguage(l.code); onPick?.(); }}
+                >
+                    {l.label}
+                </button>
+            ))}
+        </div>
+    );
 
     return (
-        <>
-            <nav 
-                className="navbar-pill"
-                style={{
-                    background: 'var(--bg-secondary)',
-                    border: '1px solid var(--border)',
-                    boxShadow: 'var(--shadow-card)',
-                }}
-            >
-                {/* Logo */}
-                <Link href="/" className="navbar-logo-link">
-                    <div className="navbar-logo-text">
-                        <BrandLogo size={30} priority />
-                        <div className="navbar-tagline-wrapper">
-                            <RotatingTagline />
-                        </div>
-                    </div>
+        <header className="site-header">
+            <div className="site-header-inner">
+                <Link href="/" className="site-logo" aria-label="ExamNation home" onClick={closeMenu}>
+                    <BrandLogo size={30} priority />
                 </Link>
 
-                {/* Desktop nav links */}
-                <div style={{ display: 'flex', alignItems: 'center', gap: '4px', background: 'var(--bg-tertiary)', padding: '3px', borderRadius: '8px', border: '1px solid var(--border)' }} className="hidden-mobile">
-                    {NAV_LINKS.map((link) => {
-                        const active = pathname === link.href || (link.href !== '/' && pathname?.startsWith(link.href));
-                        return (
-                            <Link key={link.href} href={link.href} style={{
-                                padding: '5px 12px', borderRadius: '6px', textDecoration: 'none',
-                                fontSize: '12.5px', fontWeight: active ? 700 : 500,
-                                color: active ? '#FFFFFF' : 'var(--text-secondary)',
-                                background: active ? '#2563EB' : 'transparent',
-                                border: 'none',
-                                transition: 'all 0.15s ease',
-                                boxShadow: active ? '0 1px 2px rgba(37,99,235,0.2)' : 'none',
-                            }}>
-                                {t(link.labelKey, language as Language)}
-                            </Link>
-                        );
-                    })}
-                </div>
+                <nav className="site-nav" aria-label="Main">
+                    {NAV_LINKS.map((link) => (
+                        <Link
+                            key={link.href}
+                            href={link.href}
+                            className="site-nav-link"
+                            aria-current={isActive(link.href) ? 'page' : undefined}
+                        >
+                            {t(link.labelKey, lang)}
+                        </Link>
+                    ))}
+                </nav>
 
-                {/* Right controls */}
-                <div className="navbar-actions">
-                    {/* Language switcher (desktop) */}
-                    <div className="hidden-mobile" style={{ display: 'flex', gap: '2px', background: 'var(--bg-card)', borderRadius: '10px', padding: '3px', border: '1px solid var(--border)' }}>
-                        {LANGS.map((l) => (
-                            <button key={l.code} onClick={() => setLanguage(l.code)} style={{
-                                padding: '4px 10px', borderRadius: '7px', border: 'none', cursor: 'pointer',
-                                fontSize: '12px', fontWeight: 700,
-                                background: language === l.code ? 'var(--brand-orange-dim)' : 'transparent',
-                                color: language === l.code ? 'white' : 'var(--text-secondary)',
-                                transition: 'all 0.15s ease',
-                            }}>{l.label}</button>
-                        ))}
-                    </div>
+                <div className="site-actions">
+                    <div className="site-lang-desktop">{langSwitch()}</div>
 
-                    {/* Theme toggle */}
                     <button
+                        type="button"
                         onClick={toggleTheme}
-                        title={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
-                        className="navbar-theme-btn"
-                        style={{
-                            color: theme === 'dark' ? '#F59E0B' : 'var(--text-secondary)',
-                        }}
+                        className="site-icon-btn"
+                        aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+                        title={theme === 'dark' ? 'Light mode' : 'Dark mode'}
                     >
-                        {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
+                        {theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
                     </button>
 
                     {user ? (
                         <>
-                            <Link href="/dashboard" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                            <Link href="/dashboard" className="site-user" title="Your dashboard">
                                 {user.streak > 0 && (
-                                    <div style={{
-                                        display: 'flex', alignItems: 'center', gap: '4px',
-                                        background: 'var(--bg-tertiary)', border: '1px solid var(--border)',
-                                        borderRadius: '20px', padding: '3px 8px', fontSize: '11.5px', fontWeight: 700,
-                                        color: 'var(--brand-orange-text)',
-                                    }} className="hidden-mobile" title={`${user.streak}-day practice streak`}>
-                                        <Flame size={12} /> <span>{user.streak}d</span>
-                                    </div>
+                                    <span className="site-streak hidden-mobile" title={`${user.streak}-day practice streak`}>
+                                        <Flame size={13} aria-hidden="true" /> {user.streak}d
+                                    </span>
                                 )}
-
-                                <div style={{
-                                    width: 32, height: 32, borderRadius: '50%',
-                                    background: 'linear-gradient(135deg, var(--brand-orange), var(--brand-orange-dim))',
-                                    display: 'flex', alignItems: 'center', justifyContent: 'center',
-                                    fontSize: '13px', fontWeight: 800, color: 'white',
-                                    boxShadow: '0 2px 10px rgba(37,99,235,0.3)', flexShrink: 0
-                                }}>
-                                    {user.name[0].toUpperCase()}
-                                </div>
+                                <span className="site-avatar" aria-hidden="true">{user.name[0].toUpperCase()}</span>
+                                <span className="sr-only">Dashboard</span>
                             </Link>
-                            <button onClick={handleLogout} className="btn btn-ghost hidden-mobile" style={{ padding: '6px 10px', fontSize: '13px' }}>
-                                <LogOut size={15} /> <span>{t('logout', language as Language)}</span>
+                            <button type="button" onClick={handleLogout} className="site-text-btn hidden-mobile">
+                                <LogOut size={15} aria-hidden="true" /> {t('logout', lang)}
                             </button>
                         </>
                     ) : (
-                        <Link href="/login" className="btn btn-primary navbar-login-btn" style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', textDecoration: 'none' }}>
-                            <LogIn size={13} /> {t('login', language as Language)}
+                        <Link href="/login" className="btn btn-primary site-login">
+                            <LogIn size={14} aria-hidden="true" /> {t('login', lang)}
                         </Link>
                     )}
 
-                    {/* Mobile menu toggle */}
-                    <button 
-                        onClick={() => setMenuOpen(!menuOpen)} 
-                        className="navbar-menu-btn"
-                        aria-label="Toggle navigation menu"
+                    <button
+                        type="button"
+                        onClick={() => setMenuOpen((o) => !o)}
+                        className="site-icon-btn site-menu-btn"
+                        aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+                        aria-expanded={menuOpen}
+                        aria-controls="site-mobile-menu"
                     >
-                        {menuOpen ? <X size={18} /> : <Menu size={18} />}
+                        {menuOpen ? <X size={19} /> : <Menu size={19} />}
                     </button>
                 </div>
-            </nav>
+            </div>
 
-            {/* Mobile menu */}
             {menuOpen && (
-                <div style={{
-                    position: 'fixed', top: '60px', left: '10px', right: '10px', zIndex: 49,
-                    background: 'var(--bg-secondary)', 
-                    border: '1px solid var(--border)',
-                    borderRadius: '12px',
-                    padding: '12px', display: 'flex', flexDirection: 'column', gap: '4px',
-                    boxShadow: 'var(--shadow-card-hover)'
-                }}>
-                    {NAV_LINKS.map((link) => {
-                        const IconComp = link.icon;
-                        return (
-                            <Link key={link.href} href={link.href} onClick={() => setMenuOpen(false)} style={{
-                                padding: '10px 14px', borderRadius: '8px', textDecoration: 'none',
-                                color: pathname === link.href ? '#FFFFFF' : 'var(--text-primary)',
-                                fontWeight: 600, fontSize: '13.5px',
-                                background: pathname === link.href ? '#2563EB' : 'transparent',
-                                display: 'flex', alignItems: 'center', gap: '10px',
-                                transition: 'all 0.15s ease'
-                            }}>
-                                <IconComp size={16} />
-                                <span>{t(link.labelKey, language as Language)}</span>
-                            </Link>
-                        );
-                    })}
+                <div id="site-mobile-menu" className="site-mobile-menu">
+                    <nav aria-label="Main">
+                        {NAV_LINKS.map((link) => {
+                            const Icon = link.icon;
+                            return (
+                                <Link
+                                    key={link.href}
+                                    href={link.href}
+                                    onClick={closeMenu}
+                                    className="site-mobile-link"
+                                    aria-current={isActive(link.href) ? 'page' : undefined}
+                                >
+                                    <Icon size={17} aria-hidden="true" /> {t(link.labelKey, lang)}
+                                </Link>
+                            );
+                        })}
+                    </nav>
 
-                    <div style={{ borderTop: '1px solid var(--border)', paddingTop: '10px', marginTop: '4px' }}>
-                        <div style={{ fontSize: '11px', fontWeight: 700, color: 'var(--text-muted)', paddingLeft: '14px', marginBottom: '8px', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
-                            Language / ಭಾಷೆ
-                        </div>
-                        <div style={{ display: 'flex', gap: '4px', background: 'var(--bg-card)', borderRadius: '8px', padding: '3px', width: 'fit-content', marginLeft: '14px', border: '1px solid var(--border)' }}>
-                            {LANGS.map((l) => (
-                                <button key={l.code} onClick={() => { setLanguage(l.code); setMenuOpen(false); }} style={{
-                                    padding: '5px 12px', borderRadius: '6px', border: 'none', cursor: 'pointer',
-                                    fontSize: '12px', fontWeight: 700,
-                                    background: language === l.code ? 'var(--brand-orange-dim)' : 'transparent',
-                                    color: language === l.code ? 'white' : 'var(--text-secondary)',
-                                    transition: 'all 0.15s',
-                                }}>{l.label}</button>
-                            ))}
-                        </div>
+                    <div className="site-mobile-row">
+                        <span className="site-mobile-label">Language / भाषा / ಭಾಷೆ</span>
+                        {langSwitch(closeMenu)}
                     </div>
 
                     {user && (
-                        <div style={{ borderTop: '1px solid var(--border)', paddingTop: '10px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '10px 14px' }}>
-                            <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                                <div style={{
-                                    width: 32, height: 32, borderRadius: '50%',
-                                    background: 'linear-gradient(135deg, var(--brand-orange), var(--brand-orange-dim))',
-                                    display: 'flex', alignItems: 'center', justifyContent: 'center',
-                                    fontSize: '14px', fontWeight: 700, color: 'white',
-                                }}>
-                                    {user.name[0].toUpperCase()}
-                                </div>
-                                <div>
-                                    <div style={{ fontSize: '13px', fontWeight: 600, color: 'var(--text-primary)', lineHeight: 1 }}>{user.name}</div>
-                                    <div style={{ fontSize: '11px', color: 'var(--rewards-text)', lineHeight: 1, marginTop: '2px' }}>{user.xp} XP</div>
-                                </div>
-                            </div>
-                            <button onClick={() => { handleLogout(); setMenuOpen(false); }} className="btn btn-danger" style={{ padding: '6px 10px', fontSize: '12px' }}>
-                                <LogOut size={12} /> {t('logout', language as Language)}
+                        <div className="site-mobile-row">
+                            <span className="site-mobile-user">
+                                <span className="site-avatar" aria-hidden="true">{user.name[0].toUpperCase()}</span>
+                                <span>
+                                    <strong>{user.name}</strong>
+                                    <small>{user.xp} XP</small>
+                                </span>
+                            </span>
+                            <button type="button" onClick={handleLogout} className="site-text-btn">
+                                <LogOut size={15} aria-hidden="true" /> {t('logout', lang)}
                             </button>
                         </div>
                     )}
                 </div>
             )}
-        </>
+        </header>
     );
 }
