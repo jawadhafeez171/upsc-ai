@@ -125,7 +125,7 @@ export default function RootLayout({
             }}>
               <div style={{ maxWidth: '1080px', margin: '0 auto', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '16px' }}>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '6px', lineHeight: 1.15 }}>
-                  <BrandLogo height={32} />
+                  <BrandLogo size={36} />
                   <RotatingTagline />
                 </div>
                 <div style={{ fontSize: '13px', color: 'var(--text-muted)', textAlign: 'center' }}>

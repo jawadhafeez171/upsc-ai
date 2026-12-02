@@ -50,7 +50,7 @@ export default function Navbar() {
                 {/* Logo */}
                 <Link href="/" className="navbar-logo-link">
                     <div className="navbar-logo-text">
-                        <BrandLogo height={30} priority />
+                        <BrandLogo size={30} priority />
                         <div className="navbar-tagline-wrapper">
                             <RotatingTagline />
                         </div>

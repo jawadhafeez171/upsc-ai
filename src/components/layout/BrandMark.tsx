@@ -1,14 +1,13 @@
 import Image from 'next/image';
 
 /**
- * ExamNation brand assets, generated from the master logo (brand/logo-master.png):
- *   public/logo.webp       full logo (book + "ExamNation.in"), for light backgrounds
- *   public/logo-dark.webp  same, with light "Exam" text, for dark backgrounds
- *   public/logo-icon.webp  book icon only (also the source of the favicons)
+ * ExamNation brand. The mark is public/logo-icon.webp (the open book), built from
+ * brand/logo-master.png by scripts/build-brand-assets.js. The wordmark is live text,
+ * so it stays sharp at any size and follows the light/dark theme without a second image.
  */
 
 /** Book icon on its own, square. */
-export default function BrandMark({ size = 34 }: { size?: number }) {
+export default function BrandMark({ size = 34, priority = false }: { size?: number; priority?: boolean }) {
     return (
         <Image
             src="/logo-icon.webp"
@@ -17,21 +16,28 @@ export default function BrandMark({ size = 34 }: { size?: number }) {
             width={size}
             height={size}
             unoptimized
+            priority={priority}
             style={{ display: 'block', flexShrink: 0 }}
         />
     );
 }
 
-const LOGO_RATIO = 568 / 96;
-
-/** Full logo. Swaps to the dark variant under [data-theme="dark"]. */
-export function BrandLogo({ height = 30, priority = false }: { height?: number; priority?: boolean }) {
-    const width = Math.round(height * LOGO_RATIO);
-    const common = { width, height, unoptimized: true, priority, style: { height, width: 'auto' } } as const;
+/** "ExamNation" wordmark: Exam in the text colour, Nation in primary blue. */
+export function BrandWordmark({ fontSize = 20 }: { fontSize?: number }) {
     return (
-        <span className="brand-logo" style={{ display: 'inline-flex', lineHeight: 0 }}>
-            <Image src="/logo.webp" alt="ExamNation" className="brand-logo-light" {...common} />
-            <Image src="/logo-dark.webp" alt="ExamNation" className="brand-logo-dark" {...common} />
+        <span className="brand-wordmark" style={{ fontSize }}>
+            <span className="brand-wordmark-exam">Exam</span>
+            <span className="brand-wordmark-nation">Nation</span>
+        </span>
+    );
+}
+
+/** Full logo: book icon + wordmark. `size` is the icon's height in px. */
+export function BrandLogo({ size = 32, priority = false }: { size?: number; priority?: boolean }) {
+    return (
+        <span className="brand-logo" style={{ gap: Math.round(size * 0.22) }}>
+            <BrandMark size={size} priority={priority} />
+            <BrandWordmark fontSize={Math.round(size * 0.66)} />
         </span>
     );
 }

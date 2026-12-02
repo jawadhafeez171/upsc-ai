@@ -114,11 +114,15 @@ The palette has five roles: **Primary** blue `#2563EB` for action and brand, **N
 
 ## Logo
 
-- Master file: `brand/logo-master.png` (book icon + "ExamNation.in" wordmark, 2172×724, kept out of `public/` so it isn't served). Every other asset is generated from it.
-- `public/logo.webp`: full logo for light surfaces. `public/logo-dark.webp`: same, with "Exam" in light text and "Nation" lifted to `#3B82F6`, for dark surfaces. Use the `BrandLogo` component, which swaps them on `[data-theme]`.
-- `public/logo-icon.webp`: book icon alone (`BrandMark` component), for tight spaces such as the test-screen header. Favicons and the apple-touch icon come from it.
-- `public/og-image.png`: 1200×630 social preview.
-- Don't recolour, outline or put the logo on a tile; leave clear space at least the height of the "x" in "Exam".
+- The mark is an open book in blues with amber/orange pages (the Rewards colour). Master: `brand/logo-master.png`, kept out of `public/` so it isn't served.
+- The wordmark is live text, not an image: "Exam" in the text colour and "Nation" in Primary (`#60A5FA` in dark mode), Plus Jakarta Sans 800, `-0.03em` tracking. `BrandLogo` renders icon + wordmark, `BrandMark` the icon alone (for tight spaces such as the test-screen header), and `BrandWordmark` the text alone.
+- Generated files, all from `node scripts/build-brand-assets.js`: `public/logo-icon.webp`, `favicon.ico` (also copied to `src/app/`), `favicon.png`, `apple-touch-icon.png` and `og-image.png` (1200×630 social preview).
+- Don't recolour, outline or put the mark on a tile; leave clear space of at least a quarter of its height.
+
+## Hero image
+
+- Master: `brand/hero-master.png`, a government building with the national flag on the right and open sky on the left. The script builds `public/hero.webp` (1774px) and `public/hero-900.webp` (phones).
+- Desktop: the image fills the hero behind the copy, with a left-to-right fade from the surface colour so the headline sits on clean sky. Phones: the copy is centred and the image shows as a strip beneath it, cropped to the building. Dark mode dims it (`brightness(0.55)`).
 
 ## Colors
 

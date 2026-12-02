@@ -89,6 +89,19 @@ export default function HomePage() {
             <p className="hp-reassure">Free to use. You sign in when you start a test, so your results and progress are saved.</p>
           </div>
         </div>
+        <div className="hp-hero-media" aria-hidden="true">
+          {/* eslint-disable-next-line @next/next/no-img-element -- pre-sized WebP pair; srcset picks the phone or desktop file */}
+          <img
+            src="/hero.webp"
+            srcSet="/hero-900.webp 900w, /hero.webp 1774w"
+            sizes="100vw"
+            width={1774}
+            height={887}
+            alt=""
+            fetchPriority="high"
+            decoding="async"
+          />
+        </div>
       </section>
 
       <div className="hp-wrap">
