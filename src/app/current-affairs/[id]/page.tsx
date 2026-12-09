@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, ExternalLink, Star } from 'lucide-react';
-import { DAYS, EXAM_LABELS, excerpt, findItem, formatDate } from '../data';
+import { DAYS, EXAM_LABELS, excerpt, findItem, formatDate, trackOf } from '../data';
 import LanguageNotice from '../LanguageNotice';
 import type { CASource } from '../types';
 import { Mcq, TopicChips } from './NoteParts';
@@ -41,6 +41,8 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
     const { day, item, index } = found;
     const prev = day.items[index - 1];
     const next = day.items[index + 1];
+    const editorial = trackOf(item) === 'editorial';
+    const paper = item.sources[0];
     const official = item.sources.filter((s) => s.official);
     const others = item.sources.filter((s) => !s.official);
 
@@ -54,7 +56,12 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
             <header className={styles.noteHead}>
                 <div className={styles.badges}>
                     <span className={styles.subject}>{item.subject_label}</span>
-                    {item.type_label && <span className={styles.noteType}>{item.type_label}</span>}
+                    {editorial ? (
+                        <span className={styles.noteType}>Editorial{paper ? `, ${paper.name}` : ''}</span>
+                    ) : (
+                        item.type_label && <span className={styles.noteType}>{item.type_label}</span>
+                    )}
+                    {trackOf(item) === 'karnataka' && <span className={styles.noteType}>Karnataka</span>}
                     {item.relevance === 'high' && (
                         <span className={styles.mustKnow}>
                             <Star size={12} aria-hidden="true" />
@@ -82,10 +89,24 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
                             </dl>
                         </section>
                     )}
+                    {editorial && <h2 className={styles.sectionTitle}>The argument</h2>}
                     <p className={styles.digest}>{item.digest}</p>
+                    {editorial && paper && (
+                        <a href={paper.link} target="_blank" rel="noopener noreferrer" className={styles.readFull}>
+                            Read the full editorial in {paper.name}
+                            <ExternalLink size={14} aria-hidden="true" />
+                        </a>
+                    )}
+
+                    {editorial && item.other_view && (
+                        <section className={styles.section}>
+                            <h2 className={styles.sectionTitle}>The other view</h2>
+                            <p className={styles.body}>{item.other_view}</p>
+                        </section>
+                    )}
 
                     <section className={styles.section}>
-                        <h2 className={styles.sectionTitle}>Why it matters</h2>
+                        <h2 className={styles.sectionTitle}>{editorial ? 'Why it matters for Mains and essay' : 'Why it matters'}</h2>
                         <p className={styles.body}>{item.why}</p>
                     </section>
 

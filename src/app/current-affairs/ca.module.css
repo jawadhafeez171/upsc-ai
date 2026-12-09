@@ -612,3 +612,20 @@
     .chips::-webkit-scrollbar { display: none; }
     .chip { flex: none; }
 }
+
+.readFull {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 14px;
+    padding: 8px 14px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--link-text, #2563EB);
+    text-decoration: none;
+    background: var(--bg-secondary);
+}
+
+.readFull:hover { border-color: var(--link-text, #2563EB); }

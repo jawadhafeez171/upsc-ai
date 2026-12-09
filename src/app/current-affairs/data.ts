@@ -8,6 +8,19 @@ export const EXAM_LABELS: Record<string, string> = {
     upsc: 'UPSC', kas: 'KAS', kpsc_other: 'Karnataka exams', epfo: 'EPFO', capf: 'CAPF', teaching: 'Teaching',
 };
 
+export type Track = 'central' | 'karnataka' | 'editorial';
+
+export const TRACK_LABELS: Record<Track, string> = {
+    central: 'Central exams', karnataka: 'Karnataka', editorial: 'Editorials',
+};
+
+/** Notes exported before tracks existed: Karnataka-only exams mean the Karnataka track. */
+export function trackOf(item: CAItem): Track {
+    if (item.track) return item.track;
+    const ka = new Set(['kas', 'kpsc_other']);
+    return item.exams.length > 0 && item.exams.every((e) => ka.has(e)) ? 'karnataka' : 'central';
+}
+
 export function findItem(id: string): { day: CADay; item: CAItem; index: number } | null {
     for (const day of DAYS) {
         const index = day.items.findIndex((i) => i.id === id);

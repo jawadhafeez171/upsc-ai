@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { DAYS, excerpt } from './data';
+import { DAYS, excerpt, trackOf } from './data';
 import CurrentAffairsList, { type ListItem } from './CurrentAffairsList';
 
 export const metadata: Metadata = {
@@ -17,6 +17,7 @@ export default async function CurrentAffairsPage({ searchParams }: { searchParam
         excerpt: excerpt(i.digest),
         subject: i.subject_label,
         relevance: i.relevance,
+        track: trackOf(i),
         exams: i.exams,
         mcqs: i.mcqs.length,
         official: i.official,

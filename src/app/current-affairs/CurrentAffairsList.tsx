@@ -1,8 +1,8 @@
 'use client';
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ChevronRight, FileCheck2, ListChecks } from 'lucide-react';
-import { EXAM_LABELS, formatDate } from './data';
+import { ChevronRight, FileCheck2, ListChecks, Star } from 'lucide-react';
+import { EXAM_LABELS, TRACK_LABELS, formatDate, type Track } from './data';
 import LanguageNotice from './LanguageNotice';
 import styles from './ca.module.css';
 
@@ -12,6 +12,7 @@ export interface ListItem {
     excerpt: string;
     subject: string;
     relevance: 'high' | 'medium' | 'low';
+    track: Track;
     exams: string[];
     mcqs: number;
     official: boolean;
@@ -41,8 +42,16 @@ export default function CurrentAffairsList({ date, items, dates }: Props) {
     const shown = items.filter(
         (i) => (subject === 'All' || i.subject === subject) && (exam === 'All' || i.exams.includes(exam)),
     );
-    const mustKnow = shown.filter((i) => i.relevance === 'high');
-    const rest = shown.filter((i) => i.relevance !== 'high');
+    // Karnataka exams see the Karnataka section first.
+    const order: Track[] = exam === 'kas' || exam === 'kpsc_other'
+        ? ['karnataka', 'central', 'editorial'] : ['central', 'karnataka', 'editorial'];
+    const sections = order
+        .map((t) => ({
+            track: t,
+            items: shown.filter((i) => i.track === t)
+                .sort((a, b) => Number(b.relevance === 'high') - Number(a.relevance === 'high')),
+        }))
+        .filter((s) => s.items.length > 0);
     const questions = items.reduce((n, i) => n + i.mcqs, 0);
     const filtered = subject !== 'All' || exam !== 'All';
 
@@ -128,8 +137,9 @@ export default function CurrentAffairsList({ date, items, dates }: Props) {
                         </p>
                     )}
 
-                    {mustKnow.length > 0 && <Group title="Must know" items={mustKnow} />}
-                    {rest.length > 0 && <Group title={mustKnow.length ? 'Also in the news' : 'In the news'} items={rest} />}
+                    {sections.map((s) => (
+                        <Group key={s.track} title={TRACK_LABELS[s.track]} items={s.items} />
+                    ))}
                 </>
             )}
         </div>
@@ -151,6 +161,12 @@ function Group({ title, items }: { title: string; items: ListItem[] }) {
                                 <p className={styles.rowHeadline}>{i.headline}</p>
                                 <p className={styles.rowExcerpt}>{i.excerpt}</p>
                                 <div className={styles.meta}>
+                                    {i.relevance === 'high' && (
+                                        <span className={styles.mustKnow}>
+                                            <Star size={11} aria-hidden="true" />
+                                            Must know
+                                        </span>
+                                    )}
                                     <span className={styles.subject}>{i.subject}</span>
                                     {i.exams.length > 0 && <span>{i.exams.map((e) => EXAM_LABELS[e] ?? e).join(' · ')}</span>}
                                     {i.mcqs > 0 && (

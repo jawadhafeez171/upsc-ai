@@ -44,6 +44,10 @@ export interface CAItem {
     /** Note type (scheme, legislation, judgment, ...); missing on notes written before types existed. */
     type?: string;
     type_label?: string;
+    /** central | karnataka | editorial; missing on notes exported before tracks existed. */
+    track?: 'central' | 'karnataka' | 'editorial';
+    /** Editorials only: the counter-arguments, in our own words. */
+    other_view?: string;
     facts?: CAFact[];
     headline: string;
     digest: string;
