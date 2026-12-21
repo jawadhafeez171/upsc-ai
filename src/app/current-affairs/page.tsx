@@ -20,7 +20,8 @@ export default async function CurrentAffairsPage({ searchParams }: { searchParam
         track: trackOf(i),
         exams: i.exams,
         mcqs: i.mcqs.length,
-        official: i.official,
+        official: i.official || i.sources.some((s) => s.official),
+        brief: Boolean(i.brief),
         sources: i.sources.length,
     }));
     const dates = DAYS.map((d) => ({ date: d.date, count: d.items.length }));

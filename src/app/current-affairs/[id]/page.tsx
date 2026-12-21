@@ -62,6 +62,7 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
                         item.type_label && <span className={styles.noteType}>{item.type_label}</span>
                     )}
                     {trackOf(item) === 'karnataka' && <span className={styles.noteType}>Karnataka</span>}
+                    {item.brief && !editorial && <span className={styles.noteType}>In brief</span>}
                     {item.relevance === 'high' && (
                         <span className={styles.mustKnow}>
                             <Star size={12} aria-hidden="true" />
@@ -94,6 +95,12 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
                     {editorial && paper && (
                         <a href={paper.link} target="_blank" rel="noopener noreferrer" className={styles.readFull}>
                             Read the full editorial in {paper.name}
+                            <ExternalLink size={14} aria-hidden="true" />
+                        </a>
+                    )}
+                    {item.brief && !editorial && others[0] && (
+                        <a href={others[0].link} target="_blank" rel="noopener noreferrer" className={styles.readFull}>
+                            Read more in {others[0].name}
                             <ExternalLink size={14} aria-hidden="true" />
                         </a>
                     )}

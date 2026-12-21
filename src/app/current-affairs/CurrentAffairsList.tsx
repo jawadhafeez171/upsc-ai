@@ -16,6 +16,7 @@ export interface ListItem {
     exams: string[];
     mcqs: number;
     official: boolean;
+    brief: boolean;
     sources: number;
 }
 
@@ -168,6 +169,7 @@ function Group({ title, items }: { title: string; items: ListItem[] }) {
                                         </span>
                                     )}
                                     <span className={styles.subject}>{i.subject}</span>
+                                    {i.brief && <span>In brief</span>}
                                     {i.exams.length > 0 && <span>{i.exams.map((e) => EXAM_LABELS[e] ?? e).join(' · ')}</span>}
                                     {i.mcqs > 0 && (
                                         <span className={styles.metaItem}>

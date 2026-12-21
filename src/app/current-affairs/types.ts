@@ -48,6 +48,8 @@ export interface CAItem {
     track?: 'central' | 'karnataka' | 'editorial';
     /** Editorials only: the counter-arguments, in our own words. */
     other_view?: string;
+    /** Written from headlines only: a short note, with a link to read more. */
+    brief?: boolean;
     facts?: CAFact[];
     headline: string;
     digest: string;
