@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, ExternalLink, Star } from 'lucide-react';
+import { CONTACT_EMAIL, mailto } from '@/lib/contact';
 import { DAYS, EXAM_LABELS, excerpt, findItem, formatDate, trackOf } from '../data';
 import LanguageNotice from '../LanguageNotice';
 import type { CASource } from '../types';
@@ -175,6 +176,21 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
                                 <SourceList sources={others.slice(3)} />
                             </details>
                         )}
+                    </div>
+                    <div className={styles.asideBlock}>
+                        <h2 className={styles.asideTitle}>Found an error?</h2>
+                        <p className={styles.body} style={{ fontSize: '0.875rem', overflowWrap: 'anywhere' }}>
+                            Write to{' '}
+                            <a
+                                href={mailto(
+                                    `Correction: ${item.headline}`,
+                                    `Note: https://examnation.in/current-affairs/${item.id}\n\nWhat needs correcting:\n`,
+                                )}
+                                className={styles.sourceLink}
+                            >
+                                {CONTACT_EMAIL}
+                            </a>
+                        </p>
                     </div>
                 </aside>
             </div>

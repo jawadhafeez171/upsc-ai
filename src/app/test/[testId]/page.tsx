@@ -1252,6 +1252,7 @@ export default function TestPage({ params }: { params: Promise<{ testId: string 
             <ReportDiscrepancyModal
                 isOpen={showDiscrepancy}
                 onClose={() => setShowDiscrepancy(false)}
+                paperTitle={`${examTitle}, ${paperTitle}`}
                 questionNumber={currentIdx + 1}
                 questionId={question?.id || ''}
             />

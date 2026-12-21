@@ -1,6 +1,7 @@
 'use client';
 import React, { useState } from 'react';
-import { X, CheckCircle, BookOpen, Eye } from 'lucide-react';
+import { X, Mail, BookOpen, Eye } from 'lucide-react';
+import { CONTACT_EMAIL, mailto } from '@/lib/contact';
 import QuestionFormatter, { OptionFormatter } from '@/components/ui/QuestionFormatter';
 
 // ─── 1. INSTRUCTIONS MODAL ───────────────────────────────────────
@@ -289,16 +290,25 @@ export function FullPaperModal({
 
 // ─── 3. SUBMIT CONFIRMATION MODAL ──────────────────────────────
 // ─── 4. REPORT DISCREPANCY MODAL ──────────────────────────────
+const ISSUE_LABELS: Record<string, string> = {
+    translation: 'Translation / Language mismatch',
+    typo: 'Spelling or formatting typo',
+    diagram: 'Image or diagram unclear',
+    answer: 'Disputed answer key',
+};
+
 interface ReportModalProps {
     isOpen: boolean;
     onClose: () => void;
+    paperTitle: string;
     questionNumber: number;
     questionId: string;
 }
 
 export function ReportDiscrepancyModal({
     isOpen,
-    onClose,
+    onClose: closeModal,
+    paperTitle,
     questionNumber,
     questionId
 }: ReportModalProps) {
@@ -308,14 +318,25 @@ export function ReportDiscrepancyModal({
 
     if (!isOpen) return null;
 
-    const handleSubmit = (e: React.FormEvent) => {
-        e.preventDefault();
-        setSubmitted(true);
-        setTimeout(() => {
+    const onClose = () => {
+        if (submitted) {
             setSubmitted(false);
             setComment('');
-            onClose();
-        }, 1500);
+        }
+        closeModal();
+    };
+
+    const reportLink = mailto(
+        `Question error: ${paperTitle}, Q.${questionNumber}`,
+        `Paper: ${paperTitle}\nQuestion: ${questionNumber}\nQuestion ID: ${questionId}\nIssue: ${ISSUE_LABELS[issueType]}\n\n${comment.trim()}`,
+    );
+
+    // The report goes out from the reader's own mail app, so nothing is sent until they press Send there.
+    const handleSubmit = (e: React.FormEvent) => {
+        e.preventDefault();
+        // A new tab, so webmail never replaces the running test or trips its leave-page warning.
+        window.open(reportLink, '_blank', 'noopener');
+        setSubmitted(true);
     };
 
     return (
@@ -343,11 +364,20 @@ export function ReportDiscrepancyModal({
 
                 {submitted ? (
                     <div style={{ padding: '32px 20px', textAlign: 'center' }}>
-                        <CheckCircle size={32} color="#16A34A" style={{ margin: '0 auto 8px' }} />
-                        <div style={{ fontWeight: 800, fontSize: '15px', color: '#166534' }}>Report Logged</div>
-                        <div style={{ fontSize: '12.5px', color: '#6B7280', marginTop: '4px' }}>
-                            Thank you for helping us maintain official question fidelity!
+                        <Mail size={32} color="#2563EB" aria-hidden="true" style={{ margin: '0 auto 8px' }} />
+                        <div style={{ fontWeight: 800, fontSize: '15px', color: '#111827' }}>Press Send in your email app</div>
+                        <div style={{ fontSize: '12.5px', color: '#4B5563', marginTop: '6px', lineHeight: 1.6 }}>
+                            The report is filled in and ready to send. If no email opened, write to{' '}
+                            <a href={reportLink} target="_blank" rel="noopener noreferrer" style={{ color: '#1D4ED8', textDecoration: 'underline' }}>{CONTACT_EMAIL}</a>{' '}
+                            and mention Q.{questionNumber} of {paperTitle}.
                         </div>
+                        <button
+                            type="button"
+                            onClick={onClose}
+                            style={{ marginTop: '16px', padding: '7px 16px', background: '#111827', color: '#FFFFFF', border: 'none', borderRadius: '4px', fontWeight: 800, fontSize: '12px', cursor: 'pointer' }}
+                        >
+                            Back to the test
+                        </button>
                     </div>
                 ) : (
                     <form onSubmit={handleSubmit} style={{ padding: '18px' }}>
@@ -360,10 +390,9 @@ export function ReportDiscrepancyModal({
                                 onChange={(e) => setIssueType(e.target.value)}
                                 style={{ width: '100%', padding: '8px 10px', borderRadius: '4px', border: '1px solid #D1D5DB', fontSize: '13px' }}
                             >
-                                <option value="translation">Translation / Language mismatch</option>
-                                <option value="typo">Spelling or formatting typo</option>
-                                <option value="diagram">Image or diagram unclear</option>
-                                <option value="answer">Disputed answer key</option>
+                                {Object.entries(ISSUE_LABELS).map(([value, label]) => (
+                                    <option key={value} value={value}>{label}</option>
+                                ))}
                             </select>
                         </div>
 
@@ -392,7 +421,7 @@ export function ReportDiscrepancyModal({
                                 type="submit"
                                 style={{ padding: '7px 16px', background: '#111827', color: '#FFFFFF', border: 'none', borderRadius: '4px', fontWeight: 800, fontSize: '12px', cursor: 'pointer' }}
                             >
-                                Submit Report
+                                Email Report
                             </button>
                         </div>
                     </form>

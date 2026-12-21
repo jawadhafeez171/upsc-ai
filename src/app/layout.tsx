@@ -8,6 +8,7 @@ import AuthProvider from '@/components/layout/AuthProvider';
 import { Analytics } from '@vercel/analytics/react';
 import RotatingTagline from '@/components/layout/RotatingTagline';
 import { BrandLogo } from '@/components/layout/BrandMark';
+import { CONTACT_EMAIL, mailto } from '@/lib/contact';
 
 const sansFont = Inter({
   subsets: ['latin'],
@@ -140,6 +141,12 @@ export default function RootLayout({
                   ].map((link) => (
                     <a key={link.href} href={link.href} className="footer-link">{link.label}</a>
                   ))}
+                </div>
+                <div style={{ fontSize: '13px', color: 'var(--text-muted)', textAlign: 'center', lineHeight: 1.6 }}>
+                  Questions, or found an error? Write to{' '}
+                  <a href={mailto('ExamNation: question or correction')} className="footer-link" style={{ textDecoration: 'underline' }}>
+                    {CONTACT_EMAIL}
+                  </a>
                 </div>
               </div>
             </footer>
