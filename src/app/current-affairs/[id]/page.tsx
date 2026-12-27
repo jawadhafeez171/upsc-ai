@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, ExternalLink, Star } from 'lucide-react';
@@ -78,6 +79,20 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
 
             <div className={styles.noteGrid}>
                 <article>
+                    {item.image && (
+                        <figure className={styles.figure}>
+                            <Image
+                                src={item.image.url}
+                                alt={item.image.alt}
+                                width={768}
+                                height={432}
+                                sizes="(min-width: 900px) 640px, 100vw"
+                                className={styles.figureImg}
+                                priority
+                            />
+                            <figcaption className={styles.figureCaption}>Representative image</figcaption>
+                        </figure>
+                    )}
                     {item.facts && item.facts.length > 0 && (
                         <section className={styles.facts} aria-labelledby="key-facts">
                             <h2 id="key-facts" className={styles.factsTitle}>Key facts</h2>

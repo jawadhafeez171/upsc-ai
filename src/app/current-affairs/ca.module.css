@@ -342,6 +342,28 @@
     color: var(--text-secondary);
 }
 
+/* Representative picture above the note */
+.figure {
+    max-width: 70ch;
+    margin: 0 0 28px;
+}
+
+.figureImg {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+    background: var(--bg-secondary);
+}
+
+.figureCaption {
+    margin-top: 6px;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
 .facts {
     max-width: 70ch;
     margin: 0 0 28px;

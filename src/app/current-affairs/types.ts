@@ -34,6 +34,13 @@ export interface CAFact {
     value: string;
 }
 
+/** A picture from the image library that fits the topic; an illustration, not a photo of the event. */
+export interface CAImage {
+    url: string;
+    alt: string;
+    topic: string;
+}
+
 export interface CAItem {
     id: string;
     date: string;
@@ -50,6 +57,8 @@ export interface CAItem {
     other_view?: string;
     /** Written from headlines only: a short note, with a link to read more. */
     brief?: boolean;
+    /** Representative picture; missing when no image in the library fits the note. */
+    image?: CAImage | null;
     facts?: CAFact[];
     headline: string;
     digest: string;
