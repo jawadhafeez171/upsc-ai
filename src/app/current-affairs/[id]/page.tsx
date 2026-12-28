@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, ExternalLink, Star } from 'lucide-react';
 import { CONTACT_EMAIL, mailto } from '@/lib/contact';
-import { DAYS, EXAM_LABELS, excerpt, findItem, formatDate, trackOf } from '../data';
+import { DAYS, EXAM_LABELS, excerpt, findItem, formatDate, related, sentences, trackOf } from '../data';
 import LanguageNotice from '../LanguageNotice';
 import type { CASource } from '../types';
 import { Mcq, TopicChips } from './NoteParts';
@@ -47,6 +47,9 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
     const paper = item.sources[0];
     const official = item.sources.filter((s) => s.official);
     const others = item.sources.filter((s) => !s.official);
+    // Editorials keep their argument as prose; news reads better as one fact per point.
+    const points = editorial ? [] : sentences(item.digest);
+    const relatedNotes = related(item);
 
     return (
         <div className={styles.page}>
@@ -107,7 +110,16 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
                         </section>
                     )}
                     {editorial && <h2 className={styles.sectionTitle}>The argument</h2>}
-                    <p className={styles.digest}>{item.digest}</p>
+                    {points.length > 1 ? (
+                        <section aria-labelledby="what-happened">
+                            <h2 id="what-happened" className={styles.sectionTitle}>What happened</h2>
+                            <ul className={styles.happened}>
+                                {points.map((p, i) => <li key={i}>{p}</li>)}
+                            </ul>
+                        </section>
+                    ) : (
+                        <p className={styles.digest}>{item.digest}</p>
+                    )}
                     {editorial && paper && (
                         <a href={paper.link} target="_blank" rel="noopener noreferrer" className={styles.readFull}>
                             Read the full editorial in {paper.name}
@@ -154,6 +166,24 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
                                     </ul>
                                 </div>
                             ))}
+                        </section>
+                    )}
+
+                    {relatedNotes.length > 0 && (
+                        <section className={styles.section} aria-labelledby="related-notes">
+                            <h2 id="related-notes" className={styles.sectionTitle}>Related notes</h2>
+                            <ul className={styles.relatedList}>
+                                {relatedNotes.map((r) => (
+                                    <li key={r.id}>
+                                        <Link href={`/current-affairs/${r.id}`} className={styles.relatedLink}>
+                                            <span className={styles.relatedMeta}>
+                                                <time dateTime={r.date}>{formatDate(r.date)}</time> · {r.subject_label}
+                                            </span>
+                                            <span className={styles.relatedTitle}>{r.headline}</span>
+                                        </Link>
+                                    </li>
+                                ))}
+                            </ul>
                         </section>
                     )}
 

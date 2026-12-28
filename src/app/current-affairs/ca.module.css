@@ -459,6 +459,46 @@
 
 .points li + li { margin-top: 4px; }
 
+/* "What happened": the digest, one fact per point */
+.happened {
+    margin: 0;
+    padding-left: 20px;
+    max-width: 70ch;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    color: var(--text-primary);
+}
+
+.happened li + li { margin-top: 8px; }
+.happened li::marker { color: var(--text-muted); }
+
+/* Related notes */
+.relatedList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 8px;
+}
+
+.relatedLink {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-height: 44px;
+    padding: 12px 14px;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    color: inherit;
+    text-decoration: none;
+    transition: border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.relatedLink:hover { border-color: var(--border-active); }
+.relatedLink:focus-visible { outline: 2px solid var(--border-active); outline-offset: 2px; }
+.relatedMeta { font-size: 0.75rem; font-weight: 600; color: var(--text-muted); }
+.relatedTitle { font-size: 0.9375rem; font-weight: 700; line-height: 1.4; color: var(--text-primary); }
+
 /* aside */
 .asideBlock + .asideBlock { margin-top: 28px; }
 
