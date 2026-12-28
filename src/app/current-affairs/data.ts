@@ -1,18 +1,12 @@
 import data from '@/data/currentAffairs.json';
 import type { CADay, CAItem } from './types';
+import type { Track } from './labels';
+
+// Server only: this file loads every note. Client components import from './labels' instead.
+export { EXAM_LABELS, TRACK_LABELS, formatDate, type Track } from './labels';
 
 // Written by the content pipeline (pipelines/ca/export_site.py); newest day first.
 export const DAYS: CADay[] = (data as { days: CADay[] }).days;
-
-export const EXAM_LABELS: Record<string, string> = {
-    upsc: 'UPSC', kas: 'KAS', kpsc_other: 'Karnataka exams', epfo: 'EPFO', capf: 'CAPF', teaching: 'Teaching',
-};
-
-export type Track = 'central' | 'karnataka' | 'editorial';
-
-export const TRACK_LABELS: Record<Track, string> = {
-    central: 'Central exams', karnataka: 'Karnataka', editorial: 'Editorials',
-};
 
 /** Notes exported before tracks existed: Karnataka-only exams mean the Karnataka track. */
 export function trackOf(item: CAItem): Track {
@@ -40,14 +34,4 @@ export function excerpt(text: string, max = 220): string {
         out = out ? `${out} ${s}` : s;
     }
     return out.length > max + 80 ? out.slice(0, max).replace(/\s+\S*$/, '') + '…' : out;
-}
-
-export function formatDate(iso: string, style: 'long' | 'short' | 'full' = 'long'): string {
-    const d = new Date(iso + 'T00:00:00');
-    if (isNaN(d.getTime())) return iso;
-    const opts: Intl.DateTimeFormatOptions =
-        style === 'full' ? { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }
-            : style === 'short' ? { day: 'numeric', month: 'short' }
-                : { day: 'numeric', month: 'short', year: 'numeric' };
-    return d.toLocaleDateString('en-IN', opts);
 }

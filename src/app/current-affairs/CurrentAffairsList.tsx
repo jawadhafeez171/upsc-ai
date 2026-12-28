@@ -2,7 +2,7 @@
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ChevronRight, FileCheck2, ListChecks, Star } from 'lucide-react';
-import { EXAM_LABELS, TRACK_LABELS, formatDate, type Track } from './data';
+import { EXAM_LABELS, TRACK_LABELS, formatDate, type Track } from './labels';
 import LanguageNotice from './LanguageNotice';
 import styles from './ca.module.css';
 
