@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowLeft, ExternalLink, Star } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ExternalLink, Star } from 'lucide-react';
 import { CONTACT_EMAIL, mailto } from '@/lib/contact';
 import { DAYS, EXAM_LABELS, excerpt, findItem, formatDate, related, sentences, trackOf } from '../data';
 import LanguageNotice from '../LanguageNotice';
@@ -34,7 +34,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
     const found = findItem((await params).id);
     if (!found) return { title: 'Current affairs' };
-    return { title: found.item.headline, description: excerpt(found.item.digest, 160) };
+    return { title: found.item.headline, description: found.item.summary_line || excerpt(found.item.digest, 160) };
 }
 
 export default async function NotePage({ params }: { params: Promise<{ id: string }> }) {
@@ -77,6 +77,7 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
                     <time dateTime={item.date}>{formatDate(item.date)}</time>
                 </div>
                 <h1 className={styles.headline}>{item.headline}</h1>
+                {item.summary_line && <p className={styles.summaryLine}>{item.summary_line}</p>}
                 <LanguageNotice />
             </header>
 
@@ -140,21 +141,26 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
                         </section>
                     )}
 
-                    <section className={styles.section}>
-                        <h2 className={styles.sectionTitle}>{editorial ? 'Why it matters for Mains and essay' : 'Why it matters'}</h2>
-                        <p className={styles.body}>{item.why}</p>
-                    </section>
-
-                    {item.background && (
-                        <section className={styles.section}>
-                            <h2 className={styles.sectionTitle}>Background</h2>
-                            <p className={styles.body}>{item.background}</p>
+                    {item.prelims && item.prelims.length > 0 && (
+                        <section className={styles.section} aria-labelledby="for-prelims">
+                            <h2 id="for-prelims" className={styles.sectionTitle}>For Prelims</h2>
+                            <ul className={styles.points}>
+                                {item.prelims.map((p, i) => <li key={i}>{p}</li>)}
+                            </ul>
                         </section>
                     )}
 
-                    {item.mains.length > 0 && (
-                        <section className={styles.section}>
-                            <h2 className={styles.sectionTitle}>Using it in a Mains answer</h2>
+                    {(item.mains_text || item.why || item.mains.length > 0) && (
+                        <section className={styles.section} aria-labelledby="for-mains">
+                            <h2 id="for-mains" className={styles.sectionTitle}>
+                                {item.mains_text
+                                    ? (editorial ? 'For Mains and essay' : 'For Mains')
+                                    : (editorial ? 'Why it matters for Mains and essay' : 'Why it matters')}
+                            </h2>
+                            {(item.mains_text || item.why) && <p className={styles.body}>{item.mains_text || item.why}</p>}
+                            {item.mains.length > 0 && !item.mains_text && (
+                                <h3 className={styles.subTitle}>Using it in a Mains answer</h3>
+                            )}
                             {item.mains.map((m) => (
                                 <div key={m.id} className={styles.angle}>
                                     <p className={styles.angleLine}>
@@ -166,6 +172,42 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
                                     </ul>
                                 </div>
                             ))}
+                        </section>
+                    )}
+
+                    {item.concept ? (
+                        <section className={styles.concept} aria-labelledby="concept">
+                            <div className={styles.conceptHead}>
+                                <h2 id="concept" className={styles.conceptTitle}>
+                                    <span className={styles.conceptKicker}>Background</span>
+                                    {item.concept.label}
+                                </h2>
+                                {item.concept.draft && <span className={styles.draft}>Draft</span>}
+                            </div>
+                            {item.concept.summary && <p className={styles.body}>{item.concept.summary}</p>}
+                            {item.concept.points.length > 0 && (
+                                <ul className={styles.points}>
+                                    {item.concept.points.map((p, i) => <li key={i}>{p}</li>)}
+                                </ul>
+                            )}
+                            <Link href={`/topics/${item.concept.id}`} className={styles.conceptLink}>
+                                Read the topic
+                                <ArrowRight size={14} aria-hidden="true" />
+                            </Link>
+                        </section>
+                    ) : (
+                        item.background && (
+                            <section className={styles.section}>
+                                <h2 className={styles.sectionTitle}>Background</h2>
+                                <p className={styles.body}>{item.background}</p>
+                            </section>
+                        )
+                    )}
+
+                    {item.what_next && (
+                        <section className={styles.section} aria-labelledby="what-next">
+                            <h2 id="what-next" className={styles.sectionTitle}>What next</h2>
+                            <p className={styles.body}>{item.what_next}</p>
                         </section>
                     )}
 

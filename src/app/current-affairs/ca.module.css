@@ -691,3 +691,86 @@
 }
 
 .readFull:hover { border-color: var(--link-text, #2563EB); }
+
+/* One-line summary under the headline */
+.summaryLine {
+    margin: 12px 0 0;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    max-width: 65ch;
+}
+
+.subTitle {
+    font-size: 0.9375rem;
+    font-weight: 700;
+    margin: 18px 0 10px;
+    color: var(--text-primary);
+}
+
+/* Concept box: the static topic behind the story, from its topic page */
+.concept {
+    margin-top: 36px;
+    max-width: 70ch;
+    padding: 18px 20px;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--secondary, #0D9488);
+    border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+    background: var(--bg-secondary);
+}
+
+.concept .body + .points { margin-top: 12px; }
+
+.conceptHead {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.conceptTitle {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0;
+    font-size: 1.0625rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: var(--text-primary);
+}
+
+.conceptKicker {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--teal-text, #0F766E);
+}
+
+.draft {
+    flex: none;
+    padding: 2px 8px;
+    border-radius: var(--radius-sm);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--rewards-text, #B45309);
+    background: color-mix(in srgb, #F59E0B 12%, transparent);
+}
+
+.conceptLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    margin-top: 6px;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--link-text, #2563EB);
+    text-decoration: none;
+}
+
+.conceptLink:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+a.topic { text-decoration: none; transition: border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1); }
+a.topic:hover { border-color: var(--border-active); color: var(--text-primary); }
+a.topic:focus-visible { outline: 2px solid var(--border-active); outline-offset: 2px; }

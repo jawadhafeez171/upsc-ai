@@ -14,7 +14,7 @@ export default async function CurrentAffairsPage({ searchParams }: { searchParam
     const items: ListItem[] = (day?.items ?? []).map((i) => ({
         id: i.id,
         headline: i.headline,
-        excerpt: excerpt(i.digest),
+        excerpt: i.summary_line || excerpt(i.digest),
         subject: i.subject_label,
         relevance: i.relevance,
         track: trackOf(i),

@@ -6,6 +6,17 @@ export interface CATag {
     hi: string;
     kn: string;
     primary: boolean;
+    /** The static topic page this tag belongs to ('' or missing when the topic has no page yet). */
+    topic?: string;
+}
+
+/** The static topic behind the story, taken from its topic page (src/data/topics). Not yet reviewed. */
+export interface CAConcept {
+    id: string;
+    label: string;
+    summary: string;
+    points: string[];
+    draft: boolean;
 }
 
 export interface CAMains {
@@ -61,9 +72,19 @@ export interface CAItem {
     image?: CAImage | null;
     facts?: CAFact[];
     headline: string;
+    /** One-sentence gist; missing or '' on notes written before it existed. */
+    summary_line?: string;
     digest: string;
+    /** Specific facts a Prelims question could test (newer notes). */
+    prelims?: string[];
+    /** The GS Mains theme and debate (newer notes; older notes use `why`). */
+    mains_text?: string;
+    /** Next stage of an unfinished story; '' when none. */
+    what_next?: string;
+    /** Older notes: "Why it matters" and a model-written background. */
     why: string;
     background: string;
+    concept?: CAConcept | null;
     tags: CATag[];
     mains: CAMains[];
     mcqs: CAMcq[];

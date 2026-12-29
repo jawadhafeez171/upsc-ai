@@ -1,5 +1,6 @@
 'use client';
 import { useState } from 'react';
+import Link from 'next/link';
 import { CheckCircle2, XCircle } from 'lucide-react';
 import { useAppStore } from '@/lib/store';
 import type { CAMcq, CATag } from '../types';
@@ -12,15 +13,16 @@ export function TopicChips({ tags }: { tags: CATag[] }) {
         <div className={styles.topics}>
             {tags.map((t) => {
                 const local = language === 'hi' || language === 'kn' ? t[language] : '';
-                return (
-                    <span
-                        key={t.id}
-                        className={`${styles.topic} ${t.primary ? styles.topicPrimary : ''}`}
-                        lang={local ? language : 'en'}
-                        title={local ? t.en : undefined}
-                    >
-                        {local || t.en}
-                    </span>
+                const props = {
+                    className: `${styles.topic} ${t.primary ? styles.topicPrimary : ''}`,
+                    lang: local ? language : 'en',
+                    title: local ? t.en : undefined,
+                };
+                // A tag whose topic has a static page links to it
+                return t.topic ? (
+                    <Link key={t.id} href={`/topics/${t.topic}`} {...props}>{local || t.en}</Link>
+                ) : (
+                    <span key={t.id} {...props}>{local || t.en}</span>
                 );
             })}
         </div>
