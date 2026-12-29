@@ -1,0 +1,200 @@
+{
+ "id": "gsp.eco.0004",
+ "label": "National Income",
+ "path": [
+  "Economy",
+  "Basic Concepts & National Income"
+ ],
+ "subject": "eco",
+ "summary": "National income accounting measures the output, income and spending of an economy over a period. The topic covers GDP, GNP, NNP, GVA, the three measurement methods, nominal versus real output, the GDP deflator, base year revision and per capita income.",
+ "revision": [
+  "National income equals the money value of final goods and services produced; use final goods to avoid double counting.",
+  "GNP equals GDP plus net factor income from abroad; NNP equals GNP minus depreciation.",
+  "GVA equals output minus intermediate consumption; GDP at market price equals GVA plus net product taxes.",
+  "Real GDP changes only with quantities; GDP deflator equals nominal GDP divided by real GDP.",
+  "Double deflation deflates output and intermediate inputs separately; single deflation uses one index."
+ ],
+ "status": "draft",
+ "at_a_glance": "National income accounting measures the output, income and spending of an economy over a period. The topic covers GDP, GNP, NNP, GVA, the three measurement methods, nominal versus real output, the GDP deflator, base year revision and per capita income. Exams test definitions, the identities linking aggregates, and the logic of deflation and double deflation.",
+ "sections": [
+  {
+   "heading": "Core aggregates: GDP, GNP, NDP and NNP",
+   "body": "National income for a period is the money value of final goods and services produced in that period. Only final goods are counted, because counting intermediate goods as well would double count their value. It is not the same as the sum of consumption and investment spending alone. Gross Domestic Product (GDP) is the money value of final goods and services produced within the country's territory in a financial year, whatever the nationality of the producer. Gross National Product (GNP) counts output produced by the country's residents, wherever located. Hence GNP equals GDP plus net factor income from abroad (NFIA). If NFIA is negative, GNP is less than GDP. Depreciation, also called consumption of fixed capital, is the wear and tear of capital stock. Deducting it gives the net aggregates: Net Domestic Product (NDP) equals GDP minus depreciation, and Net National Product (NNP) equals GNP minus depreciation. If NDP is greater than NNP, NFIA must be negative. NCERT Class 12, Introductory Macroeconomics explains these accounting identities in its national income chapter."
+  },
+  {
+   "heading": "Value added, market price and factor cost",
+   "body": "Gross Value Added (GVA) of a producer or sector is its output minus intermediate consumption, the inputs bought from other producers. Summing GVA across all sectors gives the total without double counting. Net Value Added is GVA minus depreciation. GVA plus net product taxes (taxes on products minus subsidies on products) gives GDP at market prices. Factor cost values output using only the factor incomes paid, so it excludes all taxes and adds back subsidies. Basic prices exclude product taxes and include subsidies on products. Market price includes all taxes and excludes subsidies, so market price GDP is the figure reported as the headline GDP. In sectoral terms, the primary sector is agriculture, the secondary sector is industry, and the tertiary sector covers services such as trade, transport, banking, education, health, administration and personal services like those of washermen, barbers and cobblers."
+  },
+  {
+   "heading": "Three methods of measurement",
+   "body": "National income can be measured by three methods that should give the same result in principle. The production method adds up the value added by all sectors. The income method adds up factor incomes earned in production: compensation of employees, rent, interest, profit and mixed income of the self-employed. The expenditure method adds up final spending: private consumption, government consumption, gross capital formation and net exports (exports minus imports). Personal income is a related concept. It is the income received by households before direct personal taxes, and it is derived from national income by removing undistributed profits and certain other items and adding transfer payments from government and firms. Functional distribution of income refers to the split of national income among the owners of land, labour, capital and entrepreneurship."
+  },
+  {
+   "heading": "Nominal and real GDP, the deflator and double deflation",
+   "body": "Nominal GDP values output at current prices. Real GDP values output at constant prices of a chosen base year, so it changes only when physical quantities change. This is why a fall in prices alone does not change real output when quantities are unchanged. The GDP deflator is the ratio of nominal GDP to real GDP, usually expressed multiplied by 100. It covers all goods and services included in GDP, which makes it the broadest measure of price change, unlike fixed basket indices such as the Consumer Price Index. Single deflation deflates nominal output with one price index. Double deflation deflates output and intermediate inputs separately, each by its own price index, to get real GVA. Adding a single input price index to both sides is not double deflation. NCERT Class 11, Statistics for Economics covers index numbers and the base year concept that underlie deflators. Base year revision updates the base year of GDP and price indices periodically. From 2026 the GDP and IIP base is 2022-23, and the CPI base is 2024."
+  },
+  {
+   "heading": "Per capita income, PPP and the National Statistics Office",
+   "body": "Per capita income is national income divided by population, and it is the usual measure of average living standards, though it says nothing about distribution. Comparing incomes across countries needs a common yardstick. Purchasing Power Parity (PPP) converts incomes using the prices of a common basket of goods and services, which corrects for differences in price levels. A large non-commercialised sector, where output is produced and consumed without passing through markets, makes international income comparisons difficult, because such output is hard to value. In India, GDP is estimated by the National Statistics Office under the Ministry of Statistics and Programme Implementation (MoSPI). It was formed in 2019 by merging the Central Statistical Organisation and the National Sample Survey Office. NCERT Class 11, Indian Economic Development discusses national income estimation and India's growth record. Dadabhai Naoroji made the first estimate of India's national income, and William Digby also worked on estimating national income and per capita income. High frequency indicators such as power consumption, the IIP general index and the 10-year G-sec yield track the economy between official estimates."
+  },
+  {
+   "heading": "Macro links: multiplier, paradox of thrift and output gaps",
+   "body": "In a closed economy with no taxes, the investment multiplier equals 1 divided by the marginal propensity to save, which equals one minus the marginal propensity to consume. A higher marginal propensity to consume therefore gives a larger multiplier. The paradox of thrift, popularised by John Maynard Keynes, holds that when everyone tries to save a larger share of income, aggregate income falls and total saving may fall or stay unchanged. Crowding out and crowding in describe the effects of government borrowing on private investment and are different ideas. An inflationary gap is the amount by which equilibrium real GDP exceeds full employment GDP, and a recessionary gap is the amount by which it falls short. NCERT Class 12, Introductory Macroeconomics develops the multiplier and the consumption function in this way."
+  }
+ ],
+ "tables": [
+  {
+   "title": "Aggregates and their identities",
+   "columns": [
+    "Aggregate",
+    "Identity",
+    "What it covers"
+   ],
+   "rows": [
+    [
+     "GDP",
+     "Final output produced in the period",
+     "Production within domestic territory"
+    ],
+    [
+     "GNP",
+     "GDP plus net factor income from abroad",
+     "Production by residents of the country"
+    ],
+    [
+     "NDP",
+     "GDP minus depreciation",
+     "Net output within territory"
+    ],
+    [
+     "NNP",
+     "GNP minus depreciation",
+     "Net output of residents"
+    ],
+    [
+     "GVA",
+     "Output minus intermediate consumption",
+     "Value added by a producer or sector"
+    ],
+    [
+     "Net value added",
+     "GVA minus depreciation",
+     "Net value added by a producer or sector"
+    ],
+    [
+     "GDP at market price",
+     "GVA plus net product taxes",
+     "Includes all taxes, excludes subsidies"
+    ]
+   ]
+  },
+  {
+   "title": "Methods of measuring national income",
+   "columns": [
+    "Method",
+    "What is added up",
+    "Identity or form"
+   ],
+   "rows": [
+    [
+     "Production (value added)",
+     "Value added by all sectors",
+     "Sum of GVA across sectors"
+    ],
+    [
+     "Income",
+     "Factor incomes earned in production",
+     "Wages, rent, interest, profit, mixed income"
+    ],
+    [
+     "Expenditure",
+     "Final spending on goods and services",
+     "C plus G plus I plus (X minus M)"
+    ]
+   ]
+  }
+ ],
+ "key_facts": [
+  {
+   "term": "National income",
+   "fact": "Money value of final goods and services produced in a period; avoids double counting."
+  },
+  {
+   "term": "GDP vs GNP",
+   "fact": "GDP counts production within territory; GNP counts production by residents, via net factor income from abroad."
+  },
+  {
+   "term": "NNP",
+   "fact": "GNP minus depreciation, also called net national product."
+  },
+  {
+   "term": "GVA",
+   "fact": "Output minus intermediate consumption; GDP equals GVA plus net product taxes."
+  },
+  {
+   "term": "GDP deflator",
+   "fact": "Ratio of nominal to real GDP, the broadest measure of price change."
+  },
+  {
+   "term": "Double deflation",
+   "fact": "Deflating output and intermediate inputs separately, each with its own price index, to get real GVA."
+  },
+  {
+   "term": "Investment multiplier",
+   "fact": "In a closed economy with no taxes, equals 1 divided by the marginal propensity to save."
+  },
+  {
+   "term": "Per capita income",
+   "fact": "National income divided by population."
+  },
+  {
+   "term": "Purchasing Power Parity",
+   "fact": "Compares incomes using the prices of a common basket of goods and services."
+  },
+  {
+   "term": "National Statistics Office",
+   "fact": "MoSPI body estimating GDP; formed in 2019 by merging the CSO and NSSO."
+  }
+ ],
+ "how_asked": "Priority questions test definitions and the logic of aggregates: which measure counts domestic or resident output, what national income means, and what growth or per capita trends can and cannot show. Statements on deflators test whether a reader knows that real values change only with quantities and that double deflation uses separate price indices for output and inputs. Option sets often pair a correct statement with a plausible false one, such as calling a single input-price adjustment double deflation or assuming all economies deflate inputs and outputs the same way. Questions rarely ask for numbers; they ask for the correct concept, identity or definition, and they sometimes test a neighbouring idea such as the non-commercial sector or per capita versus total income.",
+ "confusions": [
+  "GDP and GNP: GDP is territorial, GNP is residence based. The difference is net factor income from abroad, which can be negative.",
+  "Factor cost and market price: factor cost excludes all taxes and adds back subsidies; market price includes taxes and excludes subsidies.",
+  "Nominal and real GDP: nominal uses current prices and real uses base year prices; the deflator is their ratio, not a measure of quantity.",
+  "Single and double deflation: single deflation uses one index for output; double deflation uses separate indices for output and intermediate inputs.",
+  "Paradox of thrift and crowding out: the paradox concerns collective saving reducing income; crowding out concerns government borrowing reducing private investment."
+ ],
+ "mains_angle": [
+  "National income growth can rise while per capita income and employment lag, so growth must be read with per capita and distributional measures.",
+  "Sectoral shares of GVA show how services dominate output while agriculture still supports a large share of employment, which links growth to unemployment and underemployment."
+ ],
+ "karnataka_angle": "Karnataka estimates its own State Domestic Product, GSDP, which is the state analogue of GDP, and Net State Domestic Product is derived from it by deducting consumption of fixed capital. The state's Directorate of Economics and Statistics compiles these estimates at current and constant prices, and state budgets discuss sector growth in agriculture, industry and services, as well as per capita GSDP. Questions often ask students to compare state and national per capita figures or to identify which sector's growth rose or fell, so the concepts of value added, real versus nominal output and per capita income apply directly.",
+ "quick_revision": [
+  "National income equals the money value of final goods and services produced; use final goods to avoid double counting.",
+  "GNP equals GDP plus net factor income from abroad; NNP equals GNP minus depreciation.",
+  "GVA equals output minus intermediate consumption; GDP at market price equals GVA plus net product taxes.",
+  "Real GDP changes only with quantities; GDP deflator equals nominal GDP divided by real GDP.",
+  "Double deflation deflates output and intermediate inputs separately; single deflation uses one index."
+ ],
+ "references": [
+  "NCERT Class 11, Indian Economic Development",
+  "NCERT Class 11, Statistics for Economics",
+  "NCERT Class 12, Introductory Macroeconomics"
+ ],
+ "pyq": {
+  "count": 66,
+  "years": [
+   2002,
+   2026
+  ],
+  "by_exam": {
+   "KEA": 18,
+   "UPSC CAPF": 13,
+   "UPSC EPFO": 9,
+   "UPSC CSE": 8,
+   "KPSC KAS": 7,
+   "Karnataka Police Constable": 6,
+   "Karnataka Police SI": 5
+  }
+ }
+}

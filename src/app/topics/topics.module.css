@@ -1,0 +1,117 @@
+/* Static topic pages. Layout pieces (page, header, aside, key facts, lists) come from ca.module.css. */
+
+.draft {
+    padding: 2px 8px;
+    border-radius: var(--radius-sm);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--rewards-text, #B45309);
+    background: color-mix(in srgb, #F59E0B 12%, transparent);
+}
+
+.summary {
+    margin: 12px 0 0;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    color: var(--text-secondary);
+}
+
+.weight {
+    margin: 12px 0 0;
+    font-size: 0.875rem;
+    line-height: 1.55;
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.weight strong { color: var(--text-primary); font-weight: 700; }
+
+.block { margin: 0 0 32px; max-width: 70ch; scroll-margin-top: 96px; }
+
+.prose {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.75;
+    color: var(--text-primary);
+}
+
+.list {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--text-primary);
+}
+
+.list li + li { margin-top: 8px; }
+.list li::marker { color: var(--text-muted); }
+
+.callout {
+    padding: 16px 20px;
+    border-left: 3px solid var(--secondary, #0D9488);
+    border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+    background: var(--bg-secondary);
+}
+
+.tableWrap {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    background: var(--bg-secondary);
+}
+
+.tableWrap:focus-visible { outline: 2px solid var(--border-active); outline-offset: 2px; }
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+}
+
+.caption {
+    caption-side: top;
+    text-align: left;
+    padding: 14px 16px 10px;
+    font-size: 0.875rem;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.table th,
+.table td {
+    padding: 9px 16px;
+    text-align: left;
+    vertical-align: top;
+    border-top: 1px solid var(--border);
+}
+
+.table thead th {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+.table tbody th { font-weight: 600; color: var(--text-primary); }
+.table td { color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+
+.contents {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 0.875rem;
+    line-height: 1.45;
+}
+
+.contents li + li { margin-top: 6px; }
+
+.contents a {
+    color: var(--text-secondary);
+    text-decoration: none;
+}
+
+.contents a:hover { color: var(--link-text, #2563EB); }
+
+.subject { margin-top: 40px; }
+.subject > h2 { margin-bottom: 16px; }

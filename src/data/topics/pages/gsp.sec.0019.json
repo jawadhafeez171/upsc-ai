@@ -1,0 +1,238 @@
+{
+ "id": "gsp.sec.0019",
+ "label": "Cyber Threats & Cyber Crime",
+ "path": [
+  "Internal Security",
+  "Cyber Security & Communication Networks"
+ ],
+ "subject": "sec",
+ "summary": "This topic covers the main types of cyber attacks and online frauds, the terms used to describe them, and the Indian and international agencies and frameworks that respond to them.",
+ "revision": [
+  "Malware covers viruses, worms and trojans; ransomware encrypts files and demands payment, as with WannaCry in 2017.",
+  "Hacking is unauthorised access; cracking is illegal breaking in; spoofing disguises a source; identity theft poses as another person.",
+  "CERT-In (2004) is the nodal agency; service providers, data centres and body corporates must report incidents, within six hours for some.",
+  "I4C (2020, MHA) runs the cybercrime portal and the 1930 helpline; Cyber Surakshit Bharat (2018) trains government officials.",
+  "Budapest Convention (2001) is the Council of Europe treaty India has not joined; UN Convention against Cybercrime was adopted in 2024."
+ ],
+ "status": "draft",
+ "at_a_glance": "This topic covers the main types of cyber attacks and online frauds, the terms used to describe them, and the Indian and international agencies and frameworks that respond to them. Exams test definitions, the agencies and their years of setting up, reporting duties, and the major incidents.",
+ "sections": [
+  {
+   "heading": "Types of cyber attacks",
+   "body": "Malware is a broad term for malicious software, and it includes viruses, worms and trojans. A virus attaches itself to files or programmes and spreads when they are shared. A worm spreads on its own across networks, while a trojan looks harmless but hides a malicious function. Ransomware encrypts a victim's files and demands payment, usually in cryptocurrency, for the key to unlock them. WannaCry, which spread worldwide in 2017 by exploiting a Windows vulnerability, is a well-known example. Phishing uses fake emails, messages or websites to trick people into revealing passwords or bank details. Distributed Denial of Service (DDoS) attacks flood a server or network with traffic from many sources so that genuine users cannot reach it. Spyware secretly gathers information from a device, and Pegasus is the best-known example in India's debate. A zero-day attack exploits a software flaw that the vendor does not yet know about or has not yet patched. Antivirus software, firewalls, encryption and safe practices such as updating software and avoiding unknown links are the standard defences."
+  },
+  {
+   "heading": "Hacking, cracking, spoofing and identity theft",
+   "body": "Hacking means gaining unauthorised access to computer systems or data. Cracking refers to illegally breaking into systems and is also called criminal hacking or electronic trespassing. Not all hacking is criminal, since ethical hackers test systems with the owner's permission. Spoofing means disguising a communication or its source so that it appears to come from a trusted party. Email spoofing and IP spoofing are common forms. Identity theft is different: it is the crime of collecting another person's personal information and posing as that individual. A man in the middle attack is a cyber security attack in which an attacker secretly intercepts and possibly alters communication between two parties who believe they are talking to each other. Clickjacking tricks web users into clicking hidden elements or revealing confidential information. Jailbreaking gives users the ability to install unauthorised software on certain phones, such as iPhones, and is not a form of cyber attack on others."
+  },
+  {
+   "heading": "Digital arrest scams and cyber fraud",
+   "body": "In digital arrest scams, fraudsters phone or video-call victims while posing as police, customs, central agency or other government officials. They claim that the victim is involved in a crime, such as money laundering or drug trafficking, and keep the person under constant surveillance on a call or video link. The victim is then pressured to transfer money to accounts the caller controls, often in the name of verification or bail. Digital arrest is not a legal process, and no genuine agency arrests a person through a phone or video call. Such frauds are a form of extortion carried out through digital channels. Cyber crime in general is a crime committed through a computer, mobile phone or internet network, and it is different from conventional crimes such as murder, chain-snatching or vehicle theft. Cyber insurance for individuals generally pays for loss of funds, restoration of a computer system after malware, hiring a specialist during cyber extortion, and legal defence costs, but it typically does not replace hardware that has been wilfully damaged."
+  },
+  {
+   "heading": "Major incidents and Indian agencies",
+   "body": "CERT-In, the Indian Computer Emergency Response Team, was set up in 2004 as the national agency for cyber security incident response in India. It issues alerts and advisories, coordinates responses to incidents and acts as the nodal agency. The Indian Cyber Crime Coordination Centre (I4C) was set up in 2020 under the Ministry of Home Affairs. It runs the national cybercrime reporting portal and the 1930 helpline for reporting financial cyber fraud. Cyber Surakshit Bharat, launched in 2018, trains government officials in cyber security. The Tri-service Defence Cyber Agency and the Defence Space Agency were set up in 2019 to handle cyber and space matters for the armed forces. The AIIMS ransomware attack of 2022 disrupted services at the premier hospital and drew attention to the vulnerability of critical institutions. The Pegasus spyware row of 2021 raised questions about the surveillance of citizens and the need for legal safeguards. Both incidents are used to illustrate the types of threats discussed in this topic."
+  },
+  {
+   "heading": "Reporting duties and international frameworks",
+   "body": "Under CERT-In's guidelines, service providers, data centres and body corporates are legally required to report cyber security incidents to CERT-In. Data centres and service providers must report breaches within six hours. VPN providers must retain user data for five years and share records with authorities when required. India's National Cyber Security Policy, 2013 is the country's main policy document on cyber security, and a new strategy has been drafted. The Budapest Convention, adopted by the Council of Europe in 2001, is the leading treaty on cybercrime, and India is not a party to it. The United Nations Convention against Cybercrime, adopted in 2024, is the first UN treaty on cybercrime. Cyber crime investigation also depends on the state's duty to protect citizens' rights, which connects law enforcement to the wider idea of the state's responsibility toward its people."
+  }
+ ],
+ "tables": [
+  {
+   "title": "Types of cyber attacks and examples",
+   "columns": [
+    "Term",
+    "What it does",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Malware",
+     "Malicious software including viruses, worms and trojans",
+     "Umbrella term for all such software"
+    ],
+    [
+     "Virus",
+     "Attaches to files and spreads when they are shared",
+     "Melissa, a macro virus spread by email attachments"
+    ],
+    [
+     "Boot-sector virus",
+     "Infects the start-up area of a disk",
+     "Brain, known from the 1980s"
+    ],
+    [
+     "Ransomware",
+     "Encrypts files and demands payment for the key",
+     "WannaCry (2017), Clop"
+    ],
+    [
+     "Phishing",
+     "Fake messages that trick users into giving credentials",
+     "Fake bank or government emails"
+    ],
+    [
+     "DDoS attack",
+     "Floods a server with traffic to stop genuine access",
+     "Distributed attack from many sources"
+    ],
+    [
+     "Spyware",
+     "Secretly gathers information from a device",
+     "Pegasus"
+    ],
+    [
+     "Zero-day attack",
+     "Exploits a flaw not yet known or patched",
+     "Targets unknown software vulnerabilities"
+    ],
+    [
+     "Man in the middle",
+     "Intercepts and may alter communication between two parties",
+     "Attacker sits between sender and receiver"
+    ],
+    [
+     "Clickjacking",
+     "Tricks users into clicking hidden elements",
+     "Hidden buttons on web pages"
+    ]
+   ]
+  },
+  {
+   "title": "Indian agencies and international frameworks",
+   "columns": [
+    "Name",
+    "Set up or adopted",
+    "Role"
+   ],
+   "rows": [
+    [
+     "CERT-In",
+     "2004",
+     "Nodal agency for cyber security incident response in India"
+    ],
+    [
+     "Indian Cyber Crime Coordination Centre",
+     "2020",
+     "Runs cybercrime portal and 1930 helpline under MHA"
+    ],
+    [
+     "Cyber Surakshit Bharat",
+     "2018",
+     "Trains government officials in cyber security"
+    ],
+    [
+     "Defence Cyber Agency",
+     "2019",
+     "Tri-service agency for cyber matters of armed forces"
+    ],
+    [
+     "Defence Space Agency",
+     "2019",
+     "Handles space matters for the armed forces"
+    ],
+    [
+     "National Cyber Security Policy",
+     "2013",
+     "India's main cyber security policy document"
+    ],
+    [
+     "Budapest Convention",
+     "2001",
+     "Council of Europe cybercrime treaty; India not a party"
+    ],
+    [
+     "UN Convention against Cybercrime",
+     "Adopted 2024",
+     "First UN treaty on cybercrime"
+    ]
+   ]
+  }
+ ],
+ "key_facts": [
+  {
+   "term": "CERT-In",
+   "fact": "Indian Computer Emergency Response Team, set up in 2004, the nodal agency for cyber incident response."
+  },
+  {
+   "term": "Mandatory reporting",
+   "fact": "Service providers, data centres and body corporates must report cyber security incidents to CERT-In."
+  },
+  {
+   "term": "Six-hour rule",
+   "fact": "Data centres and service providers must report cyber security breaches within six hours under CERT-In guidelines."
+  },
+  {
+   "term": "I4C",
+   "fact": "Indian Cyber Crime Coordination Centre, set up in 2020 under the Ministry of Home Affairs, with the 1930 helpline."
+  },
+  {
+   "term": "Malware",
+   "fact": "Broad term for malicious software such as viruses, worms and trojans."
+  },
+  {
+   "term": "Hacking vs cracking",
+   "fact": "Hacking means unauthorised access; cracking is illegally breaking in, also called criminal hacking."
+  },
+  {
+   "term": "Spoofing",
+   "fact": "Disguising a communication or source to appear trusted; it is not identity theft."
+  },
+  {
+   "term": "Identity theft",
+   "fact": "Collecting another person's personal information and posing as that individual."
+  },
+  {
+   "term": "Melissa",
+   "fact": "A macro virus that spread through email attachments."
+  },
+  {
+   "term": "Budapest Convention",
+   "fact": "Council of Europe cybercrime treaty of 2001; India is not a party."
+  },
+  {
+   "term": "Digital arrest",
+   "fact": "A fraud in which callers pose as officials to extort money; it is not a legal arrest."
+  }
+ ],
+ "how_asked": "Questions on this topic test definitions of attack terms such as malware, spoofing, hacking, cracking, clickjacking and man in the middle attack, often in the form of a term matched to its meaning or an option asking which context a term belongs to. Prelims items on UPSC CSE and state exams also ask which bodies must report incidents, which agency handles which role, and the reporting timelines. Passage-based inference questions appear in UPSC CSE, where the correct option is a cautious conclusion drawn from the passage, such as that computers are not completely safe or that some IoT devices pose internet security threats. Questions usually avoid policy details beyond the main facts, and they often offer distractors that name fictional agencies or unrelated fields such as sports or tax.",
+ "confusions": [
+  "Virus, worm and trojan: a virus needs a host file to spread, a worm spreads on its own across networks, and a trojan disguises itself as a harmless programme.",
+  "Hacking and cracking: hacking covers any unauthorised access, including ethical testing with permission, while cracking is the illegal, criminal form.",
+  "Spoofing and identity theft: spoofing disguises the source of a communication, whereas identity theft means collecting personal details and posing as the person.",
+  "CERT-In and I4C: CERT-In handles technical incident response and reporting, while I4C under the Ministry of Home Affairs runs the cybercrime portal and the 1930 helpline.",
+  "Budapest Convention and UN Convention against Cybercrime: the Budapest Convention dates from 2001 and India is not a party, while the UN treaty was adopted in 2024 as the first UN cybercrime treaty."
+ ],
+ "mains_angle": [
+  "Cyber threats such as ransomware, phishing and digital arrest scams can damage public trust, so institutions need both technical defences and public awareness.",
+  "Information warfare and fake news spread through social media blur the line between cyber attacks and manipulation of public opinion, requiring coordinated state and citizen responses."
+ ],
+ "karnataka_angle": "",
+ "quick_revision": [
+  "Malware covers viruses, worms and trojans; ransomware encrypts files and demands payment, as with WannaCry in 2017.",
+  "Hacking is unauthorised access; cracking is illegal breaking in; spoofing disguises a source; identity theft poses as another person.",
+  "CERT-In (2004) is the nodal agency; service providers, data centres and body corporates must report incidents, within six hours for some.",
+  "I4C (2020, MHA) runs the cybercrime portal and the 1930 helpline; Cyber Surakshit Bharat (2018) trains government officials.",
+  "Budapest Convention (2001) is the Council of Europe treaty India has not joined; UN Convention against Cybercrime was adopted in 2024."
+ ],
+ "references": [
+  "NCERT Class 12, Contemporary World Politics",
+  "NCERT Class 11, Political Theory"
+ ],
+ "pyq": {
+  "count": 39,
+  "years": [
+   2007,
+   2026
+  ],
+  "by_exam": {
+   "KEA": 14,
+   "Karnataka Police SI": 9,
+   "Karnataka Police Constable": 5,
+   "UPSC CAPF": 5,
+   "UPSC CSE": 5,
+   "KPSC KAS": 1
+  }
+ }
+}

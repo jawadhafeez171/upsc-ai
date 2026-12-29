@@ -1,0 +1,123 @@
+{
+ "id": "gsp.sec.0021",
+ "label": "Critical Infrastructure & Data Security",
+ "path": [
+  "Internal Security",
+  "Cyber Security & Communication Networks"
+ ],
+ "subject": "sec",
+ "summary": "Critical Infrastructure and Data Security covers protecting the power, banking, telecom and transport systems whose failure would hurt national security, the data they hold, and the supply chains that supply their equipment.",
+ "revision": [
+  "NCIIPC was set up in 2014 under NTRO as the nodal agency for critical information infrastructure protection.",
+  "IT Act Section 70 defines critical information infrastructure; Section 70A makes NCIIPC the nodal agency.",
+  "Public Key Infrastructure is a digital security framework, not food, health or transport infrastructure.",
+  "RBI's 2018 payment data directive requires storage of payment data only in India, without public sector ownership.",
+  "Trusted Telecom Sources (2021) requires telecom equipment to come from trusted sources, securing the supply chain."
+ ],
+ "status": "draft",
+ "at_a_glance": "Critical Infrastructure and Data Security covers protecting the power, banking, telecom and transport systems whose failure would hurt national security, the data they hold, and the supply chains that supply their equipment. Exams test the body that guards this (NCIIPC), the legal basis under the Information Technology Act, 2000, data localisation, trusted telecom sources, and digital security tools such as Public Key Infrastructure.",
+ "sections": [
+  {
+   "heading": "Critical information infrastructure and NCIIPC",
+   "body": "Critical information infrastructure means the power, banking, telecom and transport systems whose failure would hurt national security. The Information Technology Act, 2000 defines it in Section 70 as a computer resource whose incapacitation would have a debilitating impact on national security, the economy, public health or safety. Section 70A names the National Critical Information Infrastructure Protection Centre, or NCIIPC, as the national nodal agency for protecting such resources. NCIIPC was set up in 2014 under the National Technical Research Organisation (NTRO). Its work is protective: it identifies critical systems, advises operators on security practices, and responds to threats against them. Do not confuse it with CERT-In, which handles cyber incident response across Indian cyberspace more broadly and sits under the Ministry of Electronics and Information Technology. The protected sectors are physical and digital systems that keep the country running, so the idea covers more than computer networks alone."
+  },
+  {
+   "heading": "Public Key Infrastructure and digital security",
+   "body": "Public Key Infrastructure, or PKI, is a framework for digital security. It uses public-key cryptography, in which a pair of linked keys is used, and digital certificates that bind a key to an identity, so that electronic communication can be authenticated and secured. PKI is digital security infrastructure. It is not food security infrastructure, nor health care, education, telecommunication or transportation infrastructure, which are the physical or social systems in the other categories. Under the Information Technology Act, 2000, an electronic record can be authenticated by a digital signature created with an asymmetric cryptosystem and hash function (Section 3). A digital signature is an electronic method of signing a document that ensures its original content is unchanged. It is not an electronic record that identifies the certifying authority, and it is not by itself a proof of identity for access to a server. Identity is linked through the digital signature certificate issued by a certifying authority, which binds a public key to its holder."
+  },
+  {
+   "heading": "Data localisation and payment system data",
+   "body": "Data localisation means requiring that data be stored within the country, so that it stays secure and remains accessible to the country's authorities. In 2018 the Reserve Bank of India issued a directive on storage of payment system data, popularly called the data diktat. It required payment system operators to ensure that the entire data relating to the payment systems they operate is stored in a system only in India. The directive did not require these systems to be owned and operated by public sector enterprises; operators can be private firms, and the rule concerns where data is stored, not who owns the systems. The directive also required a system audit report on compliance, submitted to the RBI, and it did not make the Comptroller and Auditor General the recipient. Localisation is different from data protection, which concerns how personal data is collected, used and shared. The European Union's General Data Protection Regulation was adopted in April 2016 and applied from 25 May 2018. It is a data protection law that does not itself require localisation, but it allows transfers outside the EU under safeguards."
+  },
+  {
+   "heading": "Trusted telecom sources and the personal data protection law",
+   "body": "Telecom networks are critical infrastructure, and equipment inside them can become an entry point for attacks, so security concerns extend to the supply chain. The 2021 rule that telecom equipment must come from trusted sources, known as Trusted Telecom Sources, addresses this by requiring network gear to come from trusted suppliers. India's Digital Personal Data Protection Act, 2023 governs the processing of digital personal data and builds on consent and the duties of those who process data. Its rules were notified in 2025, as of 2025. The Act concerns how personal data is handled, so it sits alongside, and does not replace, the storage rules for critical systems."
+  },
+  {
+   "heading": "Constitutional basis of privacy",
+   "body": "Privacy has a constitutional basis as well as a statutory one. The Supreme Court has read the right to privacy into Article 21 of the Constitution, which guarantees protection of life and personal liberty. This places data protection within citizens' fundamental rights, so that the state's power to collect and store data is limited by the need to protect privacy. Interconnected devices show why this matters: they bring comfort and efficiency to users, but they also create security risks and privacy risks for home users. Students can read the framework of fundamental rights in NCERT Class 11, Indian Constitution at Work, which helps place privacy within citizens' rights."
+  }
+ ],
+ "tables": [],
+ "key_facts": [
+  {
+   "term": "NCIIPC",
+   "fact": "Set up in 2014 under NTRO; national nodal agency for protecting critical information infrastructure."
+  },
+  {
+   "term": "Critical information infrastructure",
+   "fact": "Power, banking, telecom and transport systems whose failure would hurt national security."
+  },
+  {
+   "term": "IT Act Section 70",
+   "fact": "Defines critical information infrastructure as a computer resource whose incapacitation has a debilitating impact on security, economy, health or safety."
+  },
+  {
+   "term": "Public Key Infrastructure",
+   "fact": "Digital security framework using digital certificates and public-key cryptography to authenticate and secure communication."
+  },
+  {
+   "term": "PKI category",
+   "fact": "Belongs to digital security infrastructure, not food, health, education or transport infrastructure."
+  },
+  {
+   "term": "Data localisation",
+   "fact": "Requirement to store data within the country for security and access."
+  },
+  {
+   "term": "RBI payment data directive",
+   "fact": "Payment system data must be stored only in systems in India; it does not require public sector ownership."
+  },
+  {
+   "term": "Digital signature",
+   "fact": "Electronic method of signing a document that ensures its original content is unchanged."
+  },
+  {
+   "term": "Trusted Telecom Sources",
+   "fact": "2021 rule requiring telecom equipment to come from trusted sources."
+  },
+  {
+   "term": "GDPR",
+   "fact": "European Union data protection law adopted April 2016 and applied from 25 May 2018."
+  }
+ ],
+ "how_asked": "Questions on this topic test precise definitions and the statement-based logic of directives and laws. Examiners ask which body protects critical information infrastructure, which infrastructure category Public Key Infrastructure belongs to, what a digital signature does, and what a payment data directive actually requires. Statements are often built so that one added clause, such as public sector ownership or submission to the Comptroller and Auditor General, makes an otherwise correct statement wrong. Questions also pair a foreign data law with its jurisdiction. Penalty amounts and detailed rule numbers are less central, so focus on what each body, rule and law does and whom it binds.",
+ "confusions": [
+  "NCIIPC versus CERT-In: NCIIPC protects critical information infrastructure in sectors such as power and banking, while CERT-In responds to cyber incidents across Indian cyberspace.",
+  "Digital signature versus digital certificate: the signature shows that a document is signed and unchanged, while the certificate, issued by a certifying authority, binds a public key to its holder.",
+  "Data localisation versus data protection: localisation fixes where data is stored, while data protection regulates how personal data is collected, used and shared. A law can have one without the other.",
+  "Critical information infrastructure versus critical infrastructure: the IT Act term centres on computer resources, while the wider idea includes physical systems such as power grids and transport networks."
+ ],
+ "mains_angle": [
+  "Cyber threats to critical infrastructure can enter through telecom equipment supply chains, linking trusted sourcing to national security and industrial policy.",
+  "Information warfare and fake news use the same digital networks, so protecting data and infrastructure is part of countering social media manipulation."
+ ],
+ "karnataka_angle": "Karnataka's e-Sahamathi is a state portal for consent-based data sharing, in which a data holder agrees to share data with other agencies. The principle matches the national personal data protection law: data is used only for the purpose the person consented to. The government acts as custodian of such data and carries duties to protect it and use it within that consent. Consent, custodianship and monetisation are distinct ideas; a custodian holds data for the consented purpose and does not gain an automatic right to sell it.",
+ "quick_revision": [
+  "NCIIPC was set up in 2014 under NTRO as the nodal agency for critical information infrastructure protection.",
+  "IT Act Section 70 defines critical information infrastructure; Section 70A makes NCIIPC the nodal agency.",
+  "Public Key Infrastructure is a digital security framework, not food, health or transport infrastructure.",
+  "RBI's 2018 payment data directive requires storage of payment data only in India, without public sector ownership.",
+  "Trusted Telecom Sources (2021) requires telecom equipment to come from trusted sources, securing the supply chain."
+ ],
+ "references": [
+  "Information Technology Act, 2000, Sections 3, 70, 70A",
+  "Digital Personal Data Protection Act, 2023",
+  "Constitution of India, Articles 21",
+  "NCERT Class 11, Indian Constitution at Work"
+ ],
+ "pyq": {
+  "count": 10,
+  "years": [
+   2019,
+   2025
+  ],
+  "by_exam": {
+   "UPSC CSE": 6,
+   "KEA": 1,
+   "KPSC KAS": 1,
+   "Karnataka Police SI": 1,
+   "UPSC CAPF": 1
+  }
+ }
+}
