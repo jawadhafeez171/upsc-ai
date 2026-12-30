@@ -27,6 +27,8 @@ export interface TopicTable {
 export interface TopicPage extends TopicRow {
     at_a_glance?: string;
     sections?: { heading: string; body: string }[];
+    /** The sections as short note points ("lead: fact"), when the conversion pass kept them. */
+    section_points?: { heading: string; points: { lead: string; text: string }[] }[];
     tables?: TopicTable[];
     key_facts?: { term: string; fact: string }[];
     how_asked?: string;

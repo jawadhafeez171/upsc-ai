@@ -5,7 +5,7 @@ import { ArrowLeft } from 'lucide-react';
 import { CONTACT_EMAIL, mailto } from '@/lib/contact';
 import { formatDate } from '../../current-affairs/data';
 import { TOPICS, loadTopic, notesFor } from '../data';
-import { Rich, SectionBody } from '../RichText';
+import { Rich, SectionBody, SectionPoints } from '../RichText';
 import ca from '../../current-affairs/ca.module.css';
 import styles from '../topics.module.css';
 
@@ -35,6 +35,7 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
     const notes = notesFor(t.id);
     const exams = Object.entries(t.pyq.by_exam).sort((a, b) => b[1] - a[1]);
     const terms = (t.key_facts ?? []).map((f) => f.term);
+    const points = new Map((t.section_points ?? []).map((s) => [s.heading, s.points]));
     const contents = [
         ...sections.map((s) => ({ id: slug(s.heading), label: s.heading })),
         ...(t.key_facts?.length ? [{ id: 'key-facts', label: 'Key facts' }] : []),
@@ -78,7 +79,9 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
                     {sections.map((s) => (
                         <section key={s.heading} id={slug(s.heading)} className={styles.block}>
                             <h2 className={ca.sectionTitle}>{s.heading}</h2>
-                            <SectionBody text={s.body} terms={terms} />
+                            {points.get(s.heading)?.length
+                                ? <SectionPoints points={points.get(s.heading)!} terms={terms} />
+                                : <SectionBody text={s.body} terms={terms} />}
                         </section>
                     ))}
 

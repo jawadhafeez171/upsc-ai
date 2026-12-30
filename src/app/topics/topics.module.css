@@ -180,3 +180,29 @@
 .artTipNo { font-size: 0.6875rem; font-weight: 700; color: #A3B0C2; }
 
 :global([data-theme="dark"]) .artTip { background: #1E293B; }
+
+/* Sections written as note points: a bold lead, then the fact */
+.notePoints {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+}
+
+.notePoints li {
+    display: grid;
+    grid-template-columns: minmax(96px, 26%) 1fr;
+    gap: 12px;
+    padding-left: 12px;
+    border-left: 2px solid var(--border);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.noteLead { font-weight: 700; color: var(--text-primary); }
+.noteText { color: var(--text-secondary); }
+
+@media (max-width: 560px) {
+    .notePoints li { grid-template-columns: 1fr; gap: 2px; }
+}

@@ -38,3 +38,18 @@ export function SectionBody({ text, terms }: { text: string; terms: string[] }) 
         </>
     );
 }
+
+/** A section already written as note points: the bold lead, then the fact. */
+export function SectionPoints({ points, terms }: { points: { lead: string; text: string }[]; terms: string[] }) {
+    const used = new Set<string>();
+    return (
+        <ul className={styles.notePoints}>
+            {points.map((p, i) => (
+                <li key={i}>
+                    <span className={styles.noteLead}>{p.lead}</span>
+                    <span className={styles.noteText}><Rich text={p.text} terms={terms} used={used} /></span>
+                </li>
+            ))}
+        </ul>
+    );
+}
