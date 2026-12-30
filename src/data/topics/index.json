@@ -1424,6 +1424,42 @@
    "status": "draft"
   },
   {
+   "id": "gsp.env.0004",
+   "label": "Biogeochemical Cycles",
+   "path": [
+    "Environment & Ecology",
+    "Ecology"
+   ],
+   "subject": "env",
+   "summary": "Biogeochemical cycles describe how carbon, nitrogen, phosphorus, sulphur and water move between the atmosphere, oceans, soil, rocks and living things, so nutrients are reused rather than lost.",
+   "revision": [
+    "Nutrients cycle through ecosystems and are reused; energy flows one way and is lost as heat.",
+    "Photosynthesis removes carbon dioxide; respiration, decay of organic matter and volcanic action add it.",
+    "Nitrogen cycle steps: fixation, ammonification, nitrification and denitrification, with Rhizobium and Nitrobacter key agents.",
+    "Phosphorus is a sedimentary cycle with no major atmospheric phase; excess phosphate enriches water bodies.",
+    "Sulphur cycle: mineralisation, oxidation, assimilation and reduction; water cycle: evaporation, condensation and precipitation."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0005",
+   "label": "Ecological Succession & Interactions",
+   "path": [
+    "Environment & Ecology",
+    "Ecology"
+   ],
+   "subject": "env",
+   "summary": "Ecological succession describes how the species mix of an area changes over time towards a stable climax community, while niche and species interactions describe how organisms play their roles and affect one another.",
+   "revision": [
+    "Succession moves communities from pioneers towards a stable climax, starting on bare rock or after disturbance.",
+    "Lichens, a fungus-alga symbiosis, are the classic pioneers of primary succession.",
+    "Niche is a species' role in its community; habitat is only the place where it lives.",
+    "Commensalism: one benefits, the other unaffected; amensalism: one harmed, the other unaffected.",
+    "Keystone species have large effects beyond their numbers; ecotones show edge effects with higher diversity."
+   ],
+   "status": "draft"
+  },
+  {
    "id": "gsp.env.0006",
    "label": "Ecosystem Types",
    "path": [
@@ -1460,6 +1496,42 @@
    "status": "draft"
   },
   {
+   "id": "gsp.env.0009",
+   "label": "In-Situ Conservation",
+   "path": [
+    "Environment & Ecology",
+    "Biodiversity & Conservation"
+   ],
+   "subject": "env",
+   "summary": "The protected area network covers national parks, wildlife sanctuaries, conservation and community reserves, tiger reserves, biosphere reserves, eco-sensitive zones and sacred groves, with Ramsar wetlands and Biodiversity Heritage Sites as related designations.",
+   "revision": [
+    "National parks are most strictly protected; local people may not collect biomass from them.",
+    "Conservation and community reserves were added to the Wildlife Act by the 2002 amendment.",
+    "Tiger reserves are notified under Section 38V on NTCA recommendation; the core is Critical Tiger Habitat.",
+    "Biosphere reserves have core, buffer and transition zones; Nilgiri (1986) was India's first.",
+    "ESZs are notified under the EP Act, 1986 and regulate activity; BHS fall under the Biological Diversity Act, 2002."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0010",
+   "label": "Ex-Situ Conservation",
+   "path": [
+    "Environment & Ecology",
+    "Biodiversity & Conservation"
+   ],
+   "subject": "env",
+   "summary": "Ex situ conservation protects plants and animals outside their natural habitats, through botanical gardens, zoos, seed banks, gene banks and cryopreservation.",
+   "revision": [
+    "Ex situ means outside the natural habitat; in situ means inside it.",
+    "Botanical gardens and zoos are ex situ; biosphere reserves, national parks, wildlife sanctuaries and sacred groves are in situ.",
+    "TBGRI stands for Tropical Botanical Garden and Research Institute, Thiruvananthapuram, Kerala.",
+    "The Svalbard Global Seed Vault in Norway is a back-up store of duplicate seed collections.",
+    "Cryopreservation stores genetic material at very low temperatures, usually in liquid nitrogen."
+   ],
+   "status": "draft"
+  },
+  {
    "id": "gsp.env.0011",
    "label": "Threatened Species & IUCN Red List",
    "path": [
@@ -1478,6 +1550,42 @@
    "status": "draft"
   },
   {
+   "id": "gsp.env.0012",
+   "label": "Wildlife Conservation Projects",
+   "path": [
+    "Environment & Ecology",
+    "Biodiversity & Conservation"
+   ],
+   "subject": "env",
+   "summary": "Wildlife conservation projects are species-focused programmes run by the Union government for tigers, elephants, cheetahs, crocodilians, snow leopards and dolphins.",
+   "revision": [
+    "Project Tiger began in 1973 at Jim Corbett and is run by the NTCA as a statutory body.",
+    "Project Elephant began in 1992; the 2025 DNA-based count of 22,446 is not comparable with the 2017 count.",
+    "Cheetahs were reintroduced to Kuno National Park from 2022; Kuno was proposed for Gujarat's Asiatic lions, which naturally live in Gir.",
+    "Crocodile Conservation Project (1975) and Project Snow Leopard (2009) are separate; Project Dolphin covers river and marine dolphins.",
+    "M-STrIPES evaluates tiger reserve management; the Vulture Action Plan works against veterinary diclofenac; International Tiger Day is 29 July."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0013",
+   "label": "Invasive Species",
+   "path": [
+    "Environment & Ecology",
+    "Biodiversity & Conservation"
+   ],
+   "subject": "env",
+   "summary": "Invasive alien species are non-native plants, animals or other organisms that spread widely in a new area and harm native biodiversity, the economy or human health.",
+   "revision": [
+    "Invasive alien species are non-native species that spread and harm native biodiversity, the economy or human health.",
+    "Lantana camara was brought to India as an ornamental plant and is a widespread weed of Indian forests.",
+    "Prosopis juliflora tends to reduce the biodiversity of the area where it grows, and is often discussed in news.",
+    "Water hyacinth is a free-floating aquatic invader; African catfish is a predatory fish whose culture in open waters is banned.",
+    "Parthenium (carrot grass), Lantana and water hyacinth damage the environment and threaten native species."
+   ],
+   "status": "draft"
+  },
+  {
    "id": "gsp.env.0015",
    "label": "Air Pollution",
    "path": [
@@ -1489,7 +1597,7 @@
    "revision": [
     "PM2.5 is under 2.5 micrometres and penetrates deepest into the lungs; PM10 is under 10 micrometres.",
     "The Air Quality Index was launched in 2014 by CPCB, uses eight pollutants and excludes carbon dioxide.",
-    "NCAP, launched in 2019, targets 20 to 30 per cent PM reduction in 102 cities by 2024 over 2017.",
+    "NCAP (2019): revised target is up to 40 per cent lower PM10 by 2025-26 in 131 cities, replacing the first 20 to 30 per cent by 2024 goal.",
     "Classical smog is sulphurous and forms in cool damp conditions; photochemical smog needs sunlight with NO2, ozone and PAN.",
     "Acid rain has pH below 5.6 and comes mainly from SO2 and NOx; ESPs remove particulates, catalytic converters treat vehicle gases."
    ],
@@ -1550,6 +1658,24 @@
    "status": "draft"
   },
   {
+   "id": "gsp.env.0019",
+   "label": "Remediation & Clean Technologies",
+   "path": [
+    "Environment & Ecology",
+    "Pollution & Waste"
+   ],
+   "subject": "env",
+   "summary": "This topic covers technologies that clean polluted soil, water and air and that remove carbon dioxide from the atmosphere: bioremediation, phytoremediation, carbon capture and storage, and related methods such as membrane systems and gas-cleaning devices.",
+   "revision": [
+    "Bioremediation enhances natural biodegradation by microbes but cannot completely remove heavy metals such as cadmium and lead.",
+    "Oilzapper, developed by TERI, is an eco-friendly technology for treating oily sludge and oil spills.",
+    "Phytoremediation uses plants to extract, stabilise or degrade pollutants, and wetlands act as the kidneys of the Earth.",
+    "CCS captures CO2 from sources, transports it and stores it underground, while Direct Air Capture takes CO2 from ambient air.",
+    "Bio-monitoring measures chemicals in biological fluids; reverse osmosis treats potable water, and electrostatic precipitators remove particulate matter."
+   ],
+   "status": "draft"
+  },
+  {
    "id": "gsp.env.0021",
    "label": "Climate Change Science",
    "path": [
@@ -1586,6 +1712,42 @@
    "status": "draft"
   },
   {
+   "id": "gsp.env.0023",
+   "label": "UNFCCC, Kyoto & Paris",
+   "path": [
+    "Environment & Ecology",
+    "Climate Change"
+   ],
+   "subject": "env",
+   "summary": "This topic covers the UN climate framework convention (UNFCCC, 1992), its two legal instruments, the Kyoto Protocol (1997) and the Paris Agreement (2015), and the annual Conference of the Parties (COP) negotiations.",
+   "revision": [
+    "UNFCCC (1992, Rio) sets no binding targets; Kyoto Protocol (1997) binds developed countries; Paris Agreement (2015) runs on NDCs.",
+    "Paris aims well below 2 °C and 1.5 °C; in force 4 November 2016 after 55 parties with 55 per cent of emissions.",
+    "Global Stocktake is five-yearly; the first was concluded at COP28, Dubai, in 2023.",
+    "Loss and Damage Fund was agreed at COP27 (Sharm el-Sheikh, 2022) and operationalised at COP29 (Baku, 2024).",
+    "Panchamrit (COP26) sets net zero by 2070; India's NDC 2031-2035 cuts emissions intensity by 47 per cent from 2005 by 2035."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0024",
+   "label": "Carbon Markets & Climate Finance",
+   "path": [
+    "Environment & Ecology",
+    "Climate Change"
+   ],
+   "subject": "env",
+   "summary": "Carbon markets and climate finance cover tradable carbon credits, the Kyoto Protocol's offset mechanism, the Green Climate Fund and other climate funds, India's Carbon Credit Trading Scheme, and green accounting.",
+   "revision": [
+    "One carbon credit equals one tonne of CO2 equivalent and is awarded for cutting emissions below an assigned quota.",
+    "The Clean Development Mechanism under Kyoto lets Annex-I countries fund projects in developing countries and earn Certified Emission Reductions.",
+    "Green Climate Fund sits under the UNFCCC; the GEF serves the CBD and UNFCCC; the World Bank manages the BioCarbon Fund and FCPF.",
+    "India's Carbon Credit Trading Scheme was notified in 2023 and is administered by the Bureau of Energy Efficiency.",
+    "Green GDP equals NDP minus resource depletion and ecosystem degradation; Sovereign Green Bonds aim to cut carbon intensity, not boost GDP."
+   ],
+   "status": "draft"
+  },
+  {
    "id": "gsp.env.0025",
    "label": "India's Climate Action",
    "path": [
@@ -1596,7 +1758,7 @@
    "summary": "India's climate action rests on the National Action Plan on Climate Change (2008), its updated Nationally Determined Contribution, the Net Zero 2070 pledge, the International Solar Alliance, Mission LiFE and the Green Credit Programme.",
    "revision": [
     "National Action Plan on Climate Change, 2008, has eight national missions and asks states to prepare State Action Plans.",
-    "Updated NDC 2022: 45 per cent lower emissions intensity of GDP by 2030 from 2005, and 50 per cent non-fossil capacity.",
+    "NDC: the 2022 update set 45 per cent lower emissions intensity and 50 per cent non-fossil capacity by 2030; the 2031-35 NDC (April 2026) sets 47 per cent and about 60 per cent by 2035.",
     "Net Zero 2070 was announced at COP26 in 2021; Mission LiFE was launched in 2022 and focuses on individual lifestyle change.",
     "International Solar Alliance: launched 2015 by India and France, headquartered in Gurugram, open to tropical solar-rich countries only.",
     "Green Credit Programme (2023) rewards afforestation, water conservation, waste management and mangrove conservation; PAT is an energy efficiency trading scheme."
@@ -1618,6 +1780,24 @@
     "Environment (Protection) Act, 1986 is the umbrella law after the Bhopal gas tragedy and created the Central Ground Water Authority.",
     "Biological Diversity Act, 2002 has NBA, State Biodiversity Boards and BMCs; BHS are declared by the State Government.",
     "Forest Rights Act, 2006 is nodal to Ministry of Tribal Affairs with a 13 December 2005 cut-off; CAF Act, 2016 created CAMPA."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0028",
+   "label": "EIA & Clearances",
+   "path": [
+    "Environment & Ecology",
+    "Environmental Laws, Institutions & Conventions"
+   ],
+   "subject": "env",
+   "summary": "Environmental Impact Assessment (EIA) is the process by which listed projects are assessed for environmental effects before they receive clearance, governed by the EIA Notification, 2006. The topic also covers Coastal Regulation Zone rules and forest clearance.",
+   "revision": [
+    "EIA Notification, 2006 requires prior environmental clearance; Category A is Central, Category B is State-level.",
+    "Public hearing is part of public consultation, conducted by the State Pollution Control Board with a District Magistrate representative.",
+    "Eco-Sensitive Zones are notified under the Environment (Protection) Act, 1986 and regulate, not ban, human activity.",
+    "CRZ rules regulate the coast under the Environment (Protection) Act, 1986, measured from the High Tide Line.",
+    "Sailesh Nayak Committee: CRZ; Gadgil and Kasturirangan: Western Ghats; Dinesh Goswami: electoral reforms."
    ],
    "status": "draft"
   },
@@ -1658,6 +1838,114 @@
    "status": "draft"
   },
   {
+   "id": "gsp.env.0032",
+   "label": "Hazards & Vulnerability of India",
+   "path": [
+    "Environment & Ecology",
+    "Disaster Management"
+   ],
+   "subject": "env",
+   "summary": "This topic covers the geophysical, hydro-meteorological and man-made hazards that threaten India, and the regions most exposed to each.",
+   "revision": [
+    "Ganga and Brahmaputra basins are the most flood-prone areas; eastern coast is more cyclone-prone than the western coast.",
+    "Meteorological drought is rainfall deficiency; hydrological drought depletes water bodies; agricultural drought affects crop soil moisture.",
+    "Wet-bulb temperatures above 35 degrees Celsius hinder body heat loss through perspiration in humans and animals.",
+    "Cloudburst is very heavy localised rain in a short period; GLOF is a sudden flood from a glacial lake.",
+    "Tsunamis are geophysical, floods hydrological, droughts climatological and epidemics biological disasters."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0033",
+   "label": "Disaster Management Framework of India",
+   "path": [
+    "Environment & Ecology",
+    "Disaster Management"
+   ],
+   "subject": "env",
+   "summary": "The Disaster Management Framework of India rests on the Disaster Management Act, 2005, which set up a three-tier system of authorities at national, State and district levels.",
+   "revision": [
+    "The Disaster Management Act, 2005 created the NDMA, SDMAs and DDMAs as the three tiers of India's framework.",
+    "NDMA is chaired by the Prime Minister; National Crisis Management Committee is headed by the Cabinet Secretary.",
+    "SDMA is headed by the Chief Minister; DDMA has an elected chairperson and the District Collector as chief executive officer.",
+    "NDRF works under NDMA superintendence, direction and control; NIDM is the apex body for training and research.",
+    "The 2025 amendment, in force from 9 April 2025, lets NDMA and SDMAs prepare plans and allows Urban Disaster Management Authorities."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0034",
+   "label": "Global DRR Frameworks",
+   "path": [
+    "Environment & Ecology",
+    "Disaster Management"
+   ],
+   "subject": "env",
+   "summary": "This topic covers the international frameworks that guide disaster risk reduction (DRR): the Hyogo Framework for Action (2005–2015), its successor the Sendai Framework (2015–2030), the Coalition for Disaster Resilient Infrastructure launched by India, and India's Ten-Point Agenda on DRR.",
+   "revision": [
+    "Hyogo Framework for Action: 2005–2015, adopted at Kobe, Japan, five priorities, non-binding.",
+    "Sendai Framework: 2015–2030, adopted at Sendai, Japan, non-binding, succeeded Hyogo, seven targets.",
+    "Sendai's four priorities: understanding risk, governance, investment for resilience, preparedness and Build Back Better.",
+    "CDRI: launched 23 September 2019 by India at the UN Climate Action Summit, New York; partnership of many stakeholders.",
+    "Ten-Point Agenda on DRR: India's national principles announced in 2016 at Cancun; not a coalition."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0035",
+   "label": "Early Warning & Disaster Funds",
+   "path": [
+    "Environment & Ecology",
+    "Disaster Management"
+   ],
+   "subject": "env",
+   "summary": "This topic covers the agencies that forecast weather, cyclones, floods and tsunamis, and the funds that finance disaster response and mitigation.",
+   "revision": [
+    "IMD, founded 1875, under the Ministry of Earth Sciences, headquartered in New Delhi, gives weather and cyclone warnings.",
+    "CWC under the Ministry of Jal Shakti runs flood forecasting; the first station was on the Yamuna at Old Railway Bridge, Delhi.",
+    "INCOIS, established 1999 under the Ministry of Earth Sciences in Hyderabad, runs the Indian Tsunami Early Warning Centre.",
+    "National and State Disaster Response Funds meet relief and recovery; National and State Disaster Mitigation Funds finance risk reduction.",
+    "SAFAR is a Ministry of Earth Sciences initiative for city-level air quality and weather forecasts."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0036",
+   "label": "Industrial & Man-Made Disasters",
+   "path": [
+    "Environment & Ecology",
+    "Disaster Management"
+   ],
+   "subject": "env",
+   "summary": "This topic covers major industrial and nuclear accidents, namely Bhopal (1984), Chernobyl (1986) and Fukushima Daiichi (2011), and the lessons they hold for chemical safety, reactor design and disaster preparedness.",
+   "revision": [
+    "Bhopal 1984: methyl isocyanate leak from Union Carbide pesticide plant; a chemical, not nuclear, disaster.",
+    "Chernobyl 1986: Reactor No. 4 in Ukraine, then Soviet Union, exploded during a safety test; INES Level 7.",
+    "Fukushima Daiichi 2011: earthquake and tsunami in Japan caused cooling failure and meltdowns; INES Level 7.",
+    "Three Mile Island 1979: US partial meltdown and accidental radiation leak; INES Level 5.",
+    "Hiroshima and Nagasaki 1945 were atomic bombings in war, not accidents; Natech means a natural hazard triggering a technological accident."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0038",
+   "label": "Western Ghats & Biodiversity of Karnataka",
+   "path": [
+    "Environment & Ecology",
+    "Environment of Karnataka"
+   ],
+   "subject": "env",
+   "summary": "The Western Ghats is an escarpment and biodiversity hotspot along India's west coast, with shola grasslands, endemic species and community-protected sacred groves.",
+   "revision": [
+    "Gadgil Committee, 2011, headed by Madhav Gadgil, treated the whole Western Ghats as ecologically sensitive.",
+    "Kasturirangan Committee, 2013, headed by K. Kasturirangan, reduced the protected area and included about 1500 Karnataka villages.",
+    "Neelakurinji blooms once in about 12 years at altitudes above 1300 metres in shola grassland landscapes.",
+    "Lion-tailed macaque is endangered and endemic; devarakadu are community-protected sacred groves in Karnataka.",
+    "Western Ghats: 39 UNESCO sites (2012), Anamudi is the highest peak, and ONGC has not found huge oil reserves."
+   ],
+   "status": "draft"
+  },
+  {
    "id": "gsp.env.0039",
    "label": "Wildlife of Karnataka",
    "path": [
@@ -1669,7 +1957,7 @@
    "revision": [
     "Karnataka State Wildlife Board is headed by the Chief Minister of Karnataka and advises on wildlife and protected areas.",
     "Indian leopard is nocturnal, Vulnerable on IUCN, and males are generally heavier than females.",
-    "Karnataka had 524 tigers in the 2018 estimation and five tiger reserves as of 2025.",
+    "Karnataka had 563 tigers in the 2022 estimation (second after Madhya Pradesh) and five tiger reserves as of 2025.",
     "Great Indian Bustard is a heavy flying bird under a recovery programme and is now mainly found in Rajasthan and Gujarat.",
     "Ramsar sites in Karnataka include Aghanashini, Magadi Kere, Ankasamudra and Ranganathittu, separate from state reserve categories."
    ],
@@ -1690,6 +1978,132 @@
     "Kalasa-Banduri diverts Mahadayi water into the Malaprabha basin; Yettinahole moves Western Ghats water to dry eastern districts.",
     "Bellandur and Varthur lakes in Bengaluru suffer from sewage, industrial effluent and toxic froth.",
     "Appiko began in 1983 at Sirsi, Uttara Kannada; the Karnataka State Biodiversity Board sits under Forest, Ecology and Environment Department."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0041",
+   "label": "Disasters in Karnataka",
+   "path": [
+    "Environment & Ecology",
+    "Environment of Karnataka"
+   ],
+   "subject": "env",
+   "summary": "Disasters in Karnataka cover droughts in the rain-shadow interior, floods and landslides in the Western Ghats and coastal Karavali, cyclones and sea erosion along the coast, and the monitoring role of the Karnataka State Natural Disaster Monitoring Centre.",
+   "revision": [
+    "Karavali faces four hazards: floods from Western Ghats rivers, Arabian Sea cyclones, Western Ghats landslides and sea erosion.",
+    "Kodagu suffered floods and landslides in August 2018 after heavy rain on Western Ghats slopes.",
+    "North interior Karnataka is among the most drought-prone regions, lying in the Western Ghats rain shadow.",
+    "KSNDMC is the Karnataka State Natural Disaster Monitoring Centre, which monitors natural disasters in the state.",
+    "Karnataka lies outside the high seismic zones, which include the Himalayan states such as Himachal Pradesh and Sikkim."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0042",
+   "label": "Circular Economy & Resource Efficiency",
+   "path": [
+    "Environment & Ecology",
+    "Pollution & Waste"
+   ],
+   "subject": "env",
+   "summary": "Circular economy and resource efficiency cover keeping materials in use through reuse, recycling and recovery, so that less is extracted and less is wasted. Extended producer responsibility (EPR) makes producers answerable for their products after use.",
+   "revision": [
+    "Circular economy keeps materials in use through reuse, recycling and recovery, cutting extraction, emissions and wastage.",
+    "Reducing raw material use, emissions and production wastage are the three benefits of a circular economy.",
+    "Waste hierarchy: reduce first, then reuse, recycle, recover, and dispose last.",
+    "EPR makes producers responsible for their products after use, first introduced in e-waste rules of 2011.",
+    "Mission LiFE is a voluntary lifestyle movement; EPR is a binding producer obligation; R2 Code is voluntary."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0043",
+   "label": "Toxic Chemicals & Persistent Pollutants",
+   "path": [
+    "Environment & Ecology",
+    "Pollution & Waste"
+   ],
+   "subject": "env",
+   "summary": "This topic covers chemicals that resist breakdown, build up in living tissue and cause serious disease. It includes persistent organic pollutants, PFAS or forever chemicals, heavy metals such as mercury, cadmium and lead, and radioactive pollutants.",
+   "revision": [
+    "Persistent pollutants resist degradation; bioaccumulation builds up within organisms, while biomagnification increases up food chains.",
+    "There is no known safe level of mercury exposure; gold mining and coal-based thermal power plants are significant sources.",
+    "Minamata disease is caused by methylmercury, itai-itai by cadmium, fluorosis by fluoride and blue baby syndrome by nitrate.",
+    "DDT is a non-degradable organochlorine insecticide that accumulates in food chains; brominated flame retardants and PFAS persist similarly.",
+    "Strontium-90 is long-lived and calcium-like, so it lodges in bones; phosphorus-32, sulphur-32 and calcium-40 are not comparable pollutants."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0044",
+   "label": "Geoengineering & Carbon Removal",
+   "path": [
+    "Environment & Ecology",
+    "Climate Change"
+   ],
+   "subject": "env",
+   "summary": "Geoengineering and carbon removal cover deliberate interventions against climate change, either by removing carbon dioxide from the air and storing it, or by reducing the sunlight reaching Earth.",
+   "revision": [
+    "CDR removes carbon dioxide from the air; SRM reduces sunlight but leaves carbon dioxide in place.",
+    "Enhanced rock weathering uses basalt; ocean alkalinity enhancement uses lime; both are CDR methods.",
+    "Storage sites for captured carbon: abandoned coal seams, depleted oil and gas reservoirs, deep saline formations.",
+    "Blue carbon is stored by mangroves, seagrass meadows and salt marshes, not by fossil fuel deposits.",
+    "Stratospheric sulphate injection and cirrus cloud thinning are SRM methods; neither removes carbon dioxide."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0045",
+   "label": "Climate & Environment Policies Abroad",
+   "path": [
+    "Environment & Ecology",
+    "Climate Change"
+   ],
+   "subject": "env",
+   "summary": "This topic covers the climate and environment policies of other countries and blocs, chiefly the European Union's Green Deal, its Carbon Border Adjustment Mechanism and the Net-Zero Industry Act, along with the EU's Global Climate Change Alliance, carbon pricing, and rights-of-nature and climate emergency laws elsewhere.",
+   "revision": [
+    "EU climate neutrality target is 2050, not 2040.",
+    "Net-Zero Industry Act scales up clean tech manufacturing in the EU; it does not seek self-sufficiency in all technology.",
+    "Carbon tax is levied on emissions in production to make hidden social costs visible.",
+    "CBAM is a border tool that prevents carbon leakage by applying carbon pricing to carbon-intensive imports.",
+    "Global Climate Change Alliance is an EU initiative; Ecuador (2008) first gave legal rights to nature; UK first declared climate emergency in May 2019."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0046",
+   "label": "Afforestation & Forest Restoration",
+   "path": [
+    "Environment & Ecology",
+    "Biodiversity & Conservation"
+   ],
+   "subject": "env",
+   "summary": "Afforestation and forest restoration cover planting trees on non-forest land, restoring degraded forests, raising urban forests and community or social forestry.",
+   "revision": [
+    "Miyawaki method creates dense native mini forests in urban areas, planted close together for quick canopy closure.",
+    "ISFR forest cover: lands over one hectare with canopy density above 10 per cent, regardless of ownership.",
+    "JFM is a 1990 forest department and community partnership, giving share of produce, not land ownership.",
+    "CAF Act 2016 fund sits in the Public Account of India and defines net present value.",
+    "Deforestation lowers groundwater recharge, biodiversity and rainfall while increasing soil erosion and pollution."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.env.0047",
+   "label": "Corporate Environmental Responsibility & ESG",
+   "path": [
+    "Environment & Ecology",
+    "Environmental Laws, Institutions & Conventions"
+   ],
+   "subject": "env",
+   "summary": "Corporate environmental responsibility covers how companies disclose and manage their environmental impact, through ESG reporting, the Business Responsibility and Sustainability Report (BRSR), emission accounting and carbon pricing.",
+   "revision": [
+    "Greenwashing is a false impression of environmental friendliness, a marketing claim without genuine commitment.",
+    "BRSR is a largely non-financial ESG disclosure, mandated by SEBI, not the RBI.",
+    "Scope 1 is direct, Scope 2 is purchased energy, Scope 3 is the wider value chain.",
+    "A carbon tax makes hidden social costs of emissions visible by putting a price on them.",
+    "Jan Vishwas Act, 2023 replaced most environmental imprisonment with monetary penalties; Article 51A(g) is a citizen's duty."
    ],
    "status": "draft"
   },
