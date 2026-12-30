@@ -4232,6 +4232,258 @@
    "status": "draft"
   },
   {
+   "id": "gsp.sci.0003",
+   "label": "Units & Measurement",
+   "path": [
+    "Science & Technology",
+    "Physics"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers the International System of Units (SI), its seven base units and the derived units built from them, the difference between scalar and vector quantities, the instruments used to measure physical quantities, and non-SI units of astronomical distance such as the light year and astronomical unit.",
+   "revision": [
+    "Seven SI base units: metre, kilogram, second, ampere, kelvin, mole, candela; the 2019 revision tied four of them to constants.",
+    "One cubic metre equals 1000 litres; one hectare equals 10000 m²; one metric tonne equals 1000 kg; one metric carat equals 200 mg.",
+    "Hertz is the unit of frequency, watt of power, joule of energy and work, pascal of pressure, and dioptre of lens power.",
+    "Scalars have magnitude only; vectors have magnitude and direction; impulse is a vector quantity.",
+    "Barometer measures pressure, hygrometer humidity, ammeter current, lactometer milk density; the light year is a unit of distance."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0004",
+   "label": "Motion, Force & Gravitation",
+   "path": [
+    "Science & Technology",
+    "Physics"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers Newton's laws of motion, gravitation, work, energy and power, fluid pressure and buoyancy, surface tension, viscosity, elasticity and simple machines.",
+   "revision": [
+    "Inertia depends only on mass; force equals rate of change of momentum; action and reaction act on different bodies.",
+    "g equals GM divided by R squared; satellites are in continuous free fall, and gravity still acts at their distance.",
+    "Work equals force times displacement; power equals work per unit time; kinetic energy is half m v squared.",
+    "Archimedes' principle gives buoyancy; Bernoulli's principle gives lower pressure in faster flow; Stokes' law gives viscous drag.",
+    "Capillarity explains kerosene in a wick, straw drinking and blotting paper; Young's, bulk and rigidity moduli use different stress-strain ratios."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0005",
+   "label": "Heat & Thermodynamics",
+   "path": [
+    "Science & Technology",
+    "Physics"
+   ],
+   "subject": "sci",
+   "summary": "Heat and thermodynamics covers how temperature is measured, how heat travels by conduction, convection and radiation, how heat changes the state and size of matter, and the laws that govern energy transfer.",
+   "revision": [
+    "Water is densest at 4 °C, so the surface of a frozen lake freezes while the water below stays liquid.",
+    "Boiling point depends on external pressure; it is lower at high altitude and raised by dissolved non-volatile solutes.",
+    "Conduction and convection need a medium; radiation does not, and black surfaces absorb more heat than white.",
+    "Latent heat changes state at constant temperature; vaporisation absorbs it and condensation releases it.",
+    "A refrigerator follows the second law: external work moves heat from its cold interior to the warmer outside."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0006",
+   "label": "Waves & Sound",
+   "path": [
+    "Science & Technology",
+    "Physics"
+   ],
+   "subject": "sci",
+   "summary": "Waves and sound covers how mechanical longitudinal waves travel, their speed and frequency ranges, the Doppler effect, echo, resonance and the decibel scale.",
+   "revision": [
+    "Sound is a longitudinal mechanical wave needing a medium; it cannot travel through vacuum.",
+    "Audible range is 20 Hz to 20 kHz; infrasound is below 20 Hz; ultrasound is above 20 kHz.",
+    "Speed equals frequency times wavelength; sound speed in air is about 343 m/s at 20 degrees Celsius.",
+    "Doppler effect is observed frequency change from relative motion; used in police speed radar and sonography.",
+    "Decibel measures loudness or intensity of sound; frequency gives pitch and amplitude gives loudness."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0007",
+   "label": "Light & Optics",
+   "path": [
+    "Science & Technology",
+    "Physics"
+   ],
+   "subject": "sci",
+   "summary": "Light and optics cover how light reflects, refracts, disperses and scatters, how mirrors and lenses form images, and how the human eye and optical instruments work.",
+   "revision": [
+    "Reflection: angle of incidence equals angle of reflection; a plane mirror gives an erect, virtual, same-size image.",
+    "Convex mirror always gives virtual, erect, diminished images with a wide field of view; used as rear-view mirror.",
+    "Total internal reflection needs denser to rarer medium and angle above critical angle; basis of optical fibres.",
+    "Blue sky comes from Rayleigh scattering; prism violet deviates most, red least, so violet lies at the base.",
+    "Myopia is corrected by a concave lens; hypermetropia and presbyopia by convex lenses."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0008",
+   "label": "Electricity & Magnetism",
+   "path": [
+    "Science & Technology",
+    "Physics"
+   ],
+   "subject": "sci",
+   "summary": "Electricity and Magnetism covers electric current, Ohm's law, series and parallel circuits, electrical power and energy billing, AC and DC supply, magnetism, electromagnetic induction, electrical safety devices and static charge.",
+   "revision": [
+    "Ohm's law: V = IR at constant temperature; kWh = 3.6 x 10^6 J; 40 W for 10 h gives 0.4 kWh.",
+    "Resistivity order: copper less than iron less than nichrome less than glass; alloys used as heaters have high resistivity.",
+    "Fuse works on Joule heating, is connected in series, and melts on overcurrent; MCB is its resettable switch.",
+    "Faraday and Lenz: induced emf depends on rate of change of flux; generators and transformers use induction, galvanometers do not.",
+    "Static charge: like charges repel; lightning conductors discharge charge through pointed rods; piezoelectric crystals generate electricity under stress."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0009",
+   "label": "Modern Physics",
+   "path": [
+    "Science & Technology",
+    "Physics"
+   ],
+   "subject": "sci",
+   "summary": "Modern physics covers the electromagnetic spectrum, atomic structure and radioactivity, X-rays, the photoelectric effect, semiconductors and lasers, relativity, and elementary particles.",
+   "revision": [
+    "Radio waves have the longest wavelength and gamma rays the shortest among the seven electromagnetic radiations.",
+    "The becquerel is the SI unit of activity; curie is non-SI and hertz measures frequency.",
+    "Alpha lowers mass number by four; beta leaves it unchanged; gamma changes neither mass nor atomic number.",
+    "Hertz observed the photoelectric effect in 1887; Einstein explained it in 1905 and won the 1921 Nobel Prize.",
+    "Higgs predicted the Higgs boson in 1964, Nobel 2013; Gell-Mann coined quark; CERN LHC detected the boson."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0011",
+   "label": "Matter & Atomic Structure",
+   "path": [
+    "Science & Technology",
+    "Chemistry"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers the states of matter, pure substances and mixtures, atomic models, isotopes, chemical bonding, the mole concept, gas laws and colloids.",
+   "revision": [
+    "Water is dipolar with a large dipole moment, so it dissolves more substances than any other liquid.",
+    "The Tyndall effect is light scattered by colloidal particles; true solutions do not show it.",
+    "Boyle, Charles and Avogadro laws relate the pressure, volume, temperature and number of gas molecules.",
+    "Isotopes share atomic number, isobars share mass number, and isotones share neutron number.",
+    "One mole contains 6.022 × 10^23 particles; H2O2 has a molar mass of 34 g/mol."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0012",
+   "label": "Periodic Table & Elements",
+   "path": [
+    "Science & Technology",
+    "Chemistry"
+   ],
+   "subject": "sci",
+   "summary": "The periodic table arranges elements by atomic number into 18 groups and 7 periods, and its groups share chemical behaviour.",
+   "revision": [
+    "Modern periodic table: properties are periodic in atomic number; 18 groups and 7 periods.",
+    "Noble gases (group 18) are inert; helium and nitrogen store oil samples, while CO2 and O2 do not.",
+    "Halogens (group 17): chlorine gas, bromine reddish-brown liquid, iodine lustrous solid.",
+    "Flame tests: sodium yellow, strontium crimson; neon red-orange and argon lilac in discharge tubes.",
+    "Hydrogen is the lightest element; oxygen is the most abundant element in Earth's crust."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0013",
+   "label": "Chemical Reactions, Acids, Bases & Salts",
+   "path": [
+    "Science & Technology",
+    "Chemistry"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers the types of chemical reactions, the difference between physical and chemical change, acids, bases and salts, the pH scale, common household salts, oxidation and combustion, and catalysts.",
+   "revision": [
+    "Souring of milk is chemical; melting of ice and crystallisation of sodium chloride are physical changes.",
+    "pH 7 is neutral, decreasing pH means increasing acidity, and human blood is about 7.4.",
+    "Baking soda NaHCO3 releases carbon dioxide on heating; washing soda is Na2CO3 with 10 water molecules.",
+    "Thermite reaction: aluminium displaces iron from iron(III) oxide, giving molten iron to weld rails.",
+    "Aqua regia (1:3 concentrated nitric and hydrochloric acids) dissolves gold and platinum."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0014",
+   "label": "Metals, Non-Metals & Alloys",
+   "path": [
+    "Science & Technology",
+    "Chemistry"
+   ],
+   "subject": "sci",
+   "summary": "Metallurgy covers how metals occur in ores and are extracted, how metals are ordered by reactivity, the composition and uses of alloys, how metals corrode and are protected, and the hazards of heavy metals such as mercury.",
+   "revision": [
+    "Tin (stannum) coats iron in food cans; lead (plumbum) is in solder and fuse wire.",
+    "Brass is copper with zinc; bronze is copper with tin; solder is lead with tin.",
+    "Rusting needs iron, oxygen and moisture; galvanising uses zinc, anodising thickens aluminium's oxide layer.",
+    "Mercury has no known safe exposure level; gold mining and coal plants release it, and e-waste carries lead, cadmium and mercury.",
+    "Pure gold is 24 carat; 18 carat is 75 per cent gold and 12 carat is 50 per cent gold."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0015",
+   "label": "Carbon & Organic Chemistry",
+   "path": [
+    "Science & Technology",
+    "Chemistry"
+   ],
+   "subject": "sci",
+   "summary": "Carbon and organic chemistry covers the allotropes of carbon, hydrocarbons, fuels, polymers and plastics, and the functional groups that give organic compounds their properties.",
+   "revision": [
+    "Diamond is tetrahedral and hard; graphite is layered, soft and used as pencil core.",
+    "Alkanes are CnH2n+2, alkenes CnH2n with a double bond, alkynes CnH2n-2 with a triple bond.",
+    "PET bottles are recyclable; polycarbonate uses bisphenol A and is used for bullet-proof material.",
+    "Proteins, chlorophyll and vitamin B complex contain nitrogen; glycogen and glucose do not.",
+    "Fossil fuels cannot be made in a laboratory from dead organisms; CNG is compressed natural gas, mainly methane."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0016",
+   "label": "Chemistry in Everyday Life",
+   "path": [
+    "Science & Technology",
+    "Chemistry"
+   ],
+   "subject": "sci",
+   "summary": "Chemistry in everyday life covers the chemicals in soaps, detergents, medicines, food additives, cement, glass, fertilisers, pesticides, explosives and fire extinguishers.",
+   "revision": [
+    "Soap is made by saponification; detergents lower surface tension and work in hard water.",
+    "Antibiotics: tetracycline and streptomycin from Streptomyces; chloramphenicol is synthetic.",
+    "CO2 extinguishes fires by blanketing them; it suits electrical fires and leaves no residue.",
+    "UV kills microbes in water but does not remove odour or turbidity.",
+    "Fly ash can replace part of Portland cement but contains trace toxic elements; lead in pencils is graphite."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0018",
+   "label": "Cell Biology",
+   "path": [
+    "Science & Technology",
+    "Biology"
+   ],
+   "subject": "sci",
+   "summary": "Cell biology covers the cell as the unit of life, the difference between prokaryotic and eukaryotic cells, the functions of membrane-bound organelles, the differences between plant and animal cells, and the two modes of cell division, mitosis and meiosis.",
+   "revision": [
+    "Plant cells have a cellulose cell wall and one large central vacuole; animal cells lack a cell wall and have small vacuoles.",
+    "Both plant and animal cells are eukaryotic, with a plasma membrane and a nucleus.",
+    "Mitochondria produce ATP by aerobic respiration; chloroplasts carry out photosynthesis.",
+    "Rough ER and ribosomes make proteins; Golgi packages them; lysosomes digest material using enzymes.",
+    "Mitosis gives identical cells for growth; meiosis gives haploid gametes with variation through crossing over."
+   ],
+   "status": "draft"
+  },
+  {
    "id": "gsp.sci.0019",
    "label": "Genetics & Evolution",
    "path": [
@@ -4322,6 +4574,24 @@
    "status": "draft"
   },
   {
+   "id": "gsp.sci.0025",
+   "label": "Nutrition & Deficiency Diseases",
+   "path": [
+    "Science & Technology",
+    "Human Body & Health"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers the nutrients the body needs, namely carbohydrates, fats, proteins, vitamins and minerals, and the diseases that follow when a nutrient is missing. It also covers the balanced diet, protein-energy malnutrition, trans-fats, antioxidants and food fortification.",
+   "revision": [
+    "Vitamin A causes night blindness; B1 causes beriberi; C causes scurvy; D causes rickets; K causes haemorrhage.",
+    "Iron deficiency causes anaemia; iodine deficiency causes goitre; calcium deficiency causes weak bones and tetany.",
+    "Kwashiorkor is protein deficiency with oedema; marasmus is combined calorie and protein deficiency with wasting.",
+    "Trans-fats come from hydrogenated vegetable oils and raise bad cholesterol; essential fatty acids are linoleic, linolenic and arachidonic.",
+    "Antioxidants neutralise free radicals; vitamins and minerals do not provide energy; fortification adds micronutrients to food."
+   ],
+   "status": "draft"
+  },
+  {
    "id": "gsp.sci.0026",
    "label": "Diseases & Pathogens",
    "path": [
@@ -4358,6 +4628,24 @@
    "status": "draft"
   },
   {
+   "id": "gsp.sci.0028",
+   "label": "Systems of Medicine & AYUSH",
+   "path": [
+    "Science & Technology",
+    "Human Body & Health"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers allopathy, the modern evidence-based medicine, and the AYUSH systems: Ayurveda, Yoga, Naturopathy, Unani, Siddha, Sowa-Rigpa and Homoeopathy, with their origins, founders and governing institutions.",
+   "revision": [
+    "AYUSH covers Ayurveda, Yoga and Naturopathy, Unani, Siddha, Sowa-Rigpa and Homoeopathy.",
+    "The Ministry of AYUSH was set up in 2014 for traditional systems of medicine.",
+    "Vincristine is extracted from the Madagascar periwinkle, Catharanthus roseus, earlier Vinca rosea.",
+    "Sadvaidyashala is situated at Nanjangud in Mysuru district, on the banks of the Kapila river.",
+    "Homoeopathy was founded by Samuel Hahnemann; the WHO Global Centre for Traditional Medicine is at Jamnagar."
+   ],
+   "status": "draft"
+  },
+  {
    "id": "gsp.sci.0029",
    "label": "Public Health Programmes",
    "path": [
@@ -4372,6 +4660,96 @@
     "ABDM (2021) gives a health ID and works voluntarily with seamless portability; it is not insurance.",
     "Anaemia Mukt Bharat (2018) includes delayed cord clamping and periodic deworming, not calcium supplementation.",
     "Smallpox 1977, maternal and neonatal tetanus 2015, yaws 2016 and polio 2014 are India's elimination milestones."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0031",
+   "label": "Indian Space Programme & Institutions",
+   "path": [
+    "Science & Technology",
+    "Space Technology"
+   ],
+   "subject": "sci",
+   "summary": "The Indian Space Programme covers the history of India's space effort and the bodies that run it, chiefly ISRO, the Department of Space and the newer bodies NSIL and IN-SPACe.",
+   "revision": [
+    "INCOSPAR (1962) under Vikram Sarabhai; ISRO set up 15 August 1969; Department of Space and Space Commission set up 1972.",
+    "Thumba TERLS in Kerala launched India's first rocket on 21 November 1963; Sriharikota in Andhra Pradesh is the main launch complex.",
+    "Mangalyaan (Mars Orbiter Mission) entered Mars orbit in 2014, making India the first Asian country and first in the world on its first attempt.",
+    "NSIL (2019) is ISRO's commercial arm; IN-SPACe (2020) promotes, authorises and regulates private space activity.",
+    "ISRO centres: VSSC Thiruvananthapuram, URSC Bengaluru, SAC Ahmedabad, LPSC; ISRO headquarters in Bengaluru."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0032",
+   "label": "Launch Vehicles",
+   "path": [
+    "Science & Technology",
+    "Space Technology"
+   ],
+   "subject": "sci",
+   "summary": "Launch vehicles are the rockets that carry satellites and crewed capsules into orbit. ISRO's main families are PSLV, GSLV, LVM3 and SSLV, alongside cryogenic and semi-cryogenic engines, private rockets and reusable vehicles in development.",
+   "revision": [
+    "PSLV has four stages and launches earth observation satellites into polar orbits; it is ISRO's workhorse.",
+    "GSLV is built for geosynchronous communication satellites; GSLV Mk III, now LVM3, has three stages.",
+    "LVM3 has two solid boosters, a liquid core and a cryogenic upper stage; it is the heaviest ISRO vehicle.",
+    "Rockets carry their own oxidiser and work in space; jet engines take oxygen from air and cannot.",
+    "SSLV was first flown in 2022, Vikram-S was India's first private rocket, and scramjets burn in supersonic air."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0033",
+   "label": "Satellites & Applications",
+   "path": [
+    "Science & Technology",
+    "Space Technology"
+   ],
+   "subject": "sci",
+   "summary": "Satellites and Applications covers the orbits satellites use, communication, weather, remote sensing and navigation satellites, and how space tools serve education, farming and rural development.",
+   "revision": [
+    "Geostationary satellites are circular, equatorial, have a 24-hour period and sit about 35,786 km above the surface.",
+    "IRNSS (NavIC) has seven satellites, three geostationary and four geosynchronous, and covers India plus about 1,500 km.",
+    "IRS satellites serve crop productivity, groundwater and mineral exploration; INSAT and GSAT serve communication and weather.",
+    "PSLV launches IRS-type Earth observation satellites; GSLV is designed mainly to launch communication satellites such as GSAT.",
+    "Aryabhata (1975, Soviet launch), SITE (1975-76), EDUSAT (2004), IRS-1A (1988) and NISAR (July 2025) are key milestones."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0034",
+   "label": "Indian Space Missions",
+   "path": [
+    "Science & Technology",
+    "Space Technology"
+   ],
+   "subject": "sci",
+   "summary": "Indian space missions cover lunar, Mars, solar, astronomy and human spaceflight projects run mainly by ISRO. Precise mission details are needed to separate correct statements from plausible wrong ones.",
+   "revision": [
+    "Chandrayaan-3 landed near the Moon's south pole at Shiv Shakti point on 23 August 2023.",
+    "Mangalyaan is the Mars Orbiter Mission; India reached Mars orbit on its first attempt in 2014.",
+    "AstroSat is India's first dedicated multi-wavelength observatory, about 1515 kg, in low Earth orbit near 650 km.",
+    "Aditya-L1 sits in a halo orbit at Sun-Earth L1 and studies the corona, CMEs and solar wind.",
+    "Gaganyaan targets low Earth orbit; the crew module launches on LVM3, and gaganyatris are its astronauts."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0035",
+   "label": "Global Space Programmes",
+   "path": [
+    "Science & Technology",
+    "Space Technology"
+   ],
+   "subject": "sci",
+   "summary": "Global space programmes cover the early space race between the Soviet Union and the USA, the International Space Station, lunar and planetary missions, and the growing roles of China, Japan, Europe and private companies.",
+   "revision": [
+    "Sputnik 1 (1957, Soviet Union) was the first artificial satellite; Gagarin (1961) was the first human in space.",
+    "Apollo 11 (1969): Armstrong first on the Moon, Aldrin second; Tereshkova (1963) first woman in space.",
+    "Cassini-Huygens orbited Saturn; Messenger mapped Mercury; Voyager 1 and 2 explore the outer solar system.",
+    "eLISA (ESA, planned) detects gravitational waves; JUICE (ESA, 2023) studies Jupiter's icy moons.",
+    "Chang'e 4 landed on the Moon's far side in 2019; LignoSat (Japan) is the world's first wooden satellite; Falcon 9 is SpaceX's reusable rocket."
    ],
    "status": "draft"
   },
@@ -4394,6 +4772,42 @@
    "status": "draft"
   },
   {
+   "id": "gsp.sci.0037",
+   "label": "Space Policy, Commerce & Debris",
+   "path": [
+    "Science & Technology",
+    "Space Technology"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers India's Indian Space Policy 2023, which opens space activities to private firms, the regulatory role of IN-SPACe, space startups, space debris and the Kessler syndrome, anti-satellite and orbital weapons, the Outer Space Treaty, and space situational awareness.",
+   "revision": [
+    "Indian Space Policy 2023 opens all space activities to private firms; IN-SPACe authorises and promotes them.",
+    "NSIL is ISRO's commercial arm; ISRO focuses on research, development and human spaceflight.",
+    "Kessler syndrome: a chain reaction of orbital collisions that can make low Earth orbit unusable.",
+    "Mission Shakti (2019) was an anti-satellite test; FOBS is a missile placed in orbit to strike Earth targets.",
+    "Outer Space Treaty (1967) bars weapons of mass destruction in orbit and makes states responsible for private space activity."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0039",
+   "label": "Missiles",
+   "path": [
+    "Science & Technology",
+    "Defence Technology"
+   ],
+   "subject": "sci",
+   "summary": "Missiles covers India's guided missile families, their classes (cruise, ballistic, surface-to-air, air-to-air, anti-tank), the Integrated Guided Missile Development Programme, missile defence and hypersonic weapons.",
+   "revision": [
+    "Cruise missiles fly powered at low altitude; ballistic missiles follow an arc after the boost phase.",
+    "IGMDP started in 1983 under A.P.J. Abdul Kalam with Prithvi, Agni, Akash, Trishul and Nag.",
+    "BrahMos is a supersonic cruise missile developed jointly with Russia.",
+    "BMD has two tiers: Prithvi Air Defence and Advanced Air Defence; THAAD is American.",
+    "Hypersonic missiles exceed Mach 5; Kh-47M2 Kinzhal is Russian; India tested a long-range hypersonic missile in 2024."
+   ],
+   "status": "draft"
+  },
+  {
    "id": "gsp.sci.0040",
    "label": "Aircraft & Drones",
    "path": [
@@ -4408,6 +4822,42 @@
     "Dhruv is HAL's indigenously designed advanced light helicopter; Chetak and Cheetah are licence-built designs.",
     "Rustom-2 and Tapas are DRDO UAVs; Heron is Israeli and MQ-9B is American, both acquired by Indian forces.",
     "Netra is DRDO's AEW&C system; anti-drone systems detect drones and disable them through jamming or interception."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0041",
+   "label": "Naval Platforms",
+   "path": [
+    "Science & Technology",
+    "Defence Technology"
+   ],
+   "subject": "sci",
+   "summary": "Naval platforms are the carriers, submarines, destroyers, frigates and support vessels that the Indian Navy uses at sea.",
+   "revision": [
+    "INS Vikrant is India's first indigenous aircraft carrier, commissioned September 2022; INS Vikramaditya was bought from Russia, commissioned 2013.",
+    "Arihant, commissioned 2016, is India's first indigenously built nuclear ballistic missile submarine; Arighaat followed in 2024.",
+    "India completed the nuclear triad, land, air and sea, in 2018; Project 75 Kalvari class are Scorpene submarines built at Mazagon Dock.",
+    "INS Astradharini is a torpedo launch and recovery vessel; Nipun, Nireekshak and Nistar are Diving Support Vessels; Sandhayak is a survey vessel.",
+    "Project Seabird is a naval base project at Karwar, Karnataka; INSV Kaundinya is a stitched-ship replica funded by the Ministry of Culture."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0042",
+   "label": "Land Systems",
+   "path": [
+    "Science & Technology",
+    "Defence Technology"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers India's indigenous land combat systems: the Arjun main battle tank and the unmanned Muntra, the Pinaka rocket launcher, the towed and self-propelled guns Dhanush, ATAGS and K9 Vajra, and the rifles INSAS and AK-203.",
+   "revision": [
+    "Arjun is India's indigenous crewed tank from DRDO's CVRDE Chennai, armed with a 120 mm rifled gun.",
+    "Muntra is DRDO's unmanned, remotely operated tank, unveiled at its Chennai laboratory.",
+    "Pinaka is a 214 mm multi-barrel rocket launcher from DRDO's ARDE Pune, named after Shiva's bow.",
+    "Dhanush and ATAGS are towed 155 mm guns, while K9 Vajra is a self-propelled 155 mm, 52 calibre gun.",
+    "INSAS fires 5.56 mm ammunition, while AK-203 fires 7.62 mm ammunition and is made at Ordnance Factory Korwa."
    ],
    "status": "draft"
   },
@@ -4430,6 +4880,150 @@
    "status": "draft"
   },
   {
+   "id": "gsp.sci.0045",
+   "label": "India's Nuclear Programme",
+   "path": [
+    "Science & Technology",
+    "Nuclear Technology"
+   ],
+   "subject": "sci",
+   "summary": "India's nuclear programme covers Homi J. Bhabha's three-stage power plan, the bodies that research, build, run and regulate nuclear energy, the Pokhran tests of 1974 and 1998, and the nuclear doctrine and international regime.",
+   "revision": [
+    "Three stages: PHWRs on natural uranium, fast breeders with plutonium, and thorium reactors in stage three.",
+    "BARC at Trombay researches, NPCIL runs power plants, BHAVINI builds fast breeders, and AERB regulates safety since 1983.",
+    "Smiling Buddha (1974) and Operation Shakti (1998) were both tested at Pokhran in Rajasthan.",
+    "The 2003 doctrine rests on no first use and credible minimum deterrence; India is outside the NPT.",
+    "The SHANTI Act, 2025 repeals the Atomic Energy Act, 1962 only from a date to be notified."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0046",
+   "label": "Nuclear Reactors & Fuel",
+   "path": [
+    "Science & Technology",
+    "Nuclear Technology"
+   ],
+   "subject": "sci",
+   "summary": "Nuclear reactors and fuel cover how fission and fusion release energy, the main reactor designs and their components, the fuel cycle from uranium and thorium to waste, and the law governing nuclear power.",
+   "revision": [
+    "Fission splits heavy nuclei; fusion joins light nuclei and powers the Sun.",
+    "PHWRs use natural uranium and heavy water; Kaiga and Rawatbhata run this design.",
+    "Power reactors need only low enrichment; electricity does not require 60 per cent enriched uranium.",
+    "Thorium is abundant and gives less long-lived waste; it forms uranium-233 in India's third stage.",
+    "SHANTI Act, 2025 allows private participation under licence; rules were still being framed as of December 2026."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0047",
+   "label": "Nuclear Treaties & Regimes",
+   "path": [
+    "Science & Technology",
+    "Nuclear Technology"
+   ],
+   "subject": "sci",
+   "summary": "Nuclear treaties and regimes set rules on who may hold nuclear weapons, test them, export nuclear and dual-use materials, and verify peaceful use.",
+   "revision": [
+    "NPT recognises five Nuclear Weapons States: China, France, Russia, UK and US; India, Israel and Pakistan are not recognised.",
+    "IAEA, founded 1957 in Vienna, applies safeguards and promotes peaceful nuclear use within the UN system.",
+    "NSG (1974) controls nuclear exports; MTCR, Wassenaar and Australia Group are informal export regimes, not UN bodies.",
+    "India joined MTCR in 2016, Wassenaar in 2017 and Australia Group in 2018; it is outside the NSG and has not signed NPT or CTBT.",
+    "CWC (1993, OPCW, The Hague) bans chemical weapons; BWC (1972) bans biological weapons without a verification body."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0048",
+   "label": "Big-Science Facilities",
+   "path": [
+    "Science & Technology",
+    "Nuclear Technology"
+   ],
+   "subject": "sci",
+   "summary": "Big-science facilities are large particle accelerators, detectors, telescopes and international projects that probe particle physics, cosmology and astronomy. Most errors come from mixing up locations and fields, so one fact per facility is essential.",
+   "revision": [
+    "CERN operates the Large Hadron Collider; India is an associate member, while ITER and SKA have India as a member.",
+    "IceCube sits in Antarctic ice at the South Pole, spans about one cubic kilometre, and searches for dark matter.",
+    "INO is an underground neutrino lab at Pottipuram, Theni, Tamil Nadu; LIGO-India is planned at Hingoli, Maharashtra.",
+    "The ELT is being built in Chile's Atacama Desert, and the TMT is planned on Mauna Kea, Hawaii, with India as a partner.",
+    "The Higgs boson explains particle mass only; it gives no teleportation and no better fission fuels."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0050",
+   "label": "Telecom & Internet",
+   "path": [
+    "Science & Technology",
+    "ICT & Emerging Technologies"
+   ],
+   "subject": "sci",
+   "summary": "Telecom and Internet covers how mobile networks, broadband, optical fibre, satellites and short-range wireless carry information, along with the basics of internet addressing and television technology.",
+   "revision": [
+    "4G: 2 to 8 GHz band, 100 Mbps to 1 Gbps expected; India launched 5G in October 2022; 6G is in research.",
+    "Wi-Fi (2.4 or 5 GHz) and Bluetooth (2.4 GHz) need no line of sight; NFC works within a few centimetres.",
+    "Li-Fi uses visible light from LED bulbs; the ionosphere bends radio waves back to earth, not ozone.",
+    "TDM interleaves pulses in time slots; FDM uses separate frequency bands; supergroups are an FDM hierarchy.",
+    "Telecommunications Act, 2023 replaces the old telegraph law; the Bharat 6G Vision (2023) targets leadership by 2030."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0051",
+   "label": "Artificial Intelligence & Robotics",
+   "path": [
+    "Science & Technology",
+    "ICT & Emerging Technologies"
+   ],
+   "subject": "sci",
+   "summary": "AI and robotics cover machines that perform tasks needing intelligence, from machine learning and generative AI to robots used in industry and services.",
+   "revision": [
+    "AI means machines performing tasks needing intelligence; narrow AI exists, while general AI is hypothetical.",
+    "Machine learning learns from data; deep learning is machine learning using multi-layer neural networks.",
+    "GPUs suit AI training through parallel computation; CPUs are less suited for training complex models.",
+    "Gemini is Google's, Copilot is Microsoft's, Claude is Anthropic's, Watson is IBM's and SageMaker is Amazon Web Services'.",
+    "IndiaAI Mission: approved March 2024, Rs 10,371.92 crore; ARTPARK in Bengaluru was launched by IISc in 2022."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0052",
+   "label": "Quantum Technology",
+   "path": [
+    "Science & Technology",
+    "ICT & Emerging Technologies"
+   ],
+   "subject": "sci",
+   "summary": "Quantum technology applies quantum mechanics to computing, communication and sensing, using qubits, superposition and entanglement.",
+   "revision": [
+    "A qubit is the basic unit of quantum information and can be in superposition of 0 and 1.",
+    "Entanglement links quantum particles so that their joint state cannot be split into separate parts.",
+    "Quantum key distribution uses quantum states to detect eavesdropping and share a secret key securely.",
+    "National Quantum Mission, approved April 2023, has four Thematic Hubs on computing, communication, sensing and materials.",
+    "Quantum Research Park in Bengaluru is administered by a foundation that is a part of IISc Bengaluru."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0053",
+   "label": "Semiconductors & Electronics",
+   "path": [
+    "Science & Technology",
+    "ICT & Emerging Technologies"
+   ],
+   "subject": "sci",
+   "summary": "Semiconductors & Electronics covers how chips are designed and fabricated, the physics of semiconductors, diodes, transistors, amplifiers, sensors and displays, and India's push in electronics and chip manufacturing.",
+   "revision": [
+    "Silicon is the main chip element; semiconductor conductivity rises with temperature, unlike metals.",
+    "Silicon pn junction barrier potential is about 0.7 V, falling 2 mV per degree Celsius.",
+    "Class C is non-linear with highest efficiency; Class A conducts full cycle with 25 to 50 per cent efficiency.",
+    "Accelerometers serve smartphone tilt, laptop free-fall protection and airbag deployment in crashes.",
+    "OLEDs are self-emissive, flexible, roll-up capable and can be transparent, unlike typical LCDs."
+   ],
+   "status": "draft"
+  },
+  {
    "id": "gsp.sci.0054",
    "label": "Blockchain, IoT & Other Technologies",
    "path": [
@@ -4444,6 +5038,78 @@
     "NFTs are unique, non-interchangeable tokens on a blockchain, unlike fungible cryptocurrency units.",
     "Wearables can track location using GPS, monitor sleep, and assist hearing-impaired persons.",
     "Stereolithography is a 3D printing method; cloud computing delivers services over the internet, edge computing processes data near its source."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0055",
+   "label": "IT in the Public Domain",
+   "path": [
+    "Science & Technology",
+    "ICT & Emerging Technologies"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers how information technology shapes the economy, public services and society in India: the IT and BPO industry, e-commerce, e-learning, rural access, Indian language computing, the digital divide and the laws governing electronic records and personal data.",
+   "revision": [
+    "Aarogya Setu is a COVID-19 contact tracing app; CoWIN handles vaccination; Quarantine Watch monitors home quarantine; Suraksha is not a COVID app.",
+    "NASSCOM is the industry body of IT and BPO firms; ERP links manufacturing, banking and healthcare supply chains.",
+    "Aadhaar offers open APIs; DIKSHA, CoWIN, DigiLocker and Aarogya Setu are built on open-source platforms.",
+    "Section 70B IT Act sets up CERT-In; 2022 directions require incident reporting within six hours; Section 66A was struck down in 2015.",
+    "DPDP Act, 2023 governs personal data processing with a Data Protection Board; Bhashini provides Indian language services under MeitY."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0057",
+   "label": "Genetic Engineering & Genome Editing",
+   "path": [
+    "Science & Technology",
+    "Biotechnology"
+   ],
+   "subject": "sci",
+   "summary": "Genetic engineering and genome editing cover the tools that cut, copy, move and edit DNA: recombinant DNA technology, PCR, CRISPR-Cas9, RNA interference and DNA fingerprinting.",
+   "revision": [
+    "Recombinant DNA: restriction enzymes cut DNA, DNA ligase joins it, and a vector such as a plasmid carries the gene into a host.",
+    "PCR amplifies DNA outside a living cell and is used in RT-PCR, prenatal diagnosis and gene therapy; karyotyping does not use it.",
+    "Cas9 is molecular scissors in CRISPR-Cas9; RNA interference silences genes and is not the basis of hormone replacement therapy.",
+    "SDN-1 and SDN-2 gene-edited crops are exempt from genetically modified organism rules in India; SDN-3 is not exempt.",
+    "DNA fingerprinting, developed in 1984 by Alec Jeffreys, determines genetic makeup; fingerprints, blood tests and carbon dating do not."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0058",
+   "label": "Genomics, Stem Cells & Cloning",
+   "path": [
+    "Science & Technology",
+    "Biotechnology"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers how genomes are sequenced and mapped, the biology of stem cells, the making of genetically identical copies through cloning, and assisted reproduction such as IVF, surrogacy and mitochondrial replacement.",
+   "revision": [
+    "Dolly the sheep (1996) was cloned by somatic cell nuclear transfer, the basis of reproductive cloning of animals.",
+    "Totipotent cells can form a whole organism; pluripotent cells form the three germ layers only.",
+    "Transcriptome is the full set of RNA, mainly mRNA, expressed by a cell at a given time.",
+    "Mitochondrial replacement gives three-parent babies; the United Kingdom was first to legally permit it.",
+    "DNA fingerprinting establishes disputed parentage; carbon dating estimates the age of organic remains."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0059",
+   "label": "Agricultural Biotechnology",
+   "path": [
+    "Science & Technology",
+    "Biotechnology"
+   ],
+   "subject": "sci",
+   "summary": "Agricultural biotechnology uses genetic engineering, molecular markers, tissue culture and beneficial microbes to improve crop yield, nutrition and pest control.",
+   "revision": [
+    "Transgenic crops carry foreign genes; Bt cotton and Bt brinjal carry a gene from Bacillus thuringiensis.",
+    "Bt cotton was approved for commercial cultivation in India in 2002; Bt brinjal seeds are not terminator seeds.",
+    "Rhizobium fixes nitrogen in legume root nodules; Azotobacter is free-living; mycorrhiza aids phosphorus uptake.",
+    "Micropropagation gives many genetically identical plants in vitro; bud chip settlings save sugarcane seed material.",
+    "Biofortification raises nutrient content of crops; golden rice is enriched with beta-carotene, a vitamin A precursor."
    ],
    "status": "draft"
   },
@@ -4466,6 +5132,42 @@
    "status": "draft"
   },
   {
+   "id": "gsp.sci.0061",
+   "label": "Food Biotechnology & Food Safety",
+   "path": [
+    "Science & Technology",
+    "Biotechnology"
+   ],
+   "subject": "sci",
+   "summary": "Food biotechnology and food safety cover the law and regulator for food, quality marks and labelling, the detection of adulteration, microbial limits and preservation methods, and the use of microbes and enzymes in food production.",
+   "revision": [
+    "FSSAI works under the Food Safety and Standards Act, 2006 and sets food standards, labelling and licensing.",
+    "AGMARK is issued by the Directorate of Marketing and Inspection, not by the Food and Agriculture Organisation.",
+    "The ISI mark, the Bureau of Indian Standards Standard Mark, is mandatory for automotive tyres and tubes.",
+    "Main label of pre-packaged food: ingredients with additives, nutrition information and veg or non-veg symbol.",
+    "Pasteurisation kills harmful microbes by heating; a magnet cannot detect chicory in coffee."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0062",
+   "label": "Biotech Policy & Biosafety",
+   "path": [
+    "Science & Technology",
+    "Biotechnology"
+   ],
+   "subject": "sci",
+   "summary": "Biotech policy and biosafety cover the central bodies that promote biotechnology, the policies that build a bioeconomy, and the containment and approval rules for genetically engineered organisms and food.",
+   "revision": [
+    "DBT was set up in 1986 under the Ministry of Science and Technology; BIRAC was set up in 2012 as its industry arm.",
+    "BioE3 Policy (2024) covers Biotechnology for Economy, Environment and Employment and promotes the bioeconomy.",
+    "GEAC is constituted under the Environment (Protection) Act, 1986, not under the Food Safety and Standards Act, 2006.",
+    "GM food import needs approval from the competent authority under the food safety framework.",
+    "Biosafety levels run BSL-1 to BSL-4; higher levels mean stronger containment for more dangerous agents."
+   ],
+   "status": "draft"
+  },
+  {
    "id": "gsp.sci.0064",
    "label": "Renewable Energy Technologies",
    "path": [
@@ -4480,6 +5182,24 @@
     "Small hydel means projects below 25 MW; Puga Valley in Ladakh is a geothermal site; Bhadla is in Rajasthan.",
     "Tariffs are fixed by CERC or state commissions under the Electricity Act, 2003; SECI only implements solar schemes.",
     "Energy Conservation Act, 2001 created the Bureau of Energy Efficiency; it was amended in 2022 to set up a carbon market."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0065",
+   "label": "Hydrogen, Fuel Cells & Batteries",
+   "path": [
+    "Science & Technology",
+    "Energy & Materials Technology"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers how hydrogen is produced and classed by colour, how electrolysis and fuel cells work, the main battery types and pumped storage, and India's policies for green hydrogen and electric vehicles.",
+   "revision": [
+    "Green hydrogen is made by electrolysis using renewable electricity; blue uses carbon capture; grey has no capture.",
+    "Fuel cells emit only heat and water with pure hydrogen and produce DC, not AC, and can power devices, buildings and vehicles.",
+    "Microbial fuel cells use living microorganisms and organic substrates, and can operate in waste water treatment plants.",
+    "H-CNG can have up to 20 per cent hydrogen by volume and cuts CO2 and hydrocarbons, not carbon monoxide completely.",
+    "PM E-DRIVE (29 September 2024, Rs 10,900 crore) succeeded FAME-II and covers e-2Ws, e-3Ws, e-buses, e-trucks, e-ambulances and charging."
    ],
    "status": "draft"
   },
@@ -4552,6 +5272,294 @@
     "Drip irrigation reduces weeds and erosion but may not reduce salinity; fertigation improves nutrient availability and cuts leaching.",
     "Leguminous crops like pea and peanut fix nitrogen through root nodules; wheat, mustard and sunflower do not enrich soil nitrogen.",
     "Hydroponics grows plants in nutrient solution without soil; NPOP is run by the Commerce and Industry Ministry with APEDA as secretariat."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0071",
+   "label": "Horticulture & Sericulture",
+   "path": [
+    "Science & Technology",
+    "Agricultural Science"
+   ],
+   "subject": "sci",
+   "summary": "Horticulture covers fruits, vegetables, flowers, spices and medicinal plants, grown in the open or under protected structures, while sericulture covers silk from mulberry and non-mulberry silkworms.",
+   "revision": [
+    "Pomology is fruits, olericulture is vegetables, floriculture is flowers, and spices and medicinal plants form separate branches.",
+    "Vegetative propagation gives clonal plants and can be done most of the year, but it does not eliminate viruses.",
+    "Grafting joins two different plants; cutting, layering and sprouting work on one plant.",
+    "Biochar in a growing medium helps retain water and promotes nitrogen-fixing microorganisms in vertical farming.",
+    "Mulberry silk is from Bombyx mori; tasar, eri and muga are non-mulberry silks; Central Silk Board is in Bengaluru, set up 1948."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0072",
+   "label": "Animal Husbandry & Fisheries Science",
+   "path": [
+    "Science & Technology",
+    "Agricultural Science"
+   ],
+   "subject": "sci",
+   "summary": "Animal husbandry and fisheries cover Indian and exotic livestock breeds, breeding techniques, dairy cooperatives, poultry, and marine and inland fisheries.",
+   "revision": [
+    "Hallikar and Amrit Mahal are Karnataka draught breeds; Devani is Karnataka's dual-purpose cattle breed.",
+    "Jersey is an exotic dairy cattle breed from the Channel Island of Jersey; Leghorn is a chicken, not cattle.",
+    "Murrah, Mehsana and Surti are buffalo breeds; Surti is from Gujarat and is not a cattle, sheep or goat breed.",
+    "Operation Flood, launched 1970 and led by Verghese Kurien, is the White Revolution; AMUL and KMF follow the Anand pattern.",
+    "Kharai camel swims about three km in seawater, grazes on mangroves and can be domesticated; foot and mouth disease is viral."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0073",
+   "label": "Farm Mechanisation & Post-Harvest Technology",
+   "path": [
+    "Science & Technology",
+    "Agricultural Science"
+   ],
+   "subject": "sci",
+   "summary": "Farm mechanisation and post-harvest technology cover the machines used in farming, the handling, storage and processing of produce after harvest, and the grading and value addition that raise its price.",
+   "revision": [
+    "Cold storage extends fruit life by lowering respiration, which slows the use of stored food and delays ripening and spoilage.",
+    "Cold smoking preserves fish with smoke at low temperature, below about 30 degrees Celsius, so the fish is not cooked.",
+    "Post-harvest losses arise from spoilage, pests, handling damage and poor storage between harvest and consumption.",
+    "Custom hiring centres own machinery and rent it to farmers, so small holders can use costly equipment without buying it.",
+    "AGMARK is the grading and certification mark for agricultural commodities; grading sorts produce into classes by quality attributes."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0074",
+   "label": "Agricultural Research System",
+   "path": [
+    "Science & Technology",
+    "Agricultural Science"
+   ],
+   "subject": "sci",
+   "summary": "The Agricultural Research System, called NARS, is the network that generates and transfers farm technology in India. The Indian Council of Agricultural Research (ICAR) leads it with state agricultural universities, Krishi Vigyan Kendras and international centres, and the topic also covers seed regulation and crop insurance.",
+   "revision": [
+    "ICAR was founded in 1929, is headquartered in New Delhi and leads the National Agricultural Research System.",
+    "CGIAR is headquartered in Montpellier, France; CCAFS is carried out under CGIAR, and Climate-Smart Villages are part of it.",
+    "ICRISAT is at Hyderabad, India; IRRI is at Los Banos, Philippines and holds the world Rice Gene Bank; ICIMOD is in Kathmandu, CIFOR in Bogor.",
+    "Central Rice Research Institute is at Cuttack, Central Potato Research Institute at Shimla, Central Tobacco Research Institute at Rajahmundry, Central Mango Research Institute at Lucknow.",
+    "Seeds Act, 1966 is the law; National Seed Policy of 2002 is a policy; NAIS 1999 and WBCIS 2007 were later replaced by PMFBY, launched 2016."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0076",
+   "label": "S&T Policies & Technology Missions",
+   "path": [
+    "Science & Technology",
+    "S&T Policy, Institutions & Achievements"
+   ],
+   "subject": "sci",
+   "summary": "This topic traces India's national science and technology policy resolutions, from the 1958 Scientific Policy Resolution to the 2013 STI Policy and the 2020 draft, along with the 1980s Technology Missions and recent bodies and schemes such as the Anusandhan National Research Foundation.",
+   "revision": [
+    "Scientific Policy Resolution 1958 was India's first national science policy under Nehru.",
+    "Technology Policy Statement 1983 stressed self-reliance in technology; STI Policy 2013 added innovation.",
+    "Technology Missions of the 1980s covered drinking water, literacy, oilseeds, immunisation, dairy and telecom.",
+    "ANRF, under the 2023 Act and in force from February 2024, funds research and absorbed SERB.",
+    "STAR-C is an International Solar Alliance solar initiative; KAPILA promotes IP literacy; Smart India Hackathon identifies digital innovations."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0077",
+   "label": "Research Bodies & Institutes",
+   "path": [
+    "Science & Technology",
+    "S&T Policy, Institutions & Achievements"
+   ],
+   "subject": "sci",
+   "summary": "Research Bodies and Institutes covers India's science departments, research councils, national institutes, polar and ocean facilities and scientific congresses.",
+   "revision": [
+    "IndARC is an underwater observatory off Svalbard in the Arctic Ocean, set up to study the Arctic scientifically.",
+    "Himadri is India's Arctic land station at Ny-Ålesund, Svalbard, operational from 2008.",
+    "CSIR was set up in 1942 with about 37 labs; DST was set up in 1971.",
+    "ICMR is the apex body for biomedical research; the National Institute of Virology is in Pune.",
+    "Indian Science Congress began in 1914; the Indian Academy of Sciences was founded by C. V. Raman in 1934."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0078",
+   "label": "Indian Scientists & Achievements",
+   "path": [
+    "Science & Technology",
+    "S&T Policy, Institutions & Achievements"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers modern Indian scientists and their contributions in physics, mathematics, astronomy, chemistry, biology, space, missile technology and public policy, along with the national science days and awards that honour them.",
+   "revision": [
+    "C.V. Raman: Raman effect, Nobel Prize in Physics 1930, National Science Day on 28 February.",
+    "Ramanujan: National Mathematics Day on 22 December; The Man Who Knew Infinity is based on his life.",
+    "S. Chandrasekhar: Chandrasekhar limit for white dwarfs; Nobel Prize in Physics 1983.",
+    "Khorana (Medicine 1968, genetic code) and Ramakrishnan (Chemistry 2009, ribosome) are the two Nobel winners of Indian origin in this list.",
+    "Kalam is the Missile Man and Tessy Thomas is the Missile Woman; Rashtriya Vigyan Puraskar replaced the Bhatnagar Prize in 2024."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0079",
+   "label": "S&T for Development",
+   "path": [
+    "Science & Technology",
+    "S&T Policy, Institutions & Achievements"
+   ],
+   "subject": "sci",
+   "summary": "S&T for Development covers how science and technology drive growth, spread scientific temper, build a knowledge society, adapt low-cost technology to rural needs, protect indigenous knowledge and connect villages.",
+   "revision": [
+    "Article 51A(h) makes developing scientific temper, humanism and the spirit of inquiry and reform a fundamental duty of citizens.",
+    "Appropriate technology is low-cost, locally adapted and suited to rural needs, the idea of technology with a human face.",
+    "IS 17693:2022 covers the non-electric cooling cabinet, which helps fulfil six of the seventeen UN Sustainable Development Goals.",
+    "Rural connectivity has four forms: physical, electronic, knowledge and economic, and the PURA idea builds on them.",
+    "DST is part of the Ministry of Science and Technology, NIF is its autonomous body, and TKDL is a CSIR database of traditional knowledge."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0080",
+   "label": "Intellectual Property in S&T",
+   "path": [
+    "Science & Technology",
+    "S&T Policy, Institutions & Achievements"
+   ],
+   "subject": "sci",
+   "summary": "Intellectual property in science and technology covers patents for inventions, protection of traditional knowledge against biopiracy, and compulsory licensing in the public interest.",
+   "revision": [
+    "Patent term is 20 years from the date of filing under the Patents Act, 1970.",
+    "Section 3(d) bars patents on new forms of known substances without significantly enhanced efficacy.",
+    "Section 3(j) bars patents on plants, animals, seeds and essentially biological processes; microorganisms excepted.",
+    "TKDL, a CSIR database from 2001, helps patent offices find traditional knowledge as prior art.",
+    "Compulsory licence under Section 84 allowed Natco Pharma to make generic sorafenib in 2012."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0081",
+   "label": "Scientific Discoveries & Inventions",
+   "path": [
+    "Science & Technology",
+    "S&T Policy, Institutions & Achievements"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers who made the major world inventions and discoveries, from the telephone and aeroplane to penicillin, X-rays and relativity, along with the Nobel Prizes in science and the scientists called fathers of their fields.",
+   "revision": [
+    "Bell telephone, Edison electric bulb and phonograph, Marconi radio, Wright brothers aeroplane, Dunlop pneumatic tyre.",
+    "Fleming penicillin, Jenner smallpox vaccine, Pasteur pasteurization, Hooke cells, Morton ether anaesthesia.",
+    "Roentgen X-rays, Thomson electron, Curies radium, Hertz photoelectric emission, Einstein relativity.",
+    "Alfred Nobel invented dynamite; Nobel science prizes in Physics, Chemistry, Medicine since 1901.",
+    "Fathers: Hippocrates medicine, Mendel genetics, Linnaeus taxonomy, Lavoisier modern chemistry, Pascal probability."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0083",
+   "label": "Research Institutions in Karnataka",
+   "path": [
+    "Science & Technology",
+    "Science & Technology in Karnataka"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers the major science and research institutes based in Karnataka, most of them in Bengaluru, with a few in Mysuru and Dharwad.",
+   "revision": [
+    "Indian Institute of Science, Bengaluru, founded 1909 with Jamsetji Tata support.",
+    "Raman Research Institute, Bengaluru, founded 1948 by C.V. Raman; not in Hyderabad.",
+    "JNCASR, Bengaluru, set up 1989; CFTRI, Mysuru, set up 1950 as a CSIR laboratory.",
+    "NCBS is a TIFR centre in Bengaluru; Indian Institute of Astrophysics runs Hanle and Kavalur observatories.",
+    "KaBHI is a Karnataka Health Department initiative with NIMHANS technical support; Agromet centre is in Dharwad."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0084",
+   "label": "Aerospace, Space & Defence in Karnataka",
+   "path": [
+    "Science & Technology",
+    "Science & Technology in Karnataka"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers the aerospace, space and defence institutions based in Karnataka, mainly in Bengaluru: ISRO's ground and control centres, HAL and other defence public sector units, DRDO laboratories, the Aero India air show and the Chitradurga Aeronautical Test Range.",
+   "revision": [
+    "ISRO HQ and URSC, ISTRAC and IDSN are in or near Bengaluru; Master Control Facility is in Hassan.",
+    "HAL was set up in Bengaluru in 1940 by Walchand Hirachand; HAL Helicopter Factory is in Tumakuru, opened 2023.",
+    "CAIR, ADE and LRDE are DRDO labs in Bengaluru; BEL and BEML are defence PSUs headquartered in Bengaluru.",
+    "Aero India is biennial, held at Yelahanka Air Force Station; the 12th edition theme was 'The runway to a billion opportunities'.",
+    "Chitradurga Aeronautical Test Range is a DRDO test range at Challakere; Tejas is the indigenous light combat aircraft built by HAL."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0085",
+   "label": "Biotech & Innovation in Karnataka",
+   "path": [
+    "Science & Technology",
+    "Science & Technology in Karnataka"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers Karnataka's biotechnology base centred on Bengaluru, the state bodies that promote science, technology and innovation, and the flagship events and museums linked to them.",
+   "revision": [
+    "Kiran Majumdar Shaw founded Biocon, a biopharmaceutical company based in Bengaluru.",
+    "Karnataka is widely called India's biotech capital and leads India in biotech firms.",
+    "KSCST was set up in 1975 at IISc; KSTePS is the state body for S&T promotion.",
+    "KITS runs startup and innovation programmes; the Bengaluru Tech Summit is the state's annual technology summit.",
+    "BIRAC is a national body under DBT whose objectives include affordable social-sector innovation and empowering startups and SMEs."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0086",
+   "label": "Dairy, Silk & Farm Science in Karnataka",
+   "path": [
+    "Science & Technology",
+    "Science & Technology in Karnataka"
+   ],
+   "subject": "sci",
+   "summary": "This topic covers the state's dairy cooperative (KMF and its Nandini brand), indigenous cattle breeds, sericulture and silk varieties, the agricultural and horticultural universities, and the main horticultural crops and their institutions.",
+   "revision": [
+    "KMF markets Nandini and follows the Anand pattern; it is a federation of district milk unions.",
+    "Bombyx mori feeds mainly on mulberry leaves; Karnataka is the largest producer of mulberry silk in India.",
+    "Central Silk Board: statutory body set up in 1948, headquartered in Bengaluru.",
+    "Hallikar and Amrit Mahal are draught breeds native to Karnataka; Krishna Valley is dual-purpose.",
+    "Agricultural universities at Bengaluru, Dharwad and Raichur; horticulture at Bagalkot; veterinary at Bidar."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0090",
+   "label": "Clean Coal Technologies",
+   "path": [
+    "Science & Technology",
+    "Energy & Materials Technology"
+   ],
+   "subject": "sci",
+   "summary": "Clean coal technologies reduce the emissions and waste of coal use by converting coal into gases and liquids or by burning it more efficiently with carbon capture. The topic covers coal gasification and its syngas products, coal liquefaction, coal-bed methane, shale gas and related combustion methods.",
+   "revision": [
+    "Coal gasification gives syngas, mainly carbon monoxide and hydrogen, which is a feedstock for chemicals.",
+    "Urea comes from ammonia, which can use hydrogen from coal gasification; ethanol can come from syngas.",
+    "Nitroglycerine is an explosive made by nitrating glycerol, not a coal gasification product.",
+    "Coal-bed methane is methane held in coal seams; shale gas is natural gas trapped in shale rock.",
+    "IGCC, supercritical boilers and fluidised bed combustion raise efficiency or cut pollution; only carbon capture cuts carbon dioxide directly."
+   ],
+   "status": "draft"
+  },
+  {
+   "id": "gsp.sci.0091",
+   "label": "Explosives & Energetic Materials",
+   "path": [
+    "Science & Technology",
+    "Defence Technology"
+   ],
+   "subject": "sci",
+   "summary": "Explosives and energetic materials cover substances that release large energy suddenly, as high explosives that detonate, or in a controlled way, as propellants that burn, for military weapons, mining and rocket motors.",
+   "revision": [
+    "High explosives detonate; propellants deflagrate to push projectiles or drive rockets.",
+    "CL-20, HMX and LLM-105 are high-energy explosives in military weapons, not refrigerants or rocket fuels.",
+    "Nitric acid nitrates glycerol, toluene and cellulose; sulphuric acid in the mixed acid acts as a dehydrating agent.",
+    "Ammonium nitrate is a key oxidiser in explosives; borax, borate and copper sulphate are not primary explosive chemicals.",
+    "Liquid rockets give higher specific impulse and thrust per unit fuel than solid rockets, which are simpler but hard to shut off."
    ],
    "status": "draft"
   },

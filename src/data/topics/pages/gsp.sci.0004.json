@@ -1,0 +1,172 @@
+{
+ "id": "gsp.sci.0004",
+ "label": "Motion, Force & Gravitation",
+ "path": [
+  "Science & Technology",
+  "Physics"
+ ],
+ "subject": "sci",
+ "summary": "This topic covers Newton's laws of motion, gravitation, work, energy and power, fluid pressure and buoyancy, surface tension, viscosity, elasticity and simple machines.",
+ "revision": [
+  "Inertia depends only on mass; force equals rate of change of momentum; action and reaction act on different bodies.",
+  "g equals GM divided by R squared; satellites are in continuous free fall, and gravity still acts at their distance.",
+  "Work equals force times displacement; power equals work per unit time; kinetic energy is half m v squared.",
+  "Archimedes' principle gives buoyancy; Bernoulli's principle gives lower pressure in faster flow; Stokes' law gives viscous drag.",
+  "Capillarity explains kerosene in a wick, straw drinking and blotting paper; Young's, bulk and rigidity moduli use different stress-strain ratios."
+ ],
+ "status": "draft",
+ "at_a_glance": "This topic covers Newton's laws of motion, gravitation, work, energy and power, fluid pressure and buoyancy, surface tension, viscosity, elasticity and simple machines. Exams test these principles through statements about everyday devices, satellites and simple numerical comparisons, so precise definitions and the conditions attached to each law matter.",
+ "sections": [
+  {
+   "heading": "Newton's laws, inertia and momentum",
+   "body": "Inertia is the tendency of a body to resist any change in its state of rest or uniform motion, and it depends only on mass; a greater mass means greater inertia, so a lorry has more inertia than a car. Newton's second law states that force equals mass times acceleration, which is equivalent to saying force equals the rate of change of momentum. Newton's third law states that action and reaction forces are equal, opposite and act on different bodies. When an apple falls, the Earth pulls the apple and the apple pulls the Earth with equal force, and both accelerate towards each other, but the Earth's acceleration is negligibly small because of its huge mass. Momentum is mass times velocity, and for an isolated system the total linear momentum is conserved. For a fixed change in momentum, increasing the time of stopping reduces the force, which is why lowering the hands while catching a ball reduces the retarding force on the hands. A rocket is propelled by ejecting exhaust gases backward, which works on conservation of momentum. In a gun, the bullet and the gun exert equal and opposite forces and total momentum is conserved, but kinetic energy is not conserved because chemical energy of the explosive is also converted into heat and sound. A person in a lift feels heavier only when the lift accelerates upward; at rest or at constant velocity the apparent weight is unchanged, and accelerating downward reduces it."
+  },
+  {
+   "heading": "Gravitation, weight and satellites",
+   "body": "Newton's universal law of gravitation states that every mass attracts every other mass with a force proportional to the product of the masses and inversely proportional to the square of the distance between them. Gravitational force is always attractive and acts between any two bodies that have mass. Acceleration due to gravity at a planet's surface is g = GM/R², where M and R are the mass and radius of the planet, so it depends on the planet's mass and radius and not on the planet's velocity. Its value at Earth's surface is about 9.8 m/s². Mass is the amount of matter in a body and stays the same everywhere, whereas weight is the gravitational force on it. The Moon's gravity is about one-sixth of Earth's, so a 5 kg object weighs much less on the Moon but has the same mass. Effective gravity, and hence weight, is greater at the poles than at the equator because of Earth's rotation and shape. An artificial satellite does not fall down because it is continuously falling towards the Earth under gravity while moving sideways; the Earth's gravitational attraction still exists at its distance and supplies the centripetal acceleration that keeps it in its orbit. Orbital velocity near Earth's surface is about 7.9 km/s, while escape velocity from Earth is about 11.2 km/s. Occupants of an orbiting satellite feel weightlessness because they and the satellite are in free fall together."
+  },
+  {
+   "heading": "Work, energy and power",
+   "body": "Work is done when a force produces a displacement in its own direction, and it equals force multiplied by displacement. Lifting an object against gravity requires work equal to its weight multiplied by the height, so lifting 10 kg through 1 m requires about 98 joules and lifting 5 kg through 2 m also requires about 98 joules. Power is the rate of doing work, equal to work divided by the time taken. Lifting 10 kg through 1 m in 3 seconds gives power of about 33 watts, while lifting 5 kg through 2 m in 4 seconds gives about 24.5 watts. Kinetic energy is half times mass times the square of speed, so doubling the speed makes the kinetic energy four times as large. Potential energy is stored energy due to position or configuration. Energy stored in a stretched spring is elastic potential energy, the energy of flowing river water is kinetic energy, and the energy stored in a charged battery is electrical energy. The total mechanical energy of a system is conserved when the forces doing work on it are conservative, such as gravity. Non-conservative forces such as friction change the total mechanical energy of a system, and friction does not have an associated potential energy."
+  },
+  {
+   "heading": "Pressure, buoyancy, drag and Bernoulli's principle",
+   "body": "Pascal's law concerns the transmission of pressure in a confined fluid: a pressure applied to an enclosed fluid is transmitted undiminished in all directions. Archimedes' principle states that a body immersed fully or partially in a fluid experiences an upward buoyant force equal to the weight of the fluid it displaces. Two cubes of equal volume, fully immersed, displace equal volumes of water and so feel equal buoyant forces. A floating body displaces a weight of fluid equal to its own weight. When floating ice melts, the resulting water has the same mass as the ice and the water level in the container stays unchanged. A lactometer works on Archimedes' principle and floats deeper in milk of lower density. Bernoulli's principle states that in a streamline flow, faster moving fluid has lower pressure. High speed wind blowing over a roof lowers the pressure above it, which can lift roof sheets, and the same principle gives an aircraft wing its lift. A falling object experiences an upward drag force from air that increases with its surface area and speed. A flat sheet of paper has a larger surface area than the same paper crumpled, so it falls more slowly. Streamlined vehicle shapes reduce air resistance, which is a form of fluid friction."
+  },
+  {
+   "heading": "Surface tension, viscosity and capillarity",
+   "body": "Surface tension is the property of a liquid surface that makes it behave like a stretched membrane, arising from the cohesive forces between molecules at the surface. Capillarity is the rise or fall of a liquid in a narrow tube, which results from the combined action of adhesion, cohesion and surface tension. Kerosene rises up the wick of a lamp by capillary action. Blotting paper absorbs ink through capillary action in its fine pores. Liquid rises through the narrow bore of a straw, which allows a drink to be consumed through it. Capillarity also draws water up through the xylem of plants, contributing to water transport in tall trees. These capillary effects are introduced in NCERT Class 6/7/8/9/10, Science. Viscosity is the resistance a fluid offers to flow, or internal friction within it. Stokes' law gives the viscous drag force on a small sphere moving slowly through a fluid as F = 6πηrv, where η is the coefficient of viscosity. The Tyndall effect, which is the scattering of light by particles in a colloid, is a different phenomenon and is not a capillary effect."
+  },
+  {
+   "heading": "Elasticity and Hooke's law",
+   "body": "Elasticity is the property of a body by which it regains its original shape or size after the deforming force is removed. Hooke's law states that within the elastic limit, stress is proportional to strain. Three moduli of elasticity express this proportionality for different kinds of deformation, as summarised in the table. The ratio of tensile stress to longitudinal strain is Young's modulus, and it is not the bulk modulus. The ratio of hydraulic (volumetric) stress to volumetric strain is the bulk modulus. The ratio of shearing stress to shearing strain is the modulus of rigidity. Materials behave differently: quartz is an elastic material that obeys Hooke's law within its elastic limit, and copper generally obeys it within its elastic limit. Glass is an amorphous material that does not obey Hooke's law over a wide range of stress, and clay is a plastic material that does not obey it. The elastic behaviour of solids is discussed in NCERT Class 11/12, Physics."
+  },
+  {
+   "heading": "Circular motion, projectiles, relative motion and simple machines",
+   "body": "Circular motion requires a centripetal force directed towards the centre of the circle. The so called centrifugal force is an outward effect experienced in a rotating frame and is not a force acting on a body viewed from an inertial frame. A cyclist stays balanced partly because the angular momentum of the spinning wheels resists changes in the orientation of their axes. For a projectile launched without air resistance, the horizontal range is maximum at a projection angle of 45 degrees and is smaller at 30, 60 and 90 degrees. A ball thrown vertically upward at 100 m/s takes 10 s to reach its highest point when g is 10 m/s², and its total time of flight is twice this. A ball hitting the ground at 100 m/s that loses 70 per cent of its speed rebounds at 30 m/s. Distance is a scalar and is measured by an odometer, while displacement and velocity are vectors. Distant objects such as hills, stars and the Moon appear almost stationary to a passenger in a fast train because their angular displacement is very small, while nearby objects appear to rush backward. Rolling friction is generally smaller than sliding friction, so it is easier to roll a body. A simple machine gives mechanical advantage equal to load divided by effort. Levers are of three classes, pulleys change the direction or size of a force, and an inclined plane reduces the effort needed to lift a load."
+  }
+ ],
+ "tables": [
+  {
+   "title": "Three classes of levers",
+   "columns": [
+    "Lever class",
+    "Arrangement",
+    "Example"
+   ],
+   "rows": [
+    [
+     "First class",
+     "Fulcrum lies between effort and load",
+     "Crowbar and see-saw"
+    ],
+    [
+     "Second class",
+     "Load lies between fulcrum and effort",
+     "Wheelbarrow and nutcracker"
+    ],
+    [
+     "Third class",
+     "Effort lies between fulcrum and load",
+     "Fishing rod and tweezers"
+    ]
+   ]
+  },
+  {
+   "title": "Moduli of elasticity",
+   "columns": [
+    "Modulus",
+    "Definition",
+    "Type of deformation"
+   ],
+   "rows": [
+    [
+     "Young's modulus",
+     "Tensile stress divided by longitudinal strain",
+     "Change in length"
+    ],
+    [
+     "Bulk modulus",
+     "Hydraulic stress divided by volumetric strain",
+     "Change in volume"
+    ],
+    [
+     "Modulus of rigidity",
+     "Shearing stress divided by shearing strain",
+     "Change in shape"
+    ]
+   ]
+  }
+ ],
+ "key_facts": [
+  {
+   "term": "Newton's third law",
+   "fact": "Action and reaction forces are equal and opposite and act on different bodies."
+  },
+  {
+   "term": "Acceleration due to gravity",
+   "fact": "g equals GM divided by R squared, about 9.8 m/s² at Earth's surface, independent of the planet's velocity."
+  },
+  {
+   "term": "Escape velocity",
+   "fact": "About 11.2 km/s from Earth; orbital velocity near the surface is about 7.9 km/s."
+  },
+  {
+   "term": "Archimedes' principle",
+   "fact": "Buoyant force on an immersed body equals the weight of the fluid displaced by it."
+  },
+  {
+   "term": "Bernoulli's principle",
+   "fact": "In streamline flow, faster moving fluid has lower pressure; this gives aircraft lift and lifts roof sheets in wind."
+  },
+  {
+   "term": "Work and power",
+   "fact": "Work equals force times displacement; power equals work divided by time; lifting 10 kg through 1 m needs about 98 J."
+  },
+  {
+   "term": "Accelerometer",
+   "fact": "Measures acceleration, including sudden deceleration in a crash, free fall and tilt of a device."
+  },
+  {
+   "term": "Measuring instruments",
+   "fact": "Spring balance measures force; ammeter measures current; electroscope detects charge; seismograph records earthquakes."
+  }
+ ],
+ "how_asked": "Past questions on this topic mostly use short statements, often three or four of them, where the candidate must decide which are correct. Some ask which principle is named in a given statement, such as Archimedes' principle or Bernoulli's principle, and others ask which phenomenon explains an everyday observation, such as capillarity in a lamp or a straw. Application questions ask whether a device such as an accelerometer in a phone or airbag is needed for a given action. Numerical questions compare work and power for two lifting cases. Satellite questions test why an orbiting body does not fall, and the answer depends on recognising that gravity still acts and provides the centripetal force. Questions usually do not test derivations or formulae beyond the basic definitions.",
+ "confusions": [
+  "Mass and weight: mass is the amount of matter and is the same everywhere, while weight is the gravitational force and changes with the value of g, being smaller on the Moon.",
+  "Archimedes' principle, Newton's gravitation and Bernoulli's principle: buoyancy is explained only by Archimedes' principle, while Bernoulli's principle concerns pressure in moving fluids and gravitation concerns attraction between masses.",
+  "Centripetal and centrifugal: centripetal force acts towards the centre and is needed for circular motion, whereas centrifugal is an apparent outward effect seen in a rotating frame.",
+  "Young's modulus and bulk modulus: Young's modulus uses tensile stress over longitudinal strain, while bulk modulus uses volumetric stress over volumetric strain and applies to change in volume.",
+  "Distance and displacement: distance is a scalar that an odometer records, while displacement is a vector measured from start to end point."
+ ],
+ "mains_angle": [],
+ "karnataka_angle": "",
+ "quick_revision": [
+  "Inertia depends only on mass; force equals rate of change of momentum; action and reaction act on different bodies.",
+  "g equals GM divided by R squared; satellites are in continuous free fall, and gravity still acts at their distance.",
+  "Work equals force times displacement; power equals work per unit time; kinetic energy is half m v squared.",
+  "Archimedes' principle gives buoyancy; Bernoulli's principle gives lower pressure in faster flow; Stokes' law gives viscous drag.",
+  "Capillarity explains kerosene in a wick, straw drinking and blotting paper; Young's, bulk and rigidity moduli use different stress-strain ratios."
+ ],
+ "references": [
+  "NCERT Class 11/12, Physics",
+  "NCERT Class 6/7/8/9/10, Science"
+ ],
+ "pyq": {
+  "count": 121,
+  "years": [
+   2002,
+   2026
+  ],
+  "by_exam": {
+   "KEA": 38,
+   "UPSC CAPF": 25,
+   "Karnataka Police SI": 18,
+   "KPSC KAS": 13,
+   "Karnataka Police Constable": 12,
+   "UPSC EPFO": 10,
+   "UPSC CSE": 5
+  }
+ }
+}

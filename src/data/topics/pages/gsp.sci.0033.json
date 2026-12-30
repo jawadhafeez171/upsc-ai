@@ -1,0 +1,582 @@
+{
+ "id": "gsp.sci.0033",
+ "label": "Satellites & Applications",
+ "path": [
+  "Science & Technology",
+  "Space Technology"
+ ],
+ "subject": "sci",
+ "summary": "Satellites and Applications covers the orbits satellites use, communication, weather, remote sensing and navigation satellites, and how space tools serve education, farming and rural development.",
+ "revision": [
+  "Geostationary satellites are circular, equatorial, have a 24-hour period and sit about 35,786 km above the surface.",
+  "IRNSS (NavIC) has seven satellites, three geostationary and four geosynchronous, and covers India plus about 1,500 km.",
+  "IRS satellites serve crop productivity, groundwater and mineral exploration; INSAT and GSAT serve communication and weather.",
+  "PSLV launches IRS-type Earth observation satellites; GSLV is designed mainly to launch communication satellites such as GSAT.",
+  "Aryabhata (1975, Soviet launch), SITE (1975-76), EDUSAT (2004), IRS-1A (1988) and NISAR (July 2025) are key milestones."
+ ],
+ "status": "draft",
+ "at_a_glance": "Satellites and Applications covers the orbits satellites use, communication, weather, remote sensing and navigation satellites, and how space tools serve education, farming and rural development. Exams test orbit facts, especially the geostationary orbit, the purpose of INSAT, IRS and NavIC, and India's milestone satellites from Aryabhata onwards.",
+ "sections": [
+  {
+   "heading": "Types of orbits",
+   "body": "A satellite stays in orbit because Earth's gravity supplies the centripetal acceleration that keeps it moving along a curved path, so it does not fall, as explained in NCERT Class 11/12, Physics. Low Earth orbit (LEO) lies close to the Earth, roughly a few hundred to about 2,000 km up, and is used by many Earth observation satellites. Medium Earth orbit (MEO) lies between LEO and the geostationary belt; GPS uses MEO. A geostationary orbit is circular, lies in the plane of the equator, and has a period of about 24 hours, equal to the Earth's rotation, so the satellite appears fixed above one point on the equator at a height of about 35,786 km above the surface. A geosynchronous orbit also has a period of about 24 hours but need not lie over the equator; IRNSS uses inclined geosynchronous satellites. Sun-synchronous orbits are near-polar orbits that pass over a place at the same local solar time, which suits imaging. Lagrange points are positions in a two-body system where gravitational pulls balance; L1 in the Sun-Earth system hosts Aditya-L1."
+  },
+  {
+   "heading": "Communication and weather satellites",
+   "body": "INSAT and GSAT are the Indian communication and weather satellite series, placed in geostationary orbit so that ground antennas can keep a fixed pointing direction. INSAT-1A is an Indian satellite used for communication. GSAT-9, also called the South Asia Satellite, is a geostationary communication satellite that provides services to South Asian countries. Intelsat is the organisation that operates satellites for intercontinental communications. Geostationary satellites are used mainly for communication and meteorology, not for remote sensing from low orbit. Telecommunications is not an application of IRS remote sensing satellites. Telstar 1, launched by NASA in 1962, was an early satellite that relayed telephone and television signals. Geostationary satellites drift from their ideal position because of the gravitational pull of the Moon and Sun, the non-uniform gravity of the Earth and the pressure of sunlight; the solar wind is not a major cause of this drift."
+  },
+  {
+   "heading": "Remote sensing satellites",
+   "body": "The Indian Remote Sensing (IRS) series began with IRS-1A in 1988. IRS satellites are used for assessing crop productivity, locating groundwater resources and mineral exploration. They are not used for telecommunications, and traffic studies are not a primary application. Cartosat-3 is an Indian Earth observation satellite used for remote sensing. NISAR is a joint Earth observation radar mission of ISRO and NASA; its name stands for NASA-ISRO Synthetic Aperture Radar, and it was launched on GSLV-F16 from Sriharikota on 30 July 2025 (as of 2025). TRISHNA is a thermal infrared mission jointly developed by ISRO and France's CNES, and France has agreed to cooperate with India on it. Satellite imagery is stored in GIS, which has four components: data, hardware, software and people. In a raster data format, the image is a grid of cells; the relationship between cell size and number of cells is expressed as the resolution of the raster. The Indian Institute of Remote Sensing is located in Dehradun, Uttarakhand."
+  },
+  {
+   "heading": "Navigation satellites",
+   "body": "The Indian Regional Navigation Satellite System (IRNSS), renamed NavIC after its launch, is India's regional satellite navigation system operated by ISRO. It has seven satellites: three in geostationary orbit and four in geosynchronous orbit. It covers India and a region extending about 1,500 km beyond its borders, and it is not a global system. GAGAN (GPS-Aided Geo Augmented Navigation) is a satellite-based augmentation system developed jointly by ISRO and the Airports Authority of India for aviation; it improves GPS accuracy for aircraft. GPS is a constellation of satellites that transmit signals for worldwide coverage, and its precise timing signals allow transactions such as ATM withdrawals to be accurately time-stamped. Other global or regional systems are listed in the table. The satellite navigation systems of the world are owned by different countries or blocs, and the table shows which ones have global and which have regional coverage."
+  },
+  {
+   "heading": "Education, farming and rural development",
+   "body": "Satellites have been used for rural education since the Satellite Instructional Television Experiment (SITE) of 1975-76, which broadcast television lessons to villages in several states. EDUSAT, launched in 2004, is the satellite dedicated to education in India. In agriculture and rural development, space applications include crop estimation, drought monitoring, village resource centres and telemedicine, which links rural health centres to specialists. Satellite data are also used for groundwater location and mapping. Basic ideas about satellites and their uses are introduced in NCERT Class 6/7/8/9/10, Science. These applications link space technology directly to the welfare of rural households and farmers, which is why exams ask about them alongside orbits and sensors."
+  },
+  {
+   "heading": "Milestones from Aryabhata to recent missions",
+   "body": "Aryabhata was India's first satellite, launched in 1975 from Kapustin Yar in the Soviet Union; it was used for experiments in astronomy and X-ray astronomy, not communication. Astrosat is India's first dedicated astronomy satellite for studying celestial sources of energy and was launched by PSLV-C30. Chandrayaan-1, an Indian lunar exploration mission, was launched by PSLV-C11. Chandrayaan-2 was launched by GSLV Mk III (M1), and Chandrayaan-3 by LVM3-M4. PSLV is the workhorse for Earth observation satellites such as IRS, while GSLV is designed mainly to launch communication satellites. GSLV Mk III is a three-stage vehicle with two solid strap-on boosters, not a four-stage vehicle, and PSLV-launched satellites do not remain fixed in the sky. In January 2025 ISRO docked two satellites, SDX-01 and SDX-02, in orbit, making India the fourth country after the United States, Russia and China to demonstrate docking in space (as of 2025). Satellites are usually launched from near the equator because Earth's rotation gives an eastward velocity boost there, which reduces the fuel needed to reach orbit."
+  }
+ ],
+ "section_points": [
+  {
+   "heading": "Types of orbits",
+   "points": [
+    {
+     "lead": "Orbit maintenance",
+     "text": "Earth's gravity supplies the centripetal acceleration that keeps a satellite moving on a curved path, so it does not fall."
+    },
+    {
+     "lead": "Source",
+     "text": "Explained in NCERT Class 11/12, Physics."
+    },
+    {
+     "lead": "LEO",
+     "text": "Low Earth orbit lies close to the Earth, roughly a few hundred to about 2,000 km up."
+    },
+    {
+     "lead": "LEO use",
+     "text": "Used by many Earth observation satellites."
+    },
+    {
+     "lead": "MEO",
+     "text": "Medium Earth orbit lies between LEO and the geostationary belt."
+    },
+    {
+     "lead": "MEO use",
+     "text": "GPS uses MEO."
+    },
+    {
+     "lead": "Geostationary shape",
+     "text": "Circular, lying in the plane of the equator."
+    },
+    {
+     "lead": "Geostationary period",
+     "text": "About 24 hours, equal to the Earth's rotation."
+    },
+    {
+     "lead": "Geostationary effect",
+     "text": "The satellite appears fixed above one point on the equator."
+    },
+    {
+     "lead": "Geostationary height",
+     "text": "About 35,786 km above the surface."
+    },
+    {
+     "lead": "Geosynchronous orbit",
+     "text": "Also has a period of about 24 hours but need not lie over the equator."
+    },
+    {
+     "lead": "IRNSS orbits",
+     "text": "IRNSS uses inclined geosynchronous satellites."
+    },
+    {
+     "lead": "Sun-synchronous orbit",
+     "text": "Near-polar orbits that pass over a place at the same local solar time."
+    },
+    {
+     "lead": "Sun-synchronous use",
+     "text": "Suits imaging."
+    },
+    {
+     "lead": "Lagrange points",
+     "text": "Positions in a two-body system where gravitational pulls balance."
+    },
+    {
+     "lead": "L1 host",
+     "text": "In the Sun-Earth system, L1 hosts Aditya-L1."
+    }
+   ]
+  },
+  {
+   "heading": "Communication and weather satellites",
+   "points": [
+    {
+     "lead": "INSAT and GSAT",
+     "text": "Indian communication and weather satellite series."
+    },
+    {
+     "lead": "Geostationary placement",
+     "text": "Placed so that ground antennas can keep a fixed pointing direction."
+    },
+    {
+     "lead": "INSAT-1A",
+     "text": "An Indian satellite used for communication."
+    },
+    {
+     "lead": "GSAT-9",
+     "text": "Also called the South Asia Satellite."
+    },
+    {
+     "lead": "GSAT-9 service",
+     "text": "A geostationary communication satellite providing services to South Asian countries."
+    },
+    {
+     "lead": "Intelsat",
+     "text": "Organisation that operates satellites for intercontinental communications."
+    },
+    {
+     "lead": "Geostationary use",
+     "text": "Used mainly for communication and meteorology, not remote sensing from low orbit."
+    },
+    {
+     "lead": "IRS limits",
+     "text": "Telecommunications is not an application of IRS remote sensing satellites."
+    },
+    {
+     "lead": "Telstar 1",
+     "text": "Launched by NASA in 1962."
+    },
+    {
+     "lead": "Telstar 1 role",
+     "text": "An early satellite that relayed telephone and television signals."
+    },
+    {
+     "lead": "Drift causes",
+     "text": "Moon and Sun gravitational pull, non-uniform Earth gravity and sunlight pressure."
+    },
+    {
+     "lead": "Solar wind",
+     "text": "Not a major cause of drift."
+    }
+   ]
+  },
+  {
+   "heading": "Remote sensing satellites",
+   "points": [
+    {
+     "lead": "IRS series start",
+     "text": "The Indian Remote Sensing series began with IRS-1A in 1988."
+    },
+    {
+     "lead": "IRS applications",
+     "text": "Assessing crop productivity, locating groundwater resources and mineral exploration."
+    },
+    {
+     "lead": "IRS exclusions",
+     "text": "Not used for telecommunications; traffic studies are not a primary application."
+    },
+    {
+     "lead": "Cartosat-3",
+     "text": "An Indian Earth observation satellite used for remote sensing."
+    },
+    {
+     "lead": "NISAR",
+     "text": "A joint Earth observation radar mission of ISRO and NASA."
+    },
+    {
+     "lead": "NISAR name",
+     "text": "Stands for NASA-ISRO Synthetic Aperture Radar."
+    },
+    {
+     "lead": "NISAR launch",
+     "text": "Launched on GSLV-F16 from Sriharikota on 30 July 2025 (as of 2025)."
+    },
+    {
+     "lead": "TRISHNA",
+     "text": "A thermal infrared mission jointly developed by ISRO and France's CNES."
+    },
+    {
+     "lead": "France cooperation",
+     "text": "France has agreed to cooperate with India on TRISHNA."
+    },
+    {
+     "lead": "GIS components",
+     "text": "Satellite imagery is stored in GIS, which has four components."
+    },
+    {
+     "lead": "GIS four parts",
+     "text": "Data, hardware, software and people."
+    },
+    {
+     "lead": "Raster format",
+     "text": "The image is a grid of cells in a raster data format."
+    },
+    {
+     "lead": "Raster resolution",
+     "text": "The relationship between cell size and number of cells is expressed as the raster's resolution."
+    },
+    {
+     "lead": "IIRS location",
+     "text": "The Indian Institute of Remote Sensing is located in Dehradun, Uttarakhand."
+    }
+   ]
+  },
+  {
+   "heading": "Navigation satellites",
+   "points": [
+    {
+     "lead": "IRNSS name",
+     "text": "Indian Regional Navigation Satellite System, renamed NavIC after its launch."
+    },
+    {
+     "lead": "IRNSS operator",
+     "text": "India's regional satellite navigation system operated by ISRO."
+    },
+    {
+     "lead": "IRNSS constellation",
+     "text": "Seven satellites: three in geostationary orbit and four in geosynchronous orbit."
+    },
+    {
+     "lead": "IRNSS coverage",
+     "text": "Covers India and a region extending about 1,500 km beyond its borders."
+    },
+    {
+     "lead": "Not global",
+     "text": "IRNSS is not a global system."
+    },
+    {
+     "lead": "GAGAN",
+     "text": "GPS-Aided Geo Augmented Navigation, a satellite-based augmentation system."
+    },
+    {
+     "lead": "GAGAN developers",
+     "text": "Developed jointly by ISRO and the Airports Authority of India for aviation."
+    },
+    {
+     "lead": "GAGAN purpose",
+     "text": "Improves GPS accuracy for aircraft."
+    },
+    {
+     "lead": "GPS",
+     "text": "A constellation of satellites that transmit signals for worldwide coverage."
+    },
+    {
+     "lead": "GPS timing use",
+     "text": "Precise timing signals allow transactions such as ATM withdrawals to be accurately time-stamped."
+    },
+    {
+     "lead": "Other systems",
+     "text": "Other global or regional systems are listed in the table."
+    },
+    {
+     "lead": "System ownership",
+     "text": "Navigation systems are owned by different countries or blocs."
+    },
+    {
+     "lead": "Table purpose",
+     "text": "The table shows which systems have global coverage and which have regional coverage."
+    }
+   ]
+  },
+  {
+   "heading": "Education, farming and rural development",
+   "points": [
+    {
+     "lead": "SITE",
+     "text": "Satellite Instructional Television Experiment of 1975-76."
+    },
+    {
+     "lead": "SITE role",
+     "text": "Broadcast television lessons to villages in several states."
+    },
+    {
+     "lead": "Rural education",
+     "text": "Satellites have been used for rural education since SITE."
+    },
+    {
+     "lead": "EDUSAT",
+     "text": "Launched in 2004, the satellite dedicated to education in India."
+    },
+    {
+     "lead": "Agriculture applications",
+     "text": "Crop estimation, drought monitoring, village resource centres and telemedicine."
+    },
+    {
+     "lead": "Telemedicine",
+     "text": "Links rural health centres to specialists."
+    },
+    {
+     "lead": "Groundwater",
+     "text": "Satellite data are also used for groundwater location and mapping."
+    },
+    {
+     "lead": "NCERT source",
+     "text": "Introduced in NCERT Class 6/7/8/9/10, Science."
+    },
+    {
+     "lead": "Exam relevance",
+     "text": "These applications link space technology to the welfare of rural households and farmers, and exams ask about them alongside orbits and sensors."
+    }
+   ]
+  },
+  {
+   "heading": "Milestones from Aryabhata to recent missions",
+   "points": [
+    {
+     "lead": "Aryabhata",
+     "text": "India's first satellite, launched in 1975 from Kapustin Yar in the Soviet Union."
+    },
+    {
+     "lead": "Aryabhata use",
+     "text": "Used for experiments in astronomy and X-ray astronomy, not communication."
+    },
+    {
+     "lead": "Astrosat",
+     "text": "India's first dedicated astronomy satellite for studying celestial energy sources."
+    },
+    {
+     "lead": "Astrosat launch",
+     "text": "Launched by PSLV-C30."
+    },
+    {
+     "lead": "Chandrayaan-1",
+     "text": "An Indian lunar exploration mission launched by PSLV-C11."
+    },
+    {
+     "lead": "Chandrayaan-2 launch",
+     "text": "Launched by GSLV Mk III (M1)."
+    },
+    {
+     "lead": "Chandrayaan-3 launch",
+     "text": "Launched by LVM3-M4."
+    },
+    {
+     "lead": "PSLV role",
+     "text": "The workhorse for Earth observation satellites such as IRS."
+    },
+    {
+     "lead": "GSLV role",
+     "text": "Designed mainly to launch communication satellites."
+    },
+    {
+     "lead": "GSLV Mk III design",
+     "text": "A three-stage vehicle with two solid strap-on boosters, not four stages."
+    },
+    {
+     "lead": "PSLV satellites",
+     "text": "PSLV-launched satellites do not remain fixed in the sky."
+    },
+    {
+     "lead": "SDX docking",
+     "text": "In January 2025 ISRO docked SDX-01 and SDX-02 in orbit."
+    },
+    {
+     "lead": "Docking rank",
+     "text": "India became the fourth country after the United States, Russia and China to demonstrate docking in space (as of 2025)."
+    },
+    {
+     "lead": "Equatorial launch",
+     "text": "Satellites are usually launched near the equator."
+    },
+    {
+     "lead": "Launch advantage",
+     "text": "Earth's rotation gives an eastward velocity boost there, reducing fuel needed to reach orbit."
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Satellite navigation systems",
+   "columns": [
+    "System",
+    "Owner",
+    "Coverage"
+   ],
+   "rows": [
+    [
+     "GPS",
+     "United States",
+     "Global"
+    ],
+    [
+     "GLONASS",
+     "Russia",
+     "Global"
+    ],
+    [
+     "Galileo",
+     "European Union",
+     "Global"
+    ],
+    [
+     "BeiDou",
+     "China",
+     "Global"
+    ],
+    [
+     "NavIC (IRNSS)",
+     "India",
+     "Regional: India and about 1,500 km beyond borders"
+    ],
+    [
+     "QZSS",
+     "Japan",
+     "Regional: Japan and parts of Asia-Oceania"
+    ]
+   ]
+  },
+  {
+   "title": "Selected Indian satellites and their roles",
+   "columns": [
+    "Satellite",
+    "Type",
+    "Role or fact"
+   ],
+   "rows": [
+    [
+     "Aryabhata",
+     "Experimental",
+     "India's first satellite, launched 1975 by the Soviet Union"
+    ],
+    [
+     "INSAT-1A",
+     "Communication",
+     "Indian satellite used for communication purposes"
+    ],
+    [
+     "GSAT-9",
+     "Communication",
+     "Also called South Asia Satellite; serves South Asian countries"
+    ],
+    [
+     "IRS-1A",
+     "Remote sensing",
+     "First satellite of the IRS series, launched 1988"
+    ],
+    [
+     "Cartosat-3",
+     "Remote sensing",
+     "Indian Earth observation satellite"
+    ],
+    [
+     "EDUSAT",
+     "Education",
+     "Satellite for education, launched 2004"
+    ],
+    [
+     "NavIC (IRNSS)",
+     "Navigation",
+     "Seven satellites; regional system operated by ISRO"
+    ],
+    [
+     "NISAR",
+     "Radar imaging",
+     "NASA-ISRO mission, launched 30 July 2025 (as of 2025)"
+    ],
+    [
+     "TRISHNA",
+     "Thermal infrared",
+     "Joint mission of ISRO and France's CNES"
+    ],
+    [
+     "Astrosat",
+     "Astronomy",
+     "India's first dedicated astronomy satellite; launched by PSLV-C30"
+    ],
+    [
+     "Chandrayaan-1",
+     "Lunar exploration",
+     "Launched by PSLV-C11; not a communication satellite"
+    ]
+   ]
+  }
+ ],
+ "key_facts": [
+  {
+   "term": "Geostationary orbit",
+   "fact": "Circular, equatorial, period about 24 hours, height about 35,786 km above the Earth's surface."
+  },
+  {
+   "term": "22,236 figure",
+   "fact": "The same geostationary altitude expressed in miles, not a separate orbit or a figure in km."
+  },
+  {
+   "term": "IRNSS / NavIC",
+   "fact": "Seven satellites: three geostationary and four geosynchronous; regional, covering India and about 1,500 km beyond."
+  },
+  {
+   "term": "IRS series",
+   "fact": "Remote sensing satellites from IRS-1A (1988); used for crop productivity, groundwater and minerals."
+  },
+  {
+   "term": "INSAT and GSAT",
+   "fact": "Communication and weather satellite series placed in geostationary orbit."
+  },
+  {
+   "term": "GAGAN",
+   "fact": "Satellite-based augmentation system by ISRO and Airports Authority of India for aviation."
+  },
+  {
+   "term": "SITE 1975-76",
+   "fact": "Satellite Instructional Television Experiment for television lessons to rural villages."
+  },
+  {
+   "term": "EDUSAT",
+   "fact": "Satellite for education, launched in 2004."
+  },
+  {
+   "term": "Aryabhata",
+   "fact": "India's first satellite, launched in 1975 by the Soviet Union; used for astronomy experiments."
+  },
+  {
+   "term": "NISAR",
+   "fact": "NASA-ISRO Synthetic Aperture Radar mission, launched 30 July 2025 (as of 2025)."
+  }
+ ],
+ "how_asked": "Questions on this topic ask for geostationary orbit facts such as its shape, plane, period and altitude, which country owns which navigation system, the uses of IRS remote sensing satellites, and which launch vehicle carries which satellites. Statements often pair a correct fact with an altered number, a wrong purpose or a wrong launcher, so each statement needs checking separately. Some questions ask which activities are not satellite roles, such as telecommunications for IRS satellites. Secondary exams also test the purpose of GEO satellites and the first telephone and television satellite.",
+ "confusions": [
+  "Geostationary and geosynchronous orbits: every geostationary orbit is geosynchronous and equatorial, but a geosynchronous orbit may be inclined, as used by four IRNSS satellites.",
+  "IRS and INSAT: IRS satellites observe the Earth for crops, groundwater and minerals, while INSAT and GSAT carry communication and weather services.",
+  "NavIC and GPS: NavIC is a regional system of seven satellites run by ISRO, while GPS is a global constellation run by the United States.",
+  "Altitude figures: the geostationary altitude is about 35,786 km above the surface; 22,236 is the same height in miles.",
+  "PSLV and GSLV: PSLV launches Earth observation satellites such as IRS, while GSLV is designed mainly for communication satellites; GSLV Mk III has three stages plus solid boosters."
+ ],
+ "mains_angle": [
+  "Satellite data for crop estimation, drought monitoring and telemedicine links space technology to rural development and farmers' welfare.",
+  "NavIC gives India an independent navigation system for strategic and civil users, though its coverage is regional rather than global."
+ ],
+ "karnataka_angle": "Karnataka has an important place in India's space programme. The ISRO headquarters is in Bengaluru, and the ISRO Telemetry, Tracking and Command Network (ISTRAC) in Bengaluru tracks satellites and launch vehicles and supports mission control. Candidates in Karnataka exams may be asked about ISRO's centres in the state. The Indian Institute of Remote Sensing, by contrast, is in Dehradun and not in Karnataka.",
+ "quick_revision": [
+  "Geostationary satellites are circular, equatorial, have a 24-hour period and sit about 35,786 km above the surface.",
+  "IRNSS (NavIC) has seven satellites, three geostationary and four geosynchronous, and covers India plus about 1,500 km.",
+  "IRS satellites serve crop productivity, groundwater and mineral exploration; INSAT and GSAT serve communication and weather.",
+  "PSLV launches IRS-type Earth observation satellites; GSLV is designed mainly to launch communication satellites such as GSAT.",
+  "Aryabhata (1975, Soviet launch), SITE (1975-76), EDUSAT (2004), IRS-1A (1988) and NISAR (July 2025) are key milestones."
+ ],
+ "references": [
+  "NCERT Class 11/12, Physics",
+  "NCERT Class 6/7/8/9/10, Science"
+ ],
+ "pyq": {
+  "count": 42,
+  "years": [
+   2011,
+   2026
+  ],
+  "by_exam": {
+   "KEA": 12,
+   "UPSC CSE": 9,
+   "KPSC KAS": 5,
+   "Karnataka Police Constable": 5,
+   "UPSC CAPF": 5,
+   "Karnataka Police SI": 4,
+   "UPSC EPFO": 2
+  }
+ }
+}

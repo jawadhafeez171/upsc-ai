@@ -1,0 +1,612 @@
+{
+ "id": "gsp.sci.0050",
+ "label": "Telecom & Internet",
+ "path": [
+  "Science & Technology",
+  "ICT & Emerging Technologies"
+ ],
+ "subject": "sci",
+ "summary": "Telecom and Internet covers how mobile networks, broadband, optical fibre, satellites and short-range wireless carry information, along with the basics of internet addressing and television technology.",
+ "revision": [
+  "4G: 2 to 8 GHz band, 100 Mbps to 1 Gbps expected; India launched 5G in October 2022; 6G is in research.",
+  "Wi-Fi (2.4 or 5 GHz) and Bluetooth (2.4 GHz) need no line of sight; NFC works within a few centimetres.",
+  "Li-Fi uses visible light from LED bulbs; the ionosphere bends radio waves back to earth, not ozone.",
+  "TDM interleaves pulses in time slots; FDM uses separate frequency bands; supergroups are an FDM hierarchy.",
+  "Telecommunications Act, 2023 replaces the old telegraph law; the Bharat 6G Vision (2023) targets leadership by 2030."
+ ],
+ "status": "draft",
+ "at_a_glance": "Telecom and Internet covers how mobile networks, broadband, optical fibre, satellites and short-range wireless carry information, along with the basics of internet addressing and television technology. Exams test Wi-Fi, Bluetooth, Li-Fi, NFC, multiplexing, the ionosphere and the current telecom law.",
+ "sections": [
+  {
+   "heading": "Mobile network generations",
+   "body": "Mobile telephony is organised in generations, and each generation denotes a technology standard rather than the number of subscribers. First generation (1G) networks of the 1980s were analogue and carried voice only. Second generation (2G) networks were digital and used the GSM and CDMA standards; GSM stands for Global System for Mobile Communications, a standard for digital cellular telephony. A SIM, or Subscriber Identity Module, stores the subscriber's identity and is used to authenticate the phone on the cellular network. Third generation (3G) networks handled data at around 2 Mbps in the 1.8 to 2.5 GHz band. In 4G, the G stands for generation; 4G was expected to deliver 100 Mbps to 1 Gbps in the 2 to 8 GHz band. India's first 4G service, using TD-LTE, was launched in Kolkata in 2012 by Bharti Airtel. India launched 5G in October 2022, and 6G is still in research."
+  },
+  {
+   "heading": "Spectrum, bands and the Bharat 6G Vision",
+   "body": "Radio spectrum is the range of radio frequencies used for telecom services, and the government allots it to operators, mostly through auctions. Lower frequencies travel farther and penetrate buildings better, while higher bands can carry more data over shorter distances. Microwave frequencies carry many mobile backhaul and satellite links. Mobile handsets are limited by the Specific Absorption Rate, which measures the rate at which radiofrequency energy is absorbed by human tissue; the limit for handsets is 1.6 watt per kilogram averaged over 1 gram of tissue. The Bharat 6G Vision, released in 2023, aims for India to lead in 6G by 2030. Its research stage is ongoing, and 6G is not yet a commercial network standard."
+  },
+  {
+   "heading": "Short-range wireless: Wi-Fi, Bluetooth, Li-Fi and NFC",
+   "body": "Wi-Fi is a wireless local area network technology that can use either the 2.4 GHz or the 5 GHz band. Bluetooth is a short-range technology for personal area networks, connecting devices such as headsets and keyboards, and it uses the 2.4 GHz radio band. Wi-Fi and Bluetooth devices do not need to be in line of sight of each other to communicate. Li-Fi transmits data through visible light by modulating the light from LED bulbs; it is a wireless technology and can be several times faster than Wi-Fi. Near Field Communication, or NFC, is a contactless technology that uses electromagnetic radio fields. It is designed for devices only a few centimetres apart, not a metre, and it can use encryption when sending sensitive information, which is why it suits contactless payments and access cards."
+  },
+  {
+   "heading": "Optical fibre, satellite internet and Project Loon",
+   "body": "Optical fibre carries data as pulses of light through thin glass fibres, which gives very high capacity with low loss. BharatNet is a government project to bring high-speed broadband to all Gram Panchayats through optical fibre. Copper wire communication channels are practically limited to frequencies of roughly 1 MHz and are unsuitable for frequencies of tens of GHz, which is why high-capacity links use fibre or microwave. Satellite internet is delivered through low Earth orbit (LEO) satellite constellations, which are closer to the earth than geostationary satellites and so have lower delay. Project Loon was a Google project that used high-altitude balloons to provide wireless internet communication to remote areas; it is a wireless communication technology, not a waste, solar or water technology."
+  },
+  {
+   "heading": "Internet basics, the Web and net neutrality",
+   "body": "Every device on the internet has an IP address, a numerical label used to route data, while a domain name is a readable name, such as a website address, that maps to an IP address through the Domain Name System. The World Wide Web, proposed by Tim Berners-Lee in 1989, is a system of linked documents accessed through the internet using web browsers and URLs. Search engines index web pages, and email is a separate internet service. Net neutrality means that internet service providers treat all data equally, without blocking, slowing or charging differently by content. Over The Top (OTT) services deliver video, messaging and other content over the internet rather than through the traditional network operator's own service. WhatsApp, developed by Brian Acton and Jan Koum, is an OTT messaging example. BSNL launched WINGS, a VoIP-based phone service; BSNL is a telecom company owned by the Government of India."
+  },
+  {
+   "heading": "Telecom law and policy",
+   "body": "The Telecommunications Act, 2023 is the new telecom law that replaces the colonial-era telegraph law of 1885 and the old wireless telegraphy law. It is being brought into force in stages, and the repeal of the old Acts takes effect when its section 60 is notified. Under the new regime, authorisations under the rules replace the earlier Unified Licence. The National Telecom Policy 2012 aimed to provide broadband for all with a minimum download speed of 2 Mbps, to raise rural tele-density from 39 per cent to 70 per cent within five years, and stated that roaming charges shall be scrapped. A mobile telephony generation denotes a technology standard, not the number of subscribers."
+  },
+  {
+   "heading": "Television, radio waves and the ionosphere",
+   "body": "Television pictures are scanned line by line, and interlacing scans alternate lines in each field and combines them to form a frame, which avoids flicker while keeping the signal bandwidth low. Sync signals sent by the transmitter keep the receiver scanning the picture correctly. Luminance carries brightness, while chroma carries colour. Analogue broadcasting is being replaced by digital broadcasting. Direct-to-home (DTH) is satellite television received directly by a small dish at home, without a cable operator. TV, radio and mobile signals propagate as electromagnetic waves, which need no material medium and travel at about 3 x 10^8 metres per second, far faster than sound at about 340 metres per second. Long-distance radio communication depends on the ionosphere, a layer of the upper atmosphere that bends radio waves back to earth; this is caused by ionisation, not by ozone, and the long wavelength of radio waves is not the reason."
+  }
+ ],
+ "section_points": [
+  {
+   "heading": "Mobile network generations",
+   "points": [
+    {
+     "lead": "Meaning of generations",
+     "text": "Each generation denotes a technology standard rather than the number of subscribers."
+    },
+    {
+     "lead": "First generation",
+     "text": "1G networks of the 1980s were analogue and carried voice only."
+    },
+    {
+     "lead": "Second generation",
+     "text": "2G networks were digital and used the GSM and CDMA standards."
+    },
+    {
+     "lead": "GSM expanded",
+     "text": "GSM stands for Global System for Mobile Communications, a standard for digital cellular telephony."
+    },
+    {
+     "lead": "SIM role",
+     "text": "A SIM, or Subscriber Identity Module, stores the subscriber's identity."
+    },
+    {
+     "lead": "SIM authentication",
+     "text": "The SIM is used to authenticate the phone on the cellular network."
+    },
+    {
+     "lead": "Third generation data",
+     "text": "3G networks handled data at around 2 Mbps."
+    },
+    {
+     "lead": "3G band",
+     "text": "3G operated in the 1.8 to 2.5 GHz band."
+    },
+    {
+     "lead": "Fourth generation meaning",
+     "text": "In 4G, the G stands for generation."
+    },
+    {
+     "lead": "4G expected speed",
+     "text": "4G was expected to deliver 100 Mbps to 1 Gbps."
+    },
+    {
+     "lead": "4G band",
+     "text": "4G operated in the 2 to 8 GHz band."
+    },
+    {
+     "lead": "India's first 4G",
+     "text": "India's first 4G service, using TD-LTE, was launched in Kolkata in 2012 by Bharti Airtel."
+    },
+    {
+     "lead": "India's 5G launch",
+     "text": "India launched 5G in October 2022."
+    },
+    {
+     "lead": "6G status",
+     "text": "6G is still in research."
+    }
+   ]
+  },
+  {
+   "heading": "Spectrum, bands and the Bharat 6G Vision",
+   "points": [
+    {
+     "lead": "Radio spectrum",
+     "text": "Radio spectrum is the range of radio frequencies used for telecom services."
+    },
+    {
+     "lead": "Allotment of spectrum",
+     "text": "The government allots spectrum to operators, mostly through auctions."
+    },
+    {
+     "lead": "Lower frequencies",
+     "text": "Lower frequencies travel farther and penetrate buildings better."
+    },
+    {
+     "lead": "Higher bands",
+     "text": "Higher bands can carry more data over shorter distances."
+    },
+    {
+     "lead": "Microwave use",
+     "text": "Microwave frequencies carry many mobile backhaul and satellite links."
+    },
+    {
+     "lead": "Specific Absorption Rate",
+     "text": "SAR measures the rate at which radiofrequency energy is absorbed by human tissue."
+    },
+    {
+     "lead": "Handset SAR limit",
+     "text": "The limit for handsets is 1.6 watt per kilogram."
+    },
+    {
+     "lead": "Averaging basis",
+     "text": "The handset limit is averaged over 1 gram of tissue."
+    },
+    {
+     "lead": "Bharat 6G Vision",
+     "text": "The Bharat 6G Vision was released in 2023."
+    },
+    {
+     "lead": "Bharat 6G aim",
+     "text": "It aims for India to lead in 6G by 2030."
+    },
+    {
+     "lead": "6G current stage",
+     "text": "Research is ongoing, and 6G is not yet a commercial network standard."
+    }
+   ]
+  },
+  {
+   "heading": "Short-range wireless: Wi-Fi, Bluetooth, Li-Fi and NFC",
+   "points": [
+    {
+     "lead": "Wi-Fi",
+     "text": "Wi-Fi is a wireless local area network technology."
+    },
+    {
+     "lead": "Wi-Fi bands",
+     "text": "Wi-Fi can use either the 2.4 GHz or the 5 GHz band."
+    },
+    {
+     "lead": "Bluetooth",
+     "text": "Bluetooth is a short-range technology for personal area networks."
+    },
+    {
+     "lead": "Bluetooth devices",
+     "text": "Bluetooth connects devices such as headsets and keyboards."
+    },
+    {
+     "lead": "Bluetooth band",
+     "text": "Bluetooth uses the 2.4 GHz radio band."
+    },
+    {
+     "lead": "Line of sight",
+     "text": "Wi-Fi and Bluetooth devices do not need line of sight to communicate."
+    },
+    {
+     "lead": "Li-Fi method",
+     "text": "Li-Fi transmits data through visible light by modulating light from LED bulbs."
+    },
+    {
+     "lead": "Li-Fi speed",
+     "text": "Li-Fi can be several times faster than Wi-Fi."
+    },
+    {
+     "lead": "NFC basics",
+     "text": "Near Field Communication, or NFC, is a contactless technology using electromagnetic radio fields."
+    },
+    {
+     "lead": "NFC range",
+     "text": "NFC is designed for devices only a few centimetres apart, not a metre."
+    },
+    {
+     "lead": "NFC security",
+     "text": "NFC can use encryption when sending sensitive information."
+    },
+    {
+     "lead": "NFC uses",
+     "text": "This suits contactless payments and access cards."
+    }
+   ]
+  },
+  {
+   "heading": "Optical fibre, satellite internet and Project Loon",
+   "points": [
+    {
+     "lead": "Optical fibre method",
+     "text": "Optical fibre carries data as pulses of light through thin glass fibres."
+    },
+    {
+     "lead": "Fibre advantage",
+     "text": "Optical fibre gives very high capacity with low loss."
+    },
+    {
+     "lead": "BharatNet",
+     "text": "BharatNet is a government project to bring high-speed broadband to all Gram Panchayats through optical fibre."
+    },
+    {
+     "lead": "Copper wire limit",
+     "text": "Copper wire channels are practically limited to frequencies of roughly 1 MHz."
+    },
+    {
+     "lead": "Copper unsuitability",
+     "text": "Copper is unsuitable for frequencies of tens of GHz."
+    },
+    {
+     "lead": "High-capacity links",
+     "text": "High-capacity links therefore use fibre or microwave."
+    },
+    {
+     "lead": "LEO satellites",
+     "text": "Satellite internet is delivered through low Earth orbit (LEO) satellite constellations."
+    },
+    {
+     "lead": "LEO position",
+     "text": "LEO satellites are closer to the earth than geostationary satellites."
+    },
+    {
+     "lead": "LEO delay",
+     "text": "LEO satellites therefore have lower delay."
+    },
+    {
+     "lead": "Project Loon",
+     "text": "Project Loon was a Google project that used high-altitude balloons."
+    },
+    {
+     "lead": "Project Loon purpose",
+     "text": "It provided wireless internet communication to remote areas."
+    },
+    {
+     "lead": "Project Loon category",
+     "text": "It is a wireless communication technology, not a waste, solar or water technology."
+    }
+   ]
+  },
+  {
+   "heading": "Internet basics, the Web and net neutrality",
+   "points": [
+    {
+     "lead": "IP address",
+     "text": "Every device on the internet has an IP address, a numerical label used to route data."
+    },
+    {
+     "lead": "Domain name",
+     "text": "A domain name is a readable name, such as a website address."
+    },
+    {
+     "lead": "Domain Name System",
+     "text": "Domain names map to IP addresses through the Domain Name System."
+    },
+    {
+     "lead": "World Wide Web",
+     "text": "The World Wide Web was proposed by Tim Berners-Lee in 1989."
+    },
+    {
+     "lead": "Web system",
+     "text": "The Web is a system of linked documents accessed through the internet."
+    },
+    {
+     "lead": "Web access",
+     "text": "Web documents are accessed using web browsers and URLs."
+    },
+    {
+     "lead": "Search engines",
+     "text": "Search engines index web pages."
+    },
+    {
+     "lead": "Email",
+     "text": "Email is a separate internet service."
+    },
+    {
+     "lead": "Net neutrality",
+     "text": "Net neutrality means internet service providers treat all data equally."
+    },
+    {
+     "lead": "Net neutrality limits",
+     "text": "Providers do not block, slow or charge differently by content."
+    },
+    {
+     "lead": "OTT services",
+     "text": "Over The Top (OTT) services deliver video, messaging and other content over the internet."
+    },
+    {
+     "lead": "OTT contrast",
+     "text": "OTT services bypass the traditional network operator's own service."
+    },
+    {
+     "lead": "WhatsApp",
+     "text": "WhatsApp, developed by Brian Acton and Jan Koum, is an OTT messaging example."
+    },
+    {
+     "lead": "BSNL WINGS",
+     "text": "BSNL launched WINGS, a VoIP-based phone service."
+    },
+    {
+     "lead": "BSNL ownership",
+     "text": "BSNL is a telecom company owned by the Government of India."
+    }
+   ]
+  },
+  {
+   "heading": "Telecom law and policy",
+   "points": [
+    {
+     "lead": "Telecommunications Act, 2023",
+     "text": "It is the new telecom law."
+    },
+    {
+     "lead": "Laws replaced",
+     "text": "It replaces the colonial-era telegraph law of 1885 and the old wireless telegraphy law."
+    },
+    {
+     "lead": "Staged enforcement",
+     "text": "The Act is being brought into force in stages."
+    },
+    {
+     "lead": "Repeal trigger",
+     "text": "Repeal of the old Acts takes effect when its section 60 is notified."
+    },
+    {
+     "lead": "New authorisations",
+     "text": "Under the new regime, authorisations under the rules replace the earlier Unified Licence."
+    },
+    {
+     "lead": "National Telecom Policy 2012 goals",
+     "text": "It aimed to provide broadband for all with a minimum download speed of 2 Mbps."
+    },
+    {
+     "lead": "Rural tele-density target",
+     "text": "It aimed to raise rural tele-density from 39 per cent to 70 per cent within five years."
+    },
+    {
+     "lead": "Roaming charges",
+     "text": "It stated that roaming charges shall be scrapped."
+    },
+    {
+     "lead": "Generation definition",
+     "text": "A mobile telephony generation denotes a technology standard, not the number of subscribers."
+    }
+   ]
+  },
+  {
+   "heading": "Television, radio waves and the ionosphere",
+   "points": [
+    {
+     "lead": "Line scanning",
+     "text": "Television pictures are scanned line by line."
+    },
+    {
+     "lead": "Interlacing",
+     "text": "Interlacing scans alternate lines in each field and combines them to form a frame."
+    },
+    {
+     "lead": "Interlacing benefit",
+     "text": "It avoids flicker while keeping the signal bandwidth low."
+    },
+    {
+     "lead": "Sync signals",
+     "text": "Sync signals sent by the transmitter keep the receiver scanning the picture correctly."
+    },
+    {
+     "lead": "Luminance and chroma",
+     "text": "Luminance carries brightness, while chroma carries colour."
+    },
+    {
+     "lead": "Broadcasting shift",
+     "text": "Analogue broadcasting is being replaced by digital broadcasting."
+    },
+    {
+     "lead": "Direct-to-home",
+     "text": "DTH is satellite television received directly by a small dish at home."
+    },
+    {
+     "lead": "DTH advantage",
+     "text": "DTH works without a cable operator."
+    },
+    {
+     "lead": "EM wave nature",
+     "text": "TV, radio and mobile signals propagate as electromagnetic waves, which need no material medium."
+    },
+    {
+     "lead": "Wave speed",
+     "text": "Electromagnetic waves travel at about 3 x 10^8 metres per second."
+    },
+    {
+     "lead": "Sound speed",
+     "text": "Sound travels at about 340 metres per second."
+    },
+    {
+     "lead": "Ionosphere role",
+     "text": "Long-distance radio communication depends on the ionosphere, a layer of the upper atmosphere."
+    },
+    {
+     "lead": "Ionosphere action",
+     "text": "The ionosphere bends radio waves back to earth."
+    },
+    {
+     "lead": "Cause of reflection",
+     "text": "This is caused by ionisation, not by ozone."
+    },
+    {
+     "lead": "Wavelength not the reason",
+     "text": "The long wavelength of radio waves is not the reason."
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Mobile network generations",
+   "columns": [
+    "Generation",
+    "Approximate era",
+    "Main features",
+    "Key facts"
+   ],
+   "rows": [
+    [
+     "1G",
+     "1980s",
+     "Analogue voice",
+     "Analogue, voice only"
+    ],
+    [
+     "2G",
+     "1990s",
+     "Digital voice and messaging",
+     "GSM and CDMA standards"
+    ],
+    [
+     "3G",
+     "2000s",
+     "Mobile data",
+     "About 2 Mbps in 1.8 to 2.5 GHz band"
+    ],
+    [
+     "4G",
+     "2010s",
+     "IP-based broadband data",
+     "100 Mbps to 1 Gbps expected; 2 to 8 GHz band"
+    ],
+    [
+     "5G",
+     "2020s",
+     "High speed, low delay",
+     "India launched 5G in October 2022"
+    ],
+    [
+     "6G",
+     "Research stage",
+     "Under research",
+     "Bharat 6G Vision released 2023"
+    ]
+   ]
+  },
+  {
+   "title": "Short-range wireless technologies",
+   "columns": [
+    "Technology",
+    "Frequency or medium",
+    "Range and use",
+    "Key fact"
+   ],
+   "rows": [
+    [
+     "Wi-Fi",
+     "2.4 GHz or 5 GHz radio",
+     "Wireless local area networks",
+     "No line of sight needed"
+    ],
+    [
+     "Bluetooth",
+     "2.4 GHz radio band",
+     "Short range, personal area networks",
+     "No line of sight needed"
+    ],
+    [
+     "Li-Fi",
+     "Visible light from LED bulbs",
+     "High-speed short-range data",
+     "Several times faster than Wi-Fi"
+    ],
+    [
+     "NFC",
+     "Electromagnetic radio fields",
+     "Only a few centimetres",
+     "Can use encryption"
+    ]
+   ]
+  }
+ ],
+ "key_facts": [
+  {
+   "term": "Generation",
+   "fact": "A mobile generation denotes a technology standard, not the number of subscribers."
+  },
+  {
+   "term": "4G",
+   "fact": "G stands for generation; 4G was expected to deliver 100 Mbps to 1 Gbps."
+  },
+  {
+   "term": "SIM",
+   "fact": "Subscriber Identity Module; it authenticates a phone on the cellular network."
+  },
+  {
+   "term": "Li-Fi",
+   "fact": "Transmits data through visible light from LED bulbs; several times faster than Wi-Fi."
+  },
+  {
+   "term": "NFC",
+   "fact": "Contactless technology using electromagnetic radio fields over a few centimetres."
+  },
+  {
+   "term": "Ionosphere",
+   "fact": "Upper atmosphere layer that bends radio waves back to earth, enabling long-distance communication."
+  },
+  {
+   "term": "Tim Berners-Lee",
+   "fact": "Proposed the World Wide Web in 1989."
+  },
+  {
+   "term": "Telecommunications Act, 2023",
+   "fact": "Replaces the colonial-era telegraph law; old Acts repealed when section 60 is notified."
+  },
+  {
+   "term": "SAR limit",
+   "fact": "1.6 watt per kilogram averaged over 1 gram of human tissue for mobile handsets."
+  },
+  {
+   "term": "Project Loon",
+   "fact": "Google project using high-altitude balloons for wireless internet in remote areas."
+  },
+  {
+   "term": "BharatNet",
+   "fact": "Project to bring high-speed optical fibre broadband to all Gram Panchayats."
+  },
+  {
+   "term": "Bharat 6G Vision",
+   "fact": "Released in 2023; aims for India to lead in 6G by 2030."
+  }
+ ],
+ "how_asked": "Priority questions test Li-Fi, NFC, the difference between Bluetooth and Wi-Fi, Project Loon, and the role of the ionosphere in radio communication. They are usually statement-based, where candidates must judge each statement, or single-answer items with options. Statements often pair a correct description with one wrong detail, such as the distance range of NFC, the line of sight requirement, the frequency band, or the reason the ionosphere reflects radio waves. Questions focus on what each technology does and how it works, rather than on dates or office holders.",
+ "confusions": [
+  "Ionosphere and ozone: the ionosphere bends radio waves back to earth because of ionisation, while the ozone layer does not enable radio propagation. The long wavelength of radio waves is not the explanation.",
+  "Wi-Fi and Bluetooth: Wi-Fi serves wireless local area networks and uses 2.4 or 5 GHz, while Bluetooth serves short-range personal networks and uses 2.4 GHz; neither needs line of sight.",
+  "NFC and Bluetooth or Wi-Fi: NFC works only within a few centimetres, whereas Bluetooth and Wi-Fi operate over metres, so NFC is not designed for distances of a metre.",
+  "Time and frequency division multiplexing: TDM interleaves pulses in successive time slots, while FDM places channels in different frequency slots; combining groups into a supergroup is an FDM hierarchy."
+ ],
+ "mains_angle": [
+  "Emerging wireless technologies such as Li-Fi and satellite internet raise questions about affordable access and digital inclusion for rural and remote populations.",
+  "Mobile generations show how standards move from voice to high-speed, low-delay data; this supports essays on how 5G and 6G research will shape AI, robotics and future work."
+ ],
+ "karnataka_angle": "",
+ "quick_revision": [
+  "4G: 2 to 8 GHz band, 100 Mbps to 1 Gbps expected; India launched 5G in October 2022; 6G is in research.",
+  "Wi-Fi (2.4 or 5 GHz) and Bluetooth (2.4 GHz) need no line of sight; NFC works within a few centimetres.",
+  "Li-Fi uses visible light from LED bulbs; the ionosphere bends radio waves back to earth, not ozone.",
+  "TDM interleaves pulses in time slots; FDM uses separate frequency bands; supergroups are an FDM hierarchy.",
+  "Telecommunications Act, 2023 replaces the old telegraph law; the Bharat 6G Vision (2023) targets leadership by 2030."
+ ],
+ "references": [
+  "Telecommunications Act, 2023",
+  "NCERT Class 6/7/8/9/10, Science",
+  "NCERT Class 11/12, Physics"
+ ],
+ "pyq": {
+  "count": 69,
+  "years": [
+   2011,
+   2026
+  ],
+  "by_exam": {
+   "Karnataka Police SI": 32,
+   "UPSC EPFO": 8,
+   "UPSC CSE": 8,
+   "KEA": 6,
+   "KPSC KAS": 5,
+   "Karnataka Police Constable": 5,
+   "UPSC CAPF": 5
+  }
+ }
+}

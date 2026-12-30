@@ -1,0 +1,219 @@
+{
+ "id": "gsp.sci.0051",
+ "label": "Artificial Intelligence & Robotics",
+ "path": [
+  "Science & Technology",
+  "ICT & Emerging Technologies"
+ ],
+ "subject": "sci",
+ "summary": "AI and robotics cover machines that perform tasks needing intelligence, from machine learning and generative AI to robots used in industry and services.",
+ "revision": [
+  "AI means machines performing tasks needing intelligence; narrow AI exists, while general AI is hypothetical.",
+  "Machine learning learns from data; deep learning is machine learning using multi-layer neural networks.",
+  "GPUs suit AI training through parallel computation; CPUs are less suited for training complex models.",
+  "Gemini is Google's, Copilot is Microsoft's, Claude is Anthropic's, Watson is IBM's and SageMaker is Amazon Web Services'.",
+  "IndiaAI Mission: approved March 2024, Rs 10,371.92 crore; ARTPARK in Bengaluru was launched by IISc in 2022."
+ ],
+ "status": "draft",
+ "at_a_glance": "AI and robotics cover machines that perform tasks needing intelligence, from machine learning and generative AI to robots used in industry and services. Exams test definitions, the AI platforms and their developers, Industrial Revolution 4.0 technologies, India's IndiaAI Mission, and AI in agriculture and the future of work.",
+ "sections": [
+  {
+   "heading": "Artificial Intelligence and its types",
+   "body": "Artificial Intelligence (AI) refers to machines performing tasks that normally need human intelligence, such as recognising speech, understanding language, recognising images, making decisions and solving problems. Basic ideas of how machines process inputs are introduced in NCERT Class 6/7/8/9/10, Science, and AI extends this by letting systems learn patterns from data rather than relying only on fixed rules. AI is divided into narrow AI and general AI. Narrow AI, also called weak AI, is designed for a specific task, such as a spam filter, a navigation app or a voice assistant, and all AI systems deployed so far are of this kind. General AI would match human ability across a wide range of tasks and reasoning, and it remains hypothetical. A chess-playing program or a recommendation engine is narrow AI, not general AI. Natural language processing, which lets machines read, interpret and generate human language, is a widely used application of AI."
+  },
+  {
+   "heading": "Machine learning and deep learning",
+   "body": "Machine learning (ML) is a branch of AI in which a system learns from data and improves its performance without being explicitly programmed for every case. Models are trained on examples, and the learned patterns are then used to make predictions on new data. Deep learning is a subset of machine learning that uses artificial neural networks with many layers to learn complex patterns, such as those in images, speech and text. The neural network idea is loosely inspired by the way biological neurons pass signals to each other, as described in NCERT Class 11/12, Biology, although artificial networks are mathematical models and not copies of the brain. Deep learning needs large datasets and heavy computation, which is why specialised processors are used for training. Keep the hierarchy clear: AI is the broadest field, machine learning is a part of AI, and deep learning is a part of machine learning."
+  },
+  {
+   "heading": "Generative AI and large language models",
+   "body": "Generative AI creates new content such as text, images, audio and code, rather than only classifying or predicting from existing data. Large language models (LLMs) are generative AI models trained on very large volumes of text so that they can produce fluent language, answer questions and summarise documents. LLMs can be used in reimagined search engines, which answer queries conversationally, and in software development, where they help write and check code. Well-known AI platforms include Gemini, developed by Google; Copilot, an AI assistant platform developed by Microsoft; Claude, developed by Anthropic, an AI safety company headquartered in the United States; and Watson, developed by IBM. SageMaker, offered by Amazon Web Services (Amazon), is a machine learning platform, while Cortana, created by Microsoft, is a virtual assistant. Each platform should be linked with its developer."
+  },
+  {
+   "heading": "Robotics, automation and Industry 4.0",
+   "body": "Robotics deals with the design, building and operation of robots, which are programmable machines that sense their environment and act on it. Automation uses machines and control systems to perform tasks with little human intervention. Robots and automated systems are used in industry, for welding, assembly and handling materials, and in services such as healthcare and logistics. Industrial Revolution 4.0 refers to the fusion of digital technologies in production, and cloud computing, the Internet of Things, machine learning and artificial intelligence are the technologies associated with it. Apollo, a humanoid robot developed by the United States company Apptronik, is designed to work alongside humans. Pibot is a humanoid robot developed by scientists in South Korea, designed to fly aircraft and understand complex flight manuals. Robots and AI are not the same thing, though AI can make robots more adaptable."
+  },
+  {
+   "heading": "IndiaAI Mission and BharatGen",
+   "body": "The IndiaAI Mission was approved in March 2024 with an outlay of Rs 10,371.92 crore over five years. It rests on three pillars: building computing capacity, developing foundation models, and creating AI skills. Computing capacity is provided as shared GPUs, and the mission had more than 45,000 GPUs of shared compute as of June 2026. Foundation models are large general-purpose models that can be adapted to many tasks, and the mission aims to support indigenous ones. BharatGen is an indigenously developed, AI-based multimodal large language model, meaning it can work with more than one type of input such as text and images. India's first Artificial Intelligence and Robotics Technology Park (ARTPARK) is located in Bengaluru and was launched by the Indian Institute of Science in 2022."
+  },
+  {
+   "heading": "Deepfakes, AI governance and the Turing Test",
+   "body": "Deepfakes are AI-made fake audio and video that imitate real people saying or doing things they never did. They raise concerns about fraud, misinformation and privacy, and they are a reason for rules on labelling AI-generated content. AI governance covers the rules, standards and ethical principles for developing and using AI. The European Union's AI Act, which entered into force in 2024, takes a risk-based approach, placing stricter obligations on higher-risk AI uses. Global AI summits, such as the AI Safety Summit held at Bletchley Park in the United Kingdom in 2023, bring countries together on AI safety. The Turing Test, proposed by the British mathematician Alan Turing in 1950, asks whether a machine can converse so well that a human judge cannot reliably tell it from a human. Passing it measures imitation of human behaviour, not necessarily understanding or consciousness."
+  },
+  {
+   "heading": "AI in agriculture and the future of work",
+   "body": "AI tools are applied in agriculture for crop advice, pest and disease detection, weather-based planning and farm management. For such tools to reach small farmers, they need to be affordable and available in local languages, which widens their reach. Penetration of AI in Indian agriculture is still low, though some critical application areas are already in use. Advanced AgTech depends on integrating large datasets, such as satellite, weather and soil data, for real-time agronomic analysis, and government advisory services can help farmers adopt these tools. AI tools are generally used alongside traditional farming methods rather than in place of them. On the future of work, AI is often expected to replace tasks, but outcomes depend on whether workers are redirected to more fulfilling tasks and new channels of engagement emerge."
+  }
+ ],
+ "tables": [
+  {
+   "title": "Selected AI platforms and their developers",
+   "columns": [
+    "Platform",
+    "Developer",
+    "Description"
+   ],
+   "rows": [
+    [
+     "Gemini",
+     "Google",
+     "AI platform"
+    ],
+    [
+     "Copilot",
+     "Microsoft",
+     "AI assistant platform"
+    ],
+    [
+     "Claude",
+     "Anthropic",
+     "AI platform from an AI safety company in the United States"
+    ],
+    [
+     "Watson",
+     "IBM",
+     "AI platform"
+    ],
+    [
+     "SageMaker",
+     "Amazon Web Services (Amazon)",
+     "Machine learning platform"
+    ],
+    [
+     "Cortana",
+     "Microsoft",
+     "Virtual assistant"
+    ]
+   ]
+  },
+  {
+   "title": "Robots mentioned in the robotics topic",
+   "columns": [
+    "Robot",
+    "Developer",
+    "Description"
+   ],
+   "rows": [
+    [
+     "Apollo",
+     "Apptronik (United States)",
+     "Humanoid robot designed to work alongside humans"
+    ],
+    [
+     "Pibot",
+     "Scientists in South Korea",
+     "Humanoid robot designed to fly aircraft and understand complex flight manuals"
+    ]
+   ]
+  },
+  {
+   "title": "Technologies associated with Industrial Revolution 4.0",
+   "columns": [
+    "Technology",
+    "Associated with"
+   ],
+   "rows": [
+    [
+     "Cloud computing",
+     "Industrial Revolution 4.0"
+    ],
+    [
+     "Internet of Things",
+     "Industrial Revolution 4.0"
+    ],
+    [
+     "Machine learning",
+     "Industrial Revolution 4.0"
+    ],
+    [
+     "Artificial intelligence",
+     "Industrial Revolution 4.0"
+    ]
+   ]
+  }
+ ],
+ "key_facts": [
+  {
+   "term": "Narrow AI",
+   "fact": "Performs specific tasks; all AI systems deployed so far are of this kind."
+  },
+  {
+   "term": "Deep learning",
+   "fact": "Subset of machine learning that uses neural networks with many layers."
+  },
+  {
+   "term": "Generative AI",
+   "fact": "Creates text, images, audio and code; large language models are its core example."
+  },
+  {
+   "term": "GPU",
+   "fact": "Preferred for training complex AI models because it performs many parallel computations efficiently."
+  },
+  {
+   "term": "Industrial Revolution 4.0",
+   "fact": "Linked with cloud computing, Internet of Things, machine learning and artificial intelligence."
+  },
+  {
+   "term": "IndiaAI Mission",
+   "fact": "Approved March 2024 with Rs 10,371.92 crore over five years for compute, foundation models and skills."
+  },
+  {
+   "term": "BharatGen",
+   "fact": "Indigenously developed, AI-based multimodal large language model."
+  },
+  {
+   "term": "Turing Test",
+   "fact": "Tests whether a machine can imitate a human; proposed by Alan Turing in 1950."
+  },
+  {
+   "term": "Deepfakes",
+   "fact": "AI-made fake audio and video that imitate real people."
+  },
+  {
+   "term": "ARTPARK",
+   "fact": "India's first AI and Robotics Technology Park, in Bengaluru, launched by IISc in 2022."
+  }
+ ],
+ "how_asked": "Questions on this topic mostly test definitions and the classification of AI technologies, the developers of named AI platforms, and whether a listed item is an application of AI. Prelims statements often pair a technology with a developer or an Industrial Revolution label and ask which are correct. UPSC CSE has also used short passages on AI in agriculture and the future of work, where the options are assumptions or conclusions that must be supported by the text. Questions rarely need algorithmic detail, but they do test the difference between AI and computer software such as operating systems, and between GPUs and CPUs for training models.",
+ "confusions": [
+  "AI, machine learning and deep learning are nested: AI is the broadest field, machine learning is a method within it that learns from data, and deep learning uses multi-layer neural networks.",
+  "A CPU handles general tasks with a few powerful cores, while a GPU runs many simpler computations in parallel, which suits training complex AI models.",
+  "Narrow AI performs specific tasks and describes all systems deployed so far, whereas general AI would match human versatility and remains hypothetical.",
+  "Copilot and Cortana are both Microsoft products, Gemini is Google's, and SageMaker is Amazon Web Services' machine learning platform rather than a chatbot.",
+  "Natural language processing is an application of AI, while database management systems, operating systems and registers are computer software or hardware, not AI applications."
+ ],
+ "mains_angle": [
+  "Assess whether AI in agriculture can help small farmers, weighing affordability, local-language access and digital skills against the risk of excluding them.",
+  "Discuss whether AI will destroy or redirect jobs, using the view that human work may shift to more fulfilling tasks as routine tasks are automated.",
+  "Examine how the IndiaAI Mission's compute, foundation model and skilling pillars can build India's AI capability and reduce dependence on foreign platforms."
+ ],
+ "karnataka_angle": "Karnataka is a leading centre of India's AI and robotics ecosystem. ARTPARK, India's first Artificial Intelligence and Robotics Technology Park, is located in Bengaluru and was launched by the Indian Institute of Science in 2022. Candidates for KPSC KAS and other Karnataka state exams should know its name, location and launching institution, and link it to the state's push for technology-led governance and skilling.",
+ "quick_revision": [
+  "AI means machines performing tasks needing intelligence; narrow AI exists, while general AI is hypothetical.",
+  "Machine learning learns from data; deep learning is machine learning using multi-layer neural networks.",
+  "GPUs suit AI training through parallel computation; CPUs are less suited for training complex models.",
+  "Gemini is Google's, Copilot is Microsoft's, Claude is Anthropic's, Watson is IBM's and SageMaker is Amazon Web Services'.",
+  "IndiaAI Mission: approved March 2024, Rs 10,371.92 crore; ARTPARK in Bengaluru was launched by IISc in 2022."
+ ],
+ "references": [
+  "NCERT Class 6/7/8/9/10, Science",
+  "NCERT Class 11/12, Biology"
+ ],
+ "pyq": {
+  "count": 40,
+  "years": [
+   2018,
+   2026
+  ],
+  "by_exam": {
+   "KEA": 17,
+   "UPSC CSE": 8,
+   "Karnataka Police SI": 6,
+   "UPSC EPFO": 3,
+   "KPSC KAS": 2,
+   "Karnataka Police Constable": 2,
+   "UPSC CAPF": 2
+  }
+ }
+}

@@ -1,0 +1,325 @@
+{
+ "id": "gsp.sci.0052",
+ "label": "Quantum Technology",
+ "path": [
+  "Science & Technology",
+  "ICT & Emerging Technologies"
+ ],
+ "subject": "sci",
+ "summary": "Quantum technology applies quantum mechanics to computing, communication and sensing, using qubits, superposition and entanglement.",
+ "revision": [
+  "A qubit is the basic unit of quantum information and can be in superposition of 0 and 1.",
+  "Entanglement links quantum particles so that their joint state cannot be split into separate parts.",
+  "Quantum key distribution uses quantum states to detect eavesdropping and share a secret key securely.",
+  "National Quantum Mission, approved April 2023, has four Thematic Hubs on computing, communication, sensing and materials.",
+  "Quantum Research Park in Bengaluru is administered by a foundation that is a part of IISc Bengaluru."
+ ],
+ "status": "draft",
+ "at_a_glance": "Quantum technology applies quantum mechanics to computing, communication and sensing, using qubits, superposition and entanglement. Exams test the basic vocabulary of qubits, quantum supremacy, quantum key distribution, the National Quantum Mission and the Bengaluru institutions working in quantum research.",
+ "sections": [
+  {
+   "heading": "Classical bits and the qubit",
+   "body": "Classical computers process information as bits, each of which takes the value 0 or 1. The qubit is the basic unit of information in quantum computing and is the quantum counterpart of the bit. Unlike a classical bit, a qubit can exist in a superposition of 0 and 1 at the same time until it is measured. The term qubit belongs to quantum computing. It is not a term of cloud services, visible light communication or wireless communication, which are classical information technologies. Quantum computers are not mechanical or analog machines. They work by manipulating quantum states, which follow the rules of quantum mechanics. The idea that energy is quantised in atoms, which is the starting point of quantum mechanics, is introduced in NCERT Class 11/12, Physics."
+  },
+  {
+   "heading": "Superposition and entanglement",
+   "body": "Superposition means that a quantum system can be in a combination of states, and the outcome of a measurement is probabilistic. Entanglement is a correlation between two or more quantum particles such that the state of the whole system cannot be described by its parts separately. Measuring one entangled particle gives information about the other, however far apart they are. Superposition and entanglement are key principles of quantum mechanics and are the resources that let quantum computers work on many states together. Decoherence, the loss of these quantum properties through interaction with the environment, is the main practical obstacle to building stable qubits. Error correction and isolation of qubits are therefore central to quantum hardware."
+  },
+  {
+   "heading": "Quantum computing and quantum supremacy",
+   "body": "Quantum computing uses qubits and quantum logic operations to carry out certain calculations that are very hard for classical machines. Quantum supremacy, also called quantum advantage, refers to a quantum computer solving a specific problem that no classical computer can solve in a practical time. The term refers to a single demonstrated task and does not mean that quantum computers are useful for all problems. A quantum computer that solves such a task is not automatically a commercial product. D-Wave is recognised as the world's first company to sell quantum computers commercially, which is a separate achievement from demonstrating supremacy."
+  },
+  {
+   "heading": "Quantum communication and key distribution",
+   "body": "Quantum communication uses quantum properties of particles, usually photons, to transmit information securely. In quantum key distribution (QKD), two parties share a secret key encoded in quantum states. Measuring a quantum state disturbs it, so any attempt at eavesdropping leaves a detectable trace. The first QKD protocol, known as BB84, was proposed by Charles Bennett and Gilles Brassard in 1984. QKD produces a shared key, which is then used with classical encryption to protect the message. Quantum communication is therefore about secure key exchange, while quantum computing is about processing information."
+  },
+  {
+   "heading": "National Quantum Mission",
+   "body": "The National Quantum Mission was approved in April 2023 with Rs 6,003.65 crore for eight years, as of February 2026. It aims to develop quantum computing, quantum communication, quantum sensing and metrology, and quantum materials and devices. The mission sets up four Thematic Hubs, one for each of these areas, to promote research, innovation and skill building. Students should know the four thematic areas and the year of approval, since the mission's approval and its areas are basic facts of the topic."
+  },
+  {
+   "heading": "Quantum sensing",
+   "body": "Quantum sensing uses quantum systems, such as individual atoms or defects in crystals, to measure physical quantities like time, magnetic fields, gravity and temperature with very high precision. Atomic clocks are a well-known example of quantum sensing, since they measure time using the quantised energy levels of atoms. The quantised energy levels of atoms are introduced in NCERT Class 11/12, Chemistry. Quantum sensors can detect very weak signals, which makes them useful in navigation and geophysical survey. Quantum sensing is one of the four thematic areas of the National Quantum Mission, alongside computing, communication and materials."
+  }
+ ],
+ "section_points": [
+  {
+   "heading": "Classical bits and the qubit",
+   "points": [
+    {
+     "lead": "Classical bits",
+     "text": "Classical computers process information as bits, each taking the value 0 or 1."
+    },
+    {
+     "lead": "Qubit",
+     "text": "The basic unit of information in quantum computing, and the quantum counterpart of the bit."
+    },
+    {
+     "lead": "Superposition of qubits",
+     "text": "Unlike a classical bit, a qubit can exist in a superposition of 0 and 1 at the same time until measured."
+    },
+    {
+     "lead": "Scope of the term",
+     "text": "Qubit belongs to quantum computing, not to cloud services, visible light communication or wireless communication, which are classical information technologies."
+    },
+    {
+     "lead": "Nature of quantum computers",
+     "text": "They are not mechanical or analog machines."
+    },
+    {
+     "lead": "Working principle",
+     "text": "They work by manipulating quantum states, which follow the rules of quantum mechanics."
+    },
+    {
+     "lead": "Starting point",
+     "text": "The idea that energy is quantised in atoms is the starting point of quantum mechanics."
+    },
+    {
+     "lead": "Reference source",
+     "text": "Introduced in NCERT Class 11/12, Physics."
+    }
+   ]
+  },
+  {
+   "heading": "Superposition and entanglement",
+   "points": [
+    {
+     "lead": "Superposition",
+     "text": "A quantum system can be in a combination of states, and the outcome of a measurement is probabilistic."
+    },
+    {
+     "lead": "Entanglement",
+     "text": "A correlation between two or more quantum particles such that the state of the whole system cannot be described by its parts separately."
+    },
+    {
+     "lead": "Measuring entangled particles",
+     "text": "Measuring one entangled particle gives information about the other, however far apart they are."
+    },
+    {
+     "lead": "Key principles",
+     "text": "Superposition and entanglement are key principles of quantum mechanics."
+    },
+    {
+     "lead": "Role in computing",
+     "text": "They are the resources that let quantum computers work on many states together."
+    },
+    {
+     "lead": "Decoherence",
+     "text": "The loss of these quantum properties through interaction with the environment."
+    },
+    {
+     "lead": "Main obstacle",
+     "text": "Decoherence is the main practical obstacle to building stable qubits."
+    },
+    {
+     "lead": "Central requirements",
+     "text": "Error correction and isolation of qubits are central to quantum hardware."
+    }
+   ]
+  },
+  {
+   "heading": "Quantum computing and quantum supremacy",
+   "points": [
+    {
+     "lead": "Quantum computing",
+     "text": "Uses qubits and quantum logic operations to carry out certain calculations that are very hard for classical machines."
+    },
+    {
+     "lead": "Quantum supremacy",
+     "text": "Also called quantum advantage."
+    },
+    {
+     "lead": "Definition",
+     "text": "A quantum computer solving a specific problem that no classical computer can solve in a practical time."
+    },
+    {
+     "lead": "Single task",
+     "text": "The term refers to one demonstrated task."
+    },
+    {
+     "lead": "Not universal usefulness",
+     "text": "It does not mean quantum computers are useful for all problems."
+    },
+    {
+     "lead": "Not a product",
+     "text": "A quantum computer that solves such a task is not automatically a commercial product."
+    },
+    {
+     "lead": "D-Wave",
+     "text": "Recognised as the world's first company to sell quantum computers commercially."
+    },
+    {
+     "lead": "Separate achievement",
+     "text": "Commercial sale is separate from demonstrating supremacy."
+    }
+   ]
+  },
+  {
+   "heading": "Quantum communication and key distribution",
+   "points": [
+    {
+     "lead": "Quantum communication",
+     "text": "Uses quantum properties of particles, usually photons, to transmit information securely."
+    },
+    {
+     "lead": "QKD",
+     "text": "In quantum key distribution, two parties share a secret key encoded in quantum states."
+    },
+    {
+     "lead": "Eavesdropping",
+     "text": "Measuring a quantum state disturbs it, so any eavesdropping leaves a detectable trace."
+    },
+    {
+     "lead": "BB84",
+     "text": "The first QKD protocol, proposed by Charles Bennett and Gilles Brassard in 1984."
+    },
+    {
+     "lead": "Use of the key",
+     "text": "QKD produces a shared key, which is then used with classical encryption to protect the message."
+    },
+    {
+     "lead": "Distinction",
+     "text": "Quantum communication is about secure key exchange, while quantum computing is about processing information."
+    }
+   ]
+  },
+  {
+   "heading": "National Quantum Mission",
+   "points": [
+    {
+     "lead": "Approval",
+     "text": "Approved in April 2023 with Rs 6,003.65 crore for eight years, as of February 2026."
+    },
+    {
+     "lead": "Aims",
+     "text": "To develop quantum computing, quantum communication, quantum sensing and metrology, and quantum materials and devices."
+    },
+    {
+     "lead": "Thematic Hubs",
+     "text": "Four Thematic Hubs, one for each of these areas."
+    },
+    {
+     "lead": "Purpose of hubs",
+     "text": "To promote research, innovation and skill building."
+    },
+    {
+     "lead": "Key facts to know",
+     "text": "The four thematic areas and the year of approval are basic facts of the topic."
+    }
+   ]
+  },
+  {
+   "heading": "Quantum sensing",
+   "points": [
+    {
+     "lead": "Quantum sensing",
+     "text": "Uses quantum systems, such as individual atoms or defects in crystals, to measure physical quantities."
+    },
+    {
+     "lead": "Quantities measured",
+     "text": "Time, magnetic fields, gravity and temperature, with very high precision."
+    },
+    {
+     "lead": "Atomic clocks",
+     "text": "A well-known example, measuring time using the quantised energy levels of atoms."
+    },
+    {
+     "lead": "Energy levels reference",
+     "text": "The quantised energy levels of atoms are introduced in NCERT Class 11/12, Chemistry."
+    },
+    {
+     "lead": "Weak signals",
+     "text": "Quantum sensors can detect very weak signals."
+    },
+    {
+     "lead": "Applications",
+     "text": "Useful in navigation and geophysical survey."
+    },
+    {
+     "lead": "Thematic area",
+     "text": "One of the four thematic areas of the National Quantum Mission, alongside computing, communication and materials."
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "key_facts": [
+  {
+   "term": "Qubit",
+   "fact": "The basic unit of information in quantum computing; it can exist in a superposition of 0 and 1."
+  },
+  {
+   "term": "Classical bit",
+   "fact": "The basic unit of classical computing, taking the value 0 or 1 only."
+  },
+  {
+   "term": "Superposition",
+   "fact": "A quantum system existing in a combination of states until it is measured."
+  },
+  {
+   "term": "Entanglement",
+   "fact": "A correlation between quantum particles such that their joint state cannot be split into separate parts."
+  },
+  {
+   "term": "Quantum supremacy",
+   "fact": "A quantum computer solving a specific problem that classical computers cannot solve in practical time."
+  },
+  {
+   "term": "Quantum key distribution",
+   "fact": "Secure sharing of a secret key using quantum states; eavesdropping disturbs the states and is detectable."
+  },
+  {
+   "term": "National Quantum Mission",
+   "fact": "Approved in April 2023 with Rs 6,003.65 crore for eight years, as of February 2026; sets up four Thematic Hubs."
+  },
+  {
+   "term": "Quantum Research Park",
+   "fact": "A hub for quantum computing and related technologies, located in Bengaluru."
+  },
+  {
+   "term": "Foundation for Science Innovation and Development",
+   "fact": "Administers the Quantum Research Park and is a part of the Indian Institute of Science, Bengaluru."
+  },
+  {
+   "term": "D-Wave",
+   "fact": "Recognised as the world's first company to sell quantum computers commercially."
+  }
+ ],
+ "how_asked": "Questions on this topic mostly test basic vocabulary: what a qubit is, which field the term belongs to, and what superposition and entanglement mean. The usual distractors are unrelated information technology terms such as cloud services or wireless communication, so the correct option is the one tied to quantum computing. Statement-based items on the National Quantum Mission test its approval year, its four thematic areas and the Thematic Hubs. Karnataka exams ask about Quantum Research Park and the Bengaluru institute that administers it. Items rarely require detailed quantum mechanics; they test the distinction between qubits and classical bits and the correct institutional link.",
+ "confusions": [
+  "Qubit and classical bit: a classical bit is always 0 or 1, while a qubit can be in a superposition of both until it is measured.",
+  "Superposition and entanglement: superposition is one system in a combination of states, whereas entanglement is a correlation between two or more systems that cannot be described separately.",
+  "Quantum communication and quantum computing: quantum key distribution secures the exchange of a key, while quantum computing performs calculations on qubits.",
+  "Quantum supremacy and commercial sale: supremacy means solving one task beyond classical computers, while D-Wave's distinction is being the first to sell quantum computers commercially.",
+  "Quantum Research Park and its administering foundation: the park is the hub, and the Foundation for Science Innovation and Development, part of IISc Bengaluru, administers it."
+ ],
+ "mains_angle": [
+  "Quantum technologies link science, national security and industrial policy, and the National Quantum Mission shows how the state invests in frontier research.",
+  "Quantum key distribution offers a route to secure communication, which is relevant to debates on data security and strategic autonomy."
+ ],
+ "karnataka_angle": "The Quantum Research Park in Bengaluru is a hub for quantum computing and related technologies. It is administered by the Foundation for Science Innovation and Development, which is a part of the Indian Institute of Science (IISc), Bengaluru. Karnataka therefore has a major institutional base for quantum research through IISc. Knowing both the hub and the parent institute that administers it helps link Karnataka's science institutions to quantum research.",
+ "quick_revision": [
+  "A qubit is the basic unit of quantum information and can be in superposition of 0 and 1.",
+  "Entanglement links quantum particles so that their joint state cannot be split into separate parts.",
+  "Quantum key distribution uses quantum states to detect eavesdropping and share a secret key securely.",
+  "National Quantum Mission, approved April 2023, has four Thematic Hubs on computing, communication, sensing and materials.",
+  "Quantum Research Park in Bengaluru is administered by a foundation that is a part of IISc Bengaluru."
+ ],
+ "references": [
+  "NCERT Class 11/12, Physics",
+  "NCERT Class 11/12, Chemistry"
+ ],
+ "pyq": {
+  "count": 11,
+  "years": [
+   2018,
+   2026
+  ],
+  "by_exam": {
+   "KEA": 5,
+   "KPSC KAS": 2,
+   "Karnataka Police SI": 2,
+   "UPSC CSE": 2
+  }
+ }
+}

@@ -1,0 +1,543 @@
+{
+ "id": "gsp.sci.0053",
+ "label": "Semiconductors & Electronics",
+ "path": [
+  "Science & Technology",
+  "ICT & Emerging Technologies"
+ ],
+ "subject": "sci",
+ "summary": "Semiconductors & Electronics covers how chips are designed and fabricated, the physics of semiconductors, diodes, transistors, amplifiers, sensors and displays, and India's push in electronics and chip manufacturing.",
+ "revision": [
+  "Silicon is the main chip element; semiconductor conductivity rises with temperature, unlike metals.",
+  "Silicon pn junction barrier potential is about 0.7 V, falling 2 mV per degree Celsius.",
+  "Class C is non-linear with highest efficiency; Class A conducts full cycle with 25 to 50 per cent efficiency.",
+  "Accelerometers serve smartphone tilt, laptop free-fall protection and airbag deployment in crashes.",
+  "OLEDs are self-emissive, flexible, roll-up capable and can be transparent, unlike typical LCDs."
+ ],
+ "status": "draft",
+ "at_a_glance": "Semiconductors & Electronics covers how chips are designed and fabricated, the physics of semiconductors, diodes, transistors, amplifiers, sensors and displays, and India's push in electronics and chip manufacturing. Exams focus on device principles and where each device is used, more than on manufacturing detail.",
+ "sections": [
+  {
+   "heading": "Semiconductor basics and conductivity",
+   "body": "A semiconductor conducts better than an insulator but far less well than a metal, and its conductivity depends on two things: the number density of charge carriers and their relaxation time. In a semiconductor, rising temperature increases the number of charge carriers sharply, while the relaxation time decreases only slightly. The carrier increase outweighs the fall in relaxation time, so the conductivity of a semiconductor rises with temperature. Metals behave in the opposite way, because their carrier density hardly changes and their conductivity falls as temperature rises. Silicon is the element used most extensively in semiconductor chips, as covered in NCERT Class 11/12, Chemistry, where the solid state and doping of silicon and germanium are discussed. Bismuth, chromium and nickel are not the primary elements used in chips."
+  },
+  {
+   "heading": "Doping, pn junctions and diodes",
+   "body": "Doping means adding suitable impurities to a semiconductor to increase its electrical conductivity, and the type and amount of doping are chosen according to the intended use. In a p-type region holes are the majority carriers, while in an n-type region free electrons are the majority carriers. A pn junction diode has a barrier potential of about 0.7 V for silicon at room temperature. This barrier potential decreases with increasing temperature, by roughly 2 mV per degree Celsius. The reverse saturation current of a silicon pn junction diode nearly doubles for every 10 degree Celsius rise in temperature. In the forward region of the characteristic, a forward-biased pn junction conducts and behaves like a closed switch with very small resistance. The dynamic conductance of a pn junction diode is directly proportional to the diode current, so the dynamic resistance is inversely proportional to it."
+  },
+  {
+   "heading": "Bipolar transistors and biasing",
+   "body": "A bipolar junction transistor has two pn junctions and three regions: the emitter, the base and the collector. The emitter is heavily doped and is smaller than the collector. The base is the thinnest and smallest region and is lightly doped. The collector is the largest of the three regions. In an npn transistor, free electrons are the majority carriers in the emitter and collector, and holes are the minority carriers. In a pnp transistor the majority current carriers are holes. The base current is only about 5 per cent of the emitter current, because most carriers injected from the emitter pass through the thin base into the collector. Biasing is the process of establishing a fixed level of direct current or voltage in the transistor so that it works at a chosen operating point before an input signal is applied."
+  },
+  {
+   "heading": "Amplifiers and oscillators",
+   "body": "Amplifiers are classified as Class A, Class B, Class AB and Class C according to the part of the input cycle during which the active device conducts. A Class A amplifier conducts over the full input cycle, so its output is a faithful replica of the input, amplified in amplitude. Class A, Class B and Class AB amplifiers work in a linear region of their characteristics. Class C conducts for less than half of each input cycle and is non-linear, but it has the highest collector efficiency of the four classes. A transistor amplifier uses an input coupling capacitor to block direct current from the signal source. If this capacitor is short-circuited, the source's direct voltage reaches the base and changes the dc biasing conditions of the transistor. An oscillator works on the principle of positive feedback: part of the output is fed back to the input in phase, which sustains the output oscillations."
+  },
+  {
+   "heading": "Sensors, MEMS, accelerometers and radar",
+   "body": "A sensor converts a physical quantity into an electrical signal, and micro-electro-mechanical systems (MEMS) combine tiny mechanical structures with electronics on a chip. An accelerometer measures acceleration and is a common MEMS device in gadgets. In a smartphone, it detects tilt so the screen rotates between portrait and landscape modes. In a laptop, it detects free fall, so the hard drive can be parked to prevent damage on impact. In a car, it detects the sudden deceleration of a crash and triggers airbag deployment almost instantly. A piezoelectric crystal generates electricity when it is subjected to mechanical stress or impact. Radar, short for radio detection and ranging, transmits radio waves and receives the echoes reflected from objects. Distance is found from the time delay of the echo, and speed can be found from the Doppler shift. AWACS, the Airborne Warning and Control System, is an aircraft that carries radar for surveillance and control."
+  },
+  {
+   "heading": "Displays: OLED versus liquid crystal displays",
+   "body": "An organic light emitting diode, or OLED, is a self-emissive display, because each organic layer emits light when current passes through it. A liquid crystal display does not emit light itself and needs a backlight. This difference gives OLEDs several advantages. OLED displays can be fabricated on flexible plastic substrates, which makes them suitable for bendable and roll-up screens. Roll-up displays embedded in clothing can be made using OLEDs. OLED displays can also be made transparent, which is not possible with typical liquid crystal displays. These features are why OLEDs are used in many modern screens, including smartphones and wearable devices."
+  },
+  {
+   "heading": "Chip fabrication, supply chain and India's programmes",
+   "body": "Integrated circuits are made on silicon wafers in a fabrication plant, where layers of circuits are patterned and doped on the wafer. The size label of a chip, given in nanometres, is an industry name for the generation of the process technology, and smaller generations allow more transistors in a given area. The semiconductor supply chain has several stages: design, fabrication, assembly, testing and packaging. Assembly, testing, marking and packaging together are called ATMP, and firms that perform these stages on a contract basis are called OSAT companies. India Semiconductor Mission, a programme launched in 2021, aims to build chip fabrication units and design capacity in the country. The National Supercomputing Mission, approved in 2015, aims to build high-performance computing capacity, and the Param series of supercomputers is built under it. India also has a large electronics manufacturing base in which mobile phones and other electronic products are made."
+  }
+ ],
+ "section_points": [
+  {
+   "heading": "Semiconductor basics and conductivity",
+   "points": [
+    {
+     "lead": "Conductivity ranking",
+     "text": "A semiconductor conducts better than an insulator but far less well than a metal."
+    },
+    {
+     "lead": "Conductivity depends on",
+     "text": "Number density of charge carriers and their relaxation time."
+    },
+    {
+     "lead": "Effect of temperature",
+     "text": "Rising temperature sharply increases the number of charge carriers in a semiconductor."
+    },
+    {
+     "lead": "Relaxation time change",
+     "text": "Relaxation time decreases only slightly with rising temperature."
+    },
+    {
+     "lead": "Net result",
+     "text": "The carrier increase outweighs the fall in relaxation time, so conductivity rises with temperature."
+    },
+    {
+     "lead": "Metals",
+     "text": "Metals behave in the opposite way, because carrier density hardly changes."
+    },
+    {
+     "lead": "Metal conductivity trend",
+     "text": "Conductivity of metals falls as temperature rises."
+    },
+    {
+     "lead": "Most used element",
+     "text": "Silicon is the element used most extensively in semiconductor chips."
+    },
+    {
+     "lead": "Source reference",
+     "text": "Covered in NCERT Class 11/12, Chemistry, solid state and doping of silicon and germanium."
+    },
+    {
+     "lead": "Non-primary elements",
+     "text": "Bismuth, chromium and nickel are not the primary elements used in chips."
+    }
+   ]
+  },
+  {
+   "heading": "Doping, pn junctions and diodes",
+   "points": [
+    {
+     "lead": "Purpose of doping",
+     "text": "Adding suitable impurities to a semiconductor increases its electrical conductivity."
+    },
+    {
+     "lead": "Doping choice",
+     "text": "Type and amount of doping are chosen according to the intended use."
+    },
+    {
+     "lead": "p-type carriers",
+     "text": "Holes are the majority carriers in a p-type region."
+    },
+    {
+     "lead": "n-type carriers",
+     "text": "Free electrons are the majority carriers in an n-type region."
+    },
+    {
+     "lead": "Barrier potential",
+     "text": "About 0.7 V for silicon at room temperature in a pn junction diode."
+    },
+    {
+     "lead": "Temperature effect on barrier",
+     "text": "Barrier potential decreases with increasing temperature."
+    },
+    {
+     "lead": "Rate of decrease",
+     "text": "Roughly 2 mV per degree Celsius."
+    },
+    {
+     "lead": "Reverse saturation current",
+     "text": "Nearly doubles for every 10 degree Celsius rise in temperature in silicon diodes."
+    },
+    {
+     "lead": "Forward region behaviour",
+     "text": "A forward-biased pn junction conducts."
+    },
+    {
+     "lead": "Switch analogy",
+     "text": "It behaves like a closed switch with very small resistance."
+    },
+    {
+     "lead": "Dynamic conductance",
+     "text": "Directly proportional to the diode current."
+    },
+    {
+     "lead": "Dynamic resistance",
+     "text": "Inversely proportional to the diode current."
+    }
+   ]
+  },
+  {
+   "heading": "Bipolar transistors and biasing",
+   "points": [
+    {
+     "lead": "Construction",
+     "text": "A bipolar junction transistor has two pn junctions and three regions."
+    },
+    {
+     "lead": "Three regions",
+     "text": "Emitter, base and collector."
+    },
+    {
+     "lead": "Emitter",
+     "text": "Heavily doped and smaller than the collector."
+    },
+    {
+     "lead": "Base",
+     "text": "Thinnest and smallest region, and lightly doped."
+    },
+    {
+     "lead": "Collector",
+     "text": "Largest of the three regions."
+    },
+    {
+     "lead": "npn carriers",
+     "text": "Free electrons are majority carriers in the emitter and collector."
+    },
+    {
+     "lead": "npn minority carriers",
+     "text": "Holes are the minority carriers in an npn transistor."
+    },
+    {
+     "lead": "pnp carriers",
+     "text": "Holes are the majority current carriers in a pnp transistor."
+    },
+    {
+     "lead": "Base current",
+     "text": "Only about 5 per cent of the emitter current."
+    },
+    {
+     "lead": "Reason for small base current",
+     "text": "Most carriers injected from the emitter pass through the thin base into the collector."
+    },
+    {
+     "lead": "Biasing",
+     "text": "Establishing a fixed level of direct current or voltage in the transistor."
+    },
+    {
+     "lead": "Purpose of biasing",
+     "text": "Makes the transistor work at a chosen operating point before an input signal is applied."
+    }
+   ]
+  },
+  {
+   "heading": "Amplifiers and oscillators",
+   "points": [
+    {
+     "lead": "Amplifier classes",
+     "text": "Class A, Class B, Class AB and Class C, based on the part of the input cycle the active device conducts."
+    },
+    {
+     "lead": "Class A conduction",
+     "text": "Conducts over the full input cycle."
+    },
+    {
+     "lead": "Class A output",
+     "text": "A faithful replica of the input, amplified in amplitude."
+    },
+    {
+     "lead": "Linear classes",
+     "text": "Class A, Class B and Class AB work in a linear region of their characteristics."
+    },
+    {
+     "lead": "Class C conduction",
+     "text": "Conducts for less than half of each input cycle."
+    },
+    {
+     "lead": "Class C nature",
+     "text": "Non-linear, but has the highest collector efficiency of the four classes."
+    },
+    {
+     "lead": "Input coupling capacitor",
+     "text": "Blocks direct current from the signal source in a transistor amplifier."
+    },
+    {
+     "lead": "Capacitor short-circuited",
+     "text": "The source's direct voltage reaches the base."
+    },
+    {
+     "lead": "Effect on biasing",
+     "text": "The direct voltage changes the dc biasing conditions of the transistor."
+    },
+    {
+     "lead": "Oscillator principle",
+     "text": "Works on positive feedback."
+    },
+    {
+     "lead": "Feedback action",
+     "text": "Part of the output is fed back to the input in phase, sustaining output oscillations."
+    }
+   ]
+  },
+  {
+   "heading": "Sensors, MEMS, accelerometers and radar",
+   "points": [
+    {
+     "lead": "Sensor function",
+     "text": "Converts a physical quantity into an electrical signal."
+    },
+    {
+     "lead": "MEMS",
+     "text": "Micro-electro-mechanical systems combine tiny mechanical structures with electronics on a chip."
+    },
+    {
+     "lead": "Accelerometer",
+     "text": "Measures acceleration and is a common MEMS device in gadgets."
+    },
+    {
+     "lead": "Smartphone use",
+     "text": "Detects tilt so the screen rotates between portrait and landscape modes."
+    },
+    {
+     "lead": "Laptop use",
+     "text": "Detects free fall so the hard drive can be parked to prevent damage on impact."
+    },
+    {
+     "lead": "Car use",
+     "text": "Detects the sudden deceleration of a crash."
+    },
+    {
+     "lead": "Airbag response",
+     "text": "Triggers airbag deployment almost instantly."
+    },
+    {
+     "lead": "Piezoelectric crystal",
+     "text": "Generates electricity when subjected to mechanical stress or impact."
+    },
+    {
+     "lead": "Radar meaning",
+     "text": "Radar stands for radio detection and ranging."
+    },
+    {
+     "lead": "Radar operation",
+     "text": "Transmits radio waves and receives the echoes reflected from objects."
+    },
+    {
+     "lead": "Distance measurement",
+     "text": "Found from the time delay of the echo."
+    },
+    {
+     "lead": "Speed measurement",
+     "text": "Can be found from the Doppler shift."
+    },
+    {
+     "lead": "AWACS",
+     "text": "Airborne Warning and Control System, an aircraft that carries radar for surveillance and control."
+    }
+   ]
+  },
+  {
+   "heading": "Displays: OLED versus liquid crystal displays",
+   "points": [
+    {
+     "lead": "OLED nature",
+     "text": "An organic light emitting diode is a self-emissive display."
+    },
+    {
+     "lead": "Light emission",
+     "text": "Each organic layer emits light when current passes through it."
+    },
+    {
+     "lead": "LCD limitation",
+     "text": "A liquid crystal display does not emit light itself and needs a backlight."
+    },
+    {
+     "lead": "Advantage source",
+     "text": "The self-emissive nature gives OLEDs several advantages."
+    },
+    {
+     "lead": "Flexible substrates",
+     "text": "OLED displays can be fabricated on flexible plastic substrates."
+    },
+    {
+     "lead": "Flexible uses",
+     "text": "Suitable for bendable and roll-up screens."
+    },
+    {
+     "lead": "Clothing displays",
+     "text": "Roll-up displays embedded in clothing can be made using OLEDs."
+    },
+    {
+     "lead": "Transparency",
+     "text": "OLED displays can be made transparent, which typical liquid crystal displays cannot be."
+    },
+    {
+     "lead": "Current use",
+     "text": "OLEDs are used in many modern screens, including smartphones and wearable devices."
+    }
+   ]
+  },
+  {
+   "heading": "Chip fabrication, supply chain and India's programmes",
+   "points": [
+    {
+     "lead": "Fabrication base",
+     "text": "Integrated circuits are made on silicon wafers in a fabrication plant."
+    },
+    {
+     "lead": "Wafer process",
+     "text": "Layers of circuits are patterned and doped on the wafer."
+    },
+    {
+     "lead": "Size label",
+     "text": "Chip size label in nanometres is an industry name for the generation of process technology."
+    },
+    {
+     "lead": "Smaller generations",
+     "text": "Allow more transistors in a given area."
+    },
+    {
+     "lead": "Supply chain stages",
+     "text": "Design, fabrication, assembly, testing and packaging."
+    },
+    {
+     "lead": "ATMP",
+     "text": "Assembly, testing, marking and packaging together are called ATMP."
+    },
+    {
+     "lead": "OSAT companies",
+     "text": "Firms performing ATMP stages on a contract basis."
+    },
+    {
+     "lead": "India Semiconductor Mission",
+     "text": "Programme launched in 2021 to build chip fabrication units and design capacity in the country."
+    },
+    {
+     "lead": "National Supercomputing Mission",
+     "text": "Approved in 2015 to build high-performance computing capacity."
+    },
+    {
+     "lead": "Param series",
+     "text": "Supercomputers built under the National Supercomputing Mission."
+    },
+    {
+     "lead": "Electronics base",
+     "text": "India has a large electronics manufacturing base in which mobile phones and other electronic products are made."
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Classes of amplifiers",
+   "columns": [
+    "Class",
+    "Conduction during input cycle",
+    "Linear region of operation",
+    "Collector efficiency"
+   ],
+   "rows": [
+    [
+     "Class A",
+     "Full input cycle",
+     "Yes",
+     "Theoretical maximum 25 to 50 per cent"
+    ],
+    [
+     "Class B",
+     "Half input cycle",
+     "Yes",
+     "Higher than Class A"
+    ],
+    [
+     "Class AB",
+     "More than half, less than full cycle",
+     "Yes",
+     "Between Class B and Class A"
+    ],
+    [
+     "Class C",
+     "Less than half input cycle",
+     "No, non-linear",
+     "Highest of the four classes"
+    ]
+   ]
+  },
+  {
+   "title": "Regions of a bipolar transistor",
+   "columns": [
+    "Region",
+    "Relative size",
+    "Doping",
+    "Role"
+   ],
+   "rows": [
+    [
+     "Emitter",
+     "Smaller than collector",
+     "Heavily doped",
+     "Supplies charge carriers into the base"
+    ],
+    [
+     "Base",
+     "Thinnest and smallest",
+     "Lightly doped",
+     "Controls the flow of carriers to the collector"
+    ],
+    [
+     "Collector",
+     "Largest of the three",
+     "Moderately doped",
+     "Collects carriers passing through the base"
+    ]
+   ]
+  }
+ ],
+ "key_facts": [
+  {
+   "term": "Conductivity with temperature",
+   "fact": "Conductivity of a semiconductor rises with temperature because carrier number density increases more than relaxation time decreases."
+  },
+  {
+   "term": "Silicon",
+   "fact": "Silicon is the element used extensively in semiconductor chips; bismuth, chromium and nickel are not the primary elements."
+  },
+  {
+   "term": "Barrier potential",
+   "fact": "Silicon pn junction barrier potential is about 0.7 V at room temperature and falls by roughly 2 mV per degree Celsius."
+  },
+  {
+   "term": "Transistor base current",
+   "fact": "Base current in a transistor is about 5 per cent of emitter current, and a transistor has two pn junctions."
+  },
+  {
+   "term": "Class C amplifier",
+   "fact": "Class C conducts for less than half of each input cycle, is non-linear and has the highest collector efficiency."
+  },
+  {
+   "term": "Accelerometer uses",
+   "fact": "Accelerometers detect tilt in smartphones, free fall in laptops and sudden deceleration in car crashes for airbags."
+  },
+  {
+   "term": "OLED advantages",
+   "fact": "OLEDs can be fabricated on flexible plastic, used for roll-up displays and made transparent, unlike typical LCDs."
+  },
+  {
+   "term": "Positive feedback",
+   "fact": "Oscillators sustain output by feeding part of the output back to the input in phase."
+  },
+  {
+   "term": "India Semiconductor Mission",
+   "fact": "A programme from 2021 to build chip fabrication units and design capacity in India."
+  }
+ ],
+ "how_asked": "Past questions here test the application of device physics to everyday products. Accelerometer questions list real functions such as airbag deployment, free-fall protection of a laptop and screen rotation, and ask how many of them need an accelerometer. OLED questions ask for advantages over liquid crystal displays, such as flexibility, roll-up use and transparency. Other items test whether silicon is the primary chip element, how semiconductor conductivity changes with temperature, transistor carrier types and current ratios, amplifier class efficiency and linearity, and which material generates electricity under mechanical impact. Acronym expansions such as AWACS also appear. Questions seldom ask about chip manufacturing steps in detail.",
+ "confusions": [
+  "Semiconductors versus metals: semiconductor conductivity rises with temperature because carrier density rises sharply, while metal conductivity falls as temperature rises.",
+  "Majority versus minority carriers: in an npn transistor electrons are the majority carriers in the emitter and collector, whereas in a pnp transistor holes are the majority carriers.",
+  "Amplifier classes: Class A conducts over the full cycle and is linear with low efficiency, while Class C conducts for less than half a cycle, is non-linear and is the most efficient.",
+  "Accelerometer versus gyroscope: an accelerometer measures linear acceleration, such as tilt or a sudden stop, while a gyroscope measures rotation rate.",
+  "Size label versus physical dimension: a chip's nanometre figure is an industry label for process generation, not a directly measured circuit dimension."
+ ],
+ "mains_angle": [
+  "Indigenisation of technology: the India Semiconductor Mission aims to reduce import dependence by building fabrication and design capacity within India.",
+  "IT, computers and robotics: AI and high-performance computing depend on chips, and the National Supercomputing Mission supports Param supercomputers for research.",
+  "S&T in daily life: accelerometers in airbags and screens and OLED displays show how device physics improves safety and everyday gadgets."
+ ],
+ "karnataka_angle": "",
+ "quick_revision": [
+  "Silicon is the main chip element; semiconductor conductivity rises with temperature, unlike metals.",
+  "Silicon pn junction barrier potential is about 0.7 V, falling 2 mV per degree Celsius.",
+  "Class C is non-linear with highest efficiency; Class A conducts full cycle with 25 to 50 per cent efficiency.",
+  "Accelerometers serve smartphone tilt, laptop free-fall protection and airbag deployment in crashes.",
+  "OLEDs are self-emissive, flexible, roll-up capable and can be transparent, unlike typical LCDs."
+ ],
+ "references": [
+  "NCERT Class 11/12, Physics",
+  "NCERT Class 11/12, Chemistry"
+ ],
+ "pyq": {
+  "count": 51,
+  "years": [
+   2002,
+   2026
+  ],
+  "by_exam": {
+   "Karnataka Police SI": 29,
+   "KEA": 6,
+   "UPSC EPFO": 5,
+   "KPSC KAS": 3,
+   "Karnataka Police Constable": 3,
+   "UPSC CSE": 3,
+   "UPSC CAPF": 2
+  }
+ }
+}

@@ -1,0 +1,565 @@
+{
+ "id": "gsp.sci.0008",
+ "label": "Electricity & Magnetism",
+ "path": [
+  "Science & Technology",
+  "Physics"
+ ],
+ "subject": "sci",
+ "summary": "Electricity and Magnetism covers electric current, Ohm's law, series and parallel circuits, electrical power and energy billing, AC and DC supply, magnetism, electromagnetic induction, electrical safety devices and static charge.",
+ "revision": [
+  "Ohm's law: V = IR at constant temperature; kWh = 3.6 x 10^6 J; 40 W for 10 h gives 0.4 kWh.",
+  "Resistivity order: copper less than iron less than nichrome less than glass; alloys used as heaters have high resistivity.",
+  "Fuse works on Joule heating, is connected in series, and melts on overcurrent; MCB is its resettable switch.",
+  "Faraday and Lenz: induced emf depends on rate of change of flux; generators and transformers use induction, galvanometers do not.",
+  "Static charge: like charges repel; lightning conductors discharge charge through pointed rods; piezoelectric crystals generate electricity under stress."
+ ],
+ "status": "draft",
+ "at_a_glance": "Electricity and Magnetism covers electric current, Ohm's law, series and parallel circuits, electrical power and energy billing, AC and DC supply, magnetism, electromagnetic induction, electrical safety devices and static charge. Exams test Ohm's law numericals, resistivity ordering, fuses and earthing, and the basic laws of magnetism and induction.",
+ "sections": [
+  {
+   "heading": "Current, Ohm's Law and Resistance",
+   "body": "Electric current is the rate of flow of electric charge and is measured in amperes. Potential difference is measured in volts. Ohm's law states that the potential difference across a conductor is directly proportional to the current through it, provided the temperature stays constant, so V = IR, where R is resistance in ohms. For a fixed potential difference, current is inversely proportional to resistance, so a sudden fall in resistance causes a sharp rise in current, as happens in a short circuit. The resistance of a uniform wire is directly proportional to its length and inversely proportional to its area of cross-section. Halving the length halves the resistance, so the current doubles at a fixed voltage. A device that draws 2 A from a 40 V supply has a resistance of 20 ohms, and at 140 V the same device carries 7 A. Voltmeters measure potential difference and are connected in parallel, while ammeters measure current and are connected in series. These basics are taught in NCERT Class 6/7/8/9/10, Science."
+  },
+  {
+   "heading": "Circuits, Power and Energy",
+   "body": "In a series circuit the same current flows through every component and the total resistance is the sum of the individual resistances. In a parallel circuit each branch has the same potential difference, and the reciprocal of the equivalent resistance is the sum of the reciprocals of the branch resistances. Cutting a wire of resistance R into four equal parts gives each part a resistance of R/4. Four such parts connected in parallel have an equivalent resistance of R/16, so the ratio of the parallel resistance to the original resistance is 1/16. Electrical power is P = VI and is measured in watts. The joule is the SI unit of energy, and horsepower is a unit of power. The commercial unit of electrical energy shown on an electric meter is the kilowatt hour (kWh), which equals 3.6 x 10^6 joules. Energy in kWh equals power in kilowatts multiplied by time in hours, so a 40 W bulb used for 10 hours consumes 0.4 kWh. A fuse wire and a heating element both obey the rule that heat is produced in proportion to I squared R t."
+  },
+  {
+   "heading": "AC, DC and Household Supply",
+   "body": "Direct current flows in one fixed direction, as from a cell or battery. Alternating current periodically reverses its direction. India's household supply is 230 V at 50 Hz, meaning the frequency is 50 cycles per second and the current reverses direction 100 times every second. Alternating current is used for mains supply because its voltage can be stepped up or down by a transformer, which works only with AC. Generators in power stations produce alternating current by electromagnetic induction. Household wiring has a live wire, a neutral wire and an earth wire. Appliances draw power from the live and neutral wires, and the earth wire is kept for safety. The colour codes of these wires are given in the table on wire colours."
+  },
+  {
+   "heading": "Electromagnetism, Induction and Magnetism",
+   "body": "Faraday's laws of electromagnetic induction state that an emf is induced in a circuit when the magnetic flux linked with it changes, and that the induced emf is proportional to the rate of change of flux. Lenz's law gives the direction of the induced current, which opposes the change that produces it. Moving a bar magnet into a loop with its north pole facing the loop, and then with its south pole facing the loop, induces currents in opposite directions. A generator converts mechanical energy into electrical energy using induction, and a transformer works on mutual induction. A galvanometer is different: it works on the torque experienced by a current-carrying coil in a magnetic field, not on induction. Gauss' law for magnetism states that the net magnetic flux through any closed surface is zero, which implies that magnetic monopoles do not exist. Ampere's law relates a magnetic field to the current that produces it, and Newton's laws describe motion, not magnetism. An electromagnet is made by passing current through a coil wound on a soft iron core. It can be made very strong, but its magnetism disappears when the current is switched off, and this method is the most effective way to produce a strong temporary magnet. Magnetic Resonance Imaging (MRI) forms images of internal organs using magnetic fields and radio signals inside the body. It does not use X-rays or lasers."
+  },
+  {
+   "heading": "Conductors, Insulators and Superconductors",
+   "body": "Resistivity is a characteristic property of the material of a substance, and it also depends on temperature. Conductors such as metals have very low resistivity, and copper has very low resistivity among common conductors. Iron has higher resistivity than copper, nichrome has higher resistivity than iron, and glass, an insulator, has resistivity far higher than nichrome. Insulators have very high resistivity, and semiconductors have resistivity between those of conductors and insulators. Diamond is an insulator because it has no free electrons to carry current. Mercury, iron and chromium are metals and conduct electricity. An alloy used as a heating element has higher resistivity than its constituent metals. Nichrome is used in the heating coils of electric irons because it has high resistivity and a high melting point. Superconductors are materials whose resistance falls to zero below a critical temperature. The table below lists the common materials in order of resistivity."
+  },
+  {
+   "heading": "Electrical Safety Devices",
+   "body": "A fuse is a safety device connected in series with the device or circuit it protects. It works on the Joule heating effect of current, by which heat produced in a conductor is proportional to the square of the current, the resistance and the time. The fuse wire has a low melting point, so when the current becomes unduly high it heats up, melts and breaks the circuit. Fuses protect household wiring from overloading. A miniature circuit breaker (MCB) is an automatic switch that opens the circuit when the current exceeds a safe value, and it can be reset, whereas a fuse must be replaced after it melts. Metal bodies of appliances are earthed. A three-pin plug has an earth connection, which carries leakage current safely to the earth and so reduces the chance of electric shock. An electrical bulb has only two electrical connections. Earthing protects the user from shock when the metal body becomes live."
+  },
+  {
+   "heading": "Static Electricity and Piezoelectricity",
+   "body": "Static electricity is charge at rest, and bodies acquire it mainly by friction. Plastic, rubber, ebonite and wool acquire charge easily by friction. A copper rod is not charged easily by friction because copper is a good conductor and the charge leaks away unless the rod is insulated. Two bodies rubbed with the same material, such as woollen cloth, acquire like charges, and like charges repel. Two inflated balloons rubbed with woollen cloth therefore repel each other. An electroscope detects the presence and sign of an electric charge and works on the principle that like charges repel. An electron microscope, by contrast, is used to magnify very small objects. Lightning conductors work on the principle of static electricity: their pointed rods discharge the charge from clouds safely to the earth. Piezoelectric crystals generate electricity when they are subjected to mechanical stress or impact. Semiconductor diodes, microprocessors and superconductors do not do this."
+  }
+ ],
+ "section_points": [
+  {
+   "heading": "Current, Ohm's Law and Resistance",
+   "points": [
+    {
+     "lead": "Electric current",
+     "text": "Rate of flow of electric charge, measured in amperes."
+    },
+    {
+     "lead": "Potential difference",
+     "text": "Measured in volts."
+    },
+    {
+     "lead": "Ohm's law",
+     "text": "Potential difference across a conductor is directly proportional to the current through it, provided temperature stays constant."
+    },
+    {
+     "lead": "Formula",
+     "text": "V = IR, where R is resistance in ohms."
+    },
+    {
+     "lead": "Current and resistance",
+     "text": "For a fixed potential difference, current is inversely proportional to resistance."
+    },
+    {
+     "lead": "Short circuit",
+     "text": "A sudden fall in resistance causes a sharp rise in current."
+    },
+    {
+     "lead": "Wire resistance",
+     "text": "Directly proportional to length and inversely proportional to area of cross-section."
+    },
+    {
+     "lead": "Halving the length",
+     "text": "Halves the resistance, so current doubles at a fixed voltage."
+    },
+    {
+     "lead": "Worked example",
+     "text": "A device drawing 2 A from a 40 V supply has a resistance of 20 ohms."
+    },
+    {
+     "lead": "Same device at 140 V",
+     "text": "It carries 7 A."
+    },
+    {
+     "lead": "Voltmeter",
+     "text": "Measures potential difference and is connected in parallel."
+    },
+    {
+     "lead": "Ammeter",
+     "text": "Measures current and is connected in series."
+    },
+    {
+     "lead": "Source",
+     "text": "These basics are taught in NCERT Class 6/7/8/9/10, Science."
+    }
+   ]
+  },
+  {
+   "heading": "Circuits, Power and Energy",
+   "points": [
+    {
+     "lead": "Series current",
+     "text": "The same current flows through every component."
+    },
+    {
+     "lead": "Series resistance",
+     "text": "Total resistance is the sum of the individual resistances."
+    },
+    {
+     "lead": "Parallel potential",
+     "text": "Each branch has the same potential difference."
+    },
+    {
+     "lead": "Parallel resistance",
+     "text": "Reciprocal of equivalent resistance is the sum of the reciprocals of the branch resistances."
+    },
+    {
+     "lead": "Cutting a wire",
+     "text": "A wire of resistance R cut into four equal parts gives each part a resistance of R/4."
+    },
+    {
+     "lead": "Four parts in parallel",
+     "text": "Equivalent resistance is R/16."
+    },
+    {
+     "lead": "Ratio",
+     "text": "Parallel resistance to original resistance is 1/16."
+    },
+    {
+     "lead": "Electrical power",
+     "text": "P = VI, measured in watts."
+    },
+    {
+     "lead": "Joule",
+     "text": "The SI unit of energy."
+    },
+    {
+     "lead": "Horsepower",
+     "text": "A unit of power."
+    },
+    {
+     "lead": "Commercial unit",
+     "text": "Kilowatt hour (kWh) shown on an electric meter equals 3.6 x 10^6 joules."
+    },
+    {
+     "lead": "Energy in kWh",
+     "text": "Power in kilowatts multiplied by time in hours."
+    },
+    {
+     "lead": "Bulb example",
+     "text": "A 40 W bulb used for 10 hours consumes 0.4 kWh."
+    },
+    {
+     "lead": "Heat rule",
+     "text": "A fuse wire and a heating element both obey the rule that heat is produced in proportion to I squared R t."
+    }
+   ]
+  },
+  {
+   "heading": "AC, DC and Household Supply",
+   "points": [
+    {
+     "lead": "Direct current",
+     "text": "Flows in one fixed direction, as from a cell or battery."
+    },
+    {
+     "lead": "Alternating current",
+     "text": "Periodically reverses its direction."
+    },
+    {
+     "lead": "India's household supply",
+     "text": "230 V at 50 Hz."
+    },
+    {
+     "lead": "Frequency meaning",
+     "text": "50 cycles per second, so the current reverses direction 100 times every second."
+    },
+    {
+     "lead": "Use in mains supply",
+     "text": "AC is used because its voltage can be stepped up or down by a transformer."
+    },
+    {
+     "lead": "Transformer",
+     "text": "Works only with AC."
+    },
+    {
+     "lead": "Generators",
+     "text": "Produce alternating current by electromagnetic induction in power stations."
+    },
+    {
+     "lead": "Household wiring",
+     "text": "Has a live wire, a neutral wire and an earth wire."
+    },
+    {
+     "lead": "Power supply to appliances",
+     "text": "Appliances draw power from the live and neutral wires."
+    },
+    {
+     "lead": "Earth wire",
+     "text": "Kept for safety."
+    },
+    {
+     "lead": "Colour codes",
+     "text": "Given in the table on wire colours."
+    }
+   ]
+  },
+  {
+   "heading": "Electromagnetism, Induction and Magnetism",
+   "points": [
+    {
+     "lead": "Faraday's first law",
+     "text": "An emf is induced in a circuit when the magnetic flux linked with it changes."
+    },
+    {
+     "lead": "Faraday's second law",
+     "text": "Induced emf is proportional to the rate of change of flux."
+    },
+    {
+     "lead": "Lenz's law",
+     "text": "Gives the direction of the induced current, which opposes the change that produces it."
+    },
+    {
+     "lead": "Bar magnet experiment",
+     "text": "Moving a bar magnet into a loop with north pole, then south pole, facing the loop induces currents in opposite directions."
+    },
+    {
+     "lead": "Generator",
+     "text": "Converts mechanical energy into electrical energy using induction."
+    },
+    {
+     "lead": "Transformer",
+     "text": "Works on mutual induction."
+    },
+    {
+     "lead": "Galvanometer",
+     "text": "Works on the torque experienced by a current-carrying coil in a magnetic field, not on induction."
+    },
+    {
+     "lead": "Gauss' law for magnetism",
+     "text": "Net magnetic flux through any closed surface is zero."
+    },
+    {
+     "lead": "Monopoles",
+     "text": "This implies that magnetic monopoles do not exist."
+    },
+    {
+     "lead": "Ampere's law",
+     "text": "Relates a magnetic field to the current that produces it."
+    },
+    {
+     "lead": "Newton's laws",
+     "text": "Describe motion, not magnetism."
+    },
+    {
+     "lead": "Electromagnet",
+     "text": "Made by passing current through a coil wound on a soft iron core."
+    },
+    {
+     "lead": "Electromagnet strength",
+     "text": "Can be made very strong, but its magnetism disappears when the current is switched off; this is the most effective way to produce a strong temporary magnet."
+    },
+    {
+     "lead": "MRI",
+     "text": "Forms images of internal organs using magnetic fields and radio signals inside the body, without X-rays or lasers."
+    }
+   ]
+  },
+  {
+   "heading": "Conductors, Insulators and Superconductors",
+   "points": [
+    {
+     "lead": "Resistivity",
+     "text": "A characteristic property of the material of a substance, and it also depends on temperature."
+    },
+    {
+     "lead": "Metal conductors",
+     "text": "Such as metals have very low resistivity."
+    },
+    {
+     "lead": "Copper",
+     "text": "Has very low resistivity among common conductors."
+    },
+    {
+     "lead": "Iron and nichrome",
+     "text": "Iron has higher resistivity than copper, and nichrome has higher resistivity than iron."
+    },
+    {
+     "lead": "Glass",
+     "text": "An insulator with resistivity far higher than nichrome."
+    },
+    {
+     "lead": "Insulators",
+     "text": "Have very high resistivity."
+    },
+    {
+     "lead": "Semiconductors",
+     "text": "Have resistivity between those of conductors and insulators."
+    },
+    {
+     "lead": "Diamond",
+     "text": "An insulator because it has no free electrons to carry current."
+    },
+    {
+     "lead": "Metals that conduct",
+     "text": "Mercury, iron and chromium are metals and conduct electricity."
+    },
+    {
+     "lead": "Heating alloys",
+     "text": "An alloy used as a heating element has higher resistivity than its constituent metals."
+    },
+    {
+     "lead": "Nichrome use",
+     "text": "Used in heating coils of electric irons because of its high resistivity and high melting point."
+    },
+    {
+     "lead": "Superconductors",
+     "text": "Materials whose resistance falls to zero below a critical temperature."
+    },
+    {
+     "lead": "Table",
+     "text": "Lists the common materials in order of resistivity."
+    }
+   ]
+  },
+  {
+   "heading": "Electrical Safety Devices",
+   "points": [
+    {
+     "lead": "Fuse",
+     "text": "A safety device connected in series with the device or circuit it protects."
+    },
+    {
+     "lead": "Working principle",
+     "text": "Based on the Joule heating effect, where heat is proportional to the square of the current, the resistance and the time."
+    },
+    {
+     "lead": "Fuse wire",
+     "text": "Has a low melting point, so it melts and breaks the circuit when current becomes unduly high."
+    },
+    {
+     "lead": "Fuse use",
+     "text": "Protects household wiring from overloading."
+    },
+    {
+     "lead": "MCB",
+     "text": "A miniature circuit breaker, an automatic switch that opens the circuit when current exceeds a safe value."
+    },
+    {
+     "lead": "MCB versus fuse",
+     "text": "An MCB can be reset, whereas a fuse must be replaced after it melts."
+    },
+    {
+     "lead": "Earthing",
+     "text": "Metal bodies of appliances are earthed."
+    },
+    {
+     "lead": "Three-pin plug",
+     "text": "Has an earth connection that carries leakage current safely to the earth."
+    },
+    {
+     "lead": "Shock risk",
+     "text": "This reduces the chance of electric shock."
+    },
+    {
+     "lead": "Electrical bulb",
+     "text": "Has only two electrical connections."
+    },
+    {
+     "lead": "Earthing protection",
+     "text": "Protects the user from shock when the metal body becomes live."
+    }
+   ]
+  },
+  {
+   "heading": "Static Electricity and Piezoelectricity",
+   "points": [
+    {
+     "lead": "Static electricity",
+     "text": "Charge at rest, acquired mainly by friction."
+    },
+    {
+     "lead": "Easy charging",
+     "text": "Plastic, rubber, ebonite and wool acquire charge easily by friction."
+    },
+    {
+     "lead": "Copper rod",
+     "text": "Not charged easily by friction because copper is a good conductor and the charge leaks away unless the rod is insulated."
+    },
+    {
+     "lead": "Like charges",
+     "text": "Two bodies rubbed with the same material, such as woollen cloth, acquire like charges."
+    },
+    {
+     "lead": "Repulsion",
+     "text": "Like charges repel."
+    },
+    {
+     "lead": "Balloons",
+     "text": "Two inflated balloons rubbed with woollen cloth repel each other."
+    },
+    {
+     "lead": "Electroscope",
+     "text": "Detects the presence and sign of an electric charge, working on the principle that like charges repel."
+    },
+    {
+     "lead": "Electron microscope",
+     "text": "Used to magnify very small objects."
+    },
+    {
+     "lead": "Lightning conductors",
+     "text": "Work on the principle of static electricity; their pointed rods discharge the charge from clouds safely to the earth."
+    },
+    {
+     "lead": "Piezoelectric crystals",
+     "text": "Generate electricity when subjected to mechanical stress or impact."
+    },
+    {
+     "lead": "Exclusions",
+     "text": "Semiconductor diodes, microprocessors and superconductors do not do this."
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Resistivity of common materials",
+   "columns": [
+    "Material",
+    "Category",
+    "Resistivity compared with others",
+    "Typical use"
+   ],
+   "rows": [
+    [
+     "Copper",
+     "Conductor",
+     "Very low, lowest among those listed",
+     "Electrical wiring"
+    ],
+    [
+     "Iron",
+     "Conductor",
+     "Higher than copper",
+     "Metal conductor and magnetic material"
+    ],
+    [
+     "Nichrome",
+     "Alloy",
+     "Higher than iron",
+     "Heating coils of electric irons"
+    ],
+    [
+     "Glass",
+     "Insulator",
+     "Far higher than nichrome",
+     "Insulation"
+    ]
+   ]
+  },
+  {
+   "title": "Household wire insulation colours",
+   "columns": [
+    "Wire",
+    "Insulation colour",
+    "Role"
+   ],
+   "rows": [
+    [
+     "Live wire",
+     "Red",
+     "Carries supply from the source to the appliance"
+    ],
+    [
+     "Neutral wire",
+     "Black",
+     "Completes the circuit back to the source"
+    ],
+    [
+     "Earth wire",
+     "Green",
+     "Carries leakage current to earth for safety"
+    ]
+   ]
+  }
+ ],
+ "key_facts": [
+  {
+   "term": "Ohm's law",
+   "fact": "Potential difference equals current times resistance, V = IR, at constant temperature."
+  },
+  {
+   "term": "Joule heating",
+   "fact": "Heat produced in a conductor is proportional to I squared, R and time t."
+  },
+  {
+   "term": "Kilowatt hour",
+   "fact": "The commercial unit of electrical energy, equal to 3.6 x 10^6 joules."
+  },
+  {
+   "term": "India's supply",
+   "fact": "230 V at 50 Hz alternating current."
+  },
+  {
+   "term": "Faraday's and Lenz's laws",
+   "fact": "Induced emf depends on rate of change of flux; induced current opposes the change."
+  },
+  {
+   "term": "Gauss' law for magnetism",
+   "fact": "Net magnetic flux through a closed surface is zero, so no magnetic monopoles exist."
+  },
+  {
+   "term": "Curie temperature",
+   "fact": "Temperature above which a ferromagnetic material becomes paramagnetic."
+  },
+  {
+   "term": "MCB",
+   "fact": "Miniature Circuit Breaker, an automatic, resettable switch that cuts off overcurrent."
+  }
+ ],
+ "how_asked": "Questions in this topic often ask for a numerical application of Ohm's law or the kilowatt hour, such as finding resistance from voltage and current or energy from power and time. Statement-based items test the ordering of resistivity among copper, iron, nichrome and glass, the principle of fuses and earthing, and the statement of Gauss' law for magnetism. Other items test whether a device works on electromagnetic induction, as with generators and transformers, or on another principle, as with galvanometers. Static electricity items ask about like charges repelling and about lightning conductors. Options that name the wrong law or the wrong principle, such as Newton's laws for magnetism or induction for galvanometers, are common distractors.",
+ "confusions": [
+  "Galvanometer and generator: a galvanometer works on the torque on a current-carrying coil in a magnetic field, while a generator and a transformer work on electromagnetic induction.",
+  "Resistivity and resistance: resistivity is a property of the material alone, while resistance also depends on the length and cross-section of the conductor.",
+  "Fuse and MCB: a fuse melts once and must be replaced, while an MCB trips automatically and can be reset.",
+  "Live, neutral and earth wires: the red wire is live, the black wire is neutral and the green wire is earth, and only the earth wire is used for earthing."
+ ],
+ "mains_angle": [],
+ "karnataka_angle": "",
+ "quick_revision": [
+  "Ohm's law: V = IR at constant temperature; kWh = 3.6 x 10^6 J; 40 W for 10 h gives 0.4 kWh.",
+  "Resistivity order: copper less than iron less than nichrome less than glass; alloys used as heaters have high resistivity.",
+  "Fuse works on Joule heating, is connected in series, and melts on overcurrent; MCB is its resettable switch.",
+  "Faraday and Lenz: induced emf depends on rate of change of flux; generators and transformers use induction, galvanometers do not.",
+  "Static charge: like charges repel; lightning conductors discharge charge through pointed rods; piezoelectric crystals generate electricity under stress."
+ ],
+ "references": [
+  "NCERT Class 6/7/8/9/10, Science",
+  "NCERT Class 11/12, Physics"
+ ],
+ "pyq": {
+  "count": 119,
+  "years": [
+   2002,
+   2026
+  ],
+  "by_exam": {
+   "Karnataka Police SI": 44,
+   "KEA": 25,
+   "UPSC CAPF": 20,
+   "Karnataka Police Constable": 18,
+   "UPSC EPFO": 8,
+   "KPSC KAS": 4
+  }
+ }
+}

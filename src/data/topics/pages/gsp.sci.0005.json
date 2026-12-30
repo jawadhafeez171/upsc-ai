@@ -1,0 +1,502 @@
+{
+ "id": "gsp.sci.0005",
+ "label": "Heat & Thermodynamics",
+ "path": [
+  "Science & Technology",
+  "Physics"
+ ],
+ "subject": "sci",
+ "summary": "Heat and thermodynamics covers how temperature is measured, how heat travels by conduction, convection and radiation, how heat changes the state and size of matter, and the laws that govern energy transfer.",
+ "revision": [
+  "Water is densest at 4 °C, so the surface of a frozen lake freezes while the water below stays liquid.",
+  "Boiling point depends on external pressure; it is lower at high altitude and raised by dissolved non-volatile solutes.",
+  "Conduction and convection need a medium; radiation does not, and black surfaces absorb more heat than white.",
+  "Latent heat changes state at constant temperature; vaporisation absorbs it and condensation releases it.",
+  "A refrigerator follows the second law: external work moves heat from its cold interior to the warmer outside."
+ ],
+ "status": "draft",
+ "at_a_glance": "Heat and thermodynamics covers how temperature is measured, how heat travels by conduction, convection and radiation, how heat changes the state and size of matter, and the laws that govern energy transfer. Exam questions test everyday observations such as a frozen lake, boiling at altitude and refrigerators, so cause-and-effect reasoning matters more than memorised numbers.",
+ "sections": [
+  {
+   "heading": "Temperature scales",
+   "body": "The Celsius scale fixes the ice point of water at 0 °C and its boiling point at 100 °C under standard atmospheric pressure. The Fahrenheit scale marks the same two points at 32 °F and 212 °F. The Kelvin scale, the SI unit of temperature, starts at absolute zero, which is the lowest possible temperature and equals −273.15 °C or 0 K. A kelvin has the same size as a degree Celsius, so a Celsius reading converts to kelvin by adding 273.15. The two common scales meet at −40, because −40 °C equals −40 °F. Conversion between Celsius and Fahrenheit uses F = (9/5) × C + 32. Thermometers work by the expansion of a liquid such as mercury or alcohol in a narrow tube. A clinical mercury thermometer has a narrow range of about 35 °C to 42 °C, which suits the measurement of human body temperature."
+  },
+  {
+   "heading": "Modes of heat transfer",
+   "body": "Conduction carries heat through a substance from particle to particle, without any bulk movement of the material, and is strongest in metals. Poor conductors such as air, wool, cotton, glass and ice slow this flow and are used as insulators. Convection transfers heat by the bulk movement of a heated fluid. When water is heated in a flask, the hot water becomes less dense and rises, while cold water sinks and moves towards the source of heat. Convection requires a material medium, as does conduction. Radiation transfers heat by electromagnetic waves and needs no medium at all, which is how the Sun's heat reaches the Earth through vacuum. Black surfaces absorb more radiant heat than white surfaces, while white surfaces reflect most of the heat falling on them. This is why a white painted road stays cooler in sunlight and why water in a black tin heats faster than water in a white tin. Heat always flows from a body at higher temperature to one at lower temperature."
+  },
+  {
+   "heading": "Specific heat and latent heat",
+   "body": "Specific heat is the heat needed to raise the temperature of unit mass of a substance by one degree, and it changes the temperature of the substance. Latent heat is the heat absorbed or released during a change of state, and during that change the temperature stays constant because the supplied heat is used to change the state rather than the temperature. Melting converts a solid into a liquid, and ice melts at a constant 273 K at standard atmospheric pressure. Vaporisation absorbs latent heat from the surroundings, while condensation of vapour releases it, which is why steam can scald more than water at the same temperature. Evaporation and boiling are cooling processes because they take heat from the surroundings. Petrol evaporates quickly from the palm and absorbs heat from it, producing a cooling effect. At the triple point of a substance, its solid, liquid and vapour phases coexist in equilibrium."
+  },
+  {
+   "heading": "Anomalous expansion of water",
+   "body": "Most liquids contract when cooled, but water is an exception between 0 °C and 4 °C. Water contracts as it cools from higher temperatures down to 4 °C, where its density is maximum. On further cooling from 4 °C to 0 °C, water expands, so ice at 0 °C is less dense than water at 4 °C and floats. In a lake during severe winter, the cold surface water freezes while the denser water near 4 °C sinks and stays at the bottom, so the water below remains liquid. The frozen surface is at the freezing point of water, not at the air temperature, and heat is still lost slowly from the water through the ice. Ice is a poor conductor of heat, so the frozen layer acts as an insulator that slows further freezing of the water below. This explains why aquatic life survives the winter under a frozen lake."
+  },
+  {
+   "heading": "Boiling point, pressure and thermal expansion",
+   "body": "Water boils at 100 °C only at standard atmospheric pressure, so its boiling point is not fixed. Boiling point rises when external pressure increases and falls when external pressure decreases. Atmospheric pressure drops with altitude, so water boils at a lower temperature on hills than at sea level. Sunlight intensity and the ozone layer do not determine the boiling point of water. Dissolving a non-volatile solute in water raises its boiling point. Solids, liquids and gases all expand on heating. A metal sheet with a circular hole expands in all directions when heated, so the hole also becomes larger. Glass is a poor conductor, so when hot liquid is poured into a tumbler the inner surface expands while the outer surface stays cool, and the resulting stress can crack it. A clinical thermometer has a kink near its bulb that stops the mercury from falling back on its own, so the reading stays after removal. The kink does not enlarge the reading."
+  },
+  {
+   "heading": "Laws of thermodynamics",
+   "body": "The zeroth law says that bodies in thermal equilibrium with a third body are in equilibrium with each other, and it is the basis for defining temperature. The first law is the law of conservation of energy applied to heat and work: energy is neither created nor destroyed, only converted from one form to another. The second law concerns entropy and the direction of natural processes; heat cannot flow spontaneously from a colder body to a hotter body without external work. A refrigerator works on this principle. It absorbs heat from the items inside and releases that heat outside through the condenser coils at the back, which is why the back grill feels warm. This transfer needs external work supplied by the compressor, so a running refrigerator with its door open in a closed room releases more heat into the room than it removes, and the room gradually warms up. The third law states that absolute zero cannot be reached in a finite number of steps, and the entropy of a perfect crystal approaches a minimum value at 0 K."
+  }
+ ],
+ "section_points": [
+  {
+   "heading": "Temperature scales",
+   "points": [
+    {
+     "lead": "Celsius fixed points",
+     "text": "Ice point of water is 0 °C and boiling point is 100 °C under standard atmospheric pressure."
+    },
+    {
+     "lead": "Fahrenheit fixed points",
+     "text": "The same two points are marked at 32 °F and 212 °F."
+    },
+    {
+     "lead": "Kelvin scale",
+     "text": "The SI unit of temperature, starting at absolute zero."
+    },
+    {
+     "lead": "Absolute zero",
+     "text": "The lowest possible temperature, equal to −273.15 °C or 0 K."
+    },
+    {
+     "lead": "Size of kelvin",
+     "text": "A kelvin has the same size as a degree Celsius."
+    },
+    {
+     "lead": "Celsius to kelvin",
+     "text": "Add 273.15 to a Celsius reading."
+    },
+    {
+     "lead": "Meeting point",
+     "text": "The two common scales meet at −40, where −40 °C equals −40 °F."
+    },
+    {
+     "lead": "Conversion formula",
+     "text": "F = (9/5) × C + 32 converts Celsius to Fahrenheit."
+    },
+    {
+     "lead": "Working principle",
+     "text": "Thermometers work by expansion of a liquid such as mercury or alcohol in a narrow tube."
+    },
+    {
+     "lead": "Clinical thermometer range",
+     "text": "A clinical mercury thermometer covers about 35 °C to 42 °C."
+    },
+    {
+     "lead": "Clinical use",
+     "text": "This narrow range suits measuring human body temperature."
+    }
+   ]
+  },
+  {
+   "heading": "Modes of heat transfer",
+   "points": [
+    {
+     "lead": "Conduction",
+     "text": "Heat moves through a substance particle to particle, without bulk movement of the material."
+    },
+    {
+     "lead": "Conduction strength",
+     "text": "Conduction is strongest in metals."
+    },
+    {
+     "lead": "Poor conductors",
+     "text": "Air, wool, cotton, glass and ice slow heat flow and are used as insulators."
+    },
+    {
+     "lead": "Convection",
+     "text": "Heat is transferred by bulk movement of a heated fluid."
+    },
+    {
+     "lead": "Convection in a flask",
+     "text": "Heated water becomes less dense and rises, while cold water sinks towards the heat source."
+    },
+    {
+     "lead": "Medium requirement",
+     "text": "Convection requires a material medium, as does conduction."
+    },
+    {
+     "lead": "Radiation",
+     "text": "Heat is transferred by electromagnetic waves and needs no medium at all."
+    },
+    {
+     "lead": "Sun's heat",
+     "text": "This is how the Sun's heat reaches the Earth through vacuum."
+    },
+    {
+     "lead": "Surface colour",
+     "text": "Black surfaces absorb more radiant heat than white surfaces."
+    },
+    {
+     "lead": "White surfaces",
+     "text": "White surfaces reflect most of the heat falling on them."
+    },
+    {
+     "lead": "Examples of colour",
+     "text": "A white painted road stays cooler in sunlight, and water in a black tin heats faster than in a white tin."
+    },
+    {
+     "lead": "Direction of heat flow",
+     "text": "Heat always flows from a body at higher temperature to one at lower temperature."
+    }
+   ]
+  },
+  {
+   "heading": "Specific heat and latent heat",
+   "points": [
+    {
+     "lead": "Specific heat",
+     "text": "Heat needed to raise the temperature of unit mass of a substance by one degree."
+    },
+    {
+     "lead": "Effect of specific heat",
+     "text": "It changes the temperature of the substance."
+    },
+    {
+     "lead": "Latent heat",
+     "text": "Heat absorbed or released during a change of state."
+    },
+    {
+     "lead": "Constant temperature",
+     "text": "During a change of state, temperature stays constant because the heat changes the state, not the temperature."
+    },
+    {
+     "lead": "Melting",
+     "text": "Melting converts a solid into a liquid."
+    },
+    {
+     "lead": "Melting point of ice",
+     "text": "Ice melts at a constant 273 K at standard atmospheric pressure."
+    },
+    {
+     "lead": "Vaporisation and condensation",
+     "text": "Vaporisation absorbs latent heat from surroundings, while condensation of vapour releases it."
+    },
+    {
+     "lead": "Steam burns",
+     "text": "Steam can scald more than water at the same temperature for this reason."
+    },
+    {
+     "lead": "Cooling processes",
+     "text": "Evaporation and boiling are cooling processes because they take heat from the surroundings."
+    },
+    {
+     "lead": "Petrol on palm",
+     "text": "Petrol evaporates quickly from the palm, absorbing heat and producing a cooling effect."
+    },
+    {
+     "lead": "Triple point",
+     "text": "Solid, liquid and vapour phases of a substance coexist in equilibrium at its triple point."
+    }
+   ]
+  },
+  {
+   "heading": "Anomalous expansion of water",
+   "points": [
+    {
+     "lead": "Usual behaviour",
+     "text": "Most liquids contract when cooled."
+    },
+    {
+     "lead": "Exception",
+     "text": "Water is an exception between 0 °C and 4 °C."
+    },
+    {
+     "lead": "Cooling to 4 °C",
+     "text": "Water contracts as it cools from higher temperatures down to 4 °C."
+    },
+    {
+     "lead": "Maximum density",
+     "text": "Water's density is maximum at 4 °C."
+    },
+    {
+     "lead": "Expansion below 4 °C",
+     "text": "On cooling from 4 °C to 0 °C, water expands."
+    },
+    {
+     "lead": "Ice floats",
+     "text": "Ice at 0 °C is less dense than water at 4 °C and floats."
+    },
+    {
+     "lead": "Frozen lake",
+     "text": "In severe winter, cold surface water freezes while denser water near 4 °C sinks to the bottom."
+    },
+    {
+     "lead": "Liquid below",
+     "text": "The water below remains liquid."
+    },
+    {
+     "lead": "Surface temperature",
+     "text": "The frozen surface is at the freezing point of water, not at air temperature."
+    },
+    {
+     "lead": "Heat loss",
+     "text": "Heat is still lost slowly from the water through the ice."
+    },
+    {
+     "lead": "Ice as insulator",
+     "text": "Ice is a poor conductor, so the frozen layer slows further freezing of the water below."
+    },
+    {
+     "lead": "Aquatic life",
+     "text": "This explains why aquatic life survives winter under a frozen lake."
+    }
+   ]
+  },
+  {
+   "heading": "Boiling point, pressure and thermal expansion",
+   "points": [
+    {
+     "lead": "Boiling point condition",
+     "text": "Water boils at 100 °C only at standard atmospheric pressure, so its boiling point is not fixed."
+    },
+    {
+     "lead": "Effect of pressure",
+     "text": "Boiling point rises when external pressure increases and falls when it decreases."
+    },
+    {
+     "lead": "Altitude",
+     "text": "Atmospheric pressure drops with altitude, so water boils at a lower temperature on hills than at sea level."
+    },
+    {
+     "lead": "Factors not involved",
+     "text": "Sunlight intensity and the ozone layer do not determine the boiling point of water."
+    },
+    {
+     "lead": "Dissolved solute",
+     "text": "Dissolving a non-volatile solute in water raises its boiling point."
+    },
+    {
+     "lead": "Expansion on heating",
+     "text": "Solids, liquids and gases all expand on heating."
+    },
+    {
+     "lead": "Metal sheet with hole",
+     "text": "A heated metal sheet expands in all directions, so the circular hole also becomes larger."
+    },
+    {
+     "lead": "Glass tumbler",
+     "text": "Glass is a poor conductor, so the inner surface expands while the outer surface stays cool."
+    },
+    {
+     "lead": "Cracking",
+     "text": "The resulting stress can crack the glass."
+    },
+    {
+     "lead": "Kink in thermometer",
+     "text": "A clinical thermometer has a kink near its bulb."
+    },
+    {
+     "lead": "Purpose of kink",
+     "text": "The kink stops mercury falling back on its own, so the reading stays after removal."
+    },
+    {
+     "lead": "Kink effect on reading",
+     "text": "The kink does not enlarge the reading."
+    }
+   ]
+  },
+  {
+   "heading": "Laws of thermodynamics",
+   "points": [
+    {
+     "lead": "Zeroth law",
+     "text": "Bodies in thermal equilibrium with a third body are in equilibrium with each other."
+    },
+    {
+     "lead": "Basis of temperature",
+     "text": "The zeroth law is the basis for defining temperature."
+    },
+    {
+     "lead": "First law",
+     "text": "It is conservation of energy applied to heat and work."
+    },
+    {
+     "lead": "Energy conversion",
+     "text": "Energy is neither created nor destroyed, only converted from one form to another."
+    },
+    {
+     "lead": "Second law",
+     "text": "It concerns entropy and the direction of natural processes."
+    },
+    {
+     "lead": "Heat flow direction",
+     "text": "Heat cannot flow spontaneously from a colder body to a hotter body without external work."
+    },
+    {
+     "lead": "Refrigerator",
+     "text": "A refrigerator works on this principle."
+    },
+    {
+     "lead": "Refrigerator operation",
+     "text": "It absorbs heat from items inside and releases it outside through condenser coils at the back."
+    },
+    {
+     "lead": "Warm grill",
+     "text": "This is why the back grill feels warm."
+    },
+    {
+     "lead": "External work",
+     "text": "The transfer needs external work supplied by the compressor."
+    },
+    {
+     "lead": "Open door in closed room",
+     "text": "A running refrigerator with its door open in a closed room releases more heat than it removes."
+    },
+    {
+     "lead": "Room warming",
+     "text": "The room gradually warms up."
+    },
+    {
+     "lead": "Third law",
+     "text": "Absolute zero cannot be reached in a finite number of steps."
+    },
+    {
+     "lead": "Entropy at 0 K",
+     "text": "The entropy of a perfect crystal approaches a minimum value at 0 K."
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Temperature scale reference points",
+   "columns": [
+    "Reference point",
+    "Celsius",
+    "Fahrenheit",
+    "Kelvin"
+   ],
+   "rows": [
+    [
+     "Ice point of water",
+     "0 °C",
+     "32 °F",
+     "273.15 K"
+    ],
+    [
+     "Boiling point of water at standard pressure",
+     "100 °C",
+     "212 °F",
+     "373.15 K"
+    ],
+    [
+     "Point where Celsius and Fahrenheit readings are equal",
+     "−40 °C",
+     "−40 °F",
+     "233.15 K"
+    ],
+    [
+     "Absolute zero",
+     "−273.15 °C",
+     "−459.67 °F",
+     "0 K"
+    ]
+   ]
+  },
+  {
+   "title": "Modes of heat transfer",
+   "columns": [
+    "Mode",
+    "Needs material medium",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Conduction",
+     "Yes",
+     "Heat travelling along a metal spoon handle"
+    ],
+    [
+     "Convection",
+     "Yes, a fluid",
+     "Hot water rising and cold water sinking in a heated flask"
+    ],
+    [
+     "Radiation",
+     "No",
+     "Heat from the Sun reaching the Earth through vacuum"
+    ]
+   ]
+  }
+ ],
+ "key_facts": [
+  {
+   "term": "Maximum density of water",
+   "fact": "Water has its maximum density at 4 °C, so it sinks as it cools to 4 °C and expands between 4 °C and 0 °C."
+  },
+  {
+   "term": "Boiling point and pressure",
+   "fact": "Boiling point rises with external pressure and falls with lower pressure, so it is 100 °C only at standard pressure."
+  },
+  {
+   "term": "Non-volatile solute",
+   "fact": "Dissolving a non-volatile solute in water raises its boiling point above that of pure water."
+  },
+  {
+   "term": "Absolute zero",
+   "fact": "Absolute zero, −273.15 °C or 0 K, is the lowest possible temperature; the third law says it cannot be reached in a finite number of steps."
+  },
+  {
+   "term": "Latent heat",
+   "fact": "Heat absorbed or released during a change of state at constant temperature; vaporisation absorbs it and condensation releases it."
+  },
+  {
+   "term": "Refrigerator principle",
+   "fact": "A refrigerator moves heat from a colder interior to the hotter outside, which needs external work, as the second law requires."
+  },
+  {
+   "term": "Radiation and colour",
+   "fact": "Black surfaces absorb more radiant heat than white surfaces, which reflect most of the heat falling on them."
+  },
+  {
+   "term": "Poor conductors",
+   "fact": "Air, wool, cotton, glass and ice conduct heat poorly, so trapped air and these materials act as insulators."
+  },
+  {
+   "term": "Peltier effect",
+   "fact": "In a thermoelectric refrigerator, an electric current through a junction of two materials produces a temperature difference."
+  }
+ ],
+ "how_asked": "Questions test whether a candidate can apply the anomalous expansion of water to a frozen lake, the link between altitude, pressure and boiling point, and the working of a refrigerator under the second law. Statement-based items ask which of several claims are correct, so each claim about boiling point must be judged by its dependence on pressure. Claims that water always boils at 100 °C, or that its boiling point falls as external pressure rises, are false. Questions focus on principles and cause-and-effect reasoning rather than numerical conversion, although the −40 point of equal readings is a common trap.",
+ "confusions": [
+  "Density of water at 0 °C and 4 °C: ice at 0 °C is less dense than water at 4 °C, which is why ice floats and the surface of a lake freezes first.",
+  "Specific heat and latent heat: specific heat changes the temperature of a substance, while latent heat changes its state at constant temperature.",
+  "Peltier, Seebeck and Joule effects: Peltier uses current to produce a temperature difference, Seebeck uses a temperature difference to produce voltage, and Joule concerns heat from current.",
+  "Thickness and insulation: a blanket keeps a person warm because of the air trapped within it, not because of its thickness alone.",
+  "Kink in a clinical thermometer: the kink holds the mercury column so the reading stays, but it does not enlarge the reading or prevent evaporation."
+ ],
+ "mains_angle": [],
+ "karnataka_angle": "",
+ "quick_revision": [
+  "Water is densest at 4 °C, so the surface of a frozen lake freezes while the water below stays liquid.",
+  "Boiling point depends on external pressure; it is lower at high altitude and raised by dissolved non-volatile solutes.",
+  "Conduction and convection need a medium; radiation does not, and black surfaces absorb more heat than white.",
+  "Latent heat changes state at constant temperature; vaporisation absorbs it and condensation releases it.",
+  "A refrigerator follows the second law: external work moves heat from its cold interior to the warmer outside."
+ ],
+ "references": [
+  "NCERT Class 11/12, Physics",
+  "NCERT Class 6/7/8/9/10, Science"
+ ],
+ "pyq": {
+  "count": 76,
+  "years": [
+   2011,
+   2026
+  ],
+  "by_exam": {
+   "KEA": 33,
+   "UPSC CAPF": 16,
+   "Karnataka Police SI": 11,
+   "Karnataka Police Constable": 10,
+   "UPSC CSE": 3,
+   "KPSC KAS": 2,
+   "UPSC EPFO": 1
+  }
+ }
+}
