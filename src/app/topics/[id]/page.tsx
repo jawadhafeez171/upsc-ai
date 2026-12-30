@@ -5,6 +5,7 @@ import { ArrowLeft } from 'lucide-react';
 import { CONTACT_EMAIL, mailto } from '@/lib/contact';
 import { formatDate } from '../../current-affairs/data';
 import { TOPICS, loadTopic, notesFor } from '../data';
+import { Rich, SectionBody } from '../RichText';
 import ca from '../../current-affairs/ca.module.css';
 import styles from '../topics.module.css';
 
@@ -33,6 +34,7 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
     const sections = t.sections ?? [];
     const notes = notesFor(t.id);
     const exams = Object.entries(t.pyq.by_exam).sort((a, b) => b[1] - a[1]);
+    const terms = (t.key_facts ?? []).map((f) => f.term);
     const contents = [
         ...sections.map((s) => ({ id: slug(s.heading), label: s.heading })),
         ...(t.key_facts?.length ? [{ id: 'key-facts', label: 'Key facts' }] : []),
@@ -76,7 +78,7 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
                     {sections.map((s) => (
                         <section key={s.heading} id={slug(s.heading)} className={styles.block}>
                             <h2 className={ca.sectionTitle}>{s.heading}</h2>
-                            <p className={styles.prose}>{s.body}</p>
+                            <SectionBody text={s.body} terms={terms} />
                         </section>
                     ))}
 
@@ -91,7 +93,9 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
                                     <tbody>
                                         {tb.rows.map((r, i) => (
                                             <tr key={i}>
-                                                {r.map((cell, j) => (j === 0 ? <th key={j} scope="row">{cell}</th> : <td key={j}>{cell}</td>))}
+                                                {r.map((cell, j) => (j === 0
+                                                    ? <th key={j} scope="row"><Rich text={cell} /></th>
+                                                    : <td key={j}><Rich text={cell} /></td>))}
                                             </tr>
                                         ))}
                                     </tbody>
@@ -107,7 +111,7 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
                                 {t.key_facts.map((f) => (
                                     <div key={f.term} className={ca.fact}>
                                         <dt>{f.term}</dt>
-                                        <dd>{f.fact}</dd>
+                                        <dd><Rich text={f.fact} /></dd>
                                     </div>
                                 ))}
                             </dl>
@@ -117,7 +121,7 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
                     {t.confusions && t.confusions.length > 0 && (
                         <section id="confusions" className={styles.block}>
                             <h2 className={ca.sectionTitle}>Common confusions</h2>
-                            <ul className={styles.list}>{t.confusions.map((c, i) => <li key={i}>{c}</li>)}</ul>
+                            <ul className={styles.list}>{t.confusions.map((c, i) => <li key={i}><Rich text={c} terms={terms} /></li>)}</ul>
                         </section>
                     )}
 
@@ -131,21 +135,21 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
                     {t.mains_angle && t.mains_angle.length > 0 && (
                         <section className={`${styles.block} ${styles.callout}`}>
                             <h2 className={ca.sectionTitle}>Mains angle</h2>
-                            <ul className={styles.list}>{t.mains_angle.map((m, i) => <li key={i}>{m}</li>)}</ul>
+                            <ul className={styles.list}>{t.mains_angle.map((m, i) => <li key={i}><Rich text={m} terms={terms} /></li>)}</ul>
                         </section>
                     )}
 
                     {t.karnataka_angle && (
                         <section className={`${styles.block} ${styles.callout}`}>
                             <h2 className={ca.sectionTitle}>Karnataka angle</h2>
-                            <p className={styles.prose}>{t.karnataka_angle}</p>
+                            <p className={styles.prose}><Rich text={t.karnataka_angle} terms={terms} /></p>
                         </section>
                     )}
 
                     {t.quick_revision && t.quick_revision.length > 0 && (
                         <section id="revision" className={styles.block}>
                             <h2 className={ca.sectionTitle}>Quick revision</h2>
-                            <ol className={styles.list}>{t.quick_revision.map((q, i) => <li key={i}>{q}</li>)}</ol>
+                            <ol className={styles.list}>{t.quick_revision.map((q, i) => <li key={i}><Rich text={q} terms={terms} /></li>)}</ol>
                         </section>
                     )}
 
