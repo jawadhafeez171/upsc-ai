@@ -19,7 +19,7 @@
  "sections": [
   {
    "heading": "Blockchain and cryptocurrency",
-   "body": "A blockchain is a distributed ledger, meaning a database of records called blocks that is shared across many computers rather than kept in one central place. Each block is linked to the previous one by cryptographic hashing, which makes past records very hard to alter without the change being detected. The ledger is managed through a peer-to-peer network, and a distributed timestamping server records when each block was added. Because of this design, blockchain is described as a value-exchange protocol, that is, a method by which value can be transferred between parties without a single trusted intermediary. Bitcoin and other cryptocurrencies are private digital tokens built on this idea. Anyone holding a Bitcoin address can send and receive Bitcoins from anyone else with an address, and transactions can take place without either side revealing their identity. Bitcoin is decentralized and is not issued or controlled by any central bank, and cryptocurrency is not legal tender in India. India taxes income from virtual digital assets, but this does not make them currency. The Reserve Bank of India's central bank digital currency, the Digital Rupee or e-rupee, is a different thing: it is a digital form of the rupee issued by the central bank, and its pilot began in late 2022."
+   "body": "A blockchain is a distributed ledger, meaning a database of records called blocks that is shared across many computers rather than kept in one central place. Each block is linked to the previous one by cryptographic hashing, which makes past records very hard to alter without the change being detected. The ledger is managed through a peer-to-peer network, and a distributed timestamping server records when each block was added. Because of this design, blockchain is described as a value-exchange protocol, that is, a method by which value can be transferred between parties without a single trusted intermediary. Bitcoin and other cryptocurrencies are private digital tokens built on this idea. Anyone holding a Bitcoin address can send and receive Bitcoins from anyone else with an address, and transactions can take place without either side revealing their real-world identity, because addresses are pseudonymous rather than fully anonymous. Bitcoin is decentralized and is not issued or controlled by any central bank, and cryptocurrency is not legal tender in India. India taxes income from virtual digital assets, but this does not make them currency. The Reserve Bank of India's central bank digital currency, the Digital Rupee or e-rupee, is a different thing: it is a digital form of the rupee issued by the central bank, and its pilot began in late 2022."
   },
   {
    "heading": "Non-Fungible Tokens",
@@ -72,7 +72,7 @@
     },
     {
      "lead": "Anonymity",
-     "text": "Transactions can take place without either side revealing their identity."
+     "text": "Transactions can take place without either side revealing their real-world identity; addresses are pseudonymous."
     },
     {
      "lead": "Decentralized nature",
