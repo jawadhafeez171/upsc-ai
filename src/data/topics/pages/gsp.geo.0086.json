@@ -1,0 +1,431 @@
+{
+ "id": "gsp.geo.0086",
+ "label": "Maps, Scales & Contours",
+ "path": [
+  "Geography",
+  "Earth & Geomorphology"
+ ],
+ "subject": "geo",
+ "summary": "This topic covers how maps represent the Earth: map scale and its types, the classification of maps by scale, contour lines, hachures and spot heights, and isopleth maps that join points of equal value.",
+ "revision": [
+  "Map scale is the ratio of map distance to ground distance; larger scale means more detail and a smaller area.",
+  "Cadastral maps are the largest scale, then topographical, atlas and wall maps, which are the smallest.",
+  "Contours join points of equal height; closer spacing means steeper slope, and valley V-shapes point upstream.",
+  "Hachures show slope direction and steepness; spot heights mark the exact elevation of single points.",
+  "Isohyets: rainfall; isobars: pressure; isobaths: depth below water; isohalines: salinity."
+ ],
+ "status": "draft",
+ "at_a_glance": "This topic covers how maps represent the Earth: map scale and its types, the classification of maps by scale, contour lines, hachures and spot heights, and isopleth maps that join points of equal value. Exams test the meaning of these terms, the names of isopleths and the order of map scales, often through match-the-following and arrangement questions.",
+ "sections": [
+  {
+   "heading": "Map scale",
+   "body": "Map scale is the ratio between a distance on the map and the corresponding distance on the ground. It is usually written as a representative fraction, such as 1:50,000, which means one unit on the map stands for 50,000 of the same units on the ground. Scale can also be stated in words, for example one centimetre equals one kilometre, or shown as a graphical bar scale. The scale decides how much detail a map can show. A large scale map covers a small area in great detail, while a small scale map covers a large area with generalised detail. Because the denominator is smaller for a larger scale, 1:25,000 is a larger scale than 1:250,000, and 1:1,000,000 is a smaller scale. The physical size of a map sheet does not decide its scale; a large wall map can still be a small scale map."
+  },
+  {
+   "heading": "Maps classified by scale",
+   "body": "Maps are grouped by scale. Cadastral maps are very large scale maps that show land boundaries, plot details and land revenue details of individual holdings, and they serve land records. Topographical maps are large scale maps, generally around 1:50,000 or larger, that show physical features such as relief, drainage and vegetation along with cultural features such as roads, settlements and railways in detail. Atlas maps are small scale maps printed in atlases to show large regions such as countries or continents. Wall maps are the smallest in scale among these four and are meant for display on walls to give a broad overview. Arranged in decreasing order of scale, the sequence is cadastral, topographical, atlas and wall maps."
+  },
+  {
+   "heading": "Contour lines",
+   "body": "A contour line joins points of equal height above mean sea level. The vertical gap between successive contours is the contour interval, which stays constant on a given map. Closely spaced contours indicate a steep slope, widely spaced contours indicate a gentle slope, and evenly spaced contours show a uniform slope. Contours normally do not cross each other. In a valley, contours form a V whose point faces upstream, towards higher ground, which helps identify the course of a stream. Closed contours with the highest value at the centre indicate a hill. Contours are the basis of relief representation on topographical maps and allow a profile of the land to be drawn between two points."
+  },
+  {
+   "heading": "Hachures and spot heights",
+   "body": "Hachures are short, closely drawn lines that show the direction of slope and its steepness, and they are drawn in the direction in which the ground falls. Closely packed hachures mean steep ground and widely spaced hachures mean gentle ground. Hachures give a visual impression of relief but do not give exact heights, so they are less precise than contours. Inward-pointing hachures drawn on closed contours indicate a depression. Spot heights are individual points on a map where the elevation is marked as a figure, usually at hilltops, road junctions or other prominent places, and they give the exact height of that particular spot."
+  },
+  {
+   "heading": "Isopleth maps",
+   "body": "Isopleths are lines on a map that join points having an equal value of some quantity, and an isopleth map shows the spatial pattern of that quantity. Each isopleth is named by adding the prefix iso to the name of the quantity it measures. Isohyets join places of equal rainfall. Isobars join places of equal atmospheric pressure and are used on weather maps, where closely spaced isobars indicate a steep pressure gradient and strong winds. Isobaths join points of equal depth below the water surface and are used on sea charts to show the shape of the sea floor. Isohalines join places of equal salinity. Contours are a special kind of isopleth that join points of equal height. Isotherms, isohels and isogonic lines are other common types, joining places of equal temperature, equal sunshine and equal magnetic declination respectively."
+  }
+ ],
+ "section_points": [
+  {
+   "heading": "Map scale",
+   "points": [
+    {
+     "lead": "Definition",
+     "text": "Ratio between a distance on the map and the corresponding distance on the ground."
+    },
+    {
+     "lead": "Representative fraction",
+     "text": "Usually written as a fraction such as 1:50,000."
+    },
+    {
+     "lead": "Meaning of 1:50,000",
+     "text": "One unit on the map stands for 50,000 of the same units on the ground."
+    },
+    {
+     "lead": "Statement in words",
+     "text": "Can be stated in words, for example one centimetre equals one kilometre."
+    },
+    {
+     "lead": "Graphical form",
+     "text": "Can also be shown as a graphical bar scale."
+    },
+    {
+     "lead": "Role in detail",
+     "text": "The scale decides how much detail a map can show."
+    },
+    {
+     "lead": "Large scale maps",
+     "text": "Cover a small area in great detail."
+    },
+    {
+     "lead": "Small scale maps",
+     "text": "Cover a large area with generalised detail."
+    },
+    {
+     "lead": "Denominator rule",
+     "text": "Because the denominator is smaller for a larger scale, the smaller the denominator, the larger the scale."
+    },
+    {
+     "lead": "Comparison example",
+     "text": "1:25,000 is a larger scale than 1:250,000."
+    },
+    {
+     "lead": "Small scale example",
+     "text": "1:1,000,000 is a smaller scale."
+    },
+    {
+     "lead": "Sheet size",
+     "text": "The physical size of a map sheet does not decide its scale."
+    },
+    {
+     "lead": "Wall map example",
+     "text": "A large wall map can still be a small scale map."
+    }
+   ]
+  },
+  {
+   "heading": "Maps classified by scale",
+   "points": [
+    {
+     "lead": "Grouping",
+     "text": "Maps are grouped by scale."
+    },
+    {
+     "lead": "Cadastral maps",
+     "text": "Very large scale maps showing land boundaries, plot details and land revenue details of individual holdings."
+    },
+    {
+     "lead": "Cadastral purpose",
+     "text": "They serve land records."
+    },
+    {
+     "lead": "Topographical maps",
+     "text": "Large scale maps, generally around 1:50,000 or larger."
+    },
+    {
+     "lead": "Physical features",
+     "text": "Show relief, drainage and vegetation in detail."
+    },
+    {
+     "lead": "Cultural features",
+     "text": "Show roads, settlements and railways in detail."
+    },
+    {
+     "lead": "Atlas maps",
+     "text": "Small scale maps printed in atlases."
+    },
+    {
+     "lead": "Atlas coverage",
+     "text": "Show large regions such as countries or continents."
+    },
+    {
+     "lead": "Wall maps",
+     "text": "The smallest in scale among these four."
+    },
+    {
+     "lead": "Wall map purpose",
+     "text": "Meant for display on walls to give a broad overview."
+    },
+    {
+     "lead": "Decreasing scale order",
+     "text": "Cadastral, topographical, atlas and wall maps."
+    }
+   ]
+  },
+  {
+   "heading": "Contour lines",
+   "points": [
+    {
+     "lead": "Definition",
+     "text": "Joins points of equal height above mean sea level."
+    },
+    {
+     "lead": "Contour interval",
+     "text": "The vertical gap between successive contours."
+    },
+    {
+     "lead": "Constancy",
+     "text": "The contour interval stays constant on a given map."
+    },
+    {
+     "lead": "Closely spaced contours",
+     "text": "Indicate a steep slope."
+    },
+    {
+     "lead": "Widely spaced contours",
+     "text": "Indicate a gentle slope."
+    },
+    {
+     "lead": "Evenly spaced contours",
+     "text": "Show a uniform slope."
+    },
+    {
+     "lead": "Crossing",
+     "text": "Contours normally do not cross each other."
+    },
+    {
+     "lead": "Valley shape",
+     "text": "Contours form a V in a valley."
+    },
+    {
+     "lead": "Direction of V",
+     "text": "The point of the V faces upstream, towards higher ground."
+    },
+    {
+     "lead": "Stream identification",
+     "text": "This helps identify the course of a stream."
+    },
+    {
+     "lead": "Hill indication",
+     "text": "Closed contours with the highest value at the centre indicate a hill."
+    },
+    {
+     "lead": "Relief basis",
+     "text": "Contours are the basis of relief representation on topographical maps."
+    },
+    {
+     "lead": "Land profile",
+     "text": "They allow a profile of the land to be drawn between two points."
+    }
+   ]
+  },
+  {
+   "heading": "Hachures and spot heights",
+   "points": [
+    {
+     "lead": "Definition",
+     "text": "Short, closely drawn lines that show the direction and steepness of slope."
+    },
+    {
+     "lead": "Direction of drawing",
+     "text": "Drawn in the direction in which the ground falls."
+    },
+    {
+     "lead": "Steep ground",
+     "text": "Closely packed hachures mean steep ground."
+    },
+    {
+     "lead": "Gentle ground",
+     "text": "Widely spaced hachures mean gentle ground."
+    },
+    {
+     "lead": "Precision limit",
+     "text": "Hachures give a visual impression of relief but not exact heights."
+    },
+    {
+     "lead": "Comparison with contours",
+     "text": "So they are less precise than contours."
+    },
+    {
+     "lead": "Depression",
+     "text": "Inward-pointing hachures drawn on closed contours indicate a depression."
+    },
+    {
+     "lead": "Spot heights",
+     "text": "Individual points where the elevation is marked as a figure."
+    },
+    {
+     "lead": "Spot height locations",
+     "text": "Usually at hilltops, road junctions or other prominent places."
+    },
+    {
+     "lead": "Exact height",
+     "text": "A spot height gives the exact height of that particular spot."
+    }
+   ]
+  },
+  {
+   "heading": "Isopleth maps",
+   "points": [
+    {
+     "lead": "Definition",
+     "text": "Lines on a map that join points having an equal value of some quantity."
+    },
+    {
+     "lead": "Isopleth map",
+     "text": "Shows the spatial pattern of that quantity."
+    },
+    {
+     "lead": "Naming rule",
+     "text": "Each isopleth is named by adding the prefix iso to the name of the quantity it measures."
+    },
+    {
+     "lead": "Isohyets",
+     "text": "Join places of equal rainfall."
+    },
+    {
+     "lead": "Isobars",
+     "text": "Join places of equal atmospheric pressure and are used on weather maps."
+    },
+    {
+     "lead": "Pressure gradient",
+     "text": "Closely spaced isobars indicate a steep pressure gradient and strong winds."
+    },
+    {
+     "lead": "Isobaths",
+     "text": "Join points of equal depth below the water surface."
+    },
+    {
+     "lead": "Isobath use",
+     "text": "Used on sea charts to show the shape of the sea floor."
+    },
+    {
+     "lead": "Isohalines",
+     "text": "Join places of equal salinity."
+    },
+    {
+     "lead": "Contours",
+     "text": "A special kind of isopleth that joins points of equal height."
+    },
+    {
+     "lead": "Other types",
+     "text": "Isotherms, isohels and isogonic lines join places of equal temperature, equal sunshine and equal magnetic declination respectively."
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Isopleth lines and the quantity each joins",
+   "columns": [
+    "Isopleth",
+    "Joins points of equal",
+    "Typical use"
+   ],
+   "rows": [
+    [
+     "Isohyets",
+     "Rainfall",
+     "Rainfall distribution maps"
+    ],
+    [
+     "Isobars",
+     "Atmospheric pressure",
+     "Weather maps"
+    ],
+    [
+     "Isobaths",
+     "Depth below water surface",
+     "Sea charts and sea floor maps"
+    ],
+    [
+     "Isohalines",
+     "Salinity",
+     "Maps of ocean salinity"
+    ],
+    [
+     "Isotherms",
+     "Temperature",
+     "Temperature distribution maps"
+    ],
+    [
+     "Isohels",
+     "Hours of sunshine",
+     "Sunshine distribution maps"
+    ],
+    [
+     "Isohypses (contours)",
+     "Height above mean sea level",
+     "Topographical maps"
+    ],
+    [
+     "Isogonic lines",
+     "Magnetic declination",
+     "Magnetic maps"
+    ]
+   ]
+  }
+ ],
+ "key_facts": [
+  {
+   "term": "Representative fraction",
+   "fact": "A ratio such as 1:50,000 showing that one unit on the map equals 50,000 units on the ground."
+  },
+  {
+   "term": "Larger scale",
+   "fact": "Shows a smaller area in more detail; its representative fraction has a smaller denominator."
+  },
+  {
+   "term": "Contour interval",
+   "fact": "The vertical distance between successive contour lines, which stays constant on a given map."
+  },
+  {
+   "term": "Isohyets",
+   "fact": "Isopleths joining places of equal rainfall."
+  },
+  {
+   "term": "Isobars",
+   "fact": "Isopleths joining places of equal atmospheric pressure, used on weather maps."
+  },
+  {
+   "term": "Isobaths",
+   "fact": "Isopleths joining points of equal depth below the water surface, used on sea charts."
+  },
+  {
+   "term": "Isohalines",
+   "fact": "Isopleths joining places of equal salinity."
+  },
+  {
+   "term": "Cadastral map",
+   "fact": "A very large scale map showing land boundaries and land revenue details of individual plots."
+  },
+  {
+   "term": "Topographical map",
+   "fact": "A large scale map, generally about 1:50,000 or larger, showing physical and cultural features in detail."
+  },
+  {
+   "term": "Wall map",
+   "fact": "The smallest scale map among cadastral, topographical, atlas and wall maps, meant for display."
+  },
+  {
+   "term": "Spot height",
+   "fact": "The exact elevation of a single marked point on a map."
+  }
+ ],
+ "how_asked": "Past questions in this topic have appeared in the KEA examination, mainly as match-the-following items that pair isopleth names with the quantities they join, and as arrangement questions that ask students to order map types by decreasing scale. They test whether students know that isohyets relate to rainfall, isobars to pressure, isobaths to depth below the water surface and isohalines to salinity. For map types, they test that cadastral maps have the largest scale and wall maps the smallest, with topographical maps and atlas maps in between. The questions check definitions and the order of scales rather than calculations.",
+ "confusions": [
+  "Isobars and isohyets: isobars join places of equal atmospheric pressure, while isohyets join places of equal rainfall; the bar refers to pressure and the hyet to rain.",
+  "Isobaths and contours: isobaths join points of equal depth below the water surface, while contours join points of equal height above mean sea level.",
+  "Scale and size: a larger scale means a smaller representative fraction denominator and more detail, so 1:1,000,000 is a smaller scale than 1:50,000, whatever the sheet size.",
+  "Hachures and contours: hachures show steepness and direction of slope with short lines but give no exact heights, while contours with a contour interval give measurable heights."
+ ],
+ "mains_angle": [
+  "Contours and spot heights let students read landforms such as hills, valleys and plateaus, linking map reading to the study of landforms in geomorphology.",
+  "Isopleth maps of rainfall and pressure show spatial patterns that help explain climate and terrain processes shaped by the earth's interior and plate movements."
+ ],
+ "karnataka_angle": "",
+ "quick_revision": [
+  "Map scale is the ratio of map distance to ground distance; larger scale means more detail and a smaller area.",
+  "Cadastral maps are the largest scale, then topographical, atlas and wall maps, which are the smallest.",
+  "Contours join points of equal height; closer spacing means steeper slope, and valley V-shapes point upstream.",
+  "Hachures show slope direction and steepness; spot heights mark the exact elevation of single points.",
+  "Isohyets: rainfall; isobars: pressure; isobaths: depth below water; isohalines: salinity."
+ ],
+ "references": [
+  "NCERT Class 6, The Earth: Our Habitat",
+  "NCERT Class 11, Fundamentals of Physical Geography"
+ ],
+ "pyq": {
+  "count": 4,
+  "years": [
+   2026,
+   2026
+  ],
+  "by_exam": {
+   "KEA": 4
+  }
+ }
+}
