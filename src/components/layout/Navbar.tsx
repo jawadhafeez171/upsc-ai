@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { useAppStore } from '@/lib/store';
-import { BookOpen, Newspaper, Trophy, LogIn, LogOut, Menu, X, Sun, Moon, Flame, Home, CalendarDays, Layers } from 'lucide-react';
+import { BookOpen, Newspaper, Trophy, LogIn, LogOut, Menu, X, Sun, Moon, Flame, Home, CalendarDays, Layers, Library } from 'lucide-react';
 import { Language } from '@/types';
 import { t } from '@/lib/i18n';
 import { useTheme } from '@/components/layout/ThemeProvider';
@@ -13,6 +13,7 @@ const NAV_LINKS = [
     { href: '/', labelKey: 'home', icon: Home },
     { href: '/exams', labelKey: 'exams', icon: BookOpen },
     { href: '/current-affairs', labelKey: 'currentAffairs', icon: Newspaper },
+    { href: '/topics', labelKey: 'topics', icon: Library },
     { href: '/leaderboard', labelKey: 'leaderboard', icon: Trophy },
 ];
 

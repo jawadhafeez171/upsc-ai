@@ -7,6 +7,7 @@ export const translations: Translations = {
     home: { en: 'Home', hi: 'होम', kn: 'ಮನೆ' },
     exams: { en: 'Exams', hi: 'परीक्षाएं', kn: 'ಪರೀಕ್ಷೆಗಳು' },
     currentAffairs: { en: 'Current Affairs', hi: 'समसामयिक', kn: 'ಪ್ರಚಲಿತ ಘಟನೆ' },
+    topics: { en: 'Topics', hi: 'विषय', kn: 'ವಿಷಯಗಳು' },
     leaderboard: { en: 'Leaderboard', hi: 'लीडरबोर्ड', kn: 'ಲೀಡರ್‌ಬೋರ್ಡ್' },
     dashboard: { en: 'Dashboard', hi: 'डैशबोर्ड', kn: 'ಡ್ಯಾಶ್‌ಬೋರ್ಡ್' },
     login: { en: 'Login', hi: 'लॉगिन', kn: 'ಲಾಗಿನ್' },

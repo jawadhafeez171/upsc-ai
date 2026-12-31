@@ -742,7 +742,7 @@ body:has(.cbt-terminal-wrapper) footer {
    SITE HEADER: full-width bar, fixed to the top
 ═══════════════════════════════════════════════ */
 :root { --header-h: 64px; }
-@media (max-width: 900px) { :root { --header-h: 56px; } }
+@media (max-width: 1080px) { :root { --header-h: 56px; } }
 
 .site-header {
   position: fixed;
@@ -936,7 +936,7 @@ body:has(.cbt-terminal-wrapper) footer {
 .site-mobile-user strong { display: block; font-size: 14px; color: var(--text-primary); }
 .site-mobile-user small { display: block; font-size: 12px; color: var(--rewards-text); }
 
-@media (max-width: 900px) {
+@media (max-width: 1080px) {
   .site-header-inner { padding: 0 16px; gap: 12px; }
   .site-nav, .site-lang-desktop { display: none; }
   .site-menu-btn { display: flex; }
