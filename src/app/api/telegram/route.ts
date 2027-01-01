@@ -6,6 +6,8 @@
 //
 // Button codes (callback_data):  t|date|n  toggle story n   d|date  done (write up the ticked stories)
 //                                x|date    skip the day      p|date  publish   c|date  cancel publishing
+//                                ut|date|n toggle editorial n of a page you sent
+//                                ud|date   write up the ticked editorials          ux|date  none of them
 //
 // A PDF or photo you send the bot (an editorial page) starts the pipeline's upload job (repository_dispatch
 // "ca-upload"), which lists the paper's editorials and writes our own analysis of their topics.
@@ -102,10 +104,24 @@ export async function POST(req: Request) {
     const message_id = cq.message?.message_id;
     const kb: Keyboard | undefined = cq.message?.reply_markup;
 
-    if (kind === 't' && kb) {
+    if ((kind === 't' || kind === 'ut') && kb) {
         const next = toggle(kb, data);
         await tg('editMessageReplyMarkup', { chat_id, message_id, reply_markup: next });
-        await tg('answerCallbackQuery', { callback_query_id: cq.id, text: `${ticked(next).length} ticked` });
+        await tg('answerCallbackQuery', { callback_query_id: cq.id, text: `${ticked(next, `${kind}|`).length} ticked` });
+    } else if (kind === 'ud' && kb) {
+        const picks = ticked(kb, 'ut|');
+        if (picks.length === 0) {
+            await tg('answerCallbackQuery', { callback_query_id: cq.id, text: 'Tick at least one, or tap None.' });
+        } else {
+            const ok = await dispatch('ca-upload-pick', { date, picks: picks.join(',') });
+            await tg('answerCallbackQuery', { callback_query_id: cq.id, text: ok ? 'Started' : 'Could not start' });
+            await tg('editMessageReplyMarkup', { chat_id, message_id,
+                reply_markup: ok ? { inline_keyboard: [] } : kb });
+            if (!ok) await tg('sendMessage', { chat_id, text: 'Could not start (GitHub dispatch failed). Tap again.' });
+        }
+    } else if (kind === 'ux') {
+        await tg('answerCallbackQuery', { callback_query_id: cq.id, text: 'None chosen' });
+        await tg('editMessageReplyMarkup', { chat_id, message_id, reply_markup: { inline_keyboard: [] } });
     } else if (kind === 'd' && kb) {
         const picks = ticked(kb);
         if (picks.length === 0) {
