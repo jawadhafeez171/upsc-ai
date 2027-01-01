@@ -66,6 +66,9 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
+  verification: {
+    google: 'DyOoxL19kHBYEfJ8ICj8LZ5T_JLL54JHo1ec3P4pwF8',
+  },
   openGraph: {
     type: 'website',
     locale: 'en_IN',
