@@ -44,6 +44,8 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
     const prev = day.items[index - 1];
     const next = day.items[index + 1];
     const editorial = trackOf(item) === 'editorial';
+    // A paper's subscriber-only editorial that we know only by its topic: our analysis, not a summary of its view.
+    const ownAnalysis = editorial && !!item.own_analysis;
     const paper = item.sources[0];
     const official = item.sources.filter((s) => s.official);
     const others = item.sources.filter((s) => !s.official);
@@ -62,7 +64,9 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
                 <div className={styles.badges}>
                     <span className={styles.subject}>{item.subject_label}</span>
                     {editorial ? (
-                        <span className={styles.noteType}>Editorial{paper ? `, ${paper.name}` : ''}</span>
+                        <span className={styles.noteType}>
+                            {ownAnalysis ? 'Editorial topic' : 'Editorial'}{paper ? `, ${paper.name}` : ''}
+                        </span>
                     ) : (
                         item.type_label && <span className={styles.noteType}>{item.type_label}</span>
                     )}
@@ -110,7 +114,7 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
                             </dl>
                         </section>
                     )}
-                    {editorial && <h2 className={styles.sectionTitle}>The argument</h2>}
+                    {editorial && <h2 className={styles.sectionTitle}>{ownAnalysis ? 'The issue' : 'The argument'}</h2>}
                     {points.length > 1 ? (
                         <section aria-labelledby="what-happened">
                             <h2 id="what-happened" className={styles.sectionTitle}>What happened</h2>
@@ -121,9 +125,9 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
                     ) : (
                         <p className={styles.digest}>{item.digest}</p>
                     )}
-                    {editorial && paper && (
+                    {editorial && paper && paper.link && (
                         <a href={paper.link} target="_blank" rel="noopener noreferrer" className={styles.readFull}>
-                            Read the full editorial in {paper.name}
+                            {ownAnalysis ? `${paper.name} editorials` : `Read the full editorial in ${paper.name}`}
                             <ExternalLink size={14} aria-hidden="true" />
                         </a>
                     )}
@@ -136,7 +140,7 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
 
                     {editorial && item.other_view && (
                         <section className={styles.section}>
-                            <h2 className={styles.sectionTitle}>The other view</h2>
+                            <h2 className={styles.sectionTitle}>{ownAnalysis ? 'Arguments on each side' : 'The other view'}</h2>
                             <p className={styles.body}>{item.other_view}</p>
                         </section>
                     )}

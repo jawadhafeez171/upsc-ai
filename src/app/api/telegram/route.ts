@@ -7,7 +7,10 @@
 // Button codes (callback_data):  t|date|n  toggle story n   d|date  done (write up the ticked stories)
 //                                x|date    skip the day      p|date  publish   c|date  cancel publishing
 //
-// Only updates that carry Telegram's secret header, and only taps from TELEGRAM_ADMIN_CHAT, are acted on.
+// A PDF or photo you send the bot (an editorial page) starts the pipeline's upload job (repository_dispatch
+// "ca-upload"), which lists the paper's editorials and writes our own analysis of their topics.
+//
+// Only updates that carry Telegram's secret header, and only taps and files from TELEGRAM_ADMIN_CHAT, are acted on.
 // Environment (Vercel project settings): TELEGRAM_BOT_TOKEN, TELEGRAM_ADMIN_CHAT, TELEGRAM_WEBHOOK_SECRET,
 // GITHUB_DISPATCH_TOKEN (fine-grained token: the pipeline repo, Contents read/write), PIPELINE_REPO ("owner/name").
 
@@ -39,16 +42,56 @@ async function dispatch(eventType: string, payload: Record<string, unknown>) {
     return r.status === 204;
 }
 
+const MAX_FILE = 20 * 1024 * 1024;          // bots can download files up to 20 MB
+
+type TgFile = { file_id: string; file_size?: number; mime_type?: string };
+type TgMessage = {
+    message_id: number; caption?: string; from?: { id: number }; chat: { id: number };
+    document?: TgFile; photo?: TgFile[];
+};
+
+function istDate(): string {
+    return new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+// A PDF or photo of an editorial page from you starts the upload job; anything else (or from anyone else) is ignored.
+async function onMessage(m: TgMessage, admin: string) {
+    if (String(m.from?.id) !== admin || String(m.chat?.id) !== admin) return;
+    const doc = m.document;
+    const photo = Array.isArray(m.photo) && m.photo.length ? m.photo[m.photo.length - 1] : null;
+    const isPdfOrImage = !!doc && /^(application\/pdf|image\/(jpeg|png|webp))$/.test(doc.mime_type ?? '');
+    if (doc && !isPdfOrImage) {
+        await tg('sendMessage', { chat_id: m.chat.id, text: 'Send the editorial page as a PDF or a photo.' });
+        return;
+    }
+    const file = isPdfOrImage ? doc : photo;
+    if (!file) return;
+    if ((file.file_size ?? 0) > MAX_FILE) {
+        await tg('sendMessage', { chat_id: m.chat.id,
+            text: 'That file is over 20 MB, the most a bot can download. Send just the editorial page.' });
+        return;
+    }
+    const date = istDate();
+    const ok = await dispatch('ca-upload', { file_id: file.file_id, date, caption: String(m.caption ?? '').slice(0, 200) });
+    await tg('sendMessage', { chat_id: m.chat.id, reply_to_message_id: m.message_id,
+        text: ok ? `Reading the editorials for ${date}. You will get the list in a minute or two.`
+                 : 'Could not start reading it (GitHub dispatch failed).' });
+}
+
 export async function POST(req: Request) {
     if (!process.env.TELEGRAM_WEBHOOK_SECRET ||
         req.headers.get('x-telegram-bot-api-secret-token') !== process.env.TELEGRAM_WEBHOOK_SECRET) {
         return NextResponse.json({ ok: false }, { status: 401 });
     }
     const update = await req.json().catch(() => null);
-    const cq = update?.callback_query;
-    if (!cq) return NextResponse.json({ ok: true });          // plain messages are ignored
-
     const admin = String(process.env.TELEGRAM_ADMIN_CHAT ?? '');
+    if (update?.message) {
+        await onMessage(update.message, admin);
+        return NextResponse.json({ ok: true });
+    }
+    const cq = update?.callback_query;
+    if (!cq) return NextResponse.json({ ok: true });
+
     if (String(cq.from?.id) !== admin) {
         await tg('answerCallbackQuery', { callback_query_id: cq.id, text: 'Not allowed.' });
         return NextResponse.json({ ok: true });
@@ -86,7 +129,7 @@ export async function POST(req: Request) {
         await tg('answerCallbackQuery', { callback_query_id: cq.id, text: ok ? 'Publishing' : 'Could not start' });
         await tg('editMessageText', {
             chat_id, message_id,
-            text: ok ? `Publishing ${date}: pushing the site, waiting for the deploy, then posting to both channels.`
+            text: ok ? `Publishing ${date}: pushing the site and waiting for the deploy. The channel posts then follow the timetable.`
                      : 'Could not start publishing (GitHub dispatch failed).',
             reply_markup: ok ? undefined : kb,
         });

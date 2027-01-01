@@ -66,6 +66,9 @@ export interface CAItem {
     track?: 'central' | 'karnataka' | 'editorial';
     /** Editorials only: the counter-arguments, in our own words. */
     other_view?: string;
+    /** Editorial topic: a subscriber-only editorial known only by headline and topic; the note is our own analysis
+     *  of the issue, never a summary of the paper's view. */
+    own_analysis?: boolean;
     /** Written from headlines only: a short note, with a link to read more. */
     brief?: boolean;
     /** Representative picture; missing when no image in the library fits the note. */
