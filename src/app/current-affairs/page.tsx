@@ -5,6 +5,7 @@ import CurrentAffairsList, { type ListItem } from './CurrentAffairsList';
 export const metadata: Metadata = {
     title: 'Current affairs',
     description: 'Daily exam-focused notes on national, Karnataka and international news, tagged to the syllabus.',
+    alternates: { canonical: '/current-affairs' },
 };
 
 export default async function CurrentAffairsPage({ searchParams }: { searchParams: Promise<{ date?: string }> }) {

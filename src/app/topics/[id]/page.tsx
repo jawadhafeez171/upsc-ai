@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumbLd } from '@/lib/seo';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
@@ -18,7 +20,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
     const t = loadTopic((await params).id);
     if (!t) return { title: 'Topics' };
-    return { title: t.label, description: t.summary.slice(0, 160) };
+    return { title: t.label, description: t.summary.slice(0, 160), alternates: { canonical: `/topics/${t.id}` } };
 }
 
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -44,8 +46,12 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
         ...(notes.length ? [{ id: 'news', label: 'In the news' }] : []),
     ];
 
+    const subject = t.path[0];
     return (
         <div className={ca.page}>
+            <JsonLd data={breadcrumbLd([['Syllabus topics', '/topics'],
+                ...(subject ? [[subject, `/topics#${encodeURIComponent(`s-${subject}`)}`] as [string, string]] : []),
+                [t.label, `/topics/${t.id}`]])} />
             <Link href="/topics" className={ca.crumb}>
                 <ArrowLeft size={16} aria-hidden="true" />
                 All topics
@@ -199,7 +205,7 @@ export default async function TopicPage({ params }: { params: Promise<{ id: stri
                             <a
                                 href={mailto(
                                     `Correction: ${t.label}`,
-                                    `Topic: https://examnation.in/topics/${t.id}\n\nWhat needs correcting:\n`,
+                                    `Topic: https://www.examnation.in/topics/${t.id}\n\nWhat needs correcting:\n`,
                                 )}
                                 className={ca.sourceLink}
                             >

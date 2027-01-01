@@ -6,10 +6,7 @@ import ExamsClient from './ExamsClient';
 export const metadata: Metadata = {
     title: 'Competitive Exams Catalog | UPSC, KPSC, KEA, Police, Teaching & Defence Mocks',
     description: 'Comprehensive mock tests and career guides for UPSC CSE, KPSC KAS, KEA VAO, PDO, KSP PSI, KARTET, KSET, and CAPF/CDS. Available in English & Kannada.',
-    openGraph: {
-        title: 'Exam Mock Test Catalog | MockIQ',
-        description: 'Select from UPSC, KPSC, KEA, Police, Teaching, and Defence mock tests. Practice subject-wise or full mocks with syllabus mastery tracking.',
-    }
+    alternates: { canonical: '/exams' },
 };
 
 export default async function ExamsPage() {

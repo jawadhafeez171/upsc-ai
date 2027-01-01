@@ -43,7 +43,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://examnation.in'),
+  metadataBase: new URL('https://www.examnation.in'),
   title: {
     default: 'ExamNation · 30-Year PYQ Archive & CBT Mock Engine',
     template: '%s | ExamNation'
@@ -69,13 +69,13 @@ export const metadata: Metadata = {
   verification: {
     google: 'DyOoxL19kHBYEfJ8ICj8LZ5T_JLL54JHo1ec3P4pwF8',
   },
+  // No fixed title or description here: set site-wide they would be shared for every page. Without them, link
+  // previews use each page's own <title> and description.
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: 'https://examnation.in',
+    // no url here: set site-wide it would make every page's share link point at the homepage
     siteName: 'ExamNation',
-    title: 'ExamNation · 30-Year PYQ Archive & CBT Mock Engine',
-    description: 'Official 30-year previous year question archive and authentic computer-based test simulation for UPSC Civil Services Prelims, CSAT, and State PSC examinations.',
     images: [
       {
         url: '/og-image.png',
@@ -87,8 +87,6 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ExamNation · 30-Year PYQ Archive & CBT Mock Engine',
-    description: 'Official 30-year previous year question archive and authentic computer-based test simulation for UPSC Civil Services Prelims, CSAT, and State PSC examinations.',
     images: ['/og-image.png'],
   },
   robots: {
@@ -139,6 +137,7 @@ export default function RootLayout({
                   {[
                     { href: '/exams', label: 'Exams' },
                     { href: '/current-affairs', label: 'Current Affairs' },
+                    { href: '/topics', label: 'Syllabus topics' },
                     { href: '/graph', label: 'Syllabus map' },
                     { href: '/leaderboard', label: 'Leaderboard' },
                   ].map((link) => (

@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumbLd } from '@/lib/seo';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -34,7 +36,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
     const found = findItem((await params).id);
     if (!found) return { title: 'Current affairs' };
-    return { title: found.item.headline, description: found.item.summary_line || excerpt(found.item.digest, 160) };
+    return {
+        title: found.item.headline,
+        description: found.item.summary_line || excerpt(found.item.digest, 160),
+        alternates: { canonical: `/current-affairs/${found.item.id}` },
+    };
 }
 
 export default async function NotePage({ params }: { params: Promise<{ id: string }> }) {
@@ -55,6 +61,8 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
 
     return (
         <div className={styles.page}>
+            <JsonLd data={breadcrumbLd([['Current affairs', '/current-affairs'],
+                [formatDate(day.date), `/current-affairs?date=${day.date}`], [item.headline, `/current-affairs/${item.id}`]])} />
             <Link href={`/current-affairs?date=${day.date}`} className={styles.crumb}>
                 <ArrowLeft size={16} aria-hidden="true" />
                 All notes for {formatDate(day.date)}
@@ -275,7 +283,7 @@ export default async function NotePage({ params }: { params: Promise<{ id: strin
                             <a
                                 href={mailto(
                                     `Correction: ${item.headline}`,
-                                    `Note: https://examnation.in/current-affairs/${item.id}\n\nWhat needs correcting:\n`,
+                                    `Note: https://www.examnation.in/current-affairs/${item.id}\n\nWhat needs correcting:\n`,
                                 )}
                                 className={styles.sourceLink}
                             >

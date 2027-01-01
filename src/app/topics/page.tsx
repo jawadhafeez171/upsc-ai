@@ -8,6 +8,7 @@ import styles from './topics.module.css';
 export const metadata: Metadata = {
     title: 'Syllabus topics',
     description: 'Static notes on the syllabus topics behind the news: key facts, tables and quick revision.',
+    alternates: { canonical: '/topics' },
 };
 
 export default function TopicsIndex() {
