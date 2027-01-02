@@ -1,7 +1,37 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "crons": [
-    { "path": "/api/cron/ca-morning", "schedule": "0 1 * * *" },
-    { "path": "/api/cron/ca-evening-fetch", "schedule": "0 15 * * *" }
+    {
+      "path": "/api/cron/ca-morning",
+      "schedule": "0 1 * * *"
+    },
+    {
+      "path": "/api/cron/ca-evening-fetch",
+      "schedule": "0 15 * * *"
+    },
+    {
+      "path": "/api/cron/ca-post-0900",
+      "schedule": "0 3 * * *"
+    },
+    {
+      "path": "/api/cron/ca-post-1200",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/cron/ca-post-1300",
+      "schedule": "0 7 * * *"
+    },
+    {
+      "path": "/api/cron/ca-post-1700",
+      "schedule": "0 11 * * *"
+    },
+    {
+      "path": "/api/cron/ca-post-1900",
+      "schedule": "0 13 * * *"
+    },
+    {
+      "path": "/api/cron/ca-post-2100",
+      "schedule": "0 15 * * *"
+    }
   ]
 }
