@@ -17,6 +17,7 @@
 // GITHUB_DISPATCH_TOKEN (fine-grained token: the pipeline repo, Contents read/write), PIPELINE_REPO ("owner/name").
 
 import { NextResponse } from 'next/server';
+import { dispatch } from '@/lib/githubDispatch';
 import { type Keyboard, ticked, toggle } from '@/lib/telegramKeyboard';
 
 export const runtime = 'nodejs';
@@ -29,19 +30,6 @@ async function tg(method: string, body: Record<string, unknown>) {
         body: JSON.stringify(body),
     });
     return r.json().catch(() => ({}));
-}
-
-async function dispatch(eventType: string, payload: Record<string, unknown>) {
-    const r = await fetch(`https://api.github.com/repos/${process.env.PIPELINE_REPO}/dispatches`, {
-        method: 'POST',
-        headers: {
-            Authorization: `Bearer ${process.env.GITHUB_DISPATCH_TOKEN}`,
-            Accept: 'application/vnd.github+json',
-            'X-GitHub-Api-Version': '2022-11-28',
-        },
-        body: JSON.stringify({ event_type: eventType, client_payload: payload }),
-    });
-    return r.status === 204;
 }
 
 const MAX_FILE = 20 * 1024 * 1024;          // bots can download files up to 20 MB
